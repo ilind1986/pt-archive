@@ -17,6 +17,16 @@ export function loadEvent(id) {
     eventCache.set(id, fetch(v(`./data/events/${encodeURIComponent(id)}.json`)).then((r) => {
       if (!r.ok) throw new Error(`event ${id}: ${r.status}`);
       return r.json();
+    }).then(async (ev) => {
+      // A tab opened before a deploy keeps the old card table but fetches new event files (the server
+      // ignores ?v=): cards it has never seen would show as blank placeholders. Reload once to catch up.
+      const ix = await loadIndex();
+      const unknown = (ev.decks || []).some((d) => [...d.main, ...d.side].some(([, oid]) => oid && !ix.cards[oid]));
+      if (unknown && sessionStorage.getItem('sw-reloaded') !== __BUILD__) {
+        sessionStorage.setItem('sw-reloaded', __BUILD__);
+        location.reload();
+      }
+      return ev;
     }));
   }
   return eventCache.get(id);

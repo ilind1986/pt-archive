@@ -38,7 +38,13 @@
     box-shadow: 0 1px 2px rgb(0 0 0 / .15); transition: transform .15s, box-shadow .15s;
   }
   .kofi:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgb(114 164 242 / .45); }
-  @media (max-width: 600px) { .kofi span { display: none; } .kofi { width: 40px; padding: 0; justify-content: center; } }
+  @media (max-width: 600px) {
+    /* phones: brand, nav and coffee button share the top row; search gets its own row below */
+    .row { row-gap: 12px; }
+    .kofi { order: 1; margin-left: auto; width: 40px; padding: 0; justify-content: center; }
+    .kofi span { display: none; }
+    form { order: 2; flex-basis: 100%; max-width: none; margin-left: 0; }
+  }
   input {
     width: 100%; height: 44px; padding: 0 14px; border-radius: 99px; font-size: 16px;
     border: 1px solid var(--line); background: var(--raise);

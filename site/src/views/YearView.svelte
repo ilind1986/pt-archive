@@ -7,7 +7,7 @@
 </script>
 
 <h1>{year}</h1>
-<p class="muted">{evs.length} {evs.length === 1 ? 'event' : 'events'}. Use ← → on the dial to move between years.</p>
+<p class="muted">{evs.length} {evs.length === 1 ? 'event' : 'events'}</p>
 
 <div class="cards">
   {#each evs as e (e.id)}
