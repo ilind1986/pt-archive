@@ -1,6 +1,6 @@
 <script>
   import { loadEvent, fmtDate, ordinal, TYPES } from '../lib/data.js';
-  import { href } from '../lib/router.svelte.js';
+  import { href, go } from '../lib/router.svelte.js';
   import FamilyBar from '../components/FamilyBar.svelte';
   import Bracket from '../components/Bracket.svelte';
   import CardName from '../components/CardName.svelte';
@@ -50,12 +50,12 @@
             <tbody>
               {#each ev.standings as s (s.place + s.player)}
                 {@const ds = decksByPlace[s.place] ?? []}
-                <tr>
+                <tr class:link={ds.length > 0} onclick={() => ds.length && go(`event/${id}/deck/${ds[0].i}`)}>
                   <td>{ordinal(s.place)}</td>
-                  <td><a href={href('player/' + (ds[0]?.player_id ?? ''))}>{s.player}</a></td>
+                  <td><a href={href('player/' + (ds[0]?.player_id ?? ''))} onclick={(e) => e.stopPropagation()}>{s.player}</a></td>
                   <td>
                     {#each ds as d (d.i)}
-                      <a class="deck" href={href(`event/${id}/deck/${d.i}`)}>
+                      <a class="deck" href={href(`event/${id}/deck/${d.i}`)} onclick={(e) => e.stopPropagation()}>
                         <i class="dot fam-{d.family}"></i><span>{d.archetype ?? 'Decklist'}{#if ds.length > 1}<span class="muted small"> · {TYPES[d.type] ?? d.format}</span>{/if}</span>
                       </a>
                     {:else}<span class="muted">{s.archetype && !s.archetype.startsWith('|') ? s.archetype : '—'}</span>{/each}
