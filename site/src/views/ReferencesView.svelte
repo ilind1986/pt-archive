@@ -49,15 +49,6 @@
   </section>
 {/each}
 
-<section>
-  <h2>How to read this archive</h2>
-  <p class="small muted">
-    Every deck carries a fidelity mark: <b>complete</b> (60+ main and full sideboard), <b>partial</b>, or
-    <b>maindeck-only</b>. Legal card pools are computed from set release dates, the Standard and Extended rotation rules,
-    and the dated banned and restricted timeline. Where sources disagree, the disagreement is noted rather than silently
-    resolved. Corrections are welcome. <a href={href('')}>Back to the archive</a>.
-  </p>
-</section>
 
 <style>
   h1 { margin-bottom: 10px; }

@@ -15,7 +15,7 @@
       <nav class="links">
         <a href={href('about')}>About</a>
         <a href={href('references')}>References &amp; tributes</a>
-        <a href={KOFI} target="_blank" rel="noopener">Support on Ko-fi</a>
+        <a href={KOFI} target="_blank" rel="noopener">Support me on Ko-fi</a>
       </nav>
       <p>
         Decklists and standings from <a href="https://mtg.wiki" rel="noopener">MTG Wiki</a>,

@@ -1,6 +1,6 @@
 <script>
   import { go, href, route } from '../lib/router.svelte.js';
-  import { SITE, KOFI, TAGLINE } from '../lib/site.js';
+  import { SITE, KOFI } from '../lib/site.js';
   let q = $state(route.query.get('q') || '');
   function submit(e) {
     e.preventDefault();
@@ -10,7 +10,7 @@
 
 <header>
   <div class="wrap row">
-    <a class="brand" href={href('')}>{SITE.first} <b>{SITE.second}</b><small>{TAGLINE}</small></a>
+    <a class="brand" href={href('')}>{SITE.first} <b>{SITE.second}</b></a>
     <nav>
       <a href={href('decks')} class:on={route.parts[0] === 'decks'}>Decks</a>
     </nav>
@@ -29,7 +29,6 @@
   .row { display: flex; align-items: center; gap: 20px; min-height: 64px; flex-wrap: wrap; padding-block: 10px; }
   .brand { text-decoration: none; font-size: 19px; letter-spacing: -0.01em; }
   .brand b { font-weight: 700; }
-  .brand small { display: block; font-size: 11px; color: var(--muted); letter-spacing: .02em; margin-top: 1px; }
   nav a { text-decoration: none; color: var(--muted); padding: 6px 2px; }
   nav a.on, nav a:hover { color: var(--ink); box-shadow: inset 0 -2px var(--accent); }
   form { margin-left: auto; flex: 1 1 260px; max-width: 420px; }

@@ -24,7 +24,7 @@
   const nSide = $derived(d.side.reduce((n, c) => n + c[0], 0));
   const curveMax = $derived(Math.max(1, ...Object.values(d.curve ?? {})));
   const colorTotal = $derived(Object.values(d.colors ?? {}).reduce((a, b) => a + b, 0));
-  let mode = $state('list');
+  let mode = $state('visual');
 
   const close = () => go('event/' + ev.id);
   function onkey(e) { if (e.key === 'Escape') close(); }
@@ -72,8 +72,8 @@
   {/if}
 
   <div class="tabs">
-    <button class="chip" class:on={mode === 'list'} onclick={() => (mode = 'list')}>List</button>
     <button class="chip" class:on={mode === 'visual'} onclick={() => (mode = 'visual')}>Card images</button>
+    <button class="chip" class:on={mode === 'list'} onclick={() => (mode = 'list')}>List</button>
   </div>
 
   {#if mode === 'list'}
