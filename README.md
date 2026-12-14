@@ -51,7 +51,9 @@ build/                        generated: cards.json, sets.json, pools/<event>.js
                               stats/<event>.json (Top 8 metagame share, most-played cards, per-deck type/curve/colors)
 site/                         the website (Vite + Svelte 5, static, hash-routed)
   public/data/                committed: exported by scripts/export_site.py, the only data the site loads
-  src/views/                  Home, Year, Event (+ deck drawer), Card ("ever seen?"), Player, Decks explorer, Search
+    pool-cards.json           every card legal at any archived event (shared by the pool files)
+    pools/<event_id>.json     per format: each legal card, its first-printing set, Top 8 main/sideboard decks, copies
+  src/views/                  Home, Year, Event (Top 8 + deck drawer, Card pool), Card ("ever seen?"), Player, Decks explorer, Search
 .github/workflows/deploy.yml  builds site/ and publishes to GitHub Pages on push to main
 ```
 
@@ -65,6 +67,10 @@ npm install
 npm run dev        # http://localhost:5173
 npm run build      # static output in site/dist, deployable anywhere
 ```
+
+The **Card pool** tab of each event shows every card legal in each of its formats (basic lands left out) as a tile,
+lit when it reached a Top 8 deck. Group the tiles by colour, card type, first-printing set or mana value; each group
+shows how much of it was played and its share of all Top 8 main-deck cards.
 
 Card images are hotlinked from Scryfall's CDN; the site makes no API calls at runtime.
 Every URL is shareable: `#/event/1998-pt-rome/deck/0`, `#/card/<oracle id>`, `#/decks?family=control&type=standard`.

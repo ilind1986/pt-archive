@@ -20,6 +20,31 @@ export function loadEvent(id) {
   return eventCache.get(id);
 }
 
+// The legal card pool of one event: shared card table (loaded once) + the event's usage numbers.
+const IMG = 'https://cards.scryfall.io/normal/front/';
+let poolCardsPromise;
+const poolCache = new Map();
+const json = (url) => fetch(url).then((r) => {
+  if (!r.ok) throw new Error(`${url}: ${r.status}`);
+  return r.json();
+});
+
+export function loadPool(id) {
+  poolCardsPromise ??= json('./data/pool-cards.json');
+  if (!poolCache.has(id)) {
+    poolCache.set(id, Promise.all([poolCardsPromise, json(`./data/pools/${encodeURIComponent(id)}.json`)]).then(([pc, pf]) =>
+      pf.parts.map((part) => ({
+        ...part,
+        cards: part.cards.map(([i, s, main, side, copies]) => {
+          const [oid, n, m, cmc, t, col, img] = pc[i];
+          return { oid, n, m, cmc, t, col, img: img ? IMG + img : null, set: part.sets[s], main, side, copies, played: main + side > 0 };
+        }),
+      }))
+    ));
+  }
+  return poolCache.get(id);
+}
+
 function prepare(ix) {
   ix.eventById = Object.fromEntries(ix.events.map((e) => [e.id, e]));
   ix.playerById = Object.fromEntries(ix.players.map((p) => [p.id, p]));

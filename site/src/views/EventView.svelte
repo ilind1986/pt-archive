@@ -5,7 +5,8 @@
   import Bracket from '../components/Bracket.svelte';
   import CardName from '../components/CardName.svelte';
   import DeckDrawer from '../components/DeckDrawer.svelte';
-  let { ix, id, deck = null } = $props();
+  import PoolView from '../components/PoolView.svelte';
+  let { ix, id, deck = null, tab: page = 'top8' } = $props();
 
   let ev = $state.raw(null), err = $state(null);
   $effect(() => {
@@ -28,6 +29,16 @@
     <a class="small muted" href={ev.source_url} rel="noopener">Event page on MTG Wiki ↗</a>
   </header>
 
+  <nav class="pages" aria-label="Event sections">
+    <a href={href('event/' + id)} class:on={page !== 'pool'} aria-current={page !== 'pool' ? 'page' : undefined}>Top 8</a>
+    {#if ix.eventById[id]?.has_pool}
+      <a href={href(`event/${id}/pool`)} class:on={page === 'pool'} aria-current={page === 'pool' ? 'page' : undefined}>Card pool</a>
+    {/if}
+  </nav>
+
+  {#if page === 'pool'}
+    <PoolView {ix} {ev} />
+  {:else}
   <section class="layout">
     <div class="col">
       <div class="panel">
@@ -105,13 +116,19 @@
     </aside>
   </section>
 
+  {/if}
+
   {#if deck !== null && ev.decks[deck]}
     <DeckDrawer {ix} {ev} d={ev.decks[deck]} />
   {/if}
 {/if}
 
 <style>
-  .head { margin-bottom: 28px; display: grid; gap: 6px; }
+  .head { margin-bottom: 20px; display: grid; gap: 6px; }
+  .pages { display: flex; gap: 24px; border-bottom: 1px solid var(--line); margin-bottom: 20px; }
+  .pages a { text-decoration: none; color: var(--muted); padding: 10px 0; font-weight: 500; }
+  .pages a.on { color: var(--ink); box-shadow: inset 0 -2px var(--accent); }
+  .pages a:hover { color: var(--ink); }
   .fmt { margin: 0; font-size: 18px; }
   .layout { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px; align-items: start; }
   @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } }

@@ -3,7 +3,7 @@
   index.json          events, players, decks (for search), cards used in any deck
   events/<id>.json    one event: formats (sets, B&R), standings, bracket, decks, stats
 """
-import glob, json, os, re, sys
+import glob, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from legality import Legality, D
 from build_pools import part_for
@@ -36,6 +36,41 @@ def limited_label(d, cards):
     return f"{cols} {kind}"
 
 
+IMG = "https://cards.scryfall.io/normal/front/"
+pool_cards_rev = {}
+
+
+def pool_part(spec, pool, pdecks, cards, pool_cards, rel):
+    """Every legal card in one format of one event, and how the Top 8 decks used it.
+    cards: [card index, set index, main decks, sideboard-only decks, main copies]; basic lands left out."""
+    use = {}
+    for d in pdecks:
+        main = {}
+        for q, oid, _ in d["main"]:
+            if oid:
+                main[oid] = main.get(oid, 0) + q
+        for oid, q in main.items():
+            u = use.setdefault(oid, [0, 0, 0]); u[0] += 1; u[2] += q
+        for oid in {oid for _, oid, _ in d["side"] if oid} - set(main):
+            use.setdefault(oid, [0, 0, 0])[1] += 1
+    sets = sorted(pool["sets"], key=lambda c: rel.get(c, {}).get("released") or "")
+    rows, outside = [], []
+    for oid in pool["legal"]:
+        c = cards[oid]
+        if c["type"].startswith("Basic Land"):
+            continue
+        if oid not in pool_cards:
+            pool_cards[oid] = len(pool_cards)
+            pool_cards_rev[pool_cards[oid]] = oid
+        home = next((p[0] for p in c["printings"] if p[0] in pool["sets"]), sets[0])
+        rows.append([pool_cards[oid], sets.index(home)] + use.get(oid, [0, 0, 0]))
+    for oid in use:
+        if oid not in pool["legal"] and not cards[oid]["type"].startswith("Basic Land"):
+            outside.append(cards[oid]["name"])
+    return {"label": spec["label"], "type": spec["type"], "n_decks": len(pdecks),
+            "sets": sets, "cards": rows, "outside": sorted(outside)}
+
+
 def main():
     L = Legality()
     cards, sets = L.cards, json.load(open(D("build", "sets.json")))
@@ -44,6 +79,8 @@ def main():
     brackets = {b["event_id"]: b["matches"] for b in json.load(open(D("data", "brackets.json")))}
     players = json.load(open(D("data", "players.json")))
     used, deck_index, ev_index = set(), [], []
+    shutil.rmtree(os.path.join(OUT, "pools"), ignore_errors=True)  # rebuilt below; indices are remapped in place
+    pool_cards = {}  # oid -> index into pool-cards.json, shared by every event's pool file
 
     for e in events:
         rec = {k: e.get(k) for k in ("id", "name", "date", "kind", "location", "country", "format_label",
@@ -57,12 +94,13 @@ def main():
         dk = json.load(open(dk_path))
         stats_path = D("build", "stats", e["id"] + ".json")
         stats = json.load(open(stats_path)) if os.path.exists(stats_path) else {}
-        parts = []
+        parts, pools = [], []
         for p in specs.get(e["id"], []):
             fmt = p.get("ban_format") or p["type"]
             s = sorted(L.sets_for(p, e["date"]), key=lambda c: sets.get(c, {}).get("released") or "")
             b, r = (set(), set()) if p["type"] == "limited" else L.bans_at(fmt, e["date"])
             pool = L.pool(p, e["date"]) if s else None
+            pools.append(pool)
             if pool:  # only list bans/restrictions that touch cards in the legal sets
                 b = {n for n in b if L.r(n) in pool["legal"]}
                 r = {n for n in r if L.r(n) in pool["legal"]}
@@ -85,6 +123,7 @@ def main():
                           "lands": st.get("lands"), "creatures": st.get("creatures"), "spells": st.get("spells")})
             part = part_for(d, specs.get(e["id"], [])) or {}
             decks[-1]["type"] = part.get("type")
+            decks[-1]["_part"] = next((k for k, sp in enumerate(specs.get(e["id"], [])) if sp is part), None)
             deck_index.append({"e": e["id"], "y": int(e["date"][:4]), "t": part.get("type"), "i": i, "p": d["player"], "pid": d.get("player_id"), "pl": d["placing"],
                                "a": d.get("archetype"), "f": d.get("family"), "lim": d["limited"],
                                "c": sorted({oid for _, oid, _ in d["main"] if oid}),
@@ -93,10 +132,30 @@ def main():
                    with_deck=len({d["placing"] for d in decks}), parts=[p["label"] for p in parts],
                    families=stats.get("families"))
         ev_index.append(rec)
+        pool_parts = []
+        for k, (spec, pool) in enumerate(zip(specs.get(e["id"], []), pools)):
+            if not pool:
+                continue
+            pdecks = [d for d in decks if d["_part"] == k]
+            pool_parts.append(pool_part(spec, pool, pdecks, cards, pool_cards, sets))
+        for d in decks:
+            del d["_part"]
+        if pool_parts:
+            dump({"event_id": e["id"], "parts": pool_parts}, "pools", e["id"] + ".json")
+        rec["has_pool"] = bool(pool_parts)
         dump({**rec, "formats": parts, "standings": dk["standings"], "bracket": brackets.get(e["id"], []),
               "decks": decks, "metagame": stats.get("metagame"), "top_cards": stats.get("top_cards")},
              "events", e["id"] + ".json")
 
+    order = sorted(pool_cards, key=lambda o: cards[o]["name"])
+    remap = {o: i for i, o in enumerate(order)}
+    for f in glob.glob(os.path.join(OUT, "pools", "*.json")):
+        pf = json.load(open(f))
+        for part in pf["parts"]:
+            part["cards"] = [[remap[pool_cards_rev[c[0]]]] + c[1:] for c in part["cards"]]
+        json.dump(pf, open(f, "w"), separators=(",", ":"), ensure_ascii=False)
+    dump([[o, cards[o]["name"], cards[o]["mana"], cards[o]["cmc"], cards[o]["type"], "".join(cards[o]["colors"]),
+           (cards[o]["img"] or "").removeprefix(IMG)] for o in order], "pool-cards.json")
     card_out = {}
     for oid in used:
         c = cards[oid]

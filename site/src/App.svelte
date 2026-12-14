@@ -33,7 +33,7 @@
   <Timeline {ix} selected={year} />
   <main class="wrap">
     {#if view === 'year'}<YearView {ix} year={+route.parts[1]} />
-    {:else if view === 'event'}<EventView {ix} id={route.parts[1]} deck={route.parts[2] === 'deck' ? +route.parts[3] : null} />
+    {:else if view === 'event'}<EventView {ix} id={route.parts[1]} deck={route.parts[2] === 'deck' ? +route.parts[3] : null} tab={route.parts[2] === 'pool' ? 'pool' : 'top8'} />
     {:else if view === 'player'}<PlayerView {ix} id={route.parts[1]} />
     {:else if view === 'card'}<CardView {ix} id={route.parts[1]} />
     {:else if view === 'decks'}<DecksView {ix} />
@@ -44,13 +44,18 @@
 <Footer />
 
 {#if preview.img}
-  <img class="preview" src={preview.img} alt="" style:left="{preview.x}px" style:top="{preview.y}px" />
+  <figure class="preview" style:left="{preview.x}px" style:top="{preview.y}px">
+    <img src={preview.img} alt="" />
+    {#if preview.caption}<figcaption>{preview.caption}</figcaption>{/if}
+  </figure>
 {/if}
 
 <style>
   main { padding-top: 28px; padding-bottom: 64px; min-height: 60vh; }
-  .preview {
-    position: fixed; z-index: 50; width: 244px; aspect-ratio: 488 / 680; border-radius: 12px;
-    box-shadow: var(--shadow); pointer-events: none; background: var(--panel);
+  .preview { position: fixed; z-index: 50; width: 244px; margin: 0; pointer-events: none; }
+  .preview img { display: block; width: 100%; aspect-ratio: 488 / 680; border-radius: 12px; box-shadow: var(--shadow); background: var(--panel); }
+  .preview figcaption {
+    margin-top: 6px; padding: 6px 10px; border-radius: 8px; background: var(--ink); color: var(--bg);
+    font-size: 13px; line-height: 1.35; box-shadow: var(--shadow);
   }
 </style>
