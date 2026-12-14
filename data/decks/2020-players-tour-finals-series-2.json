@@ -1,7 +1,1424 @@
 {
  "event_id": "2020-players-tour-finals-series-2",
- "standings": [],
- "decks": [],
+ "standings": [
+  {
+   "place": 1,
+   "player": "Kristof Prinz",
+   "archetype": "4C Reclamation"
+  },
+  {
+   "place": 2,
+   "player": "Riku Kumagai",
+   "archetype": "Mono-Black Aggro"
+  },
+  {
+   "place": 3,
+   "player": "Michael Jacob",
+   "archetype": "Mardu Winota"
+  },
+  {
+   "place": 4,
+   "player": "Allen Wu",
+   "archetype": "Temur Reclamation"
+  },
+  {
+   "place": 5,
+   "player": "Patrick Fernandes",
+   "archetype": "Temur Reclamation"
+  },
+  {
+   "place": 6,
+   "player": "Christoffer Larsen",
+   "archetype": "Jund Sacrifice"
+  },
+  {
+   "place": 7,
+   "player": "Ben Weitz",
+   "archetype": "4C Reclamation"
+  },
+  {
+   "place": 8,
+   "player": "Raphael Levy",
+   "archetype": "Azorius Control"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Kristof Prinz",
+   "placing": 1,
+   "archetype": "Temur Reclamation",
+   "format": "Standard",
+   "title": "Players Tour Finals: Temur Reclamation",
+   "main": [
+    [
+     1,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     2,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     3,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     1,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     3,
+     "af6f771f-5154-4fb3-8ed4-768d71eea568",
+     "Expansion // Explosion"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     4,
+     "6f856f99-4cb4-479d-958d-964220965ed6",
+     "Wilderness Reclamation"
+    ],
+    [
+     3,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     2,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ],
+    [
+     4,
+     "c7fa1dda-9312-4ec8-82cd-a1ba7bc33497",
+     "Raugrin Triome"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     1,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     2,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     1,
+     "c9bbebbd-9f2d-499c-adb1-8d3170c3fd0d",
+     "Deafening Clarion"
+    ],
+    [
+     2,
+     "424f3d53-47e7-4212-8267-53279ea8900a",
+     "Solar Blaze"
+    ],
+    [
+     2,
+     "d9167046-7908-4d16-8cc1-3eb02d1ba547",
+     "Glass Casket"
+    ],
+    [
+     2,
+     "bc63e7ca-e62a-4026-803d-eecdbbedf3c6",
+     "Justice Strike"
+    ],
+    [
+     2,
+     "a8fdbcdf-479d-4582-9ad5-9fbd4c740c29",
+     "Spectral Sailor"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=26617&d=405538&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "kristof-prinz"
+  },
+  {
+   "player": "Riku Kumagai",
+   "placing": 2,
+   "archetype": "Mono Black Aggro",
+   "format": "Standard",
+   "title": "Players Tour Finals: Mono Black Aggro",
+   "main": [
+    [
+     19,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     2,
+     "258a78cc-a9f3-459a-9837-93a9856f72db",
+     "Blacklance Paragon"
+    ],
+    [
+     2,
+     "64b4e91f-83a4-4b3f-87d4-8c48907e628d",
+     "Tymaret, Chosen from Death"
+    ],
+    [
+     3,
+     "b8619990-9dc2-4fcc-bc7e-457b77cd2a8e",
+     "Rankle, Master of Pranks"
+    ],
+    [
+     4,
+     "8aa1bbc9-b047-4d68-93f4-728e40dafc5e",
+     "Kitesail Freebooter"
+    ],
+    [
+     4,
+     "b5aae2f9-ced6-41d3-9121-418831ef5b8f",
+     "Hunted Nightmare"
+    ],
+    [
+     4,
+     "3b4eaa50-dff6-4825-97da-42b2f5554218",
+     "Knight of the Ebon Legion"
+    ],
+    [
+     4,
+     "76ae3779-c821-4cd3-8d0f-8c42d1206ce4",
+     "Gutterbones"
+    ],
+    [
+     4,
+     "6a290adf-7b75-451e-bb79-9c13e10b38aa",
+     "Spawn of Mayhem"
+    ],
+    [
+     4,
+     "3641d572-8335-4804-88ad-edf4dc67a8e4",
+     "Heartless Act"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "eb2094cf-b4be-4f52-8615-e179ef7c741d",
+     "Mobilized District"
+    ],
+    [
+     4,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     3,
+     "1267dfda-eb1a-4963-9fe3-fa619d924d7a",
+     "Agonizing Remorse"
+    ],
+    [
+     3,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     3,
+     "494c819d-7d73-432b-8c96-4cb9dcd31094",
+     "Grasp of Darkness"
+    ],
+    [
+     1,
+     "b338d879-189d-4b74-9d63-42920fdb9855",
+     "Kaervek, the Spiteful"
+    ],
+    [
+     1,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=26617&d=405545&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "riku-kumagai"
+  },
+  {
+   "player": "Michael Jacob",
+   "placing": 3,
+   "archetype": "Winota",
+   "format": "Standard",
+   "title": "Players Tour Finals: Winota",
+   "main": [
+    [
+     4,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     4,
+     "00625242-9348-4ef4-b975-f2ac82fee21d",
+     "Savai Triome"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "91fbb25b-8521-483f-88b0-77778d25f7fd",
+     "Castle Embereth"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "ae6f21a2-e6b6-4793-8343-e27310c0bea1",
+     "Tajic, Legion's Edge"
+    ],
+    [
+     1,
+     "3b4eaa50-dff6-4825-97da-42b2f5554218",
+     "Knight of the Ebon Legion"
+    ],
+    [
+     3,
+     "c01516e0-eec3-4370-b935-7674982e8850",
+     "Judith, the Scourge Diva"
+    ],
+    [
+     3,
+     "3adbd963-e85d-4569-963a-4472594f06f9",
+     "Woe Strider"
+    ],
+    [
+     3,
+     "85643f9b-49ea-434b-9f27-c1431064345e",
+     "Lazotep Reaver"
+    ],
+    [
+     3,
+     "8aa1bbc9-b047-4d68-93f4-728e40dafc5e",
+     "Kitesail Freebooter"
+    ],
+    [
+     4,
+     "d157a9df-59bc-40ad-b62b-43f973f14be1",
+     "Venerated Loxodon"
+    ],
+    [
+     4,
+     "02598a35-1b11-4abe-89cd-fc44c8c36c15",
+     "Winota, Joiner of Forces"
+    ],
+    [
+     4,
+     "57d0c688-6206-4c83-9fcb-27fd29e2a9ed",
+     "Basri's Lieutenant"
+    ],
+    [
+     4,
+     "49dc3434-2501-4788-84f2-93e55730f67c",
+     "Selfless Savior"
+    ],
+    [
+     4,
+     "5b2364d7-a811-4595-a1b4-224c70555ffa",
+     "Raise the Alarm"
+    ],
+    [
+     1,
+     "6f0d94d9-64bb-4175-83bc-301e8f79f54f",
+     "Temple of Triumph"
+    ],
+    [
+     1,
+     "e6e6fce8-0f6a-4b84-865e-d4e4a4182f9f",
+     "Temple of Silence"
+    ],
+    [
+     1,
+     "8e953251-aa5c-4aa3-8e69-1ff1f609f3ff",
+     "General's Enforcer"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "91e71279-c9d2-4873-916a-59da03a65741",
+     "Giant Killer // Chop Down"
+    ],
+    [
+     1,
+     "f0587c55-06c1-4930-a62e-668f37464ce9",
+     "Jegantha, the Wellspring"
+    ],
+    [
+     1,
+     "8aa1bbc9-b047-4d68-93f4-728e40dafc5e",
+     "Kitesail Freebooter"
+    ],
+    [
+     1,
+     "8e953251-aa5c-4aa3-8e69-1ff1f609f3ff",
+     "General's Enforcer"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     1,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     1,
+     "bd16434d-55ea-4c5a-a9ef-752971a4af16",
+     "Despark"
+    ],
+    [
+     1,
+     "cf307f81-488c-4df5-8b08-ba46e3e7f3d9",
+     "Eliminate"
+    ],
+    [
+     1,
+     "a5a024a5-16a8-4083-9157-5905c5e96d76",
+     "General Kudro of Drannith"
+    ],
+    [
+     2,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ],
+    [
+     2,
+     "0ccb9af3-6902-4130-a59c-4c882dc3a2fd",
+     "Legion Warboss"
+    ],
+    [
+     2,
+     "b4cd7e4e-4b63-41a1-bfad-2840a96f84bb",
+     "Blightbeetle"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=26617&d=405647&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "michael-jacob"
+  },
+  {
+   "player": "Allen Wu",
+   "placing": 4,
+   "archetype": "Temur Reclamation",
+   "format": "Standard",
+   "title": "Players Tour Finals: Temur Reclamation",
+   "main": [
+    [
+     1,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     2,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     2,
+     "4d67357c-5939-45c8-a656-aaf76728a5a6",
+     "Nightpack Ambusher"
+    ],
+    [
+     3,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     3,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     4,
+     "af6f771f-5154-4fb3-8ed4-768d71eea568",
+     "Expansion // Explosion"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     4,
+     "6f856f99-4cb4-479d-958d-964220965ed6",
+     "Wilderness Reclamation"
+    ],
+    [
+     1,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     3,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     3,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     3,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     1,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     1,
+     "d55f6c70-321f-4fb4-bd33-0850ae1a7c36",
+     "Narset's Reversal"
+    ],
+    [
+     1,
+     "eeb6f5eb-0e16-468e-9dfe-6ec8d8172f86",
+     "Storm's Wrath"
+    ],
+    [
+     1,
+     "fedb1947-9fa5-4655-8d02-b370fa63dd16",
+     "Commence the Endgame"
+    ],
+    [
+     2,
+     "397b9dcf-690a-4a58-8637-bb9baab7cc2f",
+     "Elder Gargaroth"
+    ],
+    [
+     2,
+     "800fb917-8898-4eba-9f94-aec6e9d75236",
+     "Mazemind Tome"
+    ],
+    [
+     4,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=26617&d=405632&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "allen-wu"
+  },
+  {
+   "player": "Patrick Fernandes",
+   "placing": 5,
+   "archetype": "Temur Reclamation",
+   "format": "Standard",
+   "title": "Players Tour Finals: Temur Reclamation",
+   "main": [
+    [
+     2,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     2,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     1,
+     "fedb1947-9fa5-4655-8d02-b370fa63dd16",
+     "Commence the Endgame"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     2,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     3,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     4,
+     "af6f771f-5154-4fb3-8ed4-768d71eea568",
+     "Expansion // Explosion"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     4,
+     "6f856f99-4cb4-479d-958d-964220965ed6",
+     "Wilderness Reclamation"
+    ],
+    [
+     4,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     3,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     3,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     2,
+     "4d67357c-5939-45c8-a656-aaf76728a5a6",
+     "Nightpack Ambusher"
+    ],
+    [
+     2,
+     "a8fdbcdf-479d-4582-9ad5-9fbd4c740c29",
+     "Spectral Sailor"
+    ],
+    [
+     2,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     1,
+     "d55f6c70-321f-4fb4-bd33-0850ae1a7c36",
+     "Narset's Reversal"
+    ],
+    [
+     1,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     1,
+     "fedb1947-9fa5-4655-8d02-b370fa63dd16",
+     "Commence the Endgame"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "eeb6f5eb-0e16-468e-9dfe-6ec8d8172f86",
+     "Storm's Wrath"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=26617&d=405591&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "patrick-fernandes"
+  },
+  {
+   "player": "Christoffer Larsen",
+   "placing": 6,
+   "archetype": "Jund Sacrifice",
+   "format": "Standard",
+   "title": "Players Tour Finals: Jund Sacrifice",
+   "main": [
+    [
+     3,
+     "00c0543c-2a1f-4425-8283-4062d74a1637",
+     "Solemn Simulacrum"
+    ],
+    [
+     3,
+     "2ad8ff62-d090-4835-9274-3b755ba0f8e6",
+     "Priest of Forgotten Gods"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     4,
+     "3adbd963-e85d-4569-963a-4472594f06f9",
+     "Woe Strider"
+    ],
+    [
+     4,
+     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+     "Mayhem Devil"
+    ],
+    [
+     2,
+     "2bd111bb-ce02-414c-b5b7-e0e037d8d96b",
+     "Bolas's Citadel"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     2,
+     "9bb82829-05e8-4cdd-91e4-b837a620bfc8",
+     "Claim the Firstborn"
+    ],
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     1,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     2,
+     "9ae669dd-7e60-4649-b96e-35da28be641a",
+     "Korvold, Fae-Cursed King"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "2bd111bb-ce02-414c-b5b7-e0e037d8d96b",
+     "Bolas's Citadel"
+    ],
+    [
+     2,
+     "9bb82829-05e8-4cdd-91e4-b837a620bfc8",
+     "Claim the Firstborn"
+    ],
+    [
+     1,
+     "92d95e12-fa51-4360-88e4-9078ccc5d8d3",
+     "Cindervines"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     2,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     2,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     4,
+     "1267dfda-eb1a-4963-9fe3-fa619d924d7a",
+     "Agonizing Remorse"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=26617&d=405508&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "christoffer-larsen"
+  },
+  {
+   "player": "Ben Weitz",
+   "placing": 7,
+   "archetype": "Temur Reclamation",
+   "format": "Standard",
+   "title": "Players Tour Finals: Temur Reclamation",
+   "main": [
+    [
+     4,
+     "6f856f99-4cb4-479d-958d-964220965ed6",
+     "Wilderness Reclamation"
+    ],
+    [
+     4,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     4,
+     "af6f771f-5154-4fb3-8ed4-768d71eea568",
+     "Expansion // Explosion"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     2,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     1,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     4,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ],
+    [
+     4,
+     "c7fa1dda-9312-4ec8-82cd-a1ba7bc33497",
+     "Raugrin Triome"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     3,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     3,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     1,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     1,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     4,
+     "d9167046-7908-4d16-8cc1-3eb02d1ba547",
+     "Glass Casket"
+    ],
+    [
+     3,
+     "424f3d53-47e7-4212-8267-53279ea8900a",
+     "Solar Blaze"
+    ],
+    [
+     2,
+     "a8fdbcdf-479d-4582-9ad5-9fbd4c740c29",
+     "Spectral Sailor"
+    ],
+    [
+     2,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     2,
+     "f8640899-2458-40f2-98a3-35c402ee9a7a",
+     "Jolrael, Mwonvuli Recluse"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=26617&d=405629&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "ben-weitz"
+  },
+  {
+   "player": "Raphael Levy",
+   "placing": 8,
+   "archetype": "UW Control",
+   "format": "Standard",
+   "title": "Players Tour Finals: UW Control",
+   "main": [
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     7,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "89f43e27-790b-4ca1-8ba7-0882b31e0783",
+     "Temple of Enlightenment"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     2,
+     "c7fa1dda-9312-4ec8-82cd-a1ba7bc33497",
+     "Raugrin Triome"
+    ],
+    [
+     2,
+     "f825c98f-a327-440b-8c0d-ebe02e23bfb7",
+     "Field of Ruin"
+    ],
+    [
+     1,
+     "f8f4fc60-725d-46d8-8e8f-e68e00d20589",
+     "Castle Ardenvale"
+    ],
+    [
+     4,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     4,
+     "41960d32-ddb5-42be-94b2-3a2e77ca148d",
+     "Omen of the Sea"
+    ],
+    [
+     4,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     4,
+     "40c88392-2aa7-4e12-86a4-8d680219e670",
+     "Elspeth Conquers Death"
+    ],
+    [
+     3,
+     "1ae54fe7-b1d3-4c13-a8ef-f502cf3eb1a0",
+     "The Birth of Meletis"
+    ],
+    [
+     2,
+     "08740dda-0629-4b6f-bbcc-c8088105b5e7",
+     "Omen of the Sun"
+    ],
+    [
+     3,
+     "2ffc7509-c7ce-44c4-a8cf-90ed161b5d10",
+     "Shatter the Sky"
+    ],
+    [
+     4,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "70e58068-90d2-4720-a11c-5d243046b4a3",
+     "Thirst for Meaning"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     3,
+     "d9167046-7908-4d16-8cc1-3eb02d1ba547",
+     "Glass Casket"
+    ],
+    [
+     2,
+     "e15504a7-2b67-4185-b916-172145f10b19",
+     "Yorion, Sky Nomad"
+    ],
+    [
+     2,
+     "48a99dce-0aa9-4aac-81df-cec5f94c639d",
+     "Archon of Sun's Grace"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "06548af1-4fda-435c-ac32-bbf7afafb34e",
+     "Sky Tether"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "e7564d66-767c-4cd9-a5f0-0f2488a4a74b",
+     "Heliod's Intervention"
+    ],
+    [
+     1,
+     "91e71279-c9d2-4873-916a-59da03a65741",
+     "Giant Killer // Chop Down"
+    ],
+    [
+     1,
+     "a8fdbcdf-479d-4582-9ad5-9fbd4c740c29",
+     "Spectral Sailor"
+    ],
+    [
+     1,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     1,
+     "d55f6c70-321f-4fb4-bd33-0850ae1a7c36",
+     "Narset's Reversal"
+    ],
+    [
+     1,
+     "fedb1947-9fa5-4655-8d02-b370fa63dd16",
+     "Commence the Endgame"
+    ],
+    [
+     1,
+     "2ffc7509-c7ce-44c4-a8cf-90ed161b5d10",
+     "Shatter the Sky"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "d9167046-7908-4d16-8cc1-3eb02d1ba547",
+     "Glass Casket"
+    ],
+    [
+     1,
+     "e15504a7-2b67-4185-b916-172145f10b19",
+     "Yorion, Sky Nomad"
+    ],
+    [
+     1,
+     "48a99dce-0aa9-4aac-81df-cec5f94c639d",
+     "Archon of Sun's Grace"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=26617&d=405634&f=ST",
+   "source": "MTGTop8",
+   "n_main": 80,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "raphael-levy"
+  }
+ ],
  "unmatched_decks": [],
  "unresolved": [],
  "fuzzy": {}

@@ -3,201 +3,789 @@
  "standings": [
   {
    "place": 1,
-   "player": "Adriano Moscato"
+   "player": "Luis Salvatto",
+   "archetype": "Lantern Control"
   },
   {
    "place": 2,
-   "player": "Lucas Esper Berthoud"
+   "player": "Gerry Thompson",
+   "archetype": "Mardu Pyromancer"
   },
   {
    "place": 3,
-   "player": "Javier Domínguez"
+   "player": "Pascal Vieren",
+   "archetype": "UR Pyromancer"
   },
   {
    "place": 4,
-   "player": "Makis Matsoukas"
+   "player": "Ken Yukuhiro",
+   "archetype": "BR Hollow One"
   },
   {
    "place": 5,
-   "player": "Michael Lagamba"
+   "player": "Javier Domínguez",
+   "archetype": "5C Humans"
   },
   {
    "place": 6,
-   "player": "Paul Rietzl"
+   "player": "Reid Duke",
+   "archetype": "Abzan Midrange"
   },
   {
    "place": 7,
-   "player": "Tay Jun Hao"
+   "player": "Jean-Emmanuel Depraz",
+   "archetype": "Traverse Shadow"
   },
   {
    "place": 8,
-   "player": "Jon Stern"
+   "player": "Andrea Mengucci",
+   "archetype": "5C Humans"
   }
  ],
  "decks": [
   {
-   "player": "Lucas Esper Berthoud",
-   "placing": 2,
-   "archetype": "Humans",
+   "player": "Luis Salvatto",
+   "placing": 1,
+   "archetype": "Lantern Control",
    "format": "Modern",
-   "title": "Pro Tour Rivals of Ixalan (Bilbao): Humans",
+   "title": "Pro Tour Rivals of Ixalan (Bilbao): Lantern Control",
    "main": [
     [
-     4,
-     "faeaa3eb-6eb8-4621-98c7-0c6f58bbff85",
-     "Champion of the Parish"
-    ],
-    [
-     2,
-     "eedaf405-4aa2-426a-af82-b0f92de7b6c3",
-     "Kessig Malcontents"
-    ],
-    [
-     3,
-     "8aa1bbc9-b047-4d68-93f4-728e40dafc5e",
-     "Kitesail Freebooter"
-    ],
-    [
-     4,
-     "5c1a0a7a-dea4-4b8e-b9c0-8c19942a01ef",
-     "Mantis Rider"
-    ],
-    [
-     3,
-     "a5d02339-9f6d-486e-87d8-5ec2274cf680",
-     "Meddling Mage"
-    ],
-    [
-     4,
-     "98aa9424-5912-4bd6-9300-b3972a31d8af",
-     "Noble Hierarch"
-    ],
-    [
-     3,
-     "bde94af8-faea-41ff-8eed-ba642eac9968",
-     "Phantasmal Image"
-    ],
-    [
-     4,
-     "5398362d-c45e-4d56-a622-8be1124730b9",
-     "Reflector Mage"
-    ],
-    [
-     4,
-     "91508175-fa1d-4c51-99d4-036a2de6abb0",
-     "Thalia's Lieutenant"
-    ],
-    [
-     4,
-     "9b7f1d05-707c-4ed3-9f0e-8ced1232c2ee",
-     "Thalia, Guardian of Thraben"
-    ],
-    [
-     2,
-     "8520ee67-439b-4f15-838b-420bacbb8b13",
-     "Experiment One"
-    ],
-    [
-     4,
-     "fc148e1e-dff0-448e-9f16-625341754356",
-     "Aether Vial"
-    ],
-    [
-     4,
-     "0baabe39-72ae-47bd-a095-cbf7eb8a6361",
-     "Ancient Ziggurat"
-    ],
-    [
-     4,
-     "89ca686a-7c72-4d8f-9290-e89635624a83",
-     "Cavern of Souls"
-    ],
-    [
-     3,
-     "262a5d83-506c-4781-9bc9-1a2b5d83955c",
-     "Horizon Canopy"
+     1,
+     "7411a8f4-b736-482f-886e-5fa671e94e0d",
+     "Witchbane Orb"
     ],
     [
      1,
-     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
-     "Plains"
-    ],
-    [
-     2,
-     "9e7a240d-dc33-47ac-9f17-77fab4c1c340",
-     "Seachrome Coast"
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
     ],
     [
      1,
-     "d0ee5bdc-2b69-4b73-9a20-ffcc18783b29",
-     "Mana Confluence"
+     "1c747fe2-289e-492a-a846-aa77707e2dc3",
+     "Abrupt Decay"
+    ],
+    [
+     1,
+     "2c10cae2-951a-4f4f-94e4-8713b58d07dd",
+     "Pyrite Spellbomb"
+    ],
+    [
+     2,
+     "4b746fe1-4c11-4dfd-bdc9-edd394478861",
+     "Pyxis of Pandemonium"
+    ],
+    [
+     2,
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
+    ],
+    [
+     3,
+     "dade5835-ccaf-45e3-b9a3-46017e0384b3",
+     "Ensnaring Bridge"
+    ],
+    [
+     3,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
     ],
     [
      4,
-     "584b15f2-6ae9-413a-8b8d-9244dbea4878",
-     "Unclaimed Territory"
+     "de2440de-e948-4811-903c-0bbe376ff64d",
+     "Mox Opal"
+    ],
+    [
+     4,
+     "e4d9c9c9-90e4-4397-9a88-9457fc6854fa",
+     "Lantern of Insight"
+    ],
+    [
+     4,
+     "82f18e7d-5c42-47c4-8e74-3fccc9b7b1f0",
+     "Ancient Stirrings"
+    ],
+    [
+     4,
+     "ef7b11ab-24e7-4e7c-91a7-920bade6e60b",
+     "Codex Shredder"
+    ],
+    [
+     4,
+     "63afc3d1-7653-476e-838f-fc18d4a62a21",
+     "Mishra's Bauble"
+    ],
+    [
+     4,
+     "152b91c9-cc07-4ca8-944f-9bc2242a2283",
+     "Whir of Invention"
+    ],
+    [
+     4,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     1,
+     "91d4a5fe-fd6d-4b14-a63f-61b4d0ecd9c4",
+     "Inventors' Fair"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3da7d5b-2c2b-45fe-b9c5-413b8c8fc0a2",
+     "Academy Ruins"
+    ],
+    [
+     1,
+     "8a83d284-75a0-4901-b7d9-c4b7586ee327",
+     "River of Tears"
+    ],
+    [
+     3,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     3,
+     "a2b48695-f7d7-42ce-a8a0-2a723428542a",
+     "Darkslick Shores"
+    ],
+    [
+     4,
+     "b92e9854-4527-4133-8615-e282a213e7e3",
+     "Glimmervoid"
+    ],
+    [
+     4,
+     "55a519b4-61cb-448a-875b-4d6dbe00580f",
+     "Spire of Industry"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
+     "Welding Jar"
+    ],
+    [
+     2,
+     "8ab7358e-a0f5-4220-8769-25177237bcdf",
+     "Tezzeret, Agent of Bolas"
+    ],
+    [
+     1,
+     "f74c4d96-bc4a-4d32-9519-a753d192144e",
+     "Search for Azcanta // Azcanta, the Sunken Ruin"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "6d4e558e-9109-4918-a082-fdcbaffd516b",
+     "Nature's Claim"
+    ],
+    [
+     1,
+     "95ce305f-34bc-4d6d-b7ba-ffd4b2a25336",
+     "Maelstrom Pulse"
+    ],
+    [
+     2,
+     "492e0e6c-8c27-4376-938b-f8a8b6205810",
+     "Leyline of Sanctity"
+    ],
+    [
+     1,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     1,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     1,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     1,
+     "1c747fe2-289e-492a-a846-aa77707e2dc3",
+     "Abrupt Decay"
+    ],
+    [
+     1,
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=18360&d=313973&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "luis-salvatto"
+  },
+  {
+   "player": "Gerry Thompson",
+   "placing": 2,
+   "archetype": "Mardu Pyromancer",
+   "format": "Modern",
+   "title": "Pro Tour Rivals of Ixalan (Bilbao): Mardu Pyromancer",
+   "main": [
+    [
+     1,
+     "89c83a6d-f6c8-4984-a888-0db62dfb93b1",
+     "Manamorphose"
+    ],
+    [
+     1,
+     "6257c2fd-005f-41e3-8a72-af76df1eb134",
+     "Terminate"
+    ],
+    [
+     1,
+     "d685799f-cc1a-40d6-9df6-d05b8b1f5b13",
+     "Dreadbore"
+    ],
+    [
+     1,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     2,
+     "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
+     "Blood Moon"
+    ],
+    [
+     2,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     2,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     3,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     3,
+     "45f1e957-09f0-4d46-8e32-238f26060a87",
+     "Kolaghan's Command"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     4,
+     "0b8c3337-04dd-4798-8203-6d8b8cfb936b",
+     "Lingering Souls"
+    ],
+    [
+     4,
+     "3d6fa57a-aa53-4b5c-b8af-a7612c823117",
+     "Faithless Looting"
+    ],
+    [
+     4,
+     "01a7e0ce-c98f-4cf2-aba3-360aa0a9b9a7",
+     "Bedlam Reveler"
+    ],
+    [
+     4,
+     "5fac139a-07d3-4e6c-98e3-d98b199f7a6f",
+     "Young Pyromancer"
+    ],
+    [
+     1,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     2,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ],
+    [
+     4,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     4,
+     "5ad94412-6f79-4c5d-bbd4-4ef5779a7b6d",
+     "Blackcleave Cliffs"
     ]
    ],
    "side": [
     [
      1,
-     "8aa1bbc9-b047-4d68-93f4-728e40dafc5e",
-     "Kitesail Freebooter"
+     "bd4c46a3-b723-4b35-9061-9a1dee7cc9d8",
+     "Fulminator Mage"
+    ],
+    [
+     2,
+     "9842734c-1eac-4509-a731-4c22017ae586",
+     "Wear // Tear"
     ],
     [
      1,
-     "fd74f8eb-0253-42dd-8277-186d4934da38",
-     "Dismember"
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
     ],
     [
      2,
-     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
-     "Grafdigger's Cage"
+     "b713e49f-1b13-42d1-91f2-cc7a579e7614",
+     "Nihil Spellbomb"
     ],
     [
-     2,
-     "9afb3b6e-4909-4efa-aa79-81c0229411c9",
-     "Gut Shot"
+     1,
+     "2ec4288e-34c6-4831-a2c0-ba1ca1d9d1dc",
+     "Ghost Quarter"
     ],
     [
      3,
-     "d63adbed-07d3-44e4-83f8-1cbdfc186df4",
-     "Izzet Staticaster"
-    ],
-    [
-     1,
-     "27ffa6e9-c161-4f53-8b41-7fae5f199f41",
-     "Kataki, War's Wage"
-    ],
-    [
-     1,
-     "12c63a45-7eb2-4262-b571-3358182f5610",
-     "Stony Silence"
+     "3bfa088c-9a47-4123-aee5-4de44e355bef",
+     "Surgical Extraction"
     ],
     [
      2,
-     "6bef2904-1ebe-4e7e-879a-79f4968174fb",
-     "Sin Collector"
+     "e9774695-b2f1-4014-8504-04b2339be568",
+     "Molten Rain"
+    ],
+    [
+     1,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
     ],
     [
      2,
-     "7a3e50a5-c163-4c41-b62d-d52c233c55b7",
-     "Dire Fleet Daredevil"
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
     ]
    ],
    "limited": false,
-   "source_url": "https://mtgtop8.com/event?e=18360&d=314005&f=MO",
+   "source_url": "https://mtgtop8.com/event?e=18360&d=313974&f=MO",
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
    "family": null,
    "family_source": "keyword",
-   "player_id": "lucas-esper-berthoud"
+   "player_id": "gerry-thompson"
+  },
+  {
+   "player": "Pascal Vieren",
+   "placing": 3,
+   "archetype": "UR Pyromancer",
+   "format": "Modern",
+   "title": "Pro Tour Rivals of Ixalan (Bilbao): UR Pyromancer",
+   "main": [
+    [
+     3,
+     "f825c98f-a327-440b-8c0d-ebe02e23bfb7",
+     "Field of Ruin"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "ca9f660b-e07d-4f42-a46e-abd0ca72510c",
+     "Snow-Covered Mountain"
+    ],
+    [
+     4,
+     "5b2460a5-6ae5-4cad-ba94-1a9e98e6e4c0",
+     "Snow-Covered Island"
+    ],
+    [
+     1,
+     "6a6c5e17-6465-4a1f-9d63-8a3ce2edc522",
+     "Sulfur Falls"
+    ],
+    [
+     1,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     3,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     1,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     1,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     2,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
+    ],
+    [
+     4,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ],
+    [
+     1,
+     "b2da7acb-d80c-414c-9f7d-753a5d6ccad9",
+     "Logic Knot"
+    ],
+    [
+     3,
+     "a3e51a35-09df-4189-b131-08a21e6a557d",
+     "Cryptic Command"
+    ],
+    [
+     1,
+     "07b222d7-24f2-4994-9004-ff6672ebe161",
+     "Electrolyze"
+    ],
+    [
+     2,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     2,
+     "d71cd08e-3e84-41ff-b9db-9e343c0af6b4",
+     "Remand"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "38877c68-b69b-4ee1-8e8f-5137a184a8f7",
+     "Spell Snare"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     2,
+     "b5e60a85-2f31-47ec-a95b-2e69b2d2c00e",
+     "Roast"
+    ],
+    [
+     3,
+     "9728dec9-d482-4c7a-8cdc-44d010dc878d",
+     "Ancestral Vision"
+    ],
+    [
+     4,
+     "56956afd-db53-4542-816b-490c8b0bbcf7",
+     "Serum Visions"
+    ],
+    [
+     3,
+     "f2c10591-4c0c-4286-af91-e8d8d10a4c9d",
+     "Thing in the Ice // Awoken Horror"
+    ],
+    [
+     3,
+     "5fac139a-07d3-4e6c-98e3-d98b199f7a6f",
+     "Young Pyromancer"
+    ],
+    [
+     4,
+     "2bb2eda7-3b38-4c56-870f-c3218a1056f5",
+     "Snapcaster Mage"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "c13da0f4-917f-4e07-b484-21cb4bec4da6",
+     "Crumble to Dust"
+    ],
+    [
+     1,
+     "e9774695-b2f1-4014-8504-04b2339be568",
+     "Molten Rain"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "6a9c3401-570c-41cb-a605-75dfa57d6ab7",
+     "Relic of Progenitus"
+    ],
+    [
+     1,
+     "244d4807-0802-41bc-9460-55ac38a28a72",
+     "Vendilion Clique"
+    ],
+    [
+     2,
+     "6aa5aa3d-fb46-47e5-bcf1-51a28e0f9974",
+     "Ceremonious Rejection"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "6d7be242-a072-40ce-b540-95880506cccd",
+     "Dispel"
+    ],
+    [
+     2,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     1,
+     "07b222d7-24f2-4994-9004-ff6672ebe161",
+     "Electrolyze"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "38877c68-b69b-4ee1-8e8f-5137a184a8f7",
+     "Spell Snare"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=18360&d=313978&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "pascal-vieren"
+  },
+  {
+   "player": "Ken Yukuhiro",
+   "placing": 4,
+   "archetype": "Hollow One",
+   "format": "Modern",
+   "title": "Pro Tour Rivals of Ixalan (Bilbao): Hollow One",
+   "main": [
+    [
+     4,
+     "e97f9c2b-b41e-4f36-9245-77c0ac125647",
+     "Bloodghast"
+    ],
+    [
+     4,
+     "b1c721e6-d0b1-4443-937d-89f7c3a459e6",
+     "Flameblade Adept"
+    ],
+    [
+     4,
+     "9e43805d-3576-47d4-9331-524869ab99d0",
+     "Flamewake Phoenix"
+    ],
+    [
+     3,
+     "315772f2-abd2-4681-b8c8-1db4b0ccbbcd",
+     "Gurmag Angler"
+    ],
+    [
+     4,
+     "b9e4d34a-ba91-4ad6-b886-daeeda6c9498",
+     "Hollow One"
+    ],
+    [
+     4,
+     "bd7867f4-4f58-49c2-9c24-a124dfdb506d",
+     "Street Wraith"
+    ],
+    [
+     1,
+     "837e3fde-241f-4826-ad04-f146fdcf2278",
+     "Tasigur, the Golden Fang"
+    ],
+    [
+     4,
+     "af98156b-3064-4f16-940e-10039241f2b0",
+     "Burning Inquiry"
+    ],
+    [
+     2,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     4,
+     "3d6fa57a-aa53-4b5c-b8af-a7612c823117",
+     "Faithless Looting"
+    ],
+    [
+     4,
+     "d6fe945c-b561-4e35-8c8e-7dcaa2ec45ab",
+     "Goblin Lore"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     3,
+     "5ad94412-6f79-4c5d-bbd4-4ef5779a7b6d",
+     "Blackcleave Cliffs"
+    ],
+    [
+     3,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     4,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ],
+    [
+     1,
+     "c5acf2a5-40f4-433d-a74d-1cb56c521464",
+     "Arid Mesa"
+    ],
+    [
+     1,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "6587a463-a108-4854-b6d1-944e89b8c8a4",
+     "Wooded Foothills"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     2,
+     "ab55834f-c935-4773-89c6-bec9712284eb",
+     "Big Game Hunter"
+    ],
+    [
+     2,
+     "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
+     "Blood Moon"
+    ],
+    [
+     3,
+     "37445e06-88a1-4e2e-a432-383736c9b977",
+     "Grim Lavamancer"
+    ],
+    [
+     3,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     2,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=18360&d=313976&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "ken-yukuhiro"
   },
   {
    "player": "Javier Domínguez",
-   "placing": 3,
+   "placing": 5,
    "archetype": "Humans",
    "format": "Modern",
    "title": "Pro Tour Rivals of Ixalan (Bilbao): Humans",
@@ -349,6 +937,536 @@
    "family": null,
    "family_source": "keyword",
    "player_id": "javier-dominguez"
+  },
+  {
+   "player": "Reid Duke",
+   "placing": 6,
+   "archetype": "Abzan",
+   "format": "Modern",
+   "title": "Pro Tour Rivals of Ixalan (Bilbao): Abzan",
+   "main": [
+    [
+     4,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     1,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     4,
+     "2068185c-1b50-47d0-aa3f-bf505d199428",
+     "Dark Confidant"
+    ],
+    [
+     2,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     2,
+     "21254bdb-7b1f-4ac6-8fdd-f0ac2c35f47d",
+     "Grim Flayer"
+    ],
+    [
+     1,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     4,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     2,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "95ce305f-34bc-4d6d-b7ba-ffd4b2a25336",
+     "Maelstrom Pulse"
+    ],
+    [
+     3,
+     "0b8c3337-04dd-4798-8203-6d8b8cfb936b",
+     "Lingering Souls"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     2,
+     "1c747fe2-289e-492a-a846-aa77707e2dc3",
+     "Abrupt Decay"
+    ],
+    [
+     2,
+     "b713e49f-1b13-42d1-91f2-cc7a579e7614",
+     "Nihil Spellbomb"
+    ],
+    [
+     1,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     2,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     4,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ],
+    [
+     1,
+     "4725abd4-06bc-464a-bc5b-c9e0f71ec079",
+     "Shambling Vent"
+    ],
+    [
+     2,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     2,
+     "66fa2326-1b5d-41fb-b919-83bf9f383577",
+     "Blooming Marsh"
+    ],
+    [
+     1,
+     "db623754-e078-4030-ba07-818803c348a8",
+     "Twilight Mire"
+    ],
+    [
+     1,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     1,
+     "b713e49f-1b13-42d1-91f2-cc7a579e7614",
+     "Nihil Spellbomb"
+    ],
+    [
+     1,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     3,
+     "bd4c46a3-b723-4b35-9061-9a1dee7cc9d8",
+     "Fulminator Mage"
+    ],
+    [
+     3,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     3,
+     "12c63a45-7eb2-4262-b571-3358182f5610",
+     "Stony Silence"
+    ],
+    [
+     2,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=18360&d=313971&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "reid-duke"
+  },
+  {
+   "player": "Jean-Emmanuel Depraz",
+   "placing": 7,
+   "archetype": "Traverse Shadow",
+   "format": "Modern",
+   "title": "Pro Tour Rivals of Ixalan (Bilbao): Traverse Shadow",
+   "main": [
+    [
+     2,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     4,
+     "e08722b3-0f79-4c82-b298-603e04a37857",
+     "Death's Shadow"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     1,
+     "21254bdb-7b1f-4ac6-8fdd-f0ac2c35f47d",
+     "Grim Flayer"
+    ],
+    [
+     1,
+     "2bb2eda7-3b38-4c56-870f-c3218a1056f5",
+     "Snapcaster Mage"
+    ],
+    [
+     4,
+     "bd7867f4-4f58-49c2-9c24-a124dfdb506d",
+     "Street Wraith"
+    ],
+    [
+     4,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     3,
+     "c9dd2bf5-32e0-47f7-9a49-501c262d745b",
+     "Traverse the Ulvenwald"
+    ],
+    [
+     3,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     3,
+     "3adc3af3-5086-4d61-b38c-c1dddeaeebe6",
+     "Stubborn Denial"
+    ],
+    [
+     1,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     2,
+     "1c747fe2-289e-492a-a846-aa77707e2dc3",
+     "Abrupt Decay"
+    ],
+    [
+     2,
+     "2fdc0d17-b683-4263-949e-4f74ec76badf",
+     "Temur Battle Rage"
+    ],
+    [
+     4,
+     "63afc3d1-7653-476e-838f-fc18d4a62a21",
+     "Mishra's Bauble"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     3,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     3,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     2,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ],
+    [
+     2,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     1,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     1,
+     "2fdc0d17-b683-4263-949e-4f74ec76badf",
+     "Temur Battle Rage"
+    ],
+    [
+     1,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     3,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     1,
+     "6caafe5a-884d-49e8-a62a-7bf609f0ce53",
+     "Kozilek's Return"
+    ],
+    [
+     1,
+     "95ce305f-34bc-4d6d-b7ba-ffd4b2a25336",
+     "Maelstrom Pulse"
+    ],
+    [
+     3,
+     "0b8c3337-04dd-4798-8203-6d8b8cfb936b",
+     "Lingering Souls"
+    ],
+    [
+     1,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     1,
+     "c5c2d209-e3ef-4b0d-85f5-e7402dcf09eb",
+     "Hostage Taker"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=18360&d=313969&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "jean-emmanuel-depraz"
+  },
+  {
+   "player": "Andrea Mengucci",
+   "placing": 8,
+   "archetype": "Humans",
+   "format": "Modern",
+   "title": "Pro Tour Rivals of Ixalan (Bilbao): Humans",
+   "main": [
+    [
+     4,
+     "faeaa3eb-6eb8-4621-98c7-0c6f58bbff85",
+     "Champion of the Parish"
+    ],
+    [
+     4,
+     "98aa9424-5912-4bd6-9300-b3972a31d8af",
+     "Noble Hierarch"
+    ],
+    [
+     1,
+     "e49d745c-5130-4b54-bcbb-643b08528456",
+     "Kytheon, Hero of Akros // Gideon, Battle-Forged"
+    ],
+    [
+     4,
+     "a5d02339-9f6d-486e-87d8-5ec2274cf680",
+     "Meddling Mage"
+    ],
+    [
+     4,
+     "bde94af8-faea-41ff-8eed-ba642eac9968",
+     "Phantasmal Image"
+    ],
+    [
+     4,
+     "8aa1bbc9-b047-4d68-93f4-728e40dafc5e",
+     "Kitesail Freebooter"
+    ],
+    [
+     4,
+     "9b7f1d05-707c-4ed3-9f0e-8ced1232c2ee",
+     "Thalia, Guardian of Thraben"
+    ],
+    [
+     4,
+     "91508175-fa1d-4c51-99d4-036a2de6abb0",
+     "Thalia's Lieutenant"
+    ],
+    [
+     4,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     4,
+     "5c1a0a7a-dea4-4b8e-b9c0-8c19942a01ef",
+     "Mantis Rider"
+    ],
+    [
+     4,
+     "fc148e1e-dff0-448e-9f16-625341754356",
+     "Aether Vial"
+    ],
+    [
+     4,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     4,
+     "0baabe39-72ae-47bd-a095-cbf7eb8a6361",
+     "Ancient Ziggurat"
+    ],
+    [
+     4,
+     "584b15f2-6ae9-413a-8b8d-9244dbea4878",
+     "Unclaimed Territory"
+    ],
+    [
+     4,
+     "262a5d83-506c-4781-9bc9-1a2b5d83955c",
+     "Horizon Canopy"
+    ],
+    [
+     2,
+     "9e7a240d-dc33-47ac-9f17-77fab4c1c340",
+     "Seachrome Coast"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     2,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     1,
+     "a6b38874-c8be-47f7-a656-ba49ec9e967f",
+     "Xathrid Necromancer"
+    ],
+    [
+     2,
+     "27ffa6e9-c161-4f53-8b41-7fae5f199f41",
+     "Kataki, War's Wage"
+    ],
+    [
+     2,
+     "633fd158-19d0-4d97-a076-2ad897bbed19",
+     "Auriok Champion"
+    ],
+    [
+     2,
+     "d63adbed-07d3-44e4-83f8-1cbdfc186df4",
+     "Izzet Staticaster"
+    ],
+    [
+     2,
+     "9afb3b6e-4909-4efa-aa79-81c0229411c9",
+     "Gut Shot"
+    ],
+    [
+     2,
+     "6bef2904-1ebe-4e7e-879a-79f4968174fb",
+     "Sin Collector"
+    ],
+    [
+     1,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=18360&d=313972&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "andrea-mengucci"
   }
  ],
  "unmatched_decks": [],

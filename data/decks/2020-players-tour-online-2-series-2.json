@@ -1,7 +1,1369 @@
 {
  "event_id": "2020-players-tour-online-2-series-2",
- "standings": [],
- "decks": [],
+ "standings": [
+  {
+   "place": 1,
+   "player": "Ryuji Murae",
+   "archetype": "Temur Reclamation"
+  },
+  {
+   "place": 2,
+   "player": "Jean-Emmanuel Depraz",
+   "archetype": "Temur Reclamation"
+  },
+  {
+   "place": 3,
+   "player": "Allison Warfield",
+   "archetype": "Temur Reclamation"
+  },
+  {
+   "place": 4,
+   "player": "Christoffer Larsen",
+   "archetype": "Jund Sacrifice"
+  },
+  {
+   "place": 5,
+   "player": "Eduardo Sajgalik",
+   "archetype": "Jund Sacrifice"
+  },
+  {
+   "place": 6,
+   "player": "Eli Loveman",
+   "archetype": "Rakdos Sacrifice"
+  },
+  {
+   "place": 7,
+   "player": "Kevin Antonio Perez",
+   "archetype": "Sultai Ramp"
+  },
+  {
+   "place": 8,
+   "player": "Abe Corrigan",
+   "archetype": "Temur Reclamation"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Ryuji Murae",
+   "placing": 1,
+   "archetype": "Temur Reclamation",
+   "format": "Standard",
+   "title": "Players Tour Online 2: Temur Reclamation",
+   "main": [
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     3,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     2,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     4,
+     "6f856f99-4cb4-479d-958d-964220965ed6",
+     "Wilderness Reclamation"
+    ],
+    [
+     3,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "af6f771f-5154-4fb3-8ed4-768d71eea568",
+     "Expansion // Explosion"
+    ],
+    [
+     3,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "c2c60973-b4d5-43fa-a0c4-b5688b28df05",
+     "Neutralize"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     3,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     1,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     2,
+     "fedb1947-9fa5-4655-8d02-b370fa63dd16",
+     "Commence the Endgame"
+    ],
+    [
+     3,
+     "4d67357c-5939-45c8-a656-aaf76728a5a6",
+     "Nightpack Ambusher"
+    ],
+    [
+     1,
+     "77b6c3bb-bd05-4547-8f3e-9c50879973f1",
+     "Wilt"
+    ],
+    [
+     1,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     1,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=26101&d=396982&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "ryuji-murae"
+  },
+  {
+   "player": "Jean-Emmanuel Depraz",
+   "placing": 2,
+   "archetype": "Temur Reclamation",
+   "format": "Standard",
+   "title": "Players Tour Online 2: Temur Reclamation",
+   "main": [
+    [
+     2,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     3,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     2,
+     "f7c89d03-606e-4284-90dd-64b1fbebfb4d",
+     "Thassa's Intervention"
+    ],
+    [
+     3,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     3,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     3,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     4,
+     "af6f771f-5154-4fb3-8ed4-768d71eea568",
+     "Expansion // Explosion"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "6f856f99-4cb4-479d-958d-964220965ed6",
+     "Wilderness Reclamation"
+    ],
+    [
+     1,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     1,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "8ebb6fe0-3ed1-4cc9-bcb1-5317de199efc",
+     "Tale's End"
+    ],
+    [
+     2,
+     "fedb1947-9fa5-4655-8d02-b370fa63dd16",
+     "Commence the Endgame"
+    ],
+    [
+     2,
+     "eeb6f5eb-0e16-468e-9dfe-6ec8d8172f86",
+     "Storm's Wrath"
+    ],
+    [
+     3,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     3,
+     "4d67357c-5939-45c8-a656-aaf76728a5a6",
+     "Nightpack Ambusher"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=26101&d=397036&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "jean-emmanuel-depraz"
+  },
+  {
+   "player": "Allison Warfield",
+   "placing": 3,
+   "archetype": "Temur Reclamation",
+   "format": "Standard",
+   "title": "Players Tour Online 2: Temur Reclamation",
+   "main": [
+    [
+     3,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     4,
+     "af6f771f-5154-4fb3-8ed4-768d71eea568",
+     "Expansion // Explosion"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "c2c60973-b4d5-43fa-a0c4-b5688b28df05",
+     "Neutralize"
+    ],
+    [
+     4,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     3,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     2,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     2,
+     "f7c89d03-606e-4284-90dd-64b1fbebfb4d",
+     "Thassa's Intervention"
+    ],
+    [
+     3,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "6f856f99-4cb4-479d-958d-964220965ed6",
+     "Wilderness Reclamation"
+    ],
+    [
+     1,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ],
+    [
+     3,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     3,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     1,
+     "fedb1947-9fa5-4655-8d02-b370fa63dd16",
+     "Commence the Endgame"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "4d67357c-5939-45c8-a656-aaf76728a5a6",
+     "Nightpack Ambusher"
+    ],
+    [
+     3,
+     "77b6c3bb-bd05-4547-8f3e-9c50879973f1",
+     "Wilt"
+    ],
+    [
+     2,
+     "a2cb30d7-c0a9-4f79-bc19-fc88c4986725",
+     "Chemister's Insight"
+    ],
+    [
+     3,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/players-tour-online-2",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "allison-warfield"
+  },
+  {
+   "player": "Christoffer Larsen",
+   "placing": 4,
+   "archetype": "Jund Sacrifice",
+   "format": "Standard",
+   "title": "Players Tour Online 2: Jund Sacrifice",
+   "main": [
+    [
+     3,
+     "9ae669dd-7e60-4649-b96e-35da28be641a",
+     "Korvold, Fae-Cursed King"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     4,
+     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+     "Mayhem Devil"
+    ],
+    [
+     4,
+     "2ad8ff62-d090-4835-9274-3b755ba0f8e6",
+     "Priest of Forgotten Gods"
+    ],
+    [
+     4,
+     "3adbd963-e85d-4569-963a-4472594f06f9",
+     "Woe Strider"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "9bb82829-05e8-4cdd-91e4-b837a620bfc8",
+     "Claim the Firstborn"
+    ],
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "f0587c55-06c1-4930-a62e-668f37464ce9",
+     "Jegantha, the Wellspring"
+    ],
+    [
+     2,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     2,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     2,
+     "e8473969-195f-41ee-a84d-463cc8c0ef02",
+     "Klothys, God of Destiny"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "92d95e12-fa51-4360-88e4-9078ccc5d8d3",
+     "Cindervines"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=26101&d=396985&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "christoffer-larsen"
+  },
+  {
+   "player": "Eduardo Sajgalik",
+   "placing": 5,
+   "archetype": "Jund Sacrifice",
+   "format": "Standard",
+   "title": "Players Tour Online 2: Jund Sacrifice",
+   "main": [
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     3,
+     "9bb82829-05e8-4cdd-91e4-b837a620bfc8",
+     "Claim the Firstborn"
+    ],
+    [
+     1,
+     "db4907f3-4071-47c4-9329-96b4813435be",
+     "Migration Path"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     3,
+     "2bd111bb-ce02-414c-b5b7-e0e037d8d96b",
+     "Bolas's Citadel"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     4,
+     "3adbd963-e85d-4569-963a-4472594f06f9",
+     "Woe Strider"
+    ],
+    [
+     4,
+     "2ad8ff62-d090-4835-9274-3b755ba0f8e6",
+     "Priest of Forgotten Gods"
+    ],
+    [
+     4,
+     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+     "Mayhem Devil"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     1,
+     "9ae669dd-7e60-4649-b96e-35da28be641a",
+     "Korvold, Fae-Cursed King"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "92d95e12-fa51-4360-88e4-9078ccc5d8d3",
+     "Cindervines"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     1,
+     "f0587c55-06c1-4930-a62e-668f37464ce9",
+     "Jegantha, the Wellspring"
+    ],
+    [
+     1,
+     "3641d572-8335-4804-88ad-edf4dc67a8e4",
+     "Heartless Act"
+    ],
+    [
+     1,
+     "9bb82829-05e8-4cdd-91e4-b837a620bfc8",
+     "Claim the Firstborn"
+    ],
+    [
+     2,
+     "9ae669dd-7e60-4649-b96e-35da28be641a",
+     "Korvold, Fae-Cursed King"
+    ],
+    [
+     3,
+     "acdbaa99-18c9-4aa1-8797-69837ca7d8f5",
+     "Rotting Regisaur"
+    ],
+    [
+     2,
+     "1267dfda-eb1a-4963-9fe3-fa619d924d7a",
+     "Agonizing Remorse"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=26101&d=396973&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "eduardo-sajgalik"
+  },
+  {
+   "player": "Eli Loveman",
+   "placing": 6,
+   "archetype": "Rakdos Aggro",
+   "format": "Standard",
+   "title": "Players Tour Online 2: Rakdos Aggro",
+   "main": [
+    [
+     1,
+     "97773064-6534-4761-8c73-3ffd713f4569",
+     "Call of the Death-Dweller"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "9bb82829-05e8-4cdd-91e4-b837a620bfc8",
+     "Claim the Firstborn"
+    ],
+    [
+     1,
+     "85643f9b-49ea-434b-9f27-c1431064345e",
+     "Lazotep Reaver"
+    ],
+    [
+     1,
+     "d254514b-0688-4f05-9473-3090a2ce7ced",
+     "Dreadhorde Butcher"
+    ],
+    [
+     3,
+     "43b8456a-3333-4936-a09c-324327619c36",
+     "Fiend Artisan"
+    ],
+    [
+     3,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     4,
+     "76ae3779-c821-4cd3-8d0f-8c42d1206ce4",
+     "Gutterbones"
+    ],
+    [
+     4,
+     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+     "Mayhem Devil"
+    ],
+    [
+     4,
+     "2ad8ff62-d090-4835-9274-3b755ba0f8e6",
+     "Priest of Forgotten Gods"
+    ],
+    [
+     4,
+     "3adbd963-e85d-4569-963a-4472594f06f9",
+     "Woe Strider"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     2,
+     "7c439c18-31dc-41fe-b03d-3fca06e6fc0b",
+     "Temple of Malice"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "acdbaa99-18c9-4aa1-8797-69837ca7d8f5",
+     "Rotting Regisaur"
+    ],
+    [
+     3,
+     "1267dfda-eb1a-4963-9fe3-fa619d924d7a",
+     "Agonizing Remorse"
+    ],
+    [
+     2,
+     "3641d572-8335-4804-88ad-edf4dc67a8e4",
+     "Heartless Act"
+    ],
+    [
+     2,
+     "52e439d0-a263-4d53-9ae3-fa1f8aa8293e",
+     "Embereth Shieldbreaker // Battle Display"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     1,
+     "b4cd7e4e-4b63-41a1-bfad-2840a96f84bb",
+     "Blightbeetle"
+    ],
+    [
+     1,
+     "9d08af23-9f4a-4097-9abc-3b17475ab744",
+     "Act of Treason"
+    ],
+    [
+     1,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=26101&d=397033&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "eli-loveman"
+  },
+  {
+   "player": "Kevin Antonio Perez",
+   "placing": 7,
+   "archetype": "Sultai Control",
+   "format": "Standard",
+   "title": "Players Tour Online 2: Sultai Control",
+   "main": [
+    [
+     1,
+     "8b2b00ab-f1c5-4057-9957-d7daac95a847",
+     "Atris, Oracle of Half-Truths"
+    ],
+    [
+     3,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     4,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     2,
+     "77b6c3bb-bd05-4547-8f3e-9c50879973f1",
+     "Wilt"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     2,
+     "0a11a3a8-ee5f-4caf-bf84-c8248e07c825",
+     "Extinction Event"
+    ],
+    [
+     4,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     4,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ],
+    [
+     3,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     1,
+     "75d56a0a-2f64-4e80-b83e-85942d3e6dd7",
+     "Tamiyo, Collector of Tales"
+    ],
+    [
+     2,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     1,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     1,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "33b9b3bd-33ca-46f3-b8bb-a978bc3d1085",
+     "Temple of Deceit"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "fdd46004-eaba-4024-8687-39b23dc6a58c",
+     "Zagoth Triome"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "29e9cf1c-a6bd-4bee-9000-ac1b4e19d6b0",
+     "Ritual of Soot"
+    ],
+    [
+     2,
+     "3641d572-8335-4804-88ad-edf4dc67a8e4",
+     "Heartless Act"
+    ],
+    [
+     3,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     4,
+     "5f089ac6-9e92-4ec2-bf46-a0b08d1e2979",
+     "Thought Distortion"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=26101&d=396983&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "kevin-antonio-perez"
+  },
+  {
+   "player": "Abe Corrigan",
+   "placing": 8,
+   "archetype": "Temur Reclamation",
+   "format": "Standard",
+   "title": "Players Tour Online 2: Temur Reclamation",
+   "main": [
+    [
+     2,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     4,
+     "4d67357c-5939-45c8-a656-aaf76728a5a6",
+     "Nightpack Ambusher"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     4,
+     "af6f771f-5154-4fb3-8ed4-768d71eea568",
+     "Expansion // Explosion"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     2,
+     "7579f57d-c76e-4703-a030-34fb7160cb23",
+     "Wolfwillow Haven"
+    ],
+    [
+     4,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     4,
+     "6f856f99-4cb4-479d-958d-964220965ed6",
+     "Wilderness Reclamation"
+    ],
+    [
+     1,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "3baa8e38-ef93-435d-b63e-f781d5bfcc68",
+     "Temple of Abandon"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     3,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     3,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     1,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     2,
+     "77b6c3bb-bd05-4547-8f3e-9c50879973f1",
+     "Wilt"
+    ],
+    [
+     2,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     2,
+     "fedb1947-9fa5-4655-8d02-b370fa63dd16",
+     "Commence the Endgame"
+    ],
+    [
+     3,
+     "eeb6f5eb-0e16-468e-9dfe-6ec8d8172f86",
+     "Storm's Wrath"
+    ],
+    [
+     4,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=26101&d=397024&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "abe-corrigan"
+  }
+ ],
  "unmatched_decks": [],
  "unresolved": [],
  "fuzzy": {}

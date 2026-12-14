@@ -77,9 +77,45 @@ def _rows(tbl):
     return rows
 
 
-def parse_standings(txt):
-    """Prefer the table under a 'Final result(s)'/'Final standings' heading; else the
-    last table that has Place + Player + Deck columns; else the last Place + Player table."""
+def section_of(txt, sect):
+    """Text of the section headed `sect` (series pages hold several events, one section each)."""
+    m = re.search(r"^(=+)\s*" + re.escape(sect) + r"\s*=+\s*$", txt, re.M | re.I)
+    if not m:
+        return ""
+    end = re.search(r"^={1,%d}[^=].*?=+\s*$" % len(m.group(1)), txt[m.end():], re.M)
+    return txt[m.end(): m.end() + end.start() if end else None]
+
+
+def parse_solo(txt, winner=None):
+    """Top 8 from a {{solo|p1=...|p1-e1=Deck}} template, as 2019+ pages list it under their "Top 8" heading.
+    Prefers the block under a Top 8 / final heading; else the first block. Given the event's winner, only a block
+    with that player first counts (series pages list several events' Top 8s)."""
+    blocks = list(re.finditer(r"\{\{solo\|(.*?)\n\}\}", txt, re.S))
+    def heading(m):
+        hs = re.findall(r"^==+\s*(.+?)\s*==+\s*$", txt[: m.start()], re.M)
+        return (hs[-1] if hs else "").lower()
+    clean = lambda v: strip_links(re.sub(r"\{\{flag\|[^}]*\}\}", "", v)).strip()
+    key = lambda n: re.sub(r"[^a-z]", "", fold(n.replace("ł", "l").replace("Ł", "L")).lower())
+    first = lambda b: key(clean((re.search(r"^\|p1\s*=(.*)$", b.group(1), re.M) or [None, ""])[1]))
+    if winner:
+        wins = {key(w) for w in winner.split(";") if w.strip()}
+        blocks = [b for b in blocks if first(b) in wins or any(w and (w in first(b) or first(b) in w) for w in wins if first(b))]
+    pick = next((b for b in blocks if re.search(r"top ?8|final|result", heading(b))), blocks[0] if blocks else None)
+    if not pick:
+        return []
+    f = dict(re.findall(r"^\|(p\d+(?:-e1)?)\s*=(.*)$", pick.group(1), re.M))
+    rows = [{"place": n, "player": clean(f[f"p{n}"]), "archetype": clean(f.get(f"p{n}-e1", "")) or None}
+            for n in range(1, 9) if clean(f.get(f"p{n}", ""))]
+    return rows if len(rows) >= 4 else []
+
+
+def parse_standings(txt, sect=None, winner=None):
+    """Prefer the table under a 'Final result(s)'/'Final standings' heading; else a {{solo}} Top 8 template;
+    else the last table that has Place + Player + Deck columns; else the last Place + Player table.
+    (Without the template step, 2019+ pages fell back to their Day 1 standings table.)"""
+    part = section_of(txt, sect) if sect else txt
+    solo = parse_solo(part, winner) if part else []  # a named section that isn't found must not borrow another event's Top 8
+    txt = part or txt
     best, fallback = None, None
     for m in re.finditer(r"\{\|.*?\n\|\}", txt, re.S):
         tbl = m.group(0)
@@ -100,7 +136,7 @@ def parse_standings(txt):
         if "deck" in head:
             best = rows
         fallback = rows
-    return best or fallback or []
+    return solo or best or fallback or []
 
 
 # ---------- decklists ----------
@@ -214,7 +250,7 @@ def main():
         for s in subs:
             decks += decks_in(f"{e['wiki']}/{s}", resolve, cutoff, unresolved)
         ov = overrides.get(e["id"], {})
-        standings = ov.get("standings") or parse_standings(txt)
+        standings = ov.get("standings") or parse_standings(txt, e["wiki"].partition("#")[2] or None, e.get("winner"))
         used, out = set(), []
         for st in sorted(standings, key=lambda s: s["place"]):
             picks = []

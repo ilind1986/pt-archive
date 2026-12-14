@@ -8,7 +8,7 @@
       <blockquote>“That event took place 20 years ago this February, and it had a profound effect on what we thought of as tournament Magic.”</blockquote>
       <figcaption class="small muted">
         Brian David-Marshall, <a href="https://magic.wizards.com/en/news/feature/oral-history-first-pro-tour-2016-12-22" rel="noopener">An Oral History of the First Pro Tour</a> (2016).
-        Dedicated to <a href="https://mtg.wiki/page/Brian_David-Marshall" rel="noopener">Brian David-Marshall</a>.
+        Dedicated to <a href="https://mtg.wiki/page/Skaff_Elias" rel="noopener">Skaff Elias</a> &amp; <a href="https://mtg.wiki/page/Brian_David-Marshall" rel="noopener">BDM</a>.
       </figcaption>
     </figure>
     <div class="meta small muted">

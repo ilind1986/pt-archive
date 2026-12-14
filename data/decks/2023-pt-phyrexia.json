@@ -3,41 +3,234 @@
  "standings": [
   {
    "place": 1,
-   "player": "Benton Madsen"
+   "player": "Reid Duke",
+   "archetype": "Izzet Creativity"
   },
   {
    "place": 2,
-   "player": "David Inglis"
+   "player": "Benton Madsen",
+   "archetype": "Selesnya Auras"
   },
   {
    "place": 3,
-   "player": "Tristan Wylde-LaRue"
+   "player": "Takumi Matsuura",
+   "archetype": "Mono-White Humans"
   },
   {
    "place": 4,
-   "player": "Shota Yasooka"
+   "player": "Derrick Davis",
+   "archetype": "Enigmatic Fires"
   },
   {
    "place": 5,
-   "player": "Takumi Matsuura"
+   "player": "Shota Yasooka",
+   "archetype": "Rakdos Midrange"
   },
   {
    "place": 6,
-   "player": "Gabriel Nassif"
+   "player": "Nathan Steuer",
+   "archetype": "Lotus Field Combo"
   },
   {
    "place": 7,
-   "player": "Chris Ferber"
+   "player": "Chris Ferber",
+   "archetype": "Lotus Field Combo"
   },
   {
    "place": 8,
-   "player": "Michael Martin Go"
+   "player": "Gabriel Nassif",
+   "archetype": "Izzet Creativity"
   }
  ],
  "decks": [
   {
-   "player": "Benton Madsen",
+   "player": "Reid Duke",
    "placing": 1,
+   "archetype": "Creativity",
+   "format": "Pioneer",
+   "title": "Pro Tour Phyrexia: Creativity",
+   "main": [
+    [
+     1,
+     "254f87cc-e0c2-484d-b5e8-1ea8c366990c",
+     "Worldspine Wurm"
+    ],
+    [
+     1,
+     "cb15a8dd-57fe-466f-847e-66476b690a1f",
+     "Xenagos, God of Revels"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     1,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     1,
+     "ff0ab867-b710-4b1a-baed-95fc3cf68f79",
+     "Valakut Awakening // Valakut Stoneforge"
+    ],
+    [
+     1,
+     "55c7ce94-3cd3-42f3-9dd8-0c118fa626c8",
+     "Secrets of the Key"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     3,
+     "5f12f665-f083-48ae-b61a-541051c996ec",
+     "Make Disappear"
+    ],
+    [
+     4,
+     "a5cbd257-c836-493e-bb1a-76242619dea2",
+     "Big Score"
+    ],
+    [
+     4,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     4,
+     "27c84ad1-1491-459b-bf8a-0146062084dc",
+     "Fiery Impulse"
+    ],
+    [
+     4,
+     "b5e51171-2e36-4b09-b43d-e5d437a19305",
+     "Fire Prophecy"
+    ],
+    [
+     4,
+     "e2161ae2-e5d2-4a56-85d4-d2214c5b3e2e",
+     "Indomitable Creativity"
+    ],
+    [
+     1,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     1,
+     "087c8c0e-a91c-4e3c-8387-9312db01f343",
+     "Hall of Storm Giants"
+    ],
+    [
+     1,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     2,
+     "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
+     "Sokenzan, Crucible of Defiance"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     2,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     3,
+     "4722105b-0085-4bb8-bca1-9de0d3eb5600",
+     "Stormcarved Coast"
+    ],
+    [
+     3,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "d55f6c70-321f-4fb4-bd33-0850ae1a7c36",
+     "Narset's Reversal"
+    ],
+    [
+     2,
+     "d4a84e78-d9b9-4c67-8a4b-4329e65f0f15",
+     "Hullbreaker Horror"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     3,
+     "0324941f-484c-4656-8d1c-66e919c2bc7c",
+     "Rending Volley"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=41446&d=507835&f=PI",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "reid-duke"
+  },
+  {
+   "player": "Benton Madsen",
+   "placing": 2,
    "archetype": "Auras",
    "format": "Pioneer",
    "title": "Pro Tour Phyrexia: Auras",
@@ -221,368 +414,358 @@
    "player_id": "benton-madsen"
   },
   {
-   "player": "David Inglis",
-   "placing": 2,
-   "archetype": "Greasefang Parhelion",
+   "player": "Takumi Matsuura",
+   "placing": 3,
+   "archetype": "Weenie White",
    "format": "Pioneer",
-   "title": "Pro Tour Phyrexia: Greasefang Parhelion",
+   "title": "Pro Tour Phyrexia: Weenie White",
    "main": [
     [
-     2,
-     "5906b378-c7a7-44fd-a63b-55a347d97854",
-     "Scrapwork Mutt"
-    ],
-    [
-     4,
-     "838c4831-7d5c-4025-92b3-46eee59d6b34",
-     "Raffine's Informant"
-    ],
-    [
-     4,
-     "0129ffe2-389f-4e05-8a04-96461bac39a5",
-     "Greasefang, Okiba Boss"
-    ],
-    [
-     2,
-     "50b14338-9318-4327-a1dd-c0ef38903cc4",
-     "Skysovereign, Consul Flagship"
-    ],
-    [
-     4,
-     "24d22bcb-8a77-4c47-a508-6f4bc093c1d0",
-     "Parhelion II"
-    ],
-    [
-     4,
-     "8e7b079d-9ede-421c-bd2b-f9a5126a8e6f",
-     "Esika's Chariot"
-    ],
-    [
-     4,
-     "a89ebf63-63c9-42cd-98b4-ec852cd9b0a8",
-     "Grisly Salvage"
-    ],
-    [
      1,
-     "69ae219e-bf97-4626-9b16-7901f51f0343",
-     "Can't Stay Away"
-    ],
-    [
-     3,
-     "c9dd2bf5-32e0-47f7-9a49-501c262d745b",
-     "Traverse the Ulvenwald"
-    ],
-    [
-     4,
-     "7cc81fb3-495c-47cd-8c56-96197d87e9e0",
-     "Witherbloom Command"
-    ],
-    [
-     4,
-     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
-     "Thoughtseize"
-    ],
-    [
-     3,
-     "e33dec01-c114-436a-befc-dab4e806c10b",
-     "Vessel of Nascency"
-    ],
-    [
-     1,
-     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
-     "Swamp"
+     "e49d745c-5130-4b54-bcbb-643b08528456",
+     "Kytheon, Hero of Akros // Gideon, Battle-Forged"
     ],
     [
      2,
-     "73864fcc-1bde-4bc0-831e-2b93e546e417",
-     "Godless Shrine"
-    ],
-    [
-     2,
-     "2d899466-b1eb-4901-b626-1f2fb09b786d",
-     "Concealed Courtyard"
-    ],
-    [
-     2,
-     "f413a83d-a40d-434c-b20a-4c707c0527fa",
-     "Temple Garden"
+     "70973a2d-66e6-4662-ab10-99678775dda1",
+     "Dauntless Bodyguard"
     ],
     [
      3,
-     "94f6c407-e665-4032-be13-a01e40c1f306",
-     "Razorverge Thicket"
-    ],
-    [
-     3,
-     "66fa2326-1b5d-41fb-b919-83bf9f383577",
-     "Blooming Marsh"
+     "20053847-6623-493c-8cdb-a69cda3b1577",
+     "Skrelv, Defector Mite"
     ],
     [
      4,
-     "868e6e68-4367-4073-a864-235d5961ae56",
-     "Darkbore Pathway // Slitherbore Pathway"
+     "97dfc025-afc2-42d8-a20a-f29d60754a2e",
+     "Recruitment Officer"
     ],
     [
      4,
-     "d0ee5bdc-2b69-4b73-9a20-ffcc18783b29",
-     "Mana Confluence"
+     "317169b8-9014-48e6-862b-ca21b706846e",
+     "Hopeful Initiate"
+    ],
+    [
+     4,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ],
+    [
+     4,
+     "91508175-fa1d-4c51-99d4-036a2de6abb0",
+     "Thalia's Lieutenant"
+    ],
+    [
+     4,
+     "38515f89-348b-4cf3-b7bd-1f6fe4ce2fba",
+     "Adeline, Resplendent Cathar"
+    ],
+    [
+     4,
+     "9b7f1d05-707c-4ed3-9f0e-8ced1232c2ee",
+     "Thalia, Guardian of Thraben"
+    ],
+    [
+     4,
+     "cb9994b9-924b-4e10-9075-9cfbec88f2bf",
+     "Luminarch Aspirant"
+    ],
+    [
+     4,
+     "e29bfd62-286f-4982-813f-7086573c333b",
+     "Ossification"
+    ],
+    [
+     2,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     2,
+     "f8f4fc60-725d-46d8-8e8f-e68e00d20589",
+     "Castle Ardenvale"
+    ],
+    [
+     4,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     14,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
     ]
    ],
    "side": [
+    [
+     2,
+     "c6331ce3-21f7-4784-80fe-df1f541a4c46",
+     "Sword of Forge and Frontier"
+    ],
+    [
+     2,
+     "8e04a5e0-e22c-430b-a39a-c9f38e16ea86",
+     "Guardian of Faith"
+    ],
+    [
+     3,
+     "35ae7b25-6d0f-49f8-a40d-dd2cf88e6f44",
+     "Reidane, God of the Worthy // Valkmira, Protector's Shield"
+    ],
+    [
+     4,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     4,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=41446&d=507915&f=PI",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "takumi-matsuura"
+  },
+  {
+   "player": "Derrick Davis",
+   "placing": 4,
+   "archetype": "Enigmatic Fire",
+   "format": "Pioneer",
+   "title": "Pro Tour Phyrexia: Enigmatic Fire",
+   "main": [
+    [
+     1,
+     "48a99dce-0aa9-4aac-81df-cec5f94c639d",
+     "Archon of Sun's Grace"
+    ],
+    [
+     1,
+     "5d8acafe-c13e-43ca-a89e-0cfd12d95662",
+     "Titan of Industry"
+    ],
+    [
+     1,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     1,
+     "7c520355-1ab8-4d6d-9a29-0f63d6b60024",
+     "Cavalier of Dawn"
+    ],
+    [
+     1,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     1,
+     "3cef501b-5ce1-4699-89a5-3949f7e65bf1",
+     "Tolsimir, Friend to Wolves"
+    ],
+    [
+     1,
+     "5ade11c0-41dd-4b6a-9f5b-c5903a3a0d7f",
+     "Elesh Norn, Mother of Machines"
+    ],
+    [
+     1,
+     "6ff4ff67-ad08-447f-a112-1a071c1474a4",
+     "Hanged Executioner"
+    ],
     [
      1,
      "c4212ba4-8c43-40ca-aa36-b3b535659fa8",
      "Knight of Autumn"
     ],
     [
-     2,
-     "fd50d76c-7654-47b9-a5b6-d075874e4357",
-     "Damping Sphere"
+     1,
+     "0e4150db-ac43-48b4-9791-0d874906acf5",
+     "Deputy of Detention"
+    ],
+    [
+     1,
+     "7dd189f8-a23f-4b43-b0ef-fb174a9664ba",
+     "Destiny Spinner"
+    ],
+    [
+     1,
+     "4cd82c7a-86df-4d29-b578-c009208c0d4b",
+     "Agent of Treachery"
     ],
     [
      2,
-     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
-     "Duress"
-    ],
-    [
-     2,
-     "c640654c-487e-4a2c-aced-126ed835b78f",
-     "Unlicensed Hearse"
-    ],
-    [
-     2,
-     "16437a83-be52-44cd-a768-a767c9347eb2",
-     "Fatal Push"
-    ],
-    [
-     2,
-     "647e5639-6339-48af-af96-e48729e1cad3",
-     "Ray of Enfeeblement"
+     "89ed0598-a3ee-4d14-9a35-25e0dd80d9fb",
+     "Moon-Blessed Cleric"
     ],
     [
      4,
-     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
-     "Liliana of the Veil"
-    ]
-   ],
-   "limited": false,
-   "source_url": "https://mtgtop8.com/event?e=41446&d=507868&f=PI",
-   "source": "MTGTop8",
-   "n_main": 60,
-   "n_side": 15,
-   "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "david-inglis"
-  },
-  {
-   "player": "Tristan Wylde-LaRue",
-   "placing": 3,
-   "archetype": "Lotus Field",
-   "format": "Pioneer",
-   "title": "Pro Tour Phyrexia: Lotus Field",
-   "main": [
-    [
-     1,
-     "bce18f34-848e-4dd2-9a38-6084c0695f78",
-     "Voyaging Satyr"
-    ],
-    [
-     1,
-     "f224db3d-cdd2-43f2-b625-4b861efa6449",
-     "Lier, Disciple of the Drowned"
-    ],
-    [
-     4,
-     "699fc7cf-1ad3-4c32-b3e4-49f9a2da4b26",
-     "Vizier of Tumbling Sands"
-    ],
-    [
-     4,
-     "d18a0815-59d3-4667-b52b-9acda741215e",
-     "Arboreal Grazer"
-    ],
-    [
-     4,
-     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
-     "Impulse"
-    ],
-    [
-     1,
-     "6aec5b1f-cea6-4ec3-9759-e4544da8c52b",
-     "Mastermind's Acquisition"
-    ],
-    [
-     1,
-     "b2402ac0-8ab8-413c-bac4-9f4ba2163c58",
-     "Behold the Beyond"
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
     ],
     [
      2,
-     "85e2b073-e953-46f9-a1d4-0dfe030b3751",
-     "Shimmer of Possibility"
+     "7579f57d-c76e-4703-a030-34fb7160cb23",
+     "Wolfwillow Haven"
     ],
     [
      2,
-     "79acdb37-8d52-4bc8-a7be-a7e92b6166e5",
-     "Dark Petition"
-    ],
-    [
-     2,
-     "0eecdfb3-3b05-4051-a660-060ff6df80ef",
-     "Emergent Ultimatum"
-    ],
-    [
-     3,
-     "d2075f58-b0e9-4e85-b7e6-0523a27a1d5b",
-     "Bala Ged Recovery // Bala Ged Sanctuary"
+     "53a0923f-7da8-4e31-a231-9b275916e2a2",
+     "Oath of Chandra"
     ],
     [
      4,
-     "ee24bf27-484d-4e1c-998e-6a74e3d3f6c4",
-     "Sylvan Scrying"
+     "b49642f6-20bd-468d-9dac-e578f9ac3091",
+     "Leyline Binding"
     ],
     [
      4,
-     "a50737d7-dd2d-40da-817c-f913f76b5011",
-     "Hidden Strings"
+     "93fe5eed-520f-467a-8e27-6f40eaa727e8",
+     "Nylea's Presence"
     ],
     [
      4,
-     "55fe5ec3-1c81-4e9d-9e4c-f68ce6d7c2de",
-     "Pore Over the Pages"
+     "173e86f4-17f3-44f5-8073-78e7e2e12c4a",
+     "Bitter Reunion"
+    ],
+    [
+     4,
+     "afb0c14c-41ac-4536-bfce-f1c36066b278",
+     "Chained to the Rocks"
+    ],
+    [
+     4,
+     "915091d5-3f58-4429-8f3a-0fd7aef87afe",
+     "Enigmatic Incarnation"
+    ],
+    [
+     4,
+     "27e27681-9221-4e64-8c78-e153a86bc6e0",
+     "Fires of Invention"
     ],
     [
      1,
-     "730e39e6-c61d-48b5-8827-bfd952bf1be7",
-     "Omniscience"
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
     ],
     [
      1,
-     "126e9140-2c05-4c00-8b01-5653456c736a",
-     "Lair of the Hydra"
-    ],
-    [
-     1,
-     "20283c4a-f1f0-42f0-bc08-6da87474426b",
-     "Breeding Pool"
-    ],
-    [
-     1,
-     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
-     "Island"
-    ],
-    [
-     2,
-     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
-     "Temple of Mystery"
-    ],
-    [
-     2,
-     "e9b6a394-691c-425a-9307-76d8edc7375e",
-     "Otawara, Soaring City"
-    ],
-    [
-     3,
      "bf1341dd-41a3-49f6-87ec-63170dde4324",
      "Boseiju, Who Endures"
     ],
     [
-     4,
-     "134d5b82-7940-4b33-a922-7f9d1f403e50",
-     "Lotus Field"
+     2,
+     "c178953c-3888-4edd-9d0c-265bd82b1d24",
+     "Glasspool Mimic // Glasspool Shore"
+    ],
+    [
+     2,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     3,
+     "f5896356-5744-4f7e-a4e5-1cc36dde5958",
+     "Jetmir's Garden"
+    ],
+    [
+     3,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     3,
+     "00625242-9348-4ef4-b975-f2ac82fee21d",
+     "Savai Triome"
+    ],
+    [
+     3,
+     "3123ec89-8e95-4761-ba17-747ec667509f",
+     "Spara's Headquarters"
     ],
     [
      4,
-     "88f8f683-738e-48f3-afff-c8f73f1033a2",
-     "Botanical Sanctum"
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
     ],
     [
      4,
-     "b01e698b-608a-4fc7-8073-b01d044743ec",
-     "Thespian's Stage"
+     "402ec768-76fb-474e-ae74-babc90d833c4",
+     "Sunpetal Grove"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
     ]
    ],
    "side": [
     [
      1,
-     "bce18f34-848e-4dd2-9a38-6084c0695f78",
-     "Voyaging Satyr"
+     "e15504a7-2b67-4185-b916-172145f10b19",
+     "Yorion, Sky Nomad"
     ],
     [
      1,
-     "bf1341dd-41a3-49f6-87ec-63170dde4324",
-     "Boseiju, Who Endures"
+     "8b46b50c-f824-4c4e-86de-38065c6f9a64",
+     "Alpine Moon"
     ],
     [
      1,
-     "29e9cf1c-a6bd-4bee-9000-ac1b4e19d6b0",
-     "Ritual of Soot"
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
     ],
     [
      1,
-     "23270e4a-a222-4ffb-a946-d0e20d665187",
-     "Zacama, Primal Calamity"
-    ],
-    [
-     1,
-     "d4246e4d-390d-4925-a5a8-89cd096a237c",
-     "Sphinx of the Final Word"
-    ],
-    [
-     1,
-     "82cdd612-3322-4372-810f-1ff106ea8e6a",
-     "Dragonlord Dromoka"
-    ],
-    [
-     1,
-     "397b9dcf-690a-4a58-8637-bb9baab7cc2f",
-     "Elder Gargaroth"
-    ],
-    [
-     1,
-     "6f377da9-7d7b-4407-8846-75a12b4dd72d",
-     "Hope Tender"
-    ],
-    [
-     1,
-     "e4125377-34c0-4b54-bdf8-4e88f5d24565",
-     "Approach of the Second Sun"
-    ],
-    [
-     1,
-     "4a83c2fa-f2d2-4b86-8407-4269f127936d",
-     "Depopulate"
-    ],
-    [
-     1,
-     "f500f4cc-d5ee-4995-b7b5-96a5f63dfb47",
-     "Natural State"
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
     ],
     [
      2,
-     "64883ef2-c536-42e2-b52f-cfd1984fcdfd",
-     "Fading Hope"
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
     ],
     [
      2,
-     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
-     "Pithing Needle"
+     "b21c99b3-b975-4428-9c9a-326ded2fa8dc",
+     "Temporary Lockdown"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     4,
+     "0324941f-484c-4656-8d1c-66e919c2bc7c",
+     "Rending Volley"
     ]
    ],
    "limited": false,
-   "source_url": "https://mtgtop8.com/event?e=41446&d=508003&f=PI",
+   "source_url": "https://mtgtop8.com/event?e=41446&d=507825&f=PI",
    "source": "MTGTop8",
-   "n_main": 60,
+   "n_main": 80,
    "n_side": 15,
    "fidelity": "complete",
    "family": null,
    "family_source": "keyword",
-   "player_id": "tristan-wylde-larue"
+   "player_id": "derrick-davis"
   },
   {
    "player": "Shota Yasooka",
-   "placing": 4,
+   "placing": 5,
    "archetype": "Rakdos Midrange",
    "format": "Pioneer",
    "title": "Pro Tour Phyrexia: Rakdos Midrange",
@@ -771,186 +954,31 @@
    "player_id": "shota-yasooka"
   },
   {
-   "player": "Takumi Matsuura",
-   "placing": 5,
-   "archetype": "Weenie White",
-   "format": "Pioneer",
-   "title": "Pro Tour Phyrexia: Weenie White",
-   "main": [
-    [
-     1,
-     "e49d745c-5130-4b54-bcbb-643b08528456",
-     "Kytheon, Hero of Akros // Gideon, Battle-Forged"
-    ],
-    [
-     2,
-     "70973a2d-66e6-4662-ab10-99678775dda1",
-     "Dauntless Bodyguard"
-    ],
-    [
-     3,
-     "20053847-6623-493c-8cdb-a69cda3b1577",
-     "Skrelv, Defector Mite"
-    ],
-    [
-     4,
-     "97dfc025-afc2-42d8-a20a-f29d60754a2e",
-     "Recruitment Officer"
-    ],
-    [
-     4,
-     "317169b8-9014-48e6-862b-ca21b706846e",
-     "Hopeful Initiate"
-    ],
-    [
-     4,
-     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
-     "Brutal Cathar // Moonrage Brute"
-    ],
-    [
-     4,
-     "91508175-fa1d-4c51-99d4-036a2de6abb0",
-     "Thalia's Lieutenant"
-    ],
-    [
-     4,
-     "38515f89-348b-4cf3-b7bd-1f6fe4ce2fba",
-     "Adeline, Resplendent Cathar"
-    ],
-    [
-     4,
-     "9b7f1d05-707c-4ed3-9f0e-8ced1232c2ee",
-     "Thalia, Guardian of Thraben"
-    ],
-    [
-     4,
-     "cb9994b9-924b-4e10-9075-9cfbec88f2bf",
-     "Luminarch Aspirant"
-    ],
-    [
-     4,
-     "e29bfd62-286f-4982-813f-7086573c333b",
-     "Ossification"
-    ],
-    [
-     2,
-     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
-     "Eiganjo, Seat of the Empire"
-    ],
-    [
-     2,
-     "f8f4fc60-725d-46d8-8e8f-e68e00d20589",
-     "Castle Ardenvale"
-    ],
-    [
-     4,
-     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
-     "Mutavault"
-    ],
-    [
-     14,
-     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
-     "Plains"
-    ]
-   ],
-   "side": [
-    [
-     2,
-     "c6331ce3-21f7-4784-80fe-df1f541a4c46",
-     "Sword of Forge and Frontier"
-    ],
-    [
-     2,
-     "8e04a5e0-e22c-430b-a39a-c9f38e16ea86",
-     "Guardian of Faith"
-    ],
-    [
-     3,
-     "35ae7b25-6d0f-49f8-a40d-dd2cf88e6f44",
-     "Reidane, God of the Worthy // Valkmira, Protector's Shield"
-    ],
-    [
-     4,
-     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
-     "Portable Hole"
-    ],
-    [
-     4,
-     "259ac30c-cc05-4c04-9b23-71283f84b808",
-     "Wedding Announcement // Wedding Festivity"
-    ]
-   ],
-   "limited": false,
-   "source_url": "https://mtgtop8.com/event?e=41446&d=507915&f=PI",
-   "source": "MTGTop8",
-   "n_main": 60,
-   "n_side": 15,
-   "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "takumi-matsuura"
-  },
-  {
-   "player": "Gabriel Nassif",
+   "player": "Nathan Steuer",
    "placing": 6,
-   "archetype": "Creativity",
+   "archetype": "Lotus Field",
    "format": "Pioneer",
-   "title": "Pro Tour Phyrexia: Creativity",
+   "title": "Pro Tour Phyrexia: Lotus Field",
    "main": [
     [
      1,
-     "254f87cc-e0c2-484d-b5e8-1ea8c366990c",
-     "Worldspine Wurm"
+     "bce18f34-848e-4dd2-9a38-6084c0695f78",
+     "Voyaging Satyr"
     ],
     [
      1,
-     "cb15a8dd-57fe-466f-847e-66476b690a1f",
-     "Xenagos, God of Revels"
+     "f224db3d-cdd2-43f2-b625-4b861efa6449",
+     "Lier, Disciple of the Drowned"
     ],
     [
      4,
-     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
-     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
-    ],
-    [
-     1,
-     "f8b17b89-26ce-4208-874a-9e1d66514640",
-     "Dig Through Time"
-    ],
-    [
-     1,
-     "ff0ab867-b710-4b1a-baed-95fc3cf68f79",
-     "Valakut Awakening // Valakut Stoneforge"
-    ],
-    [
-     1,
-     "55c7ce94-3cd3-42f3-9dd8-0c118fa626c8",
-     "Secrets of the Key"
-    ],
-    [
-     1,
-     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
-     "Spell Pierce"
-    ],
-    [
-     2,
-     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
-     "Spikefield Hazard // Spikefield Cave"
-    ],
-    [
-     3,
-     "5f12f665-f083-48ae-b61a-541051c996ec",
-     "Make Disappear"
+     "699fc7cf-1ad3-4c32-b3e4-49f9a2da4b26",
+     "Vizier of Tumbling Sands"
     ],
     [
      4,
-     "a5cbd257-c836-493e-bb1a-76242619dea2",
-     "Big Score"
-    ],
-    [
-     4,
-     "27c84ad1-1491-459b-bf8a-0146062084dc",
-     "Fiery Impulse"
+     "d18a0815-59d3-4667-b52b-9acda741215e",
+     "Arboreal Grazer"
     ],
     [
      4,
@@ -958,117 +986,177 @@
      "Impulse"
     ],
     [
-     4,
-     "b5e51171-2e36-4b09-b43d-e5d437a19305",
-     "Fire Prophecy"
-    ],
-    [
-     4,
-     "e2161ae2-e5d2-4a56-85d4-d2214c5b3e2e",
-     "Indomitable Creativity"
+     1,
+     "b2402ac0-8ab8-413c-bac4-9f4ba2163c58",
+     "Behold the Beyond"
     ],
     [
      1,
-     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
-     "Shark Typhoon"
+     "6aec5b1f-cea6-4ec3-9759-e4544da8c52b",
+     "Mastermind's Acquisition"
+    ],
+    [
+     2,
+     "0eecdfb3-3b05-4051-a660-060ff6df80ef",
+     "Emergent Ultimatum"
+    ],
+    [
+     2,
+     "79acdb37-8d52-4bc8-a7be-a7e92b6166e5",
+     "Dark Petition"
+    ],
+    [
+     2,
+     "85e2b073-e953-46f9-a1d4-0dfe030b3751",
+     "Shimmer of Possibility"
+    ],
+    [
+     3,
+     "d2075f58-b0e9-4e85-b7e6-0523a27a1d5b",
+     "Bala Ged Recovery // Bala Ged Sanctuary"
+    ],
+    [
+     4,
+     "a50737d7-dd2d-40da-817c-f913f76b5011",
+     "Hidden Strings"
+    ],
+    [
+     4,
+     "ee24bf27-484d-4e1c-998e-6a74e3d3f6c4",
+     "Sylvan Scrying"
+    ],
+    [
+     4,
+     "55fe5ec3-1c81-4e9d-9e4c-f68ce6d7c2de",
+     "Pore Over the Pages"
     ],
     [
      1,
+     "730e39e6-c61d-48b5-8827-bfd952bf1be7",
+     "Omniscience"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "126e9140-2c05-4c00-8b01-5653456c736a",
+     "Lair of the Hydra"
+    ],
+    [
+     1,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     2,
      "e9b6a394-691c-425a-9307-76d8edc7375e",
      "Otawara, Soaring City"
     ],
     [
-     1,
-     "087c8c0e-a91c-4e3c-8387-9312db01f343",
-     "Hall of Storm Giants"
-    ],
-    [
      2,
-     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
-     "Mutavault"
-    ],
-    [
-     2,
-     "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
-     "Sokenzan, Crucible of Defiance"
-    ],
-    [
-     2,
-     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
-     "Mountain"
-    ],
-    [
-     2,
-     "0fe16212-66c3-4e45-a641-7391e9b2e304",
-     "Shivan Reef"
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
     ],
     [
      3,
-     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
-     "Spirebluff Canal"
-    ],
-    [
-     3,
-     "4722105b-0085-4bb8-bca1-9de0d3eb5600",
-     "Stormcarved Coast"
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
     ],
     [
      4,
-     "4924b3a4-a218-4783-8a4d-82361fdecc78",
-     "Riverglide Pathway // Lavaglide Pathway"
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
     ],
     [
      4,
-     "17039058-822d-409f-938c-b727a366ba63",
-     "Steam Vents"
+     "134d5b82-7940-4b33-a922-7f9d1f403e50",
+     "Lotus Field"
+    ],
+    [
+     4,
+     "b01e698b-608a-4fc7-8073-b01d044743ec",
+     "Thespian's Stage"
     ]
    ],
    "side": [
     [
-     3,
-     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
-     "Shark Typhoon"
+     1,
+     "bce18f34-848e-4dd2-9a38-6084c0695f78",
+     "Voyaging Satyr"
     ],
     [
      1,
-     "11e02134-7b1a-46a4-a89e-7539dd1efada",
-     "Disdainful Stroke"
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
+    ],
+    [
+     1,
+     "397b9dcf-690a-4a58-8637-bb9baab7cc2f",
+     "Elder Gargaroth"
+    ],
+    [
+     1,
+     "23270e4a-a222-4ffb-a946-d0e20d665187",
+     "Zacama, Primal Calamity"
+    ],
+    [
+     1,
+     "82cdd612-3322-4372-810f-1ff106ea8e6a",
+     "Dragonlord Dromoka"
+    ],
+    [
+     1,
+     "e4125377-34c0-4b54-bdf8-4e88f5d24565",
+     "Approach of the Second Sun"
+    ],
+    [
+     1,
+     "6f377da9-7d7b-4407-8846-75a12b4dd72d",
+     "Hope Tender"
+    ],
+    [
+     1,
+     "4a83c2fa-f2d2-4b86-8407-4269f127936d",
+     "Depopulate"
+    ],
+    [
+     1,
+     "f500f4cc-d5ee-4995-b7b5-96a5f63dfb47",
+     "Natural State"
+    ],
+    [
+     1,
+     "29e9cf1c-a6bd-4bee-9000-ac1b4e19d6b0",
+     "Ritual of Soot"
+    ],
+    [
+     1,
+     "d4246e4d-390d-4925-a5a8-89cd096a237c",
+     "Sphinx of the Final Word"
     ],
     [
      2,
-     "d4a84e78-d9b9-4c67-8a4b-4329e65f0f15",
-     "Hullbreaker Horror"
+     "64883ef2-c536-42e2-b52f-cfd1984fcdfd",
+     "Fading Hope"
     ],
     [
      2,
-     "d55f6c70-321f-4fb4-bd33-0850ae1a7c36",
-     "Narset's Reversal"
-    ],
-    [
-     2,
-     "48390b8d-db41-48a5-9bac-316660ab7252",
-     "Mystical Dispute"
-    ],
-    [
-     2,
-     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
-     "Negate"
-    ],
-    [
-     3,
-     "0324941f-484c-4656-8d1c-66e919c2bc7c",
-     "Rending Volley"
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
     ]
    ],
    "limited": false,
-   "source_url": "https://mtgtop8.com/event?e=41446&d=507935&f=PI",
+   "source_url": "https://mtgtop8.com/event?e=41446&d=507975&f=PI",
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
    "family": null,
    "family_source": "keyword",
-   "player_id": "gabriel-nassif"
+   "player_id": "nathan-steuer"
   },
   {
    "player": "Chris Ferber",
@@ -1274,6 +1362,186 @@
    "family": null,
    "family_source": "keyword",
    "player_id": "chris-ferber"
+  },
+  {
+   "player": "Gabriel Nassif",
+   "placing": 8,
+   "archetype": "Creativity",
+   "format": "Pioneer",
+   "title": "Pro Tour Phyrexia: Creativity",
+   "main": [
+    [
+     1,
+     "254f87cc-e0c2-484d-b5e8-1ea8c366990c",
+     "Worldspine Wurm"
+    ],
+    [
+     1,
+     "cb15a8dd-57fe-466f-847e-66476b690a1f",
+     "Xenagos, God of Revels"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     1,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     1,
+     "ff0ab867-b710-4b1a-baed-95fc3cf68f79",
+     "Valakut Awakening // Valakut Stoneforge"
+    ],
+    [
+     1,
+     "55c7ce94-3cd3-42f3-9dd8-0c118fa626c8",
+     "Secrets of the Key"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     3,
+     "5f12f665-f083-48ae-b61a-541051c996ec",
+     "Make Disappear"
+    ],
+    [
+     4,
+     "a5cbd257-c836-493e-bb1a-76242619dea2",
+     "Big Score"
+    ],
+    [
+     4,
+     "27c84ad1-1491-459b-bf8a-0146062084dc",
+     "Fiery Impulse"
+    ],
+    [
+     4,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     4,
+     "b5e51171-2e36-4b09-b43d-e5d437a19305",
+     "Fire Prophecy"
+    ],
+    [
+     4,
+     "e2161ae2-e5d2-4a56-85d4-d2214c5b3e2e",
+     "Indomitable Creativity"
+    ],
+    [
+     1,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     1,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     1,
+     "087c8c0e-a91c-4e3c-8387-9312db01f343",
+     "Hall of Storm Giants"
+    ],
+    [
+     2,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     2,
+     "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
+     "Sokenzan, Crucible of Defiance"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     3,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     3,
+     "4722105b-0085-4bb8-bca1-9de0d3eb5600",
+     "Stormcarved Coast"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "d4a84e78-d9b9-4c67-8a4b-4329e65f0f15",
+     "Hullbreaker Horror"
+    ],
+    [
+     2,
+     "d55f6c70-321f-4fb4-bd33-0850ae1a7c36",
+     "Narset's Reversal"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     3,
+     "0324941f-484c-4656-8d1c-66e919c2bc7c",
+     "Rending Volley"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=41446&d=507935&f=PI",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "gabriel-nassif"
   }
  ],
  "unmatched_decks": [],

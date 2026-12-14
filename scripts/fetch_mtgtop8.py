@@ -12,7 +12,7 @@ generic user agent, and cached in cache/mtgtop8/ so re-runs (and --offline) make
 
   python3 -I scripts/fetch_mtgtop8.py [--offline] [from_year] [to_year]
 """
-import datetime, difflib, hashlib, html, json, os, re, sys, time, urllib.parse, urllib.request
+import datetime, difflib, hashlib, html, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 
 sys.path.insert(0, os.path.dirname(__file__))
 from resolve import Resolver, ROOT
@@ -103,6 +103,31 @@ def deck_text(row):
     return main, side
 
 
+STOP = {"pro", "tour", "players", "player", "the", "of", "championship", "championships", "pt", "series", "and",
+        "magic", "mtg", "event", "decks", "anniversary"}
+ROMAN = {"i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x"}
+
+
+def _toks(s):
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"\bseries \d+\b|\b(19|20)\d\d\b|\btop 8\b", " ", s)  # season labels, years, "Top 8" don't tell events apart
+    return [("world" if t == "worlds" else t) for t in re.findall(r"[a-z0-9]+", s)]
+
+
+def same_event(e, cand):
+    """Is the MTGTop8 event named `cand` the archive event `e`? It must share a distinctive word with the name (or name
+    the city), and any event number must agree: MC VI is not MC VII, Players Tour Online 1 is not Online 2.
+    Without this, every pro-level deck in the date window counted, so a player in two nearby events could get the
+    other event's deck."""
+    nums = lambda t: {x for x in t if x in ROMAN or re.fullmatch(r"\d+(st|nd|rd|th)?", x)}
+    a, c = _toks(e["name"]), _toks(cand.split("@")[0])
+    if nums(a) != nums(c):
+        return False
+    sig = {x for x in a if x not in STOP and x not in ROMAN and not x.isdigit()}
+    city = {x for x in _toks(e.get("location") or "") if x not in STOP}
+    return bool(sig & set(c)) or bool(city & set(_toks(cand)))
+
+
 def same_player(a, b):
     fa, fb = fold(a), fold(b)
     if not fa or not fb:
@@ -133,7 +158,7 @@ def main():
         need = [s for s in rec["standings"] if s["place"] not in have]
         if not need:
             continue
-        rows = search(e["date"])
+        rows = [r for r in search(e["date"]) if same_event(e, r["event"])]
         cutoff = max([e["date"]] + [sets[c]["released"] for q in specs.get(e["id"], []) for c in (q.get("sets") or [])
                                     if sets.get(c, {}).get("released")])
         cutoff = (datetime.date.fromisoformat(cutoff) + datetime.timedelta(days=1)).isoformat()

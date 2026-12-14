@@ -4,66 +4,42 @@
   {
    "place": 1,
    "player": "William Craddock",
-   "archetype": null,
-   "refs": [
-    "https://magic.gg/news/players-tour-online-3-final-standings"
-   ]
+   "archetype": "Jund Sacrifice"
   },
   {
    "place": 2,
    "player": "Rei Hirayama",
-   "archetype": null,
-   "refs": [
-    "https://magic.gg/news/players-tour-online-3-final-standings"
-   ]
+   "archetype": "Temur Reclamation"
   },
   {
    "place": 3,
    "player": "Iurii Babych",
-   "archetype": null,
-   "refs": [
-    "https://magic.gg/news/players-tour-online-3-final-standings"
-   ]
+   "archetype": "Sultai Ramp"
   },
   {
    "place": 4,
    "player": "Dennis Chan",
-   "archetype": null,
-   "refs": [
-    "https://magic.gg/news/players-tour-online-3-final-standings"
-   ]
+   "archetype": "Bant Ramp"
   },
   {
    "place": 5,
    "player": "Isaac Egan",
-   "archetype": null,
-   "refs": [
-    "https://magic.gg/news/players-tour-online-3-final-standings"
-   ]
+   "archetype": "Jund Sacrifice"
   },
   {
    "place": 6,
    "player": "Logan Nettles",
-   "archetype": null,
-   "refs": [
-    "https://magic.gg/news/players-tour-online-3-final-standings"
-   ]
+   "archetype": "Temur Reclamation"
   },
   {
    "place": 7,
    "player": "Ben Stark",
-   "archetype": null,
-   "refs": [
-    "https://magic.gg/news/players-tour-online-3-final-standings"
-   ]
+   "archetype": "Yorion Orzhov Blink"
   },
   {
    "place": 8,
    "player": "Joshua Chan",
-   "archetype": null,
-   "refs": [
-    "https://magic.gg/news/players-tour-online-3-final-standings"
-   ]
+   "archetype": "Rakdos Sacrifice"
   }
  ],
  "decks": [
@@ -75,14 +51,14 @@
    "title": "Players Tour Online 3: Jund Sacrifice",
    "main": [
     [
-     4,
-     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
-     "Cauldron Familiar"
+     2,
+     "9ae669dd-7e60-4649-b96e-35da28be641a",
+     "Korvold, Fae-Cursed King"
     ],
     [
      4,
-     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
-     "Mayhem Devil"
+     "3adbd963-e85d-4569-963a-4472594f06f9",
+     "Woe Strider"
     ],
     [
      4,
@@ -91,23 +67,8 @@
     ],
     [
      4,
-     "3adbd963-e85d-4569-963a-4472594f06f9",
-     "Woe Strider"
-    ],
-    [
-     3,
-     "9bb82829-05e8-4cdd-91e4-b837a620bfc8",
-     "Claim the Firstborn"
-    ],
-    [
-     4,
-     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
-     "Witch's Oven"
-    ],
-    [
-     4,
-     "43985bbc-a0f6-4812-984e-392bc8562633",
-     "Blood Crypt"
+     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+     "Mayhem Devil"
     ],
     [
      4,
@@ -115,29 +76,9 @@
      "Gilded Goose"
     ],
     [
-     2,
-     "9ae669dd-7e60-4649-b96e-35da28be641a",
-     "Korvold, Fae-Cursed King"
-    ],
-    [
-     1,
-     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
-     "Castle Locthwain"
-    ],
-    [
      4,
-     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
-     "Fabled Passage"
-    ],
-    [
-     3,
-     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
-     "Forest"
-    ],
-    [
-     1,
-     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
-     "Mountain"
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
     ],
     [
      3,
@@ -146,8 +87,38 @@
     ],
     [
      4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     3,
+     "9bb82829-05e8-4cdd-91e4-b837a620bfc8",
+     "Claim the Firstborn"
+    ],
+    [
+     4,
      "185d6356-8f8d-4b32-8259-b4eb0a95866c",
      "Trail of Crumbs"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
     ],
     [
      4,
@@ -160,26 +131,21 @@
      "Overgrown Tomb"
     ],
     [
-     3,
-     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
-     "Swamp"
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
     ]
    ],
    "side": [
     [
-     4,
-     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
-     "Duress"
-    ],
-    [
      1,
      "9ae669dd-7e60-4649-b96e-35da28be641a",
      "Korvold, Fae-Cursed King"
-    ],
-    [
-     4,
-     "acdbaa99-18c9-4aa1-8797-69837ca7d8f5",
-     "Rotting Regisaur"
     ],
     [
      2,
@@ -188,13 +154,23 @@
     ],
     [
      4,
+     "acdbaa99-18c9-4aa1-8797-69837ca7d8f5",
+     "Rotting Regisaur"
+    ],
+    [
+     4,
      "92d95e12-fa51-4360-88e4-9078ccc5d8d3",
      "Cindervines"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
     ]
    ],
    "limited": false,
-   "source_url": "https://magic.gg/events/players-tour-online-3",
-   "source": "magic.gg",
+   "source_url": "https://mtgtop8.com/event?e=26182&d=398506&f=ST",
+   "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
@@ -215,9 +191,9 @@
      "Uro, Titan of Nature's Wrath"
     ],
     [
-     4,
-     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
-     "Aether Gust"
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
     ],
     [
      4,
@@ -235,19 +211,14 @@
      "Mystical Dispute"
     ],
     [
-     2,
-     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
-     "Negate"
-    ],
-    [
      4,
      "713332c1-5bd8-400f-bfff-c1ca0697a043",
      "Opt"
     ],
     [
      4,
-     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
-     "Shark Typhoon"
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
     ],
     [
      4,
@@ -255,24 +226,19 @@
      "Wilderness Reclamation"
     ],
     [
-     2,
-     "393a254f-be31-431a-9341-a51286f8cbce",
-     "Blast Zone"
-    ],
-    [
      4,
-     "20283c4a-f1f0-42f0-bc08-6da87474426b",
-     "Breeding Pool"
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
     ],
     [
-     3,
-     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
-     "Castle Vantress"
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
     ],
     [
      2,
-     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
-     "Fabled Passage"
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
     ],
     [
      2,
@@ -281,8 +247,28 @@
     ],
     [
      2,
-     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
-     "Island"
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     3,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
     ],
     [
      4,
@@ -290,22 +276,17 @@
      "Ketria Triome"
     ],
     [
-     1,
-     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
-     "Mountain"
-    ],
-    [
      4,
      "17039058-822d-409f-938c-b727a366ba63",
      "Steam Vents"
-    ],
-    [
-     4,
-     "16052b52-ade1-406f-a06b-ce7ea607fb63",
-     "Stomping Ground"
     ]
    ],
    "side": [
+    [
+     1,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
     [
      1,
      "3407fe41-fdd3-4119-8f70-4bc4590a379f",
@@ -313,18 +294,13 @@
     ],
     [
      1,
-     "ee302659-59ed-4eef-babe-451b9ccf7f14",
-     "Uro, Titan of Nature's Wrath"
-    ],
-    [
-     3,
-     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
-     "Bonecrusher Giant // Stomp"
+     "a2cb30d7-c0a9-4f79-bc19-fc88c4986725",
+     "Chemister's Insight"
     ],
     [
      1,
-     "a2cb30d7-c0a9-4f79-bc19-fc88c4986725",
-     "Chemister's Insight"
+     "4d67357c-5939-45c8-a656-aaf76728a5a6",
+     "Nightpack Ambusher"
     ],
     [
      2,
@@ -337,9 +313,9 @@
      "Disdainful Stroke"
     ],
     [
-     1,
-     "4d67357c-5939-45c8-a656-aaf76728a5a6",
-     "Nightpack Ambusher"
+     3,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
     ],
     [
      4,
@@ -348,8 +324,8 @@
     ]
    ],
    "limited": false,
-   "source_url": "https://magic.gg/events/players-tour-online-3",
-   "source": "magic.gg",
+   "source_url": "https://mtgtop8.com/event?e=26182&d=398452&f=ST",
+   "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
@@ -360,14 +336,54 @@
   {
    "player": "Iurii Babych",
    "placing": 3,
-   "archetype": "Sultai Ramp",
+   "archetype": "Sultai Control",
    "format": "Standard",
-   "title": "Players Tour Online 3: Sultai Ramp",
+   "title": "Players Tour Online 3: Sultai Control",
    "main": [
+    [
+     4,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
     [
      4,
      "ee302659-59ed-4eef-babe-451b9ccf7f14",
      "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     1,
+     "bf5f348e-d748-48e2-b483-740109e71176",
+     "Eat to Extinction"
+    ],
+    [
+     2,
+     "afb278f1-0e21-4f6d-96bb-c34aa3ef96b0",
+     "Tyrant's Scorn"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     1,
+     "1267dfda-eb1a-4963-9fe3-fa619d924d7a",
+     "Agonizing Remorse"
+    ],
+    [
+     2,
+     "0a11a3a8-ee5f-4caf-bf84-c8248e07c825",
+     "Extinction Event"
+    ],
+    [
+     4,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     4,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
     ],
     [
      1,
@@ -376,13 +392,53 @@
     ],
     [
      1,
-     "1267dfda-eb1a-4963-9fe3-fa619d924d7a",
-     "Agonizing Remorse"
+     "75d56a0a-2f64-4e80-b83e-85942d3e6dd7",
+     "Tamiyo, Collector of Tales"
+    ],
+    [
+     2,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     2,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     1,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     1,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
     ],
     [
      4,
-     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
-     "Growth Spiral"
+     "fdd46004-eaba-4024-8687-39b23dc6a58c",
+     "Zagoth Triome"
     ],
     [
      4,
@@ -395,89 +451,9 @@
      "Fabled Passage"
     ],
     [
-     3,
-     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
-     "Forest"
-    ],
-    [
-     2,
-     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
-     "Island"
-    ],
-    [
      4,
      "975ec9a3-6f20-4177-8211-82526e092538",
      "Overgrown Tomb"
-    ],
-    [
-     2,
-     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
-     "Swamp"
-    ],
-    [
-     2,
-     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
-     "Narset, Parter of Veils"
-    ],
-    [
-     4,
-     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
-     "Hydroid Krasis"
-    ],
-    [
-     1,
-     "75d56a0a-2f64-4e80-b83e-85942d3e6dd7",
-     "Tamiyo, Collector of Tales"
-    ],
-    [
-     2,
-     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
-     "Nissa, Who Shakes the World"
-    ],
-    [
-     4,
-     "5c6c8fe7-3520-423b-a224-1c0af516871a",
-     "Casualties of War"
-    ],
-    [
-     1,
-     "bf5f348e-d748-48e2-b483-740109e71176",
-     "Eat to Extinction"
-    ],
-    [
-     1,
-     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
-     "Temple of Mystery"
-    ],
-    [
-     2,
-     "0a11a3a8-ee5f-4caf-bf84-c8248e07c825",
-     "Extinction Event"
-    ],
-    [
-     4,
-     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
-     "Thought Erasure"
-    ],
-    [
-     4,
-     "fdd46004-eaba-4024-8687-39b23dc6a58c",
-     "Zagoth Triome"
-    ],
-    [
-     1,
-     "dc55421f-dee8-4263-9df0-2365df5f14bb",
-     "Temple of Malady"
-    ],
-    [
-     2,
-     "afb278f1-0e21-4f6d-96bb-c34aa3ef96b0",
-     "Tyrant's Scorn"
-    ],
-    [
-     3,
-     "fc9ec820-4245-4a96-b009-5308a818ca58",
-     "Watery Grave"
     ]
    ],
    "side": [
@@ -488,38 +464,18 @@
     ],
     [
      1,
-     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
-     "Duress"
-    ],
-    [
-     2,
-     "77b6c3bb-bd05-4547-8f3e-9c50879973f1",
-     "Wilt"
-    ],
-    [
-     1,
      "0a11a3a8-ee5f-4caf-bf84-c8248e07c825",
      "Extinction Event"
     ],
     [
      1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
      "50863075-a30b-4238-8e31-5af32a39d886",
      "Chevill, Bane of Monsters"
-    ],
-    [
-     2,
-     "5f089ac6-9e92-4ec2-bf46-a0b08d1e2979",
-     "Thought Distortion"
-    ],
-    [
-     3,
-     "77eafe49-b9c5-461d-89c5-cec217dd2974",
-     "Disfigure"
-    ],
-    [
-     2,
-     "67ee7c8b-afcc-4f09-a184-3db01f2ab175",
-     "Enter the God-Eternals"
     ],
     [
      1,
@@ -530,29 +486,49 @@
      1,
      "29e9cf1c-a6bd-4bee-9000-ac1b4e19d6b0",
      "Ritual of Soot"
+    ],
+    [
+     2,
+     "67ee7c8b-afcc-4f09-a184-3db01f2ab175",
+     "Enter the God-Eternals"
+    ],
+    [
+     2,
+     "5f089ac6-9e92-4ec2-bf46-a0b08d1e2979",
+     "Thought Distortion"
+    ],
+    [
+     2,
+     "77b6c3bb-bd05-4547-8f3e-9c50879973f1",
+     "Wilt"
+    ],
+    [
+     3,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
     ]
    ],
    "limited": false,
-   "source_url": "https://magic.gg/events/players-tour-online-3",
-   "source": "magic.gg",
+   "source_url": "https://mtgtop8.com/event?e=26182&d=398453&f=ST",
+   "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
+   "family": "control",
    "family_source": "keyword",
    "player_id": "iurii-babych"
   },
   {
    "player": "Dennis Chan",
    "placing": 4,
-   "archetype": "Bant Ramp",
+   "archetype": "Bant Control",
    "format": "Standard",
-   "title": "Players Tour Online 3: Bant Ramp",
+   "title": "Players Tour Online 3: Bant Control",
    "main": [
     [
-     3,
-     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
-     "Hydroid Krasis"
+     2,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
     ],
     [
      3,
@@ -561,8 +537,38 @@
     ],
     [
      3,
-     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
-     "Nissa, Who Shakes the World"
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     3,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     2,
+     "2ffc7509-c7ce-44c4-a8cf-90ed161b5d10",
+     "Shatter the Sky"
+    ],
+    [
+     2,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     3,
+     "40c88392-2aa7-4e12-86a4-8d680219e670",
+     "Elspeth Conquers Death"
     ],
     [
      1,
@@ -571,38 +577,28 @@
     ],
     [
      3,
-     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
-     "Aether Gust"
-    ],
-    [
-     3,
-     "40c88392-2aa7-4e12-86a4-8d680219e670",
-     "Elspeth Conquers Death"
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
     ],
     [
      4,
-     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
-     "Growth Spiral"
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
     ],
     [
      1,
-     "48390b8d-db41-48a5-9bac-316660ab7252",
-     "Mystical Dispute"
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     1,
+     "e521322b-0e83-458c-8936-7021a80ee279",
+     "Temple of Plenty"
     ],
     [
      2,
-     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
-     "Shark Typhoon"
-    ],
-    [
-     4,
-     "20283c4a-f1f0-42f0-bc08-6da87474426b",
-     "Breeding Pool"
-    ],
-    [
-     4,
-     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
-     "Fabled Passage"
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
     ],
     [
      2,
@@ -616,43 +612,13 @@
     ],
     [
      3,
-     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
-     "Ketria Triome"
-    ],
-    [
-     4,
-     "ae7604bb-4818-45a3-960c-cf3d83f15964",
-     "Teferi, Time Raveler"
-    ],
-    [
-     2,
-     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
-     "Plains"
-    ],
-    [
-     1,
-     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
-     "Temple of Mystery"
-    ],
-    [
-     3,
      "89f43e27-790b-4ca1-8ba7-0882b31e0783",
      "Temple of Enlightenment"
     ],
     [
-     1,
-     "e521322b-0e83-458c-8936-7021a80ee279",
-     "Temple of Plenty"
-    ],
-    [
-     2,
-     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
-     "Brazen Borrower // Petty Theft"
-    ],
-    [
-     4,
-     "f413a83d-a40d-434c-b20a-4c707c0527fa",
-     "Temple Garden"
+     3,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
     ],
     [
      3,
@@ -660,16 +626,26 @@
      "Hallowed Fountain"
     ],
     [
-     2,
-     "2ffc7509-c7ce-44c4-a8cf-90ed161b5d10",
-     "Shatter the Sky"
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
     ]
    ],
    "side": [
     [
-     4,
-     "d9167046-7908-4d16-8cc1-3eb02d1ba547",
-     "Glass Casket"
+     1,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
     ],
     [
      2,
@@ -678,13 +654,8 @@
     ],
     [
      1,
-     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
-     "Brazen Borrower // Petty Theft"
-    ],
-    [
-     3,
-     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
-     "Dovin's Veto"
+     "2ffc7509-c7ce-44c4-a8cf-90ed161b5d10",
+     "Shatter the Sky"
     ],
     [
      2,
@@ -692,23 +663,28 @@
      "Dream Trawler"
     ],
     [
-     1,
-     "2ffc7509-c7ce-44c4-a8cf-90ed161b5d10",
-     "Shatter the Sky"
-    ],
-    [
      2,
      "e7564d66-767c-4cd9-a5f0-0f2488a4a74b",
      "Heliod's Intervention"
+    ],
+    [
+     3,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     4,
+     "d9167046-7908-4d16-8cc1-3eb02d1ba547",
+     "Glass Casket"
     ]
    ],
    "limited": false,
-   "source_url": "https://magic.gg/events/players-tour-online-3",
-   "source": "magic.gg",
+   "source_url": "https://mtgtop8.com/event?e=26182&d=398454&f=ST",
+   "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
+   "family": "control",
    "family_source": "keyword",
    "player_id": "dennis-chan"
   },
@@ -720,24 +696,9 @@
    "title": "Players Tour Online 3: Jund Sacrifice",
    "main": [
     [
-     4,
-     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
-     "Cauldron Familiar"
-    ],
-    [
-     4,
-     "f2f09757-1931-47c0-a5f0-39280445489d",
-     "Gilded Goose"
-    ],
-    [
      1,
      "9ae669dd-7e60-4649-b96e-35da28be641a",
      "Korvold, Fae-Cursed King"
-    ],
-    [
-     4,
-     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
-     "Mayhem Devil"
     ],
     [
      3,
@@ -750,14 +711,29 @@
      "Woe Strider"
     ],
     [
-     1,
-     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
-     "Vraska, Golgari Queen"
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     4,
+     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+     "Mayhem Devil"
     ],
     [
      3,
      "2bd111bb-ce02-414c-b5b7-e0e037d8d96b",
      "Bolas's Citadel"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
     ],
     [
      4,
@@ -770,19 +746,14 @@
      "Trail of Crumbs"
     ],
     [
-     4,
-     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
-     "Witch's Oven"
+     1,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
     ],
     [
-     4,
-     "43985bbc-a0f6-4812-984e-392bc8562633",
-     "Blood Crypt"
-    ],
-    [
-     4,
-     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
-     "Fabled Passage"
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
     ],
     [
      3,
@@ -790,9 +761,9 @@
      "Forest"
     ],
     [
-     1,
-     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
-     "Mountain"
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
     ],
     [
      4,
@@ -808,6 +779,11 @@
      4,
      "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
      "Swamp"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
     ]
    ],
    "side": [
@@ -820,21 +796,6 @@
      1,
      "131096a3-2d53-4ec2-96d3-fcb58e698a13",
      "Vraska, Golgari Queen"
-    ],
-    [
-     3,
-     "1267dfda-eb1a-4963-9fe3-fa619d924d7a",
-     "Agonizing Remorse"
-    ],
-    [
-     3,
-     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
-     "Duress"
-    ],
-    [
-     2,
-     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
-     "Lava Coil"
     ],
     [
      1,
@@ -848,13 +809,28 @@
     ],
     [
      2,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     2,
      "8c0b9596-c44f-44fb-89c9-056da0db33d3",
      "The Akroan War"
+    ],
+    [
+     3,
+     "1267dfda-eb1a-4963-9fe3-fa619d924d7a",
+     "Agonizing Remorse"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
     ]
    ],
    "limited": false,
-   "source_url": "https://magic.gg/events/players-tour-online-3",
-   "source": "magic.gg",
+   "source_url": "https://mtgtop8.com/event?e=26182&d=398458&f=ST",
+   "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
@@ -880,6 +856,16 @@
      "Aether Gust"
     ],
     [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
      4,
      "af6f771f-5154-4fb3-8ed4-768d71eea568",
      "Expansion // Explosion"
@@ -890,24 +876,9 @@
      "Growth Spiral"
     ],
     [
-     2,
-     "48390b8d-db41-48a5-9bac-316660ab7252",
-     "Mystical Dispute"
-    ],
-    [
-     2,
-     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
-     "Negate"
-    ],
-    [
      4,
      "713332c1-5bd8-400f-bfff-c1ca0697a043",
      "Opt"
-    ],
-    [
-     4,
-     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
-     "Shark Typhoon"
     ],
     [
      2,
@@ -920,24 +891,19 @@
      "Wilderness Reclamation"
     ],
     [
-     2,
-     "393a254f-be31-431a-9341-a51286f8cbce",
-     "Blast Zone"
-    ],
-    [
      4,
-     "20283c4a-f1f0-42f0-bc08-6da87474426b",
-     "Breeding Pool"
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
     ],
     [
-     3,
-     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
-     "Castle Vantress"
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
     ],
     [
-     4,
-     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
-     "Fabled Passage"
+     1,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
     ],
     [
      2,
@@ -950,14 +916,9 @@
      "Island"
     ],
     [
-     4,
-     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
-     "Ketria Triome"
-    ],
-    [
-     1,
-     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
-     "Mountain"
+     2,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
     ],
     [
      3,
@@ -970,36 +931,36 @@
      "Stomping Ground"
     ],
     [
-     1,
-     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
-     "Temple of Epiphany"
+     3,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
     ]
    ],
    "side": [
     [
+     1,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
      2,
      "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
      "Aether Gust"
-    ],
-    [
-     2,
-     "fedb1947-9fa5-4655-8d02-b370fa63dd16",
-     "Commence the Endgame"
-    ],
-    [
-     1,
-     "b685757b-521e-4353-a233-97052359723d",
-     "Questing Beast"
-    ],
-    [
-     3,
-     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
-     "Scorching Dragonfire"
-    ],
-    [
-     2,
-     "a8fdbcdf-479d-4582-9ad5-9fbd4c740c29",
-     "Spectral Sailor"
     ],
     [
      2,
@@ -1008,18 +969,33 @@
     ],
     [
      1,
-     "ee302659-59ed-4eef-babe-451b9ccf7f14",
-     "Uro, Titan of Nature's Wrath"
+     "b685757b-521e-4353-a233-97052359723d",
+     "Questing Beast"
     ],
     [
      2,
      "77b6c3bb-bd05-4547-8f3e-9c50879973f1",
      "Wilt"
+    ],
+    [
+     2,
+     "fedb1947-9fa5-4655-8d02-b370fa63dd16",
+     "Commence the Endgame"
+    ],
+    [
+     2,
+     "a8fdbcdf-479d-4582-9ad5-9fbd4c740c29",
+     "Spectral Sailor"
+    ],
+    [
+     3,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
     ]
    ],
    "limited": false,
-   "source_url": "https://magic.gg/events/players-tour-online-3",
-   "source": "magic.gg",
+   "source_url": "https://mtgtop8.com/event?e=26182&d=398456&f=ST",
+   "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
@@ -1030,14 +1006,19 @@
   {
    "player": "Ben Stark",
    "placing": 7,
-   "archetype": "Orzhov Yorion",
+   "archetype": "Orzhov DOOM",
    "format": "Standard",
-   "title": "Players Tour Online 3: Orzhov Yorion",
+   "title": "Players Tour Online 3: Orzhov DOOM",
    "main": [
     [
+     3,
+     "e15504a7-2b67-4185-b916-172145f10b19",
+     "Yorion, Sky Nomad"
+    ],
+    [
      4,
-     "2f807301-37df-4724-871a-08e3512b07b3",
-     "Burglar Rat"
+     "6bb60f1f-9295-41ce-bdcd-3fe67f8e175c",
+     "Yarok's Fenlurker"
     ],
     [
      4,
@@ -1046,38 +1027,8 @@
     ],
     [
      4,
-     "6bb60f1f-9295-41ce-bdcd-3fe67f8e175c",
-     "Yarok's Fenlurker"
-    ],
-    [
-     3,
-     "e15504a7-2b67-4185-b916-172145f10b19",
-     "Yorion, Sky Nomad"
-    ],
-    [
-     2,
-     "faf296b0-59e5-4ec9-9912-e5e21c0ce9f5",
-     "Elspeth, Sun's Nemesis"
-    ],
-    [
-     3,
-     "7dd4a1a1-d5f4-4ac7-a9f6-34af411f070b",
-     "Kaya, Orzhov Usurper"
-    ],
-    [
-     4,
-     "1267dfda-eb1a-4963-9fe3-fa619d924d7a",
-     "Agonizing Remorse"
-    ],
-    [
-     4,
-     "e2baf24c-7055-431d-8e96-ba5ff2ef91e1",
-     "Doom Foretold"
-    ],
-    [
-     3,
-     "40c88392-2aa7-4e12-86a4-8d680219e670",
-     "Elspeth Conquers Death"
+     "2f807301-37df-4724-871a-08e3512b07b3",
+     "Burglar Rat"
     ],
     [
      3,
@@ -1091,8 +1042,13 @@
     ],
     [
      4,
-     "8b3febb9-0597-46af-b005-982f1a31c83e",
-     "Oath of Kaya"
+     "1267dfda-eb1a-4963-9fe3-fa619d924d7a",
+     "Agonizing Remorse"
+    ],
+    [
+     3,
+     "40c88392-2aa7-4e12-86a4-8d680219e670",
+     "Elspeth Conquers Death"
     ],
     [
      4,
@@ -1100,9 +1056,39 @@
      "Treacherous Blessing"
     ],
     [
+     4,
+     "8b3febb9-0597-46af-b005-982f1a31c83e",
+     "Oath of Kaya"
+    ],
+    [
+     4,
+     "e2baf24c-7055-431d-8e96-ba5ff2ef91e1",
+     "Doom Foretold"
+    ],
+    [
+     2,
+     "faf296b0-59e5-4ec9-9912-e5e21c0ce9f5",
+     "Elspeth, Sun's Nemesis"
+    ],
+    [
+     3,
+     "7dd4a1a1-d5f4-4ac7-a9f6-34af411f070b",
+     "Kaya, Orzhov Usurper"
+    ],
+    [
+     1,
+     "ec2b3779-55f7-4169-aa66-6312fb52721f",
+     "Indatha Triome"
+    ],
+    [
      2,
      "f8f4fc60-725d-46d8-8e8f-e68e00d20589",
      "Castle Ardenvale"
+    ],
+    [
+     2,
+     "00625242-9348-4ef4-b975-f2ac82fee21d",
+     "Savai Triome"
     ],
     [
      3,
@@ -1111,8 +1097,8 @@
     ],
     [
      4,
-     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
-     "Fabled Passage"
+     "e6e6fce8-0f6a-4b84-865e-d4e4a4182f9f",
+     "Temple of Silence"
     ],
     [
      4,
@@ -1120,9 +1106,9 @@
      "Godless Shrine"
     ],
     [
-     1,
-     "ec2b3779-55f7-4169-aa66-6312fb52721f",
-     "Indatha Triome"
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
     ],
     [
      6,
@@ -1130,22 +1116,17 @@
      "Plains"
     ],
     [
-     2,
-     "00625242-9348-4ef4-b975-f2ac82fee21d",
-     "Savai Triome"
-    ],
-    [
      9,
      "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
      "Swamp"
-    ],
-    [
-     4,
-     "e6e6fce8-0f6a-4b84-865e-d4e4a4182f9f",
-     "Temple of Silence"
     ]
    ],
    "side": [
+    [
+     1,
+     "e15504a7-2b67-4185-b916-172145f10b19",
+     "Yorion, Sky Nomad"
+    ],
     [
      1,
      "d9167046-7908-4d16-8cc1-3eb02d1ba547",
@@ -1157,29 +1138,24 @@
      "Despark"
     ],
     [
-     4,
-     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
-     "Duress"
-    ],
-    [
      3,
      "bc8de6c7-c69d-4add-8f25-825d945874f9",
      "Kaya's Wrath"
     ],
     [
      4,
-     "acdbaa99-18c9-4aa1-8797-69837ca7d8f5",
-     "Rotting Regisaur"
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
     ],
     [
-     1,
-     "e15504a7-2b67-4185-b916-172145f10b19",
-     "Yorion, Sky Nomad"
+     4,
+     "acdbaa99-18c9-4aa1-8797-69837ca7d8f5",
+     "Rotting Regisaur"
     ]
    ],
    "limited": false,
-   "source_url": "https://magic.gg/events/players-tour-online-3",
-   "source": "magic.gg",
+   "source_url": "https://mtgtop8.com/event?e=26182&d=398457&f=ST",
+   "source": "MTGTop8",
    "n_main": 80,
    "n_side": 15,
    "fidelity": "complete",
@@ -1190,19 +1166,19 @@
   {
    "player": "Joshua Chan",
    "placing": 8,
-   "archetype": "Rakdos Sacrifice",
+   "archetype": "Rakdos Aggro",
    "format": "Standard",
-   "title": "Players Tour Online 3: Rakdos Sacrifice",
+   "title": "Players Tour Online 3: Rakdos Aggro",
    "main": [
     [
      4,
-     "acdbaa99-18c9-4aa1-8797-69837ca7d8f5",
-     "Rotting Regisaur"
+     "d254514b-0688-4f05-9473-3090a2ce7ced",
+     "Dreadhorde Butcher"
     ],
     [
      4,
-     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
-     "Cauldron Familiar"
+     "76ae3779-c821-4cd3-8d0f-8c42d1206ce4",
+     "Gutterbones"
     ],
     [
      4,
@@ -1215,6 +1191,31 @@
      "Priest of Forgotten Gods"
     ],
     [
+     4,
+     "acdbaa99-18c9-4aa1-8797-69837ca7d8f5",
+     "Rotting Regisaur"
+    ],
+    [
+     4,
+     "3adbd963-e85d-4569-963a-4472594f06f9",
+     "Woe Strider"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "9bb82829-05e8-4cdd-91e4-b837a620bfc8",
+     "Claim the Firstborn"
+    ],
+    [
      2,
      "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
      "Castle Locthwain"
@@ -1226,13 +1227,8 @@
     ],
     [
      4,
-     "d254514b-0688-4f05-9473-3090a2ce7ced",
-     "Dreadhorde Butcher"
-    ],
-    [
-     4,
-     "3adbd963-e85d-4569-963a-4472594f06f9",
-     "Woe Strider"
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
     ],
     [
      6,
@@ -1240,51 +1236,31 @@
      "Mountain"
     ],
     [
-     4,
-     "9bb82829-05e8-4cdd-91e4-b837a620bfc8",
-     "Claim the Firstborn"
-    ],
-    [
-     4,
-     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
-     "Witch's Oven"
-    ],
-    [
      8,
      "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
      "Swamp"
-    ],
-    [
-     4,
-     "43985bbc-a0f6-4812-984e-392bc8562633",
-     "Blood Crypt"
-    ],
-    [
-     4,
-     "76ae3779-c821-4cd3-8d0f-8c42d1206ce4",
-     "Gutterbones"
     ]
    ],
    "side": [
-    [
-     3,
-     "1267dfda-eb1a-4963-9fe3-fa619d924d7a",
-     "Agonizing Remorse"
-    ],
-    [
-     2,
-     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
-     "Duress"
-    ],
     [
      1,
      "b17f4960-9603-4a81-8dc8-e09e8b822357",
      "Noxious Grasp"
     ],
     [
+     1,
+     "f0587c55-06c1-4930-a62e-668f37464ce9",
+     "Jegantha, the Wellspring"
+    ],
+    [
      2,
      "d14f313c-fea6-49c4-8197-5b74ee584a6b",
      "Scorching Dragonfire"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
     ],
     [
      2,
@@ -1302,18 +1278,18 @@
      "Redcap Melee"
     ],
     [
-     1,
-     "f0587c55-06c1-4930-a62e-668f37464ce9",
-     "Jegantha, the Wellspring"
+     3,
+     "1267dfda-eb1a-4963-9fe3-fa619d924d7a",
+     "Agonizing Remorse"
     ]
    ],
    "limited": false,
-   "source_url": "https://magic.gg/events/players-tour-online-3",
-   "source": "magic.gg",
+   "source_url": "https://mtgtop8.com/event?e=26182&d=398455&f=ST",
+   "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
+   "family": "aggro",
    "family_source": "keyword",
    "player_id": "joshua-chan"
   }

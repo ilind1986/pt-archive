@@ -63,10 +63,6 @@
    {
     "event_id": "2016-pt-shadows-over-innistrad",
     "place": 5
-   },
-   {
-    "event_id": "2018-pt-dominaria",
-    "place": 5
    }
   ]
  },
@@ -120,16 +116,16 @@
     "place": 1
    },
    {
-    "event_id": "2017-pt-ixalan",
-    "place": 6
+    "event_id": "2019-mythic-championship-vi",
+    "place": 2
    },
    {
     "event_id": "2019-mythic-championship-vii",
     "place": 5
    },
    {
-    "event_id": "2020-season-grand-finals",
-    "place": 1
+    "event_id": "2020-players-tour-europe-series-1",
+    "place": 3
    }
   ]
  },
@@ -167,12 +163,20 @@
     "place": 1
    },
    {
+    "event_id": "2019-mythic-championship-v",
+    "place": 4
+   },
+   {
+    "event_id": "2020-mythic-invitational-2020",
+    "place": 2
+   },
+   {
     "event_id": "2020-players-tour-online-4-series-2",
     "place": 3
    },
    {
     "event_id": "2020-season-grand-finals",
-    "place": 4
+    "place": 3
    },
    {
     "event_id": "2020-zendikar-rising-championship",
@@ -180,50 +184,7 @@
    },
    {
     "event_id": "2023-pt-phyrexia",
-    "place": 6
-   }
-  ]
- },
- {
-  "id": "kai-budde",
-  "name": "Kai Budde",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "1999-world-championships",
-    "place": 1
-   },
-   {
-    "event_id": "2000-pt-chicago",
-    "place": 1
-   },
-   {
-    "event_id": "2001-pt-barcelona",
-    "place": 1
-   },
-   {
-    "event_id": "2001-pt-new-orleans",
-    "place": 1
-   },
-   {
-    "event_id": "2002-pt-nice",
-    "place": 5
-   },
-   {
-    "event_id": "2003-pt-chicago",
-    "place": 1
-   },
-   {
-    "event_id": "2010-pt-amsterdam",
     "place": 8
-   },
-   {
-    "event_id": "2019-mythic-championship-iii",
-    "place": 4
-   },
-   {
-    "event_id": "2023-pt-the-lord-of-the-rings",
-    "place": 7
    }
   ]
  },
@@ -263,6 +224,65 @@
    {
     "event_id": "2016-pt-shadows-over-innistrad",
     "place": 7
+   },
+   {
+    "event_id": "2018-pt-guilds-of-ravnica",
+    "place": 2
+   },
+   {
+    "event_id": "2019-mythic-championship-i",
+    "place": 4
+   },
+   {
+    "event_id": "2020-mythic-invitational-2020",
+    "place": 6
+   }
+  ]
+ },
+ {
+  "id": "ken-yukuhiro",
+  "name": "Ken Yukuhiro",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2012-pt-avacyn-restored",
+    "place": 4
+   },
+   {
+    "event_id": "2016-pt-eldritch-moon",
+    "place": 6
+   },
+   {
+    "event_id": "2017-pt-amonkhet",
+    "place": 3
+   },
+   {
+    "event_id": "2018-pt-rivals-of-ixalan",
+    "place": 4
+   },
+   {
+    "event_id": "2019-mythic-championship-iii",
+    "place": 5
+   },
+   {
+    "event_id": "2019-mythic-championship-v",
+    "place": 7
+   },
+   {
+    "event_id": "2020-mythic-invitational-2020",
+    "place": 8
+   },
+   {
+    "event_id": "2020-players-tour-asia-pacific-series-1",
+    "place": 2
+   },
+   {
+    "event_id": "2025-pt-final-fantasy",
+    "place": 1
+   },
+   {
+    "event_id": "2026-pt-marvel-super-heroes",
+    "place": 7
    }
   ]
  },
@@ -284,12 +304,20 @@
     "place": 8
    },
    {
+    "event_id": "2017-pt-ixalan",
+    "place": 1
+   },
+   {
     "event_id": "2019-mythic-championship-vii",
     "place": 6
    },
    {
+    "event_id": "2020-mythic-invitational-2020",
+    "place": 1
+   },
+   {
     "event_id": "2020-season-grand-finals",
-    "place": 3
+    "place": 7
    },
    {
     "event_id": "2021-strixhaven-championship",
@@ -302,6 +330,127 @@
    {
     "event_id": "2024-pt-murders-at-karlov-manor",
     "place": 1
+   }
+  ]
+ },
+ {
+  "id": "kai-budde",
+  "name": "Kai Budde",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1999-world-championships",
+    "place": 1
+   },
+   {
+    "event_id": "2000-pt-chicago",
+    "place": 1
+   },
+   {
+    "event_id": "2001-pt-barcelona",
+    "place": 1
+   },
+   {
+    "event_id": "2001-pt-new-orleans",
+    "place": 1
+   },
+   {
+    "event_id": "2002-pt-nice",
+    "place": 5
+   },
+   {
+    "event_id": "2003-pt-chicago",
+    "place": 1
+   },
+   {
+    "event_id": "2010-pt-amsterdam",
+    "place": 8
+   },
+   {
+    "event_id": "2019-mythic-championship-iii",
+    "place": 3
+   },
+   {
+    "event_id": "2023-pt-the-lord-of-the-rings",
+    "place": 8
+   }
+  ]
+ },
+ {
+  "id": "javier-dominguez",
+  "name": "Javier Domínguez",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2018-pt-rivals-of-ixalan",
+    "place": 5
+   },
+   {
+    "event_id": "2019-mythic-championship-ii",
+    "place": 7
+   },
+   {
+    "event_id": "2019-mythic-championship-v",
+    "place": 1
+   },
+   {
+    "event_id": "2019-mythic-championship-vii",
+    "place": 3
+   },
+   {
+    "event_id": "2021-kaldheim-championship",
+    "place": 3
+   },
+   {
+    "event_id": "2023-pt-march-of-the-machine",
+    "place": 5
+   },
+   {
+    "event_id": "2023-pt-the-lord-of-the-rings",
+    "place": 5
+   },
+   {
+    "event_id": "2024-pt-modern-horizons-3",
+    "place": 7
+   }
+  ]
+ },
+ {
+  "id": "shota-yasooka",
+  "name": "Shota Yasooka",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2015-pt-dragons-of-tarkir",
+    "place": 2
+   },
+   {
+    "event_id": "2016-pt-kaladesh",
+    "place": 1
+   },
+   {
+    "event_id": "2016-pt-shadows-over-innistrad",
+    "place": 4
+   },
+   {
+    "event_id": "2019-mythic-championship-iii",
+    "place": 7
+   },
+   {
+    "event_id": "2020-players-tour-asia-pacific-series-1",
+    "place": 5
+   },
+   {
+    "event_id": "2021-kaldheim-championship",
+    "place": 7
+   },
+   {
+    "event_id": "2022-new-capenna-championship",
+    "place": 8
+   },
+   {
+    "event_id": "2023-pt-phyrexia",
+    "place": 5
    }
   ]
  },
@@ -341,37 +490,68 @@
   ]
  },
  {
-  "id": "shota-yasooka",
-  "name": "Shota Yasooka",
+  "id": "lee-shi-tian",
+  "name": "Lee Shi Tian",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2015-pt-dragons-of-tarkir",
-    "place": 2
-   },
-   {
-    "event_id": "2016-pt-kaladesh",
-    "place": 1
-   },
-   {
-    "event_id": "2016-pt-shadows-over-innistrad",
+    "event_id": "2012-pt-return-to-ravnica",
     "place": 4
    },
    {
-    "event_id": "2019-mythic-championship-iii",
-    "place": 3
+    "event_id": "2014-pt-born-of-the-gods",
+    "place": 5
    },
    {
-    "event_id": "2021-kaldheim-championship",
-    "place": 7
-   },
-   {
-    "event_id": "2022-new-capenna-championship",
+    "event_id": "2014-pt-khans-of-tarkir",
     "place": 8
    },
    {
-    "event_id": "2023-pt-phyrexia",
+    "event_id": "2015-pt-fate-reforged",
+    "place": 8
+   },
+   {
+    "event_id": "2016-pt-kaladesh",
+    "place": 7
+   },
+   {
+    "event_id": "2019-mythic-championship-v",
+    "place": 6
+   },
+   {
+    "event_id": "2020-players-tour-asia-pacific-series-1",
+    "place": 7
+   }
+  ]
+ },
+ {
+  "id": "andrea-mengucci",
+  "name": "Andrea Mengucci",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2014-pt-journey-into-nyx",
+    "place": 6
+   },
+   {
+    "event_id": "2016-pt-shadows-over-innistrad",
+    "place": 2
+   },
+   {
+    "event_id": "2018-pt-rivals-of-ixalan",
+    "place": 8
+   },
+   {
+    "event_id": "2019-mythic-championship-v",
+    "place": 3
+   },
+   {
+    "event_id": "2019-mythic-championship-vii",
     "place": 4
+   },
+   {
+    "event_id": "2020-zendikar-rising-championship",
+    "place": 3
    }
   ]
  },
@@ -393,7 +573,7 @@
     "place": 6
    },
    {
-    "event_id": "2019-mythic-championship-vi",
+    "event_id": "2019-mythic-championship-iii",
     "place": 2
    },
    {
@@ -407,33 +587,33 @@
   ]
  },
  {
-  "id": "guillaume-wafo-tapa",
-  "name": "Guillaume Wafo-Tapa",
+  "id": "jean-emmanuel-depraz",
+  "name": "Jean-Emmanuel Depraz",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2007-pt-yokohama",
-    "place": 1
+    "event_id": "2018-pt-rivals-of-ixalan",
+    "place": 7
    },
    {
-    "event_id": "2008-pt-kuala-lumpur",
-    "place": 5
+    "event_id": "2019-mythic-championship-iii",
+    "place": 8
    },
    {
-    "event_id": "2010-pt-amsterdam",
-    "place": 5
-   },
-   {
-    "event_id": "2010-world-championships",
+    "event_id": "2019-mythic-championship-v",
     "place": 2
    },
    {
-    "event_id": "2013-pt-theros",
+    "event_id": "2020-players-tour-online-2-series-2",
+    "place": 2
+   },
+   {
+    "event_id": "2022-neon-dynasty-championship",
     "place": 5
    },
    {
-    "event_id": "2019-mythic-championship-iv",
-    "place": 3
+    "event_id": "2024-pt-murders-at-karlov-manor",
+    "place": 8
    }
   ]
  },
@@ -469,33 +649,35 @@
   ]
  },
  {
-  "id": "olivier-ruel",
-  "name": "Olivier Ruel",
-  "aliases": [],
+  "id": "raphael-levy",
+  "name": "Raphaël Lévy",
+  "aliases": [
+   "Raphael Levy"
+  ],
   "top8s": [
    {
-    "event_id": "2002-pt-osaka",
-    "place": 2
-   },
-   {
-    "event_id": "2004-pt-amsterdam",
+    "event_id": "1998-world-championships",
     "place": 4
    },
    {
-    "event_id": "2004-pt-columbus",
+    "event_id": "1999-pt-chicago",
     "place": 4
    },
    {
-    "event_id": "2005-pt-philadelphia",
+    "event_id": "2007-pt-yokohama",
+    "place": 6
+   },
+   {
+    "event_id": "2020-players-tour-finals-series-2",
+    "place": 8
+   },
+   {
+    "event_id": "2020-season-grand-finals",
     "place": 4
    },
    {
-    "event_id": "2006-pt-honolulu",
-    "place": 4
-   },
-   {
-    "event_id": "2019-mythic-championship-ii",
-    "place": 1
+    "event_id": "2021-strixhaven-championship",
+    "place": 8
    }
   ]
  },
@@ -531,29 +713,33 @@
   ]
  },
  {
-  "id": "andrea-mengucci",
-  "name": "Andrea Mengucci",
+  "id": "william-jensen",
+  "name": "William Jensen",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2014-pt-journey-into-nyx",
+    "event_id": "1999-pt-london",
     "place": 6
    },
    {
-    "event_id": "2016-pt-shadows-over-innistrad",
+    "event_id": "2003-pt-chicago",
+    "place": 8
+   },
+   {
+    "event_id": "2003-pt-venice",
+    "place": 4
+   },
+   {
+    "event_id": "2014-pt-magic-2015",
+    "place": 7
+   },
+   {
+    "event_id": "2019-mythic-championship-v",
+    "place": 8
+   },
+   {
+    "event_id": "2020-players-tour-americas-series-1",
     "place": 2
-   },
-   {
-    "event_id": "2018-pt-dominaria",
-    "place": 4
-   },
-   {
-    "event_id": "2019-mythic-championship-vii",
-    "place": 4
-   },
-   {
-    "event_id": "2020-zendikar-rising-championship",
-    "place": 3
    }
   ]
  },
@@ -639,6 +825,60 @@
   ]
  },
  {
+  "id": "christoffer-larsen",
+  "name": "Christoffer Larsen",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2020-players-tour-finals-series-2",
+    "place": 6
+   },
+   {
+    "event_id": "2020-players-tour-online-2-series-2",
+    "place": 4
+   },
+   {
+    "event_id": "2024-pt-murders-at-karlov-manor",
+    "place": 3
+   },
+   {
+    "event_id": "2026-pt-lorwyn-eclipsed",
+    "place": 1
+   },
+   {
+    "event_id": "2026-pt-secrets-of-strixhaven",
+    "place": 2
+   }
+  ]
+ },
+ {
+  "id": "eduardo-sajgalik",
+  "name": "Eduardo Sajgalik",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2012-pt-return-to-ravnica",
+    "place": 6
+   },
+   {
+    "event_id": "2017-pt-aether-revolt",
+    "place": 4
+   },
+   {
+    "event_id": "2020-players-tour-online-2-series-2",
+    "place": 5
+   },
+   {
+    "event_id": "2026-pt-lorwyn-eclipsed",
+    "place": 3
+   },
+   {
+    "event_id": "2026-pt-marvel-super-heroes",
+    "place": 5
+   }
+  ]
+ },
+ {
   "id": "eric-froehlich",
   "name": "Eric Froehlich",
   "aliases": [],
@@ -666,56 +906,29 @@
   ]
  },
  {
-  "id": "javier-dominguez",
-  "name": "Javier Domínguez",
+  "id": "guillaume-wafo-tapa",
+  "name": "Guillaume Wafo-Tapa",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2018-pt-rivals-of-ixalan",
-    "place": 3
+    "event_id": "2007-pt-yokohama",
+    "place": 1
    },
    {
-    "event_id": "2019-mythic-championship-vii",
-    "place": 3
-   },
-   {
-    "event_id": "2021-kaldheim-championship",
-    "place": 3
-   },
-   {
-    "event_id": "2023-pt-march-of-the-machine",
-    "place": 3
-   },
-   {
-    "event_id": "2024-pt-modern-horizons-3",
-    "place": 7
-   }
-  ]
- },
- {
-  "id": "jean-emmanuel-depraz",
-  "name": "Jean-Emmanuel Depraz",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2019-mythic-championship-ii",
-    "place": 7
-   },
-   {
-    "event_id": "2019-mythic-championship-v",
-    "place": 2
-   },
-   {
-    "event_id": "2020-season-grand-finals",
-    "place": 7
-   },
-   {
-    "event_id": "2022-neon-dynasty-championship",
+    "event_id": "2008-pt-kuala-lumpur",
     "place": 5
    },
    {
-    "event_id": "2024-pt-murders-at-karlov-manor",
-    "place": 8
+    "event_id": "2010-pt-amsterdam",
+    "place": 5
+   },
+   {
+    "event_id": "2010-world-championships",
+    "place": 2
+   },
+   {
+    "event_id": "2013-pt-theros",
+    "place": 5
    }
   ]
  },
@@ -774,33 +987,6 @@
   ]
  },
  {
-  "id": "ken-yukuhiro",
-  "name": "Ken Yukuhiro",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2012-pt-avacyn-restored",
-    "place": 4
-   },
-   {
-    "event_id": "2016-pt-eldritch-moon",
-    "place": 6
-   },
-   {
-    "event_id": "2017-pt-amonkhet",
-    "place": 3
-   },
-   {
-    "event_id": "2025-pt-final-fantasy",
-    "place": 1
-   },
-   {
-    "event_id": "2026-pt-marvel-super-heroes",
-    "place": 7
-   }
-  ]
- },
- {
   "id": "kenji-tsumura",
   "name": "Kenji Tsumura",
   "aliases": [],
@@ -824,33 +1010,6 @@
    {
     "event_id": "2008-world-championships",
     "place": 6
-   }
-  ]
- },
- {
-  "id": "lee-shi-tian",
-  "name": "Lee Shi Tian",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2012-pt-return-to-ravnica",
-    "place": 4
-   },
-   {
-    "event_id": "2014-pt-born-of-the-gods",
-    "place": 5
-   },
-   {
-    "event_id": "2014-pt-khans-of-tarkir",
-    "place": 8
-   },
-   {
-    "event_id": "2015-pt-fate-reforged",
-    "place": 8
-   },
-   {
-    "event_id": "2016-pt-kaladesh",
-    "place": 7
    }
   ]
  },
@@ -899,12 +1058,12 @@
     "place": 2
    },
    {
-    "event_id": "2019-mythic-championship-iii",
-    "place": 8
+    "event_id": "2018-pt-dominaria",
+    "place": 4
    },
    {
-    "event_id": "2020-season-grand-finals",
-    "place": 2
+    "event_id": "2019-mythic-championship-i",
+    "place": 5
    }
   ]
  },
@@ -936,6 +1095,33 @@
   ]
  },
  {
+  "id": "olivier-ruel",
+  "name": "Olivier Ruel",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2002-pt-osaka",
+    "place": 2
+   },
+   {
+    "event_id": "2004-pt-amsterdam",
+    "place": 4
+   },
+   {
+    "event_id": "2004-pt-columbus",
+    "place": 4
+   },
+   {
+    "event_id": "2005-pt-philadelphia",
+    "place": 4
+   },
+   {
+    "event_id": "2006-pt-honolulu",
+    "place": 4
+   }
+  ]
+ },
+ {
   "id": "olle-rade",
   "name": "Olle Råde",
   "aliases": [],
@@ -959,6 +1145,33 @@
    {
     "event_id": "1998-pt-rome",
     "place": 5
+   }
+  ]
+ },
+ {
+  "id": "owen-turtenwald",
+  "name": "Owen Turtenwald",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2013-pt-gatecrash",
+    "place": 5
+   },
+   {
+    "event_id": "2014-pt-magic-2015",
+    "place": 4
+   },
+   {
+    "event_id": "2015-pt-battle-for-zendikar",
+    "place": 5
+   },
+   {
+    "event_id": "2016-pt-eldritch-moon",
+    "place": 2
+   },
+   {
+    "event_id": "2018-pt-dominaria",
+    "place": 3
    }
   ]
  },
@@ -990,58 +1203,29 @@
   ]
  },
  {
-  "id": "paul-rietzl",
-  "name": "Paul Rietzl",
+  "id": "reid-duke",
+  "name": "Reid Duke",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2009-pt-honolulu",
-    "place": 3
+    "event_id": "2014-pt-journey-into-nyx",
+    "place": 5
    },
    {
-    "event_id": "2010-pt-amsterdam",
-    "place": 1
-   },
-   {
-    "event_id": "2011-pt-paris",
-    "place": 2
-   },
-   {
-    "event_id": "2013-pt-theros",
-    "place": 6
+    "event_id": "2016-pt-eldritch-moon",
+    "place": 7
    },
    {
     "event_id": "2018-pt-rivals-of-ixalan",
     "place": 6
-   }
-  ]
- },
- {
-  "id": "raphael-levy",
-  "name": "Raphaël Lévy",
-  "aliases": [
-   "Raphael Levy"
-  ],
-  "top8s": [
-   {
-    "event_id": "1998-world-championships",
-    "place": 4
    },
    {
-    "event_id": "1999-pt-chicago",
-    "place": 4
+    "event_id": "2019-mythic-championship-i",
+    "place": 3
    },
    {
-    "event_id": "2007-pt-yokohama",
-    "place": 6
-   },
-   {
-    "event_id": "2019-mythic-championship-iii",
-    "place": 7
-   },
-   {
-    "event_id": "2021-strixhaven-championship",
-    "place": 8
+    "event_id": "2023-pt-phyrexia",
+    "place": 1
    }
   ]
  },
@@ -1083,11 +1267,11 @@
    },
    {
     "event_id": "2023-pt-march-of-the-machine",
-    "place": 5
+    "place": 7
    },
    {
     "event_id": "2023-pt-the-lord-of-the-rings",
-    "place": 1
+    "place": 3
    },
    {
     "event_id": "2024-pt-modern-horizons-3",
@@ -1096,33 +1280,6 @@
    {
     "event_id": "2024-pt-murders-at-karlov-manor",
     "place": 2
-   }
-  ]
- },
- {
-  "id": "william-jensen",
-  "name": "William Jensen",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "1999-pt-london",
-    "place": 6
-   },
-   {
-    "event_id": "2003-pt-chicago",
-    "place": 8
-   },
-   {
-    "event_id": "2003-pt-venice",
-    "place": 4
-   },
-   {
-    "event_id": "2014-pt-magic-2015",
-    "place": 7
-   },
-   {
-    "event_id": "2019-mythic-championship-v",
-    "place": 7
    }
   ]
  },
@@ -1148,8 +1305,31 @@
     "place": 2
    },
    {
-    "event_id": "2019-mythic-championship-ii",
+    "event_id": "2018-pt-guilds-of-ravnica",
     "place": 8
+   }
+  ]
+ },
+ {
+  "id": "akira-asahara",
+  "name": "Akira Asahara",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2005-world-championships",
+    "place": 4
+   },
+   {
+    "event_id": "2008-world-championships",
+    "place": 8
+   },
+   {
+    "event_id": "2020-players-tour-asia-pacific-series-1",
+    "place": 6
+   },
+   {
+    "event_id": "2020-players-tour-online-4-series-2",
+    "place": 1
    }
   ]
  },
@@ -1196,6 +1376,29 @@
    {
     "event_id": "2006-pt-honolulu",
     "place": 8
+   }
+  ]
+ },
+ {
+  "id": "autumn-burchett",
+  "name": "Autumn Burchett",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2019-mythic-championship-i",
+    "place": 1
+   },
+   {
+    "event_id": "2020-season-grand-finals",
+    "place": 5
+   },
+   {
+    "event_id": "2020-zendikar-rising-championship",
+    "place": 2
+   },
+   {
+    "event_id": "2023-pt-march-of-the-machine",
+    "place": 3
    }
   ]
  },
@@ -1294,29 +1497,6 @@
   ]
  },
  {
-  "id": "eduardo-sajgalik",
-  "name": "Eduardo Sajgalik",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2012-pt-return-to-ravnica",
-    "place": 6
-   },
-   {
-    "event_id": "2017-pt-aether-revolt",
-    "place": 4
-   },
-   {
-    "event_id": "2026-pt-lorwyn-eclipsed",
-    "place": 3
-   },
-   {
-    "event_id": "2026-pt-marvel-super-heroes",
-    "place": 5
-   }
-  ]
- },
- {
   "id": "jelger-wiegersma",
   "name": "Jelger Wiegersma",
   "aliases": [],
@@ -1359,6 +1539,29 @@
    {
     "event_id": "2001-pt-los-angeles",
     "place": 5
+   }
+  ]
+ },
+ {
+  "id": "luis-salvatto",
+  "name": "Luis Salvatto",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2016-pt-shadows-over-innistrad",
+    "place": 8
+   },
+   {
+    "event_id": "2018-pt-rivals-of-ixalan",
+    "place": 1
+   },
+   {
+    "event_id": "2020-mythic-invitational-2020",
+    "place": 3
+   },
+   {
+    "event_id": "2026-pt-lorwyn-eclipsed",
+    "place": 6
    }
   ]
  },
@@ -1432,29 +1635,6 @@
   ]
  },
  {
-  "id": "martin-juza",
-  "name": "Martin Jůza",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2008-pt-berlin",
-    "place": 6
-   },
-   {
-    "event_id": "2009-pt-austin",
-    "place": 7
-   },
-   {
-    "event_id": "2017-pt-aether-revolt",
-    "place": 8
-   },
-   {
-    "event_id": "2019-mythic-championship-v",
-    "place": 8
-   }
-  ]
- },
- {
   "id": "matt-nass",
   "name": "Matt Nass",
   "aliases": [],
@@ -1464,8 +1644,8 @@
     "place": 6
    },
    {
-    "event_id": "2019-mythic-championship-v",
-    "place": 3
+    "event_id": "2020-mythic-invitational-2020",
+    "place": 7
    },
    {
     "event_id": "2025-pt-aetherdrift",
@@ -1473,6 +1653,52 @@
    },
    {
     "event_id": "2026-pt-secrets-of-strixhaven",
+    "place": 4
+   }
+  ]
+ },
+ {
+  "id": "matt-sperling",
+  "name": "Matt Sperling",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2014-pt-magic-2015",
+    "place": 8
+   },
+   {
+    "event_id": "2015-pt-magic-origins",
+    "place": 4
+   },
+   {
+    "event_id": "2019-mythic-championship-ii",
+    "place": 2
+   },
+   {
+    "event_id": "2021-strixhaven-championship",
+    "place": 3
+   }
+  ]
+ },
+ {
+  "id": "mike-sigrist",
+  "name": "Mike Sigrist",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2014-pt-khans-of-tarkir",
+    "place": 3
+   },
+   {
+    "event_id": "2015-pt-magic-origins",
+    "place": 2
+   },
+   {
+    "event_id": "2017-pt-ixalan",
+    "place": 5
+   },
+   {
+    "event_id": "2022-new-capenna-championship",
     "place": 4
    }
   ]
@@ -1501,25 +1727,25 @@
   ]
  },
  {
-  "id": "owen-turtenwald",
-  "name": "Owen Turtenwald",
+  "id": "paul-rietzl",
+  "name": "Paul Rietzl",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2013-pt-gatecrash",
-    "place": 5
+    "event_id": "2009-pt-honolulu",
+    "place": 3
    },
    {
-    "event_id": "2014-pt-magic-2015",
-    "place": 4
+    "event_id": "2010-pt-amsterdam",
+    "place": 1
    },
    {
-    "event_id": "2015-pt-battle-for-zendikar",
-    "place": 5
-   },
-   {
-    "event_id": "2016-pt-eldritch-moon",
+    "event_id": "2011-pt-paris",
     "place": 2
+   },
+   {
+    "event_id": "2013-pt-theros",
+    "place": 6
    }
   ]
  },
@@ -1662,25 +1888,6 @@
   ]
  },
  {
-  "id": "akira-asahara",
-  "name": "Akira Asahara",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2005-world-championships",
-    "place": 4
-   },
-   {
-    "event_id": "2008-world-championships",
-    "place": 8
-   },
-   {
-    "event_id": "2020-players-tour-online-4-series-2",
-    "place": 1
-   }
-  ]
- },
- {
   "id": "alexander-hayne",
   "name": "Alexander Hayne",
   "aliases": [],
@@ -1690,8 +1897,8 @@
     "place": 1
    },
    {
-    "event_id": "2019-mythic-championship-v",
-    "place": 6
+    "event_id": "2019-mythic-championship-ii",
+    "place": 4
    },
    {
     "event_id": "2020-players-tour-online-4-series-2",
@@ -1719,21 +1926,21 @@
   ]
  },
  {
-  "id": "autumn-burchett",
-  "name": "Autumn Burchett",
+  "id": "austin-bursavich",
+  "name": "Austin Bursavich",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2019-mythic-championship-i",
-    "place": 3
+    "event_id": "2019-mythic-championship-vi",
+    "place": 5
+   },
+   {
+    "event_id": "2020-players-tour-americas-series-1",
+    "place": 6
    },
    {
     "event_id": "2020-season-grand-finals",
-    "place": 8
-   },
-   {
-    "event_id": "2020-zendikar-rising-championship",
-    "place": 2
+    "place": 1
    }
   ]
  },
@@ -1795,63 +2002,6 @@
   ]
  },
  {
-  "id": "christian-calcano",
-  "name": "Christian Calcano",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2017-pt-amonkhet",
-    "place": 7
-   },
-   {
-    "event_id": "2019-mythic-championship-iv",
-    "place": 7
-   },
-   {
-    "event_id": "2023-pt-the-lord-of-the-rings",
-    "place": 5
-   }
-  ]
- },
- {
-  "id": "christian-hauck",
-  "name": "Christian Hauck",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2019-mythic-championship-iv",
-    "place": 8
-   },
-   {
-    "event_id": "2019-mythic-championship-vi",
-    "place": 6
-   },
-   {
-    "event_id": "2021-innistrad-championship",
-    "place": 7
-   }
-  ]
- },
- {
-  "id": "christoffer-larsen",
-  "name": "Christoffer Larsen",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2024-pt-murders-at-karlov-manor",
-    "place": 3
-   },
-   {
-    "event_id": "2026-pt-lorwyn-eclipsed",
-    "place": 1
-   },
-   {
-    "event_id": "2026-pt-secrets-of-strixhaven",
-    "place": 2
-   }
-  ]
- },
- {
   "id": "craig-wescoe",
   "name": "Craig Wescoe",
   "aliases": [],
@@ -1871,32 +2021,13 @@
   ]
  },
  {
-  "id": "david-inglis",
-  "name": "David Inglis",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2021-strixhaven-championship",
-    "place": 5
-   },
-   {
-    "event_id": "2022-new-capenna-championship",
-    "place": 5
-   },
-   {
-    "event_id": "2023-pt-phyrexia",
-    "place": 2
-   }
-  ]
- },
- {
   "id": "eli-kassis",
   "name": "Eli Kassis",
   "aliases": [],
   "top8s": [
    {
     "event_id": "2019-mythic-championship-vi",
-    "place": 1
+    "place": 7
    },
    {
     "event_id": "2022-neon-dynasty-championship",
@@ -1928,6 +2059,25 @@
   ]
  },
  {
+  "id": "gerry-thompson",
+  "name": "Gerry Thompson",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2013-pt-gatecrash",
+    "place": 7
+   },
+   {
+    "event_id": "2017-pt-amonkhet",
+    "place": 1
+   },
+   {
+    "event_id": "2018-pt-rivals-of-ixalan",
+    "place": 2
+   }
+  ]
+ },
+ {
   "id": "guillaume-matignon",
   "name": "Guillaume Matignon",
   "aliases": [],
@@ -1942,7 +2092,7 @@
    },
    {
     "event_id": "2017-pt-ixalan",
-    "place": 8
+    "place": 7
    }
   ]
  },
@@ -1962,6 +2112,25 @@
    {
     "event_id": "2016-pt-oath-of-the-gatewatch",
     "place": 2
+   }
+  ]
+ },
+ {
+  "id": "jacob-wilson",
+  "name": "Jacob Wilson",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2014-pt-born-of-the-gods",
+    "place": 2
+   },
+   {
+    "event_id": "2015-pt-fate-reforged",
+    "place": 7
+   },
+   {
+    "event_id": "2020-players-tour-americas-series-1",
+    "place": 3
    }
   ]
  },
@@ -2000,6 +2169,44 @@
    {
     "event_id": "2014-pt-journey-into-nyx",
     "place": 8
+   }
+  ]
+ },
+ {
+  "id": "jan-moritz-merkel",
+  "name": "Jan-Moritz Merkel",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2006-pt-kobe",
+    "place": 1
+   },
+   {
+    "event_id": "2020-zendikar-rising-championship",
+    "place": 7
+   },
+   {
+    "event_id": "2022-new-capenna-championship",
+    "place": 1
+   }
+  ]
+ },
+ {
+  "id": "joel-larsson",
+  "name": "Joel Larsson",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2013-pt-gatecrash",
+    "place": 2
+   },
+   {
+    "event_id": "2015-pt-magic-origins",
+    "place": 1
+   },
+   {
+    "event_id": "2020-players-tour-europe-series-1",
+    "place": 1
    }
   ]
  },
@@ -2061,25 +2268,6 @@
   ]
  },
  {
-  "id": "lucas-esper-berthoud",
-  "name": "Lucas Esper Berthoud",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2017-pt-aether-revolt",
-    "place": 1
-   },
-   {
-    "event_id": "2018-pt-dominaria",
-    "place": 1
-   },
-   {
-    "event_id": "2018-pt-rivals-of-ixalan",
-    "place": 2
-   }
-  ]
- },
- {
   "id": "mark-lepine",
   "name": "Mark LePine",
   "aliases": [],
@@ -2099,21 +2287,40 @@
   ]
  },
  {
-  "id": "matt-sperling",
-  "name": "Matt Sperling",
+  "id": "martin-juza",
+  "name": "Martin Jůza",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2014-pt-magic-2015",
+    "event_id": "2008-pt-berlin",
+    "place": 6
+   },
+   {
+    "event_id": "2009-pt-austin",
+    "place": 7
+   },
+   {
+    "event_id": "2017-pt-aether-revolt",
+    "place": 8
+   }
+  ]
+ },
+ {
+  "id": "martin-muller",
+  "name": "Martin Müller",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2015-pt-battle-for-zendikar",
     "place": 8
    },
    {
-    "event_id": "2015-pt-magic-origins",
+    "event_id": "2017-pt-amonkhet",
     "place": 4
    },
    {
-    "event_id": "2021-strixhaven-championship",
-    "place": 3
+    "event_id": "2019-mythic-championship-iv",
+    "place": 8
    }
   ]
  },
@@ -2175,25 +2382,6 @@
   ]
  },
  {
-  "id": "mike-sigrist",
-  "name": "Mike Sigrist",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2014-pt-khans-of-tarkir",
-    "place": 3
-   },
-   {
-    "event_id": "2015-pt-magic-origins",
-    "place": 2
-   },
-   {
-    "event_id": "2022-new-capenna-championship",
-    "place": 4
-   }
-  ]
- },
- {
   "id": "mike-turian",
   "name": "Mike Turian",
   "aliases": [],
@@ -2213,6 +2401,25 @@
   ]
  },
  {
+  "id": "nathan-steuer",
+  "name": "Nathan Steuer",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2023-pt-march-of-the-machine",
+    "place": 1
+   },
+   {
+    "event_id": "2023-pt-phyrexia",
+    "place": 6
+   },
+   {
+    "event_id": "2026-pt-secrets-of-strixhaven",
+    "place": 1
+   }
+  ]
+ },
+ {
   "id": "ondrej-strasky",
   "name": "Ondřej Stráský",
   "aliases": [],
@@ -2226,8 +2433,8 @@
     "place": 3
    },
    {
-    "event_id": "2019-mythic-championship-v",
-    "place": 4
+    "event_id": "2019-mythic-championship-vi",
+    "place": 1
    }
   ]
  },
@@ -2295,34 +2502,34 @@
   "top8s": [
    {
     "event_id": "2017-pt-ixalan",
-    "place": 1
-   },
-   {
-    "event_id": "2019-mythic-championship-i",
-    "place": 6
+    "place": 8
    },
    {
     "event_id": "2019-mythic-championship-vii",
     "place": 1
+   },
+   {
+    "event_id": "2020-players-tour-europe-series-1",
+    "place": 2
    }
   ]
  },
  {
-  "id": "reid-duke",
-  "name": "Reid Duke",
+  "id": "riku-kumagai",
+  "name": "Riku Kumagai",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2014-pt-journey-into-nyx",
-    "place": 5
+    "event_id": "2020-players-tour-finals-series-2",
+    "place": 2
    },
    {
-    "event_id": "2016-pt-eldritch-moon",
-    "place": 7
+    "event_id": "2021-innistrad-championship",
+    "place": 3
    },
    {
-    "event_id": "2019-mythic-championship-i",
-    "place": 4
+    "event_id": "2021-kaldheim-championship",
+    "place": 6
    }
   ]
  },
@@ -2355,8 +2562,8 @@
     "place": 1
    },
    {
-    "event_id": "2019-mythic-championship-iii",
-    "place": 6
+    "event_id": "2020-players-tour-online-1-series-2",
+    "place": 5
    },
    {
     "event_id": "2021-innistrad-championship",
@@ -2413,7 +2620,7 @@
    },
    {
     "event_id": "2018-pt-dominaria",
-    "place": 8
+    "place": 6
    },
    {
     "event_id": "2020-players-tour-online-4-series-2",
@@ -2508,7 +2715,7 @@
    },
    {
     "event_id": "2019-mythic-championship-i",
-    "place": 8
+    "place": 2
    },
    {
     "event_id": "2024-pt-outlaws-of-thunder-junction",
@@ -2536,10 +2743,33 @@
   ]
  },
  {
+  "id": "yuuta-takahashi",
+  "name": "Yuuta Takahashi",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2007-pt-san-diego",
+    "place": 2
+   },
+   {
+    "event_id": "2016-pt-eldritch-moon",
+    "place": 5
+   },
+   {
+    "event_id": "2020-players-tour-asia-pacific-series-1",
+    "place": 3
+   }
+  ]
+ },
+ {
   "id": "zachary-kiihne",
   "name": "Zachary Kiihne",
   "aliases": [],
   "top8s": [
+   {
+    "event_id": "2020-players-tour-americas-series-1",
+    "place": 4
+   },
    {
     "event_id": "2021-innistrad-championship",
     "place": 5
@@ -2547,10 +2777,6 @@
    {
     "event_id": "2022-new-capenna-championship",
     "place": 7
-   },
-   {
-    "event_id": "2023-pt-the-lord-of-the-rings",
-    "place": 4
    }
   ]
  },
@@ -2589,6 +2815,21 @@
   ]
  },
  {
+  "id": "allen-wu",
+  "name": "Allen Wu",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2020-players-tour-americas-series-1",
+    "place": 5
+   },
+   {
+    "event_id": "2020-players-tour-finals-series-2",
+    "place": 4
+   }
+  ]
+ },
+ {
   "id": "andrejs-prost",
   "name": "Andrejs Prost",
   "aliases": [],
@@ -2615,6 +2856,21 @@
    {
     "event_id": "2016-pt-oath-of-the-gatewatch",
     "place": 6
+   }
+  ]
+ },
+ {
+  "id": "andrew-cuneo",
+  "name": "Andrew Cuneo",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2019-mythic-championship-vi",
+    "place": 6
+   },
+   {
+    "event_id": "2021-kaldheim-championship",
+    "place": 8
    }
   ]
  },
@@ -2675,6 +2931,21 @@
    {
     "event_id": "2008-world-championships",
     "place": 1
+   }
+  ]
+ },
+ {
+  "id": "brent-vos",
+  "name": "Brent Vos",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2020-players-tour-europe-series-1",
+    "place": 4
+   },
+   {
+    "event_id": "2022-neon-dynasty-championship",
+    "place": 8
    }
   ]
  },
@@ -2759,12 +3030,42 @@
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2019-mythic-championship-v",
-    "place": 1
+    "event_id": "2019-mythic-championship-ii",
+    "place": 8
    },
    {
     "event_id": "2019-mythic-championship-vii",
     "place": 8
+   }
+  ]
+ },
+ {
+  "id": "christian-calcano",
+  "name": "Christian Calcano",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2017-pt-amonkhet",
+    "place": 7
+   },
+   {
+    "event_id": "2023-pt-the-lord-of-the-rings",
+    "place": 2
+   }
+  ]
+ },
+ {
+  "id": "christian-hauck",
+  "name": "Christian Hauck",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2017-pt-ixalan",
+    "place": 6
+   },
+   {
+    "event_id": "2021-innistrad-championship",
+    "place": 7
    }
   ]
  },
@@ -2814,6 +3115,21 @@
   ]
  },
  {
+  "id": "david-inglis",
+  "name": "David Inglis",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2021-strixhaven-championship",
+    "place": 5
+   },
+   {
+    "event_id": "2022-new-capenna-championship",
+    "place": 5
+   }
+  ]
+ },
+ {
   "id": "david-mills",
   "name": "David Mills",
   "aliases": [],
@@ -2854,6 +3170,21 @@
    },
    {
     "event_id": "1999-pt-chicago",
+    "place": 6
+   }
+  ]
+ },
+ {
+  "id": "eli-loveman",
+  "name": "Eli Loveman",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2019-mythic-championship-ii",
+    "place": 1
+   },
+   {
+    "event_id": "2020-players-tour-online-2-series-2",
     "place": 6
    }
   ]
@@ -3024,31 +3355,16 @@
   ]
  },
  {
-  "id": "gerry-thompson",
-  "name": "Gerry Thompson",
+  "id": "grzegorz-kowalski",
+  "name": "Grzegorz Kowalski",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2013-pt-gatecrash",
-    "place": 7
+    "event_id": "2020-mythic-invitational-2020",
+    "place": 4
    },
    {
-    "event_id": "2017-pt-amonkhet",
-    "place": 1
-   }
-  ]
- },
- {
-  "id": "gregory-orange",
-  "name": "Gregory Orange",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2019-mythic-championship-iii",
-    "place": 1
-   },
-   {
-    "event_id": "2023-pt-the-lord-of-the-rings",
+    "event_id": "2021-kaldheim-championship",
     "place": 2
    }
   ]
@@ -3069,21 +3385,6 @@
   ]
  },
  {
-  "id": "jacob-wilson",
-  "name": "Jacob Wilson",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2014-pt-born-of-the-gods",
-    "place": 2
-   },
-   {
-    "event_id": "2015-pt-fate-reforged",
-    "place": 7
-   }
-  ]
- },
- {
   "id": "jan-ruess",
   "name": "Jan Ruess",
   "aliases": [],
@@ -3094,21 +3395,6 @@
    },
    {
     "event_id": "2009-pt-kyoto",
-    "place": 7
-   }
-  ]
- },
- {
-  "id": "jan-moritz-merkel",
-  "name": "Jan-Moritz Merkel",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2006-pt-kobe",
-    "place": 1
-   },
-   {
-    "event_id": "2020-zendikar-rising-championship",
     "place": 7
    }
   ]
@@ -3204,36 +3490,6 @@
   ]
  },
  {
-  "id": "jim-davis",
-  "name": "Jim Davis",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2022-neon-dynasty-championship",
-    "place": 7
-   },
-   {
-    "event_id": "2023-pt-march-of-the-machine",
-    "place": 1
-   }
-  ]
- },
- {
-  "id": "joel-larsson",
-  "name": "Joel Larsson",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2013-pt-gatecrash",
-    "place": 2
-   },
-   {
-    "event_id": "2015-pt-magic-origins",
-    "place": 1
-   }
-  ]
- },
- {
   "id": "john-immordino",
   "name": "John Immordino",
   "aliases": [],
@@ -3294,6 +3550,21 @@
   ]
  },
  {
+  "id": "juan-jose-rodriguez-lopez",
+  "name": "Juan Jose Rodriguez Lopez",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2019-mythic-championship-iv",
+    "place": 7
+   },
+   {
+    "event_id": "2020-players-tour-europe-series-1",
+    "place": 5
+   }
+  ]
+ },
+ {
   "id": "justin-gary",
   "name": "Justin Gary",
   "aliases": [],
@@ -3319,7 +3590,7 @@
    },
    {
     "event_id": "2018-pt-guilds-of-ravnica",
-    "place": 2
+    "place": 4
    }
   ]
  },
@@ -3334,7 +3605,7 @@
    },
    {
     "event_id": "2023-pt-march-of-the-machine",
-    "place": 7
+    "place": 6
    }
   ]
  },
@@ -3350,6 +3621,36 @@
    {
     "event_id": "2009-pt-honolulu",
     "place": 1
+   }
+  ]
+ },
+ {
+  "id": "kazuyuki-takimura",
+  "name": "Kazuyuki Takimura",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2015-pt-battle-for-zendikar",
+    "place": 1
+   },
+   {
+    "event_id": "2018-pt-dominaria",
+    "place": 5
+   }
+  ]
+ },
+ {
+  "id": "kenta-harane",
+  "name": "Kenta Harane",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2020-players-tour-asia-pacific-series-1",
+    "place": 1
+   },
+   {
+    "event_id": "2025-pt-aetherdrift",
+    "place": 6
    }
   ]
  },
@@ -3414,21 +3715,6 @@
   ]
  },
  {
-  "id": "luis-salvatto",
-  "name": "Luis Salvatto",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2016-pt-shadows-over-innistrad",
-    "place": 8
-   },
-   {
-    "event_id": "2026-pt-lorwyn-eclipsed",
-    "place": 6
-   }
-  ]
- },
- {
   "id": "lukas-blohon",
   "name": "Lukas Blohon",
   "aliases": [],
@@ -3440,36 +3726,6 @@
    {
     "event_id": "2016-pt-eldritch-moon",
     "place": 1
-   }
-  ]
- },
- {
-  "id": "makis-matsoukas",
-  "name": "Makis Matsoukas",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2016-pt-kaladesh",
-    "place": 3
-   },
-   {
-    "event_id": "2018-pt-rivals-of-ixalan",
-    "place": 4
-   }
-  ]
- },
- {
-  "id": "martin-muller",
-  "name": "Martin Müller",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2015-pt-battle-for-zendikar",
-    "place": 8
-   },
-   {
-    "event_id": "2017-pt-amonkhet",
-    "place": 4
    }
   ]
  },
@@ -3515,6 +3771,21 @@
    {
     "event_id": "1997-pt-mainz",
     "place": 1
+   }
+  ]
+ },
+ {
+  "id": "michael-jacob",
+  "name": "Michael Jacob",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2010-pt-amsterdam",
+    "place": 3
+   },
+   {
+    "event_id": "2020-players-tour-finals-series-2",
+    "place": 3
    }
   ]
  },
@@ -3596,21 +3867,6 @@
   ]
  },
  {
-  "id": "nathan-steuer",
-  "name": "Nathan Steuer",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2023-pt-march-of-the-machine",
-    "place": 8
-   },
-   {
-    "event_id": "2026-pt-secrets-of-strixhaven",
-    "place": 1
-   }
-  ]
- },
- {
   "id": "nico-bohny",
   "name": "Nico Bohny",
   "aliases": [],
@@ -3626,6 +3882,21 @@
   ]
  },
  {
+  "id": "pascal-maynard",
+  "name": "Pascal Maynard",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2016-pt-oath-of-the-gatewatch",
+    "place": 7
+   },
+   {
+    "event_id": "2017-pt-ixalan",
+    "place": 2
+   }
+  ]
+ },
+ {
   "id": "patrick-dickmann",
   "name": "Patrick Dickmann",
   "aliases": [],
@@ -3637,6 +3908,21 @@
    {
     "event_id": "2016-pt-oath-of-the-gatewatch",
     "place": 4
+   }
+  ]
+ },
+ {
+  "id": "patrick-fernandes",
+  "name": "Patrick Fernandes",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2020-players-tour-finals-series-2",
+    "place": 5
+   },
+   {
+    "event_id": "2020-season-grand-finals",
+    "place": 6
    }
   ]
  },
@@ -3716,21 +4002,6 @@
   ]
  },
  {
-  "id": "riku-kumagai",
-  "name": "Riku Kumagai",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2021-innistrad-championship",
-    "place": 3
-   },
-   {
-    "event_id": "2021-kaldheim-championship",
-    "place": 6
-   }
-  ]
- },
- {
   "id": "ryan-fuller",
   "name": "Ryan Fuller",
   "aliases": [],
@@ -3791,6 +4062,21 @@
   ]
  },
  {
+  "id": "shahar-shenhar",
+  "name": "Shahar Shenhar",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2019-mythic-championship-iii",
+    "place": 4
+   },
+   {
+    "event_id": "2021-kaldheim-championship",
+    "place": 5
+   }
+  ]
+ },
+ {
   "id": "shaun-mclaren",
   "name": "Shaun McLaren",
   "aliases": [],
@@ -3823,6 +4109,21 @@
   ]
  },
  {
+  "id": "shintaro-ishimura",
+  "name": "Shintaro Ishimura",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2011-pt-paris",
+    "place": 8
+   },
+   {
+    "event_id": "2020-players-tour-asia-pacific-series-1",
+    "place": 4
+   }
+  ]
+ },
+ {
   "id": "steven-o-mahoney-schwartz",
   "name": "Steven O'Mahoney-Schwartz",
   "aliases": [],
@@ -3849,21 +4150,6 @@
    {
     "event_id": "2007-pt-geneva",
     "place": 2
-   }
-  ]
- },
- {
-  "id": "tay-jun-hao",
-  "name": "Tay Jun Hao",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2018-pt-guilds-of-ravnica",
-    "place": 1
-   },
-   {
-    "event_id": "2018-pt-rivals-of-ixalan",
-    "place": 7
    }
   ]
  },
@@ -3973,21 +4259,6 @@
   ]
  },
  {
-  "id": "yuuta-takahashi",
-  "name": "Yuuta Takahashi",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2007-pt-san-diego",
-    "place": 2
-   },
-   {
-    "event_id": "2016-pt-eldritch-moon",
-    "place": 5
-   }
-  ]
- },
- {
   "id": "zevin-faust",
   "name": "Zevin Faust",
   "aliases": [],
@@ -4003,12 +4274,38 @@
   ]
  },
  {
+  "id": "zhang-zhiyang",
+  "name": "Zhang Zhiyang",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2019-mythic-championship-iv",
+    "place": 4
+   },
+   {
+    "event_id": "2020-players-tour-europe-series-1",
+    "place": 7
+   }
+  ]
+ },
+ {
   "id": "aaron-brackmann",
   "name": "Aaron Brackmann",
   "aliases": [],
   "top8s": [
    {
     "event_id": "2006-pt-prague",
+    "place": 2
+   }
+  ]
+ },
+ {
+  "id": "aaron-gertler",
+  "name": "Aaron Gertler",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2020-season-grand-finals",
     "place": 2
    }
   ]
@@ -4021,6 +4318,17 @@
    {
     "event_id": "1996-pt-atlanta",
     "place": 3
+   }
+  ]
+ },
+ {
+  "id": "abe-corrigan",
+  "name": "Abe Corrigan",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2020-players-tour-online-2-series-2",
+    "place": 8
    }
   ]
  },
@@ -4069,13 +4377,24 @@
   ]
  },
  {
-  "id": "adriano-moscato",
-  "name": "Adriano Moscato",
+  "id": "adrian-zhu",
+  "name": "Adrian Zhu",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2018-pt-rivals-of-ixalan",
-    "place": 1
+    "event_id": "2019-mythic-championship-ii",
+    "place": 3
+   }
+  ]
+ },
+ {
+  "id": "akaike-yo",
+  "name": "Akaike Yo",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2021-innistrad-championship",
+    "place": 6
    }
   ]
  },
@@ -4113,17 +4432,6 @@
   ]
  },
  {
-  "id": "alejandro-olea-garcia",
-  "name": "Alejandro Olea Garcia",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2018-pt-guilds-of-ravnica",
-    "place": 8
-   }
-  ]
- },
- {
   "id": "alessandro-portaro",
   "name": "Alessandro Portaro",
   "aliases": [],
@@ -4157,6 +4465,17 @@
   ]
  },
  {
+  "id": "alex-majlaton",
+  "name": "Alex Majlaton",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2019-mythic-championship-i",
+    "place": 8
+   }
+  ]
+ },
+ {
   "id": "alex-rohan",
   "name": "Alex Rohan",
   "aliases": [],
@@ -4179,13 +4498,24 @@
   ]
  },
  {
-  "id": "allen-wu",
-  "name": "Allen Wu",
+  "id": "allison-warfield",
+  "name": "Allison Warfield",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2020-players-tour-online-2-series-2",
+    "place": 3
+   }
+  ]
+ },
+ {
+  "id": "alvaro-fernandez-torres",
+  "name": "Alvaro Fernandez Torres",
   "aliases": [],
   "top8s": [
    {
     "event_id": "2019-mythic-championship-iv",
-    "place": 4
+    "place": 2
    }
   ]
  },
@@ -4223,24 +4553,13 @@
   ]
  },
  {
-  "id": "andrew-cuneo",
-  "name": "Andrew Cuneo",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2021-kaldheim-championship",
-    "place": 8
-   }
-  ]
- },
- {
   "id": "andrew-elenbogen",
   "name": "Andrew Elenbogen",
   "aliases": [],
   "top8s": [
    {
     "event_id": "2018-pt-guilds-of-ravnica",
-    "place": 7
+    "place": 1
    }
   ]
  },
@@ -4263,17 +4582,6 @@
    {
     "event_id": "2013-pt-dragon-s-maze",
     "place": 6
-   }
-  ]
- },
- {
-  "id": "andrew-watts",
-  "name": "Andrew Watts",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2019-mythic-championship-ii",
-    "place": 5
    }
   ]
  },
@@ -4355,17 +4663,6 @@
   ]
  },
  {
-  "id": "arnaud-hocquemiller",
-  "name": "Arnaud Hocquemiller",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2019-mythic-championship-iv",
-    "place": 1
-   }
-  ]
- },
- {
   "id": "arnost-zidek",
   "name": "Arnost Zidek",
   "aliases": [],
@@ -4373,28 +4670,6 @@
    {
     "event_id": "2005-pt-london",
     "place": 7
-   }
-  ]
- },
- {
-  "id": "atsuki-kihara",
-  "name": "Atsuki Kihara",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2018-pt-dominaria",
-    "place": 3
-   }
-  ]
- },
- {
-  "id": "austin-bursavich",
-  "name": "Austin Bursavich",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2019-mythic-championship-vi",
-    "place": 5
    }
   ]
  },
@@ -4443,6 +4718,17 @@
   ]
  },
  {
+  "id": "ben-weitz",
+  "name": "Ben Weitz",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2020-players-tour-finals-series-2",
+    "place": 7
+   }
+  ]
+ },
+ {
   "id": "benjamin-caumes",
   "name": "Benjamin Caumes",
   "aliases": [],
@@ -4471,17 +4757,6 @@
   "top8s": [
    {
     "event_id": "2023-pt-phyrexia",
-    "place": 1
-   }
-  ]
- },
- {
-  "id": "bernardo-santos",
-  "name": "Bernardo Santos",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2019-mythic-championship-iv",
     "place": 2
    }
   ]
@@ -4520,28 +4795,6 @@
   ]
  },
  {
-  "id": "brad-barclay",
-  "name": "Brad Barclay",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2020-zendikar-rising-championship",
-    "place": 1
-   }
-  ]
- },
- {
-  "id": "brad-maxwell",
-  "name": "Brad Maxwell",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2017-pt-ixalan",
-    "place": 4
-   }
-  ]
- },
- {
   "id": "brad-swan",
   "name": "Brad Swan",
   "aliases": [],
@@ -4553,13 +4806,24 @@
   ]
  },
  {
-  "id": "brent-vos",
-  "name": "Brent Vos",
+  "id": "bradley-barclay",
+  "name": "Bradley Barclay",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2022-neon-dynasty-championship",
-    "place": 8
+    "event_id": "2020-zendikar-rising-championship",
+    "place": 1
+   }
+  ]
+ },
+ {
+  "id": "brian-braun-duin",
+  "name": "Brian Braun-Duin",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2019-mythic-championship-ii",
+    "place": 6
    }
   ]
  },
@@ -4608,17 +4872,6 @@
   ]
  },
  {
-  "id": "charalampos-kikidis",
-  "name": "Charalampos Kikidis",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2023-pt-march-of-the-machine",
-    "place": 4
-   }
-  ]
- },
- {
   "id": "charles-gindy",
   "name": "Charles Gindy",
   "aliases": [],
@@ -4648,17 +4901,6 @@
    {
     "event_id": "2011-pt-philadelphia",
     "place": 4
-   }
-  ]
- },
- {
-  "id": "cho-jeongwoo",
-  "name": "Cho JeongWoo",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2020-players-tour-online-1-series-2",
-    "place": 7
    }
   ]
  },
@@ -4751,17 +4993,6 @@
   ]
  },
  {
-  "id": "christian-wijaya",
-  "name": "Christian Wijaya",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2018-pt-dominaria",
-    "place": 7
-   }
-  ]
- },
- {
   "id": "christoph-huber",
   "name": "Christoph Huber",
   "aliases": [],
@@ -4817,13 +5048,24 @@
   ]
  },
  {
-  "id": "collin-rountree",
-  "name": "Collin Rountree",
+  "id": "claire-rianhard",
+  "name": "Claire Rianhard",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2018-pt-dominaria",
-    "place": 6
+    "event_id": "2023-pt-march-of-the-machine",
+    "place": 2
+   }
+  ]
+ },
+ {
+  "id": "corey-burkhart",
+  "name": "Corey Burkhart",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2020-players-tour-americas-series-1",
+    "place": 1
    }
   ]
  },
@@ -4918,17 +5160,6 @@
   ]
  },
  {
-  "id": "david-fernando-gonzales",
-  "name": "David Fernando Gonzales",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2019-mythic-championship-ii",
-    "place": 2
-   }
-  ]
- },
- {
   "id": "david-larsson",
   "name": "David Larsson",
   "aliases": [],
@@ -4940,6 +5171,17 @@
   ]
  },
  {
+  "id": "david-mines",
+  "name": "David Mines",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2019-mythic-championship-iv",
+    "place": 6
+   }
+  ]
+ },
+ {
   "id": "david-ochoa",
   "name": "David Ochoa",
   "aliases": [],
@@ -4947,6 +5189,17 @@
    {
     "event_id": "2012-pt-return-to-ravnica",
     "place": 3
+   }
+  ]
+ },
+ {
+  "id": "david-olsen",
+  "name": "David Olsen",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2023-pt-march-of-the-machine",
+    "place": 4
    }
   ]
  },
@@ -4984,6 +5237,17 @@
   ]
  },
  {
+  "id": "david-steinberg",
+  "name": "David Steinberg",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2020-mythic-invitational-2020",
+    "place": 5
+   }
+  ]
+ },
+ {
   "id": "david-williams",
   "name": "David Williams",
   "aliases": [],
@@ -5017,6 +5281,17 @@
   ]
  },
  {
+  "id": "derrick-davis",
+  "name": "Derrick Davis",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2023-pt-phyrexia",
+    "place": 4
+   }
+  ]
+ },
+ {
   "id": "diego-ostrovich",
   "name": "Diego Ostrovich",
   "aliases": [],
@@ -5039,6 +5314,17 @@
   ]
  },
  {
+  "id": "dmitri-butakov",
+  "name": "Dmitri Butakov",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2020-players-tour-asia-pacific-series-1",
+    "place": 8
+   }
+  ]
+ },
+ {
   "id": "dominic-crapuchettes",
   "name": "Dominic Crapuchettes",
   "aliases": [],
@@ -5050,8 +5336,19 @@
   ]
  },
  {
-  "id": "dominik-goertzen",
-  "name": "Dominik Goertzen",
+  "id": "dominic-harvey",
+  "name": "Dominic Harvey",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2023-pt-the-lord-of-the-rings",
+    "place": 4
+   }
+  ]
+ },
+ {
+  "id": "dominik-gortzen",
+  "name": "Dominik Görtzen",
   "aliases": [],
   "top8s": [
    {
@@ -5127,39 +5424,6 @@
   ]
  },
  {
-  "id": "dylan-lerch",
-  "name": "Dylan Lerch",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2019-mythic-championship-vi",
-    "place": 7
-   }
-  ]
- },
- {
-  "id": "dylan-nollen",
-  "name": "Dylan Nollen",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2019-mythic-championship-ii",
-    "place": 3
-   }
-  ]
- },
- {
-  "id": "edgar-magalhaes",
-  "name": "Edgar Magalhaes",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2019-mythic-championship-iv",
-    "place": 5
-   }
-  ]
- },
- {
   "id": "eivind-nitter",
   "name": "Eivind Nitter",
   "aliases": [],
@@ -5167,17 +5431,6 @@
    {
     "event_id": "2002-pt-nice",
     "place": 1
-   }
-  ]
- },
- {
-  "id": "eli-loveman",
-  "name": "Eli Loveman",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2020-season-grand-finals",
-    "place": 6
    }
   ]
  },
@@ -5204,6 +5457,17 @@
   ]
  },
  {
+  "id": "emma-handy",
+  "name": "Emma Handy",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2020-season-grand-finals",
+    "place": 8
+   }
+  ]
+ },
+ {
   "id": "erik-lauer",
   "name": "Erik Lauer",
   "aliases": [],
@@ -5221,7 +5485,7 @@
   "top8s": [
    {
     "event_id": "2018-pt-dominaria",
-    "place": 2
+    "place": 7
    }
   ]
  },
@@ -5244,17 +5508,6 @@
    {
     "event_id": "2009-pt-austin",
     "place": 5
-   }
-  ]
- },
- {
-  "id": "fabian-klein",
-  "name": "Fabian Klein",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2023-pt-march-of-the-machine",
-    "place": 6
    }
   ]
  },
@@ -5288,17 +5541,6 @@
    {
     "event_id": "1998-pt-rome",
     "place": 4
-   }
-  ]
- },
- {
-  "id": "felix-innauer",
-  "name": "Felix Innauer",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2019-mythic-championship-ii",
-    "place": 6
    }
   ]
  },
@@ -5402,12 +5644,12 @@
   ]
  },
  {
-  "id": "grzegorz-kowalski",
-  "name": "Grzegorz Kowalski",
+  "id": "goncalo-pinto",
+  "name": "Goncalo Pinto",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2021-kaldheim-championship",
+    "event_id": "2018-pt-dominaria",
     "place": 2
    }
   ]
@@ -5431,17 +5673,6 @@
    {
     "event_id": "1999-pt-london",
     "place": 5
-   }
-  ]
- },
- {
-  "id": "han-xiao",
-  "name": "Han Xiao",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2017-pt-ixalan",
-    "place": 7
    }
   ]
  },
@@ -5584,7 +5815,7 @@
   "top8s": [
    {
     "event_id": "2023-pt-the-lord-of-the-rings",
-    "place": 6
+    "place": 1
    }
   ]
  },
@@ -5618,17 +5849,6 @@
    {
     "event_id": "2017-pt-aether-revolt",
     "place": 7
-   }
-  ]
- },
- {
-  "id": "jan-merkel",
-  "name": "Jan Merkel",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2022-new-capenna-championship",
-    "place": 1
    }
   ]
  },
@@ -5743,6 +5963,17 @@
   ]
  },
  {
+  "id": "jeong-woo-cho",
+  "name": "Jeong Woo Cho",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2020-players-tour-online-1-series-2",
+    "place": 7
+   }
+  ]
+ },
+ {
   "id": "jeremy-neeman",
   "name": "Jeremy Neeman",
   "aliases": [],
@@ -5787,6 +6018,17 @@
   ]
  },
  {
+  "id": "jim-davis",
+  "name": "Jim Davis",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2022-neon-dynasty-championship",
+    "place": 7
+   }
+  ]
+ },
+ {
   "id": "jim-herold",
   "name": "Jim Herold",
   "aliases": [],
@@ -5805,17 +6047,6 @@
    {
     "event_id": "2003-world-championships",
     "place": 2
-   }
-  ]
- },
- {
-  "id": "joao-andrade",
-  "name": "Joao Andrade",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2019-mythic-championship-ii",
-    "place": 4
    }
   ]
  },
@@ -5902,19 +6133,8 @@
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2019-mythic-championship-iii",
-    "place": 5
-   }
-  ]
- },
- {
-  "id": "jon-stern",
-  "name": "Jon Stern",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2018-pt-rivals-of-ixalan",
-    "place": 8
+    "event_id": "2017-pt-ixalan",
+    "place": 3
    }
   ]
  },
@@ -5985,6 +6205,17 @@
   ]
  },
  {
+  "id": "julien-berteaux",
+  "name": "Julien Berteaux",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2019-mythic-championship-i",
+    "place": 7
+   }
+  ]
+ },
+ {
   "id": "julien-nuijten",
   "name": "Julien Nuijten",
   "aliases": [],
@@ -6040,6 +6271,17 @@
   ]
  },
  {
+  "id": "kasper-nielsen",
+  "name": "Kasper Nielsen",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2018-pt-guilds-of-ravnica",
+    "place": 7
+   }
+  ]
+ },
+ {
   "id": "kazuhiro-noine",
   "name": "Kazuhiro Noine",
   "aliases": [],
@@ -6047,17 +6289,6 @@
    {
     "event_id": "2020-players-tour-online-1-series-2",
     "place": 8
-   }
-  ]
- },
- {
-  "id": "kazuyuki-takimura",
-  "name": "Kazuyuki Takimura",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2015-pt-battle-for-zendikar",
-    "place": 1
    }
   ]
  },
@@ -6106,24 +6337,24 @@
   ]
  },
  {
-  "id": "kenta-harane",
-  "name": "Kenta Harane",
+  "id": "kevin-antonio-perez",
+  "name": "Kevin Antonio Perez",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2025-pt-aetherdrift",
-    "place": 6
+    "event_id": "2020-players-tour-online-2-series-2",
+    "place": 7
    }
   ]
  },
  {
-  "id": "kosaka-kazune",
-  "name": "Kosaka Kazune",
+  "id": "kristof-prinz",
+  "name": "Kristof Prinz",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2023-pt-the-lord-of-the-rings",
-    "place": 8
+    "event_id": "2020-players-tour-finals-series-2",
+    "place": 1
    }
   ]
  },
@@ -6183,8 +6414,19 @@
   ]
  },
  {
+  "id": "louis-deltour",
+  "name": "Louis Deltour",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2019-mythic-championship-vi",
+    "place": 8
+   }
+  ]
+ },
+ {
   "id": "louis-samuel-deltour",
-  "name": "Louis Samuel Deltour",
+  "name": "Louis-Samuel Deltour",
   "aliases": [],
   "top8s": [
    {
@@ -6212,6 +6454,17 @@
    {
     "event_id": "2020-zendikar-rising-championship",
     "place": 5
+   }
+  ]
+ },
+ {
+  "id": "lucas-esper-berthoud",
+  "name": "Lucas Esper Berthoud",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2017-pt-aether-revolt",
+    "place": 1
    }
   ]
  },
@@ -6260,6 +6513,17 @@
   ]
  },
  {
+  "id": "makis-matsoukas",
+  "name": "Makis Matsoukas",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2016-pt-kaladesh",
+    "place": 3
+   }
+  ]
+ },
+ {
   "id": "makoto-horiuchi",
   "name": "Makoto Horiuchi",
   "aliases": [],
@@ -6282,6 +6546,17 @@
   ]
  },
  {
+  "id": "manual-lenz",
+  "name": "Manual Lenz",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2018-pt-dominaria",
+    "place": 8
+   }
+  ]
+ },
+ {
   "id": "manuel-bevand",
   "name": "Manuel Bevand",
   "aliases": [],
@@ -6300,6 +6575,17 @@
    {
     "event_id": "2009-world-championships",
     "place": 6
+   }
+  ]
+ },
+ {
+  "id": "manuel-lenz",
+  "name": "Manuel Lenz",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2019-mythic-championship-iv",
+    "place": 5
    }
   ]
  },
@@ -6348,6 +6634,17 @@
   ]
  },
  {
+  "id": "marco-del-pivo",
+  "name": "Marco Del Pivo",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2023-pt-the-lord-of-the-rings",
+    "place": 6
+   }
+  ]
+ },
+ {
   "id": "mario-pascoli",
   "name": "Mario Pascoli",
   "aliases": [],
@@ -6366,17 +6663,6 @@
    {
     "event_id": "1997-pt-new-york",
     "place": 5
-   }
-  ]
- },
- {
-  "id": "mark-jacobson",
-  "name": "Mark Jacobson",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2018-pt-guilds-of-ravnica",
-    "place": 4
    }
   ]
  },
@@ -6425,17 +6711,6 @@
   ]
  },
  {
-  "id": "martin-dominguez",
-  "name": "Martin Dominguez",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2023-pt-the-lord-of-the-rings",
-    "place": 3
-   }
-  ]
- },
- {
   "id": "masami-kaneko",
   "name": "Masami Kaneko",
   "aliases": [],
@@ -6475,7 +6750,7 @@
   "top8s": [
    {
     "event_id": "2019-mythic-championship-iii",
-    "place": 2
+    "place": 1
    }
   ]
  },
@@ -6557,6 +6832,17 @@
   ]
  },
  {
+  "id": "mattia-rizzi",
+  "name": "Mattia Rizzi",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2020-players-tour-europe-series-1",
+    "place": 6
+   }
+  ]
+ },
+ {
   "id": "mattias-kettil",
   "name": "Mattias Kettil",
   "aliases": [],
@@ -6601,17 +6887,6 @@
   ]
  },
  {
-  "id": "maxwell-mick",
-  "name": "Maxwell Mick",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2019-mythic-championship-vi",
-    "place": 3
-   }
-  ]
- },
- {
   "id": "maxx-kominowski",
   "name": "Maxx Kominowski",
   "aliases": [],
@@ -6634,13 +6909,24 @@
   ]
  },
  {
+  "id": "michael-bernat",
+  "name": "Michael Bernat",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2018-pt-guilds-of-ravnica",
+    "place": 6
+   }
+  ]
+ },
+ {
   "id": "michael-bonde",
   "name": "Michael Bonde",
   "aliases": [],
   "top8s": [
    {
     "event_id": "2019-mythic-championship-i",
-    "place": 2
+    "place": 6
    }
   ]
  },
@@ -6667,28 +6953,6 @@
   ]
  },
  {
-  "id": "michael-jacob",
-  "name": "Michael Jacob",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2010-pt-amsterdam",
-    "place": 3
-   }
-  ]
- },
- {
-  "id": "michael-lagamba",
-  "name": "Michael Lagamba",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2018-pt-rivals-of-ixalan",
-    "place": 5
-   }
-  ]
- },
- {
   "id": "michael-loconto",
   "name": "Michael Loconto",
   "aliases": [],
@@ -6696,17 +6960,6 @@
    {
     "event_id": "1996-pt-new-york",
     "place": 1
-   }
-  ]
- },
- {
-  "id": "michael-martin-go",
-  "name": "Michael Martin Go",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2023-pt-phyrexia",
-    "place": 8
    }
   ]
  },
@@ -6784,17 +7037,6 @@
    {
     "event_id": "2011-pt-paris",
     "place": 4
-   }
-  ]
- },
- {
-  "id": "nathan-eager",
-  "name": "Nathan Eager",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2018-pt-guilds-of-ravnica",
-    "place": 5
    }
   ]
  },
@@ -6920,13 +7162,24 @@
   ]
  },
  {
-  "id": "pascal-maynard",
-  "name": "Pascal Maynard",
+  "id": "oscar-christensen",
+  "name": "Oscar Christensen",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2016-pt-oath-of-the-gatewatch",
-    "place": 7
+    "event_id": "2019-mythic-championship-vi",
+    "place": 3
+   }
+  ]
+ },
+ {
+  "id": "pascal-vieren",
+  "name": "Pascal Vieren",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2018-pt-rivals-of-ixalan",
+    "place": 3
    }
   ]
  },
@@ -6986,17 +7239,6 @@
   ]
  },
  {
-  "id": "pedro-perrini",
-  "name": "Pedro Perrini",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2023-pt-march-of-the-machine",
-    "place": 2
-   }
-  ]
- },
- {
   "id": "percy-fang",
   "name": "Percy Fang",
   "aliases": [],
@@ -7014,6 +7256,17 @@
   "top8s": [
    {
     "event_id": "2020-players-tour-online-4-series-2",
+    "place": 7
+   }
+  ]
+ },
+ {
+  "id": "peter-ingram",
+  "name": "Peter Ingram",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2020-players-tour-americas-series-1",
     "place": 7
    }
   ]
@@ -7037,17 +7290,6 @@
    {
     "event_id": "1996-pt-columbus",
     "place": 4
-   }
-  ]
- },
- {
-  "id": "petr-sochurek",
-  "name": "Petr Sochůrek",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2019-mythic-championship-i",
-    "place": 5
    }
   ]
  },
@@ -7080,17 +7322,6 @@
   "top8s": [
    {
     "event_id": "2014-pt-magic-2015",
-    "place": 3
-   }
-  ]
- },
- {
-  "id": "qi-wentao",
-  "name": "Qi Wentao",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2017-pt-ixalan",
     "place": 3
    }
   ]
@@ -7147,6 +7378,17 @@
    {
     "event_id": "2020-players-tour-online-3-series-2",
     "place": 2
+   }
+  ]
+ },
+ {
+  "id": "rei-sato",
+  "name": "Rei Sato",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2019-mythic-championship-iii",
+    "place": 6
    }
   ]
  },
@@ -7228,17 +7470,6 @@
   ]
  },
  {
-  "id": "rob-pisano",
-  "name": "Rob Pisano",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2019-mythic-championship-i",
-    "place": 1
-   }
-  ]
- },
- {
   "id": "robert-thornburg",
   "name": "Robert Thornburg",
   "aliases": [],
@@ -7257,17 +7488,6 @@
    {
     "event_id": "2007-world-championships",
     "place": 8
-   }
-  ]
- },
- {
-  "id": "romolo-disconzi",
-  "name": "Romolo Disconzi",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2018-pt-guilds-of-ravnica",
-    "place": 6
    }
   ]
  },
@@ -7316,13 +7536,13 @@
   ]
  },
  {
-  "id": "sam-sherman",
-  "name": "Sam Sherman",
+  "id": "ryuji-murae",
+  "name": "Ryuji Murae",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2019-mythic-championship-vi",
-    "place": 8
+    "event_id": "2020-players-tour-online-2-series-2",
+    "place": 1
    }
   ]
  },
@@ -7344,7 +7564,7 @@
   "top8s": [
    {
     "event_id": "2017-pt-ixalan",
-    "place": 5
+    "place": 4
    }
   ]
  },
@@ -7371,6 +7591,17 @@
   ]
  },
  {
+  "id": "sean-gifford",
+  "name": "Sean Gifford",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2019-mythic-championship-iv",
+    "place": 3
+   }
+  ]
+ },
+ {
   "id": "sean-goddard",
   "name": "Sean Goddard",
   "aliases": [],
@@ -7387,19 +7618,8 @@
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2020-season-grand-finals",
-    "place": 5
-   }
-  ]
- },
- {
-  "id": "shahar-shenhar",
-  "name": "Shahar Shenhar",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2021-kaldheim-championship",
-    "place": 5
+    "event_id": "2019-mythic-championship-vi",
+    "place": 4
    }
   ]
  },
@@ -7433,17 +7653,6 @@
    {
     "event_id": "2020-players-tour-online-1-series-2",
     "place": 6
-   }
-  ]
- },
- {
-  "id": "shintaro-ishimura",
-  "name": "Shintaro Ishimura",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2011-pt-paris",
-    "place": 8
    }
   ]
  },
@@ -7492,17 +7701,6 @@
   ]
  },
  {
-  "id": "simon-goertzen",
-  "name": "Simon Goertzen",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2020-players-tour-online-1-series-2",
-    "place": 5
-   }
-  ]
- },
- {
   "id": "stefan-schutz",
   "name": "Stefan Schütz",
   "aliases": [],
@@ -7530,8 +7728,8 @@
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2019-mythic-championship-vi",
-    "place": 4
+    "event_id": "2023-pt-the-lord-of-the-rings",
+    "place": 7
    }
   ]
  },
@@ -7641,7 +7839,7 @@
   "top8s": [
    {
     "event_id": "2023-pt-phyrexia",
-    "place": 5
+    "place": 3
    }
   ]
  },
@@ -7652,6 +7850,17 @@
   "top8s": [
    {
     "event_id": "2024-pt-outlaws-of-thunder-junction",
+    "place": 3
+   }
+  ]
+ },
+ {
+  "id": "tay-jun-hao",
+  "name": "Tay Jun Hao",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2018-pt-guilds-of-ravnica",
     "place": 3
    }
   ]
@@ -7686,6 +7895,28 @@
    {
     "event_id": "2014-pt-khans-of-tarkir",
     "place": 4
+   }
+  ]
+ },
+ {
+  "id": "thien-nguyen",
+  "name": "Thien Nguyen",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2019-mythic-championship-ii",
+    "place": 5
+   }
+  ]
+ },
+ {
+  "id": "thomas-ashton",
+  "name": "Thomas Ashton",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2020-players-tour-americas-series-1",
+    "place": 8
    }
   ]
  },
@@ -7745,13 +7976,24 @@
   ]
  },
  {
+  "id": "thomas-white",
+  "name": "Thomas White",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2020-players-tour-online-4-series-2",
+    "place": 2
+   }
+  ]
+ },
+ {
   "id": "thoralf-severin",
   "name": "Thoralf Severin",
   "aliases": [],
   "top8s": [
    {
     "event_id": "2019-mythic-championship-iv",
-    "place": 6
+    "place": 1
    }
   ]
  },
@@ -7811,28 +8053,6 @@
   ]
  },
  {
-  "id": "tom-white",
-  "name": "Tom White",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2020-players-tour-online-4-series-2",
-    "place": 2
-   }
-  ]
- },
- {
-  "id": "tomas-pokorny",
-  "name": "Tomas Pokorny",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2020-zendikar-rising-championship",
-    "place": 4
-   }
-  ]
- },
- {
   "id": "tomasz-sodomirski",
   "name": "Tomasz Sodomirski",
   "aliases": [],
@@ -7862,6 +8082,17 @@
    {
     "event_id": "2003-pt-new-orleans",
     "place": 7
+   }
+  ]
+ },
+ {
+  "id": "tomas-pokorny",
+  "name": "Tomáš Pokorný",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2020-zendikar-rising-championship",
+    "place": 4
    }
   ]
  },
@@ -7910,17 +8141,6 @@
   ]
  },
  {
-  "id": "tristan-wylde-larue",
-  "name": "Tristan Wylde-LaRue",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2023-pt-phyrexia",
-    "place": 3
-   }
-  ]
- },
- {
   "id": "tuomas-kotiranta",
   "name": "Tuomas Kotiranta",
   "aliases": [],
@@ -7950,6 +8170,17 @@
    {
     "event_id": "2007-world-championships",
     "place": 1
+   }
+  ]
+ },
+ {
+  "id": "valerio-luminati",
+  "name": "Valerio Luminati",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2020-players-tour-europe-series-1",
+    "place": 8
    }
   ]
  },
@@ -8026,18 +8257,7 @@
   "top8s": [
    {
     "event_id": "2018-pt-guilds-of-ravnica",
-    "place": 3
-   }
-  ]
- },
- {
-  "id": "wing-chun-yam",
-  "name": "Wing Chun Yam",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2017-pt-ixalan",
-    "place": 2
+    "place": 5
    }
   ]
  },
@@ -8064,6 +8284,17 @@
   ]
  },
  {
+  "id": "wyatt-darby",
+  "name": "Wyatt Darby",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2018-pt-dominaria",
+    "place": 1
+   }
+  ]
+ },
+ {
   "id": "yam-wing-chun",
   "name": "Yam Wing Chun",
   "aliases": [],
@@ -8086,24 +8317,24 @@
   ]
  },
  {
-  "id": "yi-han",
-  "name": "Yi Han",
+  "id": "yimin-zhi",
+  "name": "Yimin Zhi",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2019-mythic-championship-i",
-    "place": 7
+    "event_id": "2022-neon-dynasty-championship",
+    "place": 6
    }
   ]
  },
  {
-  "id": "yo-akaike",
-  "name": "Yo Akaike",
+  "id": "yiwen-chen",
+  "name": "Yiwen Chen",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2021-innistrad-championship",
-    "place": 6
+    "event_id": "2023-pt-march-of-the-machine",
+    "place": 8
    }
   ]
  },
@@ -8181,17 +8412,6 @@
    {
     "event_id": "2022-neon-dynasty-championship",
     "place": 2
-   }
-  ]
- },
- {
-  "id": "zhi-yimin",
-  "name": "Zhi Yimin",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2022-neon-dynasty-championship",
-    "place": 6
    }
   ]
  }

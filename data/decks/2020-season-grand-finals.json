@@ -3,124 +3,137 @@
  "standings": [
   {
    "place": 1,
-   "player": "Paulo Vitor Damo da Rosa"
+   "player": "Austin Bursavich",
+   "archetype": "Omnath Adventures"
   },
   {
    "place": 2,
-   "player": "Marcio Carvalho"
+   "player": "Aaron Gertler",
+   "archetype": "Omnath Adventures"
   },
   {
    "place": 3,
-   "player": "Seth Manfield"
+   "player": "Gabriel Nassif",
+   "archetype": "Omnath Adventures"
   },
   {
    "place": 4,
-   "player": "Gabriel Nassif"
+   "player": "Raphaël Lévy",
+   "archetype": "Omnath Adventures"
   },
   {
    "place": 5,
-   "player": "Sebastian Pozzo"
+   "player": "Autumn Burchett",
+   "archetype": "Gruul Adventures"
   },
   {
    "place": 6,
-   "player": "Eli Loveman"
+   "player": "Patrick Fernandes",
+   "archetype": "Omnath Adventures"
   },
   {
    "place": 7,
-   "player": "Jean-Emmanuel Depraz"
+   "player": "Seth Manfield",
+   "archetype": "Dimir Rogues"
   },
   {
    "place": 8,
-   "player": "Autumn Burchett"
+   "player": "Emma Handy",
+   "archetype": "Gruul Adventures"
   }
  ],
  "decks": [
   {
-   "player": "Seth Manfield",
-   "placing": 3,
-   "archetype": "UB Control",
+   "player": "Austin Bursavich",
+   "placing": 1,
+   "archetype": "Omnath Ramp",
    "format": "Standard",
-   "title": "2020 Season Grand Finals: UB Control",
+   "title": "2020 Season Grand Finals: Omnath Ramp",
    "main": [
     [
+     2,
+     "8ad91f64-ccab-4edc-bd54-b2ee9267d614",
+     "Lotus Cobra"
+    ],
+    [
+     2,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     2,
+     "91e71279-c9d2-4873-916a-59da03a65741",
+     "Giant Killer // Chop Down"
+    ],
+    [
+     4,
+     "22c75ad5-237c-4dbd-bbc4-3058a3db408f",
+     "Beanstalk Giant // Fertile Footsteps"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "e3d7cea4-0d4c-4320-966d-17ef69b5e433",
+     "Edgewall Innkeeper"
+    ],
+    [
+     4,
+     "c0abbed2-d213-47ef-8d6c-4a21efb9a55f",
+     "Fae of Wishes // Granted"
+    ],
+    [
+     4,
+     "cd133d30-51ff-4114-a7d7-029345f0f0d7",
+     "Omnath, Locus of Creation"
+    ],
+    [
+     4,
+     "370d67f6-8d43-46ca-ae6c-00799bb0bd0c",
+     "Lucky Clover"
+    ],
+    [
      1,
-     "9c44e556-4c7a-48bf-a108-c584f69c2cfa",
-     "Cling to Dust"
-    ],
-    [
-     2,
-     "d799a2c4-628a-45da-b9ca-0337c46e3e14",
-     "Lofty Denial"
-    ],
-    [
-     2,
-     "48390b8d-db41-48a5-9bac-316660ab7252",
-     "Mystical Dispute"
-    ],
-    [
-     2,
-     "b0182ca0-f353-4012-9121-6f4ac9f7a046",
-     "Silundi Vision // Silundi Isle"
-    ],
-    [
-     2,
-     "562d71b9-1646-474e-9293-55da6947a758",
-     "Agadeem's Awakening // Agadeem, the Undercrypt"
-    ],
-    [
-     2,
-     "4236851b-5366-43a1-bde4-f525b4fbcbce",
-     "Bloodchief's Thirst"
-    ],
-    [
-     4,
-     "f290c2e4-ab52-44d4-bdeb-31aeb835b18d",
-     "Into the Story"
-    ],
-    [
-     4,
-     "0f264e5b-264e-4e97-9a8d-8ae1d6a286ce",
-     "Drown in the Loch"
-    ],
-    [
-     4,
-     "3641d572-8335-4804-88ad-edf4dc67a8e4",
-     "Heartless Act"
-    ],
-    [
-     4,
-     "a7865331-4c53-46db-b2d7-7e5cb21b6b9d",
-     "Frantic Inventory"
-    ],
-    [
-     4,
-     "84c0db59-255d-41af-a3d4-3f3548f1195f",
-     "Thieves' Guild Enforcer"
-    ],
-    [
-     4,
-     "5ed445c1-8a04-4fab-91ef-4d52db95c3b5",
-     "Soaring Thought-Thief"
-    ],
-    [
-     4,
-     "fc7c0197-bfa1-43b8-87c8-f134192b14c0",
-     "Vantress Gargoyle"
-    ],
-    [
-     2,
-     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
-     "Castle Locthwain"
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
     ],
     [
      3,
-     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
-     "Swamp"
+     "45a8c126-5396-4736-a37e-460a50706a98",
+     "Escape to the Wilds"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "c7fa1dda-9312-4ec8-82cd-a1ba7bc33497",
+     "Raugrin Triome"
+    ],
+    [
+     2,
+     "727ca426-f4cc-4218-8ae5-8c427af2e816",
+     "Cragcrown Pathway // Timbercrown Pathway"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
     ],
     [
      4,
-     "144119bc-7fd1-45c5-9e29-f742e7c255ac",
-     "Clearwater Pathway // Murkwater Pathway"
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
     ],
     [
      4,
@@ -129,50 +142,395 @@
     ],
     [
      4,
-     "33b9b3bd-33ca-46f3-b8bb-a978bc3d1085",
-     "Temple of Deceit"
+     "7c304547-a4b1-46c9-baed-16d2bfbe16eb",
+     "Branchloft Pathway // Boulderloft Pathway"
     ],
     [
      4,
-     "fdd46004-eaba-4024-8687-39b23dc6a58c",
-     "Zagoth Triome"
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
     ]
    ],
    "side": [
     [
-     4,
-     "fdac480b-03b5-4ece-b42a-e6928b609419",
-     "Lullmage's Domination"
+     1,
+     "45a8c126-5396-4736-a37e-460a50706a98",
+     "Escape to the Wilds"
     ],
     [
-     3,
-     "1267dfda-eb1a-4963-9fe3-fa619d924d7a",
-     "Agonizing Remorse"
+     1,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
     ],
     [
-     2,
+     1,
+     "eeb6f5eb-0e16-468e-9dfe-6ec8d8172f86",
+     "Storm's Wrath"
+    ],
+    [
+     1,
+     "24227761-b50e-4b9e-93a2-e82d053b3e3d",
+     "Fling"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "f666c38d-e601-4aa9-b140-4b6607bb12dd",
+     "Once and Future"
+    ],
+    [
+     1,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     1,
+     "3656338d-ca08-465b-b09a-d8d8d1196eec",
+     "Blazing Volley"
+    ],
+    [
+     1,
+     "c2c60973-b4d5-43fa-a0c4-b5688b28df05",
+     "Neutralize"
+    ],
+    [
+     1,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     1,
+     "1b78aa71-b554-45dc-a737-52cd74c3e7f1",
+     "Redcap Melee"
+    ],
+    [
+     1,
      "3407fe41-fdd3-4119-8f70-4bc4590a379f",
      "Negate"
     ],
     [
      1,
-     "2345b243-ed0d-4556-8017-d533db1fbc74",
-     "Skyclave Shade"
+     "58d7b8b3-ac47-4805-8259-4ba8e70d7dc3",
+     "Primal Might"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=27653&d=419630&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "austin-bursavich"
+  },
+  {
+   "player": "Austin Bursavich",
+   "placing": 1,
+   "archetype": "Omnath Ramp",
+   "format": "Historic",
+   "title": "2020 Season Grand Finals: Omnath Ramp",
+   "main": [
+    [
+     1,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     2,
+     "6dc23410-4d8f-4c8a-92b4-a8b3fae1af4e",
+     "Yasharn, Implacable Earth"
+    ],
+    [
+     3,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     4,
+     "cd133d30-51ff-4114-a7d7-029345f0f0d7",
+     "Omnath, Locus of Creation"
+    ],
+    [
+     4,
+     "8ad91f64-ccab-4edc-bd54-b2ee9267d614",
+     "Lotus Cobra"
+    ],
+    [
+     2,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
     ],
     [
      1,
-     "cf307f81-488c-4df5-8b08-ba46e3e7f3d9",
-     "Eliminate"
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
     ],
     [
      1,
-     "3bc757c1-3adb-4321-8832-8e1cc9e687f7",
-     "Lurrus of the Dream-Den"
+     "8b755881-a72d-4e21-a369-d2924eb4585a",
+     "Cultivate"
+    ],
+    [
+     3,
+     "06f42f49-32f0-413b-8437-b8efa4d647c2",
+     "Genesis Ultimatum"
+    ],
+    [
+     4,
+     "b8f566ea-8283-4afa-9ac8-737e26419283",
+     "Explore"
+    ],
+    [
+     4,
+     "45a8c126-5396-4736-a37e-460a50706a98",
+     "Escape to the Wilds"
     ],
     [
      1,
-     "9c44e556-4c7a-48bf-a108-c584f69c2cfa",
-     "Cling to Dust"
+     "16629f59-bae8-4c19-bf50-443eb0ed6856",
+     "Felidar Retreat"
+    ],
+    [
+     1,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     1,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     1,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     3,
+     "fb5a3403-7f0b-406c-8c4f-d693be010ca6",
+     "Hinterland Harbor"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ],
+    [
+     4,
+     "c7fa1dda-9312-4ec8-82cd-a1ba7bc33497",
+     "Raugrin Triome"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     1,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     1,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     1,
+     "f3e213a4-ba5a-468a-93b3-c0a34e1bd725",
+     "Pact of Negation"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     3,
+     "c9bbebbd-9f2d-499c-adb1-8d3170c3fd0d",
+     "Deafening Clarion"
+    ],
+    [
+     4,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=27654&d=419662&f=HI",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "austin-bursavich"
+  },
+  {
+   "player": "Aaron Gertler",
+   "placing": 2,
+   "archetype": "Omnath Ramp",
+   "format": "Standard",
+   "title": "2020 Season Grand Finals: Omnath Ramp",
+   "main": [
+    [
+     2,
+     "91e71279-c9d2-4873-916a-59da03a65741",
+     "Giant Killer // Chop Down"
+    ],
+    [
+     2,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     2,
+     "8ad91f64-ccab-4edc-bd54-b2ee9267d614",
+     "Lotus Cobra"
+    ],
+    [
+     4,
+     "c0abbed2-d213-47ef-8d6c-4a21efb9a55f",
+     "Fae of Wishes // Granted"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "e3d7cea4-0d4c-4320-966d-17ef69b5e433",
+     "Edgewall Innkeeper"
+    ],
+    [
+     4,
+     "cd133d30-51ff-4114-a7d7-029345f0f0d7",
+     "Omnath, Locus of Creation"
+    ],
+    [
+     4,
+     "22c75ad5-237c-4dbd-bbc4-3058a3db408f",
+     "Beanstalk Giant // Fertile Footsteps"
+    ],
+    [
+     4,
+     "370d67f6-8d43-46ca-ae6c-00799bb0bd0c",
+     "Lucky Clover"
+    ],
+    [
+     1,
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
+    ],
+    [
+     3,
+     "45a8c126-5396-4736-a37e-460a50706a98",
+     "Escape to the Wilds"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "c7fa1dda-9312-4ec8-82cd-a1ba7bc33497",
+     "Raugrin Triome"
+    ],
+    [
+     2,
+     "727ca426-f4cc-4218-8ae5-8c427af2e816",
+     "Cragcrown Pathway // Timbercrown Pathway"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ],
+    [
+     4,
+     "7c304547-a4b1-46c9-baed-16d2bfbe16eb",
+     "Branchloft Pathway // Boulderloft Pathway"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "45a8c126-5396-4736-a37e-460a50706a98",
+     "Escape to the Wilds"
+    ],
+    [
+     1,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
     ],
     [
      1,
@@ -181,143 +539,223 @@
     ],
     [
      1,
-     "4236851b-5366-43a1-bde4-f525b4fbcbce",
-     "Bloodchief's Thirst"
+     "24227761-b50e-4b9e-93a2-e82d053b3e3d",
+     "Fling"
+    ],
+    [
+     1,
+     "3656338d-ca08-465b-b09a-d8d8d1196eec",
+     "Blazing Volley"
+    ],
+    [
+     1,
+     "f666c38d-e601-4aa9-b140-4b6607bb12dd",
+     "Once and Future"
+    ],
+    [
+     1,
+     "a5e28749-18ea-4a2b-b7d9-905cf2913d4e",
+     "Inscription of Abundance"
+    ],
+    [
+     1,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "eeb6f5eb-0e16-468e-9dfe-6ec8d8172f86",
+     "Storm's Wrath"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "c2c60973-b4d5-43fa-a0c4-b5688b28df05",
+     "Neutralize"
+    ],
+    [
+     1,
+     "1b78aa71-b554-45dc-a737-52cd74c3e7f1",
+     "Redcap Melee"
+    ],
+    [
+     2,
+     "ea908d2d-d443-4385-a71a-ebb00938cd57",
+     "Shredded Sails"
     ]
    ],
    "limited": false,
-   "source_url": "https://mtgtop8.com/event?e=27653&d=419645&f=ST",
+   "source_url": "https://mtgtop8.com/event?e=27653&d=419634&f=ST",
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "control",
+   "family": null,
    "family_source": "keyword",
-   "player_id": "seth-manfield"
+   "player_id": "aaron-gertler"
   },
   {
-   "player": "Seth Manfield",
-   "placing": 3,
-   "archetype": "Jund Sacrifice",
+   "player": "Aaron Gertler",
+   "placing": 2,
+   "archetype": "Omnath Ramp",
    "format": "Historic",
-   "title": "2020 Season Grand Finals: Jund Sacrifice",
+   "title": "2020 Season Grand Finals: Omnath Ramp",
    "main": [
     [
      1,
-     "9ae669dd-7e60-4649-b96e-35da28be641a",
-     "Korvold, Fae-Cursed King"
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     2,
+     "6dc23410-4d8f-4c8a-92b4-a8b3fae1af4e",
+     "Yasharn, Implacable Earth"
     ],
     [
      3,
-     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
-     "Midnight Reaper"
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
     ],
     [
      4,
-     "2ad8ff62-d090-4835-9274-3b755ba0f8e6",
-     "Priest of Forgotten Gods"
+     "8ad91f64-ccab-4edc-bd54-b2ee9267d614",
+     "Lotus Cobra"
     ],
     [
      4,
-     "3adbd963-e85d-4569-963a-4472594f06f9",
-     "Woe Strider"
+     "cd133d30-51ff-4114-a7d7-029345f0f0d7",
+     "Omnath, Locus of Creation"
     ],
     [
-     4,
-     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
-     "Mayhem Devil"
-    ],
-    [
-     4,
-     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
-     "Cauldron Familiar"
-    ],
-    [
-     4,
-     "d254514b-0688-4f05-9473-3090a2ce7ced",
-     "Dreadhorde Butcher"
-    ],
-    [
-     4,
-     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
-     "Witch's Oven"
-    ],
-    [
-     4,
-     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
-     "Collected Company"
-    ],
-    [
-     4,
-     "9bb82829-05e8-4cdd-91e4-b837a620bfc8",
-     "Claim the Firstborn"
+     2,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
     ],
     [
      1,
-     "1861e642-21d5-4232-89f3-b5557f2946c1",
-     "Phyrexian Tower"
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
     ],
     [
      1,
-     "727ca426-f4cc-4218-8ae5-8c427af2e816",
-     "Cragcrown Pathway // Timbercrown Pathway"
+     "8b755881-a72d-4e21-a369-d2924eb4585a",
+     "Cultivate"
+    ],
+    [
+     3,
+     "06f42f49-32f0-413b-8437-b8efa4d647c2",
+     "Genesis Ultimatum"
+    ],
+    [
+     4,
+     "b8f566ea-8283-4afa-9ac8-737e26419283",
+     "Explore"
+    ],
+    [
+     4,
+     "45a8c126-5396-4736-a37e-460a50706a98",
+     "Escape to the Wilds"
+    ],
+    [
+     1,
+     "16629f59-bae8-4c19-bf50-443eb0ed6856",
+     "Felidar Retreat"
+    ],
+    [
+     1,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     1,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     1,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
     ],
     [
      2,
-     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
-     "Swamp"
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
     ],
     [
-     2,
-     "db8d8643-3d0b-4f20-bf53-f4cd26a0e8df",
-     "Sheltered Thicket"
+     3,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
     ],
     [
-     2,
-     "c9fe1383-1331-4a58-a45a-3320250221a9",
-     "Woodland Cemetery"
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
     ],
     [
-     4,
-     "16052b52-ade1-406f-a06b-ce7ea607fb63",
-     "Stomping Ground"
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
     ],
     [
-     4,
-     "63398c02-6fb1-481d-9d9f-81063532fbc0",
-     "Dragonskull Summit"
-    ],
-    [
-     4,
-     "975ec9a3-6f20-4177-8211-82526e092538",
-     "Overgrown Tomb"
+     3,
+     "fb5a3403-7f0b-406c-8c4f-d693be010ca6",
+     "Hinterland Harbor"
     ],
     [
      4,
-     "43985bbc-a0f6-4812-984e-392bc8562633",
-     "Blood Crypt"
+     "c7fa1dda-9312-4ec8-82cd-a1ba7bc33497",
+     "Raugrin Triome"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
     ]
    ],
    "side": [
     [
      1,
-     "9ae669dd-7e60-4649-b96e-35da28be641a",
-     "Korvold, Fae-Cursed King"
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
     ],
     [
      1,
-     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
-     "Midnight Reaper"
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
     ],
     [
      1,
-     "8aa1bbc9-b047-4d68-93f4-728e40dafc5e",
-     "Kitesail Freebooter"
+     "6c5b02eb-7829-436a-8555-fea200e4b67f",
+     "Oracle of Mul Daya"
     ],
     [
      1,
-     "b17f4960-9603-4a81-8dc8-e09e8b822357",
-     "Noxious Grasp"
+     "f3e213a4-ba5a-468a-93b3-c0a34e1bd725",
+     "Pact of Negation"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
     ],
     [
      1,
@@ -326,38 +764,33 @@
     ],
     [
      2,
-     "1b78aa71-b554-45dc-a737-52cd74c3e7f1",
-     "Redcap Melee"
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
     ],
     [
-     2,
-     "7c8b38b3-b808-4ad8-b4e5-39e216063ff6",
-     "Liliana's Defeat"
-    ],
-    [
-     2,
-     "032ec6e2-6cc3-4a97-9cc7-3233f5e11904",
-     "Reclamation Sage"
+     3,
+     "c9bbebbd-9f2d-499c-adb1-8d3170c3fd0d",
+     "Deafening Clarion"
     ],
     [
      4,
-     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
-     "Thoughtseize"
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
     ]
    ],
    "limited": false,
-   "source_url": "https://mtgtop8.com/event?e=27654&d=419677&f=HI",
+   "source_url": "https://mtgtop8.com/event?e=27654&d=419666&f=HI",
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
    "family": null,
    "family_source": "keyword",
-   "player_id": "seth-manfield"
+   "player_id": "aaron-gertler"
   },
   {
    "player": "Gabriel Nassif",
-   "placing": 4,
+   "placing": 3,
    "archetype": "Omnath Ramp",
    "format": "Standard",
    "title": "2020 Season Grand Finals: Omnath Ramp",
@@ -537,7 +970,7 @@
   },
   {
    "player": "Gabriel Nassif",
-   "placing": 4,
+   "placing": 3,
    "archetype": "4cc",
    "format": "Historic",
    "title": "2020 Season Grand Finals: 4cc",
@@ -716,8 +1149,373 @@
    "player_id": "gabriel-nassif"
   },
   {
+   "player": "Raphaël Lévy",
+   "placing": 4,
+   "archetype": "Omnath Ramp",
+   "format": "Standard",
+   "title": "2020 Season Grand Finals: Omnath Ramp",
+   "main": [
+    [
+     1,
+     "91e71279-c9d2-4873-916a-59da03a65741",
+     "Giant Killer // Chop Down"
+    ],
+    [
+     1,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     3,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "cd133d30-51ff-4114-a7d7-029345f0f0d7",
+     "Omnath, Locus of Creation"
+    ],
+    [
+     4,
+     "22c75ad5-237c-4dbd-bbc4-3058a3db408f",
+     "Beanstalk Giant // Fertile Footsteps"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "e3d7cea4-0d4c-4320-966d-17ef69b5e433",
+     "Edgewall Innkeeper"
+    ],
+    [
+     4,
+     "c0abbed2-d213-47ef-8d6c-4a21efb9a55f",
+     "Fae of Wishes // Granted"
+    ],
+    [
+     4,
+     "370d67f6-8d43-46ca-ae6c-00799bb0bd0c",
+     "Lucky Clover"
+    ],
+    [
+     3,
+     "45a8c126-5396-4736-a37e-460a50706a98",
+     "Escape to the Wilds"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "c7fa1dda-9312-4ec8-82cd-a1ba7bc33497",
+     "Raugrin Triome"
+    ],
+    [
+     3,
+     "727ca426-f4cc-4218-8ae5-8c427af2e816",
+     "Cragcrown Pathway // Timbercrown Pathway"
+    ],
+    [
+     3,
+     "7c304547-a4b1-46c9-baed-16d2bfbe16eb",
+     "Branchloft Pathway // Boulderloft Pathway"
+    ],
+    [
+     3,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "45a8c126-5396-4736-a37e-460a50706a98",
+     "Escape to the Wilds"
+    ],
+    [
+     1,
+     "7c304547-a4b1-46c9-baed-16d2bfbe16eb",
+     "Branchloft Pathway // Boulderloft Pathway"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "1b78aa71-b554-45dc-a737-52cd74c3e7f1",
+     "Redcap Melee"
+    ],
+    [
+     1,
+     "4d6120d6-fcce-40bc-9fc6-e1f5beb6c728",
+     "Embercleave"
+    ],
+    [
+     1,
+     "2ffc7509-c7ce-44c4-a8cf-90ed161b5d10",
+     "Shatter the Sky"
+    ],
+    [
+     1,
+     "f28b21a6-f7ce-437a-8c5b-0423cb55cefb",
+     "Banishing Light"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     1,
+     "bb4d9770-f230-4413-a7a4-bb1f1303661a",
+     "Thundering Rebuke"
+    ],
+    [
+     1,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "c2c60973-b4d5-43fa-a0c4-b5688b28df05",
+     "Neutralize"
+    ],
+    [
+     2,
+     "c45423ad-1920-46f7-bcc1-ecade5880821",
+     "Chainweb Aracnir"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=27653&d=419643&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "raphael-levy"
+  },
+  {
+   "player": "Raphaël Lévy",
+   "placing": 4,
+   "archetype": "4cc",
+   "format": "Historic",
+   "title": "2020 Season Grand Finals: 4cc",
+   "main": [
+    [
+     1,
+     "16da72a3-d980-4dd8-99f2-8191cce00978",
+     "Mythos of Nethroi"
+    ],
+    [
+     2,
+     "cf307f81-488c-4df5-8b08-ba46e3e7f3d9",
+     "Eliminate"
+    ],
+    [
+     2,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     3,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     3,
+     "0a11a3a8-ee5f-4caf-bf84-c8248e07c825",
+     "Extinction Event"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     2,
+     "6dc23410-4d8f-4c8a-92b4-a8b3fae1af4e",
+     "Yasharn, Implacable Earth"
+    ],
+    [
+     3,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     4,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     1,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     1,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     1,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "fdd46004-eaba-4024-8687-39b23dc6a58c",
+     "Zagoth Triome"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "ec2b3779-55f7-4169-aa66-6312fb52721f",
+     "Indatha Triome"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     3,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     3,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     1,
+     "397b9dcf-690a-4a58-8637-bb9baab7cc2f",
+     "Elder Gargaroth"
+    ],
+    [
+     1,
+     "7b0d9139-b3ad-4065-9b55-aeeda8950bee",
+     "Witch's Vengeance"
+    ],
+    [
+     1,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     2,
+     "6dc23410-4d8f-4c8a-92b4-a8b3fae1af4e",
+     "Yasharn, Implacable Earth"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=27654&d=419675&f=HI",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "raphael-levy"
+  },
+  {
    "player": "Autumn Burchett",
-   "placing": 8,
+   "placing": 5,
    "archetype": "Gruul Aggro",
    "format": "Standard",
    "title": "2020 Season Grand Finals: Gruul Aggro",
@@ -847,7 +1645,7 @@
   },
   {
    "player": "Autumn Burchett",
-   "placing": 8,
+   "placing": 5,
    "archetype": "Omnath Ramp",
    "format": "Historic",
    "title": "2020 Season Grand Finals: Omnath Ramp",
@@ -1034,6 +1832,1006 @@
    "family": null,
    "family_source": "keyword",
    "player_id": "autumn-burchett"
+  },
+  {
+   "player": "Patrick Fernandes",
+   "placing": 6,
+   "archetype": "Omnath Ramp",
+   "format": "Standard",
+   "title": "2020 Season Grand Finals: Omnath Ramp",
+   "main": [
+    [
+     2,
+     "91e71279-c9d2-4873-916a-59da03a65741",
+     "Giant Killer // Chop Down"
+    ],
+    [
+     3,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "cd133d30-51ff-4114-a7d7-029345f0f0d7",
+     "Omnath, Locus of Creation"
+    ],
+    [
+     4,
+     "22c75ad5-237c-4dbd-bbc4-3058a3db408f",
+     "Beanstalk Giant // Fertile Footsteps"
+    ],
+    [
+     4,
+     "c0abbed2-d213-47ef-8d6c-4a21efb9a55f",
+     "Fae of Wishes // Granted"
+    ],
+    [
+     4,
+     "e3d7cea4-0d4c-4320-966d-17ef69b5e433",
+     "Edgewall Innkeeper"
+    ],
+    [
+     4,
+     "370d67f6-8d43-46ca-ae6c-00799bb0bd0c",
+     "Lucky Clover"
+    ],
+    [
+     1,
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
+    ],
+    [
+     3,
+     "45a8c126-5396-4736-a37e-460a50706a98",
+     "Escape to the Wilds"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     2,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ],
+    [
+     2,
+     "c7fa1dda-9312-4ec8-82cd-a1ba7bc33497",
+     "Raugrin Triome"
+    ],
+    [
+     2,
+     "7c304547-a4b1-46c9-baed-16d2bfbe16eb",
+     "Branchloft Pathway // Boulderloft Pathway"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "727ca426-f4cc-4218-8ae5-8c427af2e816",
+     "Cragcrown Pathway // Timbercrown Pathway"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "45a8c126-5396-4736-a37e-460a50706a98",
+     "Escape to the Wilds"
+    ],
+    [
+     1,
+     "58d7b8b3-ac47-4805-8259-4ba8e70d7dc3",
+     "Primal Might"
+    ],
+    [
+     1,
+     "24227761-b50e-4b9e-93a2-e82d053b3e3d",
+     "Fling"
+    ],
+    [
+     1,
+     "f666c38d-e601-4aa9-b140-4b6607bb12dd",
+     "Once and Future"
+    ],
+    [
+     1,
+     "1b78aa71-b554-45dc-a737-52cd74c3e7f1",
+     "Redcap Melee"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     1,
+     "319d5cf8-ab72-401e-b04e-c13a7a6c1aac",
+     "Stern Dismissal"
+    ],
+    [
+     1,
+     "eeb6f5eb-0e16-468e-9dfe-6ec8d8172f86",
+     "Storm's Wrath"
+    ],
+    [
+     1,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     1,
+     "c2c60973-b4d5-43fa-a0c4-b5688b28df05",
+     "Neutralize"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=27653&d=419631&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "patrick-fernandes"
+  },
+  {
+   "player": "Patrick Fernandes",
+   "placing": 6,
+   "archetype": "Omnath Ramp",
+   "format": "Historic",
+   "title": "2020 Season Grand Finals: Omnath Ramp",
+   "main": [
+    [
+     1,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     1,
+     "efe9c3e0-7315-408e-9903-9d25a681039b",
+     "Golos, Tireless Pilgrim"
+    ],
+    [
+     4,
+     "8ad91f64-ccab-4edc-bd54-b2ee9267d614",
+     "Lotus Cobra"
+    ],
+    [
+     4,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     4,
+     "cd133d30-51ff-4114-a7d7-029345f0f0d7",
+     "Omnath, Locus of Creation"
+    ],
+    [
+     1,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     1,
+     "8b755881-a72d-4e21-a369-d2924eb4585a",
+     "Cultivate"
+    ],
+    [
+     3,
+     "06f42f49-32f0-413b-8437-b8efa4d647c2",
+     "Genesis Ultimatum"
+    ],
+    [
+     4,
+     "b8f566ea-8283-4afa-9ac8-737e26419283",
+     "Explore"
+    ],
+    [
+     4,
+     "45a8c126-5396-4736-a37e-460a50706a98",
+     "Escape to the Wilds"
+    ],
+    [
+     2,
+     "16629f59-bae8-4c19-bf50-443eb0ed6856",
+     "Felidar Retreat"
+    ],
+    [
+     1,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     1,
+     "fdd46004-eaba-4024-8687-39b23dc6a58c",
+     "Zagoth Triome"
+    ],
+    [
+     1,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     1,
+     "ec2b3779-55f7-4169-aa66-6312fb52721f",
+     "Indatha Triome"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "fb5a3403-7f0b-406c-8c4f-d693be010ca6",
+     "Hinterland Harbor"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "c7fa1dda-9312-4ec8-82cd-a1ba7bc33497",
+     "Raugrin Triome"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "6dc23410-4d8f-4c8a-92b4-a8b3fae1af4e",
+     "Yasharn, Implacable Earth"
+    ],
+    [
+     2,
+     "1b78aa71-b554-45dc-a737-52cd74c3e7f1",
+     "Redcap Melee"
+    ],
+    [
+     2,
+     "fe16f1ab-58b4-4452-abe4-cbd9addd348f",
+     "Magma Spray"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     3,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     3,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=27654&d=419663&f=HI",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "patrick-fernandes"
+  },
+  {
+   "player": "Seth Manfield",
+   "placing": 7,
+   "archetype": "UB Control",
+   "format": "Standard",
+   "title": "2020 Season Grand Finals: UB Control",
+   "main": [
+    [
+     1,
+     "9c44e556-4c7a-48bf-a108-c584f69c2cfa",
+     "Cling to Dust"
+    ],
+    [
+     2,
+     "d799a2c4-628a-45da-b9ca-0337c46e3e14",
+     "Lofty Denial"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "b0182ca0-f353-4012-9121-6f4ac9f7a046",
+     "Silundi Vision // Silundi Isle"
+    ],
+    [
+     2,
+     "562d71b9-1646-474e-9293-55da6947a758",
+     "Agadeem's Awakening // Agadeem, the Undercrypt"
+    ],
+    [
+     2,
+     "4236851b-5366-43a1-bde4-f525b4fbcbce",
+     "Bloodchief's Thirst"
+    ],
+    [
+     4,
+     "f290c2e4-ab52-44d4-bdeb-31aeb835b18d",
+     "Into the Story"
+    ],
+    [
+     4,
+     "0f264e5b-264e-4e97-9a8d-8ae1d6a286ce",
+     "Drown in the Loch"
+    ],
+    [
+     4,
+     "3641d572-8335-4804-88ad-edf4dc67a8e4",
+     "Heartless Act"
+    ],
+    [
+     4,
+     "a7865331-4c53-46db-b2d7-7e5cb21b6b9d",
+     "Frantic Inventory"
+    ],
+    [
+     4,
+     "84c0db59-255d-41af-a3d4-3f3548f1195f",
+     "Thieves' Guild Enforcer"
+    ],
+    [
+     4,
+     "5ed445c1-8a04-4fab-91ef-4d52db95c3b5",
+     "Soaring Thought-Thief"
+    ],
+    [
+     4,
+     "fc7c0197-bfa1-43b8-87c8-f134192b14c0",
+     "Vantress Gargoyle"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "144119bc-7fd1-45c5-9e29-f742e7c255ac",
+     "Clearwater Pathway // Murkwater Pathway"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "33b9b3bd-33ca-46f3-b8bb-a978bc3d1085",
+     "Temple of Deceit"
+    ],
+    [
+     4,
+     "fdd46004-eaba-4024-8687-39b23dc6a58c",
+     "Zagoth Triome"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "fdac480b-03b5-4ece-b42a-e6928b609419",
+     "Lullmage's Domination"
+    ],
+    [
+     3,
+     "1267dfda-eb1a-4963-9fe3-fa619d924d7a",
+     "Agonizing Remorse"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "2345b243-ed0d-4556-8017-d533db1fbc74",
+     "Skyclave Shade"
+    ],
+    [
+     1,
+     "cf307f81-488c-4df5-8b08-ba46e3e7f3d9",
+     "Eliminate"
+    ],
+    [
+     1,
+     "3bc757c1-3adb-4321-8832-8e1cc9e687f7",
+     "Lurrus of the Dream-Den"
+    ],
+    [
+     1,
+     "9c44e556-4c7a-48bf-a108-c584f69c2cfa",
+     "Cling to Dust"
+    ],
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "4236851b-5366-43a1-bde4-f525b4fbcbce",
+     "Bloodchief's Thirst"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=27653&d=419645&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "seth-manfield"
+  },
+  {
+   "player": "Seth Manfield",
+   "placing": 7,
+   "archetype": "Jund Sacrifice",
+   "format": "Historic",
+   "title": "2020 Season Grand Finals: Jund Sacrifice",
+   "main": [
+    [
+     1,
+     "9ae669dd-7e60-4649-b96e-35da28be641a",
+     "Korvold, Fae-Cursed King"
+    ],
+    [
+     3,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     4,
+     "2ad8ff62-d090-4835-9274-3b755ba0f8e6",
+     "Priest of Forgotten Gods"
+    ],
+    [
+     4,
+     "3adbd963-e85d-4569-963a-4472594f06f9",
+     "Woe Strider"
+    ],
+    [
+     4,
+     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+     "Mayhem Devil"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     4,
+     "d254514b-0688-4f05-9473-3090a2ce7ced",
+     "Dreadhorde Butcher"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     4,
+     "9bb82829-05e8-4cdd-91e4-b837a620bfc8",
+     "Claim the Firstborn"
+    ],
+    [
+     1,
+     "1861e642-21d5-4232-89f3-b5557f2946c1",
+     "Phyrexian Tower"
+    ],
+    [
+     1,
+     "727ca426-f4cc-4218-8ae5-8c427af2e816",
+     "Cragcrown Pathway // Timbercrown Pathway"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "db8d8643-3d0b-4f20-bf53-f4cd26a0e8df",
+     "Sheltered Thicket"
+    ],
+    [
+     2,
+     "c9fe1383-1331-4a58-a45a-3320250221a9",
+     "Woodland Cemetery"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "63398c02-6fb1-481d-9d9f-81063532fbc0",
+     "Dragonskull Summit"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "9ae669dd-7e60-4649-b96e-35da28be641a",
+     "Korvold, Fae-Cursed King"
+    ],
+    [
+     1,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     1,
+     "8aa1bbc9-b047-4d68-93f4-728e40dafc5e",
+     "Kitesail Freebooter"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     1,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     2,
+     "1b78aa71-b554-45dc-a737-52cd74c3e7f1",
+     "Redcap Melee"
+    ],
+    [
+     2,
+     "7c8b38b3-b808-4ad8-b4e5-39e216063ff6",
+     "Liliana's Defeat"
+    ],
+    [
+     2,
+     "032ec6e2-6cc3-4a97-9cc7-3233f5e11904",
+     "Reclamation Sage"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=27654&d=419677&f=HI",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "seth-manfield"
+  },
+  {
+   "player": "Emma Handy",
+   "placing": 8,
+   "archetype": "Gruul Aggro",
+   "format": "Standard",
+   "title": "2020 Season Grand Finals: Gruul Aggro",
+   "main": [
+    [
+     2,
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
+    ],
+    [
+     4,
+     "58d7b8b3-ac47-4805-8259-4ba8e70d7dc3",
+     "Primal Might"
+    ],
+    [
+     4,
+     "4d6120d6-fcce-40bc-9fc6-e1f5beb6c728",
+     "Embercleave"
+    ],
+    [
+     2,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     4,
+     "b33a7ec6-b22b-41cf-9312-65add1529b51",
+     "Brushfire Elemental"
+    ],
+    [
+     4,
+     "e3d7cea4-0d4c-4320-966d-17ef69b5e433",
+     "Edgewall Innkeeper"
+    ],
+    [
+     2,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "727ca426-f4cc-4218-8ae5-8c427af2e816",
+     "Cragcrown Pathway // Timbercrown Pathway"
+    ],
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "3dfb0c0a-b68f-43b9-8475-28d0192fc4ed",
+     "Gemrazer"
+    ],
+    [
+     4,
+     "2ac1c95c-2a9d-40bc-9cad-9cadfa3f19f7",
+     "Kazandu Mammoth // Kazandu Valley"
+    ],
+    [
+     4,
+     "78124cd1-2658-43f3-a339-0755d84154d2",
+     "Stonecoil Serpent"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "bb4d9770-f230-4413-a7a4-bb1f1303661a",
+     "Thundering Rebuke"
+    ],
+    [
+     3,
+     "c45423ad-1920-46f7-bcc1-ecade5880821",
+     "Chainweb Aracnir"
+    ],
+    [
+     3,
+     "52e439d0-a263-4d53-9ae3-fa1f8aa8293e",
+     "Embereth Shieldbreaker // Battle Display"
+    ],
+    [
+     2,
+     "694cb93a-bcc5-44b0-a76c-19ae4a4e5e0f",
+     "Ranger's Guile"
+    ],
+    [
+     2,
+     "7256b03e-4fd5-4a0a-9b20-7b88870edfec",
+     "Vivien, Monsters' Advocate"
+    ],
+    [
+     2,
+     "78427103-9543-41fb-b6d4-72963fe87275",
+     "The Great Henge"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=27653&d=419636&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "emma-handy"
+  },
+  {
+   "player": "Emma Handy",
+   "placing": 8,
+   "archetype": "Omnath Ramp",
+   "format": "Historic",
+   "title": "2020 Season Grand Finals: Omnath Ramp",
+   "main": [
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     2,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     2,
+     "d2075f58-b0e9-4e85-b7e6-0523a27a1d5b",
+     "Bala Ged Recovery // Bala Ged Sanctuary"
+    ],
+    [
+     3,
+     "06f42f49-32f0-413b-8437-b8efa4d647c2",
+     "Genesis Ultimatum"
+    ],
+    [
+     4,
+     "45a8c126-5396-4736-a37e-460a50706a98",
+     "Escape to the Wilds"
+    ],
+    [
+     4,
+     "b8f566ea-8283-4afa-9ac8-737e26419283",
+     "Explore"
+    ],
+    [
+     1,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     2,
+     "6dc23410-4d8f-4c8a-92b4-a8b3fae1af4e",
+     "Yasharn, Implacable Earth"
+    ],
+    [
+     3,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     4,
+     "cd133d30-51ff-4114-a7d7-029345f0f0d7",
+     "Omnath, Locus of Creation"
+    ],
+    [
+     4,
+     "8ad91f64-ccab-4edc-bd54-b2ee9267d614",
+     "Lotus Cobra"
+    ],
+    [
+     1,
+     "9516c4c1-d72d-434f-97e1-6a862434a169",
+     "Rootbound Crag"
+    ],
+    [
+     1,
+     "d7faa3c8-46cf-46b2-bfa4-89000307cf18",
+     "Clifftop Retreat"
+    ],
+    [
+     1,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     1,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     1,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "c7fa1dda-9312-4ec8-82cd-a1ba7bc33497",
+     "Raugrin Triome"
+    ],
+    [
+     4,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "c9bbebbd-9f2d-499c-adb1-8d3170c3fd0d",
+     "Deafening Clarion"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     1,
+     "0bfa4512-e35a-4c93-b324-80ec659f5a97",
+     "Ulamog, the Ceaseless Hunger"
+    ],
+    [
+     3,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     2,
+     "6dc23410-4d8f-4c8a-92b4-a8b3fae1af4e",
+     "Yasharn, Implacable Earth"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=27654&d=419668&f=HI",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "emma-handy"
   }
  ],
  "unmatched_decks": [],

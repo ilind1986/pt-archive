@@ -3,39 +3,1320 @@
  "standings": [
   {
    "place": 1,
-   "player": "Olivier Ruel"
+   "player": "Eli Loveman",
+   "archetype": "5C Humans"
   },
   {
    "place": 2,
-   "player": "David Fernando Gonzales"
+   "player": "Matt Sperling",
+   "archetype": "Affinity"
   },
   {
    "place": 3,
-   "player": "Dylan Nollen"
+   "player": "Adrian Zhu",
+   "archetype": "Mono-Green Tron"
   },
   {
    "place": 4,
-   "player": "Joao Andrade"
+   "player": "Alexander Hayne",
+   "archetype": "Mono-Green Tron"
   },
   {
    "place": 5,
-   "player": "Andrew Watts"
+   "player": "Thien Nguyen",
+   "archetype": "Titanshift"
   },
   {
    "place": 6,
-   "player": "Felix Innauer"
+   "player": "Brian Braun-Duin",
+   "archetype": "Humans"
   },
   {
    "place": 7,
-   "player": "Jean-Emmanuel Depraz"
+   "player": "Javier Domínguez",
+   "archetype": "Izzet Phoenix"
   },
   {
    "place": 8,
-   "player": "Yuuya Watanabe"
+   "player": "Chris Kvartek",
+   "archetype": "Humans"
   }
  ],
- "decks": [],
+ "decks": [
+  {
+   "player": "Eli Loveman",
+   "placing": 1,
+   "archetype": "Humans",
+   "format": "Modern",
+   "title": "Mythic Championship II: Humans",
+   "main": [
+    [
+     4,
+     "98aa9424-5912-4bd6-9300-b3972a31d8af",
+     "Noble Hierarch"
+    ],
+    [
+     4,
+     "faeaa3eb-6eb8-4621-98c7-0c6f58bbff85",
+     "Champion of the Parish"
+    ],
+    [
+     4,
+     "91508175-fa1d-4c51-99d4-036a2de6abb0",
+     "Thalia's Lieutenant"
+    ],
+    [
+     4,
+     "a5d02339-9f6d-486e-87d8-5ec2274cf680",
+     "Meddling Mage"
+    ],
+    [
+     4,
+     "bde94af8-faea-41ff-8eed-ba642eac9968",
+     "Phantasmal Image"
+    ],
+    [
+     3,
+     "9b7f1d05-707c-4ed3-9f0e-8ced1232c2ee",
+     "Thalia, Guardian of Thraben"
+    ],
+    [
+     3,
+     "8aa1bbc9-b047-4d68-93f4-728e40dafc5e",
+     "Kitesail Freebooter"
+    ],
+    [
+     4,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     1,
+     "edb6ae9e-a41c-4d82-97bf-4be00e98364c",
+     "Militia Bugler"
+    ],
+    [
+     2,
+     "0e4150db-ac43-48b4-9791-0d874906acf5",
+     "Deputy of Detention"
+    ],
+    [
+     4,
+     "5c1a0a7a-dea4-4b8e-b9c0-8c19942a01ef",
+     "Mantis Rider"
+    ],
+    [
+     4,
+     "fc148e1e-dff0-448e-9f16-625341754356",
+     "Aether Vial"
+    ],
+    [
+     4,
+     "0baabe39-72ae-47bd-a095-cbf7eb8a6361",
+     "Ancient Ziggurat"
+    ],
+    [
+     4,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     4,
+     "262a5d83-506c-4781-9bc9-1a2b5d83955c",
+     "Horizon Canopy"
+    ],
+    [
+     4,
+     "584b15f2-6ae9-413a-8b8d-9244dbea4878",
+     "Unclaimed Territory"
+    ],
+    [
+     1,
+     "9e7a240d-dc33-47ac-9f17-77fab4c1c340",
+     "Seachrome Coast"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "edb6ae9e-a41c-4d82-97bf-4be00e98364c",
+     "Militia Bugler"
+    ],
+    [
+     1,
+     "0e4150db-ac43-48b4-9791-0d874906acf5",
+     "Deputy of Detention"
+    ],
+    [
+     4,
+     "633fd158-19d0-4d97-a076-2ad897bbed19",
+     "Auriok Champion"
+    ],
+    [
+     3,
+     "fd50d76c-7654-47b9-a5b6-d075874e4357",
+     "Damping Sphere"
+    ],
+    [
+     2,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     1,
+     "98dd6d43-cc56-4656-9e0c-240d0679b404",
+     "Gaddock Teeg"
+    ],
+    [
+     1,
+     "6bef2904-1ebe-4e7e-879a-79f4968174fb",
+     "Sin Collector"
+    ],
+    [
+     1,
+     "7060f2c8-fca0-4b7a-bddf-37682f434596",
+     "Whirler Rogue"
+    ],
+    [
+     1,
+     "d63adbed-07d3-44e4-83f8-1cbdfc186df4",
+     "Izzet Staticaster"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20220125002109/https://magic.wizards.com/en/events/coverage/2019MC2/top-8-decklists-2019-04-27",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "eli-loveman"
+  },
+  {
+   "player": "Matt Sperling",
+   "placing": 2,
+   "archetype": "Affinity",
+   "format": "Modern",
+   "title": "Mythic Championship II: Affinity",
+   "main": [
+    [
+     1,
+     "181e6b3e-c33e-49e7-acb8-67473289a856",
+     "Master of Etherium"
+    ],
+    [
+     2,
+     "7663ac7c-1de3-4250-b96a-fae9dbd66a27",
+     "Memnite"
+    ],
+    [
+     4,
+     "a3a98bc9-caa0-49b7-951c-fe4e4f54e4ba",
+     "Ornithopter"
+    ],
+    [
+     4,
+     "724f3d2f-0513-4efd-961f-56a7ea7b5731",
+     "Signal Pest"
+    ],
+    [
+     4,
+     "986ae327-f433-4c58-93dc-afc544b9bfcb",
+     "Steel Overseer"
+    ],
+    [
+     4,
+     "64cf5d59-7bcd-4b0b-a160-c8468d4c0f60",
+     "Vault Skirge"
+    ],
+    [
+     4,
+     "62e7e7b1-9887-4d15-b0e5-a8ddc711bd88",
+     "Arcbound Ravager"
+    ],
+    [
+     4,
+     "d211c03a-03cd-40c5-b7c8-ada352fd01a6",
+     "Galvanic Blast"
+    ],
+    [
+     4,
+     "de2440de-e948-4811-903c-0bbe376ff64d",
+     "Mox Opal"
+    ],
+    [
+     4,
+     "bdeb440d-a714-40e8-9038-f651e6ae45fb",
+     "Springleaf Drum"
+    ],
+    [
+     2,
+     "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
+     "Welding Jar"
+    ],
+    [
+     4,
+     "75564721-e4e9-463a-b49e-f0c7cd6f53a7",
+     "Cranial Plating"
+    ],
+    [
+     2,
+     "3715e8b8-31df-499b-8a91-1bcd1199d6eb",
+     "Experimental Frenzy"
+    ],
+    [
+     4,
+     "8dc067bf-f78f-4ac4-b6e7-b305c42cf0bc",
+     "Darksteel Citadel"
+    ],
+    [
+     4,
+     "675281ff-b81f-4e5e-9f85-9f8cd202b50b",
+     "Inkmoth Nexus"
+    ],
+    [
+     3,
+     "55a519b4-61cb-448a-875b-4d6dbe00580f",
+     "Spire of Industry"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "40d45c02-6416-4e19-8fe3-0ddadf5ba627",
+     "Blinkmoth Nexus"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3715e8b8-31df-499b-8a91-1bcd1199d6eb",
+     "Experimental Frenzy"
+    ],
+    [
+     2,
+     "7cd7102d-6413-4f46-9434-9130aefa2f88",
+     "Etched Champion"
+    ],
+    [
+     2,
+     "fd50d76c-7654-47b9-a5b6-d075874e4357",
+     "Damping Sphere"
+    ],
+    [
+     1,
+     "060209fa-4b7d-4e08-bf8b-8759bba5641b",
+     "Karn, Scion of Urza"
+    ],
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     2,
+     "133c99c0-3652-410f-8100-68015a47af9f",
+     "Dispatch"
+    ],
+    [
+     2,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     1,
+     "6a9c3401-570c-41cb-a605-75dfa57d6ab7",
+     "Relic of Progenitus"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20220125002109/https://magic.wizards.com/en/events/coverage/2019MC2/top-8-decklists-2019-04-27",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "matt-sperling"
+  },
+  {
+   "player": "Adrian Zhu",
+   "placing": 3,
+   "archetype": "Tron",
+   "format": "Modern",
+   "title": "Mythic Championship II: Tron",
+   "main": [
+    [
+     4,
+     "0ca233f4-1b7f-4807-ab6e-2b1f5439b3db",
+     "Karn Liberated"
+    ],
+    [
+     2,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     2,
+     "4b515bb0-f275-4400-8032-3173b799ab40",
+     "Walking Ballista"
+    ],
+    [
+     1,
+     "0dd0e91a-d16b-4718-8d11-1a3fcf8e0753",
+     "Thragtusk"
+    ],
+    [
+     3,
+     "d1a60f44-7696-49ee-91fb-cab5b3102962",
+     "Wurmcoil Engine"
+    ],
+    [
+     1,
+     "deeb7e22-b207-42de-b9d4-f790403d52a9",
+     "World Breaker"
+    ],
+    [
+     1,
+     "0bfa4512-e35a-4c93-b324-80ec659f5a97",
+     "Ulamog, the Ceaseless Hunger"
+    ],
+    [
+     4,
+     "82f18e7d-5c42-47c4-8e74-3fccc9b7b1f0",
+     "Ancient Stirrings"
+    ],
+    [
+     4,
+     "ee24bf27-484d-4e1c-998e-6a74e3d3f6c4",
+     "Sylvan Scrying"
+    ],
+    [
+     4,
+     "2e03e44a-9fff-4490-859f-b42e89e8563a",
+     "Chromatic Sphere"
+    ],
+    [
+     4,
+     "fedbd40b-e3a5-449c-a8a3-b42e9da191a9",
+     "Chromatic Star"
+    ],
+    [
+     4,
+     "8fcf50cd-e6d0-4516-850f-d42ee75dcc3a",
+     "Expedition Map"
+    ],
+    [
+     3,
+     "6a9c3401-570c-41cb-a605-75dfa57d6ab7",
+     "Relic of Progenitus"
+    ],
+    [
+     4,
+     "2fd61c9f-44d2-48d7-a271-8e4208407cca",
+     "Oblivion Stone"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "2ec4288e-34c6-4831-a2c0-ba1ca1d9d1dc",
+     "Ghost Quarter"
+    ],
+    [
+     1,
+     "72cb5dcd-9b24-435c-921a-3766108374c4",
+     "Sanctum of Ugin"
+    ],
+    [
+     4,
+     "33e85a8a-86df-4cdc-a9cc-8cbabe92c3c0",
+     "Urza's Mine"
+    ],
+    [
+     4,
+     "e11966cd-2ee3-4df4-b099-abf42dcdf0db",
+     "Urza's Power Plant"
+    ],
+    [
+     4,
+     "32fbb638-ab14-4e8b-a07a-d4c44e3496f2",
+     "Urza's Tower"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "0dd0e91a-d16b-4718-8d11-1a3fcf8e0753",
+     "Thragtusk"
+    ],
+    [
+     3,
+     "6d4e558e-9109-4918-a082-fdcbaffd516b",
+     "Nature's Claim"
+    ],
+    [
+     3,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     3,
+     "cef7396d-2168-4282-bf38-670ca9eebd91",
+     "Thought-Knot Seer"
+    ],
+    [
+     1,
+     "3bfa088c-9a47-4123-aee5-4de44e355bef",
+     "Surgical Extraction"
+    ],
+    [
+     2,
+     "7346337e-ac12-4dd2-826d-77ec0013e74f",
+     "Spatial Contortion"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20220125002109/https://magic.wizards.com/en/events/coverage/2019MC2/top-8-decklists-2019-04-27",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "adrian-zhu"
+  },
+  {
+   "player": "Alexander Hayne",
+   "placing": 4,
+   "archetype": "Tron",
+   "format": "Modern",
+   "title": "Mythic Championship II: Tron",
+   "main": [
+    [
+     4,
+     "0ca233f4-1b7f-4807-ab6e-2b1f5439b3db",
+     "Karn Liberated"
+    ],
+    [
+     2,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     2,
+     "0bfa4512-e35a-4c93-b324-80ec659f5a97",
+     "Ulamog, the Ceaseless Hunger"
+    ],
+    [
+     2,
+     "4b515bb0-f275-4400-8032-3173b799ab40",
+     "Walking Ballista"
+    ],
+    [
+     4,
+     "d1a60f44-7696-49ee-91fb-cab5b3102962",
+     "Wurmcoil Engine"
+    ],
+    [
+     4,
+     "82f18e7d-5c42-47c4-8e74-3fccc9b7b1f0",
+     "Ancient Stirrings"
+    ],
+    [
+     4,
+     "ee24bf27-484d-4e1c-998e-6a74e3d3f6c4",
+     "Sylvan Scrying"
+    ],
+    [
+     4,
+     "2e03e44a-9fff-4490-859f-b42e89e8563a",
+     "Chromatic Sphere"
+    ],
+    [
+     4,
+     "fedbd40b-e3a5-449c-a8a3-b42e9da191a9",
+     "Chromatic Star"
+    ],
+    [
+     4,
+     "8fcf50cd-e6d0-4516-850f-d42ee75dcc3a",
+     "Expedition Map"
+    ],
+    [
+     4,
+     "2fd61c9f-44d2-48d7-a271-8e4208407cca",
+     "Oblivion Stone"
+    ],
+    [
+     3,
+     "6a9c3401-570c-41cb-a605-75dfa57d6ab7",
+     "Relic of Progenitus"
+    ],
+    [
+     1,
+     "2ec4288e-34c6-4831-a2c0-ba1ca1d9d1dc",
+     "Ghost Quarter"
+    ],
+    [
+     1,
+     "72cb5dcd-9b24-435c-921a-3766108374c4",
+     "Sanctum of Ugin"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "33e85a8a-86df-4cdc-a9cc-8cbabe92c3c0",
+     "Urza's Mine"
+    ],
+    [
+     4,
+     "e11966cd-2ee3-4df4-b099-abf42dcdf0db",
+     "Urza's Power Plant"
+    ],
+    [
+     4,
+     "32fbb638-ab14-4e8b-a07a-d4c44e3496f2",
+     "Urza's Tower"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "2ec4288e-34c6-4831-a2c0-ba1ca1d9d1dc",
+     "Ghost Quarter"
+    ],
+    [
+     2,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     2,
+     "6d4e558e-9109-4918-a082-fdcbaffd516b",
+     "Nature's Claim"
+    ],
+    [
+     2,
+     "7346337e-ac12-4dd2-826d-77ec0013e74f",
+     "Spatial Contortion"
+    ],
+    [
+     3,
+     "3bfa088c-9a47-4123-aee5-4de44e355bef",
+     "Surgical Extraction"
+    ],
+    [
+     3,
+     "0dd0e91a-d16b-4718-8d11-1a3fcf8e0753",
+     "Thragtusk"
+    ],
+    [
+     1,
+     null,
+     "Unravel the"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20220125002109/https://magic.wizards.com/en/events/coverage/2019MC2/top-8-decklists-2019-04-27",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "partial",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "alexander-hayne"
+  },
+  {
+   "player": "Thien Nguyen",
+   "placing": 5,
+   "archetype": "TitanShift",
+   "format": "Modern",
+   "title": "Mythic Championship II: TitanShift",
+   "main": [
+    [
+     1,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     4,
+     "ae83ef2c-960f-4c5b-97cc-52465c687c18",
+     "Primeval Titan"
+    ],
+    [
+     4,
+     "e3afc704-220f-498f-9eaa-0821b17dc24c",
+     "Sakura-Tribe Elder"
+    ],
+    [
+     4,
+     "c235015e-a7a9-4f8d-bf4a-cf68b3847f83",
+     "Scapeshift"
+    ],
+    [
+     4,
+     "495e52e6-4c2b-4574-9474-eadbdcc8b4ac",
+     "Farseek"
+    ],
+    [
+     4,
+     "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
+     "Search for Tomorrow"
+    ],
+    [
+     3,
+     "53fb8118-f332-407b-add8-1b329e420226",
+     "Mwonvuli Acid-Moss"
+    ],
+    [
+     2,
+     "782dcbc4-5a11-42f5-b8d9-4572e36d45b3",
+     "Summoner's Pact"
+    ],
+    [
+     3,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     3,
+     "6a9c3401-570c-41cb-a605-75dfa57d6ab7",
+     "Relic of Progenitus"
+    ],
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     4,
+     "1bc44216-4e06-4f66-89b7-5c327004604e",
+     "Valakut, the Molten Pinnacle"
+    ],
+    [
+     4,
+     "6587a463-a108-4854-b6d1-944e89b8c8a4",
+     "Wooded Foothills"
+    ],
+    [
+     3,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "dfac0258-e148-4d7d-8ded-fc2466d9caa6",
+     "Cinder Glade"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     1,
+     "6a9c3401-570c-41cb-a605-75dfa57d6ab7",
+     "Relic of Progenitus"
+    ],
+    [
+     1,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     1,
+     "96ce2403-4607-440a-92ae-80aceb458c5d",
+     "Shatterstorm"
+    ],
+    [
+     1,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     1,
+     "032ec6e2-6cc3-4a97-9cc7-3233f5e11904",
+     "Reclamation Sage"
+    ],
+    [
+     1,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "daff70a4-a990-47c9-b6ef-2c379272c8a3",
+     "Dragonlord Atarka"
+    ],
+    [
+     2,
+     "fd50d76c-7654-47b9-a5b6-d075874e4357",
+     "Damping Sphere"
+    ],
+    [
+     2,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     2,
+     "ee2ab1ab-be1e-4e56-99f2-7784f7350b41",
+     "Obstinate Baloth"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20220125002109/https://magic.wizards.com/en/events/coverage/2019MC2/top-8-decklists-2019-04-27",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "thien-nguyen"
+  },
+  {
+   "player": "Brian Braun-Duin",
+   "placing": 6,
+   "archetype": "Humans",
+   "format": "Modern",
+   "title": "Mythic Championship II: Humans",
+   "main": [
+    [
+     4,
+     "98aa9424-5912-4bd6-9300-b3972a31d8af",
+     "Noble Hierarch"
+    ],
+    [
+     4,
+     "faeaa3eb-6eb8-4621-98c7-0c6f58bbff85",
+     "Champion of the Parish"
+    ],
+    [
+     4,
+     "a5d02339-9f6d-486e-87d8-5ec2274cf680",
+     "Meddling Mage"
+    ],
+    [
+     4,
+     "bde94af8-faea-41ff-8eed-ba642eac9968",
+     "Phantasmal Image"
+    ],
+    [
+     3,
+     "8aa1bbc9-b047-4d68-93f4-728e40dafc5e",
+     "Kitesail Freebooter"
+    ],
+    [
+     4,
+     "9b7f1d05-707c-4ed3-9f0e-8ced1232c2ee",
+     "Thalia, Guardian of Thraben"
+    ],
+    [
+     4,
+     "91508175-fa1d-4c51-99d4-036a2de6abb0",
+     "Thalia's Lieutenant"
+    ],
+    [
+     4,
+     "5c1a0a7a-dea4-4b8e-b9c0-8c19942a01ef",
+     "Mantis Rider"
+    ],
+    [
+     4,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     2,
+     "edb6ae9e-a41c-4d82-97bf-4be00e98364c",
+     "Militia Bugler"
+    ],
+    [
+     4,
+     "fc148e1e-dff0-448e-9f16-625341754356",
+     "Aether Vial"
+    ],
+    [
+     4,
+     "584b15f2-6ae9-413a-8b8d-9244dbea4878",
+     "Unclaimed Territory"
+    ],
+    [
+     4,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     4,
+     "262a5d83-506c-4781-9bc9-1a2b5d83955c",
+     "Horizon Canopy"
+    ],
+    [
+     4,
+     "0baabe39-72ae-47bd-a095-cbf7eb8a6361",
+     "Ancient Ziggurat"
+    ],
+    [
+     2,
+     "9e7a240d-dc33-47ac-9f17-77fab4c1c340",
+     "Seachrome Coast"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "edb6ae9e-a41c-4d82-97bf-4be00e98364c",
+     "Militia Bugler"
+    ],
+    [
+     2,
+     "fd50d76c-7654-47b9-a5b6-d075874e4357",
+     "Damping Sphere"
+    ],
+    [
+     3,
+     "0e4150db-ac43-48b4-9791-0d874906acf5",
+     "Deputy of Detention"
+    ],
+    [
+     1,
+     "4987c458-604a-4727-b360-170616e91e67",
+     "Kambal, Consul of Allocation"
+    ],
+    [
+     1,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     3,
+     "633fd158-19d0-4d97-a076-2ad897bbed19",
+     "Auriok Champion"
+    ],
+    [
+     1,
+     "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
+     "Chalice of the Void"
+    ],
+    [
+     1,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     1,
+     "98dd6d43-cc56-4656-9e0c-240d0679b404",
+     "Gaddock Teeg"
+    ],
+    [
+     1,
+     "6bef2904-1ebe-4e7e-879a-79f4968174fb",
+     "Sin Collector"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20220125002109/https://magic.wizards.com/en/events/coverage/2019MC2/top-8-decklists-2019-04-27",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "brian-braun-duin"
+  },
+  {
+   "player": "Javier Domínguez",
+   "placing": 7,
+   "archetype": "Izzet Phoenix",
+   "format": "Modern",
+   "title": "Mythic Championship II: Izzet Phoenix",
+   "main": [
+    [
+     4,
+     "f2c10591-4c0c-4286-af91-e8d8d10a4c9d",
+     "Thing in the Ice // Awoken Horror"
+    ],
+    [
+     4,
+     "a80ea391-54d1-4b61-95a3-f8deb4cbe842",
+     "Arclight Phoenix"
+    ],
+    [
+     1,
+     "c8b4eba6-88ce-42d7-a235-5a4765a4a981",
+     "Crackling Drake"
+    ],
+    [
+     4,
+     "05a039ad-1689-4d13-b393-6c1219583b5d",
+     "Sleight of Hand"
+    ],
+    [
+     4,
+     "56956afd-db53-4542-816b-490c8b0bbcf7",
+     "Serum Visions"
+    ],
+    [
+     4,
+     "3d6fa57a-aa53-4b5c-b8af-a7612c823117",
+     "Faithless Looting"
+    ],
+    [
+     1,
+     "8d98d674-6811-4d45-b22a-63792e272a2b",
+     "Flame Slash"
+    ],
+    [
+     1,
+     "f27f51e1-b881-4639-9d36-47cdf2a61117",
+     "Set Adrift"
+    ],
+    [
+     4,
+     "83101ba8-a569-4827-8c53-9ca0dfcd59a7",
+     "Thought Scour"
+    ],
+    [
+     4,
+     "89c83a6d-f6c8-4984-a888-0db62dfb93b1",
+     "Manamorphose"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     2,
+     "3bfa088c-9a47-4123-aee5-4de44e355bef",
+     "Surgical Extraction"
+    ],
+    [
+     1,
+     "81b90905-fbc0-426a-a084-c3300533abb4",
+     "Lightning Axe"
+    ],
+    [
+     1,
+     "9afb3b6e-4909-4efa-aa79-81c0229411c9",
+     "Gut Shot"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "85845b6c-abb5-4591-b987-a375972cf25b",
+     "Pyromancer Ascension"
+    ],
+    [
+     1,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
+    ],
+    [
+     1,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     4,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     3,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "c8b4eba6-88ce-42d7-a235-5a4765a4a981",
+     "Crackling Drake"
+    ],
+    [
+     1,
+     "8d98d674-6811-4d45-b22a-63792e272a2b",
+     "Flame Slash"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "6aa5aa3d-fb46-47e5-bcf1-51a28e0f9974",
+     "Ceremonious Rejection"
+    ],
+    [
+     1,
+     "8b46b50c-f824-4c4e-86de-38065c6f9a64",
+     "Alpine Moon"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
+     "Blood Moon"
+    ],
+    [
+     2,
+     "e0bea449-7601-48ee-a522-f1bbe6905f6d",
+     "Ravenous Trap"
+    ],
+    [
+     1,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     1,
+     "96ce2403-4607-440a-92ae-80aceb458c5d",
+     "Shatterstorm"
+    ],
+    [
+     1,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20220125002109/https://magic.wizards.com/en/events/coverage/2019MC2/top-8-decklists-2019-04-27",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "javier-dominguez"
+  },
+  {
+   "player": "Chris Kvartek",
+   "placing": 8,
+   "archetype": "Humans",
+   "format": "Modern",
+   "title": "Mythic Championship II: Humans",
+   "main": [
+    [
+     4,
+     "faeaa3eb-6eb8-4621-98c7-0c6f58bbff85",
+     "Champion of the Parish"
+    ],
+    [
+     4,
+     "98aa9424-5912-4bd6-9300-b3972a31d8af",
+     "Noble Hierarch"
+    ],
+    [
+     4,
+     "91508175-fa1d-4c51-99d4-036a2de6abb0",
+     "Thalia's Lieutenant"
+    ],
+    [
+     4,
+     "a5d02339-9f6d-486e-87d8-5ec2274cf680",
+     "Meddling Mage"
+    ],
+    [
+     4,
+     "bde94af8-faea-41ff-8eed-ba642eac9968",
+     "Phantasmal Image"
+    ],
+    [
+     4,
+     "8aa1bbc9-b047-4d68-93f4-728e40dafc5e",
+     "Kitesail Freebooter"
+    ],
+    [
+     4,
+     "9b7f1d05-707c-4ed3-9f0e-8ced1232c2ee",
+     "Thalia, Guardian of Thraben"
+    ],
+    [
+     4,
+     "5c1a0a7a-dea4-4b8e-b9c0-8c19942a01ef",
+     "Mantis Rider"
+    ],
+    [
+     4,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     1,
+     "ebfafabc-5255-4024-be59-7403bdb16ee4",
+     "Anafenza, the Foremost"
+    ],
+    [
+     4,
+     "fc148e1e-dff0-448e-9f16-625341754356",
+     "Aether Vial"
+    ],
+    [
+     4,
+     "0baabe39-72ae-47bd-a095-cbf7eb8a6361",
+     "Ancient Ziggurat"
+    ],
+    [
+     4,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     4,
+     "584b15f2-6ae9-413a-8b8d-9244dbea4878",
+     "Unclaimed Territory"
+    ],
+    [
+     4,
+     "262a5d83-506c-4781-9bc9-1a2b5d83955c",
+     "Horizon Canopy"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "9e7a240d-dc33-47ac-9f17-77fab4c1c340",
+     "Seachrome Coast"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "0e4150db-ac43-48b4-9791-0d874906acf5",
+     "Deputy of Detention"
+    ],
+    [
+     2,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     2,
+     "edb6ae9e-a41c-4d82-97bf-4be00e98364c",
+     "Militia Bugler"
+    ],
+    [
+     3,
+     "633fd158-19d0-4d97-a076-2ad897bbed19",
+     "Auriok Champion"
+    ],
+    [
+     2,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     2,
+     "fd50d76c-7654-47b9-a5b6-d075874e4357",
+     "Damping Sphere"
+    ],
+    [
+     1,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20220125002109/https://magic.wizards.com/en/events/coverage/2019MC2/top-8-decklists-2019-04-27",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "chris-kvartek"
+  }
+ ],
  "unmatched_decks": [],
- "unresolved": [],
+ "unresolved": [
+  "Unravel the"
+ ],
  "fuzzy": {}
 }

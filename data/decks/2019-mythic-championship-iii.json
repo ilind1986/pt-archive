@@ -3,38 +3,1242 @@
  "standings": [
   {
    "place": 1,
-   "player": "Gregory Orange"
+   "player": "Matias Leveratto",
+   "archetype": "Simic Nexus"
   },
   {
    "place": 2,
-   "player": "Matias Leveratto"
+   "player": "Brad Nelson",
+   "archetype": "Esper Hero"
   },
   {
    "place": 3,
-   "player": "Shota Yasooka"
+   "player": "Kai Budde",
+   "archetype": "Esper Hero"
   },
   {
    "place": 4,
-   "player": "Kai Budde"
+   "player": "Shahar Shenhar",
+   "archetype": "Mono-Red Aggro"
   },
   {
    "place": 5,
-   "player": "John Rolf"
+   "player": "Ken Yukuhiro",
+   "archetype": "Bant Ramp"
   },
   {
    "place": 6,
-   "player": "Simon Görtzen"
+   "player": "Rei Sato",
+   "archetype": "Boros Aggro"
   },
   {
    "place": 7,
-   "player": "Raphael Levy"
+   "player": "Shota Yasooka",
+   "archetype": "Esper Control"
   },
   {
    "place": 8,
-   "player": "Marcio Carvalho"
+   "player": "Jean-Emmanuel Depraz",
+   "archetype": "Izzet Phoenix"
   }
  ],
- "decks": [],
+ "decks": [
+  {
+   "player": "Matias Leveratto",
+   "placing": 1,
+   "archetype": "Simic Nexus",
+   "format": "Standard",
+   "title": "Mythic Championship III: Simic Nexus",
+   "main": [
+    [
+     3,
+     "75d56a0a-2f64-4e80-b83e-85942d3e6dd7",
+     "Tamiyo, Collector of Tales"
+    ],
+    [
+     1,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     2,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     1,
+     "9219b7d5-642d-4470-a7c4-f3e56bfae8c7",
+     "Callous Dismissal"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     1,
+     "51acd176-e84d-42c2-acb2-cceeb28a9fec",
+     "Blink of an Eye"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     3,
+     "a2cb30d7-c0a9-4f79-bc19-fc88c4986725",
+     "Chemister's Insight"
+    ],
+    [
+     4,
+     "6c1d22d4-f28e-4041-a9b6-1575e8929b61",
+     "Nexus of Fate"
+    ],
+    [
+     4,
+     "cbf743a5-123f-4747-826d-7f8bb929a52c",
+     "Root Snare"
+    ],
+    [
+     3,
+     "f74c4d96-bc4a-4d32-9519-a753d192144e",
+     "Search for Azcanta // Azcanta, the Sunken Ruin"
+    ],
+    [
+     4,
+     "6f856f99-4cb4-479d-958d-964220965ed6",
+     "Wilderness Reclamation"
+    ],
+    [
+     3,
+     "81763d7d-3897-4be9-bbf6-f6f5dee366ff",
+     "Memorial to Genius"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "fb5a3403-7f0b-406c-8c4f-d693be010ca6",
+     "Hinterland Harbor"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     1,
+     "eb2094cf-b4be-4f52-8615-e179ef7c741d",
+     "Mobilized District"
+    ],
+    [
+     1,
+     "e8705df9-6439-4930-91b6-229f818559af",
+     "Simic Guildgate"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     2,
+     "618cd1bc-4422-441b-906f-1a209277be93",
+     "Crushing Canopy"
+    ],
+    [
+     3,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     4,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     3,
+     "d2d84ba5-0d20-4ce3-8f1f-93cd9ef94f5f",
+     "Biogenic Ooze"
+    ],
+    [
+     2,
+     "e9c9e730-3b73-48e3-845b-1b7f2d16050c",
+     "Bond of Flourishing"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20220627053346/https://magic.wizards.com/en/events/coverage/2019MC3/mythic-championship-iii-top-4-decklists",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "matias-leveratto"
+  },
+  {
+   "player": "Brad Nelson",
+   "placing": 2,
+   "archetype": "Esper Hero",
+   "format": "Standard",
+   "title": "Mythic Championship III: Esper Hero",
+   "main": [
+    [
+     4,
+     "f2f165b6-ef0a-42ad-9352-ba68be8248b0",
+     "Teferi, Hero of Dominaria"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     3,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     4,
+     "5a66802a-76f9-4a31-a776-24110dcfca64",
+     "Hero of Precinct One"
+    ],
+    [
+     3,
+     "92dfeeb2-1117-422b-87ea-08a589f1134b",
+     "Elite Guardmage"
+    ],
+    [
+     2,
+     "c5c2d209-e3ef-4b0d-85f5-e7402dcf09eb",
+     "Hostage Taker"
+    ],
+    [
+     4,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ],
+    [
+     1,
+     "198d31e4-1ae1-4bf9-a05a-7fa45c0aeddb",
+     "Command the Dreadhorde"
+    ],
+    [
+     3,
+     "afb278f1-0e21-4f6d-96bb-c34aa3ef96b0",
+     "Tyrant's Scorn"
+    ],
+    [
+     2,
+     "bd16434d-55ea-4c5a-a9ef-752971a4af16",
+     "Despark"
+    ],
+    [
+     1,
+     "faa01ed1-ccfa-4e58-951f-cd81f9068027",
+     "Mortify"
+    ],
+    [
+     3,
+     "8b3febb9-0597-46af-b005-982f1a31c83e",
+     "Oath of Kaya"
+    ],
+    [
+     4,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     4,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "7e5d9efe-48a9-434b-bb09-056e0e09cc9a",
+     "Isolated Chapel"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "bd16434d-55ea-4c5a-a9ef-752971a4af16",
+     "Despark"
+    ],
+    [
+     1,
+     "198d31e4-1ae1-4bf9-a05a-7fa45c0aeddb",
+     "Command the Dreadhorde"
+    ],
+    [
+     2,
+     "eff0a1ad-ecc6-416f-a4ae-96b26cd8a905",
+     "The Elderspell"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "be2a4bc4-8af6-48c5-9421-32d26272e71a",
+     "Arguel's Blood Fast // Temple of Aclazotz"
+    ],
+    [
+     2,
+     "67ee7c8b-afcc-4f09-a184-3db01f2ab175",
+     "Enter the God-Eternals"
+    ],
+    [
+     2,
+     "bc8de6c7-c69d-4add-8f25-825d945874f9",
+     "Kaya's Wrath"
+    ],
+    [
+     2,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     2,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20220627053346/https://magic.wizards.com/en/events/coverage/2019MC3/mythic-championship-iii-top-4-decklists",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "brad-nelson"
+  },
+  {
+   "player": "Kai Budde",
+   "placing": 3,
+   "archetype": "Esper Hero",
+   "format": "Standard",
+   "title": "Mythic Championship III: Esper Hero",
+   "main": [
+    [
+     4,
+     "f2f165b6-ef0a-42ad-9352-ba68be8248b0",
+     "Teferi, Hero of Dominaria"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     3,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     1,
+     "18bdc181-9592-4147-81fb-7f83ce137f70",
+     "Ugin, the Ineffable"
+    ],
+    [
+     4,
+     "5a66802a-76f9-4a31-a776-24110dcfca64",
+     "Hero of Precinct One"
+    ],
+    [
+     3,
+     "92dfeeb2-1117-422b-87ea-08a589f1134b",
+     "Elite Guardmage"
+    ],
+    [
+     2,
+     "c5c2d209-e3ef-4b0d-85f5-e7402dcf09eb",
+     "Hostage Taker"
+    ],
+    [
+     4,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ],
+    [
+     1,
+     "198d31e4-1ae1-4bf9-a05a-7fa45c0aeddb",
+     "Command the Dreadhorde"
+    ],
+    [
+     3,
+     "afb278f1-0e21-4f6d-96bb-c34aa3ef96b0",
+     "Tyrant's Scorn"
+    ],
+    [
+     2,
+     "bd16434d-55ea-4c5a-a9ef-752971a4af16",
+     "Despark"
+    ],
+    [
+     3,
+     "8b3febb9-0597-46af-b005-982f1a31c83e",
+     "Oath of Kaya"
+    ],
+    [
+     4,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     4,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "7e5d9efe-48a9-434b-bb09-056e0e09cc9a",
+     "Isolated Chapel"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "bd16434d-55ea-4c5a-a9ef-752971a4af16",
+     "Despark"
+    ],
+    [
+     1,
+     "198d31e4-1ae1-4bf9-a05a-7fa45c0aeddb",
+     "Command the Dreadhorde"
+    ],
+    [
+     2,
+     "eff0a1ad-ecc6-416f-a4ae-96b26cd8a905",
+     "The Elderspell"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "be2a4bc4-8af6-48c5-9421-32d26272e71a",
+     "Arguel's Blood Fast // Temple of Aclazotz"
+    ],
+    [
+     2,
+     "67ee7c8b-afcc-4f09-a184-3db01f2ab175",
+     "Enter the God-Eternals"
+    ],
+    [
+     2,
+     "bc8de6c7-c69d-4add-8f25-825d945874f9",
+     "Kaya's Wrath"
+    ],
+    [
+     2,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     2,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20220627053346/https://magic.wizards.com/en/events/coverage/2019MC3/mythic-championship-iii-top-4-decklists",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "kai-budde"
+  },
+  {
+   "player": "Shahar Shenhar",
+   "placing": 4,
+   "archetype": "Mono-Red Aggro",
+   "format": "Standard",
+   "title": "Mythic Championship III: Mono-Red Aggro",
+   "main": [
+    [
+     2,
+     "2867d539-6a63-4fae-aae2-a7fdd4dd9f28",
+     "Chandra, Fire Artisan"
+    ],
+    [
+     3,
+     "d36e11f1-6ab3-4273-8114-a8fbbe21c1c3",
+     "Fanatical Firebrand"
+    ],
+    [
+     4,
+     "8e3f4987-6f31-4bc5-8bcd-6adb0440ee7c",
+     "Ghitu Lavarunner"
+    ],
+    [
+     4,
+     "0342b085-be20-475a-bc38-59b9cb6012e8",
+     "Goblin Chainwhirler"
+    ],
+    [
+     4,
+     "eb414a8f-566f-4635-80a1-77b2e18ac8dc",
+     "Runaway Steam-Kin"
+    ],
+    [
+     4,
+     "5e78e6e0-60f0-4c3c-b8dd-bd673f5152b8",
+     "Viashino Pyromancer"
+    ],
+    [
+     4,
+     "8d286376-f386-43ab-a9bd-8478fb9e2497",
+     "Light Up the Stage"
+    ],
+    [
+     4,
+     "f34b9bc4-7bfe-47fd-ba23-4eeeb46026eb",
+     "Lightning Strike"
+    ],
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     3,
+     "2bd81743-84c8-43ec-86f5-68230036827b",
+     "Wizard's Lightning"
+    ],
+    [
+     4,
+     "3715e8b8-31df-499b-8a91-1bcd1199d6eb",
+     "Experimental Frenzy"
+    ],
+    [
+     20,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "2867d539-6a63-4fae-aae2-a7fdd4dd9f28",
+     "Chandra, Fire Artisan"
+    ],
+    [
+     3,
+     "7a3e50a5-c163-4c41-b62d-d52c233c55b7",
+     "Dire Fleet Daredevil"
+    ],
+    [
+     4,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     3,
+     "0ccb9af3-6902-4130-a59c-4c882dc3a2fd",
+     "Legion Warboss"
+    ],
+    [
+     2,
+     "0b768f8f-2213-45b9-bced-8fb1bbb441c3",
+     "Tibalt, Rakish Instigator"
+    ],
+    [
+     2,
+     "202b275e-e0c4-482d-abe9-c5e6360208f3",
+     "Fight with Fire"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20220627053346/https://magic.wizards.com/en/events/coverage/2019MC3/mythic-championship-iii-top-4-decklists",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "shahar-shenhar"
+  },
+  {
+   "player": "Ken Yukuhiro",
+   "placing": 5,
+   "archetype": "Bant Ramp",
+   "format": "Standard",
+   "title": "Mythic Championship III: Bant Ramp",
+   "main": [
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     4,
+     "34428f42-03ac-4795-8286-6cbea796df2b",
+     "Incubation Druid"
+    ],
+    [
+     4,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     2,
+     "724bc69c-cd09-4ff8-91e7-70500b9474e1",
+     "Frilled Mystic"
+    ],
+    [
+     2,
+     "a0c47ab6-dfb4-46ee-a3f7-9e1521b4bb4b",
+     "Shalai, Voice of Plenty"
+    ],
+    [
+     3,
+     "f9f82958-a7c6-4161-b0d8-fdbf7a3dd911",
+     "Entrancing Melody"
+    ],
+    [
+     3,
+     "68e87559-7cae-4dcf-b7cd-a61f19bcd840",
+     "Mass Manipulation"
+    ],
+    [
+     1,
+     "68273453-1059-4eab-8c27-5d96f998f3b1",
+     "Finale of Glory"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     3,
+     "402ec768-76fb-474e-ae74-babc90d833c4",
+     "Sunpetal Grove"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "fb5a3403-7f0b-406c-8c4f-d693be010ca6",
+     "Hinterland Harbor"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "f9f82958-a7c6-4161-b0d8-fdbf7a3dd911",
+     "Entrancing Melody"
+    ],
+    [
+     1,
+     "724bc69c-cd09-4ff8-91e7-70500b9474e1",
+     "Frilled Mystic"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "5a2d0df9-950e-4c3d-8a08-275f179e33c7",
+     "Ixalan's Binding"
+    ],
+    [
+     2,
+     "80bb9ce4-1f3c-42ca-b75f-9a6b2f42073b",
+     "Ripjaw Raptor"
+    ],
+    [
+     2,
+     "0e4150db-ac43-48b4-9791-0d874906acf5",
+     "Deputy of Detention"
+    ],
+    [
+     2,
+     "8c411f4e-a091-447c-9450-d895b10b4985",
+     "Carnage Tyrant"
+    ],
+    [
+     2,
+     "3cef501b-5ce1-4699-89a5-3949f7e65bf1",
+     "Tolsimir, Friend to Wolves"
+    ],
+    [
+     1,
+     "75d56a0a-2f64-4e80-b83e-85942d3e6dd7",
+     "Tamiyo, Collector of Tales"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20220922201156/https://magic.wizards.com/en/events/coverage/2019MC3/all-mythic-championship-iii-standard-decklists",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "ken-yukuhiro"
+  },
+  {
+   "player": "Rei Sato",
+   "placing": 6,
+   "archetype": "Boros Aggro",
+   "format": "Standard",
+   "title": "Mythic Championship III Las Vegas: Boros Aggro",
+   "main": [
+    [
+     4,
+     "d157a9df-59bc-40ad-b62b-43f973f14be1",
+     "Venerated Loxodon"
+    ],
+    [
+     3,
+     "e938ee4c-d5df-4d93-bd61-9e518fb1dc30",
+     "Conclave Tribunal"
+    ],
+    [
+     4,
+     "c15bb7eb-aaaa-4468-9641-8f706d6137e8",
+     "History of Benalia"
+    ],
+    [
+     4,
+     "f7d8b91b-6541-4d3e-af51-7e000eac69c1",
+     "Legion's Landing // Adanto, the First Fort"
+    ],
+    [
+     2,
+     "813c19f5-3580-488d-9eee-c7a563def532",
+     "Gideon Blackblade"
+    ],
+    [
+     4,
+     "d7faa3c8-46cf-46b2-bfa4-89000307cf18",
+     "Clifftop Retreat"
+    ],
+    [
+     13,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     2,
+     "fc8d3933-f7fe-4849-aae7-737ce6f067de",
+     "Snubhorn Sentry"
+    ],
+    [
+     4,
+     "0b6db929-1b6a-4372-8146-aa047258b552",
+     "Skymarcher Aspirant"
+    ],
+    [
+     4,
+     "bd13392e-e72a-4dbb-ba9d-68f68e47e30e",
+     "Law-Rune Enforcer"
+    ],
+    [
+     4,
+     "70973a2d-66e6-4662-ab10-99678775dda1",
+     "Dauntless Bodyguard"
+    ],
+    [
+     4,
+     "2cc439e8-d112-44e6-bc5a-6e99333c519a",
+     "Benalish Marshal"
+    ],
+    [
+     4,
+     "91c380f6-2c41-48b7-9f07-104e8659e397",
+     "Adanto Vanguard"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e938ee4c-d5df-4d93-bd61-9e518fb1dc30",
+     "Conclave Tribunal"
+    ],
+    [
+     2,
+     "813c19f5-3580-488d-9eee-c7a563def532",
+     "Gideon Blackblade"
+    ],
+    [
+     4,
+     "03c35670-84ac-4825-b395-cefb76ceb89a",
+     "Baffling End"
+    ],
+    [
+     3,
+     "3715e8b8-31df-499b-8a91-1bcd1199d6eb",
+     "Experimental Frenzy"
+    ],
+    [
+     2,
+     "c442e8b0-a0a4-4839-8049-125b91b15c99",
+     "Heroic Reinforcements"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "0b768f8f-2213-45b9-bced-8fb1bbb441c3",
+     "Tibalt, Rakish Instigator"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=22299&d=351147&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "rei-sato"
+  },
+  {
+   "player": "Shota Yasooka",
+   "placing": 7,
+   "archetype": "Esper Control",
+   "format": "Standard",
+   "title": "Mythic Championship III: Esper Control",
+   "main": [
+    [
+     4,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     3,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     3,
+     "f2f165b6-ef0a-42ad-9352-ba68be8248b0",
+     "Teferi, Hero of Dominaria"
+    ],
+    [
+     3,
+     "796dc53d-5a0d-4d19-9fa4-f474a9d96041",
+     "Basilica Bell-Haunt"
+    ],
+    [
+     1,
+     "eff0a1ad-ecc6-416f-a4ae-96b26cd8a905",
+     "The Elderspell"
+    ],
+    [
+     3,
+     "bc8de6c7-c69d-4add-8f25-825d945874f9",
+     "Kaya's Wrath"
+    ],
+    [
+     4,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ],
+    [
+     2,
+     "198d31e4-1ae1-4bf9-a05a-7fa45c0aeddb",
+     "Command the Dreadhorde"
+    ],
+    [
+     2,
+     "8f1c1bd6-8420-4de2-81f4-5faa419da301",
+     "Discovery // Dispersal"
+    ],
+    [
+     2,
+     "b1385b03-cb4b-4812-857f-7421f1df39af",
+     "Revitalize"
+    ],
+    [
+     2,
+     "cdaab6b0-1a2d-4809-8e6b-56013acd8f78",
+     "Cast Down"
+    ],
+    [
+     2,
+     "2bd111bb-ce02-414c-b5b7-e0e037d8d96b",
+     "Bolas's Citadel"
+    ],
+    [
+     3,
+     "8b3febb9-0597-46af-b005-982f1a31c83e",
+     "Oath of Kaya"
+    ],
+    [
+     4,
+     "7e5d9efe-48a9-434b-bb09-056e0e09cc9a",
+     "Isolated Chapel"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     4,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "eff0a1ad-ecc6-416f-a4ae-96b26cd8a905",
+     "The Elderspell"
+    ],
+    [
+     1,
+     "796dc53d-5a0d-4d19-9fa4-f474a9d96041",
+     "Basilica Bell-Haunt"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "5a2d0df9-950e-4c3d-8a08-275f179e33c7",
+     "Ixalan's Binding"
+    ],
+    [
+     2,
+     "67ee7c8b-afcc-4f09-a184-3db01f2ab175",
+     "Enter the God-Eternals"
+    ],
+    [
+     3,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     1,
+     "bd16434d-55ea-4c5a-a9ef-752971a4af16",
+     "Despark"
+    ],
+    [
+     2,
+     "f74c4d96-bc4a-4d32-9519-a753d192144e",
+     "Search for Azcanta // Azcanta, the Sunken Ruin"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20220922201156/https://magic.wizards.com/en/events/coverage/2019MC3/all-mythic-championship-iii-standard-decklists",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "shota-yasooka"
+  },
+  {
+   "player": "Jean-Emmanuel Depraz",
+   "placing": 8,
+   "archetype": "Izzet Phoenix",
+   "format": "Standard",
+   "title": "Mythic Championship III: Izzet Phoenix",
+   "main": [
+    [
+     4,
+     "a80ea391-54d1-4b61-95a3-f8deb4cbe842",
+     "Arclight Phoenix"
+    ],
+    [
+     3,
+     "81f06f84-1580-43c0-89d5-08d34541a519",
+     "Goblin Electromancer"
+    ],
+    [
+     4,
+     "c8b4eba6-88ce-42d7-a235-5a4765a4a981",
+     "Crackling Drake"
+    ],
+    [
+     3,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     4,
+     "05878e49-93ad-4144-9c50-a0bb86126c2e",
+     "Chart a Course"
+    ],
+    [
+     3,
+     "f307b5b4-e949-4f69-8dc7-856e33a45a16",
+     "Tormenting Voice"
+    ],
+    [
+     2,
+     "d6fafb50-9531-4fbf-bb1e-ebb4dd39281c",
+     "Finale of Promise"
+    ],
+    [
+     1,
+     "7340199d-60c7-4c27-9a0f-047790273db0",
+     "Warlord's Fury"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     3,
+     "f34b9bc4-7bfe-47fd-ba23-4eeeb46026eb",
+     "Lightning Strike"
+    ],
+    [
+     2,
+     "fd51dce2-8e8a-4686-910e-1bbc2825d190",
+     "Radical Idea"
+    ],
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "5e715875-28e0-44b4-af25-f6bb8ddec823",
+     "Ral's Outburst"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "6a6c5e17-6465-4a1f-9d63-8a3ce2edc522",
+     "Sulfur Falls"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "884686dd-515c-4484-a324-e7d126903a42",
+     "Beacon Bolt"
+    ],
+    [
+     2,
+     "f9f82958-a7c6-4161-b0d8-fdbf7a3dd911",
+     "Entrancing Melody"
+    ],
+    [
+     1,
+     "41d11144-32fc-4e45-a8db-3edb9dc0ce80",
+     "God-Eternal Kefnet"
+    ],
+    [
+     2,
+     "f29f4c73-5e5c-4341-8582-2873fbe5c5a3",
+     "Ral, Izzet Viceroy"
+    ],
+    [
+     3,
+     "ab655810-f67e-4576-9174-35b16f5e3235",
+     "Saheeli, Sublime Artificer"
+    ],
+    [
+     1,
+     "21dd60d5-76c8-469e-8c4e-112e377d2d59",
+     "Charging Monstrosaur"
+    ],
+    [
+     1,
+     "850eb3c3-029b-49b0-91a9-6daeb1b3a9e8",
+     "Adeliz, the Cinder Wind"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20220922201156/https://magic.wizards.com/en/events/coverage/2019MC3/all-mythic-championship-iii-standard-decklists",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "jean-emmanuel-depraz"
+  }
+ ],
  "unmatched_decks": [],
  "unresolved": [],
  "fuzzy": {}

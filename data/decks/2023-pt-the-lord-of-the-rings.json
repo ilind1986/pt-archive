@@ -3,41 +3,409 @@
  "standings": [
   {
    "place": 1,
-   "player": "Simon Nielsen"
+   "player": "Jake Beardsley",
+   "archetype": "Rakdos Evoke"
   },
   {
    "place": 2,
-   "player": "Gregory Orange"
+   "player": "Christian Calcano",
+   "archetype": "Mono-Green Tron"
   },
   {
    "place": 3,
-   "player": "Martin Dominguez"
+   "player": "Simon Nielsen",
+   "archetype": "Mono-Green Tron"
   },
   {
    "place": 4,
-   "player": "Zachary Kiihne"
+   "player": "Dominic Harvey",
+   "archetype": "Amulet Titan"
   },
   {
    "place": 5,
-   "player": "Christian Calcano"
+   "player": "Javier Dominguez",
+   "archetype": "Mono-Green Tron"
   },
   {
    "place": 6,
-   "player": "Jake Beardsley"
+   "player": "Marco Del Pivo",
+   "archetype": "Temur Rhinos"
   },
   {
    "place": 7,
-   "player": "Kai Budde"
+   "player": "Stefano Vinci",
+   "archetype": "Temur Rhinos"
   },
   {
    "place": 8,
-   "player": "Kosaka Kazune"
+   "player": "Kai Budde",
+   "archetype": "Temur Rhinos"
   }
  ],
  "decks": [
   {
-   "player": "Simon Nielsen",
+   "player": "Jake Beardsley",
    "placing": 1,
+   "archetype": "Rakdos Scam",
+   "format": "Modern",
+   "title": "Pro Tour The Lord of The Rings @ Barcelona: Rakdos Scam",
+   "main": [
+    [
+     4,
+     "fbf9f8c5-849f-45d5-8129-5fc683c21a04",
+     "Fury"
+    ],
+    [
+     4,
+     "0d6b89dc-23fb-48e9-a54b-cea2838ae7c8",
+     "Grief"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     4,
+     "ea5103f5-27e0-4eb1-902c-7f34652d6bf3",
+     "Orcish Bowmasters"
+    ],
+    [
+     1,
+     "2cb1c213-b3f2-4433-8f89-6a3b4c3d2795",
+     "Kroxa, Titan of Death's Hunger"
+    ],
+    [
+     4,
+     "f1c2dbe2-fbe0-4058-bdf1-91d1b1832786",
+     "Dauthi Voidwalker"
+    ],
+    [
+     4,
+     "37108cd4-bbab-4ce3-9ed6-f60e8422e703",
+     "Ragavan, Nimble Pilferer"
+    ],
+    [
+     2,
+     "6257c2fd-005f-41e3-8a72-af76df1eb134",
+     "Terminate"
+    ],
+    [
+     3,
+     "8b061702-1bc3-45aa-a758-446b25034801",
+     "Undying Malice"
+    ],
+    [
+     3,
+     "f718e507-296b-4f22-842b-5fb91322069b",
+     "Feign Death"
+    ],
+    [
+     2,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     1,
+     "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
+     "Blood Moon"
+    ],
+    [
+     2,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     2,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ],
+    [
+     2,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     3,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     3,
+     "5ad94412-6f79-4c5d-bbd4-4ef5779a7b6d",
+     "Blackcleave Cliffs"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "2cb1c213-b3f2-4433-8f89-6a3b4c3d2795",
+     "Kroxa, Titan of Death's Hunger"
+    ],
+    [
+     1,
+     "6257c2fd-005f-41e3-8a72-af76df1eb134",
+     "Terminate"
+    ],
+    [
+     2,
+     "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
+     "Blood Moon"
+    ],
+    [
+     2,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     2,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     1,
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
+    ],
+    [
+     1,
+     "b713e49f-1b13-42d1-91f2-cc7a579e7614",
+     "Nihil Spellbomb"
+    ],
+    [
+     3,
+     "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
+     "Chalice of the Void"
+    ],
+    [
+     2,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=46334&d=542157&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "jake-beardsley"
+  },
+  {
+   "player": "Christian Calcano",
+   "placing": 2,
+   "archetype": "UrzaTron",
+   "format": "Modern",
+   "title": "Pro Tour The Lord of The Rings @ Barcelona: UrzaTron",
+   "main": [
+    [
+     2,
+     "0bfa4512-e35a-4c93-b324-80ec659f5a97",
+     "Ulamog, the Ceaseless Hunger"
+    ],
+    [
+     2,
+     "d1a60f44-7696-49ee-91fb-cab5b3102962",
+     "Wurmcoil Engine"
+    ],
+    [
+     3,
+     "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+     "The One Ring"
+    ],
+    [
+     3,
+     "2fd61c9f-44d2-48d7-a271-8e4208407cca",
+     "Oblivion Stone"
+    ],
+    [
+     3,
+     "6a9c3401-570c-41cb-a605-75dfa57d6ab7",
+     "Relic of Progenitus"
+    ],
+    [
+     4,
+     "8fcf50cd-e6d0-4516-850f-d42ee75dcc3a",
+     "Expedition Map"
+    ],
+    [
+     4,
+     "fedbd40b-e3a5-449c-a8a3-b42e9da191a9",
+     "Chromatic Star"
+    ],
+    [
+     4,
+     "2e03e44a-9fff-4490-859f-b42e89e8563a",
+     "Chromatic Sphere"
+    ],
+    [
+     2,
+     "c8b9fa02-0a0c-4a87-9a00-3c1c7e2f4bfd",
+     "Warping Wail"
+    ],
+    [
+     4,
+     "ee24bf27-484d-4e1c-998e-6a74e3d3f6c4",
+     "Sylvan Scrying"
+    ],
+    [
+     4,
+     "82f18e7d-5c42-47c4-8e74-3fccc9b7b1f0",
+     "Ancient Stirrings"
+    ],
+    [
+     1,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     2,
+     "0ca233f4-1b7f-4807-ab6e-2b1f5439b3db",
+     "Karn Liberated"
+    ],
+    [
+     4,
+     "a20dd48d-d344-4db1-b0e9-a2b71c3cc9d1",
+     "Karn, the Great Creator"
+    ],
+    [
+     1,
+     "c0adbddc-b070-4c5f-afe0-0474c72a9251",
+     "Gemstone Caverns"
+    ],
+    [
+     4,
+     "33e85a8a-86df-4cdc-a9cc-8cbabe92c3c0",
+     "Urza's Mine"
+    ],
+    [
+     4,
+     "e11966cd-2ee3-4df4-b099-abf42dcdf0db",
+     "Urza's Power Plant"
+    ],
+    [
+     4,
+     "32fbb638-ab14-4e8b-a07a-d4c44e3496f2",
+     "Urza's Tower"
+    ],
+    [
+     2,
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+     "The One Ring"
+    ],
+    [
+     1,
+     "2fd61c9f-44d2-48d7-a271-8e4208407cca",
+     "Oblivion Stone"
+    ],
+    [
+     1,
+     "d4d65797-2b92-4265-9169-133120c86c7f",
+     "Cityscape Leveler"
+    ],
+    [
+     1,
+     "d17d071d-dbee-4d65-8435-137f35cd89ca",
+     "Sundering Titan"
+    ],
+    [
+     1,
+     "f0587c55-06c1-4930-a62e-668f37464ce9",
+     "Jegantha, the Wellspring"
+    ],
+    [
+     2,
+     "749d2994-44e7-40d3-8630-7bebed239e9e",
+     "Haywire Mite"
+    ],
+    [
+     1,
+     "4b515bb0-f275-4400-8032-3173b799ab40",
+     "Walking Ballista"
+    ],
+    [
+     1,
+     "dade5835-ccaf-45e3-b9a3-46017e0384b3",
+     "Ensnaring Bridge"
+    ],
+    [
+     1,
+     "f4bdc551-c2eb-4a34-a3e3-b4a017c925af",
+     "Liquimetal Coating"
+    ],
+    [
+     1,
+     "b28dcb41-5e47-4719-892f-da009a5d50b4",
+     "The Stone Brain"
+    ],
+    [
+     1,
+     "2c10cae2-951a-4f4f-94e4-8713b58d07dd",
+     "Pyrite Spellbomb"
+    ],
+    [
+     1,
+     "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
+     "Tormod's Crypt"
+    ],
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     1,
+     "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
+     "Chalice of the Void"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=46334&d=542156&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "christian-calcano"
+  },
+  {
+   "player": "Simon Nielsen",
+   "placing": 3,
    "archetype": "UrzaTron",
    "format": "Modern",
    "title": "Pro Tour The Lord of The Rings @ Barcelona: UrzaTron",
@@ -236,26 +604,36 @@
    "player_id": "simon-nielsen"
   },
   {
-   "player": "Gregory Orange",
-   "placing": 2,
-   "archetype": "4c Control",
+   "player": "Dominic Harvey",
+   "placing": 4,
+   "archetype": "Amulet Titan",
    "format": "Modern",
-   "title": "Pro Tour The Lord of The Rings @ Barcelona: 4c Control",
+   "title": "Pro Tour The Lord of The Rings @ Barcelona: Amulet Titan",
    "main": [
     [
-     4,
-     "dcb9c2a7-ae54-4ddc-a567-640bf4bf4366",
-     "Solitude"
-    ],
-    [
-     3,
-     "cd133d30-51ff-4114-a7d7-029345f0f0d7",
-     "Omnath, Locus of Creation"
-    ],
-    [
      1,
-     "377179d5-ac83-4d34-b5b1-f3d8caa60f79",
-     "Subtlety"
+     "4d8505d3-c8a1-4850-95d4-5ddb8ad49770",
+     "Cultivator Colossus"
+    ],
+    [
+     4,
+     "ae83ef2c-960f-4c5b-97cc-52465c687c18",
+     "Primeval Titan"
+    ],
+    [
+     4,
+     "bdbde5d0-f5e4-44da-b27c-b4ad6f374cc9",
+     "Dryad of the Ilysian Grove"
+    ],
+    [
+     2,
+     "6c2c8bf3-9bf8-4a86-89d3-3bb36260dc51",
+     "Azusa, Lost but Seeking"
+    ],
+    [
+     4,
+     "d18a0815-59d3-4667-b52b-9acda741215e",
+     "Arboreal Grazer"
     ],
     [
      4,
@@ -263,406 +641,176 @@
      "The One Ring"
     ],
     [
-     2,
-     "ac2173f9-f223-440a-9231-fd98762bdc6f",
-     "Force of Negation"
+     1,
+     "8fcf50cd-e6d0-4516-850f-d42ee75dcc3a",
+     "Expedition Map"
     ],
     [
      4,
-     "cc187110-1148-4090-bbb8-e205694a39f5",
-     "Counterspell"
+     "dba16032-66c1-4ccb-9d65-d41ac550d182",
+     "Amulet of Vigor"
+    ],
+    [
+     4,
+     "782dcbc4-5a11-42f5-b8d9-4572e36d45b3",
+     "Summoner's Pact"
+    ],
+    [
+     4,
+     "4c6a0c30-b547-4eff-8ff4-0ca25803c076",
+     "Urza's Saga"
     ],
     [
      1,
-     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
-     "Spell Pierce"
-    ],
-    [
-     1,
-     "3bc8a406-3ae7-4f56-a33c-b4a2c115b917",
-     "Stern Scolding"
+     "c0adbddc-b070-4c5f-afe0-0474c72a9251",
+     "Gemstone Caverns"
     ],
     [
      3,
-     "2cb98ca9-d7bb-416b-a17e-ee5f8e4d78f2",
-     "Prismatic Ending"
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "3c1fe86a-3696-4634-bc26-cd45846529ec",
+     "Crumbling Vestige"
+    ],
+    [
+     2,
+     "03f5c566-825c-4c46-9c01-a2f9b1e70a13",
+     "The Mycosynth Gardens"
+    ],
+    [
+     2,
+     "46eefc72-2d9e-4389-8ae1-26d9ee472b5c",
+     "Tolaria West"
     ],
     [
      4,
-     "b49642f6-20bd-468d-9dac-e578f9ac3091",
-     "Leyline Binding"
+     "1b301478-b14f-4ef8-94e6-9647d582eabe",
+     "Golgari Rot Farm"
     ],
     [
      1,
-     "c1cbbda0-e02b-4b9c-8669-ea87ca629520",
-     "Dress Down"
-    ],
-    [
-     4,
-     "ae7604bb-4818-45a3-960c-cf3d83f15964",
-     "Teferi, Time Raveler"
-    ],
-    [
-     4,
-     "108ae90a-50fa-4cfd-b751-d630e41425fe",
-     "Wrenn and Six"
+     "2de7367b-a5a4-43f4-8f8f-b931ea28150d",
+     "Slayers' Stronghold"
     ],
     [
      1,
+     "a9f8344c-1705-4254-81d6-aa05e0c69c29",
+     "Sunhome, Fortress of the Legion"
+    ],
+    [
+     2,
+     "1bc44216-4e06-4f66-89b7-5c327004604e",
+     "Valakut, the Molten Pinnacle"
+    ],
+    [
+     1,
+     "8fa3ac81-3dfe-4565-be99-5554f7597b4b",
+     "Boros Garrison"
+    ],
+    [
+     1,
+     "00ef1c55-dea1-4564-bd57-66de86cba4df",
+     "Selesnya Sanctuary"
+    ],
+    [
+     4,
+     "046f5783-cc7b-416a-8cf6-2bcef9c2cc1a",
+     "Simic Growth Chamber"
+    ],
+    [
+     3,
      "bf1341dd-41a3-49f6-87ec-63170dde4324",
      "Boseiju, Who Endures"
     ],
     [
      1,
-     "45181cb8-2090-4471-ba90-e5a8f04d525f",
-     "Sacred Foundry"
-    ],
-    [
-     1,
-     "f413a83d-a40d-434c-b20a-4c707c0527fa",
-     "Temple Garden"
-    ],
-    [
-     1,
-     "f1750962-a87c-49f6-b731-02ae971ac6ea",
-     "Hallowed Fountain"
-    ],
-    [
-     4,
-     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
-     "Misty Rainforest"
-    ],
-    [
-     2,
-     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
-     "Island"
-    ],
-    [
-     1,
-     "17039058-822d-409f-938c-b727a366ba63",
-     "Steam Vents"
-    ],
-    [
-     1,
-     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
-     "Plains"
-    ],
-    [
-     1,
-     "fdd46004-eaba-4024-8687-39b23dc6a58c",
-     "Zagoth Triome"
+     "4001b868-ada1-43f4-92e2-27ab0e80c913",
+     "Vesuva"
     ],
     [
      1,
      "e9b6a394-691c-425a-9307-76d8edc7375e",
      "Otawara, Soaring City"
-    ],
-    [
-     1,
-     "17784f90-89a1-47a5-83ef-ae60dfc30bd1",
-     "Minamo, School at Water's Edge"
-    ],
-    [
-     1,
-     "c7fa1dda-9312-4ec8-82cd-a1ba7bc33497",
-     "Raugrin Triome"
-    ],
-    [
-     4,
-     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
-     "Flooded Strand"
-    ],
-    [
-     2,
-     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
-     "Windswept Heath"
-    ],
-    [
-     1,
-     "20283c4a-f1f0-42f0-bc08-6da87474426b",
-     "Breeding Pool"
-    ],
-    [
-     1,
-     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
-     "Forest"
     ]
    ],
    "side": [
     [
      1,
-     "2cb98ca9-d7bb-416b-a17e-ee5f8e4d78f2",
-     "Prismatic Ending"
+     "b6859c7a-4c4d-4652-938f-ecedce29d506",
+     "Generous Ent"
     ],
     [
      1,
-     "c1cbbda0-e02b-4b9c-8669-ea87ca629520",
-     "Dress Down"
+     "d1a60f44-7696-49ee-91fb-cab5b3102962",
+     "Wurmcoil Engine"
     ],
     [
      1,
-     "bf1341dd-41a3-49f6-87ec-63170dde4324",
-     "Boseiju, Who Endures"
-    ],
-    [
-     1,
-     "35428c77-9731-4d4d-8f75-e939a491cf86",
-     "Kaheera, the Orphanguard"
-    ],
-    [
-     1,
-     "0230de18-8d15-4cfa-9d42-7ccddd9f9570",
-     "Supreme Verdict"
-    ],
-    [
-     1,
-     "9842734c-1eac-4509-a731-4c22017ae586",
-     "Wear // Tear"
-    ],
-    [
-     2,
-     "e9541db2-2874-4307-b896-c403f6d82e68",
-     "Hallowed Moonlight"
-    ],
-    [
-     1,
-     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
-     "Dovin's Veto"
-    ],
-    [
-     1,
-     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
-     "Aether Gust"
-    ],
-    [
-     2,
-     "002965be-a36f-4a09-9ce0-c6535bca1703",
-     "Veil of Summer"
-    ],
-    [
-     1,
-     "86bf58f2-7f25-4e10-b797-25e0e8e67769",
-     "Flusterstorm"
-    ],
-    [
-     2,
-     "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
-     "Chalice of the Void"
-    ]
-   ],
-   "limited": false,
-   "source_url": "https://mtgtop8.com/event?e=46334&d=542153&f=MO",
-   "source": "MTGTop8",
-   "n_main": 60,
-   "n_side": 15,
-   "fidelity": "complete",
-   "family": "control",
-   "family_source": "keyword",
-   "player_id": "gregory-orange"
-  },
-  {
-   "player": "Martin Dominguez",
-   "placing": 3,
-   "archetype": "4c Control",
-   "format": "Modern",
-   "title": "Pro Tour The Lord of The Rings @ Barcelona: 4c Control",
-   "main": [
-    [
-     1,
-     "5ade11c0-41dd-4b6a-9f5b-c5903a3a0d7f",
-     "Elesh Norn, Mother of Machines"
-    ],
-    [
-     3,
-     "fbf9f8c5-849f-45d5-8129-5fc683c21a04",
-     "Fury"
-    ],
-    [
-     3,
-     "dcb9c2a7-ae54-4ddc-a567-640bf4bf4366",
-     "Solitude"
-    ],
-    [
-     4,
-     "cd133d30-51ff-4114-a7d7-029345f0f0d7",
-     "Omnath, Locus of Creation"
-    ],
-    [
-     1,
-     "c1fc5923-c3cd-448a-98d1-c154661c2812",
-     "Nissa, Resurgent Animist"
-    ],
-    [
-     4,
-     "f9d3b046-0b95-4103-a630-4b3fb88bb60b",
-     "Delighted Halfling"
-    ],
-    [
-     4,
-     "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
-     "The One Ring"
-    ],
-    [
-     2,
-     "4457ed35-7c10-48c8-9776-456485fdf070",
-     "Lightning Bolt"
-    ],
-    [
-     3,
-     "2cb98ca9-d7bb-416b-a17e-ee5f8e4d78f2",
-     "Prismatic Ending"
-    ],
-    [
-     4,
-     "b49642f6-20bd-468d-9dac-e578f9ac3091",
-     "Leyline Binding"
-    ],
-    [
-     4,
-     "ae7604bb-4818-45a3-960c-cf3d83f15964",
-     "Teferi, Time Raveler"
-    ],
-    [
-     4,
-     "108ae90a-50fa-4cfd-b751-d630e41425fe",
-     "Wrenn and Six"
-    ],
-    [
-     1,
-     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
-     "Plains"
-    ],
-    [
-     1,
-     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
-     "Forest"
-    ],
-    [
-     1,
-     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
-     "Island"
-    ],
-    [
-     1,
-     "f1750962-a87c-49f6-b731-02ae971ac6ea",
-     "Hallowed Fountain"
-    ],
-    [
-     1,
-     "f413a83d-a40d-434c-b20a-4c707c0527fa",
-     "Temple Garden"
-    ],
-    [
-     1,
-     "20283c4a-f1f0-42f0-bc08-6da87474426b",
-     "Breeding Pool"
-    ],
-    [
-     1,
-     "45181cb8-2090-4471-ba90-e5a8f04d525f",
-     "Sacred Foundry"
-    ],
-    [
-     4,
-     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
-     "Windswept Heath"
-    ],
-    [
-     1,
-     "16052b52-ade1-406f-a06b-ce7ea607fb63",
-     "Stomping Ground"
-    ],
-    [
-     1,
-     "17039058-822d-409f-938c-b727a366ba63",
-     "Steam Vents"
-    ],
-    [
-     1,
-     "c7fa1dda-9312-4ec8-82cd-a1ba7bc33497",
-     "Raugrin Triome"
-    ],
-    [
-     3,
-     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
-     "Misty Rainforest"
-    ],
-    [
-     4,
-     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
-     "Flooded Strand"
-    ],
-    [
-     1,
-     "ec2b3779-55f7-4169-aa66-6312fb52721f",
-     "Indatha Triome"
-    ],
-    [
-     1,
-     "bf1341dd-41a3-49f6-87ec-63170dde4324",
-     "Boseiju, Who Endures"
-    ]
-   ],
-   "side": [
-    [
-     1,
-     "5ade11c0-41dd-4b6a-9f5b-c5903a3a0d7f",
-     "Elesh Norn, Mother of Machines"
-    ],
-    [
-     2,
-     "bf1341dd-41a3-49f6-87ec-63170dde4324",
-     "Boseiju, Who Endures"
-    ],
-    [
-     1,
-     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
-     "Emrakul, the Promised End"
-    ],
-    [
-     3,
      "c85d824b-c190-4d04-ab99-918ad0e6516c",
      "Endurance"
     ],
     [
+     3,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     2,
+     "610af0f7-b5e3-43fb-9d02-7c59bd99034c",
+     "Tear Asunder"
+    ],
+    [
      1,
-     "e9541db2-2874-4307-b896-c403f6d82e68",
-     "Hallowed Moonlight"
+     "8ddfc283-c9b4-41a5-af88-cf0068e986cc",
+     "Swan Song"
     ],
     [
      1,
-     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
-     "Dovin's Veto"
+     "f3e213a4-ba5a-468a-93b3-c0a34e1bd725",
+     "Pact of Negation"
     ],
     [
-     2,
-     "ec1f6188-2516-46ac-8a03-7b7285b23a62",
-     "Celestial Purge"
+     1,
+     "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
+     "Tormod's Crypt"
     ],
     [
-     2,
-     "86bf58f2-7f25-4e10-b797-25e0e8e67769",
-     "Flusterstorm"
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
     ],
     [
-     2,
-     "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
-     "Chalice of the Void"
+     1,
+     "6db442e5-fbcc-4456-a4c5-bea1aee3fc8e",
+     "Radiant Fountain"
+    ],
+    [
+     1,
+     "b2d5ba45-8674-4428-89db-c2bbbf0bf5c5",
+     "Khalni Garden"
+    ],
+    [
+     1,
+     "04b7362d-0490-4cb0-b5d7-2a7732f659ce",
+     "Bojuka Bog"
     ]
    ],
    "limited": false,
-   "source_url": "https://mtgtop8.com/event?e=46334&d=542154&f=MO",
+   "source_url": "https://mtgtop8.com/event?e=46334&d=542244&f=MO",
    "source": "MTGTop8",
-   "n_main": 60,
+   "n_main": 61,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "control",
+   "family": null,
    "family_source": "keyword",
-   "player_id": "martin-dominguez"
+   "player_id": "dominic-harvey"
   },
   {
-   "player": "Zachary Kiihne",
-   "placing": 4,
+   "player": "Javier Dominguez",
+   "placing": 5,
    "archetype": "UrzaTron",
    "format": "Modern",
    "title": "Pro Tour The Lord of The Rings @ Barcelona: UrzaTron",
@@ -698,12 +846,17 @@
      "Talisman of Resilience"
     ],
     [
+     3,
+     "6a9c3401-570c-41cb-a605-75dfa57d6ab7",
+     "Relic of Progenitus"
+    ],
+    [
      4,
      "8fcf50cd-e6d0-4516-850f-d42ee75dcc3a",
      "Expedition Map"
     ],
     [
-     2,
+     1,
      "fedbd40b-e3a5-449c-a8a3-b42e9da191a9",
      "Chromatic Star"
     ],
@@ -711,11 +864,6 @@
      4,
      "2e03e44a-9fff-4490-859f-b42e89e8563a",
      "Chromatic Sphere"
-    ],
-    [
-     2,
-     "6a9c3401-570c-41cb-a605-75dfa57d6ab7",
-     "Relic of Progenitus"
     ],
     [
      3,
@@ -753,6 +901,16 @@
      "Karn, the Great Creator"
     ],
     [
+     1,
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
      4,
      "33e85a8a-86df-4cdc-a9cc-8cbabe92c3c0",
      "Urza's Mine"
@@ -766,16 +924,6 @@
      4,
      "32fbb638-ab14-4e8b-a07a-d4c44e3496f2",
      "Urza's Tower"
-    ],
-    [
-     1,
-     "bf1341dd-41a3-49f6-87ec-63170dde4324",
-     "Boseiju, Who Endures"
-    ],
-    [
-     3,
-     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
-     "Forest"
     ]
    ],
    "side": [
@@ -816,11 +964,6 @@
     ],
     [
      1,
-     "69d994f2-b8f6-425f-9655-977c2144d40c",
-     "Trinisphere"
-    ],
-    [
-     1,
      "f4bdc551-c2eb-4a34-a3e3-b4a017c925af",
      "Liquimetal Coating"
     ],
@@ -836,193 +979,8 @@
     ],
     [
      1,
-     "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
-     "Chalice of the Void"
-    ],
-    [
-     1,
-     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
-     "Engineered Explosives"
-    ],
-    [
-     1,
-     "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
-     "Tormod's Crypt"
-    ]
-   ],
-   "limited": false,
-   "source_url": "https://mtgtop8.com/event?e=46334&d=542155&f=MO",
-   "source": "MTGTop8",
-   "n_main": 60,
-   "n_side": 15,
-   "fidelity": "complete",
-   "family": "control",
-   "family_source": "keyword",
-   "player_id": "zachary-kiihne"
-  },
-  {
-   "player": "Christian Calcano",
-   "placing": 5,
-   "archetype": "UrzaTron",
-   "format": "Modern",
-   "title": "Pro Tour The Lord of The Rings @ Barcelona: UrzaTron",
-   "main": [
-    [
-     2,
-     "0bfa4512-e35a-4c93-b324-80ec659f5a97",
-     "Ulamog, the Ceaseless Hunger"
-    ],
-    [
-     2,
-     "d1a60f44-7696-49ee-91fb-cab5b3102962",
-     "Wurmcoil Engine"
-    ],
-    [
-     3,
-     "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
-     "The One Ring"
-    ],
-    [
-     3,
-     "2fd61c9f-44d2-48d7-a271-8e4208407cca",
-     "Oblivion Stone"
-    ],
-    [
-     3,
-     "6a9c3401-570c-41cb-a605-75dfa57d6ab7",
-     "Relic of Progenitus"
-    ],
-    [
-     4,
-     "8fcf50cd-e6d0-4516-850f-d42ee75dcc3a",
-     "Expedition Map"
-    ],
-    [
-     4,
-     "fedbd40b-e3a5-449c-a8a3-b42e9da191a9",
-     "Chromatic Star"
-    ],
-    [
-     4,
-     "2e03e44a-9fff-4490-859f-b42e89e8563a",
-     "Chromatic Sphere"
-    ],
-    [
-     2,
-     "c8b9fa02-0a0c-4a87-9a00-3c1c7e2f4bfd",
-     "Warping Wail"
-    ],
-    [
-     4,
-     "ee24bf27-484d-4e1c-998e-6a74e3d3f6c4",
-     "Sylvan Scrying"
-    ],
-    [
-     4,
-     "82f18e7d-5c42-47c4-8e74-3fccc9b7b1f0",
-     "Ancient Stirrings"
-    ],
-    [
-     1,
-     "eecb3047-a563-441a-9175-200421981ac3",
-     "Ugin, the Spirit Dragon"
-    ],
-    [
-     2,
-     "0ca233f4-1b7f-4807-ab6e-2b1f5439b3db",
-     "Karn Liberated"
-    ],
-    [
-     4,
-     "a20dd48d-d344-4db1-b0e9-a2b71c3cc9d1",
-     "Karn, the Great Creator"
-    ],
-    [
-     1,
-     "c0adbddc-b070-4c5f-afe0-0474c72a9251",
-     "Gemstone Caverns"
-    ],
-    [
-     4,
-     "33e85a8a-86df-4cdc-a9cc-8cbabe92c3c0",
-     "Urza's Mine"
-    ],
-    [
-     4,
-     "e11966cd-2ee3-4df4-b099-abf42dcdf0db",
-     "Urza's Power Plant"
-    ],
-    [
-     4,
-     "32fbb638-ab14-4e8b-a07a-d4c44e3496f2",
-     "Urza's Tower"
-    ],
-    [
-     2,
-     "bf1341dd-41a3-49f6-87ec-63170dde4324",
-     "Boseiju, Who Endures"
-    ],
-    [
-     3,
-     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
-     "Forest"
-    ]
-   ],
-   "side": [
-    [
-     1,
-     "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
-     "The One Ring"
-    ],
-    [
-     1,
-     "2fd61c9f-44d2-48d7-a271-8e4208407cca",
-     "Oblivion Stone"
-    ],
-    [
-     1,
-     "d4d65797-2b92-4265-9169-133120c86c7f",
-     "Cityscape Leveler"
-    ],
-    [
-     1,
-     "d17d071d-dbee-4d65-8435-137f35cd89ca",
-     "Sundering Titan"
-    ],
-    [
-     1,
-     "f0587c55-06c1-4930-a62e-668f37464ce9",
-     "Jegantha, the Wellspring"
-    ],
-    [
-     2,
-     "749d2994-44e7-40d3-8630-7bebed239e9e",
-     "Haywire Mite"
-    ],
-    [
-     1,
-     "4b515bb0-f275-4400-8032-3173b799ab40",
-     "Walking Ballista"
-    ],
-    [
-     1,
-     "dade5835-ccaf-45e3-b9a3-46017e0384b3",
-     "Ensnaring Bridge"
-    ],
-    [
-     1,
-     "f4bdc551-c2eb-4a34-a3e3-b4a017c925af",
-     "Liquimetal Coating"
-    ],
-    [
-     1,
-     "b28dcb41-5e47-4719-892f-da009a5d50b4",
-     "The Stone Brain"
-    ],
-    [
-     1,
-     "2c10cae2-951a-4f4f-94e4-8713b58d07dd",
-     "Pyrite Spellbomb"
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
     ],
     [
      1,
@@ -1041,188 +999,388 @@
     ]
    ],
    "limited": false,
-   "source_url": "https://mtgtop8.com/event?e=46334&d=542156&f=MO",
+   "source_url": "https://mtgtop8.com/event?e=46334&d=542181&f=MO",
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
    "family": "control",
    "family_source": "keyword",
-   "player_id": "christian-calcano"
+   "player_id": "javier-dominguez"
   },
   {
-   "player": "Jake Beardsley",
+   "player": "Marco Del Pivo",
    "placing": 6,
-   "archetype": "Rakdos Scam",
+   "archetype": "Cascade Crash",
    "format": "Modern",
-   "title": "Pro Tour The Lord of The Rings @ Barcelona: Rakdos Scam",
+   "title": "Pro Tour The Lord of The Rings @ Barcelona: Cascade Crash",
    "main": [
     [
-     4,
+     2,
+     "7f993ac7-c2cd-413c-a106-2c051a77ebf6",
+     "Murktide Regent"
+    ],
+    [
+     1,
      "fbf9f8c5-849f-45d5-8129-5fc683c21a04",
      "Fury"
     ],
     [
      4,
-     "0d6b89dc-23fb-48e9-a54b-cea2838ae7c8",
-     "Grief"
+     "377179d5-ac83-4d34-b5b1-f3d8caa60f79",
+     "Subtlety"
     ],
     [
      4,
-     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
-     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+     "2afbaa9a-c171-4a8b-90f3-5250d8498356",
+     "Shardless Agent"
     ],
     [
      4,
-     "ea5103f5-27e0-4eb1-902c-7f34652d6bf3",
-     "Orcish Bowmasters"
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     4,
+     "ae92942b-919c-4ea9-b693-85fcef765d5a",
+     "Fire // Ice"
+    ],
+    [
+     4,
+     "c0f69063-9079-4e7a-98dc-c29da8171d33",
+     "Violent Outburst"
+    ],
+    [
+     2,
+     "fa3e28b1-131c-4223-81e0-18dfbab22c26",
+     "Prismari Command"
+    ],
+    [
+     4,
+     "ac2173f9-f223-440a-9231-fd98762bdc6f",
+     "Force of Negation"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     4,
+     "66f28905-c7fc-4ada-8fa0-199626d9bedb",
+     "Lórien Revealed"
+    ],
+    [
+     4,
+     "2b166d97-c2c1-4642-b151-9bb1ad32e362",
+     "Crashing Footfalls"
+    ],
+    [
+     2,
+     "c0adbddc-b070-4c5f-afe0-0474c72a9251",
+     "Gemstone Caverns"
     ],
     [
      1,
-     "2cb1c213-b3f2-4433-8f89-6a3b4c3d2795",
-     "Kroxa, Titan of Death's Hunger"
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
     ],
     [
      4,
-     "f1c2dbe2-fbe0-4058-bdf1-91d1b1832786",
-     "Dauthi Voidwalker"
-    ],
-    [
-     4,
-     "37108cd4-bbab-4ce3-9ed6-f60e8422e703",
-     "Ragavan, Nimble Pilferer"
-    ],
-    [
-     2,
-     "6257c2fd-005f-41e3-8a72-af76df1eb134",
-     "Terminate"
-    ],
-    [
-     3,
-     "8b061702-1bc3-45aa-a758-446b25034801",
-     "Undying Malice"
-    ],
-    [
-     3,
-     "f718e507-296b-4f22-842b-5fb91322069b",
-     "Feign Death"
-    ],
-    [
-     2,
-     "16437a83-be52-44cd-a768-a767c9347eb2",
-     "Fatal Push"
-    ],
-    [
-     4,
-     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
-     "Thoughtseize"
+     "6587a463-a108-4854-b6d1-944e89b8c8a4",
+     "Wooded Foothills"
     ],
     [
      1,
-     "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
-     "Blood Moon"
-    ],
-    [
-     2,
-     "67d60b24-d429-4ded-90d9-06e49f28c396",
-     "Verdant Catacombs"
-    ],
-    [
-     2,
-     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
-     "Marsh Flats"
-    ],
-    [
-     2,
-     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
-     "Bloodstained Mire"
-    ],
-    [
-     3,
-     "ef86989d-ce80-4e55-aece-7d11710eeffa",
-     "Polluted Delta"
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
     ],
     [
      1,
-     "ac2dd694-d2f1-4025-8400-12332bdc882a",
-     "Takenuma, Abandoned Mire"
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
     ],
     [
-     3,
-     "5ad94412-6f79-4c5d-bbd4-4ef5779a7b6d",
-     "Blackcleave Cliffs"
+     1,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     1,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
     ],
     [
      4,
-     "43985bbc-a0f6-4812-984e-392bc8562633",
-     "Blood Crypt"
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
     ],
     [
-     3,
-     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
-     "Swamp"
+     1,
+     "026f4a4b-eedd-44e1-9d37-ca4fb8d6db98",
+     "Fiery Islet"
     ]
    ],
    "side": [
     [
-     1,
-     "2cb1c213-b3f2-4433-8f89-6a3b4c3d2795",
-     "Kroxa, Titan of Death's Hunger"
+     2,
+     "fbf9f8c5-849f-45d5-8129-5fc683c21a04",
+     "Fury"
     ],
     [
      1,
-     "6257c2fd-005f-41e3-8a72-af76df1eb134",
-     "Terminate"
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
     ],
     [
      2,
+     "c995bc01-f278-4088-9ae2-1b50f87b2a61",
+     "Obsidian Charmaw"
+    ],
+    [
+     4,
+     "c85d824b-c190-4d04-ab99-918ad0e6516c",
+     "Endurance"
+    ],
+    [
+     1,
+     "6800d01c-345d-4932-a2a4-8df0fb1902f2",
+     "Magus of the Moon"
+    ],
+    [
+     1,
+     "ad7d854b-d303-40eb-acd6-03a8023e05e7",
+     "Commandeer"
+    ],
+    [
+     2,
+     "5f627e45-deee-4a4f-8128-57b0d8ebc553",
+     "Force of Vigor"
+    ],
+    [
+     1,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
      "Blood Moon"
-    ],
-    [
-     2,
-     "34f34409-326d-4994-a0ea-1a69aa278f03",
-     "Sheoldred, the Apocalypse"
-    ],
-    [
-     2,
-     "4457ed35-7c10-48c8-9776-456485fdf070",
-     "Lightning Bolt"
-    ],
-    [
-     1,
-     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
-     "Pithing Needle"
-    ],
-    [
-     1,
-     "b713e49f-1b13-42d1-91f2-cc7a579e7614",
-     "Nihil Spellbomb"
-    ],
-    [
-     3,
-     "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
-     "Chalice of the Void"
-    ],
-    [
-     2,
-     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
-     "Engineered Explosives"
     ]
    ],
    "limited": false,
-   "source_url": "https://mtgtop8.com/event?e=46334&d=542157&f=MO",
+   "source_url": "https://mtgtop8.com/event?e=46334&d=542166&f=MO",
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
    "family": null,
    "family_source": "keyword",
-   "player_id": "jake-beardsley"
+   "player_id": "marco-del-pivo"
+  },
+  {
+   "player": "Stefano Vinci",
+   "placing": 7,
+   "archetype": "Cascade Crash",
+   "format": "Modern",
+   "title": "Pro Tour The Lord of The Rings @ Barcelona: Cascade Crash",
+   "main": [
+    [
+     1,
+     "7f993ac7-c2cd-413c-a106-2c051a77ebf6",
+     "Murktide Regent"
+    ],
+    [
+     2,
+     "fbf9f8c5-849f-45d5-8129-5fc683c21a04",
+     "Fury"
+    ],
+    [
+     4,
+     "377179d5-ac83-4d34-b5b1-f3d8caa60f79",
+     "Subtlety"
+    ],
+    [
+     1,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "2afbaa9a-c171-4a8b-90f3-5250d8498356",
+     "Shardless Agent"
+    ],
+    [
+     4,
+     "ae92942b-919c-4ea9-b693-85fcef765d5a",
+     "Fire // Ice"
+    ],
+    [
+     4,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     4,
+     "ac2173f9-f223-440a-9231-fd98762bdc6f",
+     "Force of Negation"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     4,
+     "c0f69063-9079-4e7a-98dc-c29da8171d33",
+     "Violent Outburst"
+    ],
+    [
+     4,
+     "66f28905-c7fc-4ada-8fa0-199626d9bedb",
+     "Lórien Revealed"
+    ],
+    [
+     4,
+     "2b166d97-c2c1-4642-b151-9bb1ad32e362",
+     "Crashing Footfalls"
+    ],
+    [
+     1,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ],
+    [
+     1,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     2,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     1,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "6587a463-a108-4854-b6d1-944e89b8c8a4",
+     "Wooded Foothills"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     1,
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
+    ],
+    [
+     2,
+     "c0adbddc-b070-4c5f-afe0-0474c72a9251",
+     "Gemstone Caverns"
+    ],
+    [
+     1,
+     "026f4a4b-eedd-44e1-9d37-ca4fb8d6db98",
+     "Fiery Islet"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "fbf9f8c5-849f-45d5-8129-5fc683c21a04",
+     "Fury"
+    ],
+    [
+     1,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "b685757b-521e-4353-a233-97052359723d",
+     "Questing Beast"
+    ],
+    [
+     4,
+     "c85d824b-c190-4d04-ab99-918ad0e6516c",
+     "Endurance"
+    ],
+    [
+     1,
+     "6800d01c-345d-4932-a2a4-8df0fb1902f2",
+     "Magus of the Moon"
+    ],
+    [
+     2,
+     "ad7d854b-d303-40eb-acd6-03a8023e05e7",
+     "Commandeer"
+    ],
+    [
+     2,
+     "5f627e45-deee-4a4f-8128-57b0d8ebc553",
+     "Force of Vigor"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=46334&d=542193&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "stefano-vinci"
   },
   {
    "player": "Kai Budde",
-   "placing": 7,
+   "placing": 8,
    "archetype": "Cascade Crash",
    "format": "Modern",
    "title": "Pro Tour The Lord of The Rings @ Barcelona: Cascade Crash",

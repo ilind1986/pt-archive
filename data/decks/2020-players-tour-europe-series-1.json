@@ -1,7 +1,1389 @@
 {
  "event_id": "2020-players-tour-europe-series-1",
- "standings": [],
- "decks": [],
+ "standings": [
+  {
+   "place": 1,
+   "player": "Joel Larsson",
+   "archetype": "Sultai Delirium"
+  },
+  {
+   "place": 2,
+   "player": "Piotr Glogowski",
+   "archetype": "Inverter Combo"
+  },
+  {
+   "place": 3,
+   "player": "Paulo Vitor Damo da Rosa",
+   "archetype": "5-Color Niv to Light"
+  },
+  {
+   "place": 4,
+   "player": "Brent Vos",
+   "archetype": "Lotus Breach"
+  },
+  {
+   "place": 5,
+   "player": "Juan Jose Rodriguez Lopez",
+   "archetype": "Mono-Red Aggro"
+  },
+  {
+   "place": 6,
+   "player": "Mattia Rizzi",
+   "archetype": "Bant Spirits"
+  },
+  {
+   "place": 7,
+   "player": "Zhang Zhiyang",
+   "archetype": "Mono-Black Aggro"
+  },
+  {
+   "place": 8,
+   "player": "Valerio Luminati",
+   "archetype": "Bant Spirits"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Joel Larsson",
+   "placing": 1,
+   "archetype": "Sultai Delirium",
+   "format": "Pioneer",
+   "title": "PT Brussels 2020: Sultai Delirium",
+   "main": [
+    [
+     1,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     2,
+     "1c747fe2-289e-492a-a846-aa77707e2dc3",
+     "Abrupt Decay"
+    ],
+    [
+     2,
+     "a89ebf63-63c9-42cd-98b4-ec852cd9b0a8",
+     "Grisly Salvage"
+    ],
+    [
+     2,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     3,
+     "c9dd2bf5-32e0-47f7-9a49-501c262d745b",
+     "Traverse the Ulvenwald"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     1,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     1,
+     "4b515bb0-f275-4400-8032-3173b799ab40",
+     "Walking Ballista"
+    ],
+    [
+     1,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     1,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     1,
+     "6f4861f4-1b3b-4dbc-b55b-196075d0a693",
+     "Ishkanah, Grafwidow"
+    ],
+    [
+     1,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     2,
+     "46779609-4fa7-4fd2-b5b4-7d4d749339e6",
+     "Courser of Kruphix"
+    ],
+    [
+     3,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     4,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     4,
+     "ead4c01a-e2ae-49c9-95d9-651d81005907",
+     "Satyr Wayfinder"
+    ],
+    [
+     1,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     1,
+     "de75e5dd-8a52-406c-b55c-96d686885500",
+     "Castle Garenbrig"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "f9e7e855-1e3b-42d3-91b0-64ba8b5b8982",
+     "Opulent Palace"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "66fa2326-1b5d-41fb-b919-83bf9f383577",
+     "Blooming Marsh"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b5f20a6d-8c3e-452f-9d98-4886f0fa052a",
+     "Vivien Reid"
+    ],
+    [
+     1,
+     "46ed38d1-e642-4cea-99ed-a9c17fd982b1",
+     "Sultai Charm"
+    ],
+    [
+     1,
+     "032ec6e2-6cc3-4a97-9cc7-3233f5e11904",
+     "Reclamation Sage"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     3,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     1,
+     "c5c2d209-e3ef-4b0d-85f5-e7402dcf09eb",
+     "Hostage Taker"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "cdaab6b0-1a2d-4809-8e6b-56013acd8f78",
+     "Cast Down"
+    ],
+    [
+     1,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=24492&d=371153&f=PI",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "joel-larsson"
+  },
+  {
+   "player": "Piotr Glogowski",
+   "placing": 2,
+   "archetype": "Dimir Inverter",
+   "format": "Pioneer",
+   "title": "PT Brussels 2020: Dimir Inverter",
+   "main": [
+    [
+     2,
+     "0f264e5b-264e-4e97-9a8d-8ae1d6a286ce",
+     "Drown in the Loch"
+    ],
+    [
+     2,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ],
+    [
+     2,
+     "3a42558c-7432-4c05-9599-95343eb09be1",
+     "Censor"
+    ],
+    [
+     2,
+     "41960d32-ddb5-42be-94b2-3a2e77ca148d",
+     "Omen of the Sea"
+    ],
+    [
+     3,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     4,
+     "941350ba-30e2-4549-865f-ca1bd7626782",
+     "Inverter of Truth"
+    ],
+    [
+     2,
+     "32b03b48-06da-4a74-a7ac-e5ae39a4f428",
+     "Fetid Pools"
+    ],
+    [
+     2,
+     "d473b507-8c33-4118-bc10-b0a268776074",
+     "Choked Estuary"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     1,
+     "fd50d76c-7654-47b9-a5b6-d075874e4357",
+     "Damping Sphere"
+    ],
+    [
+     1,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     1,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     1,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     1,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     1,
+     "c75e55f2-fd6c-4816-9d96-21eeb8369aff",
+     "The Scarab God"
+    ],
+    [
+     1,
+     "68b51d58-7566-4a26-8c31-8da32799bea7",
+     "Thief of Sanity"
+    ],
+    [
+     1,
+     "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
+     "Ultimate Price"
+    ],
+    [
+     1,
+     "b6f52260-9ad5-4024-acf9-d77f3c08c872",
+     "Ashiok, Nightmare Weaver"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=24492&d=371148&f=PI",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "piotr-glogowski"
+  },
+  {
+   "player": "Paulo Vitor Damo da Rosa",
+   "placing": 3,
+   "archetype": "Niv-Mizzet Reborn",
+   "format": "Pioneer",
+   "title": "PT Brussels 2020: Niv-Mizzet Reborn",
+   "main": [
+    [
+     1,
+     "d685799f-cc1a-40d6-9df6-d05b8b1f5b13",
+     "Dreadbore"
+    ],
+    [
+     1,
+     "b9ea0d4c-cd71-4817-8213-96899e1a14bb",
+     "Hour of Devastation"
+    ],
+    [
+     1,
+     "c38c7899-b774-489b-9eb7-084522635a3f",
+     "Slaughter Games"
+    ],
+    [
+     1,
+     "424f3d53-47e7-4212-8267-53279ea8900a",
+     "Solar Blaze"
+    ],
+    [
+     1,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     1,
+     "ad09b3c3-c8e7-481c-8c45-e7f234935117",
+     "Anguished Unmaking"
+    ],
+    [
+     2,
+     "d492eb9a-1f3b-4bf2-9a5d-0f4a4433f33f",
+     "Nahiri, the Harbinger"
+    ],
+    [
+     3,
+     "1c747fe2-289e-492a-a846-aa77707e2dc3",
+     "Abrupt Decay"
+    ],
+    [
+     4,
+     "67183256-23cc-4af5-991e-d7148e942c63",
+     "Bring to Light"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     2,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     3,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     4,
+     "13d4c46b-c2d6-44cc-a252-4a991d471854",
+     "Sylvan Caryatid"
+    ],
+    [
+     4,
+     "10764b35-5c6c-4161-8579-1124d5963a0e",
+     "Niv-Mizzet Reborn"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "c9fe1383-1331-4a58-a45a-3320250221a9",
+     "Woodland Cemetery"
+    ],
+    [
+     1,
+     "402ec768-76fb-474e-ae74-babc90d833c4",
+     "Sunpetal Grove"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "e6e6fce8-0f6a-4b84-865e-d4e4a4182f9f",
+     "Temple of Silence"
+    ],
+    [
+     1,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     1,
+     "3baa8e38-ef93-435d-b63e-f781d5bfcc68",
+     "Temple of Abandon"
+    ],
+    [
+     1,
+     "33b9b3bd-33ca-46f3-b8bb-a978bc3d1085",
+     "Temple of Deceit"
+    ],
+    [
+     2,
+     "89f43e27-790b-4ca1-8ba7-0882b31e0783",
+     "Temple of Enlightenment"
+    ],
+    [
+     2,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     2,
+     "d0ee5bdc-2b69-4b73-9a20-ffcc18783b29",
+     "Mana Confluence"
+    ],
+    [
+     2,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     3,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "c9bbebbd-9f2d-499c-adb1-8d3170c3fd0d",
+     "Deafening Clarion"
+    ],
+    [
+     1,
+     "67ee7c8b-afcc-4f09-a184-3db01f2ab175",
+     "Enter the God-Eternals"
+    ],
+    [
+     1,
+     "32aa920c-0d91-4bc9-803c-d13857688d10",
+     "Infernal Reckoning"
+    ],
+    [
+     1,
+     "c4212ba4-8c43-40ca-aa36-b3b535659fa8",
+     "Knight of Autumn"
+    ],
+    [
+     1,
+     "b685757b-521e-4353-a233-97052359723d",
+     "Questing Beast"
+    ],
+    [
+     1,
+     "52d1d575-3e7f-4df1-8c89-aee0cac03aca",
+     "Rakdos's Return"
+    ],
+    [
+     1,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     1,
+     "a1a49639-bcc4-4522-8862-c9fb13d40880",
+     "Selesnya Charm"
+    ],
+    [
+     1,
+     "c75e55f2-fd6c-4816-9d96-21eeb8369aff",
+     "The Scarab God"
+    ],
+    [
+     1,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ],
+    [
+     2,
+     "5cbbb3f3-63a4-4983-81ea-8c405b10e63f",
+     "Voice of Resurgence"
+    ],
+    [
+     3,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=24492&d=371152&f=PI",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "paulo-vitor-damo-da-rosa"
+  },
+  {
+   "player": "Brent Vos",
+   "placing": 4,
+   "archetype": "Lotus Breach",
+   "format": "Pioneer",
+   "title": "PT Brussels 2020: Lotus Breach",
+   "main": [
+    [
+     1,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     2,
+     "51acd176-e84d-42c2-acb2-cceeb28a9fec",
+     "Blink of an Eye"
+    ],
+    [
+     3,
+     "27e0948b-9916-473b-8d8c-a51bdfbc7457",
+     "Underworld Breach"
+    ],
+    [
+     4,
+     "a50737d7-dd2d-40da-817c-f913f76b5011",
+     "Hidden Strings"
+    ],
+    [
+     4,
+     "55fe5ec3-1c81-4e9d-9e4c-f68ce6d7c2de",
+     "Pore Over the Pages"
+    ],
+    [
+     4,
+     "02b5acf3-47cb-4d39-9307-e02656f1879b",
+     "Strategic Planning"
+    ],
+    [
+     4,
+     "ee24bf27-484d-4e1c-998e-6a74e3d3f6c4",
+     "Sylvan Scrying"
+    ],
+    [
+     1,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     2,
+     "ead4c01a-e2ae-49c9-95d9-651d81005907",
+     "Satyr Wayfinder"
+    ],
+    [
+     4,
+     "c0abbed2-d213-47ef-8d6c-4a21efb9a55f",
+     "Fae of Wishes // Granted"
+    ],
+    [
+     4,
+     "699fc7cf-1ad3-4c32-b3e4-49f9a2da4b26",
+     "Vizier of Tumbling Sands"
+    ],
+    [
+     4,
+     "d18a0815-59d3-4667-b52b-9acda741215e",
+     "Arboreal Grazer"
+    ],
+    [
+     1,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     1,
+     "db8d8643-3d0b-4f20-bf53-f4cd26a0e8df",
+     "Sheltered Thicket"
+    ],
+    [
+     1,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ],
+    [
+     4,
+     "b01e698b-608a-4fc7-8073-b01d044743ec",
+     "Thespian's Stage"
+    ],
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     4,
+     "134d5b82-7940-4b33-a922-7f9d1f403e50",
+     "Lotus Field"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "128e0bd1-ed1d-4f53-8dae-83ee95f6fa2a",
+     "Unravel the Aether"
+    ],
+    [
+     1,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     1,
+     "446a9d7e-9c1a-4e83-8342-2ed5acae2eed",
+     "Tome Scour"
+    ],
+    [
+     3,
+     "5f089ac6-9e92-4ec2-bf46-a0b08d1e2979",
+     "Thought Distortion"
+    ],
+    [
+     2,
+     "0230de18-8d15-4cfa-9d42-7ccddd9f9570",
+     "Supreme Verdict"
+    ],
+    [
+     1,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     1,
+     "f500f4cc-d5ee-4995-b7b5-96a5f63dfb47",
+     "Natural State"
+    ],
+    [
+     1,
+     "532f3f03-37af-46b6-bafb-031e9a3df056",
+     "Lost Legacy"
+    ],
+    [
+     1,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     1,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     1,
+     "27e0948b-9916-473b-8d8c-a51bdfbc7457",
+     "Underworld Breach"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=24492&d=371149&f=PI",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "brent-vos"
+  },
+  {
+   "player": "Juan Jose Rodriguez Lopez",
+   "placing": 5,
+   "archetype": "Red Deck Wins",
+   "format": "Pioneer",
+   "title": "PT Brussels 2020: Red Deck Wins",
+   "main": [
+    [
+     1,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     4,
+     "f34b9bc4-7bfe-47fd-ba23-4eeeb46026eb",
+     "Lightning Strike"
+    ],
+    [
+     4,
+     "f76a0e5b-74c1-4ee8-b502-e8b988086de4",
+     "Wild Slash"
+    ],
+    [
+     3,
+     "786baa29-afd4-40f0-95c8-920a972b9175",
+     "Kari Zev, Skyship Raider"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "0342b085-be20-475a-bc38-59b9cb6012e8",
+     "Goblin Chainwhirler"
+    ],
+    [
+     4,
+     "dafd2713-d1bc-474b-b390-d2ff20b5375e",
+     "Monastery Swiftspear"
+    ],
+    [
+     4,
+     "009240f3-b7f8-4cbe-a3e9-974da66fb62c",
+     "Soul-Scar Mage"
+    ],
+    [
+     4,
+     "8c3495bf-02e7-4ad9-949d-92eb3d2b662a",
+     "Torbran, Thane of Red Fell"
+    ],
+    [
+     4,
+     "09be0f69-9c7f-491f-964d-bfbbc2d4251f",
+     "Abbot of Keral Keep"
+    ],
+    [
+     1,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     2,
+     "91fbb25b-8521-483f-88b0-77778d25f7fd",
+     "Castle Embereth"
+    ],
+    [
+     4,
+     "d0d35864-1edc-4af1-9b89-3d7e94908011",
+     "Ramunap Ruins"
+    ],
+    [
+     17,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
+     "Tormod's Crypt"
+    ],
+    [
+     1,
+     "fe16f1ab-58b4-4452-abe4-cbd9addd348f",
+     "Magma Spray"
+    ],
+    [
+     2,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     3,
+     "3a747893-a514-4689-8486-ecccf654fecb",
+     "Fry"
+    ],
+    [
+     4,
+     "2fd7018e-1c36-4d7f-8f72-22f2f7f60c60",
+     "Eidolon of the Great Revel"
+    ],
+    [
+     1,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=24492&d=371147&f=PI",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "juan-jose-rodriguez-lopez"
+  },
+  {
+   "player": "Mattia Rizzi",
+   "placing": 6,
+   "archetype": "Bant Spirits",
+   "format": "Pioneer",
+   "title": "PT Brussels 2020: Bant Spirits",
+   "main": [
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     2,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     3,
+     "ee2ca311-7639-436d-8ecb-d2aad075f25f",
+     "Rattlechains"
+    ],
+    [
+     3,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     4,
+     "1803850e-9499-4bf7-a4d9-6bf655cbe87d",
+     "Mausoleum Wanderer"
+    ],
+    [
+     4,
+     "cf336e4c-a0d3-43aa-ad23-b98effb2b751",
+     "Nebelgast Herald"
+    ],
+    [
+     4,
+     "a8fdbcdf-479d-4582-9ad5-9fbd4c740c29",
+     "Spectral Sailor"
+    ],
+    [
+     4,
+     "135135f2-1643-40db-91f2-bb7b956d212c",
+     "Spell Queller"
+    ],
+    [
+     4,
+     "9c5f4d02-eedb-4c6c-9f13-1b7a45382483",
+     "Supreme Phantom"
+    ],
+    [
+     4,
+     "270d14b2-07bc-46bc-918f-658102265ccf",
+     "Empyrean Eagle"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "2a2ea189-b663-4f4a-bb23-ff7a4af25f71",
+     "Settle the Wreckage"
+    ],
+    [
+     2,
+     "c8909015-ea49-47cb-8d37-653904f965bb",
+     "Seal Away"
+    ],
+    [
+     2,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "30b5b764-478a-46fa-8f95-a1f515925a2d",
+     "Mistcutter Hydra"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=24492&d=371146&f=PI",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "mattia-rizzi"
+  },
+  {
+   "player": "Zhang Zhiyang",
+   "placing": 7,
+   "archetype": "Mono-Black Aggro",
+   "format": "Pioneer",
+   "title": "Players Tour Europe, Series 1: Mono-Black Aggro",
+   "main": [
+    [
+     4,
+     "cad09970-14c8-4d80-82fe-6c855efb0191",
+     "Bloodsoaked Champion"
+    ],
+    [
+     4,
+     "76ae3779-c821-4cd3-8d0f-8c42d1206ce4",
+     "Gutterbones"
+    ],
+    [
+     4,
+     "3b4eaa50-dff6-4825-97da-42b2f5554218",
+     "Knight of the Ebon Legion"
+    ],
+    [
+     4,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     3,
+     "b8619990-9dc2-4fcc-bc7e-457b77cd2a8e",
+     "Rankle, Master of Pranks"
+    ],
+    [
+     4,
+     "d309e1e9-26e6-4a10-a3f4-352c7ba3f2ff",
+     "Scrapheap Scrounger"
+    ],
+    [
+     2,
+     "6a290adf-7b75-451e-bb79-9c13e10b38aa",
+     "Spawn of Mayhem"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     1,
+     "746dc1d8-f245-47be-abd5-50ca6ac0d1af",
+     "Drag to the Underworld"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     2,
+     "494c819d-7d73-432b-8c96-4cb9dcd31094",
+     "Grasp of Darkness"
+    ],
+    [
+     4,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     4,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     14,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "7b3e74ad-0179-480b-871c-9e3bc30a43ff",
+     "Aethersphere Harvester"
+    ],
+    [
+     2,
+     "1267dfda-eb1a-4963-9fe3-fa619d924d7a",
+     "Agonizing Remorse"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     2,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     3,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     3,
+     "28956db0-985c-402d-abae-1075c68b97e7",
+     "Self-Inflicted Wound"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20220626124258/https://magic.wizards.com/en/events/coverage/ptbrussels2020/top-8-decklists-players-tour-brussels-2020-02-01",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "zhang-zhiyang"
+  },
+  {
+   "player": "Valerio Luminati",
+   "placing": 8,
+   "archetype": "Bant Spirits",
+   "format": "Pioneer",
+   "title": "PT Brussels 2020: Bant Spirits",
+   "main": [
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     2,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     3,
+     "ee2ca311-7639-436d-8ecb-d2aad075f25f",
+     "Rattlechains"
+    ],
+    [
+     3,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     4,
+     "1803850e-9499-4bf7-a4d9-6bf655cbe87d",
+     "Mausoleum Wanderer"
+    ],
+    [
+     4,
+     "cf336e4c-a0d3-43aa-ad23-b98effb2b751",
+     "Nebelgast Herald"
+    ],
+    [
+     4,
+     "a8fdbcdf-479d-4582-9ad5-9fbd4c740c29",
+     "Spectral Sailor"
+    ],
+    [
+     4,
+     "135135f2-1643-40db-91f2-bb7b956d212c",
+     "Spell Queller"
+    ],
+    [
+     4,
+     "9c5f4d02-eedb-4c6c-9f13-1b7a45382483",
+     "Supreme Phantom"
+    ],
+    [
+     4,
+     "270d14b2-07bc-46bc-918f-658102265ccf",
+     "Empyrean Eagle"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "2a2ea189-b663-4f4a-bb23-ff7a4af25f71",
+     "Settle the Wreckage"
+    ],
+    [
+     2,
+     "c8909015-ea49-47cb-8d37-653904f965bb",
+     "Seal Away"
+    ],
+    [
+     2,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "30b5b764-478a-46fa-8f95-a1f515925a2d",
+     "Mistcutter Hydra"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=24492&d=371151&f=PI",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "valerio-luminati"
+  }
+ ],
  "unmatched_decks": [],
  "unresolved": [],
  "fuzzy": {}

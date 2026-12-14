@@ -3,186 +3,49 @@
  "standings": [
   {
    "place": 1,
-   "player": "Rob Pisano"
+   "player": "Autumn Burchett",
+   "archetype": "Mono-Blue Tempo"
   },
   {
    "place": 2,
-   "player": "Michael Bonde"
+   "player": "Yoshihiko Ikawa",
+   "archetype": "Esper Control"
   },
   {
    "place": 3,
-   "player": "Autumn Burchett"
+   "player": "Reid Duke",
+   "archetype": "Mono-Blue Tempo"
   },
   {
    "place": 4,
-   "player": "Reid Duke"
+   "player": "Luis Scott-Vargas",
+   "archetype": "Izzet Phoenix"
   },
   {
    "place": 5,
-   "player": "Petr Sochůrek"
+   "player": "Marcio Carvalho",
+   "archetype": "Mostly-White Aggro"
   },
   {
    "place": 6,
-   "player": "Piotr Glogowski"
+   "player": "Michael Bonde",
+   "archetype": "Simic Nexus"
   },
   {
    "place": 7,
-   "player": "Yi Han"
+   "player": "Julien Berteaux",
+   "archetype": "Mono-Blue Tempo"
   },
   {
    "place": 8,
-   "player": "Yoshihiko Ikawa"
+   "player": "Alex Majlaton",
+   "archetype": "Mostly-Red Aggro"
   }
  ],
  "decks": [
   {
-   "player": "Michael Bonde",
-   "placing": 2,
-   "archetype": "Simic Nexus",
-   "format": "Standard",
-   "title": "Pro Tour Cleveland (Mythic Championship I): Simic Nexus",
-   "main": [
-    [
-     2,
-     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
-     "Hydroid Krasis"
-    ],
-    [
-     3,
-     "51acd176-e84d-42c2-acb2-cceeb28a9fec",
-     "Blink of an Eye"
-    ],
-    [
-     4,
-     "a2cb30d7-c0a9-4f79-bc19-fc88c4986725",
-     "Chemister's Insight"
-    ],
-    [
-     4,
-     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
-     "Growth Spiral"
-    ],
-    [
-     4,
-     "6c1d22d4-f28e-4041-a9b6-1575e8929b61",
-     "Nexus of Fate"
-    ],
-    [
-     4,
-     "713332c1-5bd8-400f-bfff-c1ca0697a043",
-     "Opt"
-    ],
-    [
-     1,
-     "275d0b90-a8d6-4388-b7db-34615287f532",
-     "Precognitive Perception"
-    ],
-    [
-     4,
-     "cbf743a5-123f-4747-826d-7f8bb929a52c",
-     "Root Snare"
-    ],
-    [
-     3,
-     "973fd4d4-9255-4825-85b7-503606c4e932",
-     "Sinister Sabotage"
-    ],
-    [
-     3,
-     "f74c4d96-bc4a-4d32-9519-a753d192144e",
-     "Search for Azcanta // Azcanta, the Sunken Ruin"
-    ],
-    [
-     4,
-     "6f856f99-4cb4-479d-958d-964220965ed6",
-     "Wilderness Reclamation"
-    ],
-    [
-     4,
-     "20283c4a-f1f0-42f0-bc08-6da87474426b",
-     "Breeding Pool"
-    ],
-    [
-     6,
-     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
-     "Forest"
-    ],
-    [
-     4,
-     "fb5a3403-7f0b-406c-8c4f-d693be010ca6",
-     "Hinterland Harbor"
-    ],
-    [
-     4,
-     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
-     "Island"
-    ],
-    [
-     4,
-     "81763d7d-3897-4be9-bbf6-f6f5dee366ff",
-     "Memorial to Genius"
-    ],
-    [
-     2,
-     "e8705df9-6439-4930-91b6-229f818559af",
-     "Simic Guildgate"
-    ]
-   ],
-   "side": [
-    [
-     1,
-     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
-     "Hydroid Krasis"
-    ],
-    [
-     3,
-     "aed10a6c-ef93-46a7-a5d7-c9cd2a4fd91a",
-     "Atzocan Archer"
-    ],
-    [
-     2,
-     "d2d84ba5-0d20-4ce3-8f1f-93cd9ef94f5f",
-     "Biogenic Ooze"
-    ],
-    [
-     2,
-     "618cd1bc-4422-441b-906f-1a209277be93",
-     "Crushing Canopy"
-    ],
-    [
-     1,
-     "b1793c3b-25d6-4fae-a99d-cfdd2210ca67",
-     "Druid of the Cowl"
-    ],
-    [
-     3,
-     "34428f42-03ac-4795-8286-6cbea796df2b",
-     "Incubation Druid"
-    ],
-    [
-     2,
-     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
-     "Negate"
-    ],
-    [
-     1,
-     "c45e96cb-2539-4e00-9fff-782a182c2f4b",
-     "Nezahal, Primal Tide"
-    ]
-   ],
-   "limited": false,
-   "source_url": "https://mtgtop8.com/event?e=21169&d=341188&f=ST",
-   "source": "MTGTop8",
-   "n_main": 60,
-   "n_side": 15,
-   "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "michael-bonde"
-  },
-  {
    "player": "Autumn Burchett",
-   "placing": 3,
+   "placing": 1,
    "archetype": "Mono Blue Aggro",
    "format": "Standard",
    "title": "Pro Tour Cleveland (Mythic Championship I): Mono Blue Aggro",
@@ -316,308 +179,8 @@
    "player_id": "autumn-burchett"
   },
   {
-   "player": "Reid Duke",
-   "placing": 4,
-   "archetype": "Mono Blue Aggro",
-   "format": "Standard",
-   "title": "Pro Tour Cleveland (Mythic Championship I): Mono Blue Aggro",
-   "main": [
-    [
-     4,
-     "f712aed5-d6e0-45d3-ae20-518b765ce9da",
-     "Merfolk Trickster"
-    ],
-    [
-     4,
-     "00187de2-bc48-4137-97d8-a9a0fafc76c1",
-     "Pteramander"
-    ],
-    [
-     4,
-     "59c7496b-19a2-478b-b28f-6f153c2458ae",
-     "Siren Stormtamer"
-    ],
-    [
-     4,
-     "b94c233e-11d3-4556-a1da-bd193e58b663",
-     "Tempest Djinn"
-    ],
-    [
-     3,
-     "74255add-2894-4c31-81c1-d38873fa325f",
-     "Mist-Cloaked Herald"
-    ],
-    [
-     1,
-     "05878e49-93ad-4144-9c50-a0bb86126c2e",
-     "Chart a Course"
-    ],
-    [
-     3,
-     "2f990b54-fbf3-4949-85bb-9ba39710e72a",
-     "Dive Down"
-    ],
-    [
-     2,
-     "0f730bd9-2060-46b1-9208-0ac6562e8b2a",
-     "Essence Capture"
-    ],
-    [
-     4,
-     "713332c1-5bd8-400f-bfff-c1ca0697a043",
-     "Opt"
-    ],
-    [
-     3,
-     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
-     "Spell Pierce"
-    ],
-    [
-     4,
-     "b828251c-86a9-454f-9852-d0876d0f5153",
-     "Wizard's Retort"
-    ],
-    [
-     4,
-     "22a23706-a5fe-46f3-b845-6f58d558c723",
-     "Curious Obsession"
-    ],
-    [
-     20,
-     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
-     "Island"
-    ]
-   ],
-   "side": [
-    [
-     2,
-     "0f730bd9-2060-46b1-9208-0ac6562e8b2a",
-     "Essence Capture"
-    ],
-    [
-     3,
-     "f9f82958-a7c6-4161-b0d8-fdbf7a3dd911",
-     "Entrancing Melody"
-    ],
-    [
-     2,
-     "fd28fe55-36cd-4242-8dd4-edb58fbb9895",
-     "Exclusion Mage"
-    ],
-    [
-     2,
-     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
-     "Negate"
-    ],
-    [
-     4,
-     "8342de86-5b11-486d-8012-f0f9d2ded8c4",
-     "Surge Mare"
-    ],
-    [
-     1,
-     "11e02134-7b1a-46a4-a89e-7539dd1efada",
-     "Disdainful Stroke"
-    ],
-    [
-     1,
-     "921345ce-2eaf-4b95-b65d-1c27204665ed",
-     "Transmogrifying Wand"
-    ]
-   ],
-   "limited": false,
-   "source_url": "https://mtgtop8.com/event?e=21169&d=341191&f=ST",
-   "source": "MTGTop8",
-   "n_main": 60,
-   "n_side": 15,
-   "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "reid-duke"
-  },
-  {
-   "player": "Piotr Glogowski",
-   "placing": 6,
-   "archetype": "Sultai Midrange",
-   "format": "Standard",
-   "title": "Pro Tour Cleveland (Mythic Championship I): Sultai Midrange",
-   "main": [
-    [
-     1,
-     "3c037103-5af0-40a8-bbbe-7f3f5958b6e9",
-     "Vraska, Relic Seeker"
-    ],
-    [
-     3,
-     "b5f20a6d-8c3e-452f-9d98-4886f0fa052a",
-     "Vivien Reid"
-    ],
-    [
-     4,
-     "68b51d58-7566-4a26-8c31-8da32799bea7",
-     "Thief of Sanity"
-    ],
-    [
-     4,
-     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
-     "Llanowar Elves"
-    ],
-    [
-     3,
-     "c5c2d209-e3ef-4b0d-85f5-e7402dcf09eb",
-     "Hostage Taker"
-    ],
-    [
-     4,
-     "34428f42-03ac-4795-8286-6cbea796df2b",
-     "Incubation Druid"
-    ],
-    [
-     4,
-     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
-     "Hydroid Krasis"
-    ],
-    [
-     1,
-     "724bc69c-cd09-4ff8-91e7-70500b9474e1",
-     "Frilled Mystic"
-    ],
-    [
-     1,
-     "0b5d174c-7d4d-4c31-a582-8169d3bc932a",
-     "Jadelight Ranger"
-    ],
-    [
-     2,
-     "212af747-2ac1-4d33-9456-8b3cc8988f5d",
-     "Find // Finality"
-    ],
-    [
-     3,
-     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
-     "Thought Erasure"
-    ],
-    [
-     2,
-     "38ddbe0b-07ef-4cdf-ad6c-cd8b8ba6d206",
-     "Vraska's Contempt"
-    ],
-    [
-     2,
-     "cdaab6b0-1a2d-4809-8e6b-56013acd8f78",
-     "Cast Down"
-    ],
-    [
-     1,
-     "ac10d218-f9a6-4058-9cda-a15ca1b0b7b5",
-     "Assassin's Trophy"
-    ],
-    [
-     4,
-     "975ec9a3-6f20-4177-8211-82526e092538",
-     "Overgrown Tomb"
-    ],
-    [
-     4,
-     "fc9ec820-4245-4a96-b009-5308a818ca58",
-     "Watery Grave"
-    ],
-    [
-     2,
-     "fb5a3403-7f0b-406c-8c4f-d693be010ca6",
-     "Hinterland Harbor"
-    ],
-    [
-     2,
-     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
-     "Forest"
-    ],
-    [
-     4,
-     "819fc966-434e-470f-91e9-a38df974ad17",
-     "Drowned Catacomb"
-    ],
-    [
-     4,
-     "c9fe1383-1331-4a58-a45a-3320250221a9",
-     "Woodland Cemetery"
-    ],
-    [
-     1,
-     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
-     "Island"
-    ],
-    [
-     4,
-     "20283c4a-f1f0-42f0-bc08-6da87474426b",
-     "Breeding Pool"
-    ]
-   ],
-   "side": [
-    [
-     1,
-     "3c037103-5af0-40a8-bbbe-7f3f5958b6e9",
-     "Vraska, Relic Seeker"
-    ],
-    [
-     1,
-     "724bc69c-cd09-4ff8-91e7-70500b9474e1",
-     "Frilled Mystic"
-    ],
-    [
-     2,
-     "332b6ed7-90de-46c0-85ad-1ad708b2c1e1",
-     "Kraul Harpooner"
-    ],
-    [
-     2,
-     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
-     "Negate"
-    ],
-    [
-     1,
-     "11e02134-7b1a-46a4-a89e-7539dd1efada",
-     "Disdainful Stroke"
-    ],
-    [
-     1,
-     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
-     "Cry of the Carnarium"
-    ],
-    [
-     2,
-     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
-     "Thrashing Brontodon"
-    ],
-    [
-     2,
-     "1489551f-5714-471b-a0e6-f40bc3085afc",
-     "Moment of Craving"
-    ],
-    [
-     2,
-     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
-     "Duress"
-    ],
-    [
-     1,
-     "2e3ee458-fa3f-4452-ab95-5a7fb5a0483b",
-     "Plaguecrafter"
-    ]
-   ],
-   "limited": false,
-   "source_url": "https://mtgtop8.com/event?e=21169&d=341214&f=ST",
-   "source": "MTGTop8",
-   "n_main": 60,
-   "n_side": 15,
-   "fidelity": "complete",
-   "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "piotr-glogowski"
-  },
-  {
    "player": "Yoshihiko Ikawa",
-   "placing": 8,
+   "placing": 2,
    "archetype": "Esper Control",
    "format": "Standard",
    "title": "Pro Tour Cleveland (Mythic Championship I): Esper Control",
@@ -784,6 +347,821 @@
    "family": "control",
    "family_source": "keyword",
    "player_id": "yoshihiko-ikawa"
+  },
+  {
+   "player": "Reid Duke",
+   "placing": 3,
+   "archetype": "Mono Blue Aggro",
+   "format": "Standard",
+   "title": "Pro Tour Cleveland (Mythic Championship I): Mono Blue Aggro",
+   "main": [
+    [
+     4,
+     "f712aed5-d6e0-45d3-ae20-518b765ce9da",
+     "Merfolk Trickster"
+    ],
+    [
+     4,
+     "00187de2-bc48-4137-97d8-a9a0fafc76c1",
+     "Pteramander"
+    ],
+    [
+     4,
+     "59c7496b-19a2-478b-b28f-6f153c2458ae",
+     "Siren Stormtamer"
+    ],
+    [
+     4,
+     "b94c233e-11d3-4556-a1da-bd193e58b663",
+     "Tempest Djinn"
+    ],
+    [
+     3,
+     "74255add-2894-4c31-81c1-d38873fa325f",
+     "Mist-Cloaked Herald"
+    ],
+    [
+     1,
+     "05878e49-93ad-4144-9c50-a0bb86126c2e",
+     "Chart a Course"
+    ],
+    [
+     3,
+     "2f990b54-fbf3-4949-85bb-9ba39710e72a",
+     "Dive Down"
+    ],
+    [
+     2,
+     "0f730bd9-2060-46b1-9208-0ac6562e8b2a",
+     "Essence Capture"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     3,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     4,
+     "b828251c-86a9-454f-9852-d0876d0f5153",
+     "Wizard's Retort"
+    ],
+    [
+     4,
+     "22a23706-a5fe-46f3-b845-6f58d558c723",
+     "Curious Obsession"
+    ],
+    [
+     20,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "0f730bd9-2060-46b1-9208-0ac6562e8b2a",
+     "Essence Capture"
+    ],
+    [
+     3,
+     "f9f82958-a7c6-4161-b0d8-fdbf7a3dd911",
+     "Entrancing Melody"
+    ],
+    [
+     2,
+     "fd28fe55-36cd-4242-8dd4-edb58fbb9895",
+     "Exclusion Mage"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     4,
+     "8342de86-5b11-486d-8012-f0f9d2ded8c4",
+     "Surge Mare"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "921345ce-2eaf-4b95-b65d-1c27204665ed",
+     "Transmogrifying Wand"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=21169&d=341191&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "reid-duke"
+  },
+  {
+   "player": "Luis Scott-Vargas",
+   "placing": 4,
+   "archetype": "Izzet Phoenix",
+   "format": "Standard",
+   "title": "Pro Tour Cleveland (Mythic Championship I): Izzet Phoenix",
+   "main": [
+    [
+     1,
+     "884686dd-515c-4484-a324-e7d126903a42",
+     "Beacon Bolt"
+    ],
+    [
+     1,
+     "f9f82958-a7c6-4161-b0d8-fdbf7a3dd911",
+     "Entrancing Melody"
+    ],
+    [
+     1,
+     "f29f4c73-5e5c-4341-8582-2873fbe5c5a3",
+     "Ral, Izzet Viceroy"
+    ],
+    [
+     2,
+     "f307b5b4-e949-4f69-8dc7-856e33a45a16",
+     "Tormenting Voice"
+    ],
+    [
+     2,
+     "8f1c1bd6-8420-4de2-81f4-5faa419da301",
+     "Discovery // Dispersal"
+    ],
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "fd51dce2-8e8a-4686-910e-1bbc2825d190",
+     "Radical Idea"
+    ],
+    [
+     4,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     4,
+     "05878e49-93ad-4144-9c50-a0bb86126c2e",
+     "Chart a Course"
+    ],
+    [
+     4,
+     "c8b4eba6-88ce-42d7-a235-5a4765a4a981",
+     "Crackling Drake"
+    ],
+    [
+     4,
+     "81f06f84-1580-43c0-89d5-08d34541a519",
+     "Goblin Electromancer"
+    ],
+    [
+     4,
+     "a80ea391-54d1-4b61-95a3-f8deb4cbe842",
+     "Arclight Phoenix"
+    ],
+    [
+     1,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "6a6c5e17-6465-4a1f-9d63-8a3ce2edc522",
+     "Sulfur Falls"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     3,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "854fd120-9a51-4d37-9922-7e4b0464e0f5",
+     "Shivan Fire"
+    ],
+    [
+     1,
+     "dcd4da46-5438-4454-8b1b-43ca51bda1f9",
+     "Murmuring Mystic"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "33666a98-812f-4892-9f8d-33e0cbecc340",
+     "Niv-Mizzet, Parun"
+    ],
+    [
+     2,
+     "b2187f45-80ae-4ac4-9f83-5eb7a00978e2",
+     "Sorcerous Spyglass"
+    ],
+    [
+     1,
+     "884686dd-515c-4484-a324-e7d126903a42",
+     "Beacon Bolt"
+    ],
+    [
+     2,
+     "f9f82958-a7c6-4161-b0d8-fdbf7a3dd911",
+     "Entrancing Melody"
+    ],
+    [
+     1,
+     "f29f4c73-5e5c-4341-8582-2873fbe5c5a3",
+     "Ral, Izzet Viceroy"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=21169&d=341194&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "luis-scott-vargas"
+  },
+  {
+   "player": "Marcio Carvalho",
+   "placing": 5,
+   "archetype": "Azorius Aggro",
+   "format": "Standard",
+   "title": "Pro Tour Cleveland (Mythic Championship I): Azorius Aggro",
+   "main": [
+    [
+     1,
+     "b25bea73-7444-4ee2-8022-611461506117",
+     "Ajani, Adversary of Tyrants"
+    ],
+    [
+     4,
+     "2cc439e8-d112-44e6-bc5a-6e99333c519a",
+     "Benalish Marshal"
+    ],
+    [
+     4,
+     "70973a2d-66e6-4662-ab10-99678775dda1",
+     "Dauntless Bodyguard"
+    ],
+    [
+     4,
+     "0b6db929-1b6a-4372-8146-aa047258b552",
+     "Skymarcher Aspirant"
+    ],
+    [
+     4,
+     "fc8d3933-f7fe-4849-aae7-737ce6f067de",
+     "Snubhorn Sentry"
+    ],
+    [
+     4,
+     "c916b81f-700e-4a1a-8c8e-c4685ceaecd2",
+     "Tithe Taker"
+    ],
+    [
+     4,
+     "d157a9df-59bc-40ad-b62b-43f973f14be1",
+     "Venerated Loxodon"
+    ],
+    [
+     2,
+     "91c380f6-2c41-48b7-9f07-104e8659e397",
+     "Adanto Vanguard"
+    ],
+    [
+     2,
+     "03c35670-84ac-4825-b395-cefb76ceb89a",
+     "Baffling End"
+    ],
+    [
+     3,
+     "e938ee4c-d5df-4d93-bd61-9e518fb1dc30",
+     "Conclave Tribunal"
+    ],
+    [
+     4,
+     "c15bb7eb-aaaa-4468-9641-8f706d6137e8",
+     "History of Benalia"
+    ],
+    [
+     4,
+     "f7d8b91b-6541-4d3e-af51-7e000eac69c1",
+     "Legion's Landing // Adanto, the First Fort"
+    ],
+    [
+     4,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     12,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "b25bea73-7444-4ee2-8022-611461506117",
+     "Ajani, Adversary of Tyrants"
+    ],
+    [
+     2,
+     "03c35670-84ac-4825-b395-cefb76ceb89a",
+     "Baffling End"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     4,
+     "ac946047-4933-4b55-a4eb-85abde1839bb",
+     "Tocatli Honor Guard"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "97435e03-2fff-4fe0-8fa9-69ab0a046a33",
+     "Unbreakable Formation"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=21169&d=341190&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "marcio-carvalho"
+  },
+  {
+   "player": "Michael Bonde",
+   "placing": 6,
+   "archetype": "Simic Nexus",
+   "format": "Standard",
+   "title": "Pro Tour Cleveland (Mythic Championship I): Simic Nexus",
+   "main": [
+    [
+     2,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     3,
+     "51acd176-e84d-42c2-acb2-cceeb28a9fec",
+     "Blink of an Eye"
+    ],
+    [
+     4,
+     "a2cb30d7-c0a9-4f79-bc19-fc88c4986725",
+     "Chemister's Insight"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "6c1d22d4-f28e-4041-a9b6-1575e8929b61",
+     "Nexus of Fate"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     1,
+     "275d0b90-a8d6-4388-b7db-34615287f532",
+     "Precognitive Perception"
+    ],
+    [
+     4,
+     "cbf743a5-123f-4747-826d-7f8bb929a52c",
+     "Root Snare"
+    ],
+    [
+     3,
+     "973fd4d4-9255-4825-85b7-503606c4e932",
+     "Sinister Sabotage"
+    ],
+    [
+     3,
+     "f74c4d96-bc4a-4d32-9519-a753d192144e",
+     "Search for Azcanta // Azcanta, the Sunken Ruin"
+    ],
+    [
+     4,
+     "6f856f99-4cb4-479d-958d-964220965ed6",
+     "Wilderness Reclamation"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "fb5a3403-7f0b-406c-8c4f-d693be010ca6",
+     "Hinterland Harbor"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "81763d7d-3897-4be9-bbf6-f6f5dee366ff",
+     "Memorial to Genius"
+    ],
+    [
+     2,
+     "e8705df9-6439-4930-91b6-229f818559af",
+     "Simic Guildgate"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     3,
+     "aed10a6c-ef93-46a7-a5d7-c9cd2a4fd91a",
+     "Atzocan Archer"
+    ],
+    [
+     2,
+     "d2d84ba5-0d20-4ce3-8f1f-93cd9ef94f5f",
+     "Biogenic Ooze"
+    ],
+    [
+     2,
+     "618cd1bc-4422-441b-906f-1a209277be93",
+     "Crushing Canopy"
+    ],
+    [
+     1,
+     "b1793c3b-25d6-4fae-a99d-cfdd2210ca67",
+     "Druid of the Cowl"
+    ],
+    [
+     3,
+     "34428f42-03ac-4795-8286-6cbea796df2b",
+     "Incubation Druid"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "c45e96cb-2539-4e00-9fff-782a182c2f4b",
+     "Nezahal, Primal Tide"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=21169&d=341188&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "michael-bonde"
+  },
+  {
+   "player": "Julien Berteaux",
+   "placing": 7,
+   "archetype": "Mono Blue Aggro",
+   "format": "Standard",
+   "title": "Pro Tour Cleveland (Mythic Championship I): Mono Blue Aggro",
+   "main": [
+    [
+     4,
+     "00187de2-bc48-4137-97d8-a9a0fafc76c1",
+     "Pteramander"
+    ],
+    [
+     4,
+     "59c7496b-19a2-478b-b28f-6f153c2458ae",
+     "Siren Stormtamer"
+    ],
+    [
+     4,
+     "f712aed5-d6e0-45d3-ae20-518b765ce9da",
+     "Merfolk Trickster"
+    ],
+    [
+     3,
+     "74255add-2894-4c31-81c1-d38873fa325f",
+     "Mist-Cloaked Herald"
+    ],
+    [
+     4,
+     "b94c233e-11d3-4556-a1da-bd193e58b663",
+     "Tempest Djinn"
+    ],
+    [
+     2,
+     "05878e49-93ad-4144-9c50-a0bb86126c2e",
+     "Chart a Course"
+    ],
+    [
+     1,
+     "f9f82958-a7c6-4161-b0d8-fdbf7a3dd911",
+     "Entrancing Melody"
+    ],
+    [
+     3,
+     "2f990b54-fbf3-4949-85bb-9ba39710e72a",
+     "Dive Down"
+    ],
+    [
+     3,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "0f730bd9-2060-46b1-9208-0ac6562e8b2a",
+     "Essence Capture"
+    ],
+    [
+     4,
+     "b828251c-86a9-454f-9852-d0876d0f5153",
+     "Wizard's Retort"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "22a23706-a5fe-46f3-b845-6f58d558c723",
+     "Curious Obsession"
+    ],
+    [
+     19,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "f9f82958-a7c6-4161-b0d8-fdbf7a3dd911",
+     "Entrancing Melody"
+    ],
+    [
+     1,
+     "0f730bd9-2060-46b1-9208-0ac6562e8b2a",
+     "Essence Capture"
+    ],
+    [
+     2,
+     "648aead4-dc0b-47bc-911c-8dcd2cfd32d3",
+     "Deep Freeze"
+    ],
+    [
+     3,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "fd28fe55-36cd-4242-8dd4-edb58fbb9895",
+     "Exclusion Mage"
+    ],
+    [
+     1,
+     "8342de86-5b11-486d-8012-f0f9d2ded8c4",
+     "Surge Mare"
+    ],
+    [
+     2,
+     "9a440122-a015-4af2-b270-37f019884458",
+     "Diamond Mare"
+    ],
+    [
+     1,
+     "ccbf7141-69c9-407d-b68e-c1c63ddef213",
+     "Faerie Duelist"
+    ],
+    [
+     1,
+     "9b93ff69-f195-4d72-8e1d-574c3e53bca8",
+     "Sleep"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=21169&d=341187&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "julien-berteaux"
+  },
+  {
+   "player": "Alex Majlaton",
+   "placing": 8,
+   "archetype": "Red Deck Wins",
+   "format": "Standard",
+   "title": "Pro Tour Cleveland (Mythic Championship I): Red Deck Wins",
+   "main": [
+    [
+     4,
+     "d36e11f1-6ab3-4273-8114-a8fbbe21c1c3",
+     "Fanatical Firebrand"
+    ],
+    [
+     4,
+     "8e3f4987-6f31-4bc5-8bcd-6adb0440ee7c",
+     "Ghitu Lavarunner"
+    ],
+    [
+     4,
+     "eb414a8f-566f-4635-80a1-77b2e18ac8dc",
+     "Runaway Steam-Kin"
+    ],
+    [
+     4,
+     "5e78e6e0-60f0-4c3c-b8dd-bd673f5152b8",
+     "Viashino Pyromancer"
+    ],
+    [
+     3,
+     "0342b085-be20-475a-bc38-59b9cb6012e8",
+     "Goblin Chainwhirler"
+    ],
+    [
+     4,
+     "8d286376-f386-43ab-a9bd-8478fb9e2497",
+     "Light Up the Stage"
+    ],
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     4,
+     "f34b9bc4-7bfe-47fd-ba23-4eeeb46026eb",
+     "Lightning Strike"
+    ],
+    [
+     4,
+     "2bd81743-84c8-43ec-86f5-68230036827b",
+     "Wizard's Lightning"
+    ],
+    [
+     4,
+     "3715e8b8-31df-499b-8a91-1bcd1199d6eb",
+     "Experimental Frenzy"
+    ],
+    [
+     13,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "9516c4c1-d72d-434f-97e1-6a862434a169",
+     "Rootbound Crag"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "0342b085-be20-475a-bc38-59b9cb6012e8",
+     "Goblin Chainwhirler"
+    ],
+    [
+     4,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     4,
+     "92d95e12-fa51-4360-88e4-9078ccc5d8d3",
+     "Cindervines"
+    ],
+    [
+     3,
+     "197ce21b-3387-4e76-a49c-04b9c371c031",
+     "Collision // Colossus"
+    ],
+    [
+     2,
+     "0b55eac6-a745-4bf4-8926-5ce83bc38d7d",
+     "Treasure Map // Treasure Cove"
+    ],
+    [
+     1,
+     "7a3e50a5-c163-4c41-b62d-d52c233c55b7",
+     "Dire Fleet Daredevil"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=21169&d=341193&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "alex-majlaton"
   }
  ],
  "unmatched_decks": [],
