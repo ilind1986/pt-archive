@@ -3,23 +3,2631 @@
  "standings": [
   {
    "place": 1,
-   "player": "Scott Johns"
+   "player": "Scott Johns; Mike Turian; Gary Wise (Potato Nation)",
+   "source": "mtg.wiki 2000 Pro Tour New York and Wizards semifinal decks (Sideboard Online, PTNY0001)"
   },
   {
    "place": 2,
-   "player": "Andrew Cuneo"
+   "player": "Andrew Cuneo; Aaron Forsythe; Andrew Johnson (Car Acrobatic Team)",
+   "source": "mtg.wiki 2000 Pro Tour New York and Wizards semifinal decks (Sideboard Online, PTNY0001)"
   },
   {
    "place": 3,
-   "player": "Daniel Clegg"
+   "player": "Daniel Clegg; Shawn Keller; Thomas Keller (Rolled-Up Aces)",
+   "source": "mtg.wiki 2000 Pro Tour New York and Wizards semifinal decks (Sideboard Online, PTNY0001)"
   },
   {
    "place": 4,
-   "player": "Christian Lührs"
+   "player": "Christian Lührs; Patrick Mello; Stephan Valkyser (Draften und Spielen)",
+   "source": "mtg.wiki 2000 Pro Tour New York and Wizards semifinal decks (Sideboard Online, PTNY0001)"
   }
  ],
- "decks": [],
+ "decks": [
+  {
+   "player": "Gary Wise",
+   "placing": 1,
+   "archetype": "2000 Pro Tour New York (Team): Black / Red / White",
+   "format": "Limited",
+   "title": "2000 Pro Tour New York (Team): Black / Red / White",
+   "main": [
+    [
+     1,
+     "24f7143c-d43a-4120-baa0-0235b15d8186",
+     "Wave of Reckoning"
+    ],
+    [
+     1,
+     "399af8ea-7a6f-4f43-bd39-dc29a6e75e06",
+     "Alley Grifters"
+    ],
+    [
+     1,
+     "938c4f2e-6dda-4ac4-b50c-40dc165b4eaa",
+     "Cateran Kidnappers"
+    ],
+    [
+     1,
+     "910ff092-7c9d-49d3-a6df-497683e45bbd",
+     "Cateran Summons"
+    ],
+    [
+     1,
+     "38f9e766-a2ad-437b-a38c-d6f3ffd261fb",
+     "Delraich"
+    ],
+    [
+     1,
+     "10736ea3-6253-44c3-8a1e-3b9a7f38f3cf",
+     "Misshapen Fiend"
+    ],
+    [
+     1,
+     "577d027a-96c3-46fe-880b-f8b5dd3f3a3d",
+     "Sever Soul"
+    ],
+    [
+     1,
+     "5e642112-9592-475f-ba03-d71544270cfa",
+     "Lunge"
+    ],
+    [
+     1,
+     "e32c0de7-132d-4a39-85fb-da0ed1132878",
+     "Ascendant Evincar"
+    ],
+    [
+     1,
+     "81b51bb1-89b9-46a0-ad7a-a43c0d214f11",
+     "Belbe's Percher"
+    ],
+    [
+     1,
+     "ce8750d4-1b74-4b02-afd8-6b639c1a9a78",
+     "Carrion Wall"
+    ],
+    [
+     1,
+     "532ab335-4873-405b-84b3-c447207172b5",
+     "Plague Witch"
+    ],
+    [
+     1,
+     "b336d819-f299-4de3-9b23-51f83da59efb",
+     "Rathi Fiend"
+    ],
+    [
+     1,
+     "a24f4198-2412-4b73-8e20-4ced3a826301",
+     "Rathi Intimidator"
+    ],
+    [
+     1,
+     "78bbd213-e8f4-40da-aef5-853244e95756",
+     "Spineless Thug"
+    ],
+    [
+     1,
+     "4e11c838-68a7-4c97-b064-a46833cf1d2f",
+     "Volrath the Fallen"
+    ],
+    [
+     2,
+     "491606d8-e9c1-4f89-bbef-b7590d310097",
+     "Death Charmer"
+    ],
+    [
+     2,
+     "b1eea34a-74ef-4d7c-bf70-c64b3487f296",
+     "Rhystic Syphon"
+    ],
+    [
+     1,
+     "e67434e6-5408-416a-be19-64291fca8e3e",
+     "Steal Strength"
+    ],
+    [
+     1,
+     "26640648-6400-4b80-a78b-f519ab9cd09e",
+     "Flameshot"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     11,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b1eea34a-74ef-4d7c-bf70-c64b3487f296",
+     "Rhystic Syphon"
+    ],
+    [
+     1,
+     "a176924c-78fc-4151-b2b5-1547b1114a40",
+     "Peat Bog"
+    ],
+    [
+     1,
+     "09e588c2-0fb8-4c30-aff3-433db7a07b6e",
+     "Iron Lance"
+    ],
+    [
+     1,
+     "2f33e684-a4e4-4528-9a20-3df902bc2cde",
+     "Darting Merfolk"
+    ],
+    [
+     1,
+     "302c0400-043d-42fa-abbb-488e520116ba",
+     "Rampart Crawler"
+    ],
+    [
+     1,
+     "4178ae56-2449-4617-aff8-f59d8fb96c66",
+     "Skulking Fugitive"
+    ],
+    [
+     1,
+     "ec187304-4c05-44da-8ad5-7c56f6b05212",
+     "Battle Rampart"
+    ],
+    [
+     1,
+     "e24110e8-72cf-4dd0-bca0-665758daca88",
+     "Sacred Prey"
+    ],
+    [
+     1,
+     "e0af613a-05ba-438d-ba74-3f6a9958576c",
+     "Eye of Yawgmoth"
+    ],
+    [
+     1,
+     "ebd77c52-97ea-421f-99eb-c6e2263cdecf",
+     "Divining Witch"
+    ],
+    [
+     1,
+     "6ec7a7fb-0bf9-47fa-af2b-5b13b3af3947",
+     "Parallax Dementia"
+    ],
+    [
+     1,
+     "90e46d04-9d53-4a24-aff0-f8c61e1db97d",
+     "Stronghold Discipline"
+    ],
+    [
+     1,
+     "8018419c-ea19-499b-a33a-7c20b35bce7b",
+     "Downhill Charge"
+    ],
+    [
+     1,
+     "1c2117d5-4600-489c-be5b-dc0ed69b30ca",
+     "Mogg Alarm"
+    ],
+    [
+     1,
+     "081764b4-ef96-44aa-836c-05353efd215c",
+     "Infiltrate"
+    ],
+    [
+     1,
+     "77fa18fa-5dba-4e4c-9b24-9bfa9b68779f",
+     "Despoil"
+    ],
+    [
+     1,
+     "3495d83a-b103-42be-8708-9ce971b352bd",
+     "Aura Fracture"
+    ],
+    [
+     1,
+     "a905dafa-1818-471a-a485-d84be447263b",
+     "Rhystic Shield"
+    ],
+    [
+     1,
+     "b196045d-ece1-46ac-a647-b65f04225c10",
+     "Searing Wind"
+    ],
+    [
+     1,
+     "d59cfff9-2bce-439a-9456-ae68eabbf67d",
+     "Rhystic Deluge"
+    ],
+    [
+     1,
+     "246f7446-036d-469c-9583-5699ebdcec6d",
+     "Marsh Boa"
+    ],
+    [
+     1,
+     "14c3a43c-cdb1-45d1-8eba-8e6d16bd7643",
+     "Root Cage"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9197&d=252694&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "gary-wise"
+  },
+  {
+   "player": "Scott Johns",
+   "placing": 1,
+   "archetype": "2000 Pro Tour New York (Team): Green / White / Red",
+   "format": "Limited",
+   "title": "2000 Pro Tour New York (Team): Green / White / Red",
+   "main": [
+    [
+     1,
+     "dd99d791-3305-4195-ad12-96d958a28764",
+     "Crossbow Infantry"
+    ],
+    [
+     1,
+     "83647f5b-2b0f-4f9d-83c5-75c52460f35b",
+     "Devout Witness"
+    ],
+    [
+     1,
+     "9a642db9-c337-481c-b260-11e01f64e68e",
+     "Nightwind Glider"
+    ],
+    [
+     1,
+     "cbe5c74b-1006-4c63-8b46-e06b61e6fe02",
+     "Thermal Glider"
+    ],
+    [
+     1,
+     "49d0fdd6-cc8f-4fe1-a6bd-4321dac18404",
+     "War Cadence"
+    ],
+    [
+     1,
+     "b2bbb4e5-05b1-49e5-ad02-7384e115e06b",
+     "Deepwood Drummer"
+    ],
+    [
+     1,
+     "6ecc61ff-719a-405d-b02a-01607729d05c",
+     "Horned Troll"
+    ],
+    [
+     1,
+     "2e35bcef-505a-4559-a1fe-f42f4543197f",
+     "Rushwood Herbalist"
+    ],
+    [
+     1,
+     "bb8a55a5-596e-427c-b745-4de8b0dfb095",
+     "Defender en-Vec"
+    ],
+    [
+     1,
+     "dc206e6a-e447-48d4-a91a-7c746320e2b4",
+     "Defiant Falcon"
+    ],
+    [
+     1,
+     "75eb30cc-688d-400a-abe3-5319b79fcbae",
+     "Topple"
+    ],
+    [
+     1,
+     "8e1d3722-9bd1-4ab7-b4a5-9265fca3aba9",
+     "Ancient Hydra"
+    ],
+    [
+     1,
+     "d6ee8bd6-0207-46ee-9892-c1d1b23b934e",
+     "Blastoderm"
+    ],
+    [
+     1,
+     "3c652a31-3b56-4050-9613-d0481e54dfd7",
+     "Stampede Driver"
+    ],
+    [
+     1,
+     "2531eb1a-ae24-450a-b8e8-dbbd65eaad64",
+     "Reveille Squad"
+    ],
+    [
+     1,
+     "31136103-535a-4d11-819a-1cbd57ad48a4",
+     "Trenching Steed"
+    ],
+    [
+     1,
+     "c64c0cb5-5a8c-4a2f-a0fc-8b080aaf90bb",
+     "Darba"
+    ],
+    [
+     1,
+     "906cba93-3dac-4720-a482-987cf1b4e786",
+     "Rib Cage Spider"
+    ],
+    [
+     1,
+     "5ba1595a-6578-459d-96fe-fdfb84ac34d5",
+     "Silt Crawler"
+    ],
+    [
+     1,
+     "e88915fd-7867-45e6-b4b9-ca0af1823c0d",
+     "Thresher Beast"
+    ],
+    [
+     1,
+     "fe3c524e-10b7-485a-9285-973092eeb214",
+     "Thrive"
+    ],
+    [
+     1,
+     "98b802f3-4785-41af-adfe-e77d0ae4648c",
+     "Vitalizing Wind"
+    ],
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     7,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "c8e0a1a5-8188-4677-9d8a-a18eb593343a",
+     "Sandstone Needle"
+    ],
+    [
+     1,
+     "e4e6e796-39ce-4a63-8c61-c7c956d75d78",
+     "Saprazzan Skerry"
+    ],
+    [
+     1,
+     "3d8aae86-266f-4bfd-a058-0fe12b5ea354",
+     "Ceremonial Guard"
+    ],
+    [
+     1,
+     "2c1201b2-5036-4e68-b36d-cdaf54b4993d",
+     "Mercadia's Downfall"
+    ],
+    [
+     1,
+     "247793af-be9e-47c7-8887-e99e49478b0b",
+     "Briar Patch"
+    ],
+    [
+     1,
+     "1b1a0f35-3126-4b88-90aa-c56e67850a9d",
+     "Ferocity"
+    ],
+    [
+     1,
+     "d95d0b24-2e6f-4f61-8668-26effeaaf2fb",
+     "Howling Wolf"
+    ],
+    [
+     1,
+     "13f41253-364f-40a5-a7cd-84d8785b2460",
+     "Bola Warrior"
+    ],
+    [
+     1,
+     "b2bd58ea-b2c6-47f1-b082-7969f093bbc6",
+     "Animate Land"
+    ],
+    [
+     2,
+     "eb8ff6c1-f9b4-4dae-8f46-0f1ad4c05355",
+     "Fog Patch"
+    ],
+    [
+     1,
+     "376c9d3f-21d3-4251-bb6a-026fa9e1b0e1",
+     "Skyshroud Claim"
+    ],
+    [
+     2,
+     "fbd71691-d0fd-4842-913b-fe6096d509a3",
+     "Skyshroud Cutter"
+    ],
+    [
+     1,
+     "4a2df44b-5d36-4c4e-b982-836d9d7e0505",
+     "Keldon Battlewagon"
+    ],
+    [
+     1,
+     "890ffe31-642f-46e3-9f09-c744351653b5",
+     "Glittering Lynx"
+    ],
+    [
+     2,
+     "bffb7d30-b9a4-4529-a3fc-c82d6cd4b599",
+     "Rhystic Circle"
+    ],
+    [
+     1,
+     "98a60a97-3a43-4544-8ea3-40d0bad79caf",
+     "Gulf Squid"
+    ],
+    [
+     1,
+     "c70ae479-0bd1-481c-885f-16bfa096cf58",
+     "Calming Verse"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9197&d=252692&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 20,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "scott-johns"
+  },
+  {
+   "player": "Mike Turian",
+   "placing": 1,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Mike Turian's deck",
+   "main": [
+    [
+     10,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "e10e84a7-d564-487a-ac64-5a001a45ee90",
+     "Rath's Edge"
+    ],
+    [
+     1,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     1,
+     "55cc14d0-11ed-444d-884a-cfb692ba632b",
+     "Diplomatic Escort"
+    ],
+    [
+     1,
+     "16d8ee99-8ec8-429f-9ba7-818a74b6f910",
+     "Gush"
+    ],
+    [
+     1,
+     "3c4661da-db2e-4834-9bba-d9a5592465d2",
+     "Rishadan Airship"
+    ],
+    [
+     1,
+     "a59f147b-3e03-4e82-aa34-48c220ea32e6",
+     "Rishadan Footpad"
+    ],
+    [
+     1,
+     "517b702a-2c5c-40d7-825e-6c674019b298",
+     "Soothsaying"
+    ],
+    [
+     1,
+     "b56f375f-35b3-4d96-9749-c059c2d29c8b",
+     "Stinging Barrier"
+    ],
+    [
+     1,
+     "648e4072-b991-46fd-b057-1e807091dcdf",
+     "Cloudskate"
+    ],
+    [
+     1,
+     "3b71aeee-a4a8-46d3-9973-06db14d8bf6c",
+     "Jolting Merfolk"
+    ],
+    [
+     1,
+     "7d086ae5-738c-4685-80ae-66bd9379d8f7",
+     "Oraxid"
+    ],
+    [
+     1,
+     "d5a9fd97-535c-4aa4-9777-6cf8a413b6ec",
+     "Trickster Mage"
+    ],
+    [
+     1,
+     "27d672a7-f73b-483d-80a3-a4cd2a9855f2",
+     "Coastal Hornclaw"
+    ],
+    [
+     1,
+     "ede61683-fa78-4103-8248-e0e64162ed49",
+     "Rethink"
+    ],
+    [
+     1,
+     "626882c5-15a8-43ea-ab08-33a7e949c88c",
+     "Withdraw"
+    ],
+    [
+     1,
+     "50090188-651d-4402-968f-3f6bf9276029",
+     "Kyren Negotiations"
+    ],
+    [
+     1,
+     "fdf2a8da-2933-44c5-b483-f035144da752",
+     "Shock Troops"
+    ],
+    [
+     1,
+     "7e0b9e67-3103-4299-934b-46d8fe96f553",
+     "Keldon Berserker"
+    ],
+    [
+     1,
+     "7e162cc1-9482-4812-8897-209ec2927ec0",
+     "Lesser Gargadon"
+    ],
+    [
+     1,
+     "88ef3413-21bc-428a-9803-d275e437c4bd",
+     "Scoria Cat"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "a4a6f95e-856c-4eb5-82ba-b2406be22b23",
+     "Wintermoon Mesa"
+    ],
+    [
+     1,
+     "72d3b499-dbff-4631-b6e3-0a292b39d527",
+     "Horn of Plenty"
+    ],
+    [
+     1,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ],
+    [
+     1,
+     "285cf707-df0c-4eb9-8f60-5d052ee8eb8c",
+     "Entangler"
+    ],
+    [
+     1,
+     "f1a3153c-0200-4ff2-b7d5-48d23920bb3c",
+     "Diplomatic Immunity"
+    ],
+    [
+     1,
+     "513ad32a-2887-4825-adad-86a87cf1d2cb",
+     "Tidal Bore"
+    ],
+    [
+     1,
+     "1ca25379-d194-4670-a7bf-525ad11cf436",
+     "Accumulated Knowledge"
+    ],
+    [
+     1,
+     "d4cbf380-1a05-48ea-9187-de931b00866d",
+     "Rising Waters"
+    ],
+    [
+     1,
+     "8e082c95-cdc4-4f29-9915-05f83298f14d",
+     "Mana Vapors"
+    ],
+    [
+     2,
+     "d59cfff9-2bce-439a-9456-ae68eabbf67d",
+     "Rhystic Deluge"
+    ],
+    [
+     1,
+     "53236dd7-845a-444c-96d5-f41ed7325d8f",
+     "Rhystic Study"
+    ],
+    [
+     1,
+     "7041b3d5-c61a-4b94-811c-c5eb9f1ba664",
+     "Soul Channeling"
+    ],
+    [
+     1,
+     "a24f4198-2412-4b73-8e20-4ced3a826301",
+     "Rathi Intimidator"
+    ],
+    [
+     1,
+     "77fa18fa-5dba-4e4c-9b24-9bfa9b68779f",
+     "Despoil"
+    ],
+    [
+     1,
+     "987b74f4-02cb-4d47-94e5-d58a3c8e92e4",
+     "Flay"
+    ],
+    [
+     1,
+     "8018419c-ea19-499b-a33a-7c20b35bce7b",
+     "Downhill Charge"
+    ],
+    [
+     1,
+     "28479aa8-d1cd-421a-8bbb-0594bb4dd410",
+     "Flame Rift"
+    ],
+    [
+     1,
+     "2f3c66db-efc1-4571-a4db-371a3d532615",
+     "Latulla's Orders"
+    ],
+    [
+     1,
+     "1b1a0f35-3126-4b88-90aa-c56e67850a9d",
+     "Ferocity"
+    ],
+    [
+     1,
+     "34a160bc-5d7e-483c-b24c-ab30b7d313b0",
+     "Skyshroud Ridgeback"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20011102234515/http://www.wizards.com:80/sideboard/article.asp?x=PTNY0001/882t4deckpotato",
+   "source": "Wizards coverage (archived)",
+   "n_main": 37,
+   "n_side": 21,
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "mike-turian"
+  },
+  {
+   "player": "Andrew Cuneo",
+   "placing": 2,
+   "archetype": "2000 Pro Tour New York (Team): Blue / Black",
+   "format": "Limited",
+   "title": "2000 Pro Tour New York (Team): Blue / Black",
+   "main": [
+    [
+     1,
+     "ede61683-fa78-4103-8248-e0e64162ed49",
+     "Rethink"
+    ],
+    [
+     2,
+     "e67434e6-5408-416a-be19-64291fca8e3e",
+     "Steal Strength"
+    ],
+    [
+     1,
+     "92cdcafc-ffeb-436d-b2bd-d6ad895d0e08",
+     "Pit Raptor"
+    ],
+    [
+     1,
+     "2b84a10e-4c5c-407f-8b5b-a23d402f0529",
+     "Greel, Mind Raker"
+    ],
+    [
+     1,
+     "cfd00c0e-d034-4b39-a3d3-f8b8842045dd",
+     "Fen Stalker"
+    ],
+    [
+     1,
+     "82344b5b-7cd9-460d-9966-f09432ed8e59",
+     "Bog Elemental"
+    ],
+    [
+     1,
+     "d2e0d739-b441-4173-a8f1-b831a19ea98e",
+     "Agent of Shauku"
+    ],
+    [
+     1,
+     "99427ebe-c00d-4206-84ca-9764f6e952c6",
+     "Submerge"
+    ],
+    [
+     1,
+     "dbd86a37-8ac1-4bdb-9ba1-7caee99ab5f7",
+     "Stronghold Zeppelin"
+    ],
+    [
+     1,
+     "f0801029-bcf7-4bdb-84bf-e88dcaa9dc03",
+     "Seal of Removal"
+    ],
+    [
+     2,
+     "d62e9510-dc41-493f-8289-6e11303884fc",
+     "Rootwater Commando"
+    ],
+    [
+     1,
+     "6ec7a7fb-0bf9-47fa-af2b-5b13b3af3947",
+     "Parallax Dementia"
+    ],
+    [
+     1,
+     "81b51bb1-89b9-46a0-ad7a-a43c0d214f11",
+     "Belbe's Percher"
+    ],
+    [
+     1,
+     "324824cb-f938-401c-b9b5-d8908b431ef0",
+     "Snuff Out"
+    ],
+    [
+     1,
+     "2d98d8d8-e277-42c4-bf94-dd7d7f2047c3",
+     "Scandalmonger"
+    ],
+    [
+     1,
+     "b56f375f-35b3-4d96-9749-c059c2d29c8b",
+     "Stinging Barrier"
+    ],
+    [
+     1,
+     "cd57638e-8444-4522-8638-4514dec8b3ed",
+     "Saprazzan Outrigger"
+    ],
+    [
+     1,
+     "bd55bcc4-f0c5-4c09-8b3b-2e25e9fbd9ee",
+     "Drake Hatchling"
+    ],
+    [
+     1,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     1,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "8e082c95-cdc4-4f29-9915-05f83298f14d",
+     "Mana Vapors"
+    ],
+    [
+     1,
+     "1af26f29-627c-48e5-a19d-deb43a11a846",
+     "Hazy Homunculus"
+    ],
+    [
+     2,
+     "987b74f4-02cb-4d47-94e5-d58a3c8e92e4",
+     "Flay"
+    ],
+    [
+     2,
+     "77fa18fa-5dba-4e4c-9b24-9bfa9b68779f",
+     "Despoil"
+    ],
+    [
+     1,
+     "4f437f42-1ac5-4681-9b16-4eae9f49bb22",
+     "Skyshroud Sentinel"
+    ],
+    [
+     1,
+     "081764b4-ef96-44aa-836c-05353efd215c",
+     "Infiltrate"
+    ],
+    [
+     1,
+     "25c8a3b0-c393-4fc6-a373-808cd8e9850c",
+     "Air Bladder"
+    ],
+    [
+     1,
+     "d67048eb-eaf1-4b5b-a8e3-a004bab438f3",
+     "Flowstone Strike"
+    ],
+    [
+     1,
+     "8aae3a28-dcf3-460e-89f9-4b0c96d6f55e",
+     "Chieftain en-Dal"
+    ],
+    [
+     1,
+     "37162c6e-ac31-4386-9d1e-76aa66070b35",
+     "Angelic Favor"
+    ],
+    [
+     1,
+     "410acdbc-3a00-49db-a712-ad970d24b363",
+     "Spiteful Bully"
+    ],
+    [
+     1,
+     "c1ebe189-db71-47cd-a763-8cb8c305383a",
+     "Rejuvenation Chamber"
+    ],
+    [
+     1,
+     "230d79dd-15dd-431d-af22-bdc6eaf86341",
+     "Ley Line"
+    ],
+    [
+     1,
+     "938cc97f-3908-401e-94cd-32004aff1ef1",
+     "Sizzle"
+    ],
+    [
+     1,
+     "f5d1a004-5598-4201-ac07-bca6cd23008f",
+     "Furious Assault"
+    ],
+    [
+     1,
+     "7041b3d5-c61a-4b94-811c-c5eb9f1ba664",
+     "Soul Channeling"
+    ],
+    [
+     1,
+     "475099d9-4743-420a-ada8-3932f5ef9e82",
+     "Rouse"
+    ],
+    [
+     1,
+     "85573cba-07ae-4421-a167-a8569f85c0f7",
+     "Bog Witch"
+    ],
+    [
+     1,
+     "513ad32a-2887-4825-adad-86a87cf1d2cb",
+     "Tidal Bore"
+    ],
+    [
+     1,
+     "2731c237-eda1-4b74-a294-502d574f4435",
+     "Ramosian Rally"
+    ],
+    [
+     1,
+     "82372776-bedd-4893-92ad-f1272f9c3250",
+     "Quicksilver Wall"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9197&d=252695&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 23,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "andrew-cuneo"
+  },
+  {
+   "player": "Aaron Forsythe",
+   "placing": 2,
+   "archetype": "2000 Pro Tour New York (Team): Green / Red / White",
+   "format": "Limited",
+   "title": "2000 Pro Tour New York (Team): Green / Red / White",
+   "main": [
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "33a11c01-89a6-446b-84da-e48fd1f27446",
+     "Monkey Cage"
+    ],
+    [
+     1,
+     "43a515f2-b53a-4bb4-bb6e-0d79c9162359",
+     "Giant Caterpillar"
+    ],
+    [
+     1,
+     "fba1329d-d8bf-4c5e-9cf1-5410a42f732e",
+     "Lumbering Satyr"
+    ],
+    [
+     1,
+     "b98123b2-c913-41b9-bb24-10a287d24bca",
+     "Megatherium"
+    ],
+    [
+     1,
+     "a6d5d164-a06a-4383-b9d2-a7a33400631d",
+     "Silverglade Elemental"
+    ],
+    [
+     1,
+     "3e7f67d6-db12-4034-b8e3-9c9d401c8f57",
+     "Snorting Gahr"
+    ],
+    [
+     1,
+     "81f44bac-d28c-4dc1-922c-f4ebda817276",
+     "Flowstone Armor"
+    ],
+    [
+     1,
+     "75eb30cc-688d-400a-abe3-5319b79fcbae",
+     "Topple"
+    ],
+    [
+     1,
+     "5fa86b45-1d5b-42df-8811-6a10903f3039",
+     "Flowstone Wall"
+    ],
+    [
+     1,
+     "bf957e0b-3070-4a85-a63d-3dadd7364d53",
+     "Laccolith Warrior"
+    ],
+    [
+     1,
+     "348a345e-4639-41ca-b015-a5d43459eb64",
+     "Seal of Fire"
+    ],
+    [
+     1,
+     "d6ee8bd6-0207-46ee-9892-c1d1b23b934e",
+     "Blastoderm"
+    ],
+    [
+     2,
+     "ba71eb8a-f9f8-4608-88d8-963a1770d8d4",
+     "Treetop Bracers"
+    ],
+    [
+     1,
+     "7e0b9e67-3103-4299-934b-46d8fe96f553",
+     "Keldon Berserker"
+    ],
+    [
+     1,
+     "c1346677-d89e-49d0-9819-08805f00bb64",
+     "Panic Attack"
+    ],
+    [
+     1,
+     "f6d371e6-e25e-4820-8cf7-f692a4d9be11",
+     "Rhystic Lightning"
+    ],
+    [
+     1,
+     "ffa40f10-4efb-48d8-b16e-8a5711fcfad1",
+     "Living Terrain"
+    ],
+    [
+     1,
+     "24ddcf3c-a4f3-4373-9483-5ce6e50d6150",
+     "Spitting Spider"
+    ],
+    [
+     1,
+     "97db6c39-e690-49b6-93a6-e51b8dfad10b",
+     "Spore Frog"
+    ],
+    [
+     1,
+     "0a73b4da-9b5c-480e-b58b-6a82a52ea71e",
+     "Vintara Elephant"
+    ],
+    [
+     1,
+     "3f8fa982-73ee-410a-8873-0afc8a6f11fc",
+     "Wild Might"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "97db6c39-e690-49b6-93a6-e51b8dfad10b",
+     "Spore Frog"
+    ],
+    [
+     1,
+     "415e9484-0788-4c00-bb1f-19308511114b",
+     "Cateran Persuader"
+    ],
+    [
+     1,
+     "ac285479-46c2-49f3-a7ff-31affe23c21f",
+     "Pretender's Claim"
+    ],
+    [
+     1,
+     "877c34ca-6eff-42ce-b4d7-8a2071d0290a",
+     "Blood Oath"
+    ],
+    [
+     1,
+     "c7cfb120-1344-4b4e-9c6f-f969ba9c4a18",
+     "Cavern Crawler"
+    ],
+    [
+     1,
+     "562af5da-1080-46d2-8a38-71f06b7e8457",
+     "Crash"
+    ],
+    [
+     1,
+     "6e880df6-fc00-43d2-a9c8-f575f40b78c6",
+     "Stone Rain"
+    ],
+    [
+     1,
+     "db5380ed-ba28-4ea2-abc3-4998e2022903",
+     "Ancestral Mask"
+    ],
+    [
+     1,
+     "16fe0abe-04fa-4023-8ee0-043a076e78bb",
+     "Squall"
+    ],
+    [
+     1,
+     "2ef8ebc9-4f95-42f8-86e6-85eff0b8f021",
+     "Tiger Claws"
+    ],
+    [
+     1,
+     "a24f4198-2412-4b73-8e20-4ced3a826301",
+     "Rathi Intimidator"
+    ],
+    [
+     1,
+     "13f41253-364f-40a5-a7cd-84d8785b2460",
+     "Bola Warrior"
+    ],
+    [
+     1,
+     "77c7ba06-d247-421d-9e0c-54c3000c1b78",
+     "Mogg Toady"
+    ],
+    [
+     1,
+     "c6f69168-71c2-41a2-ab95-cfd7baf0ba68",
+     "Refreshing Rain"
+    ],
+    [
+     1,
+     "e670d1c9-5e28-4df8-aad9-d08d19dc74e9",
+     "Reverent Silence"
+    ],
+    [
+     1,
+     "376c9d3f-21d3-4251-bb6a-026fa9e1b0e1",
+     "Skyshroud Claim"
+    ],
+    [
+     1,
+     "fbd71691-d0fd-4842-913b-fe6096d509a3",
+     "Skyshroud Cutter"
+    ],
+    [
+     1,
+     "19fba3c8-3363-4f2f-a2fb-01e59a77447c",
+     "Mine Bearer"
+    ],
+    [
+     1,
+     "8426bdb6-b002-4d27-9eaf-d7f8353aa7e8",
+     "Inflame"
+    ],
+    [
+     2,
+     "54e7a6d4-d405-4627-93ab-8d8bd945fe02",
+     "Ridgeline Rager"
+    ],
+    [
+     1,
+     "bf71cca7-be71-4429-9cb6-1eb34ff847eb",
+     "Jolrael's Favor"
+    ],
+    [
+     1,
+     "246f7446-036d-469c-9583-5699ebdcec6d",
+     "Marsh Boa"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9197&d=252696&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 23,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "aaron-forsythe"
+  },
+  {
+   "player": "Andrew Johnson",
+   "placing": 2,
+   "archetype": "2000 Pro Tour New York (Team): White / Red",
+   "format": "Limited",
+   "title": "2000 Pro Tour New York (Team): White / Red",
+   "main": [
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     10,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "e10e84a7-d564-487a-ac64-5a001a45ee90",
+     "Rath's Edge"
+    ],
+    [
+     1,
+     "f9f52651-cc64-48c5-bc18-cd5f646dfb1f",
+     "Alabaster Wall"
+    ],
+    [
+     1,
+     "c425fe26-0027-4319-80a9-a053925651cb",
+     "Charm Peddler"
+    ],
+    [
+     1,
+     "6a58f2a6-ff5e-4823-b3a7-49df14d64ffe",
+     "Charmed Griffin"
+    ],
+    [
+     1,
+     "fe9f2a67-b8af-48fd-83cd-d15168d2e64f",
+     "Cho-Manno's Blessing"
+    ],
+    [
+     1,
+     "163e5482-700c-4d91-b70c-9170cc8f1ad2",
+     "Pious Warrior"
+    ],
+    [
+     1,
+     "05baf38c-677a-42e3-bb8c-a52a0a478984",
+     "Ramosian Commander"
+    ],
+    [
+     1,
+     "f68b90af-9502-4d99-aadf-2bfcea8a655a",
+     "Wishmonger"
+    ],
+    [
+     1,
+     "f50f8cac-35bf-4d4d-88c0-1c0c581f862c",
+     "Magistrate's Veto"
+    ],
+    [
+     1,
+     "fdf2a8da-2933-44c5-b483-f035144da752",
+     "Shock Troops"
+    ],
+    [
+     1,
+     "a3169d1a-fd8d-474e-9e9f-1bd7db510e8b",
+     "Flowstone Thopter"
+    ],
+    [
+     1,
+     "bb8a55a5-596e-427c-b745-4de8b0dfb095",
+     "Defender en-Vec"
+    ],
+    [
+     1,
+     "dc206e6a-e447-48d4-a91a-7c746320e2b4",
+     "Defiant Falcon"
+    ],
+    [
+     2,
+     "15cc92c0-76ce-4b97-b1a2-a7d58bbfe857",
+     "Lawbringer"
+    ],
+    [
+     1,
+     "8656d9c1-d890-4473-9da8-7ec339d7d546",
+     "Lightbringer"
+    ],
+    [
+     1,
+     "c5edfaae-3ecd-41ad-970f-8cecb09bf1e4",
+     "Sivvi's Ruse"
+    ],
+    [
+     1,
+     "8785f9b4-eea2-4b45-9ae4-194b9a715702",
+     "Diving Griffin"
+    ],
+    [
+     1,
+     "19fba3c8-3363-4f2f-a2fb-01e59a77447c",
+     "Mine Bearer"
+    ],
+    [
+     1,
+     "0ca9c400-c62a-49d8-8dce-5caca7f92ed9",
+     "Shield Dancer"
+    ],
+    [
+     1,
+     "de56a8d9-faeb-4e73-bdc1-cc81a6b6d05c",
+     "Soul Charmer"
+    ],
+    [
+     1,
+     "4377cc84-19d3-48e0-9588-d18b4fbf4e6d",
+     "Troubled Healer"
+    ],
+    [
+     1,
+     "df516046-7f83-4d64-aa0d-d687631d919a",
+     "Fault Riders"
+    ],
+    [
+     1,
+     "1e25c9bd-2a6a-4856-80e6-775847a2c89f",
+     "Whip Sergeant"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "2c38f4c7-1b3f-42b4-a175-edab7acd6cc6",
+     "Remote Farm"
+    ],
+    [
+     1,
+     "a1bdea9f-56d0-411a-9da8-601dd6dc6d32",
+     "Eye of Ramos"
+    ],
+    [
+     1,
+     "43af5041-a4bd-4b61-b1a1-bdea916afc59",
+     "Moment of Silence"
+    ],
+    [
+     1,
+     "1f493e26-a556-4ca0-bb44-5408800ccf82",
+     "Soothing Balm"
+    ],
+    [
+     1,
+     "b80415cd-5887-4146-852e-73119fcd3ec6",
+     "Task Force"
+    ],
+    [
+     1,
+     "5041dbc4-d01d-4f0a-b5c5-6e1df0976340",
+     "Bog Smugglers"
+    ],
+    [
+     1,
+     "410acdbc-3a00-49db-a712-ad970d24b363",
+     "Spiteful Bully"
+    ],
+    [
+     2,
+     "bf5ceba2-9def-4ff4-9291-740ca90c1c4d",
+     "Silkenfist Fighter"
+    ],
+    [
+     1,
+     "28479aa8-d1cd-421a-8bbb-0594bb4dd410",
+     "Flame Rift"
+    ],
+    [
+     1,
+     "0b583980-1508-4247-8a28-7127241d8ec0",
+     "Laccolith Rig"
+    ],
+    [
+     1,
+     "b16b10ec-a6a3-4bda-a561-9b7bb8eee194",
+     "Laccolith Whelp"
+    ],
+    [
+     1,
+     "1c09f2d1-413b-4a92-aa39-99c1a2106814",
+     "Mana Cache"
+    ],
+    [
+     1,
+     "491606d8-e9c1-4f89-bbef-b7590d310097",
+     "Death Charmer"
+    ],
+    [
+     1,
+     "d287c11e-0684-42ed-abdb-758852ed0502",
+     "Plague Fiend"
+    ],
+    [
+     1,
+     "c498f0ff-812a-4106-834b-f43a0a7e0bac",
+     "Whipstitched Zombie"
+    ],
+    [
+     1,
+     "3495d83a-b103-42be-8708-9ce971b352bd",
+     "Aura Fracture"
+    ],
+    [
+     1,
+     "44075eea-ab9d-4252-b77c-597d19a10fc4",
+     "Sheltering Prayers"
+    ],
+    [
+     1,
+     "e52eb1a6-fff1-4a47-b434-31a74d76231c",
+     "Alexi's Cloak"
+    ],
+    [
+     2,
+     "ede61683-fa78-4103-8248-e0e64162ed49",
+     "Rethink"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9197&d=252697&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "andrew-johnson"
+  },
+  {
+   "player": "Thomas Keller",
+   "placing": 3,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Thomas Keller's deck",
+   "main": [
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     9,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "1650d85f-4c65-429d-8952-f68b62935a55",
+     "Belbe's Armor"
+    ],
+    [
+     1,
+     "f9f52651-cc64-48c5-bc18-cd5f646dfb1f",
+     "Alabaster Wall"
+    ],
+    [
+     1,
+     "5973725c-6e1f-4d7e-bcef-3d867ea4c244",
+     "Ballista Squad"
+    ],
+    [
+     1,
+     "dd99d791-3305-4195-ad12-96d958a28764",
+     "Crossbow Infantry"
+    ],
+    [
+     1,
+     "ddd2a87e-4020-4408-b4e6-a2120d485855",
+     "Ramosian Lieutenant"
+    ],
+    [
+     1,
+     "c71eb9b5-2017-4e6c-8140-f9c8af65893f",
+     "Rappelling Scouts"
+    ],
+    [
+     1,
+     "bb8a55a5-596e-427c-b745-4de8b0dfb095",
+     "Defender en-Vec"
+    ],
+    [
+     1,
+     "dc206e6a-e447-48d4-a91a-7c746320e2b4",
+     "Defiant Falcon"
+    ],
+    [
+     1,
+     "15cc92c0-76ce-4b97-b1a2-a7d58bbfe857",
+     "Lawbringer"
+    ],
+    [
+     1,
+     "549e6de7-56e9-4f5c-8c88-30e446bc53bb",
+     "Glittering Lion"
+    ],
+    [
+     2,
+     "e3e5b12c-2103-4b40-83d8-6d5449179b6f",
+     "Mageta's Boon"
+    ],
+    [
+     1,
+     "de56a8d9-faeb-4e73-bdc1-cc81a6b6d05c",
+     "Soul Charmer"
+    ],
+    [
+     1,
+     "31136103-535a-4d11-819a-1cbd57ad48a4",
+     "Trenching Steed"
+    ],
+    [
+     1,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     1,
+     "3c4661da-db2e-4834-9bba-d9a5592465d2",
+     "Rishadan Airship"
+    ],
+    [
+     1,
+     "b53a8cde-494c-43d0-8d08-7bdfe2e84064",
+     "Waterfront Bouncer"
+    ],
+    [
+     1,
+     "70486bee-6ee7-41ea-b834-8caf4699302b",
+     "Daze"
+    ],
+    [
+     1,
+     "7d086ae5-738c-4685-80ae-66bd9379d8f7",
+     "Oraxid"
+    ],
+    [
+     1,
+     "99427ebe-c00d-4206-84ca-9764f6e952c6",
+     "Submerge"
+    ],
+    [
+     1,
+     "640b67d8-75a4-44d4-a2f5-7323bad4e1a8",
+     "Stormwatch Eagle"
+    ],
+    [
+     1,
+     "58232c49-f880-41ef-b808-62a6e804c715",
+     "Windscouter"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e4e6e796-39ce-4a63-8c61-c7c956d75d78",
+     "Saprazzan Skerry"
+    ],
+    [
+     1,
+     "25c8a3b0-c393-4fc6-a373-808cd8e9850c",
+     "Air Bladder"
+    ],
+    [
+     1,
+     "648e4072-b991-46fd-b057-1e807091dcdf",
+     "Cloudskate"
+    ],
+    [
+     1,
+     "0b76bb3b-1ada-4c78-bd13-3464371d4fa0",
+     "Sneaky Homunculus"
+    ],
+    [
+     1,
+     "6e0deb42-f876-4fb8-9536-6d9a42bd6e5e",
+     "Shrouded Serpent"
+    ],
+    [
+     1,
+     "dd99d791-3305-4195-ad12-96d958a28764",
+     "Crossbow Infantry"
+    ],
+    [
+     1,
+     "37162c6e-ac31-4386-9d1e-76aa66070b35",
+     "Angelic Favor"
+    ],
+    [
+     2,
+     "34e56412-4649-481d-be51-357b331d0b75",
+     "Fanatical Devotion"
+    ],
+    [
+     1,
+     "890ffe31-642f-46e3-9f09-c744351653b5",
+     "Glittering Lynx"
+    ],
+    [
+     1,
+     "19fba3c8-3363-4f2f-a2fb-01e59a77447c",
+     "Mine Bearer"
+    ],
+    [
+     1,
+     "184fdd23-8235-4500-b2f5-d3b0b93a8f35",
+     "Mirror Strike"
+    ],
+    [
+     1,
+     "7041b3d5-c61a-4b94-811c-c5eb9f1ba664",
+     "Soul Channeling"
+    ],
+    [
+     1,
+     "05079cee-b190-42d7-b59f-130cb545cab7",
+     "Outbreak"
+    ],
+    [
+     1,
+     "f5d1a004-5598-4201-ac07-bca6cd23008f",
+     "Furious Assault"
+    ],
+    [
+     1,
+     "6ae3a901-9f9a-4a99-94db-22c38fda7aef",
+     "Kyren Glider"
+    ],
+    [
+     1,
+     "e975a8b3-f817-42f3-84da-b03ebf95cf25",
+     "Branded Brawlers"
+    ],
+    [
+     1,
+     "2f3c66db-efc1-4571-a4db-371a3d532615",
+     "Latulla's Orders"
+    ],
+    [
+     1,
+     "6f82b01d-8975-42a1-87e2-99782272bbea",
+     "Harvest Mage"
+    ],
+    [
+     1,
+     "fbd71691-d0fd-4842-913b-fe6096d509a3",
+     "Skyshroud Cutter"
+    ],
+    [
+     1,
+     "0a73b4da-9b5c-480e-b58b-6a82a52ea71e",
+     "Vintara Elephant"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20011102234333/http://www.wizards.com:80/sideboard/article.asp?x=PTNY0001/881t4deckaces",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "thomas-keller"
+  },
+  {
+   "player": "Shawn Keller",
+   "placing": 3,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Shawn Keller's deck",
+   "main": [
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "0993c5f1-1e8f-4871-9904-6c5a00405f36",
+     "Flint Golem"
+    ],
+    [
+     1,
+     "78b364b7-d180-484c-a1d9-9d7a4e8abb57",
+     "Chimeric Idol"
+    ],
+    [
+     1,
+     "5041dbc4-d01d-4f0a-b5c5-6e1df0976340",
+     "Bog Smugglers"
+    ],
+    [
+     1,
+     "2836c144-7268-411a-b651-351cc4ef8fe9",
+     "Battlefield Percher"
+    ],
+    [
+     1,
+     "38ea22cd-2c5d-4f66-a111-207aca4c67c3",
+     "Vicious Hunger"
+    ],
+    [
+     2,
+     "d2e0d739-b441-4173-a8f1-b831a19ea98e",
+     "Agent of Shauku"
+    ],
+    [
+     1,
+     "491606d8-e9c1-4f89-bbef-b7590d310097",
+     "Death Charmer"
+    ],
+    [
+     1,
+     "cfd00c0e-d034-4b39-a3d3-f8b8842045dd",
+     "Fen Stalker"
+    ],
+    [
+     1,
+     "e9e0b78e-07d5-4603-8e3b-27274148d1a1",
+     "Greel's Caress"
+    ],
+    [
+     1,
+     "b2bbb4e5-05b1-49e5-ad02-7384e115e06b",
+     "Deepwood Drummer"
+    ],
+    [
+     1,
+     "43a515f2-b53a-4bb4-bb6e-0d79c9162359",
+     "Giant Caterpillar"
+    ],
+    [
+     1,
+     "9264c198-76c7-4ac0-9334-37c691de1b54",
+     "Invigorate"
+    ],
+    [
+     1,
+     "fba1329d-d8bf-4c5e-9cf1-5410a42f732e",
+     "Lumbering Satyr"
+    ],
+    [
+     1,
+     "ad73e5eb-197c-45a3-9d20-a406ba126c79",
+     "Spidersilk Armor"
+    ],
+    [
+     1,
+     "246f7446-036d-469c-9583-5699ebdcec6d",
+     "Marsh Boa"
+    ],
+    [
+     1,
+     "5ba1595a-6578-459d-96fe-fdfb84ac34d5",
+     "Silt Crawler"
+    ],
+    [
+     1,
+     "fe3c524e-10b7-485a-9285-973092eeb214",
+     "Thrive"
+    ],
+    [
+     1,
+     "0a73b4da-9b5c-480e-b58b-6a82a52ea71e",
+     "Vintara Elephant"
+    ],
+    [
+     1,
+     "3f8fa982-73ee-410a-8873-0afc8a6f11fc",
+     "Wild Might"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "a176924c-78fc-4151-b2b5-1547b1114a40",
+     "Peat Bog"
+    ],
+    [
+     1,
+     "05b9dccb-2364-4bca-a12e-8cb54a3f3a0b",
+     "Viseling"
+    ],
+    [
+     1,
+     "53f7c868-b03e-4fc2-8dcf-a75bbfa3272b",
+     "Dark Ritual"
+    ],
+    [
+     1,
+     "a345d7d1-5d30-49a0-b139-a46f9419c50f",
+     "Intimidation"
+    ],
+    [
+     1,
+     "af32ce11-c026-4135-b1e3-10c6aa15c72c",
+     "Specter's Wail"
+    ],
+    [
+     1,
+     "4af20f8c-2ba0-49d5-a64e-d3668cec30cd",
+     "Mind Swords"
+    ],
+    [
+     1,
+     "40fbcf4b-d79e-4e6b-bcec-1d1544b3c4a2",
+     "Parallax Nexus"
+    ],
+    [
+     1,
+     "e8d12d8e-afd2-438b-b121-5911fca479f9",
+     "Phyrexian Driver"
+    ],
+    [
+     1,
+     "77fa18fa-5dba-4e4c-9b24-9bfa9b68779f",
+     "Despoil"
+    ],
+    [
+     1,
+     "987b74f4-02cb-4d47-94e5-d58a3c8e92e4",
+     "Flay"
+    ],
+    [
+     1,
+     "c3ce3473-e3bc-4b7c-ae57-957e6c40dc7a",
+     "Infernal Genesis"
+    ],
+    [
+     1,
+     "5fa86b45-1d5b-42df-8811-6a10903f3039",
+     "Flowstone Wall"
+    ],
+    [
+     1,
+     "0b583980-1508-4247-8a28-7127241d8ec0",
+     "Laccolith Rig"
+    ],
+    [
+     1,
+     "230d79dd-15dd-431d-af22-bdc6eaf86341",
+     "Ley Line"
+    ],
+    [
+     1,
+     "d98edd47-c9de-46e9-a184-ba3bc0be42c4",
+     "Rushwood Elemental"
+    ],
+    [
+     1,
+     "16fe0abe-04fa-4023-8ee0-043a076e78bb",
+     "Squall"
+    ],
+    [
+     1,
+     "f671e3c3-cd59-4d06-a1af-5d04892cf74d",
+     "Tranquility"
+    ],
+    [
+     1,
+     "c6f69168-71c2-41a2-ab95-cfd7baf0ba68",
+     "Refreshing Rain"
+    ],
+    [
+     1,
+     "e670d1c9-5e28-4df8-aad9-d08d19dc74e9",
+     "Reverent Silence"
+    ],
+    [
+     1,
+     "376c9d3f-21d3-4251-bb6a-026fa9e1b0e1",
+     "Skyshroud Claim"
+    ],
+    [
+     1,
+     "ba71eb8a-f9f8-4608-88d8-963a1770d8d4",
+     "Treetop Bracers"
+    ],
+    [
+     1,
+     "bf71cca7-be71-4429-9cb6-1eb34ff847eb",
+     "Jolrael's Favor"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20011102234333/http://www.wizards.com:80/sideboard/article.asp?x=PTNY0001/881t4deckaces",
+   "source": "Wizards coverage (archived)",
+   "n_main": 38,
+   "n_side": 23,
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "shawn-keller"
+  },
+  {
+   "player": "Christian Lührs",
+   "placing": 4,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Christian Lührs's deck",
+   "main": [
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "18ca77d9-4740-4be4-913a-e21c9ed9e43f",
+     "Hollow Warrior"
+    ],
+    [
+     1,
+     "3c4661da-db2e-4834-9bba-d9a5592465d2",
+     "Rishadan Airship"
+    ],
+    [
+     1,
+     "cd57638e-8444-4522-8638-4514dec8b3ed",
+     "Saprazzan Outrigger"
+    ],
+    [
+     1,
+     "b56f375f-35b3-4d96-9749-c059c2d29c8b",
+     "Stinging Barrier"
+    ],
+    [
+     1,
+     "b53a8cde-494c-43d0-8d08-7bdfe2e84064",
+     "Waterfront Bouncer"
+    ],
+    [
+     1,
+     "77db8db4-9fe4-478e-b919-5348b0b87b0d",
+     "Dominate"
+    ],
+    [
+     1,
+     "7d086ae5-738c-4685-80ae-66bd9379d8f7",
+     "Oraxid"
+    ],
+    [
+     1,
+     "1e2c4508-54ad-45c2-b35f-678f8c376b27",
+     "Stronghold Biologist"
+    ],
+    [
+     1,
+     "e52eb1a6-fff1-4a47-b434-31a74d76231c",
+     "Alexi's Cloak"
+    ],
+    [
+     1,
+     "27d672a7-f73b-483d-80a3-a4cd2a9855f2",
+     "Coastal Hornclaw"
+    ],
+    [
+     1,
+     "ede61683-fa78-4103-8248-e0e64162ed49",
+     "Rethink"
+    ],
+    [
+     2,
+     "640b67d8-75a4-44d4-a2f5-7323bad4e1a8",
+     "Stormwatch Eagle"
+    ],
+    [
+     1,
+     "e7989ef3-d2a5-41c6-944c-f969d850f557",
+     "Cateran Slaver"
+    ],
+    [
+     1,
+     "532ab335-4873-405b-84b3-c447207172b5",
+     "Plague Witch"
+    ],
+    [
+     1,
+     "71d54ba3-91fe-4a14-8b99-c284b4c75013",
+     "Seal of Doom"
+    ],
+    [
+     1,
+     "78bbd213-e8f4-40da-aef5-853244e95756",
+     "Spineless Thug"
+    ],
+    [
+     1,
+     "38ea22cd-2c5d-4f66-a111-207aca4c67c3",
+     "Vicious Hunger"
+    ],
+    [
+     1,
+     "e49771ab-cabb-4a5f-aef3-a0ac8147e6bf",
+     "Coffin Puppets"
+    ],
+    [
+     1,
+     "491606d8-e9c1-4f89-bbef-b7590d310097",
+     "Death Charmer"
+    ],
+    [
+     1,
+     "b1eea34a-74ef-4d7c-bf70-c64b3487f296",
+     "Rhystic Syphon"
+    ],
+    [
+     1,
+     "0ef760f4-bbec-4735-8d60-fc24d973452a",
+     "Squee, Goblin Nabob"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "f68b90af-9502-4d99-aadf-2bfcea8a655a",
+     "Wishmonger"
+    ],
+    [
+     1,
+     "34e56412-4649-481d-be51-357b331d0b75",
+     "Fanatical Devotion"
+    ],
+    [
+     1,
+     "98d790c0-985f-44a4-b247-0951beea7637",
+     "Lashknife"
+    ],
+    [
+     1,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     1,
+     "8685ebfd-d04d-47f5-a919-e118db1e2276",
+     "Saprazzan Heir"
+    ],
+    [
+     1,
+     "ca011fb1-fdc6-4eec-9344-c247339292ab",
+     "Saprazzan Raider"
+    ],
+    [
+     2,
+     "1ca25379-d194-4670-a7bf-525ad11cf436",
+     "Accumulated Knowledge"
+    ],
+    [
+     1,
+     "25c8a3b0-c393-4fc6-a373-808cd8e9850c",
+     "Air Bladder"
+    ],
+    [
+     1,
+     "70486bee-6ee7-41ea-b834-8caf4699302b",
+     "Daze"
+    ],
+    [
+     1,
+     "98a60a97-3a43-4544-8ea3-40d0bad79caf",
+     "Gulf Squid"
+    ],
+    [
+     1,
+     "1af26f29-627c-48e5-a19d-deb43a11a846",
+     "Hazy Homunculus"
+    ],
+    [
+     1,
+     "53236dd7-845a-444c-96d5-f41ed7325d8f",
+     "Rhystic Study"
+    ],
+    [
+     1,
+     "f5b374d8-bf22-44f7-a18a-18c096a84640",
+     "Quagmire Lamprey"
+    ],
+    [
+     1,
+     "af32ce11-c026-4135-b1e3-10c6aa15c72c",
+     "Specter's Wail"
+    ],
+    [
+     1,
+     "ce969713-fdaa-4c31-b164-76a9b0b9ff81",
+     "Nakaya Shade"
+    ],
+    [
+     1,
+     "fac310c7-c1e5-42f9-8140-17472be21d0d",
+     "Soul Strings"
+    ],
+    [
+     1,
+     "c498f0ff-812a-4106-834b-f43a0a7e0bac",
+     "Whipstitched Zombie"
+    ],
+    [
+     1,
+     "ec187304-4c05-44da-8ad5-7c56f6b05212",
+     "Battle Rampart"
+    ],
+    [
+     1,
+     "f0ab6ca6-098a-416a-89b2-9a93c9d0e60b",
+     "Boa Constrictor"
+    ],
+    [
+     1,
+     "3b31a9a7-6c97-4e82-bf72-de83034f81a9",
+     "Deepwood Tantiv"
+    ],
+    [
+     1,
+     "6f82b01d-8975-42a1-87e2-99782272bbea",
+     "Harvest Mage"
+    ],
+    [
+     1,
+     "348a345e-4639-41ca-b015-a5d43459eb64",
+     "Seal of Fire"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20011102231621/http://www.wizards.com:80/sideboard/article.asp?x=PTNY0001/879t4deckdus",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 23,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "christian-luhrs"
+  },
+  {
+   "player": "Stephan Valkyser",
+   "placing": 4,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Stephan Valkyser's deck",
+   "main": [
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     10,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "08ee7879-3c9d-43c6-a44e-f81180f938fd",
+     "Panacea"
+    ],
+    [
+     1,
+     "4355507e-e3a4-4c49-a1f7-344150213a2f",
+     "Power Matrix"
+    ],
+    [
+     1,
+     "81728b98-8cf9-4734-a318-69184bb4d15c",
+     "Arrest"
+    ],
+    [
+     1,
+     "fe9f2a67-b8af-48fd-83cd-d15168d2e64f",
+     "Cho-Manno's Blessing"
+    ],
+    [
+     1,
+     "e6fb4f0d-ce49-4913-a2ef-88365e4916cf",
+     "Last Breath"
+    ],
+    [
+     2,
+     "bb8a55a5-596e-427c-b745-4de8b0dfb095",
+     "Defender en-Vec"
+    ],
+    [
+     3,
+     "15cc92c0-76ce-4b97-b1a2-a7d58bbfe857",
+     "Lawbringer"
+    ],
+    [
+     1,
+     "3495d83a-b103-42be-8708-9ce971b352bd",
+     "Aura Fracture"
+    ],
+    [
+     1,
+     "cd170b1c-879b-414e-9f0e-5e7fb099e7bb",
+     "Mageta the Lion"
+    ],
+    [
+     1,
+     "e3e5b12c-2103-4b40-83d8-6d5449179b6f",
+     "Mageta's Boon"
+    ],
+    [
+     1,
+     "19fba3c8-3363-4f2f-a2fb-01e59a77447c",
+     "Mine Bearer"
+    ],
+    [
+     2,
+     "4377cc84-19d3-48e0-9588-d18b4fbf4e6d",
+     "Troubled Healer"
+    ],
+    [
+     1,
+     "7661dda6-4e7b-42d0-8374-0a1fe65b83e4",
+     "Kyren Sniper"
+    ],
+    [
+     1,
+     "fdf2a8da-2933-44c5-b483-f035144da752",
+     "Shock Troops"
+    ],
+    [
+     1,
+     "02f5ceb4-8b9c-4107-972b-6eec365c4a6c",
+     "Thunderclap"
+    ],
+    [
+     1,
+     "8db78c62-e0b9-4ed7-b29f-238f23f79bc4",
+     "Wild Jhovall"
+    ],
+    [
+     1,
+     "d62e9510-dc41-493f-8289-6e11303884fc",
+     "Rootwater Commando"
+    ],
+    [
+     1,
+     "f6d371e6-e25e-4820-8cf7-f692a4d9be11",
+     "Rhystic Lightning"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "1f493e26-a556-4ca0-bb44-5408800ccf82",
+     "Soothing Balm"
+    ],
+    [
+     1,
+     "98d790c0-985f-44a4-b247-0951beea7637",
+     "Lashknife"
+    ],
+    [
+     1,
+     "8cd65dcd-e36d-47b1-b011-961c79004cb0",
+     "Netter en-Dal"
+    ],
+    [
+     1,
+     "890ffe31-642f-46e3-9f09-c744351653b5",
+     "Glittering Lynx"
+    ],
+    [
+     1,
+     "bffb7d30-b9a4-4529-a3fc-c82d6cd4b599",
+     "Rhystic Circle"
+    ],
+    [
+     1,
+     "f4e4060d-bfff-4991-9ae5-8f848304cd1e",
+     "Buoyancy"
+    ],
+    [
+     1,
+     "0d3e843e-eeb4-421e-b55d-ceb21f51a080",
+     "Insubordination"
+    ],
+    [
+     1,
+     "475099d9-4743-420a-ada8-3932f5ef9e82",
+     "Rouse"
+    ],
+    [
+     1,
+     "562af5da-1080-46d2-8a38-71f06b7e8457",
+     "Crash"
+    ],
+    [
+     1,
+     "5fa86b45-1d5b-42df-8811-6a10903f3039",
+     "Flowstone Wall"
+    ],
+    [
+     1,
+     "0b583980-1508-4247-8a28-7127241d8ec0",
+     "Laccolith Rig"
+    ],
+    [
+     1,
+     "77c7ba06-d247-421d-9e0c-54c3000c1b78",
+     "Mogg Toady"
+    ],
+    [
+     1,
+     "e9e0b78e-07d5-4603-8e3b-27274148d1a1",
+     "Greel's Caress"
+    ],
+    [
+     1,
+     "ce969713-fdaa-4c31-b164-76a9b0b9ff81",
+     "Nakaya Shade"
+    ],
+    [
+     1,
+     "d32f973e-38db-4f74-aec6-258d25c1fb7d",
+     "Keldon Arsonist"
+    ],
+    [
+     1,
+     "ca8060a7-30e7-49a4-a720-da5b995dd31f",
+     "Deepwood Wolverine"
+    ],
+    [
+     1,
+     "bf71cca7-be71-4429-9cb6-1eb34ff847eb",
+     "Jolrael's Favor"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20011102231621/http://www.wizards.com:80/sideboard/article.asp?x=PTNY0001/879t4deckdus",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 17,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "stephan-valkyser"
+  },
+  {
+   "player": "Patrick Mello",
+   "placing": 4,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Patrick Mello's deck",
+   "main": [
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "910ff092-7c9d-49d3-a6df-497683e45bbd",
+     "Cateran Summons"
+    ],
+    [
+     1,
+     "577d027a-96c3-46fe-880b-f8b5dd3f3a3d",
+     "Sever Soul"
+    ],
+    [
+     1,
+     "4178ae56-2449-4617-aff8-f59d8fb96c66",
+     "Skulking Fugitive"
+    ],
+    [
+     1,
+     "81b51bb1-89b9-46a0-ad7a-a43c0d214f11",
+     "Belbe's Percher"
+    ],
+    [
+     1,
+     "ce8750d4-1b74-4b02-afd8-6b639c1a9a78",
+     "Carrion Wall"
+    ],
+    [
+     2,
+     "d6ee8bd6-0207-46ee-9892-c1d1b23b934e",
+     "Blastoderm"
+    ],
+    [
+     1,
+     "b2bbb4e5-05b1-49e5-ad02-7384e115e06b",
+     "Deepwood Drummer"
+    ],
+    [
+     1,
+     "6ecc61ff-719a-405d-b02a-01607729d05c",
+     "Horned Troll"
+    ],
+    [
+     1,
+     "9264c198-76c7-4ac0-9334-37c691de1b54",
+     "Invigorate"
+    ],
+    [
+     1,
+     "a6d5d164-a06a-4383-b9d2-a7a33400631d",
+     "Silverglade Elemental"
+    ],
+    [
+     1,
+     "2ef8ebc9-4f95-42f8-86e6-85eff0b8f021",
+     "Tiger Claws"
+    ],
+    [
+     1,
+     "ffa40f10-4efb-48d8-b16e-8a5711fcfad1",
+     "Living Terrain"
+    ],
+    [
+     1,
+     "2bdd82e7-cbbf-4f12-bcb7-b276df021351",
+     "Pygmy Razorback"
+    ],
+    [
+     1,
+     "906cba93-3dac-4720-a482-987cf1b4e786",
+     "Rib Cage Spider"
+    ],
+    [
+     2,
+     "e88915fd-7867-45e6-b4b9-ca0af1823c0d",
+     "Thresher Beast"
+    ],
+    [
+     1,
+     "3f8fa982-73ee-410a-8873-0afc8a6f11fc",
+     "Wild Might"
+    ],
+    [
+     1,
+     "ce1866e9-28de-4bcc-9999-11958e6c13a6",
+     "Massacre"
+    ],
+    [
+     1,
+     "b336d819-f299-4de3-9b23-51f83da59efb",
+     "Rathi Fiend"
+    ],
+    [
+     1,
+     "78bbd213-e8f4-40da-aef5-853244e95756",
+     "Spineless Thug"
+    ],
+    [
+     1,
+     "d2e0d739-b441-4173-a8f1-b831a19ea98e",
+     "Agent of Shauku"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "0799df10-b489-4f79-bf98-7a0c500b46a1",
+     "Fountain of Cho"
+    ],
+    [
+     1,
+     "de64eab5-9d7a-4408-8358-47d30a14ce40",
+     "Customs Depot"
+    ],
+    [
+     1,
+     "10736ea3-6253-44c3-8a1e-3b9a7f38f3cf",
+     "Misshapen Fiend"
+    ],
+    [
+     1,
+     "f0ab6ca6-098a-416a-89b2-9a93c9d0e60b",
+     "Boa Constrictor"
+    ],
+    [
+     1,
+     "ac00d3db-d9e4-4fc3-a4ea-dd1187f406bb",
+     "Silverglade Pathfinder"
+    ],
+    [
+     1,
+     "f671e3c3-cd59-4d06-a1af-5d04892cf74d",
+     "Tranquility"
+    ],
+    [
+     1,
+     "fc73bd1b-c713-4825-9f2d-f6ae95dddf09",
+     "Venomous Breath"
+    ],
+    [
+     1,
+     "4af20f8c-2ba0-49d5-a64e-d3668cec30cd",
+     "Mind Swords"
+    ],
+    [
+     1,
+     "6ec7a7fb-0bf9-47fa-af2b-5b13b3af3947",
+     "Parallax Dementia"
+    ],
+    [
+     1,
+     "90e46d04-9d53-4a24-aff0-f8c61e1db97d",
+     "Stronghold Discipline"
+    ],
+    [
+     1,
+     "28479aa8-d1cd-421a-8bbb-0594bb4dd410",
+     "Flame Rift"
+    ],
+    [
+     1,
+     "e670d1c9-5e28-4df8-aad9-d08d19dc74e9",
+     "Reverent Silence"
+    ],
+    [
+     1,
+     "376c9d3f-21d3-4251-bb6a-026fa9e1b0e1",
+     "Skyshroud Claim"
+    ],
+    [
+     1,
+     "fbd71691-d0fd-4842-913b-fe6096d509a3",
+     "Skyshroud Cutter"
+    ],
+    [
+     1,
+     "29ef65bf-1066-44a5-a2eb-e3670b076647",
+     "Wild Mammoth"
+    ],
+    [
+     1,
+     "d287c11e-0684-42ed-abdb-758852ed0502",
+     "Plague Fiend"
+    ],
+    [
+     1,
+     "0ca9c400-c62a-49d8-8dce-5caca7f92ed9",
+     "Shield Dancer"
+    ],
+    [
+     1,
+     "e975a8b3-f817-42f3-84da-b03ebf95cf25",
+     "Branded Brawlers"
+    ],
+    [
+     1,
+     "8426bdb6-b002-4d27-9eaf-d7f8353aa7e8",
+     "Inflame"
+    ],
+    [
+     1,
+     "4520c630-3650-462f-ab01-215eb2bdbbf5",
+     "Zerapa Minotaur"
+    ],
+    [
+     1,
+     "c70ae479-0bd1-481c-885f-16bfa096cf58",
+     "Calming Verse"
+    ],
+    [
+     1,
+     "7a8fcf6f-3bda-485c-b960-62a37112f0eb",
+     "Dual Nature"
+    ],
+    [
+     1,
+     "97db6c39-e690-49b6-93a6-e51b8dfad10b",
+     "Spore Frog"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20011102231621/http://www.wizards.com:80/sideboard/article.asp?x=PTNY0001/879t4deckdus",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 23,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "patrick-mello"
+  }
+ ],
  "unmatched_decks": [],
  "unresolved": [],
- "fuzzy": {}
+ "fuzzy": {
+  "Roowater Commando": "Rootwater Commando",
+  "Skyshroud Cuter": "Skyshroud Cutter"
+ }
 }

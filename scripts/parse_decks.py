@@ -90,22 +90,24 @@ def parse_solo(txt, winner=None):
     """Top 8 from a {{solo|p1=...|p1-e1=Deck}} template, as 2019+ pages list it under their "Top 8" heading.
     Prefers the block under a Top 8 / final heading; else the first block. Given the event's winner, only a block
     with that player first counts (series pages list several events' Top 8s)."""
-    blocks = list(re.finditer(r"\{\{solo\|(.*?)\n\}\}", txt, re.S))
+    blocks = list(re.finditer(r"\{\{(?:solo|team)\|(.*?)\n\}\}", txt, re.S))
     def heading(m):
         hs = re.findall(r"^==+\s*(.+?)\s*==+\s*$", txt[: m.start()], re.M)
         return (hs[-1] if hs else "").lower()
     clean = lambda v: strip_links(re.sub(r"\{\{flag\|[^}]*\}\}", "", v)).strip()
     key = lambda n: re.sub(r"[^a-z]", "", fold(n.replace("ł", "l").replace("Ł", "L")).lower())
-    first = lambda b: key(clean((re.search(r"^\|p1\s*=(.*)$", b.group(1), re.M) or [None, ""])[1]))
+    first = lambda b: key(clean((re.search(r"^\|p1(?:-1)?\s*=(.*)$", b.group(1), re.M) or [None, ""])[1]))
     if winner:
         wins = {key(w) for w in winner.split(";") if w.strip()}
         blocks = [b for b in blocks if first(b) in wins or any(w and (w in first(b) or first(b) in w) for w in wins if first(b))]
     pick = next((b for b in blocks if re.search(r"top ?8|final|result", heading(b))), blocks[0] if blocks else None)
     if not pick:
         return []
-    f = dict(re.findall(r"^\|(p\d+(?:-e1)?)\s*=(.*)$", pick.group(1), re.M))
-    rows = [{"place": n, "player": clean(f[f"p{n}"]), "archetype": clean(f.get(f"p{n}-e1", "")) or None}
-            for n in range(1, 9) if clean(f.get(f"p{n}", ""))]
+    f = dict(re.findall(r"^\|(p\d+(?:-e1|-\d)?)\s*=(.*)$", pick.group(1), re.M))
+    # {{team}} lists members as p1-1, p1-2, ...: one "A; B; C" entry per placing, as team tables give it
+    name = lambda n: clean(f.get(f"p{n}", "")) or "; ".join(x for x in (clean(f.get(f"p{n}-{m}", "")) for m in range(1, 7)) if x)
+    rows = [{"place": n, "player": name(n), "archetype": clean(f.get(f"p{n}-e1", "")) or None}
+            for n in range(1, 9) if name(n)]
     return rows if len(rows) >= 4 else []
 
 
@@ -187,6 +189,11 @@ def shared(d):
     return " and " in (d["heading"] or "")
 
 
+def members(player):
+    """The people in one standings entry: "A; B; C (Team name)" for a team, else just the player."""
+    return [m for m in (re.sub(r"\s*\([^)]*\)\s*$", "", x).strip() for x in re.split(r";\s*", player)) if m]
+
+
 def find(decks, used, page=None, anchor=None, player=None):
     pool = [(i, d) for i, d in enumerate(decks)
             if (i not in used or shared(d)) and (page is None or fold(d["page"]) == fold(page))]
@@ -260,20 +267,26 @@ def main():
                 if i is None:
                     i = find(decks, used, r["page"] or None, player=st["player"])
                 if i is not None and i not in [p[0] for p in picks]:
-                    picks.append((i, r["label"]))
+                    picks.append((i, r["label"], st["player"]))
+            team = members(st["player"])
+            if len(team) > 1 and not picks:  # a team placing: each member's own deck, under their own name
+                for m in team:
+                    i = find(decks, used | {p[0] for p in picks}, player=m)
+                    if i is not None:
+                        picks.append((i, st.get("archetype"), m))
             names = [st["player"]] + ALIASES.get(st["player"], [])
             for nm in names if not picks else []:
                 i = find(decks, used, player=nm)
                 if i is not None:
-                    picks.append((i, st.get("archetype")))
+                    picks.append((i, st.get("archetype"), st["player"]))
                     break
-            for i, label in picks:
+            for i, label, who in picks:
                 used.add(i)
                 d = decks[i]
                 fmt = d["page"].split("/", 1)[1] if "/" in d["page"] else ""
                 lim = any(w in fmt.lower() for w in LIMITED_WORDS) or (
                     any(w in e["format_label"].lower() for w in LIMITED_WORDS) and "†" not in e["format_label"])
-                deck = {"player": st["player"], "placing": st["place"], "archetype": label or st.get("archetype"),
+                deck = {"player": who, "placing": st["place"], "archetype": label or st.get("archetype"),
                         "format": fmt, "title": d["title"], "main": d["main"], "side": d["side"],
                         "limited": lim, "source_url": d["source_url"]}
                 if "day 1" in fmt.lower():

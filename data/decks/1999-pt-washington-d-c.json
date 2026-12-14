@@ -3,23 +3,2865 @@
  "standings": [
   {
    "place": 1,
-   "player": "Rob Dougherty"
+   "player": "Rob Dougherty; David Humpherys; Darwin Kastle (Your Move Games)",
+   "source": "mtg.wiki 1999 Pro Tour Washington D.C. (prize order) and Wizards semifinal decks https://web.archive.org/web/20010810094912/http://www.wizards.com:80/sideboard/article.asp?x=PTDC9900/semidecks"
   },
   {
    "place": 2,
-   "player": "Kurt Burgner"
+   "player": "Kurt Burgner; Alan Comer; Brian Selden (Game Empire)",
+   "source": "mtg.wiki 1999 Pro Tour Washington D.C. (prize order) and Wizards semifinal decks https://web.archive.org/web/20010810094912/http://www.wizards.com:80/sideboard/article.asp?x=PTDC9900/semidecks"
   },
   {
    "place": 3,
-   "player": "Jon Finkel"
+   "player": "Jon Finkel; Steven O'Mahoney-Schwartz; Daniel O'Mahoney-Schwartz (Antarctica)",
+   "source": "mtg.wiki 1999 Pro Tour Washington D.C. (prize order) and Wizards semifinal decks https://web.archive.org/web/20010810094912/http://www.wizards.com:80/sideboard/article.asp?x=PTDC9900/semidecks"
   },
   {
    "place": 4,
-   "player": "Marc Aquino"
+   "player": "Marc Aquino; Richard Jones; Drew McLean (THL)",
+   "source": "mtg.wiki 1999 Pro Tour Washington D.C. (prize order) and Wizards semifinal decks https://web.archive.org/web/20010810094912/http://www.wizards.com:80/sideboard/article.asp?x=PTDC9900/semidecks"
   }
  ],
- "decks": [],
+ "decks": [
+  {
+   "player": "David Humpherys",
+   "placing": 1,
+   "archetype": "1999 Pro Tour Washington, D.C.: Blue / Black",
+   "format": "Limited",
+   "title": "1999 Pro Tour Washington, D.C.: Blue / Black",
+   "main": [
+    [
+     1,
+     "4ed27607-21a8-4bc3-997e-6d2242313f6d",
+     "Coral Merfolk"
+    ],
+    [
+     1,
+     "0bd67481-6bd9-48d6-92bd-8933b5ea1eae",
+     "Peregrine Drake"
+    ],
+    [
+     1,
+     "30fce201-03a8-4afc-a1ad-7a9b3fd59836",
+     "Sandbar Serpent"
+    ],
+    [
+     1,
+     "c573c59a-5a79-4fe1-a6d8-5e0153b5c059",
+     "Befoul"
+    ],
+    [
+     1,
+     "f792f40d-1d37-4854-98da-e4020c6a44d4",
+     "Blood Vassal"
+    ],
+    [
+     1,
+     "60824fae-20ed-4122-82c9-e99a1b679c54",
+     "Bog Raiders"
+    ],
+    [
+     1,
+     "e01fe9e9-a76c-4909-924c-a0cba403f975",
+     "Ring of Gix"
+    ],
+    [
+     1,
+     "41f58e06-5ce0-4b2d-a280-5bb3b6c56dfe",
+     "Fog of Gnats"
+    ],
+    [
+     1,
+     "c8b49b28-d364-4cf0-a2a5-56f6f7dc1b22",
+     "Giant Cockroach"
+    ],
+    [
+     1,
+     "554de904-086c-428c-9f32-b0b2498a6fd5",
+     "Phyrexian Debaser"
+    ],
+    [
+     1,
+     "b331c5fa-cd97-4fd8-b1df-d2c9e6a5a854",
+     "Phyrexian Denouncer"
+    ],
+    [
+     1,
+     "647ca69e-cc01-4b2b-b376-bee2a98331e8",
+     "Phyrexian Reclamation"
+    ],
+    [
+     1,
+     "96415c51-2d44-4a96-9caa-9c4fbde59fca",
+     "Plague Beetle"
+    ],
+    [
+     1,
+     "c0b8ab40-3c27-48bd-ae19-fb1a155a0522",
+     "Rank and File"
+    ],
+    [
+     1,
+     "070d82db-0851-4f6d-8bf7-1a79c4c2cfee",
+     "Sick and Tired"
+    ],
+    [
+     1,
+     "47aabd9d-0f68-490a-a2ae-5cd9ef689be6",
+     "Raven Familiar"
+    ],
+    [
+     1,
+     "1eb6c28d-ebac-4016-ad07-c90081ee4983",
+     "Phyrexian Monitor"
+    ],
+    [
+     1,
+     "2e88f39d-6177-42d9-b756-144219dc0961",
+     "Scent of Nightshade"
+    ],
+    [
+     1,
+     "8186fd80-015f-470c-9e1c-cbf45764a057",
+     "Soul Feast"
+    ],
+    [
+     1,
+     "4066d4df-d98f-44cd-bf25-ebb5e9d9ddeb",
+     "Twisted Experiment"
+    ],
+    [
+     1,
+     "2a70f3d7-9b5c-455e-8c4b-55870d77bd7d",
+     "Kingfisher"
+    ],
+    [
+     1,
+     "b22080d6-a9ed-4bdd-a604-058e0e3e9463",
+     "Mental Discipline"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     null,
+     "Unknown Card"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "9809d975-7ef8-4946-9041-607c4e954b13",
+     "Polluted Mire"
+    ],
+    [
+     1,
+     "be09e83f-6486-4f42-8d2e-416cb95173f9",
+     "Smoldering Crater"
+    ],
+    [
+     1,
+     "965139fb-2e58-4ef2-b639-3ceaa2995c00",
+     "Catalog"
+    ],
+    [
+     1,
+     "9e3b373f-05f5-44df-9568-bd1f8039aa54",
+     "Launch"
+    ],
+    [
+     1,
+     "bb27bfdf-fe8d-45bd-ad62-8118dce06eda",
+     "Rewind"
+    ],
+    [
+     1,
+     "686cce6e-18ec-45b0-8d2e-74fa353a905e",
+     "Tolarian Winds"
+    ],
+    [
+     1,
+     "715d0777-4d36-463b-9102-6bb6bb00b7e9",
+     "Turnabout"
+    ],
+    [
+     1,
+     "128304af-4555-4276-bf26-638017beb3ff",
+     "Aura Flux"
+    ],
+    [
+     1,
+     "4fa46972-d953-4328-9c31-96e134234133",
+     "Bouncing Beebles"
+    ],
+    [
+     1,
+     "16e015b2-f8a3-4b1a-80be-58a8f5fb5e8c",
+     "Frantic Search"
+    ],
+    [
+     1,
+     "496999a7-a82a-45ea-9c4e-1b6aabc781cd",
+     "Rebuild"
+    ],
+    [
+     1,
+     "6e06b5cc-444c-49c9-b08a-81ef8d97c9ab",
+     "Yavimaya Scion"
+    ],
+    [
+     1,
+     "1c350891-8810-4c14-b8ea-84486864637b",
+     "Mark of Fury"
+    ],
+    [
+     1,
+     "3c7f2b29-9f42-41ab-a2d4-7a450fb0242d",
+     "Bubbling Muck"
+    ],
+    [
+     1,
+     "78a9cb8d-52bb-4182-ad7d-e4f8f0bb9797",
+     "Dying Wail"
+    ],
+    [
+     2,
+     "b723fcec-f208-4397-a178-e1e47b729cf1",
+     "Metathran Soldier"
+    ],
+    [
+     1,
+     "f0ae687a-7222-4521-a514-ba10373fed7e",
+     "Rescue"
+    ],
+    [
+     1,
+     "8162730e-2573-4bc0-827f-5b7b3dbf3bff",
+     "Telepathic Spies"
+    ],
+    [
+     1,
+     "9cdf840d-314e-46ef-9c04-74f145d9e65b",
+     "Thorn Elemental"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9191&d=252651&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 25,
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "dave-humpherys"
+  },
+  {
+   "player": "Rob Dougherty",
+   "placing": 1,
+   "archetype": "1999 Pro Tour Washington, D.C.: Red / Green",
+   "format": "Limited",
+   "title": "1999 Pro Tour Washington, D.C.: Red / Green",
+   "main": [
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "495fc654-7986-4d76-9d5c-bc1484e98de2",
+     "Yavimaya Enchantress"
+    ],
+    [
+     1,
+     "23b36aef-961f-4a78-9652-8594ad73102e",
+     "Plow Under"
+    ],
+    [
+     1,
+     "c6921cfe-48f9-4378-b145-d9b430c2aaf6",
+     "Gamekeeper"
+    ],
+    [
+     1,
+     "a95aa9ba-fa61-4a3d-a493-1ea790bd20ad",
+     "Hulking Ogre"
+    ],
+    [
+     1,
+     "29781b19-0917-4d8f-abe3-df0b7e96d8a6",
+     "Goblin Gardener"
+    ],
+    [
+     1,
+     "50cf702b-5647-415e-b9a8-56fa0e50da6d",
+     "Colos Yearling"
+    ],
+    [
+     1,
+     "667c39bc-92d6-4fee-bced-95f0e1f21455",
+     "Pygmy Pyrosaur"
+    ],
+    [
+     1,
+     "7366374a-db19-4fb0-9c35-a6e466a9bbc3",
+     "Parch"
+    ],
+    [
+     1,
+     "cd5bc95d-4915-4c5a-9b57-2730adf69797",
+     "Molten Hydra"
+    ],
+    [
+     1,
+     "3e792338-4a21-4a06-ad94-39931118e06c",
+     "Ghitu Fire-Eater"
+    ],
+    [
+     1,
+     "6e06b5cc-444c-49c9-b08a-81ef8d97c9ab",
+     "Yavimaya Scion"
+    ],
+    [
+     1,
+     "61ce6ec1-79d8-4dc9-ab2d-1623ed1459c1",
+     "Wing Snare"
+    ],
+    [
+     2,
+     "9d2d6479-531c-4ce1-b52b-00e36fa63b64",
+     "Rancor"
+    ],
+    [
+     1,
+     "5ddcc7a5-c869-49fd-baa1-ab5f5f456f90",
+     "Bloated Toad"
+    ],
+    [
+     1,
+     "8f788188-d901-44f3-9fec-e2e5d0263140",
+     "Winding Wurm"
+    ],
+    [
+     1,
+     "711cda97-bf57-4b22-b9c1-854ef448d27a",
+     "Wild Dogs"
+    ],
+    [
+     1,
+     "70a2b5ea-dae4-46e8-87eb-8c8d8dfb242b",
+     "Pouncing Jaguar"
+    ],
+    [
+     1,
+     "d3bac8b8-0b2a-4c67-b087-7a0bf1359468",
+     "Cave Tiger"
+    ],
+    [
+     1,
+     "a3090daf-26d9-4ba5-9fa3-42bd128e229d",
+     "Blanchwood Treefolk"
+    ],
+    [
+     1,
+     "80e08ee2-4272-4783-9a0d-90079600b594",
+     "Argothian Swine"
+    ],
+    [
+     1,
+     "be0fc708-b205-4307-85f3-f8fd1efd4cf6",
+     "Lightning Dragon"
+    ],
+    [
+     1,
+     null,
+     "Unknown Card"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "7c309759-e607-4bad-b615-f7c673e508ac",
+     "Rofellos's Gift"
+    ],
+    [
+     1,
+     "80875914-df4c-4b05-8c4d-658ff477c956",
+     "Momentum"
+    ],
+    [
+     1,
+     "4681bcc2-8a46-44cd-8b04-6ab140904dea",
+     "Compost"
+    ],
+    [
+     1,
+     "4066d4df-d98f-44cd-bf25-ebb5e9d9ddeb",
+     "Twisted Experiment"
+    ],
+    [
+     1,
+     "ccdd6376-9b74-4d13-9f80-87d0bd3d4a2a",
+     "Disease Carriers"
+    ],
+    [
+     1,
+     "d3b408e7-4d39-47a3-b00c-846903f8ae77",
+     "Trumpet Blast"
+    ],
+    [
+     1,
+     "a893bee3-ea5c-4619-a875-e4af6d4396fe",
+     "Incendiary"
+    ],
+    [
+     1,
+     "d52b72ff-a82d-430e-94c7-675c83b43e50",
+     "Braidwood Cup"
+    ],
+    [
+     1,
+     "b795ecfd-31ac-4a2a-9679-97b088932d93",
+     "Burst of Energy"
+    ],
+    [
+     1,
+     "cca29a9b-794f-4712-8e6c-36ce3da9cb8b",
+     "Angelic Curator"
+    ],
+    [
+     1,
+     "19e09405-3294-4f98-a18f-60cf0a8a2e4e",
+     "Granite Grip"
+    ],
+    [
+     1,
+     "73d0b29a-5b7a-4835-9bd4-5d00e685b851",
+     "Weatherseed Elf"
+    ],
+    [
+     1,
+     "3a225d39-c1f8-4ab0-98ec-dad63bf268db",
+     "Repopulate"
+    ],
+    [
+     1,
+     "e1096a98-a631-43f5-97d8-325001d608b3",
+     "Quicksilver Amulet"
+    ],
+    [
+     1,
+     "d53f4c24-8deb-485a-b03a-945211fdf10d",
+     "Lull"
+    ],
+    [
+     1,
+     "e3f4bc4c-e747-4bc1-bfba-4ecfa0a5d17f",
+     "Hawkeater Moth"
+    ],
+    [
+     1,
+     "c5a61e61-d5fe-41ef-afd6-ba5e0399b986",
+     "Gaea's Bounty"
+    ],
+    [
+     1,
+     "cf14d4e5-5965-45ad-97f7-26facf2884b5",
+     "Fertile Ground"
+    ],
+    [
+     1,
+     "0ad3b788-eb3d-4876-9c89-893429595e0e",
+     "Scrap"
+    ],
+    [
+     1,
+     "dc87b0a5-3d9d-44eb-b415-b022acd63cf1",
+     "Reflexes"
+    ],
+    [
+     1,
+     "fbe61f74-1b3c-4e12-8758-7029872c9ff1",
+     "Exhume"
+    ],
+    [
+     1,
+     "efef2d33-5354-4fce-880e-cb91fa60f730",
+     "Opal Gargoyle"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9191&d=252649&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 27,
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "rob-dougherty"
+  },
+  {
+   "player": "Darwin Kastle",
+   "placing": 1,
+   "archetype": "1999 Pro Tour Washington, D.C.: White / Red",
+   "format": "Limited",
+   "title": "1999 Pro Tour Washington, D.C.: White / Red",
+   "main": [
+    [
+     1,
+     "d2d41f12-18d8-473b-9308-3f02d7d791f0",
+     "Humble"
+    ],
+    [
+     1,
+     "eabcb1bd-5317-4e01-8f18-94f01c12c852",
+     "Opal Caryatid"
+    ],
+    [
+     1,
+     "4d979fbf-5009-47a1-8d77-b1ce80bbe90d",
+     "Sanctum Custodian"
+    ],
+    [
+     1,
+     "eb7fe094-2237-40c8-b831-93498c93b768",
+     "Sanctum Guardian"
+    ],
+    [
+     1,
+     "4fa30e29-94c1-4537-bebd-dc7124e4ef71",
+     "Silent Attendant"
+    ],
+    [
+     1,
+     "25cb5c86-83cd-4a06-b0d1-a0f6fc9158a6",
+     "Goblin Offensive"
+    ],
+    [
+     2,
+     "76ec76b9-da0f-4b9d-ad0a-d734052a5f2b",
+     "Heat Ray"
+    ],
+    [
+     1,
+     "cabf7953-0fac-4dbb-b3ae-05e85e02b3fc",
+     "Forbidding Watchtower"
+    ],
+    [
+     1,
+     "a08475a6-1fac-4a3f-b343-aed16a61bc16",
+     "Jhoira's Toolbox"
+    ],
+    [
+     1,
+     "e5f04e8a-e9ae-4f00-8ada-f63b3454ed30",
+     "Defender of Chaos"
+    ],
+    [
+     1,
+     "7366374a-db19-4fb0-9c35-a6e466a9bbc3",
+     "Parch"
+    ],
+    [
+     1,
+     "d9c9b933-74f4-4898-bbb8-2da76b86ccda",
+     "Viashino Bey"
+    ],
+    [
+     1,
+     "656513cf-1bf0-431e-8d3a-2d1ec79d0bec",
+     "Defender of Law"
+    ],
+    [
+     1,
+     "70ebd18a-c878-4a93-b7c4-3f7a2aa65f5e",
+     "Expendable Troops"
+    ],
+    [
+     1,
+     "82bccc9f-f700-4f1f-b89e-bea63d973161",
+     "Planar Collapse"
+    ],
+    [
+     1,
+     "50cf702b-5647-415e-b9a8-56fa0e50da6d",
+     "Colos Yearling"
+    ],
+    [
+     1,
+     "29781b19-0917-4d8f-abe3-df0b7e96d8a6",
+     "Goblin Gardener"
+    ],
+    [
+     1,
+     "0aa7bd6a-0a8d-4413-a9e8-b7a459300841",
+     "Keldon Vandals"
+    ],
+    [
+     1,
+     "ab9ad5e2-2bf3-450d-9d5c-c7280d368e10",
+     "Capashen Templar"
+    ],
+    [
+     1,
+     "730809d7-cb8c-495c-8972-7e85b967358e",
+     "Field Surgeon"
+    ],
+    [
+     1,
+     "176eeafd-0482-4fa4-9174-10f8b9494d9b",
+     "Tormented Angel"
+    ],
+    [
+     2,
+     "a59897cb-7ead-494a-a1d0-c9baf79bf18b",
+     "Wall of Glare"
+    ],
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     8,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "6f214a42-e38f-4923-8afc-832efdde7975",
+     "Rune of Protection: White"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "cad05528-917b-4296-9d23-ba9433612709",
+     "Mana Leech"
+    ],
+    [
+     1,
+     "7454e2cf-5ef2-4623-bac7-c375fd230595",
+     "Unworthy Dead"
+    ],
+    [
+     1,
+     "1b553ed4-12eb-4a53-8e1f-d47ec92b1d65",
+     "Fiery Mantle"
+    ],
+    [
+     1,
+     "04cc9d99-69a9-499b-91bc-f2f30d217bdd",
+     "Lay Waste"
+    ],
+    [
+     1,
+     "42b44108-4a03-4333-bf5a-e42493f4d5e4",
+     "Outmaneuver"
+    ],
+    [
+     1,
+     "4f5eaf5a-dd52-4d48-91b5-d48763d13159",
+     "Vigilant Drake"
+    ],
+    [
+     2,
+     "28b46183-c62f-47b1-9fee-3ba148202cab",
+     "Crop Rotation"
+    ],
+    [
+     1,
+     "667c39bc-92d6-4fee-bced-95f0e1f21455",
+     "Pygmy Pyrosaur"
+    ],
+    [
+     1,
+     "c2ceb15c-5d02-4cf4-a7c9-c1a40b7ca667",
+     "Erase"
+    ],
+    [
+     1,
+     "0517f736-e6eb-4fdb-8288-e0c8a9a44379",
+     "Peace and Quiet"
+    ],
+    [
+     1,
+     "78a9cb8d-52bb-4182-ad7d-e4f8f0bb9797",
+     "Dying Wail"
+    ],
+    [
+     1,
+     "64c88c94-3a9d-4fd4-b58c-4d2167c2b8d5",
+     "Brine Seer"
+    ],
+    [
+     1,
+     "255131a2-616c-4c8d-a36a-14e5b5ab345e",
+     "Quash"
+    ],
+    [
+     1,
+     "75510429-41bb-409e-b6fe-04a8bb174c6b",
+     "Capashen Standard"
+    ],
+    [
+     1,
+     "3a532c2b-a08c-46ab-86f7-c6dee0d6985f",
+     "Scent of Jasmine"
+    ],
+    [
+     2,
+     "7b094a2b-2b69-4a9b-9829-c1aabc53f75e",
+     "Solidarity"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9191&d=252650&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 20,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "darwin-kastle"
+  },
+  {
+   "player": "Alan Comer",
+   "placing": 2,
+   "archetype": "1999 Pro Tour Washington, D.C.: Blue / Black",
+   "format": "Limited",
+   "title": "1999 Pro Tour Washington, D.C.: Blue / Black",
+   "main": [
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "2a70f3d7-9b5c-455e-8c4b-55870d77bd7d",
+     "Kingfisher"
+    ],
+    [
+     1,
+     "8186fd80-015f-470c-9e1c-cbf45764a057",
+     "Soul Feast"
+    ],
+    [
+     1,
+     "82875793-b264-4ceb-8525-ef3b6d086072",
+     "Slinking Skirge"
+    ],
+    [
+     1,
+     "2fa1bbfd-92b5-482c-b32d-4cdc286474c4",
+     "Ravenous Rats"
+    ],
+    [
+     1,
+     "1eb6c28d-ebac-4016-ad07-c90081ee4983",
+     "Phyrexian Monitor"
+    ],
+    [
+     1,
+     "ccdd6376-9b74-4d13-9f80-87d0bd3d4a2a",
+     "Disease Carriers"
+    ],
+    [
+     1,
+     "09b41783-0583-4486-99e8-3f8a11ae37fd",
+     "Chime of Night"
+    ],
+    [
+     1,
+     "4f5eaf5a-dd52-4d48-91b5-d48763d13159",
+     "Vigilant Drake"
+    ],
+    [
+     2,
+     "941a0e8d-c407-476b-9d0e-cffc1f8c6003",
+     "Thornwind Faeries"
+    ],
+    [
+     1,
+     "9078db26-3a54-4a11-9aae-e45c38da7226",
+     "Miscalculation"
+    ],
+    [
+     1,
+     "070d82db-0851-4f6d-8bf7-1a79c4c2cfee",
+     "Sick and Tired"
+    ],
+    [
+     3,
+     "7d5e4033-bd58-4854-b9d3-a440240995ee",
+     "Phyrexian Broodlings"
+    ],
+    [
+     1,
+     "b8ae71b3-8ee7-49a0-87ea-7e938166ccb3",
+     "Ravenous Skirge"
+    ],
+    [
+     1,
+     "748c2723-dc59-4aa7-9667-d4679448c8b6",
+     "Phyrexian Ghoul"
+    ],
+    [
+     2,
+     "16aa2e9e-bfe8-4b40-a1db-bb1da2ede849",
+     "Hollow Dogs"
+    ],
+    [
+     1,
+     "bb27bfdf-fe8d-45bd-ad62-8118dce06eda",
+     "Rewind"
+    ],
+    [
+     1,
+     "39412e6d-2837-4729-abf9-e64a5ba87e40",
+     "Power Sink"
+    ],
+    [
+     1,
+     "3a2bb47d-228d-499e-a34b-9e10d99e9b2c",
+     "Fog Bank"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "1c350891-8810-4c14-b8ea-84486864637b",
+     "Mark of Fury"
+    ],
+    [
+     1,
+     "88079144-8d8e-4f98-9bee-3762540c94ca",
+     "Thran Foundry"
+    ],
+    [
+     1,
+     "b13f97b3-56ae-4131-a93b-b162c8ff7cca",
+     "Caltrops"
+    ],
+    [
+     1,
+     "151388a4-a24b-4089-a323-e7c1d5e6490a",
+     "Slow Motion"
+    ],
+    [
+     1,
+     "adc1f3b4-cce7-42c9-a208-dbab1d1924f5",
+     "Cloud of Faeries"
+    ],
+    [
+     1,
+     "4fa46972-d953-4328-9c31-96e134234133",
+     "Bouncing Beebles"
+    ],
+    [
+     2,
+     "128304af-4555-4276-bf26-638017beb3ff",
+     "Aura Flux"
+    ],
+    [
+     1,
+     "eaaa3e41-dbf6-43ae-b65e-e1502ba4fa0b",
+     "Sleeper's Guile"
+    ],
+    [
+     1,
+     "069be6a0-9545-4fdc-ad40-957fe307db7a",
+     "Shivan Hellkite"
+    ],
+    [
+     1,
+     "145737a7-c597-4dec-b752-207c2d0501e3",
+     "Goblin Matron"
+    ],
+    [
+     1,
+     "dbde53c1-c6b7-4775-87d3-e95166392e60",
+     "Reclusive Wight"
+    ],
+    [
+     1,
+     "d64a51be-2dd1-485f-98fa-c93d4c296e68",
+     "Carrion Beetles"
+    ],
+    [
+     1,
+     "2029954b-6fa7-40d7-bb19-d7534c62be5d",
+     "Cackling Fiend"
+    ],
+    [
+     1,
+     "7fa1eca4-0db1-446b-b3cb-15a619ffa97b",
+     "Spire Owl"
+    ],
+    [
+     1,
+     "6ff1e793-1569-4887-b6bb-d9855c5e8a26",
+     "Curfew"
+    ],
+    [
+     1,
+     "b027302f-80c2-441d-a9fd-bbe64bf5cf8a",
+     "Rune of Protection: Black"
+    ],
+    [
+     1,
+     "2c526c61-6cdb-440c-b4c8-b6d1503cef73",
+     "Squirming Mass"
+    ],
+    [
+     1,
+     "c22b5968-adea-4f74-877d-8ac2ee452769",
+     "Scent of Brine"
+    ],
+    [
+     1,
+     "9e9aea99-1eee-4bb6-9043-a1ac2884d071",
+     "Elvish Lookout"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9191&d=252646&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 20,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "alan-comer"
+  },
+  {
+   "player": "Brian Selden",
+   "placing": 2,
+   "archetype": "1999 Pro Tour Washington, D.C.: Green / White",
+   "format": "Limited",
+   "title": "1999 Pro Tour Washington, D.C.: Green / White",
+   "main": [
+    [
+     1,
+     "c6eb2814-0021-4308-ad44-6c8cc59b0d1c",
+     "Drifting Meadow"
+    ],
+    [
+     1,
+     "0547e426-e23e-4c60-ba6b-cfd4b5ff8485",
+     "Mobile Fort"
+    ],
+    [
+     1,
+     "d0783be9-e518-431a-8e71-121610da50e1",
+     "Clear"
+    ],
+    [
+     1,
+     "a4689767-46c3-42ab-af27-5877e226bc05",
+     "Disciple of Law"
+    ],
+    [
+     1,
+     "efef2d33-5354-4fce-880e-cb91fa60f730",
+     "Opal Gargoyle"
+    ],
+    [
+     1,
+     "5f5e0b10-c8cf-450c-bfd3-bcb0528ec330",
+     "Pacifism"
+    ],
+    [
+     2,
+     "81a5ac8d-b904-4755-a5bc-650e95f4138f",
+     "Pegasus Charger"
+    ],
+    [
+     1,
+     "94674840-c73c-4659-80b9-11140d1deaa3",
+     "Shimmering Barrier"
+    ],
+    [
+     1,
+     "cabf7953-0fac-4dbb-b3ae-05e85e02b3fc",
+     "Forbidding Watchtower"
+    ],
+    [
+     1,
+     "eb9c9a34-88a8-4afe-a053-806f6b29834f",
+     "Memory Jar"
+    ],
+    [
+     1,
+     "963de959-848d-48df-90fa-88a6d988b9fe",
+     "Ticking Gnomes"
+    ],
+    [
+     1,
+     "158f4e87-60f1-43c1-b03d-9bbe4b824b39",
+     "Simian Grunts"
+    ],
+    [
+     1,
+     "656513cf-1bf0-431e-8d3a-2d1ec79d0bec",
+     "Defender of Law"
+    ],
+    [
+     1,
+     "f57901c2-80c6-49d6-8de3-c96aaeb72bbf",
+     "Devout Harpist"
+    ],
+    [
+     1,
+     "c2ceb15c-5d02-4cf4-a7c9-c1a40b7ca667",
+     "Erase"
+    ],
+    [
+     1,
+     "506ea048-aca5-439a-a5b5-059ddda0672a",
+     "Hope and Glory"
+    ],
+    [
+     1,
+     "dc0decb9-32da-47aa-a51a-0d9c623c534a",
+     "Iron Will"
+    ],
+    [
+     1,
+     "85fd04e9-b39c-4ce0-97a1-58f9670a298f",
+     "Radiant's Judgment"
+    ],
+    [
+     2,
+     "e295d207-128f-419a-866a-c9ac6248c199",
+     "Capashen Knight"
+    ],
+    [
+     1,
+     "fa8f3827-8cd9-4896-ab0c-26fecacceb40",
+     "Fend Off"
+    ],
+    [
+     1,
+     "2fc7740a-dfa4-4279-8822-3f7c93e6b685",
+     "Sanctimony"
+    ],
+    [
+     2,
+     "176eeafd-0482-4fa4-9174-10f8b9494d9b",
+     "Tormented Angel"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     12,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "6c31f06d-bf02-48a7-9c17-be2a226b8eae",
+     "Thran Turbine"
+    ],
+    [
+     1,
+     "585a1c82-8a6c-4770-be9c-3a4916b74a9f",
+     "Power Taint"
+    ],
+    [
+     1,
+     "bdc3ff35-f8d8-477d-b042-94a9f8ed7243",
+     "Veiled Crocodile"
+    ],
+    [
+     1,
+     "eaa0c6c2-eee5-443a-867f-ab77b995b6ef",
+     "Hush"
+    ],
+    [
+     1,
+     "35069cdb-e5bd-4224-a1a8-b329054e003b",
+     "Rejuvenate"
+    ],
+    [
+     1,
+     "238b270c-152a-48e5-a955-65f5cb80c174",
+     "Vernal Bloom"
+    ],
+    [
+     1,
+     "58511cb8-348d-409e-8fd6-772be20e57cd",
+     "Silk Net"
+    ],
+    [
+     1,
+     "667c39bc-92d6-4fee-bced-95f0e1f21455",
+     "Pygmy Pyrosaur"
+    ],
+    [
+     1,
+     "0517f736-e6eb-4fdb-8288-e0c8a9a44379",
+     "Peace and Quiet"
+    ],
+    [
+     1,
+     "97bdfbe0-7048-4157-8a58-5b17410750ab",
+     "Tragic Poet"
+    ],
+    [
+     2,
+     "b13f97b3-56ae-4131-a93b-b162c8ff7cca",
+     "Caltrops"
+    ],
+    [
+     1,
+     "cfec9d17-2d11-4b89-8b30-84bd25a38466",
+     "Goblin Masons"
+    ],
+    [
+     1,
+     "3c7f2b29-9f42-41ab-a2d4-7a450fb0242d",
+     "Bubbling Muck"
+    ],
+    [
+     1,
+     "8162730e-2573-4bc0-827f-5b7b3dbf3bff",
+     "Telepathic Spies"
+    ],
+    [
+     1,
+     "86ab4400-fbdd-4c18-a893-441286a9d7d0",
+     "Goliath Beetle"
+    ],
+    [
+     1,
+     "421c661a-24d9-4797-b538-2a4243825628",
+     "Magnify"
+    ],
+    [
+     1,
+     "59489b46-9d02-4f3c-bcd0-884e7605e9a5",
+     "Opalescence"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9191&d=252648&f=LI",
+   "source": "MTGTop8",
+   "n_main": 42,
+   "n_side": 18,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "brian-selden"
+  },
+  {
+   "player": "Kurt Burgner",
+   "placing": 2,
+   "archetype": "1999 Pro Tour Washington, D.C.: Red / Green",
+   "format": "Limited",
+   "title": "1999 Pro Tour Washington, D.C.: Red / Green",
+   "main": [
+    [
+     9,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "15163c99-9388-4225-b707-4e057b2adfbc",
+     "Plated Spider"
+    ],
+    [
+     1,
+     "4b1614fd-2810-4d4d-a0d6-934f27adbe65",
+     "Marker Beetles"
+    ],
+    [
+     1,
+     "26eb7ee3-c0b6-4be0-bc80-92952f55a6f9",
+     "Emperor Crocodile"
+    ],
+    [
+     1,
+     "ff50d002-834e-4b5e-8db0-b0c8b4efb21f",
+     "Scent of Cinder"
+    ],
+    [
+     1,
+     "1600b361-9298-49f0-8925-4c1aad363e1b",
+     "Keldon Champion"
+    ],
+    [
+     1,
+     "8a9d6a30-e2c2-4da5-ad3b-d64fb2b5543c",
+     "Flame Jet"
+    ],
+    [
+     1,
+     "d9c9b933-74f4-4898-bbb8-2da76b86ccda",
+     "Viashino Bey"
+    ],
+    [
+     1,
+     "39eb4062-68a0-4f64-a9cc-79be87fd8173",
+     "Sluggishness"
+    ],
+    [
+     1,
+     "457bee4c-2332-440c-9336-36f6a69614f9",
+     "Goblin Medics"
+    ],
+    [
+     1,
+     "0439df39-0324-4110-b3f4-4a32393021de",
+     "Ghitu War Cry"
+    ],
+    [
+     1,
+     "93514874-41e8-49e7-8935-d06e852dd1e3",
+     "Yavimaya Wurm"
+    ],
+    [
+     1,
+     "fac9ff8d-8342-4099-b224-d48a044bcc9a",
+     "Yavimaya Granger"
+    ],
+    [
+     1,
+     "d08725e6-ed9a-4c82-89d4-0dd037c376f6",
+     "Multani's Acolyte"
+    ],
+    [
+     1,
+     "b3b8fe34-4f69-4555-bcac-04563d02c99f",
+     "Thran War Machine"
+    ],
+    [
+     1,
+     "eb9c9a34-88a8-4afe-a053-806f6b29834f",
+     "Memory Jar"
+    ],
+    [
+     1,
+     "787b494b-731b-4e99-8e46-157bc86f6eea",
+     "Symbiosis"
+    ],
+    [
+     1,
+     "3a198a16-17b9-481e-b516-5bc945c7e247",
+     "Priest of Titania"
+    ],
+    [
+     1,
+     "b44e3f2e-3185-40d5-b50c-d3a1e473120c",
+     "Gaea's Embrace"
+    ],
+    [
+     1,
+     "846c0867-6f0e-4e44-8f45-8f9720b62065",
+     "Cradle Guard"
+    ],
+    [
+     1,
+     "c6d0f1bc-b82a-4e64-a4bc-11ad3f54c71a",
+     "Acridian"
+    ],
+    [
+     1,
+     "59fb1640-d8ed-476a-a78d-91d60b6faac5",
+     "Goblin War Buggy"
+    ],
+    [
+     1,
+     "ed743b88-0866-4f88-9f30-d49d2cf36b99",
+     "Fault Line"
+    ],
+    [
+     1,
+     "5acc8b39-3c3e-4012-8cfd-ac3c2c4ca982",
+     "Arc Lightning"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "75510429-41bb-409e-b6fe-04a8bb174c6b",
+     "Capashen Standard"
+    ],
+    [
+     1,
+     "b6db81e5-b7ca-45dc-a72d-1ff12935a3e4",
+     "Scent of Ivy"
+    ],
+    [
+     1,
+     "421c661a-24d9-4797-b538-2a4243825628",
+     "Magnify"
+    ],
+    [
+     1,
+     "f0ae687a-7222-4521-a514-ba10373fed7e",
+     "Rescue"
+    ],
+    [
+     1,
+     "255131a2-616c-4c8d-a36a-14e5b5ab345e",
+     "Quash"
+    ],
+    [
+     1,
+     "d3b408e7-4d39-47a3-b00c-846903f8ae77",
+     "Trumpet Blast"
+    ],
+    [
+     1,
+     "131d2b70-959d-4814-b0c8-38031f141718",
+     "Sowing Salt"
+    ],
+    [
+     1,
+     "1c350891-8810-4c14-b8ea-84486864637b",
+     "Mark of Fury"
+    ],
+    [
+     1,
+     "0aa7bd6a-0a8d-4413-a9e8-b7a459300841",
+     "Keldon Vandals"
+    ],
+    [
+     1,
+     "b795ecfd-31ac-4a2a-9679-97b088932d93",
+     "Burst of Energy"
+    ],
+    [
+     1,
+     "387b6b07-a283-412d-94c3-f7f1dc76e858",
+     "Lava Axe"
+    ],
+    [
+     1,
+     "68a6fd00-9cb0-4518-97aa-b7f475da58c1",
+     "Treefolk Mystic"
+    ],
+    [
+     1,
+     "254878f0-be90-4653-a395-0c41258fceaf",
+     "Tinker"
+    ],
+    [
+     2,
+     "7bb5c5af-6943-4958-a666-0c322d5b9f33",
+     "Swat"
+    ],
+    [
+     1,
+     "f4d17f41-efd6-4173-ab6e-28b6fbcee10d",
+     "Viashino Weaponsmith"
+    ],
+    [
+     1,
+     "cc3abacc-6643-49c5-8df8-5b56ab20fba5",
+     "Headlong Rush"
+    ],
+    [
+     1,
+     "1b553ed4-12eb-4a53-8e1f-d47ec92b1d65",
+     "Fiery Mantle"
+    ],
+    [
+     1,
+     "4576cc5b-7b3a-41a7-9b84-acadf2d4adf5",
+     "Dromosaur"
+    ],
+    [
+     1,
+     "994e27e1-0bff-47c9-a1e6-b9e3ae4ffb1e",
+     "Planar Void"
+    ],
+    [
+     1,
+     "53f7c868-b03e-4fc2-8dcf-a75bbfa3272b",
+     "Dark Ritual"
+    ],
+    [
+     1,
+     "74315869-46e3-43a2-abc0-d86d0a70d343",
+     "Disruptive Student"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9191&d=252647&f=LI",
+   "source": "MTGTop8",
+   "n_main": 41,
+   "n_side": 22,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "kurt-burgner"
+  },
+  {
+   "player": "Jon Finkel",
+   "placing": 3,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Jon Finkel's deck",
+   "main": [
+    [
+     1,
+     "be09e83f-6486-4f42-8d2e-416cb95173f9",
+     "Smoldering Crater"
+    ],
+    [
+     1,
+     "6b8183bb-20c4-4d45-b944-508a6a874bb3",
+     "Citanul Flute"
+    ],
+    [
+     1,
+     "76ec76b9-da0f-4b9d-ad0a-d734052a5f2b",
+     "Heat Ray"
+    ],
+    [
+     1,
+     "0ad3b788-eb3d-4876-9c89-893429595e0e",
+     "Scrap"
+    ],
+    [
+     1,
+     "c6d0f1bc-b82a-4e64-a4bc-11ad3f54c71a",
+     "Acridian"
+    ],
+    [
+     1,
+     "80e08ee2-4272-4783-9a0d-90079600b594",
+     "Argothian Swine"
+    ],
+    [
+     1,
+     "3a198a16-17b9-481e-b516-5bc945c7e247",
+     "Priest of Titania"
+    ],
+    [
+     1,
+     "9cc02c16-8cf9-4ac7-9475-231c27121968",
+     "Ghitu Encampment"
+    ],
+    [
+     2,
+     "93514874-41e8-49e7-8935-d06e852dd1e3",
+     "Yavimaya Wurm"
+    ],
+    [
+     1,
+     "e5f04e8a-e9ae-4f00-8ada-f63b3454ed30",
+     "Defender of Chaos"
+    ],
+    [
+     1,
+     "8e2b5f90-e405-4b24-a71a-0988c37cf67a",
+     "Ghitu Slinger"
+    ],
+    [
+     2,
+     "387b6b07-a283-412d-94c3-f7f1dc76e858",
+     "Lava Axe"
+    ],
+    [
+     1,
+     "7366374a-db19-4fb0-9c35-a6e466a9bbc3",
+     "Parch"
+    ],
+    [
+     1,
+     "667c39bc-92d6-4fee-bced-95f0e1f21455",
+     "Pygmy Pyrosaur"
+    ],
+    [
+     1,
+     "d9c9b933-74f4-4898-bbb8-2da76b86ccda",
+     "Viashino Bey"
+    ],
+    [
+     1,
+     "57bea272-5b38-444e-acc2-6104af2ece22",
+     "Mantis Engine"
+    ],
+    [
+     1,
+     "8a9d6a30-e2c2-4da5-ad3b-d64fb2b5543c",
+     "Flame Jet"
+    ],
+    [
+     1,
+     "cfec9d17-2d11-4b89-8b30-84bd25a38466",
+     "Goblin Masons"
+    ],
+    [
+     1,
+     "ff50d002-834e-4b5e-8db0-b0c8b4efb21f",
+     "Scent of Cinder"
+    ],
+    [
+     1,
+     "5f12134c-d626-4a5e-8653-700681a491fc",
+     "Ancient Silverback"
+    ],
+    [
+     1,
+     "26eb7ee3-c0b6-4be0-bc80-92952f55a6f9",
+     "Emperor Crocodile"
+    ],
+    [
+     1,
+     "babcc551-39bb-4b1c-92a0-e60b236a59b2",
+     "Heart Warden"
+    ],
+    [
+     1,
+     "4b1614fd-2810-4d4d-a0d6-934f27adbe65",
+     "Marker Beetles"
+    ],
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "7f4ceca9-0f55-4fa6-8e64-befbc4303d4e",
+     "Disciple of Grace"
+    ],
+    [
+     1,
+     "0c7239bf-dc8a-4d79-867e-7a4225568c49",
+     "Seasoned Marshal"
+    ],
+    [
+     1,
+     "c43ce30a-0346-479d-8dbc-56c3872ff82a",
+     "Great Whale"
+    ],
+    [
+     1,
+     "7d6e5a88-a7fd-466c-a9f8-5015e3400176",
+     "Sandbar Merfolk"
+    ],
+    [
+     1,
+     "2f8b07ef-9d00-4eb6-a395-b5033aa3f80e",
+     "Zephid's Embrace"
+    ],
+    [
+     1,
+     "7832b90a-23b9-448c-9019-8ee2e8dfab31",
+     "Elvish Herder"
+    ],
+    [
+     1,
+     "b0709570-a145-4c3c-ba56-f06d25753855",
+     "Hidden Spider"
+    ],
+    [
+     1,
+     "a1ee715e-bab5-4edc-89ba-610cf71bb048",
+     "Venomous Fangs"
+    ],
+    [
+     2,
+     "68a6fd00-9cb0-4518-97aa-b7f475da58c1",
+     "Treefolk Mystic"
+    ],
+    [
+     1,
+     "cdd8d7cf-28f2-4a4d-a373-40d48bff615b",
+     "Last-Ditch Effort"
+    ],
+    [
+     1,
+     "f57901c2-80c6-49d6-8de3-c96aaeb72bbf",
+     "Devout Harpist"
+    ],
+    [
+     1,
+     "bf7710cb-70cb-42fb-b840-cc4f385daa7a",
+     "Covetous Dragon"
+    ],
+    [
+     1,
+     "29781b19-0917-4d8f-abe3-df0b7e96d8a6",
+     "Goblin Gardener"
+    ],
+    [
+     1,
+     "f15761cf-2ac5-4458-957c-15badb1dda50",
+     "Landslide"
+    ],
+    [
+     1,
+     "d3b408e7-4d39-47a3-b00c-846903f8ae77",
+     "Trumpet Blast"
+    ],
+    [
+     1,
+     "562f7f99-ee67-4a14-b5e2-1a4ae710726d",
+     "Wake of Destruction"
+    ],
+    [
+     1,
+     "aef07e62-ac7f-4a5b-9732-136052d88a06",
+     "Taunting Elf"
+    ],
+    [
+     1,
+     "75510429-41bb-409e-b6fe-04a8bb174c6b",
+     "Capashen Standard"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20010810094912/http://www.wizards.com:80/sideboard/article.asp?x=PTDC9900/semidecks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 19,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "jon-finkel"
+  },
+  {
+   "player": "Daniel O'Mahoney-Schwartz",
+   "placing": 3,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Daniel O'Mahoney-Schwartz's deck",
+   "main": [
+    [
+     1,
+     "c6eb2814-0021-4308-ad44-6c8cc59b0d1c",
+     "Drifting Meadow"
+    ],
+    [
+     1,
+     "81a5ac8d-b904-4755-a5bc-650e95f4138f",
+     "Pegasus Charger"
+    ],
+    [
+     1,
+     "9b3f6b29-675a-4153-9582-03318851b20e",
+     "Rune of Protection: Red"
+    ],
+    [
+     1,
+     "4d979fbf-5009-47a1-8d77-b1ce80bbe90d",
+     "Sanctum Custodian"
+    ],
+    [
+     1,
+     "792d7818-ee5c-4254-b969-7b50f475c629",
+     "Hermetic Study"
+    ],
+    [
+     1,
+     "793f29ac-8a5d-49bf-91e8-a32f771268f3",
+     "Horseshoe Crab"
+    ],
+    [
+     1,
+     "f91a71b7-9bc0-4609-a312-ffede52dc0ad",
+     "Lilting Refrain"
+    ],
+    [
+     1,
+     "39412e6d-2837-4729-abf9-e64a5ba87e40",
+     "Power Sink"
+    ],
+    [
+     1,
+     "0c25f6b1-8fb3-4406-9605-0282d2dbbcec",
+     "Faerie Conclave"
+    ],
+    [
+     1,
+     "d137586f-83b0-40af-8100-443460b07ac0",
+     "Archivist"
+    ],
+    [
+     1,
+     "380b386f-90c8-45c5-a611-1ed6803b52d2",
+     "Intervene"
+    ],
+    [
+     1,
+     "9078db26-3a54-4a11-9aae-e45c38da7226",
+     "Miscalculation"
+    ],
+    [
+     1,
+     "151388a4-a24b-4089-a323-e7c1d5e6490a",
+     "Slow Motion"
+    ],
+    [
+     1,
+     "941a0e8d-c407-476b-9d0e-cffc1f8c6003",
+     "Thornwind Faeries"
+    ],
+    [
+     1,
+     "904b2caf-e083-4917-8841-95f48d90dc0c",
+     "Weatherseed Faeries"
+    ],
+    [
+     1,
+     "70ebd18a-c878-4a93-b7c4-3f7a2aa65f5e",
+     "Expendable Troops"
+    ],
+    [
+     1,
+     "75903c3b-2dbe-4662-b6a8-39599e49adde",
+     "Bubbling Beebles"
+    ],
+    [
+     1,
+     "c8a1b3dd-bc36-4d97-8f93-1151446f04e2",
+     "Metathran Elite"
+    ],
+    [
+     1,
+     "f0ae687a-7222-4521-a514-ba10373fed7e",
+     "Rescue"
+    ],
+    [
+     2,
+     "51b47053-d169-4627-982f-f29b8630d75f",
+     "Sigil of Sleep"
+    ],
+    [
+     2,
+     "e295d207-128f-419a-866a-c9ac6248c199",
+     "Capashen Knight"
+    ],
+    [
+     1,
+     "75510429-41bb-409e-b6fe-04a8bb174c6b",
+     "Capashen Standard"
+    ],
+    [
+     2,
+     "176eeafd-0482-4fa4-9174-10f8b9494d9b",
+     "Tormented Angel"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "34187c71-6033-4058-aadc-2bc266f762be",
+     "Serra's Sanctum"
+    ],
+    [
+     1,
+     "09aeea91-b1dc-443f-a509-4758f052c0a7",
+     "Voltaic Key"
+    ],
+    [
+     1,
+     "4ed27607-21a8-4bc3-997e-6d2242313f6d",
+     "Coral Merfolk"
+    ],
+    [
+     2,
+     "6ff1e793-1569-4887-b6bb-d9855c5e8a26",
+     "Curfew"
+    ],
+    [
+     1,
+     "7f11c830-fced-40db-8c02-b3c54f3e4372",
+     "Goblin Raider"
+    ],
+    [
+     1,
+     "bc01d36b-dea3-47d4-afdf-0dbbba7ca7b2",
+     "Shivan Raptor"
+    ],
+    [
+     1,
+     "229d6627-1292-4ae1-8849-b0f956fa6540",
+     "Grim Monolith"
+    ],
+    [
+     1,
+     "4fa46972-d953-4328-9c31-96e134234133",
+     "Bouncing Beebles"
+    ],
+    [
+     1,
+     "58511cb8-348d-409e-8fd6-772be20e57cd",
+     "Silk Net"
+    ],
+    [
+     1,
+     "73d0b29a-5b7a-4835-9bd4-5d00e685b851",
+     "Weatherseed Elf"
+    ],
+    [
+     1,
+     "cf0799f3-ef64-4fcc-924a-5265e52c9727",
+     "Impending Disaster"
+    ],
+    [
+     1,
+     "cca29a9b-794f-4712-8e6c-36ce3da9cb8b",
+     "Angelic Curator"
+    ],
+    [
+     1,
+     "dc0decb9-32da-47aa-a51a-0d9c623c534a",
+     "Iron Will"
+    ],
+    [
+     1,
+     "1c350891-8810-4c14-b8ea-84486864637b",
+     "Mark of Fury"
+    ],
+    [
+     1,
+     "3c7f2b29-9f42-41ab-a2d4-7a450fb0242d",
+     "Bubbling Muck"
+    ],
+    [
+     1,
+     "0a88dcb6-a391-408f-8bfc-7b5b2cc34267",
+     "Fatigue"
+    ],
+    [
+     2,
+     "75510429-41bb-409e-b6fe-04a8bb174c6b",
+     "Capashen Standard"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20010810094912/http://www.wizards.com:80/sideboard/article.asp?x=PTDC9900/semidecks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 19,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "daniel-o-mahoney-schwartz"
+  },
+  {
+   "player": "Steven O'Mahoney-Schwartz",
+   "placing": 3,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Steven O'Mahoney-Schwartz's deck",
+   "main": [
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "4b1fee86-360d-41d8-9238-eff216376732",
+     "Expunge"
+    ],
+    [
+     1,
+     "3ce8560d-dc68-4551-81c9-3a7b8d8da9a1",
+     "Looming Shade"
+    ],
+    [
+     1,
+     "dafe63ef-f3d6-45e7-877a-573da92ba85e",
+     "Pestilence"
+    ],
+    [
+     1,
+     "b8ae71b3-8ee7-49a0-87ea-7e938166ccb3",
+     "Ravenous Skirge"
+    ],
+    [
+     1,
+     "5208a5f2-eebe-4adc-8f29-543b60116817",
+     "Sicken"
+    ],
+    [
+     1,
+     "c8b49b28-d364-4cf0-a2a5-56f6f7dc1b22",
+     "Giant Cockroach"
+    ],
+    [
+     2,
+     "7d5e4033-bd58-4854-b9d3-a440240995ee",
+     "Phyrexian Broodlings"
+    ],
+    [
+     1,
+     "554de904-086c-428c-9f32-b0b2498a6fd5",
+     "Phyrexian Debaser"
+    ],
+    [
+     2,
+     "eaaa3e41-dbf6-43ae-b65e-e1502ba4fa0b",
+     "Sleeper's Guile"
+    ],
+    [
+     1,
+     "4e0b647a-6e1a-421b-bca9-8d5e346bda80",
+     "Unearth"
+    ],
+    [
+     1,
+     "c2ceb15c-5d02-4cf4-a7c9-c1a40b7ca667",
+     "Erase"
+    ],
+    [
+     1,
+     "60433b48-d27f-413c-905c-43839b1943f1",
+     "Mother of Runes"
+    ],
+    [
+     1,
+     "0d8c2d7b-7cce-4115-a3f8-18c23731544e",
+     "Brass Secretary"
+    ],
+    [
+     1,
+     "ccdd6376-9b74-4d13-9f80-87d0bd3d4a2a",
+     "Disease Carriers"
+    ],
+    [
+     1,
+     "a7cc69fd-0c67-44fc-be9d-d8f5b1bd54f5",
+     "Plague Dogs"
+    ],
+    [
+     3,
+     "82875793-b264-4ceb-8525-ef3b6d086072",
+     "Slinking Skirge"
+    ],
+    [
+     1,
+     "4066d4df-d98f-44cd-bf25-ebb5e9d9ddeb",
+     "Twisted Experiment"
+    ],
+    [
+     1,
+     "acab4fa9-d9ab-4a89-a50f-0cee9d7ca0c3",
+     "Archery Training"
+    ],
+    [
+     5,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     12,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "6f214a42-e38f-4923-8afc-832efdde7975",
+     "Rune of Protection: White"
+    ],
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "74315869-46e3-43a2-abc0-d86d0a70d343",
+     "Disruptive Student"
+    ],
+    [
+     1,
+     "cce17310-585d-4738-8d5b-bbad65008c37",
+     "Lingering Mirage"
+    ],
+    [
+     1,
+     "d93f82ce-0eed-45cc-a7b1-50fd4cbb6152",
+     "Priest of Gix"
+    ],
+    [
+     1,
+     "32dc847a-d8e9-4bc5-aa73-dfe69ff330a2",
+     "Goblin Cadets"
+    ],
+    [
+     1,
+     "213fbbdd-f1bc-4bba-9124-7b26e9a706c8",
+     "Goblin Lackey"
+    ],
+    [
+     1,
+     "59fb1640-d8ed-476a-a78d-91d60b6faac5",
+     "Goblin War Buggy"
+    ],
+    [
+     1,
+     "711cda97-bf57-4b22-b9c1-854ef448d27a",
+     "Wild Dogs"
+    ],
+    [
+     1,
+     "b331c5fa-cd97-4fd8-b1df-d2c9e6a5a854",
+     "Phyrexian Denouncer"
+    ],
+    [
+     1,
+     "42bbef66-967b-4922-8b2e-e57d1b8244bb",
+     "Tethered Skirge"
+    ],
+    [
+     1,
+     "128304af-4555-4276-bf26-638017beb3ff",
+     "Aura Flux"
+    ],
+    [
+     1,
+     "8a810017-06ac-4824-bc2f-a7d303d58ad7",
+     "About Face"
+    ],
+    [
+     1,
+     "457bee4c-2332-440c-9336-36f6a69614f9",
+     "Goblin Medics"
+    ],
+    [
+     1,
+     "0d3617c3-1526-40e6-bc90-6139b5d3e1f1",
+     "Opal Champion"
+    ],
+    [
+     1,
+     "95b10ca7-7360-4da5-bd93-686ae3051833",
+     "Carnival of Souls"
+    ],
+    [
+     1,
+     "0a88dcb6-a391-408f-8bfc-7b5b2cc34267",
+     "Fatigue"
+    ],
+    [
+     1,
+     "8162730e-2573-4bc0-827f-5b7b3dbf3bff",
+     "Telepathic Spies"
+    ],
+    [
+     1,
+     "4b1614fd-2810-4d4d-a0d6-934f27adbe65",
+     "Marker Beetles"
+    ],
+    [
+     1,
+     "80875914-df4c-4b05-8c4d-658ff477c956",
+     "Momentum"
+    ],
+    [
+     1,
+     "19ea326f-45ff-4bc0-a957-7d3f22dd8c6f",
+     "Flicker"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20010810094912/http://www.wizards.com:80/sideboard/article.asp?x=PTDC9900/semidecks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "steven-o-mahoney-schwartz"
+  },
+  {
+   "player": "Richard Jones",
+   "placing": 4,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Richard Jones's deck",
+   "main": [
+    [
+     1,
+     "be09e83f-6486-4f42-8d2e-416cb95173f9",
+     "Smoldering Crater"
+    ],
+    [
+     1,
+     "5acc8b39-3c3e-4012-8cfd-ac3c2c4ca982",
+     "Arc Lightning"
+    ],
+    [
+     1,
+     "c6d0f1bc-b82a-4e64-a4bc-11ad3f54c71a",
+     "Acridian"
+    ],
+    [
+     1,
+     "2ffc6372-f63b-4f32-8dd0-2d7938aeb412",
+     "Carpet of Flowers"
+    ],
+    [
+     1,
+     "e0de1c9b-f71f-4498-a968-d3c635cb4c5c",
+     "Elvish Lyrist"
+    ],
+    [
+     1,
+     "b99d6d51-3ead-4b81-8e0c-f458619ebb24",
+     "Gang of Elk"
+    ],
+    [
+     1,
+     "58511cb8-348d-409e-8fd6-772be20e57cd",
+     "Silk Net"
+    ],
+    [
+     1,
+     "68a6fd00-9cb0-4518-97aa-b7f475da58c1",
+     "Treefolk Mystic"
+    ],
+    [
+     1,
+     "fac9ff8d-8342-4099-b224-d48a044bcc9a",
+     "Yavimaya Granger"
+    ],
+    [
+     1,
+     "93514874-41e8-49e7-8935-d06e852dd1e3",
+     "Yavimaya Wurm"
+    ],
+    [
+     2,
+     "29781b19-0917-4d8f-abe3-df0b7e96d8a6",
+     "Goblin Gardener"
+    ],
+    [
+     1,
+     "a893bee3-ea5c-4619-a875-e4af6d4396fe",
+     "Incendiary"
+    ],
+    [
+     1,
+     "f24d5187-0f80-4528-bf44-03ae146f3551",
+     "Reckless Abandon"
+    ],
+    [
+     1,
+     "babcc551-39bb-4b1c-92a0-e60b236a59b2",
+     "Heart Warden"
+    ],
+    [
+     2,
+     "4b1614fd-2810-4d4d-a0d6-934f27adbe65",
+     "Marker Beetles"
+    ],
+    [
+     1,
+     "b233473d-d22b-45e4-9fe7-55d1170a788b",
+     "Multani's Decree"
+    ],
+    [
+     1,
+     "15163c99-9388-4225-b707-4e057b2adfbc",
+     "Plated Spider"
+    ],
+    [
+     2,
+     "aef07e62-ac7f-4a5b-9732-136052d88a06",
+     "Taunting Elf"
+    ],
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "57828973-df3d-4288-988d-147a3016120e",
+     "Wirecat"
+    ],
+    [
+     1,
+     "989a7353-8d3d-4ea2-ab5e-8535d95dddae",
+     "Serra Zealot"
+    ],
+    [
+     1,
+     "0534a514-2847-4dbc-8178-6a2886c75bf6",
+     "Goblin Spelunkers"
+    ],
+    [
+     1,
+     "02fde433-955d-49df-bd72-270b6feac9e7",
+     "Raze"
+    ],
+    [
+     1,
+     "2c34949d-0765-455d-9ef4-81bc162b48d9",
+     "Retromancer"
+    ],
+    [
+     1,
+     "0ad3b788-eb3d-4876-9c89-893429595e0e",
+     "Scrap"
+    ],
+    [
+     1,
+     "3e81c22e-52ec-4142-9a98-88681d04ce60",
+     "Viashino Outrider"
+    ],
+    [
+     1,
+     "ac7e317b-387c-403f-bcf1-403f96302f21",
+     "Viashino Runner"
+    ],
+    [
+     1,
+     "b57f06e4-da97-4473-9fbf-f66e9129502a",
+     "Argothian Elder"
+    ],
+    [
+     1,
+     "7832b90a-23b9-448c-9019-8ee2e8dfab31",
+     "Elvish Herder"
+    ],
+    [
+     1,
+     "eaaa3e41-dbf6-43ae-b65e-e1502ba4fa0b",
+     "Sleeper's Guile"
+    ],
+    [
+     1,
+     "f77dfcb6-72b0-4d50-8177-6f6c57a034b9",
+     "Lone Wolf"
+    ],
+    [
+     1,
+     "adad1be7-8d3d-4857-a3b0-be33db4c5746",
+     "Multani's Presence"
+    ],
+    [
+     1,
+     "73d0b29a-5b7a-4835-9bd4-5d00e685b851",
+     "Weatherseed Elf"
+    ],
+    [
+     1,
+     "457bee4c-2332-440c-9336-36f6a69614f9",
+     "Goblin Medics"
+    ],
+    [
+     1,
+     "e04552f4-41c1-40f3-996e-de796c9967e4",
+     "Rack and Ruin"
+    ],
+    [
+     1,
+     "b795ecfd-31ac-4a2a-9679-97b088932d93",
+     "Burst of Energy"
+    ],
+    [
+     1,
+     "03136fe1-17e2-4b1c-860a-dc6373c8fdb5",
+     "Storage Matrix"
+    ],
+    [
+     1,
+     "cb6b8ce3-9f9d-418c-94b0-c4469a254938",
+     "Wild Colos"
+    ],
+    [
+     1,
+     "9e9aea99-1eee-4bb6-9043-a1ac2884d071",
+     "Elvish Lookout"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20010810094912/http://www.wizards.com:80/sideboard/article.asp?x=PTDC9900/semidecks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 37,
+   "n_side": 20,
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "richard-jones"
+  },
+  {
+   "player": "Drew McLean",
+   "placing": 4,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Drew McLean's deck",
+   "main": [
+    [
+     1,
+     "771f5e29-b4d1-4466-8510-ce3f89ad7173",
+     "Chimeric Staff"
+    ],
+    [
+     1,
+     "efef2d33-5354-4fce-880e-cb91fa60f730",
+     "Opal Gargoyle"
+    ],
+    [
+     1,
+     "5f5e0b10-c8cf-450c-bfd3-bcb0528ec330",
+     "Pacifism"
+    ],
+    [
+     1,
+     "4d979fbf-5009-47a1-8d77-b1ce80bbe90d",
+     "Sanctum Custodian"
+    ],
+    [
+     1,
+     "e275cbfb-3d25-4189-84f0-3162eadc7d65",
+     "Diabolic Servitude"
+    ],
+    [
+     1,
+     "16aa2e9e-bfe8-4b40-a1db-bb1da2ede849",
+     "Hollow Dogs"
+    ],
+    [
+     1,
+     "5208a5f2-eebe-4adc-8f29-543b60116817",
+     "Sicken"
+    ],
+    [
+     1,
+     "fae1d5d9-a50e-423e-8692-3e41f39df081",
+     "Skittering Skirge"
+    ],
+    [
+     1,
+     "7454e2cf-5ef2-4623-bac7-c375fd230595",
+     "Unworthy Dead"
+    ],
+    [
+     1,
+     "a08475a6-1fac-4a3f-b343-aed16a61bc16",
+     "Jhoira's Toolbox"
+    ],
+    [
+     1,
+     "7d5e4033-bd58-4854-b9d3-a440240995ee",
+     "Phyrexian Broodlings"
+    ],
+    [
+     1,
+     "aff9e844-9e03-490b-b44f-10d385738cc6",
+     "Phyrexian Plaguelord"
+    ],
+    [
+     1,
+     "a8b3a35e-0172-4f7b-b50f-571e59d7ca5f",
+     "Cessation"
+    ],
+    [
+     2,
+     "f57901c2-80c6-49d6-8de3-c96aaeb72bbf",
+     "Devout Harpist"
+    ],
+    [
+     1,
+     "70ebd18a-c878-4a93-b7c4-3f7a2aa65f5e",
+     "Expendable Troops"
+    ],
+    [
+     2,
+     "0d3617c3-1526-40e6-bc90-6139b5d3e1f1",
+     "Opal Champion"
+    ],
+    [
+     1,
+     "97bdfbe0-7048-4157-8a58-5b17410750ab",
+     "Tragic Poet"
+    ],
+    [
+     1,
+     "4344abeb-47ab-4638-b50f-dd502f14c1af",
+     "Skittering Horror"
+    ],
+    [
+     1,
+     "8186fd80-015f-470c-9e1c-cbf45764a057",
+     "Soul Feast"
+    ],
+    [
+     1,
+     "4066d4df-d98f-44cd-bf25-ebb5e9d9ddeb",
+     "Twisted Experiment"
+    ],
+    [
+     1,
+     "acab4fa9-d9ab-4a89-a50f-0cee9d7ca0c3",
+     "Archery Training"
+    ],
+    [
+     1,
+     "fa8f3827-8cd9-4896-ab0c-26fecacceb40",
+     "Fend Off"
+    ],
+    [
+     9,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "c7fca3f3-b48e-4ac5-be31-ce7ae3c7432c",
+     "Rune of Protection: Green"
+    ],
+    [
+     1,
+     "6f214a42-e38f-4923-8afc-832efdde7975",
+     "Rune of Protection: White"
+    ],
+    [
+     1,
+     "5ea46ccf-5e36-4889-bf64-00d4f327e9b2",
+     "Attunement"
+    ],
+    [
+     1,
+     "686cce6e-18ec-45b0-8d2e-74fa353a905e",
+     "Tolarian Winds"
+    ],
+    [
+     1,
+     "69b5af09-b3e6-4abf-b62e-9199c4f43ba7",
+     "Bravado"
+    ],
+    [
+     1,
+     "5ab62b09-1135-4d22-866b-3a0d64228bf9",
+     "Destructive Urge"
+    ],
+    [
+     1,
+     "128304af-4555-4276-bf26-638017beb3ff",
+     "Aura Flux"
+    ],
+    [
+     1,
+     "3a225d39-c1f8-4ab0-98ec-dad63bf268db",
+     "Repopulate"
+    ],
+    [
+     1,
+     "93514874-41e8-49e7-8935-d06e852dd1e3",
+     "Yavimaya Wurm"
+    ],
+    [
+     1,
+     "457bee4c-2332-440c-9336-36f6a69614f9",
+     "Goblin Medics"
+    ],
+    [
+     1,
+     "b795ecfd-31ac-4a2a-9679-97b088932d93",
+     "Burst of Energy"
+    ],
+    [
+     1,
+     "88079144-8d8e-4f98-9bee-3762540c94ca",
+     "Thran Foundry"
+    ],
+    [
+     1,
+     "1600b361-9298-49f0-8925-4c1aad363e1b",
+     "Keldon Champion"
+    ],
+    [
+     1,
+     "3c7f2b29-9f42-41ab-a2d4-7a450fb0242d",
+     "Bubbling Muck"
+    ],
+    [
+     1,
+     "2c769dfc-79be-4fcb-840c-b72cafdd0a23",
+     "Rapid Decay"
+    ],
+    [
+     1,
+     "f7f76f39-a0de-4bda-86b6-0f291892fcec",
+     "Yawgmoth's Bargain"
+    ],
+    [
+     1,
+     "9e9aea99-1eee-4bb6-9043-a1ac2884d071",
+     "Elvish Lookout"
+    ],
+    [
+     1,
+     "b6db81e5-b7ca-45dc-a72d-1ff12935a3e4",
+     "Scent of Ivy"
+    ],
+    [
+     1,
+     "21474195-5d91-466d-8874-4818c900dea7",
+     "Mask of Law and Grace"
+    ],
+    [
+     1,
+     "7b094a2b-2b69-4a9b-9829-c1aabc53f75e",
+     "Solidarity"
+    ],
+    [
+     1,
+     "a59897cb-7ead-494a-a1d0-c9baf79bf18b",
+     "Wall of Glare"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20010810094912/http://www.wizards.com:80/sideboard/article.asp?x=PTDC9900/semidecks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 41,
+   "n_side": 24,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "drew-mclean"
+  },
+  {
+   "player": "Marc Aquino",
+   "placing": 4,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Marc Aquino's deck",
+   "main": [
+    [
+     1,
+     "7848e040-e1b4-4f81-922e-b1eca8fe4398",
+     "Hopping Automaton"
+    ],
+    [
+     1,
+     "d599a38c-7719-443e-bb59-55bd43a8fee6",
+     "Confiscate"
+    ],
+    [
+     1,
+     "4ed27607-21a8-4bc3-997e-6d2242313f6d",
+     "Coral Merfolk"
+    ],
+    [
+     1,
+     "8d8981df-4cdc-4fd4-acd8-095fa3281281",
+     "Pendrell Drake"
+    ],
+    [
+     1,
+     "fe902db2-3b1d-4266-88eb-307f878fc317",
+     "Pendrell Flux"
+    ],
+    [
+     1,
+     "3f487c8e-a923-4031-b0a7-04f778544fe0",
+     "Rescind"
+    ],
+    [
+     1,
+     "bb27bfdf-fe8d-45bd-ad62-8118dce06eda",
+     "Rewind"
+    ],
+    [
+     1,
+     "240e85d3-e495-4877-8609-4b4056c402f7",
+     "Victimize"
+    ],
+    [
+     1,
+     "f3bf22cf-0a6f-4fb6-ba82-63ce290308d6",
+     "Spawning Pool"
+    ],
+    [
+     1,
+     "41f58e06-5ce0-4b2d-a280-5bb3b6c56dfe",
+     "Fog of Gnats"
+    ],
+    [
+     1,
+     "c8b49b28-d364-4cf0-a2a5-56f6f7dc1b22",
+     "Giant Cockroach"
+    ],
+    [
+     1,
+     "43975c07-103c-4664-b7e6-55bb29d85183",
+     "Ostracize"
+    ],
+    [
+     1,
+     "bed87e57-d410-478f-ae9d-2d7d00831e5e",
+     "Phyrexian Defiler"
+    ],
+    [
+     1,
+     "647ca69e-cc01-4b2b-b376-bee2a98331e8",
+     "Phyrexian Reclamation"
+    ],
+    [
+     1,
+     "070d82db-0851-4f6d-8bf7-1a79c4c2cfee",
+     "Sick and Tired"
+    ],
+    [
+     1,
+     "ac914d98-221e-426c-8a50-342896b15f9e",
+     "Snap"
+    ],
+    [
+     1,
+     "904b2caf-e083-4917-8841-95f48d90dc0c",
+     "Weatherseed Faeries"
+    ],
+    [
+     1,
+     "b44816b4-44ef-446d-a254-b4b7bc015a42",
+     "Braidwood Sextant"
+    ],
+    [
+     1,
+     "2a70f3d7-9b5c-455e-8c4b-55870d77bd7d",
+     "Kingfisher"
+    ],
+    [
+     1,
+     "c8a1b3dd-bc36-4d97-8f93-1151446f04e2",
+     "Metathran Elite"
+    ],
+    [
+     1,
+     "b723fcec-f208-4397-a178-e1e47b729cf1",
+     "Metathran Soldier"
+    ],
+    [
+     1,
+     "f0ae687a-7222-4521-a514-ba10373fed7e",
+     "Rescue"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "6ff1e793-1569-4887-b6bb-d9855c5e8a26",
+     "Curfew"
+    ],
+    [
+     1,
+     "792d7818-ee5c-4254-b969-7b50f475c629",
+     "Hermetic Study"
+    ],
+    [
+     2,
+     "585a1c82-8a6c-4770-be9c-3a4916b74a9f",
+     "Power Taint"
+    ],
+    [
+     1,
+     "d2e647ac-717f-46e6-baa8-6a793e7bdc32",
+     "Telepathy"
+    ],
+    [
+     1,
+     "cf14d4e5-5965-45ad-97f7-26facf2884b5",
+     "Fertile Ground"
+    ],
+    [
+     1,
+     "2296370c-fe34-4df6-92a5-260f1634bede",
+     "Crawlspace"
+    ],
+    [
+     1,
+     "96415c51-2d44-4a96-9caa-9c4fbde59fca",
+     "Plague Beetle"
+    ],
+    [
+     1,
+     "496999a7-a82a-45ea-9c4e-1b6aabc781cd",
+     "Rebuild"
+    ],
+    [
+     1,
+     "19e09405-3294-4f98-a18f-60cf0a8a2e4e",
+     "Granite Grip"
+    ],
+    [
+     1,
+     "49ca8516-624b-4aa8-8e13-d145590cdfda",
+     "Shivan Phoenix"
+    ],
+    [
+     1,
+     "b13f97b3-56ae-4131-a93b-b162c8ff7cca",
+     "Caltrops"
+    ],
+    [
+     2,
+     "2e88f39d-6177-42d9-b756-144219dc0961",
+     "Scent of Nightshade"
+    ],
+    [
+     1,
+     "f0ae687a-7222-4521-a514-ba10373fed7e",
+     "Rescue"
+    ],
+    [
+     1,
+     "9e9aea99-1eee-4bb6-9043-a1ac2884d071",
+     "Elvish Lookout"
+    ],
+    [
+     1,
+     "fa8f3827-8cd9-4896-ab0c-26fecacceb40",
+     "Fend Off"
+    ],
+    [
+     1,
+     "7b094a2b-2b69-4a9b-9829-c1aabc53f75e",
+     "Solidarity"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20010810094912/http://www.wizards.com:80/sideboard/article.asp?x=PTDC9900/semidecks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 38,
+   "n_side": 20,
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "marc-aquino"
+  }
+ ],
  "unmatched_decks": [],
- "unresolved": [],
- "fuzzy": {}
+ "unresolved": [
+  "Unknown Card"
+ ],
+ "fuzzy": {
+  "Goblin Cardener": "Goblin Gardener",
+  "Raaze": "Raze",
+  "Multani's Prsence": "Multani's Presence",
+  "BubblingBeebles": "Bubbling Beebles"
+ }
 }

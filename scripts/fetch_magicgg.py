@@ -50,6 +50,9 @@ SLUGS = {
     "2021-innistrad-championship": ["innistrad-championship"],
     "2022-neon-dynasty-championship": ["neon-dynasty-championship"],
     "2022-new-capenna-championship": ["streets-of-new-capenna-championship", "new-capenna-championship"],
+    # later Pro Tours: MTGTop8 has most of their Top 8; these fill the lists it lacks
+    "2024-pt-outlaws-of-thunder-junction": ["pro-tour-thunder-junction"],
+    "2026-pt-lorwyn-eclipsed": ["pro-tour-lorwyn-eclipsed", "news/top-8-players-and-decks-of-pro-tour-lorwyn-eclipsed"],
 }
 
 _last = [0.0]
@@ -113,6 +116,24 @@ def event_page(slugs):
                     here += re.findall(DECK_ID, get("https://" + dl) or "")
         ids += here
     return first, list(dict.fromkeys(ids)), standings
+
+
+def inline_decks(slugs):
+    """Decklists written into the page itself (2025+ articles): <deck-list deck-title="Player" subtitle="Archetype"
+    format="Standard"><main-deck>4 Card ...</main-deck><side-board>...</side-board></deck-list>. Returned in the
+    CDN decklist shape, keyed by a pseudo id holding the player's name."""
+    out = []
+    for slug in slugs:
+        page = get(SITE + (slug if "/" in slug else "events/" + slug)) or ""
+        for attrs, body in re.findall(r"<deck-list([^>]*)>(.*?)</deck-list>", page, re.S):
+            a = dict(re.findall(r'([\w-]+)="([^"]*)"', attrs))
+            part = lambda tag: [{"quantity": int(q), "name": html.unescape(n.strip())} for q, n in
+                                re.findall(r"^\s*(\d+)\s+(.+?)\s*$", (re.search(rf"<{tag}>(.*?)</{tag}>", body, re.S) or [None, ""])[1], re.M)]
+            player = html.unescape(a.get("deck-title", ""))
+            out.append(("_" + player + "_inline", {"playerName": player, "deckArchetype": html.unescape(a.get("subtitle", "")) or None,
+                                                   "format": a.get("format", ""), "event": a.get("event-name"),
+                                                   "mainDeckList": part("main-deck"), "sideBoard": part("side-board")}))
+    return out
 
 
 def wiki_standings(e):
@@ -226,11 +247,14 @@ def main():
                or find_standing(rec["standings"], i, re.sub(r"^[A-Za-z]+_[A-Za-z]+_", "", i).split("_Players")[0].replace("_", " "))[0]]
         cutoff = (datetime.date.fromisoformat(e["date"]) + datetime.timedelta(days=3)).isoformat()
         added, unresolved, unmatched = 0, set(), []
-        for did in ids:
-            raw = get(CDN + urllib.parse.quote(did) + ".json")
-            if not raw:
-                continue
-            d = json.loads(raw)
+        entries = [(did, None) for did in ids] + [x for x in inline_decks(slugs)
+                                                  if any(id_has_player(x[0], s_["player"]) for s_ in rec["standings"])]
+        for did, d in entries:
+            if d is None:
+                raw = get(CDN + urllib.parse.quote(did) + ".json")
+                if not raw:
+                    continue
+                d = json.loads(raw)
             st, by_surname = find_standing(rec["standings"], did, d["playerName"])
             if st and by_surname:  # use the name the player registered under
                 print(f"    {eid}: {st['player']!r} -> {clean_name(d['playerName'])!r} (registered name)")
@@ -265,7 +289,7 @@ def main():
         with open(p, "w") as f:
             json.dump(rec, f, indent=1, ensure_ascii=False)
         total += added
-        print(f"{eid:42} slug={slug} lists={len(ids)} standings={len(rec['standings'])} added={added} "
+        print(f"{eid:42} slug={slug} lists={len(entries)} standings={len(rec['standings'])} added={added} "
               f"unresolved={sorted(unresolved)[:4]} unmatched={unmatched}", flush=True)
     print(f"added {total} decks from magic.gg")
 

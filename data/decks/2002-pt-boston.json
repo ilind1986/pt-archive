@@ -3,23 +3,2635 @@
  "standings": [
   {
    "place": 1,
-   "player": "Dirk Baberowski"
+   "player": "Dirk Baberowski; Kai Budde; Marco Blume (Phoenix Foundation)",
+   "source": "mtg.wiki 2002 Pro Tour Boston and Wizards final draft https://web.archive.org/web/20021021140902/http://www.wizards.com:80/default.asp?x=sideboard/ptbos02/findraft"
   },
   {
    "place": 2,
-   "player": "Steven Wolfman"
+   "player": "Steven Wolfman; David Rood; Elijah Pollock (2020)",
+   "source": "mtg.wiki 2002 Pro Tour Boston and Wizards final draft https://web.archive.org/web/20021021140902/http://www.wizards.com:80/default.asp?x=sideboard/ptbos02/findraft"
   },
   {
    "place": 3,
-   "player": "Gary Wise"
+   "player": "Gary Wise; Neil Reeves; Bob Maher Jr. (Courtney's Boys)",
+   "source": "mtg.wiki 2002 Pro Tour Boston and Wizards final draft https://web.archive.org/web/20021021140902/http://www.wizards.com:80/default.asp?x=sideboard/ptbos02/findraft"
   },
   {
    "place": 4,
-   "player": "Jon Sonne"
+   "player": "Jon Sonne; Gerard Fabiano; Scott McCord (Slay Pillage Gerrard)",
+   "source": "mtg.wiki 2002 Pro Tour Boston and Wizards final draft https://web.archive.org/web/20021021140902/http://www.wizards.com:80/default.asp?x=sideboard/ptbos02/findraft"
   }
  ],
- "decks": [],
+ "decks": [
+  {
+   "player": "Dirk Baberowski",
+   "placing": 1,
+   "archetype": "2002 Pro Tour Boston: Black / Red / Splash Blue",
+   "format": "Limited",
+   "title": "2002 Pro Tour Boston: Black / Red / Splash Blue",
+   "main": [
+    [
+     1,
+     "cb1ae4f2-4fec-4cac-8992-616af82e0ade",
+     "Unhinge"
+    ],
+    [
+     1,
+     "45bee121-0beb-4901-9473-20e4704ba6dc",
+     "Reckless Charge"
+    ],
+    [
+     1,
+     "867d603d-3aa4-4160-9112-a18f795f3d53",
+     "Liquid Fire"
+    ],
+    [
+     1,
+     "e48891e3-30a2-4fc8-a858-cec33c6e4ab5",
+     "Lava Dart"
+    ],
+    [
+     1,
+     "d87190d0-bda3-4ad9-84b2-019f751999ce",
+     "Crippling Fatigue"
+    ],
+    [
+     1,
+     "876affb5-155d-4268-9e46-4437a9fbccc7",
+     "Crackling Club"
+    ],
+    [
+     1,
+     "2b5f70ec-33da-4dff-9cff-fe05eb906685",
+     "Caustic Tar"
+    ],
+    [
+     1,
+     "4216f9ce-bdd9-4213-8c3f-e2ef4cd848f9",
+     "Wormfang Crab"
+    ],
+    [
+     1,
+     "0036d062-10dc-4267-98b4-1d2f6b190a61",
+     "Whispering Shade"
+    ],
+    [
+     1,
+     "d66e89a3-d582-4867-899c-f560b8a5b973",
+     "Soul Scourge"
+    ],
+    [
+     1,
+     "7192ff07-9a84-49ad-a40c-ce255ce21544",
+     "Putrid Imp"
+    ],
+    [
+     1,
+     "1a2030cc-d7ee-4059-b2d7-fb95ea8e267b",
+     "Gravedigger"
+    ],
+    [
+     1,
+     "853ce64f-50b4-49a6-9aa3-f07b11cd8b69",
+     "Goretusk Firebeast"
+    ],
+    [
+     1,
+     "e7eaffd5-bdaf-4f72-9c88-8196b3411894",
+     "Fledgling Imp"
+    ],
+    [
+     1,
+     "411484ac-a87d-49e8-a7ef-0cd055a872b6",
+     "Filth"
+    ],
+    [
+     1,
+     "5237a105-60c4-4597-b24e-84c12ce7b01f",
+     "Faceless Butcher"
+    ],
+    [
+     1,
+     "00b3971b-5bf7-4a3f-9607-6265f9af9098",
+     "Crypt Creeper"
+    ],
+    [
+     1,
+     "1098ff82-8cad-4283-8493-5492f12ea200",
+     "Boneshard Slasher"
+    ],
+    [
+     1,
+     "49d44e89-b94e-43f7-a996-f50651df9264",
+     "Barbarian Outcast"
+    ],
+    [
+     2,
+     "5a88f616-986d-4e97-9457-26c783489123",
+     "Barbarian Bully"
+    ],
+    [
+     1,
+     "7cdbc115-cb15-4ada-8229-d40f0b22dd27",
+     "Balshan Collaborator"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "6a3052a1-7a0b-4364-883d-cd2abca39c06",
+     "Venomous Vines"
+    ],
+    [
+     1,
+     "439de49b-1091-4688-9ffb-80a025df31c2",
+     "Tainted Field"
+    ],
+    [
+     1,
+     "80a49a1b-a202-4c14-b093-dc76eb0f42c7",
+     "Sungrass Egg"
+    ],
+    [
+     1,
+     "5562b4bd-1485-47d4-a087-d93dafc37272",
+     "Reborn Hero"
+    ],
+    [
+     1,
+     "4620bfa8-7198-44ae-a162-51a19ca0f555",
+     "Ray of Revelation"
+    ],
+    [
+     1,
+     "946d770f-0a59-415b-b334-8f7353b96046",
+     "Pardic Swordsmith"
+    ],
+    [
+     1,
+     "a8432372-672b-4bf7-9000-17e43356f149",
+     "Morningtide"
+    ],
+    [
+     1,
+     "5facb256-b993-43f8-b971-b3a59a7434bf",
+     "Last Laugh"
+    ],
+    [
+     2,
+     "1729317d-ccfb-4f27-84c6-20b36b2826c9",
+     "Krosan Wayfarer"
+    ],
+    [
+     1,
+     "c815d510-73c9-4a8b-9947-f478a2f5297d",
+     "Gravestorm"
+    ],
+    [
+     1,
+     "435c8d98-9fa3-40d8-9b7c-32474099e08e",
+     "Grave Consequences"
+    ],
+    [
+     1,
+     "e5f25cbd-39e4-4806-8dba-9a552356696d",
+     "Golden Wish"
+    ],
+    [
+     1,
+     "96b611e9-38cc-4326-bb38-73084e99e6f5",
+     "Frightcrawler"
+    ],
+    [
+     1,
+     "fab8c985-d7a9-41eb-9884-01128b97af5c",
+     "Flaming Gambit"
+    ],
+    [
+     1,
+     "e03b553a-3d0d-453e-ad3e-f7d4b9fb2624",
+     "Delaying Shield"
+    ],
+    [
+     1,
+     "195c6453-e5cc-4b3b-8518-eaccf29bc4a6",
+     "Canopy Claws"
+    ],
+    [
+     1,
+     "5528d0f1-4774-419f-ba1e-b2abdbce8735",
+     "Cabal Surgeon"
+    ],
+    [
+     1,
+     "644a8946-4890-4c2b-978f-02eedc95b5ad",
+     "Book Burning"
+    ],
+    [
+     1,
+     "bd5eb181-6a69-4dc2-93a0-fa000291bc3d",
+     "Auramancer"
+    ],
+    [
+     1,
+     "fd275ea7-9ccc-4148-9b33-392a612486dd",
+     "Anurid Swarmsnapper"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9205&d=252757&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "dirk-baberowski"
+  },
+  {
+   "player": "Kai Budde",
+   "placing": 1,
+   "archetype": "2002 Pro Tour Boston: Blue / Green",
+   "format": "Limited",
+   "title": "2002 Pro Tour Boston: Blue / Green",
+   "main": [
+    [
+     1,
+     "6e072b3a-7a83-4d77-bae3-72de0e646b81",
+     "Repel"
+    ],
+    [
+     2,
+     "116ee88e-9e13-4f21-bc6a-efa994b5bf75",
+     "Obsessive Search"
+    ],
+    [
+     1,
+     "59cd56d2-42f3-44de-b1b8-a5f9105dcaa8",
+     "Narcissism"
+    ],
+    [
+     1,
+     "dc9ae094-139f-4f28-9d4e-4d6def765744",
+     "Liquify"
+    ],
+    [
+     1,
+     "f3073e4f-ca7e-4fde-88a4-bd7b6ebfbc8c",
+     "Grizzly Fate"
+    ],
+    [
+     1,
+     "0144d9bb-d3cb-4c23-b133-6653d7c3a76d",
+     "Grip of Amnesia"
+    ],
+    [
+     1,
+     "b07d8095-c5e2-4bf8-b055-af97ce5df4a4",
+     "Ghostly Wings"
+    ],
+    [
+     1,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     1,
+     "e9441ab3-7a17-4f9b-a873-e5e82f6e9690",
+     "Wild Mongrel"
+    ],
+    [
+     1,
+     "76fe7cfa-c3db-4122-b262-f7c5c90fcdd7",
+     "Seton's Desire"
+    ],
+    [
+     1,
+     "230be0f8-03a4-4452-84c1-ea14cfe49737",
+     "Nantuko Disciple"
+    ],
+    [
+     2,
+     "693ca077-2b91-4de1-8136-8fe45f8ea5a7",
+     "Ironshell Beetle"
+    ],
+    [
+     1,
+     "240a349a-79f8-4e11-9a05-a78148e70a62",
+     "Hapless Researcher"
+    ],
+    [
+     1,
+     "b32a10ba-528c-4dc1-9828-b33f5d5a3091",
+     "Druid Lyrist"
+    ],
+    [
+     1,
+     "eb70d548-9769-4569-ae79-cddc0e623aef",
+     "Dreamwinder"
+    ],
+    [
+     1,
+     "0ee042ce-7cb2-47a8-9a48-6ffc07ba07b3",
+     "Cephalid Scout"
+    ],
+    [
+     1,
+     "b2ec080f-ad5d-4274-91e3-bc6ac89fc3e4",
+     "Basking Rootwalla"
+    ],
+    [
+     2,
+     "3fb3d4b3-1034-449c-864b-633e7f39d73f",
+     "Aven Fogbringer"
+    ],
+    [
+     1,
+     "dc7f0c33-80ea-453e-a237-473f077f038e",
+     "Arrogant Wurm"
+    ],
+    [
+     1,
+     "fd275ea7-9ccc-4148-9b33-392a612486dd",
+     "Anurid Swarmsnapper"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "7b58e277-a969-4c7f-8143-ee4f6bd1e3ed",
+     "Vivify"
+    ],
+    [
+     1,
+     "6a3052a1-7a0b-4364-883d-cd2abca39c06",
+     "Venomous Vines"
+    ],
+    [
+     1,
+     "31370fdf-c666-40d2-a7ff-3ba1dfe350cd",
+     "Tunneler Wurm"
+    ],
+    [
+     1,
+     "22528380-4f47-4bd9-a1d4-79f700cba4f5",
+     "Trained Pronghorn"
+    ],
+    [
+     2,
+     "29c7f059-2eeb-40f9-8f50-03eba2d0d5e0",
+     "Timberland Ruins"
+    ],
+    [
+     1,
+     "a8d31e2f-7b2e-4135-8074-9e6ef778bd80",
+     "Suntail Hawk"
+    ],
+    [
+     1,
+     "d66e89a3-d582-4867-899c-f560b8a5b973",
+     "Soul Scourge"
+    ],
+    [
+     1,
+     "a7f682ce-3d1f-425c-b65a-11a15791aa9e",
+     "Rites of Spring"
+    ],
+    [
+     1,
+     "4b6aa5e2-b539-46cd-804b-cd9e996a9456",
+     "Psychotic Haze"
+    ],
+    [
+     1,
+     "d9a10971-f32b-4978-952d-fed0a5bc9e36",
+     "Krosan Verge"
+    ],
+    [
+     1,
+     "ea845951-0158-4646-acd9-3b0b28da40b1",
+     "Krosan Restorer"
+    ],
+    [
+     1,
+     "847b5be5-cb0c-4857-bcd9-c5cfe55fdaeb",
+     "Keep Watch"
+    ],
+    [
+     1,
+     "fab8c985-d7a9-41eb-9884-01128b97af5c",
+     "Flaming Gambit"
+    ],
+    [
+     1,
+     "2ef797ef-c05f-4309-85c7-1bd151dac3fa",
+     "Far Wanderings"
+    ],
+    [
+     1,
+     "ca39af65-985d-4ab1-874b-9e8d3455c349",
+     "Dedicated Martyr"
+    ],
+    [
+     1,
+     "6c12cd05-b673-453c-9f6b-f3aa022467c1",
+     "Crush of Wurms"
+    ],
+    [
+     1,
+     "658bccf8-fe73-4d6a-b37b-7a58034e5e5d",
+     "Cleansing Meditation"
+    ],
+    [
+     1,
+     "2b5f70ec-33da-4dff-9cff-fe05eb906685",
+     "Caustic Tar"
+    ],
+    [
+     1,
+     "50d33663-5d83-4e3c-9ed7-074fe29a9fc8",
+     "Cartographer"
+    ],
+    [
+     1,
+     "49d44e89-b94e-43f7-a996-f50651df9264",
+     "Barbarian Outcast"
+    ],
+    [
+     1,
+     "95db05eb-2c25-43f2-8e18-dfc64f490634",
+     "Aboshan's Desire"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9205&d=252758&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "kai-budde"
+  },
+  {
+   "player": "Marco Blume",
+   "placing": 1,
+   "archetype": "2002 Pro Tour Boston: White / Red",
+   "format": "Limited",
+   "title": "2002 Pro Tour Boston: White / Red",
+   "main": [
+    [
+     1,
+     "5a70ccfa-d12d-4e62-a1a4-f05cda2fd442",
+     "Abandoned Outpost"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     9,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "f165e482-5b87-4062-87ac-bbe8303f74c9",
+     "Battlewise Aven"
+    ],
+    [
+     1,
+     "c8c38570-0b42-4bfc-896f-f57f9a11ba9d",
+     "Benevolent Bodyguard"
+    ],
+    [
+     2,
+     "fa5e2575-51bb-448e-9aaf-0e0f5956ac98",
+     "Border Patrol"
+    ],
+    [
+     1,
+     "153bb46f-ee8a-4da3-aab4-ae884f6ff403",
+     "Kamahl, Pit Fighter"
+    ],
+    [
+     1,
+     "0d9a31f5-20d0-4266-95ec-38b4fa96b8aa",
+     "Luminous Guardian"
+    ],
+    [
+     1,
+     "29c0a904-43e3-44c3-8e00-deea523de8eb",
+     "Militant Monk"
+    ],
+    [
+     2,
+     "9d3931a2-baba-4e6e-b923-44df00900e51",
+     "Mystic Familiar"
+    ],
+    [
+     2,
+     "bf65a7a7-a590-41eb-9844-184e5d63e32a",
+     "Phantom Nomad"
+    ],
+    [
+     1,
+     "875c96ce-f6e4-438b-929d-de53afdd99a1",
+     "Teroh's Faithful"
+    ],
+    [
+     1,
+     "5dfbcdb4-d2ad-477d-b37d-db4725410b27",
+     "Tireless Tribe"
+    ],
+    [
+     1,
+     "0b633017-bfdf-47cd-a60f-c93816b47e9c",
+     "Arcane Teachings"
+    ],
+    [
+     1,
+     "876affb5-155d-4268-9e46-4437a9fbccc7",
+     "Crackling Club"
+    ],
+    [
+     1,
+     "92bd7fe2-bb70-40fb-984b-26e461347c56",
+     "Divine Sacrament"
+    ],
+    [
+     1,
+     "f07bd49d-8e71-4d56-be2a-638514011318",
+     "Fiery Temper"
+    ],
+    [
+     1,
+     "37e44e1c-481d-4f5d-b76b-036f40e9124e",
+     "Flame Burst"
+    ],
+    [
+     1,
+     "00ad27a1-9162-408d-ac75-970e45d7e06c",
+     "Patchwork Gnomes"
+    ],
+    [
+     1,
+     "71da5acb-78bc-453a-ae28-d22faa5a4e43",
+     "Pay No Heed"
+    ],
+    [
+     1,
+     "9b58e7fa-4259-4d6b-8b5d-33fb37fe489f",
+     "Shadowblood Egg"
+    ],
+    [
+     1,
+     "3d50266f-5a2f-4a48-ab15-87e733624fd4",
+     "Unquestioned Authority"
+    ],
+    [
+     1,
+     null,
+     "Unknown Card"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "914ce8f6-5e92-436d-8541-1c72da8577dc",
+     "Aven Archer"
+    ],
+    [
+     1,
+     "c152f829-0452-407b-8020-023bf3d75c74",
+     "Aven Warcraft"
+    ],
+    [
+     1,
+     "8406b724-a824-4905-83e0-a6c02d7f72e3",
+     "Aven Windreader"
+    ],
+    [
+     1,
+     "e6681d22-821a-47c8-9c0d-042a7d44f843",
+     "Blazing Salvo"
+    ],
+    [
+     1,
+     "c6b26c1f-121f-4b7c-921e-429b623ca934",
+     "Breakthrough"
+    ],
+    [
+     1,
+     "195c6453-e5cc-4b3b-8518-eaccf29bc4a6",
+     "Canopy Claws"
+    ],
+    [
+     1,
+     "3c3067c4-0ae0-4c6a-9174-e3c981a20235",
+     "Cephalid Illusionist"
+    ],
+    [
+     1,
+     "15093579-8258-41d2-9738-aaa7e3824c40",
+     "Cephalid Snitch"
+    ],
+    [
+     1,
+     "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
+     "Coffin Purge"
+    ],
+    [
+     1,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     1,
+     "5a295dc1-7f60-4581-b0f9-61e8b14339bf",
+     "Defy Gravity"
+    ],
+    [
+     1,
+     "cad19ad2-3ea9-43f5-bb5a-b0793402fab0",
+     "Flaring Pain"
+    ],
+    [
+     1,
+     "ed0402d7-02cb-4763-a661-82280d6c9af8",
+     "Infectious Rage"
+    ],
+    [
+     1,
+     "bde74bcc-41b8-4014-b28e-2f6326e20799",
+     "Mystic Visionary"
+    ],
+    [
+     1,
+     "7192ff07-9a84-49ad-a40c-ce255ce21544",
+     "Putrid Imp"
+    ],
+    [
+     1,
+     "2e5163bd-9b8a-4d1e-9ba9-8666c7348dfd",
+     "Radiate"
+    ],
+    [
+     1,
+     "77aa591d-efb5-48b5-98aa-5c8912ede11b",
+     "Rites of Initiation"
+    ],
+    [
+     1,
+     "682a6d77-e8cd-4bf2-b777-7793101e0fd3",
+     "Shade's Form"
+    ],
+    [
+     1,
+     "9c0fd5ad-fbba-4598-80cf-6540888378cb",
+     "Spellgorger Barbarian"
+    ],
+    [
+     1,
+     "bc9587cb-1b06-44ee-9bd4-c7b6c9394d45",
+     "Testament of Faith"
+    ],
+    [
+     1,
+     "17abf8c6-70b6-4877-a0f2-a87b22fb2828",
+     "Wormfang Manta"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9205&d=252759&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "marco-blume"
+  },
+  {
+   "player": "Steven Wolfman",
+   "placing": 2,
+   "archetype": "2002 Pro Tour Boston: Black / Green / Splash Red",
+   "format": "Limited",
+   "title": "2002 Pro Tour Boston: Black / Green / Splash Red",
+   "main": [
+    [
+     1,
+     "bce32541-3bc4-4553-ace2-784a58f164aa",
+     "Bog Wreckage"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "b2bae7fc-0668-4b34-9cd6-0d80aea52275",
+     "Tainted Peak"
+    ],
+    [
+     1,
+     "cb905eb0-bb20-41c0-9695-0f5c71972561",
+     "Chainer, Dementia Master"
+    ],
+    [
+     1,
+     "7fbd5f69-f6b4-4ad7-8e9e-47a798324f6c",
+     "Dirty Wererat"
+    ],
+    [
+     1,
+     "6c14ecbf-0097-4fd8-97a3-a32b532c21e0",
+     "Earsplitting Rats"
+    ],
+    [
+     1,
+     "5237a105-60c4-4597-b24e-84c12ce7b01f",
+     "Faceless Butcher"
+    ],
+    [
+     1,
+     "2677c0d9-1251-478e-b157-072859c593a9",
+     "Gravegouger"
+    ],
+    [
+     3,
+     "c9747b5d-0f6d-4a9a-8921-1d5c0be3bd60",
+     "Krosan Constrictor"
+    ],
+    [
+     1,
+     "512477f0-1083-423b-9675-a8bc852f7d88",
+     "Metamorphic Wurm"
+    ],
+    [
+     1,
+     "558568a6-5e22-482f-9096-e76682965c21",
+     "Nullmage Advocate"
+    ],
+    [
+     1,
+     "9b06cfae-1655-4b0e-a160-9b32f27c7c9a",
+     "Pardic Collaborator"
+    ],
+    [
+     2,
+     "1755b3d4-0e40-40c4-b913-0960d55d411b",
+     "Phantom Tiger"
+    ],
+    [
+     1,
+     "59681998-c395-4d37-a419-2a78cf894506",
+     "Treacherous Werewolf"
+    ],
+    [
+     1,
+     "0036d062-10dc-4267-98b4-1d2f6b190a61",
+     "Whispering Shade"
+    ],
+    [
+     1,
+     "7d8af783-e73f-49ce-bcdb-ba55e1650481",
+     "Zombie Assassin"
+    ],
+    [
+     1,
+     "471f6ad3-cf01-42dd-a519-ea8e13039fea",
+     "Afflict"
+    ],
+    [
+     1,
+     "d87190d0-bda3-4ad9-84b2-019f751999ce",
+     "Crippling Fatigue"
+    ],
+    [
+     1,
+     "888a5071-24b1-48ce-a97b-39f108976c6d",
+     "Earth Rift"
+    ],
+    [
+     1,
+     "e02e7239-304b-4755-b913-bb65bc693e86",
+     "Ghastly Demise"
+    ],
+    [
+     1,
+     "6791ec3c-c397-4087-8c8c-84d3797df415",
+     "Innocent Blood"
+    ],
+    [
+     1,
+     "9c3be33b-0be9-49ec-8160-898cbcab8814",
+     "Toxic Stench"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "2b6d95b5-0680-43ae-9ff3-8e287a9eb837",
+     "Acceptable Losses"
+    ],
+    [
+     1,
+     "2cdd85c8-fa60-44ca-bc96-d38f029d2184",
+     "Anurid Barkripper"
+    ],
+    [
+     1,
+     "644a8946-4890-4c2b-978f-02eedc95b5ad",
+     "Book Burning"
+    ],
+    [
+     1,
+     "5bebf38e-bff6-470b-a2b8-cb0a87a7372f",
+     "Cabal Inquisitor"
+    ],
+    [
+     1,
+     "195c6453-e5cc-4b3b-8518-eaccf29bc4a6",
+     "Canopy Claws"
+    ],
+    [
+     1,
+     "010e0d5c-e751-4f67-b305-8a598cc1f0de",
+     "Chamber of Manipulation"
+    ],
+    [
+     2,
+     "5a295dc1-7f60-4581-b0f9-61e8b14339bf",
+     "Defy Gravity"
+    ],
+    [
+     1,
+     "9904873c-7669-4485-b380-f28ff529b45c",
+     "Embolden"
+    ],
+    [
+     1,
+     "ff052137-2ffd-4399-8fdd-906f8e2041f8",
+     "Enslaved Dwarf"
+    ],
+    [
+     1,
+     "b4025136-3146-499a-8c17-ed9de548ab8d",
+     "Frantic Purification"
+    ],
+    [
+     1,
+     "b07d8095-c5e2-4bf8-b055-af97ce5df4a4",
+     "Ghostly Wings"
+    ],
+    [
+     1,
+     "defa9b92-4b54-4b00-852e-6c5ec4015643",
+     "Kamahl's Sledge"
+    ],
+    [
+     1,
+     "3260bede-d78d-41a6-8fe1-95ce14a2ba8c",
+     "Lava Blister"
+    ],
+    [
+     1,
+     "9e8e5ad4-05a3-4757-8797-c37bf49506d5",
+     "Lead Astray"
+    ],
+    [
+     1,
+     "e8d5f31c-7abf-4fbb-977e-8353a97daf7a",
+     "Mental Note"
+    ],
+    [
+     1,
+     "4b6aa5e2-b539-46cd-804b-cd9e996a9456",
+     "Psychotic Haze"
+    ],
+    [
+     1,
+     "327c5ca2-4eeb-49cb-84fb-f6a4b06b24bc",
+     "Rats' Feast"
+    ],
+    [
+     1,
+     "cb1ae4f2-4fec-4cac-8992-616af82e0ade",
+     "Unhinge"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9205&d=252754&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 19,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "steven-wolfman"
+  },
+  {
+   "player": "Elijah Pollock",
+   "placing": 2,
+   "archetype": "2002 Pro Tour Boston: Red / Green",
+   "format": "Limited",
+   "title": "2002 Pro Tour Boston: Red / Green",
+   "main": [
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     9,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "5a88f616-986d-4e97-9457-26c783489123",
+     "Barbarian Bully"
+    ],
+    [
+     1,
+     "12b5fbe5-a426-4b7e-bef0-abea71170e49",
+     "Barbarian Lunatic"
+    ],
+    [
+     1,
+     "b2ec080f-ad5d-4274-91e3-bc6ac89fc3e4",
+     "Basking Rootwalla"
+    ],
+    [
+     1,
+     "b32a10ba-528c-4dc1-9828-b33f5d5a3091",
+     "Druid Lyrist"
+    ],
+    [
+     1,
+     "58edb282-a124-47bc-b123-1c34b6804f48",
+     "Ember Beast"
+    ],
+    [
+     1,
+     "8991b367-6fc1-4de7-a1ee-4edb57c44fc2",
+     "Krosan Avenger"
+    ],
+    [
+     1,
+     "558568a6-5e22-482f-9096-e76682965c21",
+     "Nullmage Advocate"
+    ],
+    [
+     1,
+     "1bb2b090-19a4-40d9-823a-671f6eaca9f9",
+     "Pardic Lancer"
+    ],
+    [
+     1,
+     "1755b3d4-0e40-40c4-b913-0960d55d411b",
+     "Phantom Tiger"
+    ],
+    [
+     1,
+     "ee51365b-9f36-44a7-8706-ae5b2f86bd29",
+     "Possessed Barbarian"
+    ],
+    [
+     1,
+     "9daed342-e773-43ec-a8e2-98126b505e8a",
+     "Rabid Elephant"
+    ],
+    [
+     1,
+     "2f8c4805-694d-4408-8eb5-9fb7ce278ded",
+     "Springing Tiger"
+    ],
+    [
+     1,
+     "a628186d-b7d9-40a5-9ae2-fbc9d2a14c7c",
+     "Worldgorger Dragon"
+    ],
+    [
+     1,
+     "13a884b5-8970-4d71-9082-a8b6c8db9a01",
+     "Burning Wish"
+    ],
+    [
+     1,
+     "876affb5-155d-4268-9e46-4437a9fbccc7",
+     "Crackling Club"
+    ],
+    [
+     1,
+     "7aa31280-12c3-479d-a6dd-f1c669043083",
+     "Firebolt"
+    ],
+    [
+     1,
+     "9f66855d-3ae8-4163-a5f1-aa23a9cd06a5",
+     "Flash of Defiance"
+    ],
+    [
+     1,
+     "f3073e4f-ca7e-4fde-88a4-bd7b6ebfbc8c",
+     "Grizzly Fate"
+    ],
+    [
+     1,
+     "e48891e3-30a2-4fc8-a858-cec33c6e4ab5",
+     "Lava Dart"
+    ],
+    [
+     1,
+     "45bee121-0beb-4901-9473-20e4704ba6dc",
+     "Reckless Charge"
+    ],
+    [
+     1,
+     "853cac98-34dc-471f-af87-1a94b0022b67",
+     "Simplify"
+    ],
+    [
+     1,
+     "f43c68f1-97ac-47a4-82d3-a41277259388",
+     "Sonic Seizure"
+    ],
+    [
+     1,
+     "e1169108-1bc8-42ca-a056-a9358fba10cb",
+     "Swelter"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "79189464-9645-4411-8886-68fd40a588ed",
+     "Accelerate"
+    ],
+    [
+     1,
+     "bd5eb181-6a69-4dc2-93a0-fa000291bc3d",
+     "Auramancer"
+    ],
+    [
+     1,
+     "c152f829-0452-407b-8020-023bf3d75c74",
+     "Aven Warcraft"
+    ],
+    [
+     1,
+     "018107d1-ebf7-4657-bc91-c8374af55cc5",
+     "Cabal Therapy"
+    ],
+    [
+     1,
+     "fce68545-c31d-4dc2-9f1b-aadf924a07d1",
+     "Cabal Trainee"
+    ],
+    [
+     2,
+     "1aa6b31b-cd30-4741-abc6-2ef72e445630",
+     "Carrion Rats"
+    ],
+    [
+     1,
+     "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
+     "Coffin Purge"
+    ],
+    [
+     1,
+     "3fafb6b2-5cae-45b6-8550-3ff8daa02802",
+     "Compulsion"
+    ],
+    [
+     1,
+     "d0741810-0772-47f3-a709-4739fbf85576",
+     "Demoralize"
+    ],
+    [
+     1,
+     "eb70d548-9769-4569-ae79-cddc0e623aef",
+     "Dreamwinder"
+    ],
+    [
+     1,
+     "a896cedb-f10a-48ac-82e7-6ae1e8b5a439",
+     "Dwarven Scorcher"
+    ],
+    [
+     1,
+     "30062dd0-c049-4872-8011-8b4810a3fa26",
+     "Envelop"
+    ],
+    [
+     1,
+     "74f4d505-e114-47be-be27-a7949e8abdc7",
+     "Escape Artist"
+    ],
+    [
+     1,
+     "b07d8095-c5e2-4bf8-b055-af97ce5df4a4",
+     "Ghostly Wings"
+    ],
+    [
+     1,
+     "2677c0d9-1251-478e-b157-072859c593a9",
+     "Gravegouger"
+    ],
+    [
+     1,
+     "f41b1a5b-bc99-4c51-9665-e251f04ad83f",
+     "Masked Gorgon"
+    ],
+    [
+     1,
+     "fb46b300-8a39-40d2-8bc7-31b90c822e22",
+     "Mesmeric Fiend"
+    ],
+    [
+     1,
+     "705b4da3-d463-4808-b79c-dc0c1830945a",
+     "Primal Frenzy"
+    ],
+    [
+     2,
+     "c1972a20-5308-4ee4-b234-751b805d30e4",
+     "Rancid Earth"
+    ],
+    [
+     1,
+     "9c0fd5ad-fbba-4598-80cf-6540888378cb",
+     "Spellgorger Barbarian"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9205&d=252756&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "elijah-pollock"
+  },
+  {
+   "player": "David Rood",
+   "placing": 2,
+   "archetype": "2002 Pro Tour Boston: White / Blue",
+   "format": "Limited",
+   "title": "2002 Pro Tour Boston: White / Blue",
+   "main": [
+    [
+     2,
+     "318f7f70-e374-40ef-8afb-3389c10461d8",
+     "Syncopate"
+    ],
+    [
+     1,
+     "4620bfa8-7198-44ae-a162-51a19ca0f555",
+     "Ray of Revelation"
+    ],
+    [
+     1,
+     "e8d5f31c-7abf-4fbb-977e-8353a97daf7a",
+     "Mental Note"
+    ],
+    [
+     1,
+     "a215e813-df7e-4f21-9718-eb264eb62813",
+     "Guided Strike"
+    ],
+    [
+     1,
+     "561aed01-322b-4699-b7b0-f4416075aa9b",
+     "Divert"
+    ],
+    [
+     1,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     1,
+     "774e53b2-5aec-43e1-b4fe-8812b8430401",
+     "Churning Eddy"
+    ],
+    [
+     1,
+     "fe1f40fe-011b-4686-b865-fed00c56d30a",
+     "Cagemail"
+    ],
+    [
+     1,
+     "771f9ba4-6c65-4497-ad48-869994435556",
+     "Wormfang Turtle"
+    ],
+    [
+     1,
+     "d37c4e77-5023-4d13-9cfe-a43f513364bf",
+     "Wormfang Drake"
+    ],
+    [
+     2,
+     "9bb66d53-a83c-4313-91c3-4df09c248558",
+     "Vigilant Sentry"
+    ],
+    [
+     1,
+     "875c96ce-f6e4-438b-929d-de53afdd99a1",
+     "Teroh's Faithful"
+    ],
+    [
+     1,
+     "afc3a65e-7a7a-4bd9-bca4-aa762b9bbbcb",
+     "Skywing Aven"
+    ],
+    [
+     1,
+     "57188b3d-567c-4dff-8b93-7cc7a47894be",
+     "Shieldmage Advocate"
+    ],
+    [
+     1,
+     "5a47b99d-19dd-4830-89ee-35f4a74aa656",
+     "Mystic Zealot"
+    ],
+    [
+     1,
+     "bde74bcc-41b8-4014-b28e-2f6326e20799",
+     "Mystic Visionary"
+    ],
+    [
+     1,
+     "0ee042ce-7cb2-47a8-9a48-6ffc07ba07b3",
+     "Cephalid Scout"
+    ],
+    [
+     1,
+     "412294bf-a25f-47c2-8043-12eb3e142b9e",
+     "Cephalid Looter"
+    ],
+    [
+     1,
+     "18bb35a8-01ac-414f-9a45-e550060ff905",
+     "Cephalid Broker"
+    ],
+    [
+     1,
+     "7cdbc115-cb15-4ada-8229-d40f0b22dd27",
+     "Balshan Collaborator"
+    ],
+    [
+     1,
+     "55de434c-0fb9-4127-81b6-47c1c0b088fe",
+     "Aquamoeba"
+    ],
+    [
+     8,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "32b0fc43-b5ce-4869-a780-946289305e5a",
+     "Teroh's Vanguard"
+    ],
+    [
+     1,
+     "dc5cb229-82c9-4a87-9a10-490350cbdfc0",
+     "Swirling Sandstorm"
+    ],
+    [
+     1,
+     "a8d31e2f-7b2e-4135-8074-9e6ef778bd80",
+     "Suntail Hawk"
+    ],
+    [
+     1,
+     "71da5acb-78bc-453a-ae28-d22faa5a4e43",
+     "Pay No Heed"
+    ],
+    [
+     1,
+     "dc10544f-dd30-4d4a-b6e6-bbed7d1ed4a7",
+     "Life Burst"
+    ],
+    [
+     1,
+     "68f330ca-8279-46c5-900d-a9b443676104",
+     "Laquatus's Disdain"
+    ],
+    [
+     1,
+     "847b5be5-cb0c-4857-bcd9-c5cfe55fdaeb",
+     "Keep Watch"
+    ],
+    [
+     1,
+     "044be66d-9334-4d4b-b420-b97a18698e95",
+     "Junk Golem"
+    ],
+    [
+     1,
+     "02af53c1-83e6-447f-908b-2757c8aa445c",
+     "Funeral Pyre"
+    ],
+    [
+     1,
+     "ff052137-2ffd-4399-8fdd-906f8e2041f8",
+     "Enslaved Dwarf"
+    ],
+    [
+     1,
+     "08f361c5-bcb5-4a9b-9610-70609cdc047f",
+     "Dwell on the Past"
+    ],
+    [
+     1,
+     "20b8911e-6701-485c-ac62-2b3cc79ec288",
+     "Coral Net"
+    ],
+    [
+     1,
+     "010e0d5c-e751-4f67-b305-8a598cc1f0de",
+     "Chamber of Manipulation"
+    ],
+    [
+     1,
+     "c733873e-77db-471f-8061-139db24f7e7c",
+     "Cephalid Coliseum"
+    ],
+    [
+     1,
+     "7358e164-5704-4e78-9b21-6a9bf2a968ce",
+     "Cabal Coffers"
+    ],
+    [
+     1,
+     "258073aa-6500-46a2-a5e5-22378b14260b",
+     "Aven Trooper"
+    ],
+    [
+     1,
+     "95db05eb-2c25-43f2-8e18-dfc64f490634",
+     "Aboshan's Desire"
+    ],
+    [
+     1,
+     "771f9ba4-6c65-4497-ad48-869994435556",
+     "Wormfang Turtle"
+    ],
+    [
+     1,
+     "9a640695-fc17-4ccc-ac88-ce48b6c6ad53",
+     "Thought Nibbler"
+    ],
+    [
+     1,
+     "791fbaf1-43eb-4555-9275-c4b344f65942",
+     "Touch of Invisibility"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9205&d=252755&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 20,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "david-rood"
+  },
+  {
+   "player": "Gary Wise",
+   "placing": 3,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Gary Wise's deck",
+   "main": [
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     9,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "5cf92fd4-7c0b-4d8e-92f1-53dc2e0476fc",
+     "Centaur Garden"
+    ],
+    [
+     1,
+     "12b5fbe5-a426-4b7e-bef0-abea71170e49",
+     "Barbarian Lunatic"
+    ],
+    [
+     1,
+     "097bce84-22b1-4d7b-b566-e7c23eb626b9",
+     "Mad Dog"
+    ],
+    [
+     1,
+     "c6498ec5-fbbc-472a-9b40-5481e49efe79",
+     "Pardic Firecat"
+    ],
+    [
+     1,
+     "96cf3320-c730-4618-8768-28a179f4d9c0",
+     "Werebear"
+    ],
+    [
+     3,
+     "aedf022c-6065-42cb-85bb-225ae1650a5c",
+     "Petravark"
+    ],
+    [
+     3,
+     "5a88f616-986d-4e97-9457-26c783489123",
+     "Barbarian Bully"
+    ],
+    [
+     1,
+     "853ce64f-50b4-49a6-9aa3-f07b11cd8b69",
+     "Goretusk Firebeast"
+    ],
+    [
+     1,
+     "15afdd88-05fc-4335-8a55-c6ee702f3bef",
+     "Genesis"
+    ],
+    [
+     1,
+     "693ca077-2b91-4de1-8136-8fe45f8ea5a7",
+     "Ironshell Beetle"
+    ],
+    [
+     1,
+     "4fd567cb-0b8e-41dd-a2b7-87a196de294a",
+     "Nantuko Tracer"
+    ],
+    [
+     1,
+     "558568a6-5e22-482f-9096-e76682965c21",
+     "Nullmage Advocate"
+    ],
+    [
+     1,
+     "1755b3d4-0e40-40c4-b913-0960d55d411b",
+     "Phantom Tiger"
+    ],
+    [
+     2,
+     "77aa591d-efb5-48b5-98aa-5c8912ede11b",
+     "Rites of Initiation"
+    ],
+    [
+     1,
+     "76fe7cfa-c3db-4122-b262-f7c5c90fcdd7",
+     "Seton's Desire"
+    ],
+    [
+     1,
+     "f07bd49d-8e71-4d56-be2a-638514011318",
+     "Fiery Temper"
+    ],
+    [
+     1,
+     "f43c68f1-97ac-47a4-82d3-a41277259388",
+     "Sonic Seizure"
+    ],
+    [
+     1,
+     "6aeba615-2d37-4eb8-a377-41a517e95aa3",
+     "Acorn Harvest"
+    ],
+    [
+     1,
+     "e48891e3-30a2-4fc8-a858-cec33c6e4ab5",
+     "Lava Dart"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "928a7fbc-ba34-42a9-947e-0f3bf1cba152",
+     "Balshan Beguiler"
+    ],
+    [
+     1,
+     "0ef74c49-0825-4201-b23b-dc6c6bbadacb",
+     "Balshan Griffin"
+    ],
+    [
+     1,
+     "a896cedb-f10a-48ac-82e7-6ae1e8b5a439",
+     "Dwarven Scorcher"
+    ],
+    [
+     1,
+     "cad19ad2-3ea9-43f5-bb5a-b0793402fab0",
+     "Flaring Pain"
+    ],
+    [
+     1,
+     "195c6453-e5cc-4b3b-8518-eaccf29bc4a6",
+     "Canopy Claws"
+    ],
+    [
+     1,
+     "135eb851-3f2d-45c5-bfb9-49d1e6c98344",
+     "Folk Medicine"
+    ],
+    [
+     1,
+     "1729317d-ccfb-4f27-84c6-20b36b2826c9",
+     "Krosan Wayfarer"
+    ],
+    [
+     1,
+     "c37e69a7-5596-4dce-a3c9-41f899e05f24",
+     "Grotesque Hybrid"
+    ],
+    [
+     1,
+     "bd4c9726-c7bb-4da4-99e5-e98d174d6a52",
+     "Centaur Veteran"
+    ],
+    [
+     1,
+     "2ef797ef-c05f-4309-85c7-1bd151dac3fa",
+     "Far Wanderings"
+    ],
+    [
+     3,
+     "d4409b15-b9f8-4bdb-9857-5cd70a0d3193",
+     "Nantuko Calmer"
+    ],
+    [
+     1,
+     "1059f089-2693-4c89-92c5-39fe49beebb3",
+     "Nimble Mongoose"
+    ],
+    [
+     1,
+     "1aa6b31b-cd30-4741-abc6-2ef72e445630",
+     "Carrion Rats"
+    ],
+    [
+     1,
+     "79189464-9645-4411-8886-68fd40a588ed",
+     "Accelerate"
+    ],
+    [
+     1,
+     "defa9b92-4b54-4b00-852e-6c5ec4015643",
+     "Kamahl's Sledge"
+    ],
+    [
+     1,
+     "1c3c23b5-b771-4117-83b5-febf7e96281a",
+     "Halberdier"
+    ],
+    [
+     1,
+     "946d770f-0a59-415b-b334-8f7353b96046",
+     "Pardic Swordsmith"
+    ],
+    [
+     1,
+     "a4e5693f-12a0-451e-818d-d6efc7b4ed25",
+     "Decimate"
+    ],
+    [
+     1,
+     "de85c961-622d-4d70-8cd7-f722c1ac5ed1",
+     "Sphere of Reason"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20021021141500/http://www.wizards.com:80/default.asp?x=sideboard/ptbos02/sf2",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "gary-wise"
+  },
+  {
+   "player": "Neil Reeves",
+   "placing": 3,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Neil Reeves's deck",
+   "main": [
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     10,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "0222414f-98b5-458a-a0fd-831a66cd8b07",
+     "Tainted Isle"
+    ],
+    [
+     1,
+     "412294bf-a25f-47c2-8043-12eb3e142b9e",
+     "Cephalid Looter"
+    ],
+    [
+     1,
+     "1389ae4a-c3a5-4678-9012-937a3cbaf7f7",
+     "Dusk Imp"
+    ],
+    [
+     1,
+     "96b611e9-38cc-4326-bb38-73084e99e6f5",
+     "Frightcrawler"
+    ],
+    [
+     1,
+     "0036d062-10dc-4267-98b4-1d2f6b190a61",
+     "Whispering Shade"
+    ],
+    [
+     1,
+     "5237a105-60c4-4597-b24e-84c12ce7b01f",
+     "Faceless Butcher"
+    ],
+    [
+     1,
+     "2677c0d9-1251-478e-b157-072859c593a9",
+     "Gravegouger"
+    ],
+    [
+     1,
+     "fb46b300-8a39-40d2-8bc7-31b90c822e22",
+     "Mesmeric Fiend"
+    ],
+    [
+     1,
+     "40d02b8c-fb0e-4607-855f-49fbcec2e209",
+     "Nantuko Shade"
+    ],
+    [
+     1,
+     "a9f279a5-c35f-4703-a583-050f2dffb28e",
+     "Organ Grinder"
+    ],
+    [
+     1,
+     "7cdbc115-cb15-4ada-8229-d40f0b22dd27",
+     "Balshan Collaborator"
+    ],
+    [
+     1,
+     "d66e89a3-d582-4867-899c-f560b8a5b973",
+     "Soul Scourge"
+    ],
+    [
+     1,
+     "240a349a-79f8-4e11-9a05-a78148e70a62",
+     "Hapless Researcher"
+    ],
+    [
+     2,
+     "59681998-c395-4d37-a419-2a78cf894506",
+     "Treacherous Werewolf"
+    ],
+    [
+     1,
+     "873abbf4-c9b5-4b8f-8cd0-613cf3b9b1d5",
+     "Peek"
+    ],
+    [
+     1,
+     "6e072b3a-7a83-4d77-bae3-72de0e646b81",
+     "Repel"
+    ],
+    [
+     1,
+     "cff1b9bb-2a4c-4522-94a4-a674f942e376",
+     "Words of Wisdom"
+    ],
+    [
+     1,
+     "6e7e9685-ebe9-4db2-b52c-f6ce95e37e56",
+     "Morbid Hunger"
+    ],
+    [
+     1,
+     "831bb507-aaf0-4e6a-98d9-f010f96aff96",
+     "Screams of the Damned"
+    ],
+    [
+     1,
+     "d7f25f7f-3fa2-47ba-be33-ba0b08f26c94",
+     "Waste Away"
+    ],
+    [
+     1,
+     "820ba630-c543-491c-8c77-ada69b01c79d",
+     "Lost in Thought"
+    ],
+    [
+     1,
+     "327c5ca2-4eeb-49cb-84fb-f6a4b06b24bc",
+     "Rats' Feast"
+    ],
+    [
+     1,
+     "9c3be33b-0be9-49ec-8160-898cbcab8814",
+     "Toxic Stench"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "4034bec6-e3c7-4d3f-81df-7c903977a606",
+     "Nomad Stadium"
+    ],
+    [
+     1,
+     "4fb8312c-058a-415c-93ab-59d37ebad270",
+     "Mortiphobia"
+    ],
+    [
+     1,
+     "15093579-8258-41d2-9738-aaa7e3824c40",
+     "Cephalid Snitch"
+    ],
+    [
+     1,
+     "a97f2f2a-5a8c-4f8a-99d1-83ebc4b0bdba",
+     "Retraced Image"
+    ],
+    [
+     1,
+     "4b6aa5e2-b539-46cd-804b-cd9e996a9456",
+     "Psychotic Haze"
+    ],
+    [
+     1,
+     "65f1dd09-0640-47f8-8bfd-7aceaa5646a6",
+     "Restless Dreams"
+    ],
+    [
+     1,
+     "9e8e5ad4-05a3-4757-8797-c37bf49506d5",
+     "Lead Astray"
+    ],
+    [
+     1,
+     "4620bfa8-7198-44ae-a162-51a19ca0f555",
+     "Ray of Revelation"
+    ],
+    [
+     1,
+     "6c14ecbf-0097-4fd8-97a3-a32b532c21e0",
+     "Earsplitting Rats"
+    ],
+    [
+     1,
+     "30062dd0-c049-4872-8011-8b4810a3fa26",
+     "Envelop"
+    ],
+    [
+     2,
+     "c4ab446a-97e4-46a5-89a8-180a0bf3447c",
+     "Mirror Wall"
+    ],
+    [
+     1,
+     "b2bae7fc-0668-4b34-9cd6-0d80aea52275",
+     "Tainted Peak"
+    ],
+    [
+     1,
+     "0dddf5a9-fdf3-49e5-8103-a8cfd62f55c6",
+     "Limestone Golem"
+    ],
+    [
+     1,
+     "4f21a664-96e3-49be-ba9f-4af4b6bd7475",
+     "Kirtar's Desire"
+    ],
+    [
+     1,
+     "8203c621-a1a0-4865-8c9a-0d4064c86107",
+     "Buried Alive"
+    ],
+    [
+     1,
+     "371e8e29-f569-4b23-bae4-cf89e5b09fd3",
+     "Traveling Plague"
+    ],
+    [
+     1,
+     "b6d22228-a45e-4296-9ae2-1649e04b1c53",
+     "Moment's Peace"
+    ],
+    [
+     1,
+     "c2b4f43a-6609-43ca-ad0d-897b6f8cb22f",
+     "Harvester Druid"
+    ],
+    [
+     1,
+     "4fd567cb-0b8e-41dd-a2b7-87a196de294a",
+     "Nantuko Tracer"
+    ],
+    [
+     1,
+     "e2ef027d-0ef7-4c8b-a594-3918290b02d9",
+     "Serene Sunset"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20021021141500/http://www.wizards.com:80/default.asp?x=sideboard/ptbos02/sf2",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "neil-reeves"
+  },
+  {
+   "player": "Bob Maher Jr.",
+   "placing": 3,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Bob Maher Jr.'s deck",
+   "main": [
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     8,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "5a70ccfa-d12d-4e62-a1a4-f05cda2fd442",
+     "Abandoned Outpost"
+    ],
+    [
+     1,
+     "4502b24f-604b-4e36-9168-31c1a1ab4dab",
+     "Angelic Wall"
+    ],
+    [
+     1,
+     "a07406b7-faa1-4ed3-ab84-314c40f3f7f1",
+     "Beloved Chaplain"
+    ],
+    [
+     1,
+     "115dabbd-1a09-4641-a428-92fcbfd82ae9",
+     "Patrol Hound"
+    ],
+    [
+     1,
+     "27c37a8d-777a-400d-b096-bde195228ea8",
+     "Scrivener"
+    ],
+    [
+     1,
+     "29c0a904-43e3-44c3-8e00-deea523de8eb",
+     "Militant Monk"
+    ],
+    [
+     2,
+     "9d3931a2-baba-4e6e-b923-44df00900e51",
+     "Mystic Familiar"
+    ],
+    [
+     2,
+     "55de434c-0fb9-4127-81b6-47c1c0b088fe",
+     "Aquamoeba"
+    ],
+    [
+     1,
+     "f165e482-5b87-4062-87ac-bbe8303f74c9",
+     "Battlewise Aven"
+    ],
+    [
+     1,
+     "fa5e2575-51bb-448e-9aaf-0e0f5956ac98",
+     "Border Patrol"
+    ],
+    [
+     1,
+     "bcded242-6e54-416f-bdc8-093211c50e3f",
+     "Phantom Flock"
+    ],
+    [
+     1,
+     "57188b3d-567c-4dff-8b93-7cc7a47894be",
+     "Shieldmage Advocate"
+    ],
+    [
+     1,
+     "240a349a-79f8-4e11-9a05-a78148e70a62",
+     "Hapless Researcher"
+    ],
+    [
+     1,
+     "4f21a664-96e3-49be-ba9f-4af4b6bd7475",
+     "Kirtar's Desire"
+    ],
+    [
+     1,
+     "c1909d70-d8f4-4c54-8587-0a910f123238",
+     "Shelter"
+    ],
+    [
+     1,
+     "e02e7239-304b-4755-b913-bb65bc693e86",
+     "Ghastly Demise"
+    ],
+    [
+     1,
+     "774e53b2-5aec-43e1-b4fe-8812b8430401",
+     "Churning Eddy"
+    ],
+    [
+     2,
+     "20b8911e-6701-485c-ac62-2b3cc79ec288",
+     "Coral Net"
+    ],
+    [
+     1,
+     "8e414ad6-ba19-44a1-a291-2e420734a6dd",
+     "Prismatic Strands"
+    ],
+    [
+     1,
+     "ae896d87-59c7-4d8d-a137-9e471d3e174e",
+     "Spirit Cairn"
+    ],
+    [
+     1,
+     "3d50266f-5a2f-4a48-ab15-87e733624fd4",
+     "Unquestioned Authority"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3196e1f4-7f94-4eb6-ae2b-ed11ba392552",
+     "Last Rites"
+    ],
+    [
+     1,
+     "a8d31e2f-7b2e-4135-8074-9e6ef778bd80",
+     "Suntail Hawk"
+    ],
+    [
+     1,
+     "a896cedb-f10a-48ac-82e7-6ae1e8b5a439",
+     "Dwarven Scorcher"
+    ],
+    [
+     1,
+     "435c8d98-9fa3-40d8-9b7c-32474099e08e",
+     "Grave Consequences"
+    ],
+    [
+     1,
+     "a96d24f1-7670-4cb2-9971-5dd1b4c67957",
+     "Web of Inertia"
+    ],
+    [
+     1,
+     "00876e98-d062-4a12-85e6-86a2b20cf867",
+     "Brawn"
+    ],
+    [
+     1,
+     "fa5e2575-51bb-448e-9aaf-0e0f5956ac98",
+     "Border Patrol"
+    ],
+    [
+     1,
+     "69565f6e-2e23-4cd8-bd21-1283e06729a3",
+     "Soulcatchers' Aerie"
+    ],
+    [
+     1,
+     "c4d49ecc-8650-4e91-9a39-a4a25213a5f7",
+     "Battle Strain"
+    ],
+    [
+     1,
+     "6cbe54e0-5d62-4aad-ad9c-98b70defbf96",
+     "Kamahl's Desire"
+    ],
+    [
+     1,
+     "9ae2bf71-c443-4814-b7c3-b3b82d595983",
+     "Magma Vein"
+    ],
+    [
+     1,
+     "0222414f-98b5-458a-a0fd-831a66cd8b07",
+     "Tainted Isle"
+    ],
+    [
+     1,
+     "658bccf8-fe73-4d6a-b37b-7a58034e5e5d",
+     "Cleansing Meditation"
+    ],
+    [
+     1,
+     "b4025136-3146-499a-8c17-ed9de548ab8d",
+     "Frantic Purification"
+    ],
+    [
+     1,
+     "5b5bf1fa-6502-4790-b66b-f0f8504ebc7c",
+     "Cabal Ritual"
+    ],
+    [
+     1,
+     "ca39af65-985d-4ab1-874b-9e8d3455c349",
+     "Dedicated Martyr"
+    ],
+    [
+     1,
+     "1c838441-4713-49dd-97e6-4fb7155c36c8",
+     "Ray of Distortion"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20021021141500/http://www.wizards.com:80/default.asp?x=sideboard/ptbos02/sf2",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 17,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "bob-maher-jr"
+  },
+  {
+   "player": "Jon Sonne",
+   "placing": 4,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Jon Sonne's deck",
+   "main": [
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "7fbd5f69-f6b4-4ad7-8e9e-47a798324f6c",
+     "Dirty Wererat"
+    ],
+    [
+     1,
+     "1a2030cc-d7ee-4059-b2d7-fb95ea8e267b",
+     "Gravedigger"
+    ],
+    [
+     1,
+     "96cf3320-c730-4618-8768-28a179f4d9c0",
+     "Werebear"
+    ],
+    [
+     1,
+     "fbd295ee-545a-4eab-b000-c0b228dd412d",
+     "Cabal Torturer"
+    ],
+    [
+     1,
+     "5237a105-60c4-4597-b24e-84c12ce7b01f",
+     "Faceless Butcher"
+    ],
+    [
+     2,
+     "2677c0d9-1251-478e-b157-072859c593a9",
+     "Gravegouger"
+    ],
+    [
+     1,
+     "7807122e-917f-4a79-876e-d1c10f7a38ed",
+     "Shambling Swarm"
+    ],
+    [
+     1,
+     "8d4d70c4-0490-4239-ac8f-dd1d1a008f08",
+     "Anurid Scavenger"
+    ],
+    [
+     1,
+     "c9747b5d-0f6d-4a9a-8921-1d5c0be3bd60",
+     "Krosan Constrictor"
+    ],
+    [
+     1,
+     "1d33d49f-ba12-4bf6-878b-04cee5d5b48d",
+     "Treacherous Vampire"
+    ],
+    [
+     1,
+     "59681998-c395-4d37-a419-2a78cf894506",
+     "Treacherous Werewolf"
+    ],
+    [
+     1,
+     "00876e98-d062-4a12-85e6-86a2b20cf867",
+     "Brawn"
+    ],
+    [
+     1,
+     "0eb41c36-5910-41fd-97fc-1cae2332e5c5",
+     "Giant Warthog"
+    ],
+    [
+     1,
+     "693ca077-2b91-4de1-8136-8fe45f8ea5a7",
+     "Ironshell Beetle"
+    ],
+    [
+     1,
+     "6791ec3c-c397-4087-8c8c-84d3797df415",
+     "Innocent Blood"
+    ],
+    [
+     1,
+     "1a4c6643-c48b-4e83-b0c4-96873c13408c",
+     "Refresh"
+    ],
+    [
+     1,
+     "76fe7cfa-c3db-4122-b262-f7c5c90fcdd7",
+     "Seton's Desire"
+    ],
+    [
+     2,
+     "d7f25f7f-3fa2-47ba-be33-ba0b08f26c94",
+     "Waste Away"
+    ],
+    [
+     1,
+     "e2ef027d-0ef7-4c8b-a594-3918290b02d9",
+     "Serene Sunset"
+    ],
+    [
+     1,
+     "8df51012-b334-475f-b70d-af4f2b3840a0",
+     "Sudden Strength"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "4502b24f-604b-4e36-9168-31c1a1ab4dab",
+     "Angelic Wall"
+    ],
+    [
+     1,
+     "0aaefa00-86f4-4e12-87ae-3a362d862fa4",
+     "Centaur Rootcaster"
+    ],
+    [
+     1,
+     "135eb851-3f2d-45c5-bfb9-49d1e6c98344",
+     "Folk Medicine"
+    ],
+    [
+     1,
+     "1729317d-ccfb-4f27-84c6-20b36b2826c9",
+     "Krosan Wayfarer"
+    ],
+    [
+     1,
+     "beef71f4-f607-4718-9fde-98e8d7871ce9",
+     "Equal Treatment"
+    ],
+    [
+     1,
+     "49d44e89-b94e-43f7-a996-f50651df9264",
+     "Barbarian Outcast"
+    ],
+    [
+     1,
+     "5facb256-b993-43f8-b971-b3a59a7434bf",
+     "Last Laugh"
+    ],
+    [
+     1,
+     "c1972a20-5308-4ee4-b234-751b805d30e4",
+     "Rancid Earth"
+    ],
+    [
+     1,
+     "beef71f4-f607-4718-9fde-98e8d7871ce9",
+     "Equal Treatment"
+    ],
+    [
+     1,
+     "1aa6b31b-cd30-4741-abc6-2ef72e445630",
+     "Carrion Rats"
+    ],
+    [
+     1,
+     "d4409b15-b9f8-4bdb-9857-5cd70a0d3193",
+     "Nantuko Calmer"
+    ],
+    [
+     1,
+     "6fa9debf-c60e-432d-86c8-aed16556c532",
+     "Animal Boneyard"
+    ],
+    [
+     1,
+     "a8da7c57-c60f-42b1-b611-64a0a43295f2",
+     "Sphere of Law"
+    ],
+    [
+     1,
+     "d9a10971-f32b-4978-952d-fed0a5bc9e36",
+     "Krosan Verge"
+    ],
+    [
+     1,
+     "78e875b1-e621-4bf0-ad81-24ed9e2b43f8",
+     "Selfless Exorcist"
+    ],
+    [
+     1,
+     "a896cedb-f10a-48ac-82e7-6ae1e8b5a439",
+     "Dwarven Scorcher"
+    ],
+    [
+     1,
+     "6c14ecbf-0097-4fd8-97a3-a32b532c21e0",
+     "Earsplitting Rats"
+    ],
+    [
+     1,
+     "0144d9bb-d3cb-4c23-b133-6653d7c3a76d",
+     "Grip of Amnesia"
+    ],
+    [
+     1,
+     "873abbf4-c9b5-4b8f-8cd0-613cf3b9b1d5",
+     "Peek"
+    ],
+    [
+     1,
+     "27c37a8d-777a-400d-b096-bde195228ea8",
+     "Scrivener"
+    ],
+    [
+     1,
+     "9a640695-fc17-4ccc-ac88-ce48b6c6ad53",
+     "Thought Nibbler"
+    ],
+    [
+     1,
+     "a823e880-3d5f-4186-a7da-e710a7db583c",
+     "Deep Reconnaissance"
+    ],
+    [
+     1,
+     "705b4da3-d463-4808-b79c-dc0c1830945a",
+     "Primal Frenzy"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20021021141415/http://www.wizards.com:80/default.asp?x=sideboard/ptbos02/sf1",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 23,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "jon-sonne"
+  },
+  {
+   "player": "Gerard Fabiano",
+   "placing": 4,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Gerard Fabiano's deck",
+   "main": [
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "0eb41c36-5910-41fd-97fc-1cae2332e5c5",
+     "Giant Warthog"
+    ],
+    [
+     2,
+     "558568a6-5e22-482f-9096-e76682965c21",
+     "Nullmage Advocate"
+    ],
+    [
+     1,
+     "1755b3d4-0e40-40c4-b913-0960d55d411b",
+     "Phantom Tiger"
+    ],
+    [
+     1,
+     "8406b724-a824-4905-83e0-a6c02d7f72e3",
+     "Aven Windreader"
+    ],
+    [
+     1,
+     "88e18dc9-8b11-4369-9860-a687925cdcb4",
+     "Thought Eater"
+    ],
+    [
+     1,
+     "38517711-e570-4337-b269-addcf8bfdd74",
+     "Ivy Elemental"
+    ],
+    [
+     1,
+     "8991b367-6fc1-4de7-a1ee-4edb57c44fc2",
+     "Krosan Avenger"
+    ],
+    [
+     1,
+     "96cf3320-c730-4618-8768-28a179f4d9c0",
+     "Werebear"
+    ],
+    [
+     1,
+     "55de434c-0fb9-4127-81b6-47c1c0b088fe",
+     "Aquamoeba"
+    ],
+    [
+     1,
+     "124fea1b-c0e9-4e56-b026-82dddee0d36e",
+     "Hydromorph Gull"
+    ],
+    [
+     1,
+     "b2ec080f-ad5d-4274-91e3-bc6ac89fc3e4",
+     "Basking Rootwalla"
+    ],
+    [
+     1,
+     "3fb3d4b3-1034-449c-864b-633e7f39d73f",
+     "Aven Fogbringer"
+    ],
+    [
+     1,
+     "c4ab446a-97e4-46a5-89a8-180a0bf3447c",
+     "Mirror Wall"
+    ],
+    [
+     1,
+     "318f7f70-e374-40ef-8afb-3389c10461d8",
+     "Syncopate"
+    ],
+    [
+     1,
+     "b6d22228-a45e-4296-9ae2-1649e04b1c53",
+     "Moment's Peace"
+    ],
+    [
+     1,
+     "774e53b2-5aec-43e1-b4fe-8812b8430401",
+     "Churning Eddy"
+    ],
+    [
+     1,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     1,
+     "20b8911e-6701-485c-ac62-2b3cc79ec288",
+     "Coral Net"
+    ],
+    [
+     1,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     1,
+     "566eafea-c8c2-43d6-b491-f20de276cdb6",
+     "Stupefying Touch"
+    ],
+    [
+     1,
+     "820ba630-c543-491c-8c77-ada69b01c79d",
+     "Lost in Thought"
+    ],
+    [
+     1,
+     "c138bd7f-8751-4e96-b54a-d5082e1a491f",
+     "Elephant Guide"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b78973fa-a4cb-4927-8a75-6b1c963c1c0c",
+     "Confessor"
+    ],
+    [
+     1,
+     "de85c961-622d-4d70-8cd7-f722c1ac5ed1",
+     "Sphere of Reason"
+    ],
+    [
+     1,
+     "d2fbad7d-d05a-4321-9aff-a93bd102a3f4",
+     "Dematerialize"
+    ],
+    [
+     2,
+     "9b020aeb-7b27-43f2-9767-d93dae3d102a",
+     "Phantom Whelp"
+    ],
+    [
+     1,
+     "efc32c4a-ad84-400d-b79f-5861a3e4fa2f",
+     "Mind Burst"
+    ],
+    [
+     1,
+     "a7f682ce-3d1f-425c-b65a-11a15791aa9e",
+     "Rites of Spring"
+    ],
+    [
+     1,
+     "439de49b-1091-4688-9ffb-80a025df31c2",
+     "Tainted Field"
+    ],
+    [
+     1,
+     "2c89cf19-8dc6-422e-bbf8-4dd5a399c630",
+     "Pyromania"
+    ],
+    [
+     1,
+     "be014a79-5550-4f79-8789-b4d6783d7ec8",
+     "Wormfang Newt"
+    ],
+    [
+     1,
+     "771f9ba4-6c65-4497-ad48-869994435556",
+     "Wormfang Turtle"
+    ],
+    [
+     1,
+     "71da5acb-78bc-453a-ae28-d22faa5a4e43",
+     "Pay No Heed"
+    ],
+    [
+     1,
+     "b32a10ba-528c-4dc1-9828-b33f5d5a3091",
+     "Druid Lyrist"
+    ],
+    [
+     1,
+     "15093579-8258-41d2-9738-aaa7e3824c40",
+     "Cephalid Snitch"
+    ],
+    [
+     1,
+     "c1972a20-5308-4ee4-b234-751b805d30e4",
+     "Rancid Earth"
+    ],
+    [
+     1,
+     "65f1dd09-0640-47f8-8bfd-7aceaa5646a6",
+     "Restless Dreams"
+    ],
+    [
+     1,
+     "0c31edd0-a471-4994-8209-b0a7370fc27b",
+     "Slithery Stalker"
+    ],
+    [
+     1,
+     "a8d31e2f-7b2e-4135-8074-9e6ef778bd80",
+     "Suntail Hawk"
+    ],
+    [
+     1,
+     "5a295dc1-7f60-4581-b0f9-61e8b14339bf",
+     "Defy Gravity"
+    ],
+    [
+     1,
+     "0144d9bb-d3cb-4c23-b133-6653d7c3a76d",
+     "Grip of Amnesia"
+    ],
+    [
+     1,
+     "240a349a-79f8-4e11-9a05-a78148e70a62",
+     "Hapless Researcher"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20021021141415/http://www.wizards.com:80/default.asp?x=sideboard/ptbos02/sf1",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "gerard-fabiano"
+  }
+ ],
  "unmatched_decks": [],
- "unresolved": [],
- "fuzzy": {}
+ "unresolved": [
+  "Unknown Card"
+ ],
+ "fuzzy": {
+  "Halbredier": "Halberdier",
+  "Lead Ashtray": "Lead Astray",
+  "Travelling Plague": "Traveling Plague",
+  "Spirit Carin": "Spirit Cairn"
+ }
 }

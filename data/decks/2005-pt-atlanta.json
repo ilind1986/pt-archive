@@ -3,39 +3,2820 @@
  "standings": [
   {
    "place": 1,
-   "player": "Les baltringues de Ludipia"
+   "player": "Gabriel Tsang; David Rood; Gabriel Nassif (Nova)",
+   "source": "Wizards final standings https://web.archive.org/web/20090602084209/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptatl05/standfin"
   },
   {
    "place": 2,
-   "player": "One Spin"
+   "player": "Don Smith; Andrew Pacifico; Adam Chambers (We Add)",
+   "source": "Wizards final standings https://web.archive.org/web/20090602084209/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptatl05/standfin"
   },
   {
    "place": 3,
-   "player": "Nova"
+   "player": "Benjamin Caumes; Nicolas Bornarel; Camille Fenet (Les baltringues de Ludipia)",
+   "source": "Wizards final standings https://web.archive.org/web/20090602084209/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptatl05/standfin"
   },
   {
    "place": 4,
-   "player": "We Add"
+   "player": "Tomohiro Kaji; Kenji Tsumura; Tomoharu Saito (One Spin)",
+   "source": "Wizards final standings https://web.archive.org/web/20090602084209/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptatl05/standfin"
   },
   {
    "place": 5,
-   "player": "No Links"
+   "player": "No Links",
+   "source": "Wizards final standings https://web.archive.org/web/20090602084209/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptatl05/standfin"
   },
   {
    "place": 6,
-   "player": "Chicken Ranch"
+   "player": "Chicken Ranch",
+   "source": "Wizards final standings https://web.archive.org/web/20090602084209/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptatl05/standfin"
   },
   {
    "place": 7,
-   "player": "The Rhinettes"
+   "player": "The Rhinettes",
+   "source": "Wizards final standings https://web.archive.org/web/20090602084209/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptatl05/standfin"
   },
   {
    "place": 8,
-   "player": "Roel hou je smoel"
+   "player": "Roel hou je smoel",
+   "source": "Wizards final standings https://web.archive.org/web/20090602084209/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptatl05/standfin"
   }
  ],
- "decks": [],
+ "decks": [
+  {
+   "player": "David Rood",
+   "placing": 1,
+   "archetype": "2005 Pro Tour Atlanta: Blue / Red",
+   "format": "Limited",
+   "title": "2005 Pro Tour Atlanta: Blue / Red",
+   "main": [
+    [
+     10,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "52a98d1c-602b-4893-870c-190317294181",
+     "Ember-Fist Zubera"
+    ],
+    [
+     2,
+     "3d2e9712-d546-40ac-a5ea-2dd7b7d9e0c1",
+     "Floating-Dream Zubera"
+    ],
+    [
+     1,
+     "f895ec2e-7481-4280-a5c0-38b58c440faf",
+     "Frostwielder"
+    ],
+    [
+     1,
+     "65b61373-835a-4b22-90d1-d019446e98f7",
+     "Jetting Glasskite"
+    ],
+    [
+     1,
+     "3b96b8c3-b9c8-4712-a3b1-243a67cc013a",
+     "Meloku the Clouded Mirror"
+    ],
+    [
+     2,
+     "16856e22-6f9e-4f8e-b4ee-622a7c2ee453",
+     "Mistblade Shinobi"
+    ],
+    [
+     1,
+     "1f3c2b00-0000-4ae1-9650-9553accac52e",
+     "Ninja of the Deep Hours"
+    ],
+    [
+     1,
+     "38dd86a2-652c-42b7-9b21-2fad059cc706",
+     "Patron of the Akki"
+    ],
+    [
+     2,
+     "ef5ad351-6167-4e3a-a9cd-3ae22ec8d638",
+     "River Kaijin"
+    ],
+    [
+     1,
+     "0a661f7a-5d56-4d73-bab7-22bfc5cef22e",
+     "Shimmering Glasskite"
+    ],
+    [
+     1,
+     "934d42b2-5dca-4a29-82d3-6778796178d9",
+     "Sokenzan Bruiser"
+    ],
+    [
+     1,
+     "ec6a09d2-d90a-4c3b-940b-659e471baf88",
+     "Soratami Cloudskater"
+    ],
+    [
+     2,
+     "2ef6f4d6-f755-4402-8339-2a9b6c86f96c",
+     "Soratami Mindsweeper"
+    ],
+    [
+     1,
+     "a3caf864-a9d4-4854-9fc3-408354ed1fe6",
+     "Soratami Mirror-Guard"
+    ],
+    [
+     1,
+     "33cbb650-a756-4e06-8b18-6cc97b2340b4",
+     "Soratami Savant"
+    ],
+    [
+     1,
+     "ca9d1d85-1b29-4779-9036-e4db6d330e71",
+     "Teller of Tales"
+    ],
+    [
+     1,
+     "1eb88d87-e024-47fe-bd63-0eac69c106f6",
+     "Petals of Insight"
+    ],
+    [
+     1,
+     "9da74f0f-143d-4db2-81eb-c7873744a2d0",
+     "Phantom Wings"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "1aa8fdc3-efeb-450d-9540-2ef0efaf270d",
+     "Aura Barbs"
+    ],
+    [
+     1,
+     "e83e1f99-1f9b-49fc-bdc7-5f6335e401e4",
+     "Blessed Breath"
+    ],
+    [
+     1,
+     "578e0577-0ad8-4bfb-a317-9684c508770a",
+     "Brutal Deceiver"
+    ],
+    [
+     1,
+     "f2782c21-ed99-4821-8938-cc539e783ec7",
+     "Call for Blood"
+    ],
+    [
+     1,
+     "b01d24d5-79d0-401f-99f5-da036628dd39",
+     "Call to Glory"
+    ],
+    [
+     1,
+     "826b1c93-4e5d-4436-8d59-2d7d970f609f",
+     "Cleanfall"
+    ],
+    [
+     1,
+     "8df14d53-472c-416e-93c6-6c0b7f9b614e",
+     "Cloudcrest Lake"
+    ],
+    [
+     1,
+     "3620ab8f-b693-4225-bb96-5ca3cb3fa465",
+     "Desperate Ritual"
+    ],
+    [
+     1,
+     "c3b8ea58-d84f-4c60-9f72-e4ec389eb93c",
+     "Feral Deceiver"
+    ],
+    [
+     1,
+     "6c8bba8b-44de-4bbf-bf6a-3045e7313995",
+     "Floodbringer"
+    ],
+    [
+     1,
+     "f7944c30-d226-4cb9-931d-6e9f2fe5cb42",
+     "Hair-Strung Koto"
+    ],
+    [
+     1,
+     "2496424b-2312-40d9-acbf-e22272d90bad",
+     "Hearth Kami"
+    ],
+    [
+     1,
+     "babeeaf6-0fe4-491f-bbf5-63a0568b3d6e",
+     "Honor-Worn Shaku"
+    ],
+    [
+     1,
+     "fbfaf009-8276-4687-a3db-5a71dc13f174",
+     "Hundred-Talon Strike"
+    ],
+    [
+     1,
+     "736168bb-0a5c-4b29-9f82-1319cd112873",
+     "Quillmane Baku"
+    ],
+    [
+     1,
+     "af24dc1c-6726-4788-8be8-609ee19ad2c8",
+     "Shimatsu the Bloodcloaked"
+    ],
+    [
+     1,
+     "7b4ff283-ab2d-4eb2-8bd3-7398e4da0e95",
+     "Soratami Seer"
+    ],
+    [
+     2,
+     "6e880df6-fc00-43d2-a9c8-f575f40b78c6",
+     "Stone Rain"
+    ],
+    [
+     1,
+     "9013214f-c066-4a09-871f-e9f8396f38a4",
+     "Stream of Consciousness"
+    ],
+    [
+     1,
+     "6e3befe3-38c1-42d1-8825-c40eb0c6adec",
+     "Uncontrollable Anger"
+    ],
+    [
+     1,
+     "70570170-be76-4c56-9151-c4b6e253f462",
+     "Vigilance"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9215&d=252833&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "david-rood"
+  },
+  {
+   "player": "Gabriel Nassif",
+   "placing": 1,
+   "archetype": "2005 Pro Tour Atlanta: Green / Black / Splash Red",
+   "format": "Limited",
+   "title": "2005 Pro Tour Atlanta: Green / Black / Splash Red",
+   "main": [
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "73a39a1b-2fb7-4328-8718-18569ae28e9e",
+     "Lantern-Lit Graveyard"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "d8ef7c7b-0201-4978-ac73-fd376a19830f",
+     "Pinecrest Ridge"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "eb527a7d-8957-4667-b50d-ed4398418664",
+     "Burr Grafter"
+    ],
+    [
+     1,
+     "18202185-f9d4-446a-b34e-fae9800240f9",
+     "Gnarled Mass"
+    ],
+    [
+     1,
+     "35734003-0c94-4a0c-9441-ab989e73bb11",
+     "Iwamori of the Open Fist"
+    ],
+    [
+     1,
+     "5c848e4a-f0f7-4659-b7b1-f468efba9563",
+     "Kami of Lunacy"
+    ],
+    [
+     1,
+     "96e68c7a-f187-4aa6-998c-238e7c833809",
+     "Kami of the Hunt"
+    ],
+    [
+     1,
+     "c42e3df9-b9e1-4b36-bc9d-05351f87d707",
+     "Kami of the Waning Moon"
+    ],
+    [
+     1,
+     "e602f06e-64ff-4d1b-813c-6612ee514ea6",
+     "Kashi-Tribe Reaver"
+    ],
+    [
+     1,
+     "c20728ac-c01c-470f-a43b-de6104836645",
+     "Matsu-Tribe Sniper"
+    ],
+    [
+     1,
+     "a323a3af-8a74-433c-8994-707a09ef3a0c",
+     "Nezumi Cutthroat"
+    ],
+    [
+     1,
+     "0f9672ac-f4fc-46e8-9fe5-93b3e66810a4",
+     "Nezumi Ronin"
+    ],
+    [
+     1,
+     "0e3099ca-ac2b-4163-bef7-e62a84567744",
+     "Order of the Sacred Bell"
+    ],
+    [
+     1,
+     "d3039b42-25d5-4fe2-955a-0d910d7395bd",
+     "Orochi Sustainer"
+    ],
+    [
+     1,
+     "675a0eff-4da0-45cd-9371-fca96c313f4c",
+     "Sakura-Tribe Springcaller"
+    ],
+    [
+     1,
+     "ce4570eb-f637-45d1-afbc-f11357c09bf9",
+     "Scaled Hulk"
+    ],
+    [
+     1,
+     "f9927216-edf2-4ef7-90eb-447b9e08f7b3",
+     "Scuttling Death"
+    ],
+    [
+     2,
+     "c573c59a-5a79-4fe1-a6d8-5e0153b5c059",
+     "Befoul"
+    ],
+    [
+     1,
+     "e65a8ab8-84a7-4fe2-b009-ceb87bec6b4e",
+     "Glacial Ray"
+    ],
+    [
+     1,
+     "e9022d1c-2f5c-4a1f-a44e-0e4f9651e729",
+     "Hideous Laughter"
+    ],
+    [
+     1,
+     "2447f1f4-3569-4afb-a119-2ad9778eaf39",
+     "Horobi's Whisper"
+    ],
+    [
+     1,
+     "be7cd599-12b6-43b6-a22a-8a8f7dd1ecd2",
+     "Wear Away"
+    ],
+    [
+     1,
+     "0462e985-c99e-4404-b212-e9d8baecce72",
+     "Yamabushi's Flame"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ce4570eb-f637-45d1-afbc-f11357c09bf9",
+     "Scaled Hulk"
+    ],
+    [
+     1,
+     "9ca64b8e-e9d2-41b3-b229-6fcdc48a8371",
+     "Blademane Baku"
+    ],
+    [
+     1,
+     "36937483-30cb-449a-8028-75017a124922",
+     "Boseiju, Who Shelters All"
+    ],
+    [
+     1,
+     "f2782c21-ed99-4821-8938-cc539e783ec7",
+     "Call for Blood"
+    ],
+    [
+     1,
+     "d76522e0-324f-4ec9-b36e-0fe7448aae69",
+     "Crawling Filth"
+    ],
+    [
+     1,
+     "78b1cb2d-1b48-4068-b6f3-8727ef9e8080",
+     "Dripping-Tongue Zubera"
+    ],
+    [
+     1,
+     "905889fb-a123-4f7a-afc6-b4c6ccac9105",
+     "Feast of Worms"
+    ],
+    [
+     1,
+     "f6c9c0e6-b851-4ede-8d7a-190c7cfd9051",
+     "Genju of the Fens"
+    ],
+    [
+     1,
+     "babeeaf6-0fe4-491f-bbf5-63a0568b3d6e",
+     "Honor-Worn Shaku"
+    ],
+    [
+     1,
+     "9508efe6-0528-4a13-9961-c2a1b05085a6",
+     "Humble Budoka"
+    ],
+    [
+     1,
+     "e8d44867-9519-41f2-aa0f-4079444aeef9",
+     "Kami of the Palace Fields"
+    ],
+    [
+     1,
+     "6119fe8e-e7e2-4cc1-a44d-fe95a230db80",
+     "Orochi Ranger"
+    ],
+    [
+     1,
+     "f73f8eca-55fe-418f-a244-29ef82cfc47c",
+     "Petalmane Baku"
+    ],
+    [
+     1,
+     "7792d3af-5c64-4d0a-a2b3-b903d787b0ab",
+     "Shinka Gatekeeper"
+    ],
+    [
+     1,
+     "90f01e9f-68f1-4e41-97dc-8de990a91504",
+     "Splinter"
+    ],
+    [
+     1,
+     "4f2adfd0-c8ab-4bcc-ae55-cb0e798aec7f",
+     "Time of Need"
+    ],
+    [
+     1,
+     "891d5c5e-3d4d-4183-b9fd-ab694639d1c3",
+     "Uproot"
+    ],
+    [
+     1,
+     "70570170-be76-4c56-9151-c4b6e253f462",
+     "Vigilance"
+    ],
+    [
+     1,
+     "e77923b9-7c72-4cc3-96dd-084908593a98",
+     "Vine Kami"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9215&d=252834&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 19,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "gabriel-nassif"
+  },
+  {
+   "player": "Gabriel Tsang",
+   "placing": 1,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Gabriel Tsang's deck",
+   "main": [
+    [
+     1,
+     "a66008c9-1ede-4dcf-8d35-6c0ed2390996",
+     "Gods' Eye, Gate to the Reikai"
+    ],
+    [
+     8,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     10,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "e0256da6-21f3-4019-9da0-75962b7f295c",
+     "Cruel Deceiver"
+    ],
+    [
+     1,
+     "fee392d9-a961-4f41-81ba-ab1b87c931fa",
+     "Indebted Samurai"
+    ],
+    [
+     1,
+     "537a255c-a77b-4691-9461-68efb1aba7d4",
+     "Kabuto Moth"
+    ],
+    [
+     1,
+     "e937e0f5-ca35-4dce-9f05-8f2075731628",
+     "Kami of Ancient Law"
+    ],
+    [
+     1,
+     "1335c655-35f5-4561-8e12-d79124e52ce6",
+     "Kami of the Painted Road"
+    ],
+    [
+     2,
+     "2db73fff-1a89-4006-945d-a244ff2f0bef",
+     "Kitsune Blademaster"
+    ],
+    [
+     1,
+     "8524a6a9-4d4c-4796-aad3-0f08f825a239",
+     "Moonlit Strider"
+    ],
+    [
+     1,
+     "38530399-d2c9-4445-92ba-14c5cd438055",
+     "Mothrider Samurai"
+    ],
+    [
+     1,
+     "ee397a87-6933-4d2d-aac6-8dc4e96d524b",
+     "Takenuma Bleeder"
+    ],
+    [
+     1,
+     "11838086-db2f-4588-ae18-4129c9e2b67d",
+     "Toshiro Umezawa"
+    ],
+    [
+     1,
+     "e83e1f99-1f9b-49fc-bdc7-5f6335e401e4",
+     "Blessed Breath"
+    ],
+    [
+     1,
+     "18ffd8ad-1556-450d-8bc1-8103a3d0404e",
+     "Cage of Hands"
+    ],
+    [
+     1,
+     "7bb1b48b-aa6b-4064-9355-c43b0f509388",
+     "Distress"
+    ],
+    [
+     1,
+     "e828b189-0e8f-43b8-b909-4c23e742e028",
+     "Ghostly Prison"
+    ],
+    [
+     1,
+     "a612f30d-cd55-438b-a7de-8c80509183aa",
+     "Mending Hands"
+    ],
+    [
+     1,
+     "284b0605-4b33-499e-aff3-e8b9edcce39b",
+     "Psychic Spear"
+    ],
+    [
+     2,
+     "5f00dcc4-38e7-4dde-96d4-f8d4c08b334a",
+     "Soulless Revival"
+    ],
+    [
+     1,
+     "91cac048-90ca-41bc-9177-56c78453c4a2",
+     "Swallowing Plague"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "01cd52f9-7fac-4396-bec7-d06bf683e011",
+     "Akki Rockspeaker"
+    ],
+    [
+     1,
+     "01906aae-fc53-40b0-a386-dae43e4f437f",
+     "Ashen Monstrosity"
+    ],
+    [
+     1,
+     "b01d24d5-79d0-401f-99f5-da036628dd39",
+     "Call to Glory"
+    ],
+    [
+     1,
+     "eb107601-f4ff-4504-9e3f-3de63b0d9e6b",
+     "Crack the Earth"
+    ],
+    [
+     1,
+     "0d40bc98-28e7-4fa5-b848-1cbac5345c12",
+     "Deathcurse Ogre"
+    ],
+    [
+     1,
+     "3620ab8f-b693-4225-bb96-5ca3cb3fa465",
+     "Desperate Ritual"
+    ],
+    [
+     1,
+     "efbe96b5-1f58-4818-a346-ea554813adbc",
+     "Devouring Greed"
+    ],
+    [
+     1,
+     "78b1cb2d-1b48-4068-b6f3-8727ef9e8080",
+     "Dripping-Tongue Zubera"
+    ],
+    [
+     1,
+     "634d0256-849d-4ef7-b070-b6b8f3242e00",
+     "Heart of Light"
+    ],
+    [
+     1,
+     "6136f019-da8f-471e-9ac5-41e535aa8a21",
+     "Hisoka's Guard"
+    ],
+    [
+     1,
+     "cb806239-32bf-4850-be65-239444c347a5",
+     "Iname, Life Aspect"
+    ],
+    [
+     1,
+     "f23bc7a3-325b-4b37-a4d8-19f3b260ca3d",
+     "Kami of Twisted Reflection"
+    ],
+    [
+     1,
+     "9c6bd752-e3c8-408c-96f4-16405a653161",
+     "Kitsune Healer"
+    ],
+    [
+     1,
+     "85d81888-8df7-4826-891e-a14fb8bf6549",
+     "Kumano's Blessing"
+    ],
+    [
+     1,
+     "c77f8fee-8d2d-4cec-948f-2ca3e5b64070",
+     "Nezumi Bone-Reader"
+    ],
+    [
+     1,
+     "3c41c666-5cf4-4f35-9cb8-c41f1f78f31e",
+     "Ornate Kanzashi"
+    ],
+    [
+     1,
+     "58c33104-2406-4849-88f3-d629e433aca0",
+     "Pious Kitsune"
+    ],
+    [
+     1,
+     "493acba2-92b0-43a4-9f4b-d49a91ca77f5",
+     "Rag Dealer"
+    ],
+    [
+     1,
+     "ce4570eb-f637-45d1-afbc-f11357c09bf9",
+     "Scaled Hulk"
+    ],
+    [
+     1,
+     "04d0d20f-720e-4cb6-a3ad-ea2b57bb7efa",
+     "Seizan, Perverter of Truth"
+    ],
+    [
+     1,
+     "63c5f42b-13d0-4391-b033-4ab2f4e3152b",
+     "Soratami Rainshaper"
+    ],
+    [
+     1,
+     "c5577514-d2af-4904-9f94-b472228c6e3d",
+     "Takeno's Cavalry"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20090602084630/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptatl05/drfin",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "gabriel-tsang"
+  },
+  {
+   "player": "Adam Chambers",
+   "placing": 2,
+   "archetype": "2005 Pro Tour Atlanta: Green / Blue",
+   "format": "Limited",
+   "title": "2005 Pro Tour Atlanta: Green / Blue",
+   "main": [
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "cb952c81-c7bb-4670-938d-296d35551986",
+     "Budoka Gardener // Dokai, Weaver of Life"
+    ],
+    [
+     2,
+     "3d2e9712-d546-40ac-a5ea-2dd7b7d9e0c1",
+     "Floating-Dream Zubera"
+    ],
+    [
+     1,
+     "c918baa5-0e7c-4df2-8567-64a7fbef4df8",
+     "Forked-Branch Garami"
+    ],
+    [
+     1,
+     "18202185-f9d4-446a-b34e-fae9800240f9",
+     "Gnarled Mass"
+    ],
+    [
+     1,
+     "f23bc7a3-325b-4b37-a4d8-19f3b260ca3d",
+     "Kami of Twisted Reflection"
+    ],
+    [
+     1,
+     "90d8020c-a3e4-4dee-9abf-25d80406b8ab",
+     "Matsu-Tribe Decoy"
+    ],
+    [
+     1,
+     "3ddd58a3-85f6-40ba-812f-057c0c4417a7",
+     "Moss Kami"
+    ],
+    [
+     1,
+     "d3039b42-25d5-4fe2-955a-0d910d7395bd",
+     "Orochi Sustainer"
+    ],
+    [
+     2,
+     "a3caf864-a9d4-4854-9fc3-408354ed1fe6",
+     "Soratami Mirror-Guard"
+    ],
+    [
+     1,
+     "ca9d1d85-1b29-4779-9036-e4db6d330e71",
+     "Teller of Tales"
+    ],
+    [
+     1,
+     "51d517c9-2812-44ce-ab4d-e5422b5ecf6c",
+     "Tomorrow, Azami's Familiar"
+    ],
+    [
+     1,
+     "ce7d555a-9197-4241-94ee-a164a65099a5",
+     "Traproot Kami"
+    ],
+    [
+     1,
+     "863bb8d8-4571-4775-87e3-d6f3ec88c835",
+     "Consuming Vortex"
+    ],
+    [
+     1,
+     "27ffdf11-bb7f-40bf-94c4-6bfbc41668e5",
+     "Eye of Nowhere"
+    ],
+    [
+     1,
+     "ada3c285-3449-4037-8b44-42e128456a65",
+     "Genju of the Cedars"
+    ],
+    [
+     1,
+     "45beca46-480c-4771-ba46-78b6ac7d5c2c",
+     "Honden of Seeing Winds"
+    ],
+    [
+     2,
+     "c027a8ef-6cdd-4c14-9d4f-b21c63312874",
+     "Kodama's Might"
+    ],
+    [
+     1,
+     "c81ca8ff-92f3-481e-82f7-0673b6c74ea0",
+     "Reach Through Mists"
+    ],
+    [
+     1,
+     "abfde51c-dfe7-4382-8aa2-f0a7ac1b7048",
+     "Veil of Secrecy"
+    ],
+    [
+     1,
+     null,
+     "Unknown Card"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "d2f0a918-4435-4d43-811d-2da659086ef5",
+     "Aura of Dominion"
+    ],
+    [
+     1,
+     "7d406aa7-636a-45c1-903f-11c2ce2ef3e3",
+     "Bile Urchin"
+    ],
+    [
+     1,
+     "62ddc5ae-ced9-4319-854c-1a114c6afc3f",
+     "Counsel of the Soratami"
+    ],
+    [
+     1,
+     "3d416f83-32b8-4dad-8e4d-3acd182bbe44",
+     "Cunning Bandit // Azamuki, Treachery Incarnate"
+    ],
+    [
+     1,
+     "6c8bba8b-44de-4bbf-bf6a-3045e7313995",
+     "Floodbringer"
+    ],
+    [
+     1,
+     "2ac6f1c7-f4c5-4d45-9644-da49d8fe4758",
+     "Hisoka's Defiance"
+    ],
+    [
+     1,
+     "1ff55bbd-cde2-4fe9-a129-16790831d665",
+     "Hold the Line"
+    ],
+    [
+     1,
+     "9508efe6-0528-4a13-9961-c2a1b05085a6",
+     "Humble Budoka"
+    ],
+    [
+     1,
+     "fbfaf009-8276-4687-a3db-5a71dc13f174",
+     "Hundred-Talon Strike"
+    ],
+    [
+     1,
+     "4920492e-c210-4d99-ace9-184d65e697f5",
+     "Kashi-Tribe Warriors"
+    ],
+    [
+     1,
+     "6c7239b0-e67f-4848-b244-8be9915bd2dc",
+     "Minamo's Meddling"
+    ],
+    [
+     1,
+     "9837287b-d821-4655-8f01-93fc6c7f0ecc",
+     "Nature's Will"
+    ],
+    [
+     1,
+     "0319a50f-cbcd-45ab-9630-9e9f1498d23d",
+     "Numai Outcast"
+    ],
+    [
+     1,
+     "081db161-1ad0-4ee7-9d34-c415984080f0",
+     "Orochi Leafcaller"
+    ],
+    [
+     2,
+     "8d5a8513-0728-46ff-be72-3aefa07c7658",
+     "Silent-Chant Zubera"
+    ],
+    [
+     1,
+     "5f00dcc4-38e7-4dde-96d4-f8d4c08b334a",
+     "Soulless Revival"
+    ],
+    [
+     1,
+     "90f01e9f-68f1-4e41-97dc-8de990a91504",
+     "Splinter"
+    ],
+    [
+     1,
+     "6e880df6-fc00-43d2-a9c8-f575f40b78c6",
+     "Stone Rain"
+    ],
+    [
+     1,
+     "f31bb2b4-061c-4ba6-9f91-374f40fe6b05",
+     "Thoughtbind"
+    ],
+    [
+     2,
+     "e19c0205-67e3-4e44-995b-751e18fdaafd",
+     "Vital Surge"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9215&d=252831&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "adam-chambers"
+  },
+  {
+   "player": "Don Smith",
+   "placing": 2,
+   "archetype": "2005 Pro Tour Atlanta: Red / Black",
+   "format": "Limited",
+   "title": "2005 Pro Tour Atlanta: Red / Black",
+   "main": [
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     10,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "39a7c52d-0b89-47c1-a376-5004c94c2e0f",
+     "Battle-Mad Ronin"
+    ],
+    [
+     1,
+     "9ca64b8e-e9d2-41b3-b229-6fcdc48a8371",
+     "Blademane Baku"
+    ],
+    [
+     2,
+     "23e98711-0b3f-446d-abcc-9b0378178feb",
+     "Cursed Ronin"
+    ],
+    [
+     1,
+     "88f9a7e3-0b35-43e4-b16a-19c54a1e4e2c",
+     "Goblin Cohort"
+    ],
+    [
+     2,
+     "c247382f-821e-4f3c-9d34-450794ce74c3",
+     "Kami of Fire's Roar"
+    ],
+    [
+     1,
+     "69a3de91-bb18-4e37-975e-0f4becafa34f",
+     "Ronin Houndmaster"
+    ],
+    [
+     2,
+     "7792d3af-5c64-4d0a-a2b3-b903d787b0ab",
+     "Shinka Gatekeeper"
+    ],
+    [
+     1,
+     "74466fa6-34d9-42f9-8590-c7f1fa672bf5",
+     "Skullmane Baku"
+    ],
+    [
+     2,
+     "ee397a87-6933-4d2d-aac6-8dc4e96d524b",
+     "Takenuma Bleeder"
+    ],
+    [
+     1,
+     "1cc00abb-b130-48a2-95f9-f1f986cd75d4",
+     "Wicked Akuba"
+    ],
+    [
+     1,
+     "c573c59a-5a79-4fe1-a6d8-5e0153b5c059",
+     "Befoul"
+    ],
+    [
+     1,
+     "67758f9f-4c5a-444b-957c-3a801bdb7eba",
+     "Dance of Shadows"
+    ],
+    [
+     1,
+     "7bb1b48b-aa6b-4064-9355-c43b0f509388",
+     "Distress"
+    ],
+    [
+     1,
+     "8e47b355-98fe-452a-a81e-b901c1f2cb6f",
+     "Hanabi Blast"
+    ],
+    [
+     1,
+     "417312f8-16ca-47a7-b991-906788691700",
+     "No-Dachi"
+    ],
+    [
+     1,
+     "b99ddb27-a59a-4cd3-88b1-97c759ddbd93",
+     "Pull Under"
+    ],
+    [
+     1,
+     "079d4698-dc11-4d29-91b6-725d78dfb75d",
+     "Rend Flesh"
+    ],
+    [
+     1,
+     "5f00dcc4-38e7-4dde-96d4-f8d4c08b334a",
+     "Soulless Revival"
+    ],
+    [
+     1,
+     "f3f34ef2-1255-4da2-9f29-8c79fee7a2c5",
+     "Waking Nightmare"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "7792d3af-5c64-4d0a-a2b3-b903d787b0ab",
+     "Shinka Gatekeeper"
+    ],
+    [
+     1,
+     "923b725a-e189-4b61-b01a-c5056f1328ba",
+     "Blessing of Leeches"
+    ],
+    [
+     1,
+     "2659c0ea-9ae0-4be3-b9f7-5a38230815ad",
+     "Blood Speaker"
+    ],
+    [
+     2,
+     "eb107601-f4ff-4504-9e3f-3de63b0d9e6b",
+     "Crack the Earth"
+    ],
+    [
+     1,
+     "0d40bc98-28e7-4fa5-b848-1cbac5345c12",
+     "Deathcurse Ogre"
+    ],
+    [
+     1,
+     "4e16f537-8c36-4bd5-9ae6-0877ccfd983e",
+     "Field of Reality"
+    ],
+    [
+     1,
+     "e9022d1c-2f5c-4a1f-a44e-0e4f9651e729",
+     "Hideous Laughter"
+    ],
+    [
+     1,
+     "3970e021-209d-41d3-9466-8b3ef9ab1a4c",
+     "Horizon Seed"
+    ],
+    [
+     1,
+     "4870ec65-8067-45fb-b7ec-a6eca87c7e77",
+     "Ire of Kaminari"
+    ],
+    [
+     1,
+     "4920492e-c210-4d99-ace9-184d65e697f5",
+     "Kashi-Tribe Warriors"
+    ],
+    [
+     3,
+     "2837888c-bfa8-4955-9334-0605ad409f7e",
+     "Lava Spike"
+    ],
+    [
+     1,
+     "543599e2-8312-43a6-ab26-0be17e690d4f",
+     "Overblaze"
+    ],
+    [
+     2,
+     "c111703f-e37a-4eaf-b6e1-708a448e61aa",
+     "Ragged Veins"
+    ],
+    [
+     1,
+     "675a0eff-4da0-45cd-9371-fca96c313f4c",
+     "Sakura-Tribe Springcaller"
+    ],
+    [
+     1,
+     "8c166a06-b056-4a05-ae23-715289e12e36",
+     "Soilshaper"
+    ],
+    [
+     1,
+     "82732de2-b98d-4534-967f-2cf4c9e6bfbe",
+     "Split-Tail Miko"
+    ],
+    [
+     1,
+     "3910a155-89dc-45fe-98ec-762e8e42f052",
+     "Venerable Kumo"
+    ],
+    [
+     1,
+     "1bbddbd2-9c85-4a1d-87aa-0c2eb2e0fb73",
+     "Wandering Ones"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9215&d=252829&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "don-smith"
+  },
+  {
+   "player": "Andrew Pacifico",
+   "placing": 2,
+   "archetype": "2005 Pro Tour Atlanta: Red / Black",
+   "format": "Limited",
+   "title": "2005 Pro Tour Atlanta: Red / Black",
+   "main": [
+    [
+     9,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "9ca64b8e-e9d2-41b3-b229-6fcdc48a8371",
+     "Blademane Baku"
+    ],
+    [
+     1,
+     "3d416f83-32b8-4dad-8e4d-3acd182bbe44",
+     "Cunning Bandit // Azamuki, Treachery Incarnate"
+    ],
+    [
+     1,
+     "52a98d1c-602b-4893-870c-190317294181",
+     "Ember-Fist Zubera"
+    ],
+    [
+     1,
+     "f895ec2e-7481-4280-a5c0-38b58c440faf",
+     "Frostwielder"
+    ],
+    [
+     1,
+     "2496424b-2312-40d9-acbf-e22272d90bad",
+     "Hearth Kami"
+    ],
+    [
+     1,
+     "be6d78c7-b7fb-46a9-99ea-f10d21c3da58",
+     "Kami of the Honored Dead"
+    ],
+    [
+     1,
+     "2281ab3f-fad7-4b42-9621-5c35fec4c0f6",
+     "Kitsune Diviner"
+    ],
+    [
+     1,
+     "6c076776-f497-4abf-ab06-f551768cffae",
+     "Konda's Hatamoto"
+    ],
+    [
+     1,
+     "bddb6b9b-5120-48d2-a57f-eb5d46d38cec",
+     "Lantern Kami"
+    ],
+    [
+     1,
+     "bb9e77c0-eb94-4bba-9b71-1935be280b75",
+     "Masako the Humorless"
+    ],
+    [
+     1,
+     "8524a6a9-4d4c-4796-aad3-0f08f825a239",
+     "Moonlit Strider"
+    ],
+    [
+     1,
+     "38530399-d2c9-4445-92ba-14c5cd438055",
+     "Mothrider Samurai"
+    ],
+    [
+     1,
+     "c7b088d6-031b-4e50-aa07-69f4fd26df79",
+     "Myojin of Cleansing Fire"
+    ],
+    [
+     1,
+     "1566af29-bd7b-41bb-a589-499348fbd32c",
+     "Soul of Magma"
+    ],
+    [
+     1,
+     "bb23221a-f1d0-421d-9769-132e2b26b804",
+     "Waxmane Baku"
+    ],
+    [
+     1,
+     "5c2d0ead-8bfc-4ca7-9b38-2fc07af1c1d5",
+     "Yosei, the Morning Star"
+    ],
+    [
+     1,
+     "19a8c2d3-b06e-4a76-bb28-8928ce84186c",
+     "Devouring Rage"
+    ],
+    [
+     1,
+     "b6a89457-1581-46d4-b75b-c5b8704d9f6f",
+     "First Volley"
+    ],
+    [
+     1,
+     "15ee7e1d-b13e-4fd0-bc41-345b6ed34f53",
+     "Honden of Cleansing Fire"
+    ],
+    [
+     1,
+     "fbfaf009-8276-4687-a3db-5a71dc13f174",
+     "Hundred-Talon Strike"
+    ],
+    [
+     1,
+     "cca60afe-b044-4401-8322-170aa015873c",
+     "Indomitable Will"
+    ],
+    [
+     1,
+     "f8180ed7-84e9-49f7-8256-dcc21f9d334b",
+     "Tenza, Godo's Maul"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "fbfaf009-8276-4687-a3db-5a71dc13f174",
+     "Hundred-Talon Strike"
+    ],
+    [
+     1,
+     "7d406aa7-636a-45c1-903f-11c2ce2ef3e3",
+     "Bile Urchin"
+    ],
+    [
+     1,
+     "0cdbd9e7-4941-46ac-99d8-ea227181bdf8",
+     "Ethereal Haze"
+    ],
+    [
+     1,
+     "d83bf132-e67e-4af0-b236-4f7a32fa3dec",
+     "Harsh Deceiver"
+    ],
+    [
+     1,
+     "634d0256-849d-4ef7-b070-b6b8f3242e00",
+     "Heart of Light"
+    ],
+    [
+     2,
+     "9c6bd752-e3c8-408c-96f4-16405a653161",
+     "Kitsune Healer"
+    ],
+    [
+     1,
+     "87e44296-6c79-4065-aa54-33e508293a79",
+     "Kitsune Riftwalker"
+    ],
+    [
+     1,
+     "1f3c2b00-0000-4ae1-9650-9553accac52e",
+     "Ninja of the Deep Hours"
+    ],
+    [
+     1,
+     "df059974-2cf4-471e-a1e6-17d053113062",
+     "Oni Possession"
+    ],
+    [
+     1,
+     "07180afc-5c63-42e0-907b-0ed52f777165",
+     "Sideswipe"
+    ],
+    [
+     2,
+     "8d5a8513-0728-46ff-be72-3aefa07c7658",
+     "Silent-Chant Zubera"
+    ],
+    [
+     1,
+     "3df0a392-bcc1-4456-bd6e-d044bcc83a16",
+     "Silverstorm Samurai"
+    ],
+    [
+     1,
+     "74466fa6-34d9-42f9-8590-c7f1fa672bf5",
+     "Skullmane Baku"
+    ],
+    [
+     1,
+     "131d2b70-959d-4814-b0c8-38031f141718",
+     "Sowing Salt"
+    ],
+    [
+     1,
+     "d4738552-3a5e-43c5-a975-8b77618bacaf",
+     "Terashi's Grasp"
+    ],
+    [
+     1,
+     "4f2adfd0-c8ab-4bcc-ae55-cb0e798aec7f",
+     "Time of Need"
+    ],
+    [
+     1,
+     "fa46ced5-b701-4aa3-b4a1-36fb15b80696",
+     "Unnatural Speed"
+    ],
+    [
+     1,
+     "70570170-be76-4c56-9151-c4b6e253f462",
+     "Vigilance"
+    ],
+    [
+     1,
+     "3dfeb0c5-85d6-48fb-b924-d7b77f4b89d6",
+     "Yamabushi's Storm"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9215&d=252830&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "andrew-pacifico"
+  },
+  {
+   "player": "Benjamin Caumes",
+   "placing": 3,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Benjamin Caumes's deck",
+   "main": [
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     9,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "39a32629-8b05-4539-9ce7-1a6e467d0064",
+     "Empty-Shrine Kannushi"
+    ],
+    [
+     1,
+     "c918baa5-0e7c-4df2-8567-64a7fbef4df8",
+     "Forked-Branch Garami"
+    ],
+    [
+     1,
+     "cfb756dd-6fe1-430a-8f04-8b10cac62a86",
+     "Isamaru, Hound of Konda"
+    ],
+    [
+     1,
+     "a7cb1da6-e56a-42b6-8087-cf822783373f",
+     "Kami of Tattered Shoji"
+    ],
+    [
+     2,
+     "96e68c7a-f187-4aa6-998c-238e7c833809",
+     "Kami of the Hunt"
+    ],
+    [
+     1,
+     "2db73fff-1a89-4006-945d-a244ff2f0bef",
+     "Kitsune Blademaster"
+    ],
+    [
+     1,
+     "ed854708-5a65-4293-bebc-d7c639407ba5",
+     "Kitsune Palliator"
+    ],
+    [
+     1,
+     "38530399-d2c9-4445-92ba-14c5cd438055",
+     "Mothrider Samurai"
+    ],
+    [
+     2,
+     "0e3099ca-ac2b-4163-bef7-e62a84567744",
+     "Order of the Sacred Bell"
+    ],
+    [
+     1,
+     "e448e27c-f66d-4369-8215-7f7275e456e1",
+     "Orochi Eggwatcher // Shidako, Broodmistress"
+    ],
+    [
+     1,
+     "6119fe8e-e7e2-4cc1-a44d-fe95a230db80",
+     "Orochi Ranger"
+    ],
+    [
+     1,
+     "ce4570eb-f637-45d1-afbc-f11357c09bf9",
+     "Scaled Hulk"
+    ],
+    [
+     1,
+     "bb23221a-f1d0-421d-9769-132e2b26b804",
+     "Waxmane Baku"
+    ],
+    [
+     1,
+     "0cdbd9e7-4941-46ac-99d8-ea227181bdf8",
+     "Ethereal Haze"
+    ],
+    [
+     1,
+     "337b0807-94cb-48d0-b752-61fbd05560e4",
+     "Gale Force"
+    ],
+    [
+     1,
+     "e828b189-0e8f-43b8-b909-4c23e742e028",
+     "Ghostly Prison"
+    ],
+    [
+     1,
+     "634d0256-849d-4ef7-b070-b6b8f3242e00",
+     "Heart of Light"
+    ],
+    [
+     1,
+     "15ee7e1d-b13e-4fd0-bc41-345b6ed34f53",
+     "Honden of Cleansing Fire"
+    ],
+    [
+     1,
+     "fbfaf009-8276-4687-a3db-5a71dc13f174",
+     "Hundred-Talon Strike"
+    ],
+    [
+     1,
+     "b353f0ab-266c-4448-b93b-fafb68b03765",
+     "Reverse the Sands"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b01d24d5-79d0-401f-99f5-da036628dd39",
+     "Call to Glory"
+    ],
+    [
+     1,
+     "fa0ef984-b4e0-4c48-978c-0648e49d53f5",
+     "Dampen Thought"
+    ],
+    [
+     1,
+     "3620ab8f-b693-4225-bb96-5ca3cb3fa465",
+     "Desperate Ritual"
+    ],
+    [
+     1,
+     "5b18d2fd-bc65-49a2-b812-c217f125571d",
+     "Initiate of Blood // Goka the Unjust"
+    ],
+    [
+     1,
+     "4870ec65-8067-45fb-b7ec-a6eca87c7e77",
+     "Ire of Kaminari"
+    ],
+    [
+     1,
+     "8dbc1563-63b0-4a13-9fcc-bcd592015189",
+     "Joyous Respite"
+    ],
+    [
+     1,
+     "a7cb1da6-e56a-42b6-8087-cf822783373f",
+     "Kami of Tattered Shoji"
+    ],
+    [
+     1,
+     "85d81888-8df7-4826-891e-a14fb8bf6549",
+     "Kumano's Blessing"
+    ],
+    [
+     1,
+     "ef742509-4474-42d0-8bca-71ec2be3d4f1",
+     "Lifted by Clouds"
+    ],
+    [
+     1,
+     "efb91243-2617-495f-adb0-1c26a669fb80",
+     "Mystic Restraints"
+    ],
+    [
+     1,
+     "a61f5100-aa38-4996-b23c-3ce4ed25ed09",
+     "Peer Through Depths"
+    ],
+    [
+     1,
+     "9da74f0f-143d-4db2-81eb-c7873744a2d0",
+     "Phantom Wings"
+    ],
+    [
+     1,
+     "58c33104-2406-4849-88f3-d629e433aca0",
+     "Pious Kitsune"
+    ],
+    [
+     1,
+     "3f16dc14-3d3f-4ffa-90bc-9abc67db75cf",
+     "Quiet Purity"
+    ],
+    [
+     1,
+     "4f5978a6-40c2-49df-8277-48a6d4f6f23e",
+     "Sift Through Sands"
+    ],
+    [
+     1,
+     "3df0a392-bcc1-4456-bd6e-d044bcc83a16",
+     "Silverstorm Samurai"
+    ],
+    [
+     1,
+     "03e1cdd5-b687-4dc0-967e-244b70f5ed15",
+     "Soratami Mirror-Mage"
+    ],
+    [
+     1,
+     "63c5f42b-13d0-4391-b033-4ab2f4e3152b",
+     "Soratami Rainshaper"
+    ],
+    [
+     1,
+     "6be663a5-70e2-435a-91ae-16168402787b",
+     "Sosuke's Summons"
+    ],
+    [
+     1,
+     "f31bb2b4-061c-4ba6-9f91-374f40fe6b05",
+     "Thoughtbind"
+    ],
+    [
+     1,
+     "9d86735c-12e5-457a-beb4-057ab220d18b",
+     "Threads of Disloyalty"
+    ],
+    [
+     1,
+     "0462e985-c99e-4404-b212-e9d8baecce72",
+     "Yamabushi's Flame"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20090602084444/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptatl05/dr4",
+   "source": "Wizards coverage (archived)",
+   "n_main": 39,
+   "n_side": 22,
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "benjamin-caumes"
+  },
+  {
+   "player": "Nicolas Bornarel",
+   "placing": 3,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Nicolas Bornarel's deck",
+   "main": [
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "af9dc302-0345-402f-8e6b-e9706da14bca",
+     "Ashen-Skin Zubera"
+    ],
+    [
+     3,
+     "88f9a7e3-0b35-43e4-b16a-19c54a1e4e2c",
+     "Goblin Cohort"
+    ],
+    [
+     1,
+     "73af8406-4447-41b2-9cec-1b471759f09c",
+     "Gutwrencher Oni"
+    ],
+    [
+     1,
+     "2496424b-2312-40d9-acbf-e22272d90bad",
+     "Hearth Kami"
+    ],
+    [
+     1,
+     "c42e3df9-b9e1-4b36-bc9d-05351f87d707",
+     "Kami of the Waning Moon"
+    ],
+    [
+     2,
+     "a323a3af-8a74-433c-8994-707a09ef3a0c",
+     "Nezumi Cutthroat"
+    ],
+    [
+     1,
+     "1373fa8d-0a39-4451-a482-ce2071438dc8",
+     "Nezumi Graverobber // Nighteyes the Desecrator"
+    ],
+    [
+     2,
+     "0f9672ac-f4fc-46e8-9fe5-93b3e66810a4",
+     "Nezumi Ronin"
+    ],
+    [
+     1,
+     "efe3b58f-6f83-45d5-beb1-7dde1cae9dd7",
+     "Okiba-Gang Shinobi"
+    ],
+    [
+     1,
+     "934d42b2-5dca-4a29-82d3-6778796178d9",
+     "Sokenzan Bruiser"
+    ],
+    [
+     1,
+     "30b54308-73c7-4352-a62c-10f69ab6ff22",
+     "Villainous Ogre"
+    ],
+    [
+     1,
+     "69757aaf-182e-41a0-a5b4-4404e4c81c45",
+     "Blood Rites"
+    ],
+    [
+     1,
+     "b6a89457-1581-46d4-b75b-c5b8704d9f6f",
+     "First Volley"
+    ],
+    [
+     1,
+     "8e47b355-98fe-452a-a81e-b901c1f2cb6f",
+     "Hanabi Blast"
+    ],
+    [
+     2,
+     "cca698b3-b86f-45a2-aa3f-bab7d5a56e8a",
+     "Rend Spirit"
+    ],
+    [
+     1,
+     "b30e80ef-a4d7-48e2-918e-a347c2d9da59",
+     "Three Tragedies"
+    ],
+    [
+     1,
+     "bc6ee33a-4245-4edb-a6b3-0bdcc2883fbc",
+     "Torrent of Stone"
+    ],
+    [
+     1,
+     "0462e985-c99e-4404-b212-e9d8baecce72",
+     "Yamabushi's Flame"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "39a7c52d-0b89-47c1-a376-5004c94c2e0f",
+     "Battle-Mad Ronin"
+    ],
+    [
+     1,
+     "9ca64b8e-e9d2-41b3-b229-6fcdc48a8371",
+     "Blademane Baku"
+    ],
+    [
+     1,
+     "e446bfa6-54b8-4dfa-98d3-023d12b7543d",
+     "Callous Deceiver"
+    ],
+    [
+     1,
+     "eb107601-f4ff-4504-9e3f-3de63b0d9e6b",
+     "Crack the Earth"
+    ],
+    [
+     1,
+     "34424168-1353-46a9-9e60-d09a344c3573",
+     "Crushing Pain"
+    ],
+    [
+     1,
+     "0d40bc98-28e7-4fa5-b848-1cbac5345c12",
+     "Deathcurse Ogre"
+    ],
+    [
+     1,
+     "7bb1b48b-aa6b-4064-9355-c43b0f509388",
+     "Distress"
+    ],
+    [
+     1,
+     "4e9df979-c1c2-4de1-944e-c5e2d782e66e",
+     "Flames of the Blood Hand"
+    ],
+    [
+     1,
+     "32fe7ac4-86f5-44af-9f73-ee8f6a9ce2ba",
+     "Hall of the Bandit Lord"
+    ],
+    [
+     1,
+     "8dbc1563-63b0-4a13-9fcc-bcd592015189",
+     "Joyous Respite"
+    ],
+    [
+     1,
+     "f7f8a186-313e-4a29-bf4e-b6a200dfd1ed",
+     "Kumano's Pupils"
+    ],
+    [
+     1,
+     "3ad69bfb-2e51-4fe9-8d2f-7d071a4f1c69",
+     "Okina, Temple to the Grandfathers"
+    ],
+    [
+     1,
+     "f18622da-81f3-4854-a1bb-8d658751d8db",
+     "Scour"
+    ],
+    [
+     1,
+     "13575cf9-65c1-4861-b21e-eb2155e07766",
+     "Sensei's Divining Top"
+    ],
+    [
+     1,
+     "296dcc57-5651-4cb1-b89c-fcdd3f5311bd",
+     "Stir the Grave"
+    ],
+    [
+     1,
+     "6e880df6-fc00-43d2-a9c8-f575f40b78c6",
+     "Stone Rain"
+    ],
+    [
+     1,
+     "9013214f-c066-4a09-871f-e9f8396f38a4",
+     "Stream of Consciousness"
+    ],
+    [
+     1,
+     "a50be01d-821f-4fdc-b12a-4a1a76432a21",
+     "Toils of Night and Day"
+    ],
+    [
+     1,
+     "fa46ced5-b701-4aa3-b4a1-36fb15b80696",
+     "Unnatural Speed"
+    ],
+    [
+     1,
+     "e77923b9-7c72-4cc3-96dd-084908593a98",
+     "Vine Kami"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20090602084444/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptatl05/dr4",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 20,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "nicolas-bornarel"
+  },
+  {
+   "player": "Camille Fenet",
+   "placing": 3,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Camille Fenet's deck",
+   "main": [
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "af9dc302-0345-402f-8e6b-e9706da14bca",
+     "Ashen-Skin Zubera"
+    ],
+    [
+     2,
+     "e446bfa6-54b8-4dfa-98d3-023d12b7543d",
+     "Callous Deceiver"
+    ],
+    [
+     1,
+     "6c8bba8b-44de-4bbf-bf6a-3045e7313995",
+     "Floodbringer"
+    ],
+    [
+     1,
+     "73af8406-4447-41b2-9cec-1b471759f09c",
+     "Gutwrencher Oni"
+    ],
+    [
+     2,
+     "1f3c2b00-0000-4ae1-9650-9553accac52e",
+     "Ninja of the Deep Hours"
+    ],
+    [
+     2,
+     "ef5ad351-6167-4e3a-a9cd-3ae22ec8d638",
+     "River Kaijin"
+    ],
+    [
+     1,
+     "0a661f7a-5d56-4d73-bab7-22bfc5cef22e",
+     "Shimmering Glasskite"
+    ],
+    [
+     1,
+     "74466fa6-34d9-42f9-8590-c7f1fa672bf5",
+     "Skullmane Baku"
+    ],
+    [
+     1,
+     "03e1cdd5-b687-4dc0-967e-244b70f5ed15",
+     "Soratami Mirror-Mage"
+    ],
+    [
+     1,
+     "63c5f42b-13d0-4391-b033-4ab2f4e3152b",
+     "Soratami Rainshaper"
+    ],
+    [
+     1,
+     "6f47a67e-1fcd-4f3f-81d0-1a6868606390",
+     "Teardrop Kami"
+    ],
+    [
+     1,
+     "62ddc5ae-ced9-4319-854c-1a114c6afc3f",
+     "Counsel of the Soratami"
+    ],
+    [
+     2,
+     "efbe96b5-1f58-4818-a346-ea554813adbc",
+     "Devouring Greed"
+    ],
+    [
+     1,
+     "782ff740-ff43-4c07-af0b-433cb9770661",
+     "Eradicate"
+    ],
+    [
+     1,
+     "e9022d1c-2f5c-4a1f-a44e-0e4f9651e729",
+     "Hideous Laughter"
+    ],
+    [
+     1,
+     "2ac6f1c7-f4c5-4d45-9644-da49d8fe4758",
+     "Hisoka's Defiance"
+    ],
+    [
+     1,
+     "2447f1f4-3569-4afb-a119-2ad9778eaf39",
+     "Horobi's Whisper"
+    ],
+    [
+     1,
+     "897910d5-13a4-4e1d-8f83-235b773b8322",
+     "Long-Forgotten Gohei"
+    ],
+    [
+     1,
+     "cca698b3-b86f-45a2-aa3f-bab7d5a56e8a",
+     "Rend Spirit"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "01906aae-fc53-40b0-a386-dae43e4f437f",
+     "Ashen Monstrosity"
+    ],
+    [
+     1,
+     "8df14d53-472c-416e-93c6-6c0b7f9b614e",
+     "Cloudcrest Lake"
+    ],
+    [
+     1,
+     "6136f019-da8f-471e-9ac5-41e535aa8a21",
+     "Hisoka's Guard"
+    ],
+    [
+     1,
+     "9508efe6-0528-4a13-9961-c2a1b05085a6",
+     "Humble Budoka"
+    ],
+    [
+     1,
+     "537a255c-a77b-4691-9461-68efb1aba7d4",
+     "Kabuto Moth"
+    ],
+    [
+     1,
+     "575d08b2-3150-47d2-8f83-e8bb1f184c0f",
+     "Kami of Old Stone"
+    ],
+    [
+     1,
+     "f23bc7a3-325b-4b37-a4d8-19f3b260ca3d",
+     "Kami of Twisted Reflection"
+    ],
+    [
+     1,
+     "6c7239b0-e67f-4848-b244-8be9915bd2dc",
+     "Minamo's Meddling"
+    ],
+    [
+     1,
+     "9837287b-d821-4655-8f01-93fc6c7f0ecc",
+     "Nature's Will"
+    ],
+    [
+     1,
+     "df059974-2cf4-471e-a1e6-17d053113062",
+     "Oni Possession"
+    ],
+    [
+     1,
+     "3c41c666-5cf4-4f35-9cb8-c41f1f78f31e",
+     "Ornate Kanzashi"
+    ],
+    [
+     1,
+     "038a8b6b-4529-4e06-bdff-9ee7ba291776",
+     "Patron of the Nezumi"
+    ],
+    [
+     1,
+     "284b0605-4b33-499e-aff3-e8b9edcce39b",
+     "Psychic Spear"
+    ],
+    [
+     2,
+     "3f16dc14-3d3f-4ffa-90bc-9abc67db75cf",
+     "Quiet Purity"
+    ],
+    [
+     1,
+     "ebdd29c0-2c33-4410-a05c-80ced58c7b81",
+     "Reciprocate"
+    ],
+    [
+     1,
+     "64212311-9d66-4c25-8cf0-88ae4cac132f",
+     "Terashi's Cry"
+    ],
+    [
+     1,
+     "d4738552-3a5e-43c5-a975-8b77618bacaf",
+     "Terashi's Grasp"
+    ],
+    [
+     1,
+     "451a3f52-9810-4137-93b1-9594e7727c29",
+     "Walker of Secret Ways"
+    ],
+    [
+     2,
+     "1bbddbd2-9c85-4a1d-87aa-0c2eb2e0fb73",
+     "Wandering Ones"
+    ],
+    [
+     1,
+     "be7cd599-12b6-43b6-a22a-8a8f7dd1ecd2",
+     "Wear Away"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20090602084444/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptatl05/dr4",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "camille-fenet"
+  },
+  {
+   "player": "Tomohiro Kaji",
+   "placing": 4,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Tomohiro Kaji's deck",
+   "main": [
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "af9dc302-0345-402f-8e6b-e9706da14bca",
+     "Ashen-Skin Zubera"
+    ],
+    [
+     1,
+     "9ca64b8e-e9d2-41b3-b229-6fcdc48a8371",
+     "Blademane Baku"
+    ],
+    [
+     1,
+     "2659c0ea-9ae0-4be3-b9f7-5a38230815ad",
+     "Blood Speaker"
+    ],
+    [
+     1,
+     "e0256da6-21f3-4019-9da0-75962b7f295c",
+     "Cruel Deceiver"
+    ],
+    [
+     1,
+     "944904a4-aab6-4ad9-96d7-6a3e47c118ca",
+     "Earthshaker"
+    ],
+    [
+     2,
+     "88f9a7e3-0b35-43e4-b16a-19c54a1e4e2c",
+     "Goblin Cohort"
+    ],
+    [
+     1,
+     "73af8406-4447-41b2-9cec-1b471759f09c",
+     "Gutwrencher Oni"
+    ],
+    [
+     1,
+     "c42e3df9-b9e1-4b36-bc9d-05351f87d707",
+     "Kami of the Waning Moon"
+    ],
+    [
+     1,
+     "6d776c7b-4ca1-48cd-88c7-dfbbe5a56a0b",
+     "Kumano, Master Yamabushi"
+    ],
+    [
+     1,
+     "74466fa6-34d9-42f9-8590-c7f1fa672bf5",
+     "Skullmane Baku"
+    ],
+    [
+     2,
+     "5326381e-e5e7-4c3e-9565-4837b3ffaec0",
+     "Skullsnatcher"
+    ],
+    [
+     1,
+     "1566af29-bd7b-41bb-a589-499348fbd32c",
+     "Soul of Magma"
+    ],
+    [
+     1,
+     "56f782b7-d46c-4aa1-ae16-66d6401c72ae",
+     "Throat Slitter"
+    ],
+    [
+     1,
+     "c573c59a-5a79-4fe1-a6d8-5e0153b5c059",
+     "Befoul"
+    ],
+    [
+     1,
+     "0cb76b04-d9c3-46fc-a3f2-5f0cb0d91761",
+     "Honden of Infinite Rage"
+    ],
+    [
+     1,
+     "3776d11b-18fb-4451-a8f8-bda4c7c23776",
+     "Honden of Night's Reach"
+    ],
+    [
+     2,
+     "c027a8ef-6cdd-4c14-9d4f-b21c63312874",
+     "Kodama's Might"
+    ],
+    [
+     1,
+     "296dcc57-5651-4cb1-b89c-fcdd3f5311bd",
+     "Stir the Grave"
+    ],
+    [
+     1,
+     "bc6ee33a-4245-4edb-a6b3-0bdcc2883fbc",
+     "Torrent of Stone"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "01cd52f9-7fac-4396-bec7-d06bf683e011",
+     "Akki Rockspeaker"
+    ],
+    [
+     1,
+     "8358f65a-7572-430d-b4f0-4fba7a372bd9",
+     "Akki Underminer"
+    ],
+    [
+     1,
+     "f94002a1-582f-4b9d-a4f7-dae816f21c1d",
+     "Child of Thorns"
+    ],
+    [
+     1,
+     "34424168-1353-46a9-9e60-d09a344c3573",
+     "Crushing Pain"
+    ],
+    [
+     1,
+     "6136f019-da8f-471e-9ac5-41e535aa8a21",
+     "Hisoka's Guard"
+    ],
+    [
+     1,
+     "4870ec65-8067-45fb-b7ec-a6eca87c7e77",
+     "Ire of Kaminari"
+    ],
+    [
+     1,
+     "36b4daf5-6568-402b-a4f9-fe3ffddc847c",
+     "Jade Idol"
+    ],
+    [
+     1,
+     "575d08b2-3150-47d2-8f83-e8bb1f184c0f",
+     "Kami of Old Stone"
+    ],
+    [
+     1,
+     "90d8020c-a3e4-4dee-9abf-25d80406b8ab",
+     "Matsu-Tribe Decoy"
+    ],
+    [
+     1,
+     "6c7239b0-e67f-4848-b244-8be9915bd2dc",
+     "Minamo's Meddling"
+    ],
+    [
+     1,
+     "0e3099ca-ac2b-4163-bef7-e62a84567744",
+     "Order of the Sacred Bell"
+    ],
+    [
+     2,
+     "e5a9d34b-c7d4-4682-8e26-dd82e38ee84e",
+     "Ore Gorger"
+    ],
+    [
+     1,
+     "081db161-1ad0-4ee7-9d34-c415984080f0",
+     "Orochi Leafcaller"
+    ],
+    [
+     1,
+     "493acba2-92b0-43a4-9f4b-d49a91ca77f5",
+     "Rag Dealer"
+    ],
+    [
+     1,
+     "d611c594-dd2d-4f4b-a958-1f05f22f7f36",
+     "Roar of Jukai"
+    ],
+    [
+     1,
+     "bc606d13-6c01-4f22-a514-1d0a16ec4cf6",
+     "Serpent Skin"
+    ],
+    [
+     1,
+     "3df0a392-bcc1-4456-bd6e-d044bcc83a16",
+     "Silverstorm Samurai"
+    ],
+    [
+     1,
+     "c5577514-d2af-4904-9f94-b472228c6e3d",
+     "Takeno's Cavalry"
+    ],
+    [
+     1,
+     "70570170-be76-4c56-9151-c4b6e253f462",
+     "Vigilance"
+    ],
+    [
+     2,
+     "be7cd599-12b6-43b6-a22a-8a8f7dd1ecd2",
+     "Wear Away"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20090602084645/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptatl05/dr5",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 23,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "tomohiro-kaji"
+  },
+  {
+   "player": "Kenji Tsumura",
+   "placing": 4,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Kenji Tsumura's deck",
+   "main": [
+    [
+     1,
+     "895a0e00-20a9-44f8-9215-66edcdf016b7",
+     "Eiganjo Castle"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     7,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "7ceaddba-6301-45f8-86a1-ad4c6e6d3297",
+     "Callow Jushi // Jaraku the Interloper"
+    ],
+    [
+     1,
+     "dc9b963e-eae7-4919-a5a9-16aad04e4b22",
+     "Innocence Kami"
+    ],
+    [
+     1,
+     "cfb756dd-6fe1-430a-8f04-8b10cac62a86",
+     "Isamaru, Hound of Konda"
+    ],
+    [
+     1,
+     "537a255c-a77b-4691-9461-68efb1aba7d4",
+     "Kabuto Moth"
+    ],
+    [
+     1,
+     "49984248-4800-4f46-933a-fedd970ae910",
+     "Kami of False Hope"
+    ],
+    [
+     1,
+     "1335c655-35f5-4561-8e12-d79124e52ce6",
+     "Kami of the Painted Road"
+    ],
+    [
+     1,
+     "2db73fff-1a89-4006-945d-a244ff2f0bef",
+     "Kitsune Blademaster"
+    ],
+    [
+     1,
+     "ed854708-5a65-4293-bebc-d7c639407ba5",
+     "Kitsune Palliator"
+    ],
+    [
+     1,
+     "87e44296-6c79-4065-aa54-33e508293a79",
+     "Kitsune Riftwalker"
+    ],
+    [
+     1,
+     "8524a6a9-4d4c-4796-aad3-0f08f825a239",
+     "Moonlit Strider"
+    ],
+    [
+     1,
+     "38530399-d2c9-4445-92ba-14c5cd438055",
+     "Mothrider Samurai"
+    ],
+    [
+     2,
+     "1f3c2b00-0000-4ae1-9650-9553accac52e",
+     "Ninja of the Deep Hours"
+    ],
+    [
+     1,
+     "ef5ad351-6167-4e3a-a9cd-3ae22ec8d638",
+     "River Kaijin"
+    ],
+    [
+     1,
+     "0a661f7a-5d56-4d73-bab7-22bfc5cef22e",
+     "Shimmering Glasskite"
+    ],
+    [
+     1,
+     "33cbb650-a756-4e06-8b18-6cc97b2340b4",
+     "Soratami Savant"
+    ],
+    [
+     1,
+     "25187c05-ed6a-4690-b92b-89c532fdb780",
+     "Tallowisp"
+    ],
+    [
+     1,
+     "863bb8d8-4571-4775-87e3-d6f3ec88c835",
+     "Consuming Vortex"
+    ],
+    [
+     1,
+     "2ac6f1c7-f4c5-4d45-9644-da49d8fe4758",
+     "Hisoka's Defiance"
+    ],
+    [
+     1,
+     "fbfaf009-8276-4687-a3db-5a71dc13f174",
+     "Hundred-Talon Strike"
+    ],
+    [
+     1,
+     "6c7239b0-e67f-4848-b244-8be9915bd2dc",
+     "Minamo's Meddling"
+    ],
+    [
+     2,
+     "efb91243-2617-495f-adb0-1c26a669fb80",
+     "Mystic Restraints"
+    ],
+    [
+     1,
+     "c81ca8ff-92f3-481e-82f7-0673b6c74ea0",
+     "Reach Through Mists"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "82959ca2-cd96-4cca-9ce0-afb8db209860",
+     "Bushi Tenderfoot // Kenzo the Hardhearted"
+    ],
+    [
+     2,
+     "e446bfa6-54b8-4dfa-98d3-023d12b7543d",
+     "Callous Deceiver"
+    ],
+    [
+     2,
+     "62ddc5ae-ced9-4319-854c-1a114c6afc3f",
+     "Counsel of the Soratami"
+    ],
+    [
+     1,
+     "54970935-b3d3-4f65-a262-c4975f2787e5",
+     "Devoted Retainer"
+    ],
+    [
+     1,
+     "0cdbd9e7-4941-46ac-99d8-ea227181bdf8",
+     "Ethereal Haze"
+    ],
+    [
+     1,
+     "c3b8ea58-d84f-4c60-9f72-e4ec389eb93c",
+     "Feral Deceiver"
+    ],
+    [
+     1,
+     "4e16f537-8c36-4bd5-9ae6-0877ccfd983e",
+     "Field of Reality"
+    ],
+    [
+     1,
+     "684b2026-1589-4f59-bd72-5795fae44c1c",
+     "Graceful Adept"
+    ],
+    [
+     1,
+     "36b4daf5-6568-402b-a4f9-fe3ffddc847c",
+     "Jade Idol"
+    ],
+    [
+     1,
+     "a8ba7a21-b2fe-42fd-87dd-6611c3105096",
+     "Jukai Messenger"
+    ],
+    [
+     2,
+     "9da74f0f-143d-4db2-81eb-c7873744a2d0",
+     "Phantom Wings"
+    ],
+    [
+     1,
+     "8d3c4e50-6709-42f9-97e7-3165ee501684",
+     "Psychic Puppetry"
+    ],
+    [
+     1,
+     "3f16dc14-3d3f-4ffa-90bc-9abc67db75cf",
+     "Quiet Purity"
+    ],
+    [
+     1,
+     "22b76ab7-9658-41a3-b8bb-fc02de0631a4",
+     "Ribbons of the Reikai"
+    ],
+    [
+     1,
+     "6f47a67e-1fcd-4f3f-81d0-1a6868606390",
+     "Teardrop Kami"
+    ],
+    [
+     1,
+     "64212311-9d66-4c25-8cf0-88ae4cac132f",
+     "Terashi's Cry"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20090602084645/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptatl05/dr5",
+   "source": "Wizards coverage (archived)",
+   "n_main": 41,
+   "n_side": 19,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "kenji-tsumura"
+  },
+  {
+   "player": "Tomoharu Saito",
+   "placing": 4,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Tomoharu Saito's deck",
+   "main": [
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "008f2698-1721-45a3-8353-10f2f400dc8f",
+     "Shizo, Death's Storehouse"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "cb952c81-c7bb-4670-938d-296d35551986",
+     "Budoka Gardener // Dokai, Weaver of Life"
+    ],
+    [
+     1,
+     "f94002a1-582f-4b9d-a4f7-dae816f21c1d",
+     "Child of Thorns"
+    ],
+    [
+     1,
+     "d76522e0-324f-4ec9-b36e-0fe7448aae69",
+     "Crawling Filth"
+    ],
+    [
+     2,
+     "8a5610bd-5f04-43f3-9e2e-d6c728ee899b",
+     "Gibbering Kami"
+    ],
+    [
+     1,
+     "96e68c7a-f187-4aa6-998c-238e7c833809",
+     "Kami of the Hunt"
+    ],
+    [
+     1,
+     "c42e3df9-b9e1-4b36-bc9d-05351f87d707",
+     "Kami of the Waning Moon"
+    ],
+    [
+     1,
+     "98d68954-bffe-460e-ab83-6a4bbb59cc13",
+     "Kiku, Night's Flower"
+    ],
+    [
+     1,
+     "a61f7653-4c55-472f-b37c-617b94d0fecd",
+     "Loam Dweller"
+    ],
+    [
+     1,
+     "0f9672ac-f4fc-46e8-9fe5-93b3e66810a4",
+     "Nezumi Ronin"
+    ],
+    [
+     1,
+     "efe3b58f-6f83-45d5-beb1-7dde1cae9dd7",
+     "Okiba-Gang Shinobi"
+    ],
+    [
+     1,
+     "6119fe8e-e7e2-4cc1-a44d-fe95a230db80",
+     "Orochi Ranger"
+    ],
+    [
+     1,
+     "d3039b42-25d5-4fe2-955a-0d910d7395bd",
+     "Orochi Sustainer"
+    ],
+    [
+     1,
+     "038a8b6b-4529-4e06-bdff-9ee7ba291776",
+     "Patron of the Nezumi"
+    ],
+    [
+     1,
+     "f73f8eca-55fe-418f-a244-29ef82cfc47c",
+     "Petalmane Baku"
+    ],
+    [
+     1,
+     "9b2471d4-2821-4220-becc-94bebfdc456f",
+     "Pus Kami"
+    ],
+    [
+     1,
+     "675a0eff-4da0-45cd-9371-fca96c313f4c",
+     "Sakura-Tribe Springcaller"
+    ],
+    [
+     1,
+     "ce7d555a-9197-4241-94ee-a164a65099a5",
+     "Traproot Kami"
+    ],
+    [
+     1,
+     "1cc00abb-b130-48a2-95f9-f1f986cd75d4",
+     "Wicked Akuba"
+    ],
+    [
+     1,
+     "75e13f7f-aded-405c-97ce-124fa0cb1929",
+     "Blinding Powder"
+    ],
+    [
+     1,
+     "ada3c285-3449-4037-8b44-42e128456a65",
+     "Genju of the Cedars"
+    ],
+    [
+     1,
+     "1593ea18-2f2f-4ab4-83fb-6ccc0bec8a90",
+     "Kodama's Reach"
+    ],
+    [
+     1,
+     "13575cf9-65c1-4861-b21e-eb2155e07766",
+     "Sensei's Divining Top"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "01cd52f9-7fac-4396-bec7-d06bf683e011",
+     "Akki Rockspeaker"
+    ],
+    [
+     1,
+     "e5b7d0c5-f478-43ef-98fd-7792122ab8f5",
+     "Ben-Ben, Akki Hermit"
+    ],
+    [
+     1,
+     "f2782c21-ed99-4821-8938-cc539e783ec7",
+     "Call for Blood"
+    ],
+    [
+     1,
+     "9af9b8de-eff6-48da-979b-4125e7965a11",
+     "Cut the Tethers"
+    ],
+    [
+     1,
+     "0d40bc98-28e7-4fa5-b848-1cbac5345c12",
+     "Deathcurse Ogre"
+    ],
+    [
+     1,
+     "58dde1b0-bb01-4f72-9408-21c0404c1cfd",
+     "Eerie Procession"
+    ],
+    [
+     1,
+     "f895ec2e-7481-4280-a5c0-38b58c440faf",
+     "Frostwielder"
+    ],
+    [
+     1,
+     "712ec339-ffa8-43bb-a826-a7b0f0120b1f",
+     "Guardian of Solitude"
+    ],
+    [
+     1,
+     "fee392d9-a961-4f41-81ba-ab1b87c931fa",
+     "Indebted Samurai"
+    ],
+    [
+     1,
+     "5b18d2fd-bc65-49a2-b812-c217f125571d",
+     "Initiate of Blood // Goka the Unjust"
+    ],
+    [
+     1,
+     "8dbc1563-63b0-4a13-9fcc-bcd592015189",
+     "Joyous Respite"
+    ],
+    [
+     1,
+     "9c6bd752-e3c8-408c-96f4-16405a653161",
+     "Kitsune Healer"
+    ],
+    [
+     1,
+     "f7f8a186-313e-4a29-bf4e-b6a200dfd1ed",
+     "Kumano's Pupils"
+    ],
+    [
+     1,
+     "18a98d44-54ee-4d6d-ab32-27e294ac8995",
+     "Mark of Sakiko"
+    ],
+    [
+     1,
+     "4a080242-412d-4968-ad57-2667dab977f5",
+     "Otherworldly Journey"
+    ],
+    [
+     1,
+     "c111703f-e37a-4eaf-b6e1-708a448e61aa",
+     "Ragged Veins"
+    ],
+    [
+     2,
+     "69a3de91-bb18-4e37-975e-0f4becafa34f",
+     "Ronin Houndmaster"
+    ],
+    [
+     1,
+     "fa46ced5-b701-4aa3-b4a1-36fb15b80696",
+     "Unnatural Speed"
+    ],
+    [
+     1,
+     "891d5c5e-3d4d-4183-b9fd-ab694639d1c3",
+     "Uproot"
+    ],
+    [
+     1,
+     "0462e985-c99e-4404-b212-e9d8baecce72",
+     "Yamabushi's Flame"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20090602084645/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptatl05/dr5",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "tomoharu-saito"
+  }
+ ],
  "unmatched_decks": [],
- "unresolved": [],
+ "unresolved": [
+  "Unknown Card"
+ ],
  "fuzzy": {}
 }

@@ -1,8 +1,1797 @@
 {
  "event_id": "2000-los-angeles",
- "standings": [],
- "decks": [],
+ "standings": [
+  {
+   "place": 1,
+   "player": "Trevor Blackwell",
+   "source": "https://mtg.wiki/page/2000_Pro_Tour_Los_Angeles (final standings); MTGTop8 event 9193"
+  },
+  {
+   "place": 2,
+   "player": "Chris Benafel",
+   "source": "https://mtg.wiki/page/2000_Pro_Tour_Los_Angeles (final standings); MTGTop8 event 9193"
+  },
+  {
+   "place": 3,
+   "player": "Kurt Burgner",
+   "source": "https://mtg.wiki/page/2000_Pro_Tour_Los_Angeles (final standings); MTGTop8 event 9193"
+  },
+  {
+   "place": 4,
+   "player": "Mike Long",
+   "source": "https://mtg.wiki/page/2000_Pro_Tour_Los_Angeles (final standings); MTGTop8 event 9193"
+  },
+  {
+   "place": 5,
+   "player": "Erno Ekebom",
+   "source": "https://mtg.wiki/page/2000_Pro_Tour_Los_Angeles (final standings); MTGTop8 event 9193"
+  },
+  {
+   "place": 6,
+   "player": "Bruce Cowley",
+   "source": "https://mtg.wiki/page/2000_Pro_Tour_Los_Angeles (final standings); MTGTop8 event 9193"
+  },
+  {
+   "place": 7,
+   "player": "Andrew Nishioka",
+   "source": "https://mtg.wiki/page/2000_Pro_Tour_Los_Angeles (final standings); MTGTop8 event 9193"
+  },
+  {
+   "place": 8,
+   "player": "Brian Selden",
+   "source": "https://mtg.wiki/page/2000_Pro_Tour_Los_Angeles (final standings); MTGTop8 event 9193"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Trevor Blackwell",
+   "placing": 1,
+   "archetype": "2000 Los Angeles: White / Red",
+   "format": "Limited",
+   "title": "2000 Los Angeles: White / Red",
+   "main": [
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     11,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "c425fe26-0027-4319-80a9-a053925651cb",
+     "Charm Peddler"
+    ],
+    [
+     1,
+     "fe9f2a67-b8af-48fd-83cd-d15168d2e64f",
+     "Cho-Manno's Blessing"
+    ],
+    [
+     1,
+     "91af5e35-b3b8-43ce-b1ea-997ed74e4ad2",
+     "Cho-Manno, Revolutionary"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "bd0031c3-ff88-4bc5-82a0-2187c60a7d33",
+     "Fresh Volunteers"
+    ],
+    [
+     1,
+     "9a642db9-c337-481c-b260-11e01f64e68e",
+     "Nightwind Glider"
+    ],
+    [
+     1,
+     "61eacaab-625b-499c-8602-f37ad5dda138",
+     "Orim's Cure"
+    ],
+    [
+     1,
+     "ddd2a87e-4020-4408-b4e6-a2120d485855",
+     "Ramosian Lieutenant"
+    ],
+    [
+     1,
+     "2731c237-eda1-4b74-a294-502d574f4435",
+     "Ramosian Rally"
+    ],
+    [
+     2,
+     "9b0a14b9-977d-4e25-a519-eaddb0f94b6a",
+     "Ramosian Sergeant"
+    ],
+    [
+     1,
+     "72f9a6f7-ea26-438d-aafa-758239fd3681",
+     "Renounce"
+    ],
+    [
+     1,
+     "e8d18dc7-f44b-47f6-8400-3f563c2f19b7",
+     "Revered Elder"
+    ],
+    [
+     2,
+     "cbe5c74b-1006-4c63-8b46-e06b61e6fe02",
+     "Thermal Glider"
+    ],
+    [
+     1,
+     "05c62f91-2a5b-4cba-8e66-78fb370ea409",
+     "Flaming Sword"
+    ],
+    [
+     1,
+     "595cbe23-4969-4fc2-8386-e5f3e6adfd5f",
+     "Gerrard's Irregulars"
+    ],
+    [
+     1,
+     "d53623b0-f7d8-401f-a8f1-80034f6f20df",
+     "Kris Mage"
+    ],
+    [
+     1,
+     "b4eb3d7e-a234-4ed5-8611-fcb818686fcf",
+     "Lithophage"
+    ],
+    [
+     1,
+     "fdf2a8da-2933-44c5-b483-f035144da752",
+     "Shock Troops"
+    ],
+    [
+     1,
+     "4281a153-665b-44cf-bcff-9cf88c14c2b5",
+     "Tremor"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "d3df7128-31dd-4d71-90be-87e2e9ff51b4",
+     "Dust Bowl"
+    ],
+    [
+     1,
+     "b02ab3c7-fe4a-443c-b860-ba971d3301b0",
+     "Mercadian Bazaar"
+    ],
+    [
+     2,
+     "c8e0a1a5-8188-4677-9d8a-a18eb593343a",
+     "Sandstone Needle"
+    ],
+    [
+     1,
+     "7d2fcdac-c8d5-43ca-81bc-130744ed8d3d",
+     "Cave Sense"
+    ],
+    [
+     1,
+     "c7cfb120-1344-4b4e-9c6f-f969ba9c4a18",
+     "Cavern Crawler"
+    ],
+    [
+     2,
+     "3d8aae86-266f-4bfd-a058-0fe12b5ea354",
+     "Ceremonial Guard"
+    ],
+    [
+     1,
+     "e81fe764-8b26-40b3-8e17-741ab5e231b4",
+     "Flailing Ogre"
+    ],
+    [
+     1,
+     "6ae3a901-9f9a-4a99-94db-22c38fda7aef",
+     "Kyren Glider"
+    ],
+    [
+     1,
+     "283433cb-9466-4b40-8af9-30934654d43b",
+     "Cloud Sprite"
+    ],
+    [
+     1,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     1,
+     "f1a3153c-0200-4ff2-b7d5-48d23920bb3c",
+     "Diplomatic Immunity"
+    ],
+    [
+     2,
+     "16d8ee99-8ec8-429f-9ba7-818a74b6f910",
+     "Gush"
+    ],
+    [
+     1,
+     "25450b06-3065-4b4f-975e-586d045e5815",
+     "Port Inspector"
+    ],
+    [
+     1,
+     "147e0e74-f76b-4f0a-951f-d39afdd72c02",
+     "Rishadan Cutpurse"
+    ],
+    [
+     2,
+     "513ad32a-2887-4825-adad-86a87cf1d2cb",
+     "Tidal Bore"
+    ],
+    [
+     1,
+     "302c0400-043d-42fa-abbb-488e520116ba",
+     "Rampart Crawler"
+    ],
+    [
+     2,
+     "7041b3d5-c61a-4b94-811c-c5eb9f1ba664",
+     "Soul Channeling"
+    ],
+    [
+     1,
+     "2ef8ebc9-4f95-42f8-86e6-85eff0b8f021",
+     "Tiger Claws"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9193&d=252665&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 23,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "trevor-blackwell"
+  },
+  {
+   "player": "Chris Benafel",
+   "placing": 2,
+   "archetype": "2000 Los Angeles: White / Black",
+   "format": "Limited",
+   "title": "2000 Los Angeles: White / Black",
+   "main": [
+    [
+     8,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "f9f52651-cc64-48c5-bc18-cd5f646dfb1f",
+     "Alabaster Wall"
+    ],
+    [
+     1,
+     "81728b98-8cf9-4734-a318-69184bb4d15c",
+     "Arrest"
+    ],
+    [
+     1,
+     "3db407ec-da4b-4b25-b613-e45c164ffe86",
+     "Cho-Arrim Bruiser"
+    ],
+    [
+     2,
+     "9a642db9-c337-481c-b260-11e01f64e68e",
+     "Nightwind Glider"
+    ],
+    [
+     1,
+     "163e5482-700c-4d91-b70c-9170cc8f1ad2",
+     "Pious Warrior"
+    ],
+    [
+     1,
+     "2731c237-eda1-4b74-a294-502d574f4435",
+     "Ramosian Rally"
+    ],
+    [
+     1,
+     "b80415cd-5887-4146-852e-73119fcd3ec6",
+     "Task Force"
+    ],
+    [
+     1,
+     "cbe5c74b-1006-4c63-8b46-e06b61e6fe02",
+     "Thermal Glider"
+    ],
+    [
+     1,
+     "85573cba-07ae-4421-a167-a8569f85c0f7",
+     "Bog Witch"
+    ],
+    [
+     1,
+     "a2f3139e-80f6-43fb-bdb7-d45d6eb2a652",
+     "Cateran Enforcer"
+    ],
+    [
+     1,
+     "415e9484-0788-4c00-bb1f-19308511114b",
+     "Cateran Persuader"
+    ],
+    [
+     1,
+     "910ff092-7c9d-49d3-a6df-497683e45bbd",
+     "Cateran Summons"
+    ],
+    [
+     1,
+     "d99cd2d0-32b8-4edc-8089-557c48dd4be0",
+     "Deepwood Ghoul"
+    ],
+    [
+     1,
+     "414eb407-dd39-41d2-bf25-a7a77ff35cb4",
+     "Deepwood Legate"
+    ],
+    [
+     1,
+     "38f9e766-a2ad-437b-a38c-d6f3ffd261fb",
+     "Delraich"
+    ],
+    [
+     1,
+     "a345d7d1-5d30-49a0-b139-a46f9419c50f",
+     "Intimidation"
+    ],
+    [
+     2,
+     "577d027a-96c3-46fe-880b-f8b5dd3f3a3d",
+     "Sever Soul"
+    ],
+    [
+     1,
+     "4178ae56-2449-4617-aff8-f59d8fb96c66",
+     "Skulking Fugitive"
+    ],
+    [
+     1,
+     "d37a361e-83e8-4f0a-bd09-3135fb918471",
+     "Unnatural Hunger"
+    ],
+    [
+     2,
+     null,
+     "Unknown Card"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "8da9f975-519d-455a-80c1-2b468cad79a1",
+     "Assembly Hall"
+    ],
+    [
+     1,
+     "a1bdea9f-56d0-411a-9da8-601dd6dc6d32",
+     "Eye of Ramos"
+    ],
+    [
+     1,
+     "4c774c6e-c5a0-4018-b494-d3c521d2cac3",
+     "Heart of Ramos"
+    ],
+    [
+     1,
+     "780c9cb2-9d98-4789-87e0-cb81db477204",
+     "Cho-Arrim Legate"
+    ],
+    [
+     1,
+     "9b0a14b9-977d-4e25-a519-eaddb0f94b6a",
+     "Ramosian Sergeant"
+    ],
+    [
+     1,
+     "f356087e-e1d2-4c25-aa1d-215d09535e7c",
+     "Larceny"
+    ],
+    [
+     1,
+     "7041b3d5-c61a-4b94-811c-c5eb9f1ba664",
+     "Soul Channeling"
+    ],
+    [
+     1,
+     "0e1267d4-0155-4503-829a-03264c8d14a0",
+     "Chambered Nautilus"
+    ],
+    [
+     1,
+     "1ef07ae5-3b04-45c8-a080-852b84da4fef",
+     "Shoving Match"
+    ],
+    [
+     1,
+     "e18d8326-c3c3-43c2-ac13-6861c0ef3888",
+     "Squeeze"
+    ],
+    [
+     1,
+     "aa8c5467-190a-4c6a-872c-56b8f8d01a2b",
+     "Timid Drake"
+    ],
+    [
+     1,
+     "120fa67e-e5e0-4c23-9a78-d6171d357aee",
+     "Trade Routes"
+    ],
+    [
+     1,
+     "ace532a3-fa6e-479d-b169-1fb24c3d0f8c",
+     "Blood Hound"
+    ],
+    [
+     1,
+     "3d8aae86-266f-4bfd-a058-0fe12b5ea354",
+     "Ceremonial Guard"
+    ],
+    [
+     1,
+     "2c1201b2-5036-4e68-b36d-cdaf54b4993d",
+     "Mercadia's Downfall"
+    ],
+    [
+     1,
+     "349a18bf-5c61-4fe6-a5e5-5e7cad6b4ba6",
+     "Uphill Battle"
+    ],
+    [
+     1,
+     "413520c7-5227-406f-8861-e844c153e5b0",
+     "Warpath"
+    ],
+    [
+     1,
+     "8b391f24-992f-4cc0-ac4d-31456983fc03",
+     "Word of Blasting"
+    ],
+    [
+     1,
+     "d95d0b24-2e6f-4f61-8668-26effeaaf2fb",
+     "Howling Wolf"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9193&d=252667&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 19,
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "chris-benafel"
+  },
+  {
+   "player": "Kurt Burgner",
+   "placing": 3,
+   "archetype": "2000 Los Angeles: Black / Green",
+   "format": "Limited",
+   "title": "2000 Los Angeles: Black / Green",
+   "main": [
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "938c4f2e-6dda-4ac4-b50c-40dc165b4eaa",
+     "Cateran Kidnappers"
+    ],
+    [
+     1,
+     "d99cd2d0-32b8-4edc-8089-557c48dd4be0",
+     "Deepwood Ghoul"
+    ],
+    [
+     1,
+     "5de0769e-5141-42d5-aaa6-549cfc154de8",
+     "Highway Robber"
+    ],
+    [
+     3,
+     "ab4887e6-f71b-462d-9243-9ebe54da98f4",
+     "Maggot Therapy"
+    ],
+    [
+     1,
+     "455138dd-4f76-4b40-9715-f1b1d61f8f23",
+     "Notorious Assassin"
+    ],
+    [
+     2,
+     "4178ae56-2449-4617-aff8-f59d8fb96c66",
+     "Skulking Fugitive"
+    ],
+    [
+     1,
+     "324824cb-f938-401c-b9b5-d8908b431ef0",
+     "Snuff Out"
+    ],
+    [
+     2,
+     "a8ffbf6d-44e9-44e4-846c-4f894078130e",
+     "Undertaker"
+    ],
+    [
+     1,
+     "cc9cbbbc-8b02-42ef-a4d8-e2837e742c88",
+     "Wall of Distortion"
+    ],
+    [
+     1,
+     "b2bbb4e5-05b1-49e5-ad02-7384e115e06b",
+     "Deepwood Drummer"
+    ],
+    [
+     1,
+     "43a515f2-b53a-4bb4-bb6e-0d79c9162359",
+     "Giant Caterpillar"
+    ],
+    [
+     4,
+     "d95d0b24-2e6f-4f61-8668-26effeaaf2fb",
+     "Howling Wolf"
+    ],
+    [
+     1,
+     "698c9882-4117-4919-8a19-b1cbffc16692",
+     "Hunted Wumpus"
+    ],
+    [
+     1,
+     "e36f4649-934d-4e8a-bd5f-39f164ea6937",
+     "Land Grant"
+    ],
+    [
+     1,
+     "bb1963f9-261c-4d3f-a401-90aaced77e7f",
+     "Rushwood Dryad"
+    ],
+    [
+     1,
+     "ad73e5eb-197c-45a3-9d20-a406ba126c79",
+     "Spidersilk Armor"
+    ],
+    [
+     1,
+     "2ef8ebc9-4f95-42f8-86e6-85eff0b8f021",
+     "Tiger Claws"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "85573cba-07ae-4421-a167-a8569f85c0f7",
+     "Bog Witch"
+    ],
+    [
+     1,
+     "042e0533-faf4-475e-be7b-438d23c6e605",
+     "Ghoul's Feast"
+    ],
+    [
+     1,
+     "0d3e843e-eeb4-421e-b55d-ceb21f51a080",
+     "Insubordination"
+    ],
+    [
+     1,
+     "2ad60059-7a29-40a8-b595-3932f1222d33",
+     "Caller of the Hunt"
+    ],
+    [
+     1,
+     "98273b0d-2b41-486b-9498-30a692c03982",
+     "Deadly Insect"
+    ],
+    [
+     1,
+     "1b1a0f35-3126-4b88-90aa-c56e67850a9d",
+     "Ferocity"
+    ],
+    [
+     2,
+     "e24110e8-72cf-4dd0-bca0-665758daca88",
+     "Sacred Prey"
+    ],
+    [
+     1,
+     "f671e3c3-cd59-4d06-a1af-5d04892cf74d",
+     "Tranquility"
+    ],
+    [
+     1,
+     "fc73bd1b-c713-4825-9f2d-f6ae95dddf09",
+     "Venomous Breath"
+    ],
+    [
+     1,
+     "b02ab3c7-fe4a-443c-b860-ba971d3301b0",
+     "Mercadian Bazaar"
+    ],
+    [
+     1,
+     "487485a6-cf79-48c0-bea9-0ec6b3ee253c",
+     "Magistrate's Scepter"
+    ],
+    [
+     1,
+     "c93965a8-c527-4b1f-8322-b043f910ffb7",
+     "Moonlit Wake"
+    ],
+    [
+     1,
+     "2f33e684-a4e4-4528-9a20-3df902bc2cde",
+     "Darting Merfolk"
+    ],
+    [
+     1,
+     "147e0e74-f76b-4f0a-951f-d39afdd72c02",
+     "Rishadan Cutpurse"
+    ],
+    [
+     1,
+     "cd57638e-8444-4522-8638-4514dec8b3ed",
+     "Saprazzan Outrigger"
+    ],
+    [
+     1,
+     "ca011fb1-fdc6-4eec-9344-c247339292ab",
+     "Saprazzan Raider"
+    ],
+    [
+     1,
+     "3d8aae86-266f-4bfd-a058-0fe12b5ea354",
+     "Ceremonial Guard"
+    ],
+    [
+     1,
+     "48a77c0c-a179-47f2-83b2-da80ba5448f9",
+     "Lava Runner"
+    ],
+    [
+     1,
+     "4281a153-665b-44cf-bcff-9cf88c14c2b5",
+     "Tremor"
+    ],
+    [
+     1,
+     "baa85b14-1c9f-4a19-9f07-93e3192c597d",
+     "Volcanic Wind"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9193&d=252661&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "kurt-burgner"
+  },
+  {
+   "player": "Mike Long",
+   "placing": 4,
+   "archetype": "2000 Los Angeles: Red / Green",
+   "format": "Limited",
+   "title": "2000 Los Angeles: Red / Green",
+   "main": [
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     9,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "5783e71e-2497-4241-9d1a-8bced4745b1d",
+     "Battle Squadron"
+    ],
+    [
+     2,
+     "e5b35b54-77d9-4cb0-86a1-efc8e49aea09",
+     "Blaster Mage"
+    ],
+    [
+     3,
+     "595cbe23-4969-4fc2-8386-e5f3e6adfd5f",
+     "Gerrard's Irregulars"
+    ],
+    [
+     1,
+     "79c9a963-a428-45f1-a647-5a91ef64286e",
+     "Hired Giant"
+    ],
+    [
+     1,
+     "6ae3a901-9f9a-4a99-94db-22c38fda7aef",
+     "Kyren Glider"
+    ],
+    [
+     1,
+     "b50c2f63-750c-4cfc-8a74-5a7a3d9b46c4",
+     "Lightning Hounds"
+    ],
+    [
+     1,
+     "5e642112-9592-475f-ba03-d71544270cfa",
+     "Lunge"
+    ],
+    [
+     1,
+     "fdf2a8da-2933-44c5-b483-f035144da752",
+     "Shock Troops"
+    ],
+    [
+     1,
+     "02f5ceb4-8b9c-4107-972b-6eec365c4a6c",
+     "Thunderclap"
+    ],
+    [
+     1,
+     "4281a153-665b-44cf-bcff-9cf88c14c2b5",
+     "Tremor"
+    ],
+    [
+     1,
+     "6f880348-6dc8-4cf8-9313-9893c41a70a3",
+     "Desert Twister"
+    ],
+    [
+     2,
+     "6ecc61ff-719a-405d-b02a-01607729d05c",
+     "Horned Troll"
+    ],
+    [
+     3,
+     "9264c198-76c7-4ac0-9334-37c691de1b54",
+     "Invigorate"
+    ],
+    [
+     1,
+     "bb1963f9-261c-4d3f-a401-90aaced77e7f",
+     "Rushwood Dryad"
+    ],
+    [
+     1,
+     "2e35bcef-505a-4559-a1fe-f42f4543197f",
+     "Rushwood Herbalist"
+    ],
+    [
+     1,
+     "d5b021e3-a0c1-471b-9088-a76816806354",
+     "Spontaneous Generation"
+    ],
+    [
+     1,
+     "f671e3c3-cd59-4d06-a1af-5d04892cf74d",
+     "Tranquility"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ccb2f92e-69c0-415c-81cd-52c384b3b233",
+     "Rushwood Grove"
+    ],
+    [
+     1,
+     "3d8aae86-266f-4bfd-a058-0fe12b5ea354",
+     "Ceremonial Guard"
+    ],
+    [
+     1,
+     "938cc97f-3908-401e-94cd-32004aff1ef1",
+     "Sizzle"
+    ],
+    [
+     1,
+     "6e880df6-fc00-43d2-a9c8-f575f40b78c6",
+     "Stone Rain"
+    ],
+    [
+     1,
+     "db5380ed-ba28-4ea2-abc3-4998e2022903",
+     "Ancestral Mask"
+    ],
+    [
+     1,
+     "98273b0d-2b41-486b-9498-30a692c03982",
+     "Deadly Insect"
+    ],
+    [
+     2,
+     "1b1a0f35-3126-4b88-90aa-c56e67850a9d",
+     "Ferocity"
+    ],
+    [
+     2,
+     "d95d0b24-2e6f-4f61-8668-26effeaaf2fb",
+     "Howling Wolf"
+    ],
+    [
+     1,
+     "230d79dd-15dd-431d-af22-bdc6eaf86341",
+     "Ley Line"
+    ],
+    [
+     1,
+     "115bd33d-4875-4014-ae9f-0052f5acdbb2",
+     "Snake Pit"
+    ],
+    [
+     1,
+     "dd99d791-3305-4195-ad12-96d958a28764",
+     "Crossbow Infantry"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "9a642db9-c337-481c-b260-11e01f64e68e",
+     "Nightwind Glider"
+    ],
+    [
+     1,
+     "9100f213-f4c1-4b15-94f2-e280579894c0",
+     "High Seas"
+    ],
+    [
+     1,
+     "25450b06-3065-4b4f-975e-586d045e5815",
+     "Port Inspector"
+    ],
+    [
+     1,
+     "ca011fb1-fdc6-4eec-9344-c247339292ab",
+     "Saprazzan Raider"
+    ],
+    [
+     1,
+     "aa8c5467-190a-4c6a-872c-56b8f8d01a2b",
+     "Timid Drake"
+    ],
+    [
+     1,
+     "8c4545f8-10b6-4a62-9bce-8c9ffa8b8471",
+     "Putrefaction"
+    ],
+    [
+     1,
+     "f5b374d8-bf22-44f7-a18a-18c096a84640",
+     "Quagmire Lamprey"
+    ],
+    [
+     1,
+     "af32ce11-c026-4135-b1e3-10c6aa15c72c",
+     "Specter's Wail"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9193&d=252663&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "mike-long"
+  },
+  {
+   "player": "Erno Ekebom",
+   "placing": 5,
+   "archetype": "2000 Los Angeles: Blue / Red",
+   "format": "Limited",
+   "title": "2000 Los Angeles: Blue / Red",
+   "main": [
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "10f182a7-ffa3-4128-8b2e-e05b97f92e00",
+     "Balloon Peddler"
+    ],
+    [
+     1,
+     "f97df8f4-a7ef-45f9-9563-b76b4d2b03f5",
+     "Blockade Runner"
+    ],
+    [
+     2,
+     "2f33e684-a4e4-4528-9a20-3df902bc2cde",
+     "Darting Merfolk"
+    ],
+    [
+     1,
+     "db27c686-e202-4b60-9a10-0a0fef25576c",
+     "Dehydration"
+    ],
+    [
+     1,
+     "55cc14d0-11ed-444d-884a-cfb692ba632b",
+     "Diplomatic Escort"
+    ],
+    [
+     2,
+     "f3413f57-229e-49dd-a776-6905b80b2b12",
+     "Saprazzan Breaker"
+    ],
+    [
+     1,
+     "d20b62fc-e248-4c84-87ac-7319b92531d4",
+     "Saprazzan Legate"
+    ],
+    [
+     1,
+     "cd57638e-8444-4522-8638-4514dec8b3ed",
+     "Saprazzan Outrigger"
+    ],
+    [
+     2,
+     "b56f375f-35b3-4d96-9749-c059c2d29c8b",
+     "Stinging Barrier"
+    ],
+    [
+     1,
+     "8ebc4198-7317-4ffb-b8b8-14733c2077ff",
+     "Arms Dealer"
+    ],
+    [
+     1,
+     "ec187304-4c05-44da-8ad5-7c56f6b05212",
+     "Battle Rampart"
+    ],
+    [
+     1,
+     "e5b35b54-77d9-4cb0-86a1-efc8e49aea09",
+     "Blaster Mage"
+    ],
+    [
+     1,
+     "05c62f91-2a5b-4cba-8e66-78fb370ea409",
+     "Flaming Sword"
+    ],
+    [
+     1,
+     "595cbe23-4969-4fc2-8386-e5f3e6adfd5f",
+     "Gerrard's Irregulars"
+    ],
+    [
+     1,
+     "5e642112-9592-475f-ba03-d71544270cfa",
+     "Lunge"
+    ],
+    [
+     1,
+     "5604f04e-fd72-41bf-906f-eb89d4a3475d",
+     "Ogre Taskmaster"
+    ],
+    [
+     1,
+     "fdf2a8da-2933-44c5-b483-f035144da752",
+     "Shock Troops"
+    ],
+    [
+     2,
+     "02f5ceb4-8b9c-4107-972b-6eec365c4a6c",
+     "Thunderclap"
+    ],
+    [
+     1,
+     "4281a153-665b-44cf-bcff-9cf88c14c2b5",
+     "Tremor"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "c8e0a1a5-8188-4677-9d8a-a18eb593343a",
+     "Sandstone Needle"
+    ],
+    [
+     1,
+     "f4e4060d-bfff-4991-9ae5-8f848304cd1e",
+     "Buoyancy"
+    ],
+    [
+     1,
+     "283433cb-9466-4b40-8af9-30934654d43b",
+     "Cloud Sprite"
+    ],
+    [
+     1,
+     "52305f9d-2bfd-4b35-92b3-c08cdd758cde",
+     "Glowing Anemone"
+    ],
+    [
+     1,
+     "4ee994a1-fd3b-43cf-be3c-9c705e60754a",
+     "Misstep"
+    ],
+    [
+     3,
+     "147e0e74-f76b-4f0a-951f-d39afdd72c02",
+     "Rishadan Cutpurse"
+    ],
+    [
+     1,
+     "ca011fb1-fdc6-4eec-9344-c247339292ab",
+     "Saprazzan Raider"
+    ],
+    [
+     1,
+     "513ad32a-2887-4825-adad-86a87cf1d2cb",
+     "Tidal Bore"
+    ],
+    [
+     1,
+     "6ae3a901-9f9a-4a99-94db-22c38fda7aef",
+     "Kyren Glider"
+    ],
+    [
+     1,
+     "413520c7-5227-406f-8861-e844c153e5b0",
+     "Warpath"
+    ],
+    [
+     1,
+     "9b0a14b9-977d-4e25-a519-eaddb0f94b6a",
+     "Ramosian Sergeant"
+    ],
+    [
+     1,
+     "0d3e843e-eeb4-421e-b55d-ceb21f51a080",
+     "Insubordination"
+    ],
+    [
+     1,
+     "7041b3d5-c61a-4b94-811c-c5eb9f1ba664",
+     "Soul Channeling"
+    ],
+    [
+     1,
+     "e36f4649-934d-4e8a-bd5f-39f164ea6937",
+     "Land Grant"
+    ],
+    [
+     1,
+     "e24110e8-72cf-4dd0-bca0-665758daca88",
+     "Sacred Prey"
+    ],
+    [
+     1,
+     "2ef8ebc9-4f95-42f8-86e6-85eff0b8f021",
+     "Tiger Claws"
+    ],
+    [
+     1,
+     "57de8fe7-3d1b-41cd-8354-38aff3d2d052",
+     "Vine Trellis"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9193&d=252664&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 19,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "erno-ekebom"
+  },
+  {
+   "player": "Bruce Cowley",
+   "placing": 6,
+   "archetype": "2000 Los Angeles: Blue / Black",
+   "format": "Limited",
+   "title": "2000 Los Angeles: Blue / Black",
+   "main": [
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "f97df8f4-a7ef-45f9-9563-b76b4d2b03f5",
+     "Blockade Runner"
+    ],
+    [
+     2,
+     "2f33e684-a4e4-4528-9a20-3df902bc2cde",
+     "Darting Merfolk"
+    ],
+    [
+     1,
+     "50ffa9f0-fb3b-4de4-b463-6d7ee8b5e93a",
+     "False Demise"
+    ],
+    [
+     1,
+     "71668016-cefb-43d2-a84c-47956cffd71e",
+     "Overtaker"
+    ],
+    [
+     1,
+     "b15af529-a61a-4228-bf2a-7304c9050720",
+     "Sailmonger"
+    ],
+    [
+     1,
+     "517b702a-2c5c-40d7-825e-6c674019b298",
+     "Soothsaying"
+    ],
+    [
+     1,
+     "513ad32a-2887-4825-adad-86a87cf1d2cb",
+     "Tidal Bore"
+    ],
+    [
+     3,
+     "b53a8cde-494c-43d0-8d08-7bdfe2e84064",
+     "Waterfront Bouncer"
+    ],
+    [
+     1,
+     "415e9484-0788-4c00-bb1f-19308511114b",
+     "Cateran Persuader"
+    ],
+    [
+     1,
+     "d99cd2d0-32b8-4edc-8089-557c48dd4be0",
+     "Deepwood Ghoul"
+    ],
+    [
+     1,
+     "414eb407-dd39-41d2-bf25-a7a77ff35cb4",
+     "Deepwood Legate"
+    ],
+    [
+     1,
+     "f7920a2c-d14a-4ed6-8341-96751322f4e7",
+     "Enslaved Horror"
+    ],
+    [
+     3,
+     "5de0769e-5141-42d5-aaa6-549cfc154de8",
+     "Highway Robber"
+    ],
+    [
+     1,
+     "577d027a-96c3-46fe-880b-f8b5dd3f3a3d",
+     "Sever Soul"
+    ],
+    [
+     1,
+     "a8ffbf6d-44e9-44e4-846c-4f894078130e",
+     "Undertaker"
+    ],
+    [
+     3,
+     "50a16634-ebf7-477f-ad6f-23332599f838",
+     "Vendetta"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "2f33e684-a4e4-4528-9a20-3df902bc2cde",
+     "Darting Merfolk"
+    ],
+    [
+     1,
+     "513ad32a-2887-4825-adad-86a87cf1d2cb",
+     "Tidal Bore"
+    ],
+    [
+     1,
+     "e4e6e796-39ce-4a63-8c61-c7c956d75d78",
+     "Saprazzan Skerry"
+    ],
+    [
+     1,
+     "283433cb-9466-4b40-8af9-30934654d43b",
+     "Cloud Sprite"
+    ],
+    [
+     1,
+     "8ccb3bca-73da-450d-a9d0-61d3e2bd05a5",
+     "Indentured Djinn"
+    ],
+    [
+     2,
+     "4ee994a1-fd3b-43cf-be3c-9c705e60754a",
+     "Misstep"
+    ],
+    [
+     1,
+     "25450b06-3065-4b4f-975e-586d045e5815",
+     "Port Inspector"
+    ],
+    [
+     2,
+     "ca011fb1-fdc6-4eec-9344-c247339292ab",
+     "Saprazzan Raider"
+    ],
+    [
+     1,
+     "f356087e-e1d2-4c25-aa1d-215d09535e7c",
+     "Larceny"
+    ],
+    [
+     1,
+     "72cecab3-519e-4a23-9623-b423a5c5a251",
+     "Rain of Tears"
+    ],
+    [
+     1,
+     "7041b3d5-c61a-4b94-811c-c5eb9f1ba664",
+     "Soul Channeling"
+    ],
+    [
+     1,
+     "af32ce11-c026-4135-b1e3-10c6aa15c72c",
+     "Specter's Wail"
+    ],
+    [
+     1,
+     "3d8aae86-266f-4bfd-a058-0fe12b5ea354",
+     "Ceremonial Guard"
+    ],
+    [
+     1,
+     "5e642112-9592-475f-ba03-d71544270cfa",
+     "Lunge"
+    ],
+    [
+     1,
+     "6e880df6-fc00-43d2-a9c8-f575f40b78c6",
+     "Stone Rain"
+    ],
+    [
+     1,
+     "4281a153-665b-44cf-bcff-9cf88c14c2b5",
+     "Tremor"
+    ],
+    [
+     1,
+     "bae92332-1a0b-476b-8719-190e8d8cc03a",
+     "Warmonger"
+    ],
+    [
+     1,
+     "db5380ed-ba28-4ea2-abc3-4998e2022903",
+     "Ancestral Mask"
+    ],
+    [
+     1,
+     "16fe0abe-04fa-4023-8ee0-043a076e78bb",
+     "Squall"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9193&d=252662&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "bruce-cowley"
+  },
+  {
+   "player": "Andrew Nishioka",
+   "placing": 7,
+   "archetype": "2000 Los Angeles: Green / White",
+   "format": "Limited",
+   "title": "2000 Los Angeles: Green / White",
+   "main": [
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     9,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "5973725c-6e1f-4d7e-bcef-3d867ea4c244",
+     "Ballista Squad"
+    ],
+    [
+     1,
+     "c425fe26-0027-4319-80a9-a053925651cb",
+     "Charm Peddler"
+    ],
+    [
+     1,
+     "6a58f2a6-ff5e-4823-b3a7-49df14d64ffe",
+     "Charmed Griffin"
+    ],
+    [
+     1,
+     "3db407ec-da4b-4b25-b613-e45c164ffe86",
+     "Cho-Arrim Bruiser"
+    ],
+    [
+     2,
+     "fe9f2a67-b8af-48fd-83cd-d15168d2e64f",
+     "Cho-Manno's Blessing"
+    ],
+    [
+     1,
+     "fa5a9083-e6f7-4f61-9327-a6b96db220c7",
+     "Crackdown"
+    ],
+    [
+     1,
+     "bd0031c3-ff88-4bc5-82a0-2187c60a7d33",
+     "Fresh Volunteers"
+    ],
+    [
+     1,
+     "bdf497b5-166f-46a7-8e18-ae0b8f97768c",
+     "Muzzle"
+    ],
+    [
+     1,
+     "61eacaab-625b-499c-8602-f37ad5dda138",
+     "Orim's Cure"
+    ],
+    [
+     1,
+     "2731c237-eda1-4b74-a294-502d574f4435",
+     "Ramosian Rally"
+    ],
+    [
+     1,
+     "cbe5c74b-1006-4c63-8b46-e06b61e6fe02",
+     "Thermal Glider"
+    ],
+    [
+     1,
+     "730fbd6a-096c-4d25-9372-c05f90088f83",
+     "Trap Runner"
+    ],
+    [
+     2,
+     "db5380ed-ba28-4ea2-abc3-4998e2022903",
+     "Ancestral Mask"
+    ],
+    [
+     1,
+     "f0ab6ca6-098a-416a-89b2-9a93c9d0e60b",
+     "Boa Constrictor"
+    ],
+    [
+     1,
+     "b2bbb4e5-05b1-49e5-ad02-7384e115e06b",
+     "Deepwood Drummer"
+    ],
+    [
+     1,
+     "ca8060a7-30e7-49a4-a720-da5b995dd31f",
+     "Deepwood Wolverine"
+    ],
+    [
+     1,
+     "9264c198-76c7-4ac0-9334-37c691de1b54",
+     "Invigorate"
+    ],
+    [
+     1,
+     "e36f4649-934d-4e8a-bd5f-39f164ea6937",
+     "Land Grant"
+    ],
+    [
+     1,
+     "2e35bcef-505a-4559-a1fe-f42f4543197f",
+     "Rushwood Herbalist"
+    ],
+    [
+     1,
+     "3e7f67d6-db12-4034-b8e3-9c9d401c8f57",
+     "Snorting Gahr"
+    ],
+    [
+     1,
+     "2ef8ebc9-4f95-42f8-86e6-85eff0b8f021",
+     "Tiger Claws"
+    ],
+    [
+     1,
+     "57de8fe7-3d1b-41cd-8354-38aff3d2d052",
+     "Vine Trellis"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ca8060a7-30e7-49a4-a720-da5b995dd31f",
+     "Deepwood Wolverine"
+    ],
+    [
+     2,
+     "e36f4649-934d-4e8a-bd5f-39f164ea6937",
+     "Land Grant"
+    ],
+    [
+     2,
+     "26259c65-8f4e-42a6-b8a7-f65c36d35c4d",
+     "Hickory Woodlot"
+    ],
+    [
+     1,
+     "2c38f4c7-1b3f-42b4-a175-edab7acd6cc6",
+     "Remote Farm"
+    ],
+    [
+     1,
+     "e4e6e796-39ce-4a63-8c61-c7c956d75d78",
+     "Saprazzan Skerry"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "52a61983-53e2-440f-af03-cebe57b102f2",
+     "Ignoble Soldier"
+    ],
+    [
+     1,
+     "247793af-be9e-47c7-8887-e99e49478b0b",
+     "Briar Patch"
+    ],
+    [
+     1,
+     "98273b0d-2b41-486b-9498-30a692c03982",
+     "Deadly Insect"
+    ],
+    [
+     1,
+     "e24110e8-72cf-4dd0-bca0-665758daca88",
+     "Sacred Prey"
+    ],
+    [
+     1,
+     "b77217b8-22d1-4dec-a5b4-18fccfcb70e9",
+     "Stamina"
+    ],
+    [
+     1,
+     "25450b06-3065-4b4f-975e-586d045e5815",
+     "Port Inspector"
+    ],
+    [
+     1,
+     "ca011fb1-fdc6-4eec-9344-c247339292ab",
+     "Saprazzan Raider"
+    ],
+    [
+     1,
+     "7d2fcdac-c8d5-43ca-81bc-130744ed8d3d",
+     "Cave Sense"
+    ],
+    [
+     1,
+     "05c62f91-2a5b-4cba-8e66-78fb370ea409",
+     "Flaming Sword"
+    ],
+    [
+     1,
+     "f50f8cac-35bf-4d4d-88c0-1c0c581f862c",
+     "Magistrate's Veto"
+    ],
+    [
+     1,
+     "fdf2a8da-2933-44c5-b483-f035144da752",
+     "Shock Troops"
+    ],
+    [
+     1,
+     "8b391f24-992f-4cc0-ac4d-31456983fc03",
+     "Word of Blasting"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9193&d=252666&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 20,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "andrew-nishioka"
+  },
+  {
+   "player": "Brian Selden",
+   "placing": 8,
+   "archetype": "2000 Los Angeles: White / Black",
+   "format": "Limited",
+   "title": "2000 Los Angeles: White / Black",
+   "main": [
+    [
+     10,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "a176924c-78fc-4151-b2b5-1547b1114a40",
+     "Peat Bog"
+    ],
+    [
+     1,
+     "c425fe26-0027-4319-80a9-a053925651cb",
+     "Charm Peddler"
+    ],
+    [
+     1,
+     "780c9cb2-9d98-4789-87e0-cb81db477204",
+     "Cho-Arrim Legate"
+    ],
+    [
+     1,
+     "fe9f2a67-b8af-48fd-83cd-d15168d2e64f",
+     "Cho-Manno's Blessing"
+    ],
+    [
+     1,
+     "83647f5b-2b0f-4f9d-83c5-75c52460f35b",
+     "Devout Witness"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "84750c9a-ddf7-4ee1-b93b-3dc9ab73e4d5",
+     "Jhovall Rider"
+    ],
+    [
+     1,
+     "bdf497b5-166f-46a7-8e18-ae0b8f97768c",
+     "Muzzle"
+    ],
+    [
+     1,
+     "30255f36-2e26-4990-8b54-27f38130d45b",
+     "Ramosian Captain"
+    ],
+    [
+     1,
+     "05baf38c-677a-42e3-bb8c-a52a0a478984",
+     "Ramosian Commander"
+    ],
+    [
+     1,
+     "ddd2a87e-4020-4408-b4e6-a2120d485855",
+     "Ramosian Lieutenant"
+    ],
+    [
+     1,
+     "2731c237-eda1-4b74-a294-502d574f4435",
+     "Ramosian Rally"
+    ],
+    [
+     1,
+     "e8d18dc7-f44b-47f6-8400-3f563c2f19b7",
+     "Revered Elder"
+    ],
+    [
+     1,
+     "7071aee8-b5ca-4be5-9ba0-2df7e3af303b",
+     "Story Circle"
+    ],
+    [
+     1,
+     "730fbd6a-096c-4d25-9372-c05f90088f83",
+     "Trap Runner"
+    ],
+    [
+     1,
+     "5041dbc4-d01d-4f0a-b5c5-6e1df0976340",
+     "Bog Smugglers"
+    ],
+    [
+     1,
+     "0f772f35-6d98-4ac8-88e5-02539737078b",
+     "Deathgazer"
+    ],
+    [
+     2,
+     "5de0769e-5141-42d5-aaa6-549cfc154de8",
+     "Highway Robber"
+    ],
+    [
+     1,
+     "a345d7d1-5d30-49a0-b139-a46f9419c50f",
+     "Intimidation"
+    ],
+    [
+     2,
+     "577d027a-96c3-46fe-880b-f8b5dd3f3a3d",
+     "Sever Soul"
+    ],
+    [
+     1,
+     "a8ffbf6d-44e9-44e4-846c-4f894078130e",
+     "Undertaker"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "487485a6-cf79-48c0-bea9-0ec6b3ee253c",
+     "Magistrate's Scepter"
+    ],
+    [
+     1,
+     "da103316-2a85-4de9-8531-ac2cd2859d6f",
+     "Armistice"
+    ],
+    [
+     1,
+     "028bc726-0e86-4c53-9648-625153ae4b01",
+     "Ivory Mask"
+    ],
+    [
+     1,
+     "5bf93d4f-be59-4aa7-83d5-7c35d1f07fae",
+     "Righteous Aura"
+    ],
+    [
+     1,
+     "1f493e26-a556-4ca0-bb44-5408800ccf82",
+     "Soothing Balm"
+    ],
+    [
+     2,
+     "85573cba-07ae-4421-a167-a8569f85c0f7",
+     "Bog Witch"
+    ],
+    [
+     1,
+     "415e9484-0788-4c00-bb1f-19308511114b",
+     "Cateran Persuader"
+    ],
+    [
+     1,
+     "0d3e843e-eeb4-421e-b55d-ceb21f51a080",
+     "Insubordination"
+    ],
+    [
+     1,
+     "283433cb-9466-4b40-8af9-30934654d43b",
+     "Cloud Sprite"
+    ],
+    [
+     1,
+     "4ee994a1-fd3b-43cf-be3c-9c705e60754a",
+     "Misstep"
+    ],
+    [
+     1,
+     "513ad32a-2887-4825-adad-86a87cf1d2cb",
+     "Tidal Bore"
+    ],
+    [
+     1,
+     "3d8aae86-266f-4bfd-a058-0fe12b5ea354",
+     "Ceremonial Guard"
+    ],
+    [
+     1,
+     "562af5da-1080-46d2-8a38-71f06b7e8457",
+     "Crash"
+    ],
+    [
+     1,
+     "f642a43c-f8cc-44ee-ac6a-5d4b3fbc49af",
+     "Hammer Mage"
+    ],
+    [
+     1,
+     "7661dda6-4e7b-42d0-8374-0a1fe65b83e4",
+     "Kyren Sniper"
+    ],
+    [
+     1,
+     "ca8060a7-30e7-49a4-a720-da5b995dd31f",
+     "Deepwood Wolverine"
+    ],
+    [
+     2,
+     "1b1a0f35-3126-4b88-90aa-c56e67850a9d",
+     "Ferocity"
+    ],
+    [
+     1,
+     "2ef8ebc9-4f95-42f8-86e6-85eff0b8f021",
+     "Tiger Claws"
+    ],
+    [
+     1,
+     "f671e3c3-cd59-4d06-a1af-5d04892cf74d",
+     "Tranquility"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9193&d=252660&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "brian-selden"
+  }
+ ],
  "unmatched_decks": [],
- "unresolved": [],
+ "unresolved": [
+  "Unknown Card"
+ ],
  "fuzzy": {}
 }

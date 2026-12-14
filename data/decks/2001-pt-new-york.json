@@ -3,22 +3,1697 @@
  "standings": [
   {
    "place": 1,
-   "player": "Dirk Baberowski"
+   "player": "Dirk Baberowski; Kai Budde; Marco Blume (Phoenix Foundation)",
+   "source": "mtg.wiki 2001 Pro Tour New York and Wizards finals decks https://web.archive.org/web/20011108074641/http://www.wizards.com:80/sideboard/article.asp?x=PTNY01%5c670finalsdecks"
   },
   {
    "place": 2,
-   "player": "Amiel Tenenbaum"
+   "player": "Amiel Tenenbaum; Gabriel Nassif; Nicolas Olivieri (Les Plus Class)",
+   "source": "mtg.wiki 2001 Pro Tour New York and Wizards finals decks https://web.archive.org/web/20011108074641/http://www.wizards.com:80/sideboard/article.asp?x=PTNY01%5c670finalsdecks"
   },
   {
    "place": 3,
-   "player": "Justin Gary"
+   "player": "Justin Gary; Zvi Mowshowitz; Alex Shvartsman (Illuminati)",
+   "source": "mtg.wiki 2001 Pro Tour New York and Wizards finals decks https://web.archive.org/web/20011108074641/http://www.wizards.com:80/sideboard/article.asp?x=PTNY01%5c670finalsdecks"
   },
   {
    "place": 4,
-   "player": "Aaron Forsythe"
+   "player": "Aaron Forsythe; Andrew Cuneo; Andrew Johnson (Car Acrobatic Team)",
+   "source": "mtg.wiki 2001 Pro Tour New York and Wizards finals decks https://web.archive.org/web/20011108074641/http://www.wizards.com:80/sideboard/article.asp?x=PTNY01%5c670finalsdecks"
   }
  ],
- "decks": [],
+ "decks": [
+  {
+   "player": "Dirk Baberowski",
+   "placing": 1,
+   "archetype": "2001 Pro Tour New York: Blue / Red / Black",
+   "format": "Limited",
+   "title": "2001 Pro Tour New York: Blue / Red / Black",
+   "main": [
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     5,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     5,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "58e4f299-bb32-4727-8498-a364166adc38",
+     "Vodalian Zombie"
+    ],
+    [
+     1,
+     "8fc72080-8d4d-427d-ae30-065bc8ee9a28",
+     "Tidal Visionary"
+    ],
+    [
+     1,
+     "79bf98c8-1169-477d-838e-2ebc0fa396dc",
+     "Rainbow Crow"
+    ],
+    [
+     1,
+     "093daf01-d83b-4d49-a6b3-ec9a799b9582",
+     "Metathran Aerostat"
+    ],
+    [
+     1,
+     "109f7a7d-dc08-4c8f-8065-93c620a9194e",
+     "Faerie Squadron"
+    ],
+    [
+     1,
+     "245c3681-fc47-47fe-b6e5-34c96315c135",
+     "Phyrexian Reaper"
+    ],
+    [
+     1,
+     "7cdcfbdf-5ec7-451b-8c96-f19d75a4d76c",
+     "Caldera Kavu"
+    ],
+    [
+     1,
+     "b377595f-c6c2-4c54-b462-73ef4eba519b",
+     "Slingshot Goblin"
+    ],
+    [
+     1,
+     "81c40bd8-b989-41e8-9527-eae8fb87311d",
+     "Cavern Harpy"
+    ],
+    [
+     2,
+     "2232c38e-49eb-4823-a325-2342a952db72",
+     "Lava Zombie"
+    ],
+    [
+     1,
+     "4ad870b2-133c-4229-84a8-f91e4c62fcd0",
+     "Reef Shaman"
+    ],
+    [
+     1,
+     "45baa5d1-79aa-4583-b938-0d5feaa5aa0c",
+     "Razorfin Hunter"
+    ],
+    [
+     1,
+     "bd7ad427-11d9-40d1-b292-71f985711665",
+     "Barrin's Unmaking"
+    ],
+    [
+     1,
+     "9a7e2298-8855-43a7-8cb1-4b31e4058c3f",
+     "Sway of Illusion"
+    ],
+    [
+     1,
+     "f4361602-63da-430b-adbb-36d74e987aa6",
+     "Recover"
+    ],
+    [
+     1,
+     "28f55673-7aa0-497e-8434-aa70df1b5e04",
+     "Annihilate"
+    ],
+    [
+     1,
+     "8574f57a-768d-42a0-ac8c-cc0a1de181e0",
+     "Bog Down"
+    ],
+    [
+     1,
+     "6257c2fd-005f-41e3-8a72-af76df1eb134",
+     "Terminate"
+    ],
+    [
+     1,
+     "882d3be7-1c0f-4d2b-8f2e-32369488ef82",
+     "Urborg Uprising"
+    ],
+    [
+     1,
+     "382bc554-d170-4c19-82dd-829f254e855e",
+     "Jilt"
+    ],
+    [
+     1,
+     "4543a99d-eefa-470d-976d-11250524ae28",
+     "Evasive Action"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9199&d=252701&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "dirk-baberowski"
+  },
+  {
+   "player": "Kai Budde",
+   "placing": 1,
+   "archetype": "2001 Pro Tour New York: Green / Multisplash",
+   "format": "Limited",
+   "title": "2001 Pro Tour New York: Green / Multisplash",
+   "main": [
+    [
+     1,
+     "d5cb0370-a6f0-40c0-8b8f-553fca23778d",
+     "Yavimaya's Embrace"
+    ],
+    [
+     1,
+     "1d7a4e9c-b3c9-421e-b5f4-82d51d7d5125",
+     "Temporal Spring"
+    ],
+    [
+     1,
+     "53fd9fb1-c28f-4d73-bf98-94cdab418f21",
+     "Consume Strength"
+    ],
+    [
+     1,
+     "6697fe5b-90ac-4321-aa2f-cdc6ec283cb4",
+     "Aether Mutation"
+    ],
+    [
+     2,
+     "cedc52eb-66a6-4b43-87f1-9bb9f4d4871e",
+     "Lay of the Land"
+    ],
+    [
+     1,
+     "e9795590-0918-49f9-b37c-1278c8616ab1",
+     "Treva's Charm"
+    ],
+    [
+     1,
+     "7ee01801-5e42-4916-a359-64e9975090a7",
+     "Darigaaz's Charm"
+    ],
+    [
+     1,
+     "73b26f12-78eb-4d01-9dd6-ee643c7a80a8",
+     "Gaea's Might"
+    ],
+    [
+     1,
+     "c2398875-0912-4210-90bd-b2d568a580cf",
+     "Hobble"
+    ],
+    [
+     1,
+     "64418e1f-4fb1-4029-a31e-135b2d2c0ab9",
+     "Slay"
+    ],
+    [
+     1,
+     "f4361602-63da-430b-adbb-36d74e987aa6",
+     "Recover"
+    ],
+    [
+     1,
+     "41681a1f-0777-4b96-8c7e-d6a5d1b1c8fc",
+     "Agonizing Demise"
+    ],
+    [
+     1,
+     "9c382817-5c62-44ff-8f29-d283e65712a1",
+     "Urborg Elf"
+    ],
+    [
+     1,
+     "0abcf934-2552-4885-bbe7-38d93ce0e642",
+     "Penumbra Kavu"
+    ],
+    [
+     1,
+     "d5978943-52fc-4b57-9c1c-d802ade1b014",
+     "Hunting Drake"
+    ],
+    [
+     1,
+     "fec51ab9-484f-46a8-b2b0-772a61d89e41",
+     "Mirrorwood Treefolk"
+    ],
+    [
+     1,
+     "766c8a68-9c51-44ea-903c-1f5cb30941d1",
+     "Quirion Explorer"
+    ],
+    [
+     1,
+     "4d74c735-8035-4c42-bfb1-1bc97e5bdd9a",
+     "Aurora Griffin"
+    ],
+    [
+     1,
+     "70bb2690-653b-4787-bdd1-d1739a8ae545",
+     "Quirion Sentinel"
+    ],
+    [
+     1,
+     "e2975a88-5a5a-462a-90b9-d8c00150b6d3",
+     "Quirion Elves"
+    ],
+    [
+     1,
+     "82c583ab-8158-4074-a3ff-b7a05ecc8ab1",
+     "Kavu Chameleon"
+    ],
+    [
+     1,
+     "049fc248-4e46-43de-986d-fa023a3e8792",
+     "Zanam Djinn"
+    ],
+    [
+     1,
+     "4ab1411e-b255-4a6e-b81a-5de7b2d4ea12",
+     "Sunscape Apprentice"
+    ],
+    [
+     1,
+     "d45c6c3f-6079-40c1-9083-06f2f2431bcc",
+     "Benalish Trapper"
+    ],
+    [
+     1,
+     "d8b57707-796d-4488-8f91-65bb75bc6281",
+     "Dromar's Cavern"
+    ],
+    [
+     1,
+     "cade8b94-2998-4d23-87bb-9fbdddd19dea",
+     "Elfhame Palace"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9199&d=252702&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "kai-budde"
+  },
+  {
+   "player": "Marco Blume",
+   "placing": 1,
+   "archetype": "2001 Pro Tour New York: Red / White / Blue",
+   "format": "Limited",
+   "title": "2001 Pro Tour New York: Red / White / Blue",
+   "main": [
+    [
+     1,
+     "095f8dac-15b8-4c28-ae33-6dc71152bcc7",
+     "Squee's Embrace"
+    ],
+    [
+     1,
+     "0b085c90-95df-4823-ba67-9eb398b1ec94",
+     "Raka Sanctuary"
+    ],
+    [
+     1,
+     "69095c25-6ae6-42f5-9c3d-1d8f86f03fae",
+     "Manacles of Decay"
+    ],
+    [
+     1,
+     "f5af6d60-decd-4e04-8841-da2d3000a405",
+     "Magma Burst"
+    ],
+    [
+     1,
+     "41998d4d-ca01-4a9c-8bd6-399e4c3e25b1",
+     "Dominaria's Judgment"
+    ],
+    [
+     1,
+     "6f7ef1d1-c441-41ba-b7d6-6b7727ffcf04",
+     "Repulse"
+    ],
+    [
+     1,
+     "b2ae0968-28ed-4ebb-a4e8-69ff6e6a6f1d",
+     "Death or Glory"
+    ],
+    [
+     2,
+     "582fdfbe-c5fe-45d0-b3ff-e66db5183725",
+     "Goblin Legionnaire"
+    ],
+    [
+     1,
+     "a19e0a7f-d356-4d2c-8414-70a40ce18674",
+     "Flowstone Charger"
+    ],
+    [
+     1,
+     "b0b7d88b-694b-4bbe-888d-05245e7d1c3e",
+     "Tundra Kavu"
+    ],
+    [
+     1,
+     "425050a7-41d2-4850-bb45-3a83275d3c50",
+     "Kavu Glider"
+    ],
+    [
+     1,
+     "a12880c4-1987-42af-8595-0b88981e1091",
+     "Bloodfire Kavu"
+    ],
+    [
+     1,
+     "1a587b8d-fcb4-47ca-9689-610897117166",
+     "Angelfire Crusader"
+    ],
+    [
+     1,
+     "ec7eb7d8-92b2-4442-856e-a9790301c3b3",
+     "Silver Drake"
+    ],
+    [
+     1,
+     "542c5eaf-8b03-4406-a794-30c56b61d637",
+     "Samite Pilgrim"
+    ],
+    [
+     1,
+     "598a7347-b772-4839-a02f-b930076c1354",
+     "Ancient Kavu"
+    ],
+    [
+     1,
+     "c7ecb785-2bfc-4953-b356-db7c27406dbb",
+     "Razorfoot Griffin"
+    ],
+    [
+     1,
+     "8531b38a-8cc9-452b-8373-3febc733a95b",
+     "Prison Barricade"
+    ],
+    [
+     1,
+     "9629ab26-f231-481d-8392-e2450ca02b67",
+     "Glimmering Angel"
+    ],
+    [
+     2,
+     "969626f0-19d9-47ae-8766-4d59269e389c",
+     "Crimson Acolyte"
+    ],
+    [
+     8,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9199&d=252700&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "marco-blume"
+  },
+  {
+   "player": "Gabriel Nassif",
+   "placing": 2,
+   "archetype": "2001 Pro Tour New York: Blue / Black",
+   "format": "Limited",
+   "title": "2001 Pro Tour New York: Blue / Black",
+   "main": [
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "bc2906cd-9e0c-4aa8-b656-fb1045d810ac",
+     "Sulfur Vent"
+    ],
+    [
+     1,
+     "58e4f299-bb32-4727-8498-a364166adc38",
+     "Vodalian Zombie"
+    ],
+    [
+     1,
+     "4fee183e-973e-4be7-bb68-3e1c0c6bfb5b",
+     "Tower Drake"
+    ],
+    [
+     1,
+     "da74cb57-f6de-4d05-a339-6412beb8df25",
+     "Phyrexian Slayer"
+    ],
+    [
+     1,
+     "f30943f1-473f-4fa4-b6a7-3dfbd1995ba9",
+     "Urborg Emissary"
+    ],
+    [
+     1,
+     "e96e68b4-cb32-4b75-a885-e1781f4b74ab",
+     "Nightscape Battlemage"
+    ],
+    [
+     1,
+     "57296ea3-3c0d-49b7-bc08-0d0d8414e9ad",
+     "Nightscape Familiar"
+    ],
+    [
+     1,
+     "af2845cf-8770-4efa-8a83-bf9eb4122b78",
+     "Phyrexian Scuta"
+    ],
+    [
+     1,
+     "d2b1b4dd-e860-40d8-8e07-1dee5be65bc4",
+     "Volcano Imp"
+    ],
+    [
+     1,
+     "81c40bd8-b989-41e8-9527-eae8fb87311d",
+     "Cavern Harpy"
+    ],
+    [
+     2,
+     "e409c9be-0c9a-43c3-adb4-8c47afc1d551",
+     "Phyrexian Rager"
+    ],
+    [
+     1,
+     "3bcead90-f7be-4fba-84e7-3d7c788a8b64",
+     "Living Airship"
+    ],
+    [
+     1,
+     "d4220231-e9ac-4390-8c7b-979549b26d33",
+     "Coastal Drake"
+    ],
+    [
+     1,
+     "d82783d9-9bfe-4fcd-a7d2-6e2477f99edc",
+     "Sleeper's Robe"
+    ],
+    [
+     1,
+     "41681a1f-0777-4b96-8c7e-d6a5d1b1c8fc",
+     "Agonizing Demise"
+    ],
+    [
+     1,
+     "96e244ef-21b9-4795-a881-c3db23b60cc9",
+     "Cursed Flesh"
+    ],
+    [
+     1,
+     "ca8a0e81-f885-47ee-82bb-fb25ec61bb1c",
+     "Confound"
+    ],
+    [
+     1,
+     "65260087-48b5-4968-8584-7cc561bb312c",
+     "Escape Routes"
+    ],
+    [
+     1,
+     "6e2a695d-305a-4bbe-b302-11fdc5c2a451",
+     "Rushing River"
+    ],
+    [
+     1,
+     "c8fbcef0-2cbf-4a59-8322-374dd9153ebf",
+     "Sleeping Potion"
+    ],
+    [
+     2,
+     "3a487f20-6b1d-4be3-b51f-0c8f0a611601",
+     "Sisay's Ingenuity"
+    ],
+    [
+     1,
+     "882d3be7-1c0f-4d2b-8f2e-32369488ef82",
+     "Urborg Uprising"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9199&d=252704&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "gabriel-nassif"
+  },
+  {
+   "player": "Nicolas Olivieri",
+   "placing": 2,
+   "archetype": "2001 Pro Tour New York: Green / Multisplash",
+   "format": "Limited",
+   "title": "2001 Pro Tour New York: Green / Multisplash",
+   "main": [
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "7b2c7758-2b89-49ff-8838-8dc9880c7209",
+     "Treva's Ruins"
+    ],
+    [
+     1,
+     "4ab1411e-b255-4a6e-b81a-5de7b2d4ea12",
+     "Sunscape Apprentice"
+    ],
+    [
+     1,
+     "82c583ab-8158-4074-a3ff-b7a05ecc8ab1",
+     "Kavu Chameleon"
+    ],
+    [
+     1,
+     "df166d0e-f944-404d-83b9-8cf53e220774",
+     "Kavu Titan"
+    ],
+    [
+     1,
+     "0bc58096-7925-4870-bb95-58cce51ea8e7",
+     "Mire Kavu"
+    ],
+    [
+     1,
+     "9aa66e7d-d5e3-4c48-9c68-b61ff2af0b1a",
+     "Thunderscape Battlemage"
+    ],
+    [
+     1,
+     "38ee748d-adcd-41df-9b23-d2a34829784c",
+     "Stormscape Battlemage"
+    ],
+    [
+     1,
+     "766c8a68-9c51-44ea-903c-1f5cb30941d1",
+     "Quirion Explorer"
+    ],
+    [
+     1,
+     "14817050-9f2d-453f-b36b-e6429fa29165",
+     "Horned Kavu"
+    ],
+    [
+     1,
+     "c95cebf7-c28c-4453-b5e4-e895d621f290",
+     "Coalition Honor Guard"
+    ],
+    [
+     1,
+     "1d6e9716-8c3c-443d-afd8-68d0d6c469a5",
+     "Standard Bearer"
+    ],
+    [
+     1,
+     "9c382817-5c62-44ff-8f29-d283e65712a1",
+     "Urborg Elf"
+    ],
+    [
+     1,
+     "376601b6-fe51-4e2d-8ec6-98f965d649a3",
+     "Cromat"
+    ],
+    [
+     1,
+     "04683bd7-b100-4fc8-8165-316c5508c255",
+     "Ebony Treefolk"
+    ],
+    [
+     1,
+     "ee5fc6e9-0c10-4015-8853-dd1f33dcc27e",
+     "Minotaur Illusionist"
+    ],
+    [
+     1,
+     "1579bf86-4400-4467-88e8-1c5ba1209804",
+     "Recoil"
+    ],
+    [
+     2,
+     "e42fb51e-254a-43ac-ad02-9f0fad0f4c8a",
+     "Scorching Lava"
+    ],
+    [
+     1,
+     "fb34e487-f7a9-48ad-8f42-00295a80a160",
+     "Dead Ringers"
+    ],
+    [
+     1,
+     "705509e9-a034-4a5a-9c65-66f58748b8a2",
+     "Harrow"
+    ],
+    [
+     1,
+     "cf14d4e5-5965-45ad-97f7-26facf2884b5",
+     "Fertile Ground"
+    ],
+    [
+     1,
+     "a5ce2ccd-8c78-4749-8854-cb5fa5f4738e",
+     "Allied Strategies"
+    ],
+    [
+     1,
+     "73b26f12-78eb-4d01-9dd6-ee643c7a80a8",
+     "Gaea's Might"
+    ],
+    [
+     1,
+     "45c4e67c-e452-41c5-8baa-050819a1321f",
+     "Ceta Sanctuary"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9199&d=252705&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "nicolas-olivieri"
+  },
+  {
+   "player": "Amiel Tenenbaum",
+   "placing": 2,
+   "archetype": "2001 Pro Tour New York: White / Black / Red",
+   "format": "Limited",
+   "title": "2001 Pro Tour New York: White / Black / Red",
+   "main": [
+    [
+     1,
+     "a8b93d4d-bb67-4063-ac6d-7775be1b1f10",
+     "Captain's Maneuver"
+    ],
+    [
+     1,
+     "8574f57a-768d-42a0-ac8c-cc0a1de181e0",
+     "Bog Down"
+    ],
+    [
+     1,
+     "6257c2fd-005f-41e3-8a72-af76df1eb134",
+     "Terminate"
+    ],
+    [
+     1,
+     "e323d468-def5-4090-af5b-19481289168f",
+     "Death Bomb"
+    ],
+    [
+     1,
+     "670b5dfb-ffdf-43ed-acc3-855006e352fc",
+     "Gerrard's Verdict"
+    ],
+    [
+     1,
+     "c2398875-0912-4210-90bd-b2d568a580cf",
+     "Hobble"
+    ],
+    [
+     1,
+     "b5e9599f-9561-4e3f-9904-9a4dab98cabb",
+     "Star Compass"
+    ],
+    [
+     1,
+     "5231a7d6-b6cf-4fa8-8da8-f0ecf023e054",
+     "Dwarven Landslide"
+    ],
+    [
+     1,
+     "b1631e9c-a993-4d44-b009-b2624d79560c",
+     "Voice of All"
+    ],
+    [
+     1,
+     "c615540b-bf85-4e16-8ac2-9d541cba732f",
+     "Morgue Toad"
+    ],
+    [
+     1,
+     "dfeaec62-ca77-46dc-8eae-f627a5e1c02a",
+     "Phyrexian Bloodstock"
+    ],
+    [
+     1,
+     "f8b5d2f4-58a8-408c-bb67-6b5f9ba5b678",
+     "Urborg Phantom"
+    ],
+    [
+     1,
+     "245c3681-fc47-47fe-b6e5-34c96315c135",
+     "Phyrexian Reaper"
+    ],
+    [
+     1,
+     "9629ab26-f231-481d-8392-e2450ca02b67",
+     "Glimmering Angel"
+    ],
+    [
+     1,
+     "b5adbd37-8d98-4c65-b42d-cd9db94e7222",
+     "Benalish Lancer"
+    ],
+    [
+     1,
+     "fb3d438e-5e04-45a0-8d16-db63f0faff75",
+     "Shivan Zombie"
+    ],
+    [
+     1,
+     "4c046368-5899-42ef-9972-3a3a6c8fe3fd",
+     "Blazing Specter"
+    ],
+    [
+     1,
+     "c4949d62-c2f9-4425-a77e-444824955ecc",
+     "Zombie Boa"
+    ],
+    [
+     1,
+     "6ec24c24-7e87-4c12-b94e-3cd5b184beb5",
+     "Putrid Warrior"
+    ],
+    [
+     1,
+     "582fdfbe-c5fe-45d0-b3ff-e66db5183725",
+     "Goblin Legionnaire"
+    ],
+    [
+     1,
+     "27521e70-3a1f-4819-a111-c38216ffe7c3",
+     "Gerrard Capashen"
+    ],
+    [
+     2,
+     "c6c53277-daad-4aa3-b29a-11378d550651",
+     "Dega Disciple"
+    ],
+    [
+     1,
+     "bc2906cd-9e0c-4aa8-b656-fb1045d810ac",
+     "Sulfur Vent"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9199&d=252703&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "amiel-tenenbaum"
+  },
+  {
+   "player": "Justin Gary",
+   "placing": 3,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Justin Gary's deck",
+   "main": [
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "689f8696-dd13-4e1e-bdbc-3794c524f423",
+     "Duskwalker"
+    ],
+    [
+     1,
+     "b86c0c23-bb29-4af0-bbd4-50b3ae634375",
+     "Firescreamer"
+    ],
+    [
+     1,
+     "245c3681-fc47-47fe-b6e5-34c96315c135",
+     "Phyrexian Reaper"
+    ],
+    [
+     1,
+     "712d7eb4-4044-4852-a5da-57635d3086b0",
+     "Urborg Skeleton"
+    ],
+    [
+     1,
+     "410b7faf-365c-4b73-a64d-bddbe49cfded",
+     "Alloy Golem"
+    ],
+    [
+     1,
+     "2bd91ce8-1797-4dd7-8150-0d4caa7dad61",
+     "Kavu Scout"
+    ],
+    [
+     1,
+     "84c00644-d0e2-418b-b931-4e972ecb3366",
+     "Kavu Aggressor"
+    ],
+    [
+     2,
+     "7cdcfbdf-5ec7-451b-8c96-f19d75a4d76c",
+     "Caldera Kavu"
+    ],
+    [
+     1,
+     "e43b25be-fe67-4eaa-80df-85718f38f904",
+     "Root Greevil"
+    ],
+    [
+     1,
+     "2232c38e-49eb-4823-a325-2342a952db72",
+     "Lava Zombie"
+    ],
+    [
+     1,
+     "e409c9be-0c9a-43c3-adb4-8c47afc1d551",
+     "Phyrexian Rager"
+    ],
+    [
+     1,
+     "ff42551a-a08e-4d0c-a5b1-d1c1bbff4915",
+     "Bloodfire Dwarf"
+    ],
+    [
+     1,
+     "3913c7f2-86b7-4dd4-84a6-9bd4c1c66781",
+     "Spiritmonger"
+    ],
+    [
+     1,
+     "e42fb51e-254a-43ac-ad02-9f0fad0f4c8a",
+     "Scorching Lava"
+    ],
+    [
+     1,
+     "2e03e44a-9fff-4490-859f-b42e89e8563a",
+     "Chromatic Sphere"
+    ],
+    [
+     1,
+     "8574f57a-768d-42a0-ac8c-cc0a1de181e0",
+     "Bog Down"
+    ],
+    [
+     1,
+     "deb499bd-71d4-4430-8a58-a31f5ab1b239",
+     "Sinister Strength"
+    ],
+    [
+     1,
+     "f5af6d60-decd-4e04-8841-da2d3000a405",
+     "Magma Burst"
+    ],
+    [
+     1,
+     "6ac7990b-b86e-4725-974c-d6affa2af2f9",
+     "Strafe"
+    ],
+    [
+     1,
+     "6257c2fd-005f-41e3-8a72-af76df1eb134",
+     "Terminate"
+    ],
+    [
+     1,
+     "d476f4b3-db63-4756-ab76-4b35f63c2825",
+     "Life // Death"
+    ],
+    [
+     1,
+     "fb34e487-f7a9-48ad-8f42-00295a80a160",
+     "Dead Ringers"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20011118134135/http://wizards.com:80/sideboard/article.asp?x=ptny01%5c692sfdecks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "justin-gary"
+  },
+  {
+   "player": "Zvi Mowshowitz",
+   "placing": 3,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Zvi Mowshowitz's deck",
+   "main": [
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "af0ad159-8264-4526-9a95-eddd32c0a13f",
+     "Tinder Farm"
+    ],
+    [
+     1,
+     "19b58ec9-bb88-4193-8ea8-c8f09ceec1ed",
+     "Darigaaz's Caldera"
+    ],
+    [
+     1,
+     "cf252d71-77e7-438f-b774-28e5ab2f09f6",
+     "Serpentine Kavu"
+    ],
+    [
+     1,
+     "3b78b672-7773-44c6-9a21-f89c058966ff",
+     "Stratadon"
+    ],
+    [
+     1,
+     "542c5eaf-8b03-4406-a794-30c56b61d637",
+     "Samite Pilgrim"
+    ],
+    [
+     1,
+     "fec51ab9-484f-46a8-b2b0-772a61d89e41",
+     "Mirrorwood Treefolk"
+    ],
+    [
+     1,
+     "766c8a68-9c51-44ea-903c-1f5cb30941d1",
+     "Quirion Explorer"
+    ],
+    [
+     1,
+     "84c912e8-6a92-47f7-88b6-e777bd0bb424",
+     "Sparkcaster"
+    ],
+    [
+     1,
+     "a5d02339-9f6d-486e-87d8-5ec2274cf680",
+     "Meddling Mage"
+    ],
+    [
+     1,
+     "d99e8f94-4a8a-42a1-b5d0-2b08cacb8676",
+     "Fleetfoot Panther"
+    ],
+    [
+     2,
+     "425050a7-41d2-4850-bb45-3a83275d3c50",
+     "Kavu Glider"
+    ],
+    [
+     1,
+     "f543dfcd-015e-48bc-851d-08002d0241fa",
+     "Ana Disciple"
+    ],
+    [
+     1,
+     "6c876a57-c567-4d26-8ab6-a9c051e83ace",
+     "Savage Gorilla"
+    ],
+    [
+     1,
+     "04683bd7-b100-4fc8-8165-316c5508c255",
+     "Ebony Treefolk"
+    ],
+    [
+     1,
+     "dcf65293-14a0-46a5-a0b0-ca2b7fda8bef",
+     "Jungle Barrier"
+    ],
+    [
+     2,
+     "cf14d4e5-5965-45ad-97f7-26facf2884b5",
+     "Fertile Ground"
+    ],
+    [
+     1,
+     "3cbdf37b-7fe3-4791-b33c-8591158b0ce5",
+     "Primal Growth"
+    ],
+    [
+     2,
+     "de8ebe4b-d86d-478b-946e-f83e1409b63f",
+     "Gerrard's Command"
+    ],
+    [
+     1,
+     "1ba36042-8902-4abb-a4ae-a8d26d81a0de",
+     "Planar Despair"
+    ],
+    [
+     1,
+     "cedc52eb-66a6-4b43-87f1-9bb9f4d4871e",
+     "Lay of the Land"
+    ],
+    [
+     1,
+     "53fd9fb1-c28f-4d73-bf98-94cdab418f21",
+     "Consume Strength"
+    ],
+    [
+     1,
+     "3a8a67ad-e4ff-4b55-9976-a2f13cc9b41b",
+     "Powerstone Minefield"
+    ],
+    [
+     1,
+     "5c77bf76-bb0f-4e44-babe-0e7b7b555e1f",
+     "Quicksilver Dagger"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20011118134135/http://wizards.com:80/sideboard/article.asp?x=ptny01%5c692sfdecks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "zvi-mowshowitz"
+  },
+  {
+   "player": "Alex Shvartsman",
+   "placing": 3,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Alex Shvartsman's deck",
+   "main": [
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     7,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "a56d301b-8f4c-4f12-8ee0-34c6b66faee0",
+     "Ardent Soldier"
+    ],
+    [
+     1,
+     "9629ab26-f231-481d-8392-e2450ca02b67",
+     "Glimmering Angel"
+    ],
+    [
+     2,
+     "8531b38a-8cc9-452b-8373-3febc733a95b",
+     "Prison Barricade"
+    ],
+    [
+     1,
+     "4fee183e-973e-4be7-bb68-3e1c0c6bfb5b",
+     "Tower Drake"
+    ],
+    [
+     1,
+     "3d62c8f8-7a1c-4771-891d-05fdaa56bf47",
+     "Vodalian Merchant"
+    ],
+    [
+     1,
+     "4d74c735-8035-4c42-bfb1-1bc97e5bdd9a",
+     "Aurora Griffin"
+    ],
+    [
+     1,
+     "c5fdcbc9-e7da-4a88-95cf-c526f10ad96e",
+     "Sea Snidd"
+    ],
+    [
+     2,
+     "a8f5a11f-3291-4ee9-a96d-4fa38af14932",
+     "Stormscape Familiar"
+    ],
+    [
+     1,
+     "ec7eb7d8-92b2-4442-856e-a9790301c3b3",
+     "Silver Drake"
+    ],
+    [
+     1,
+     "81c40bd8-b989-41e8-9527-eae8fb87311d",
+     "Cavern Harpy"
+    ],
+    [
+     1,
+     "e409c9be-0c9a-43c3-adb4-8c47afc1d551",
+     "Phyrexian Rager"
+    ],
+    [
+     1,
+     "c95cebf7-c28c-4453-b5e4-e895d621f290",
+     "Coalition Honor Guard"
+    ],
+    [
+     1,
+     "8d4de785-20e9-430e-8df1-f39dac0ef07d",
+     "Helionaut"
+    ],
+    [
+     1,
+     "1d6e9716-8c3c-443d-afd8-68d0d6c469a5",
+     "Standard Bearer"
+    ],
+    [
+     1,
+     "3bcead90-f7be-4fba-84e7-3d7c788a8b64",
+     "Living Airship"
+    ],
+    [
+     1,
+     "d4220231-e9ac-4390-8c7b-979549b26d33",
+     "Coastal Drake"
+    ],
+    [
+     1,
+     "ee0a59ba-8d34-43d5-b9a5-42015588e3d5",
+     "Ordered Migration"
+    ],
+    [
+     1,
+     "b829de81-04cd-498e-9f31-074f23e2a488",
+     "Spite // Malice"
+    ],
+    [
+     1,
+     "300cba5a-adbb-4852-be06-ac00d9d6fd37",
+     "Dismantling Blow"
+    ],
+    [
+     1,
+     "f8d227b6-1627-4ea1-b815-887094497abf",
+     "Probe"
+    ],
+    [
+     1,
+     "e9950393-8458-4132-9dc7-01246282a41a",
+     "Dromar's Charm"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20011118134135/http://wizards.com:80/sideboard/article.asp?x=ptny01%5c692sfdecks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "alex-shvartsman"
+  },
+  {
+   "player": "Andrew Cuneo",
+   "placing": 4,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Andrew Cuneo's deck",
+   "main": [
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "04576b4d-2977-4cdf-b4a5-b0b47995e962",
+     "Yavimaya Barbarian"
+    ],
+    [
+     1,
+     "025bbfc8-bccd-4062-b758-7f9e1f8ad420",
+     "Nomadic Elf"
+    ],
+    [
+     1,
+     "e2975a88-5a5a-462a-90b9-d8c00150b6d3",
+     "Quirion Elves"
+    ],
+    [
+     1,
+     "ebb68e03-b2a5-4c5c-8e3b-968cd241d1f0",
+     "Thornscape Apprentice"
+    ],
+    [
+     1,
+     "915bd598-c3dd-4982-bdcc-5904a6f17436",
+     "Verduran Emissary"
+    ],
+    [
+     1,
+     "b377595f-c6c2-4c54-b462-73ef4eba519b",
+     "Slingshot Goblin"
+    ],
+    [
+     1,
+     "9c9b1871-e776-4373-ba89-e009131cb6f7",
+     "Amphibious Kavu"
+    ],
+    [
+     1,
+     "14817050-9f2d-453f-b36b-e6429fa29165",
+     "Horned Kavu"
+    ],
+    [
+     1,
+     "03a4cbe2-cf35-4c2c-b035-666f994ffd09",
+     "Anavolver"
+    ],
+    [
+     1,
+     "f0787397-8edb-4794-8ee1-22f97a057be8",
+     "Penumbra Bobcat"
+    ],
+    [
+     2,
+     "6c876a57-c567-4d26-8ab6-a9c051e83ace",
+     "Savage Gorilla"
+    ],
+    [
+     2,
+     "3a48541a-240b-4406-945c-1d0d032eca25",
+     "Llanowar Dead"
+    ],
+    [
+     1,
+     "dd0da475-55d0-462e-bfac-6eeb5d39a099",
+     "Gaea's Skyfolk"
+    ],
+    [
+     1,
+     "cf14d4e5-5965-45ad-97f7-26facf2884b5",
+     "Fertile Ground"
+    ],
+    [
+     1,
+     "5115eb6b-efae-4561-912a-f7909cc75775",
+     "Gainsay"
+    ],
+    [
+     1,
+     "6e2a695d-305a-4bbe-b302-11fdc5c2a451",
+     "Rushing River"
+    ],
+    [
+     1,
+     "3cbdf37b-7fe3-4791-b33c-8591158b0ce5",
+     "Primal Growth"
+    ],
+    [
+     1,
+     "7ee01801-5e42-4916-a359-64e9975090a7",
+     "Darigaaz's Charm"
+    ],
+    [
+     1,
+     "16f3a09f-e29b-4fb5-95ed-d76ad550c2ad",
+     "Foul Presence"
+    ],
+    [
+     1,
+     "53fd9fb1-c28f-4d73-bf98-94cdab418f21",
+     "Consume Strength"
+    ],
+    [
+     1,
+     "1423b8e6-9165-4a89-a6ed-18085f460bca",
+     "Power Armor"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "a1b7fbfc-c510-4b1c-a2b9-c1204c699393",
+     "Hunting Kavu"
+    ],
+    [
+     1,
+     "b5944ca8-d54e-4830-9f66-be8fe97d101d",
+     "Savage Offensive"
+    ],
+    [
+     1,
+     "f627e125-15af-4e53-b34e-82b60e4ec87b",
+     "Tangle"
+    ],
+    [
+     1,
+     "01565f61-a3c8-42ca-99f3-07cfc64034a2",
+     "Stone Kavu"
+    ],
+    [
+     1,
+     "3f92c684-f2fd-4fe5-bfb5-e27061d2c45b",
+     "Thornscape Familiar"
+    ],
+    [
+     1,
+     "23917517-7561-45b3-b156-77cd2f340466",
+     "Jaded Response"
+    ],
+    [
+     1,
+     "1a42fd1d-a2c3-40c4-8c34-7a3559aa9caf",
+     "Glade Gnarr"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20011118134135/http://wizards.com:80/sideboard/article.asp?x=ptny01%5c692sfdecks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 7,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "andrew-cuneo"
+  },
+  {
+   "player": "Andrew Johnson",
+   "placing": 4,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Andrew Johnson's deck",
+   "main": [
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "bc2906cd-9e0c-4aa8-b656-fb1045d810ac",
+     "Sulfur Vent"
+    ],
+    [
+     1,
+     "109f7a7d-dc08-4c8f-8065-93c620a9194e",
+     "Faerie Squadron"
+    ],
+    [
+     1,
+     "c631887c-e157-4a95-8a59-08a44854d07f",
+     "Metathran Zombie"
+    ],
+    [
+     1,
+     "f444a0f8-32d8-4748-af58-51a1a8ed72b4",
+     "Phyrexian Infiltrator"
+    ],
+    [
+     1,
+     "c615540b-bf85-4e16-8ac2-9d541cba732f",
+     "Morgue Toad"
+    ],
+    [
+     1,
+     "57296ea3-3c0d-49b7-bc08-0d0d8414e9ad",
+     "Nightscape Familiar"
+    ],
+    [
+     1,
+     "d5978943-52fc-4b57-9c1c-d802ade1b014",
+     "Hunting Drake"
+    ],
+    [
+     2,
+     "c5fdcbc9-e7da-4a88-95cf-c526f10ad96e",
+     "Sea Snidd"
+    ],
+    [
+     1,
+     "a8f5a11f-3291-4ee9-a96d-4fa38af14932",
+     "Stormscape Familiar"
+    ],
+    [
+     1,
+     "1d6f3934-d8f1-4758-b87a-8df8d7dc492c",
+     "Marsh Crocodile"
+    ],
+    [
+     1,
+     "e409c9be-0c9a-43c3-adb4-8c47afc1d551",
+     "Phyrexian Rager"
+    ],
+    [
+     1,
+     "4ad870b2-133c-4229-84a8-f91e4c62fcd0",
+     "Reef Shaman"
+    ],
+    [
+     1,
+     "d4220231-e9ac-4390-8c7b-979549b26d33",
+     "Coastal Drake"
+    ],
+    [
+     1,
+     "45baa5d1-79aa-4583-b938-0d5feaa5aa0c",
+     "Razorfin Hunter"
+    ],
+    [
+     1,
+     "54748cb1-d92a-4212-ad76-417ee79b5ef1",
+     "Wash Out"
+    ],
+    [
+     1,
+     "079b1f07-6910-491b-83ba-5ec41260f32d",
+     "Worldly Counsel"
+    ],
+    [
+     1,
+     "277757c6-4c4c-4a4c-84f6-4a64fe3b3bfe",
+     "Hypnotic Cloud"
+    ],
+    [
+     1,
+     "41681a1f-0777-4b96-8c7e-d6a5d1b1c8fc",
+     "Agonizing Demise"
+    ],
+    [
+     1,
+     "063b0f5d-af27-4681-87b9-b553f6887061",
+     "Soul Burn"
+    ],
+    [
+     1,
+     "e323d468-def5-4090-af5b-19481289168f",
+     "Death Bomb"
+    ],
+    [
+     1,
+     "6e2a695d-305a-4bbe-b302-11fdc5c2a451",
+     "Rushing River"
+    ],
+    [
+     1,
+     "882d3be7-1c0f-4d2b-8f2e-32369488ef82",
+     "Urborg Uprising"
+    ],
+    [
+     1,
+     "f944c245-08ff-41a8-bdfc-7d21a6a63eae",
+     "Illuminate"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20011118134135/http://wizards.com:80/sideboard/article.asp?x=ptny01%5c692sfdecks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "andrew-johnson"
+  }
+ ],
  "unmatched_decks": [],
  "unresolved": [],
  "fuzzy": {}

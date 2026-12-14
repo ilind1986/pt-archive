@@ -40,7 +40,7 @@
   </div>
   {#if weaver?.img}
     <a class="art" href={href('card/' + SPIKE_WEAVER)} title="Spike Weaver: the card this site is named after">
-      <img src={weaver.img} alt="Spike Weaver, a Magic card from Exodus (1998)" width="488" height="680" />
+      <img src={weaver.img} alt="Spike Weaver, a Magic card from Exodus (1998)" width="488" height="680" fetchpriority="high" />
     </a>
   {/if}
 </section>
@@ -97,8 +97,10 @@
   .art img { width: 100%; height: auto; display: block; border-radius: 4.75% / 3.5%; box-shadow: 0 18px 40px rgb(0 0 0 / .22), 0 2px 6px rgb(0 0 0 / .15); }
   @media (max-width: 900px) { .hero .figures { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 640px) {
-    .hero { grid-template-columns: 1fr; }
-    .art { max-width: 180px; margin: 0 auto; }
+    /* phones: the card leads, as the page's centrepiece */
+    .hero { grid-template-columns: 1fr; gap: 28px; margin-top: 4px; }
+    .art { order: -1; width: min(72vw, 300px); margin: 4px auto 0; transform: rotate(-2deg); }
+    .art:hover { transform: rotate(-3deg) translateY(-3px); }
   }
   .lede { font-size: 18px; max-width: 60ch; color: var(--muted); }
   .actions { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }

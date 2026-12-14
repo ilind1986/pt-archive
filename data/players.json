@@ -1681,6 +1681,29 @@
   ]
  },
  {
+  "id": "mike-long",
+  "name": "Mike Long",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1996-pt-atlanta",
+    "place": 6
+   },
+   {
+    "event_id": "1997-pt-paris",
+    "place": 1
+   },
+   {
+    "event_id": "1999-pt-los-angeles",
+    "place": 8
+   },
+   {
+    "event_id": "2000-los-angeles",
+    "place": 4
+   }
+  ]
+ },
+ {
   "id": "mike-sigrist",
   "name": "Mike Sigrist",
   "aliases": [],
@@ -2040,6 +2063,25 @@
   ]
  },
  {
+  "id": "eugene-harvey",
+  "name": "Eugene Harvey",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2003-pt-chicago",
+    "place": 5
+   },
+   {
+    "event_id": "2003-pt-new-orleans",
+    "place": 6
+   },
+   {
+    "event_id": "2007-pt-san-diego",
+    "place": 3
+   }
+  ]
+ },
+ {
   "id": "frank-karsten",
   "name": "Frank Karsten",
   "aliases": [],
@@ -2268,6 +2310,25 @@
   ]
  },
  {
+  "id": "kentaro-yamamoto",
+  "name": "Kentaro Yamamoto",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2007-pt-san-diego",
+    "place": 2
+   },
+   {
+    "event_id": "2013-pt-theros",
+    "place": 7
+   },
+   {
+    "event_id": "2015-pt-magic-origins",
+    "place": 5
+   }
+  ]
+ },
+ {
   "id": "mark-lepine",
   "name": "Mark LePine",
   "aliases": [],
@@ -2359,25 +2420,6 @@
    {
     "event_id": "2001-pt-los-angeles",
     "place": 1
-   }
-  ]
- },
- {
-  "id": "mike-long",
-  "name": "Mike Long",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "1996-pt-atlanta",
-    "place": 6
-   },
-   {
-    "event_id": "1997-pt-paris",
-    "place": 1
-   },
-   {
-    "event_id": "1999-pt-los-angeles",
-    "place": 8
    }
   ]
  },
@@ -2980,6 +3022,21 @@
   ]
  },
  {
+  "id": "brian-selden",
+  "name": "Brian Selden",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1998-world-championships",
+    "place": 1
+   },
+   {
+    "event_id": "2000-los-angeles",
+    "place": 8
+   }
+  ]
+ },
+ {
   "id": "brian-weissman",
   "name": "Brian Weissman",
   "aliases": [],
@@ -3006,6 +3063,21 @@
    {
     "event_id": "2016-pt-kaladesh",
     "place": 2
+   }
+  ]
+ },
+ {
+  "id": "chris-benafel",
+  "name": "Chris Benafel",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2000-los-angeles",
+    "place": 2
+   },
+   {
+    "event_id": "2001-pt-tokyo",
+    "place": 4
    }
   ]
  },
@@ -3205,6 +3277,21 @@
   ]
  },
  {
+  "id": "erno-ekebom",
+  "name": "Erno Ekebom",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2000-los-angeles",
+    "place": 5
+   },
+   {
+    "event_id": "2001-pt-los-angeles",
+    "place": 7
+   }
+  ]
+ },
+ {
   "id": "ervin-tormos",
   "name": "Ervin Tormos",
   "aliases": [],
@@ -3216,21 +3303,6 @@
    {
     "event_id": "2007-pt-geneva",
     "place": 8
-   }
-  ]
- },
- {
-  "id": "eugene-harvey",
-  "name": "Eugene Harvey",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2003-pt-chicago",
-    "place": 5
-   },
-   {
-    "event_id": "2003-pt-new-orleans",
-    "place": 6
    }
   ]
  },
@@ -3655,21 +3727,6 @@
   ]
  },
  {
-  "id": "kentaro-yamamoto",
-  "name": "Kentaro Yamamoto",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2013-pt-theros",
-    "place": 7
-   },
-   {
-    "event_id": "2015-pt-magic-origins",
-    "place": 5
-   }
-  ]
- },
- {
   "id": "koutarou-ootsuka",
   "name": "Koutarou Ootsuka",
   "aliases": [],
@@ -3681,6 +3738,21 @@
    {
     "event_id": "2010-pt-san-juan",
     "place": 7
+   }
+  ]
+ },
+ {
+  "id": "kurt-burgner",
+  "name": "Kurt Burgner",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1997-pt-mainz",
+    "place": 4
+   },
+   {
+    "event_id": "2000-los-angeles",
+    "place": 3
    }
   ]
  },
@@ -4564,6 +4636,17 @@
   ]
  },
  {
+  "id": "andrew-nishioka",
+  "name": "Andrew Nishioka",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2000-los-angeles",
+    "place": 7
+   }
+  ]
+ },
+ {
   "id": "andrew-ohlschwager",
   "name": "Andrew Ohlschwager",
   "aliases": [],
@@ -4839,13 +4922,13 @@
   ]
  },
  {
-  "id": "brian-selden",
-  "name": "Brian Selden",
+  "id": "bruce-cowley",
+  "name": "Bruce Cowley",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "1998-world-championships",
-    "place": 1
+    "event_id": "2000-los-angeles",
+    "place": 6
    }
   ]
  },
@@ -4900,17 +4983,6 @@
   "top8s": [
    {
     "event_id": "2011-pt-philadelphia",
-    "place": 4
-   }
-  ]
- },
- {
-  "id": "chris-benafel",
-  "name": "Chris Benafel",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2001-pt-tokyo",
     "place": 4
    }
   ]
@@ -5490,17 +5562,6 @@
   ]
  },
  {
-  "id": "erno-ekebom",
-  "name": "Erno Ekebom",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2001-pt-los-angeles",
-    "place": 7
-   }
-  ]
- },
- {
   "id": "evangelos-papatrarouchas",
   "name": "Evangelos Papatrarouchas",
   "aliases": [],
@@ -5629,6 +5690,17 @@
    {
     "event_id": "1999-world-championships",
     "place": 7
+   }
+  ]
+ },
+ {
+  "id": "genki-taru",
+  "name": "Genki Taru",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2007-pt-san-diego",
+    "place": 4
    }
   ]
  },
@@ -5805,6 +5877,17 @@
    {
     "event_id": "2014-pt-magic-2015",
     "place": 2
+   }
+  ]
+ },
+ {
+  "id": "jacob-van-lunen",
+  "name": "Jacob Van Lunen",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2007-pt-san-diego",
+    "place": 1
    }
   ]
  },
@@ -6355,17 +6438,6 @@
    {
     "event_id": "2020-players-tour-finals-series-2",
     "place": 1
-   }
-  ]
- },
- {
-  "id": "kurt-burgner",
-  "name": "Kurt Burgner",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "1997-pt-mainz",
-    "place": 4
    }
   ]
  },
@@ -8137,6 +8209,17 @@
    {
     "event_id": "2000-pt-new-york",
     "place": 7
+   }
+  ]
+ },
+ {
+  "id": "trevor-blackwell",
+  "name": "Trevor Blackwell",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2000-los-angeles",
+    "place": 1
    }
   ]
  },

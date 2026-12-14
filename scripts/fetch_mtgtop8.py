@@ -16,7 +16,7 @@ import datetime, difflib, hashlib, html, json, os, re, sys, time, unicodedata, u
 
 sys.path.insert(0, os.path.dirname(__file__))
 from resolve import Resolver, ROOT
-from parse_decks import ALIASES, fidelity, fold
+from parse_decks import ALIASES, fidelity, fold, members
 
 BASE = "https://mtgtop8.com/"
 UA = "SpikeWeaver/0.1 (fan-made Pro Tour history archive)"
@@ -84,6 +84,37 @@ def search(date):
     return rows
 
 
+# Events MTGTop8 dates differently from us, so the date search misses them: their MTGTop8 event ids
+# (found by checking each event's Top 8 against mtg.wiki and Wizards' coverage).
+EVENT_IDS = {
+    "1999-pt-washington-d-c": ["9191"], "2000-los-angeles": ["9193"], "2000-pt-new-york-team": ["9197"],
+    "2001-pt-new-york": ["9199"], "2002-pt-boston": ["9205"], "2003-pt-boston": ["9209"], "2004-pt-kobe": ["9211"],
+    "2004-pt-seattle": ["9213"], "2005-pt-atlanta": ["9215"], "2006-pt-charleston": ["9221"],
+    "2007-pt-san-diego": ["9225"], "2007-pt-valencia": ["57"],
+}
+# MTGTop8 transcription errors, checked against the original coverage. 1999 D.C. (Urza block): Wizards' finals decks
+# list "RoP: Black" / "RoP: White" (Rune of Protection); MTGTop8 has Circle of Protection, which wasn't in the block.
+CORRECTIONS = {"1999-pt-washington-d-c": [(r"^Circle of Protection: ", "Rune of Protection: ")]}
+FORMATS = {"LI": "Limited", "EX": "Extended", "BL": "Block", "ST": "Standard", "MO": "Modern", "LE": "Legacy",
+           "VI": "Vintage", "T1": "Vintage", "PI": "Pioneer", "PAU": "Pauper"}
+
+
+def event_rows(eid, name):
+    """Every deck on one MTGTop8 event page, in the shape search() returns."""
+    body = get(f"event?e={eid}") or ""
+    rows = []
+    for block in re.split(r'<div style="display:flex;align-items:center;">', body)[1:]:
+        m = re.search(r"href=\?e=%s&d=(\d+)&f=(\w+)>([^<]+)</a>" % eid, block)
+        pl = re.search(r"class=player href=search\?player=([^>\s]+)>", block)
+        rk = re.search(r"class=S14>([^<]+)</div>", block)
+        if m and pl:
+            rows.append({"e": eid, "d": m.group(1), "f": m.group(2), "deck": html.unescape(m.group(3)).strip(),
+                         "player": urllib.parse.unquote_plus(pl.group(1), encoding="latin-1"),
+                         "format": FORMATS.get(m.group(2), m.group(2)), "event": name,
+                         "rank": rk.group(1).strip() if rk else ""})
+    return list({r["d"]: r for r in rows}.values())
+
+
 def deck_text(row):
     body = get(f"mtgo?d={row['d']}")
     if not body or "<html" in body[:200].lower():
@@ -135,6 +166,12 @@ def same_player(a, b):
     if fa == fb or fa.replace(" ", "") == fb.replace(" ", ""):
         return True
     ta, tb = fa.split(), fb.split()
+    # family name first or last ("Lee Shi Tian" / "Shi Tian Lee"), or the fuller form of a name ("Ernest Lim Pei Jin")
+    if sorted(ta) == sorted(tb):
+        return True
+    short, long_ = sorted((ta, tb), key=len)
+    if len(short) >= 2 and long_[: len(short)] == short:
+        return True
     # same surname and first initial ("Kenji Tsumura" / "K. Tsumura"), or a close spelling of the full name
     if ta[-1] == tb[-1] and ta[0][0] == tb[0][0]:
         return True
@@ -155,30 +192,40 @@ def main():
             continue
         rec = json.load(open(p))
         have = {d["placing"] for d in rec["decks"]}
-        need = [s for s in rec["standings"] if s["place"] not in have]
+        def missing(st):  # a team placing still needs every member without a deck there
+            team = members(st["player"])
+            if len(team) < 2:
+                return [] if st["place"] in have else [st["player"]]
+            got = [d["player"] for d in rec["decks"] if d["placing"] == st["place"]]
+            return [m for m in team if not any(same_player(m, g) for g in got)]
+        need = [s for s in rec["standings"] if missing(s)]
         if not need:
             continue
-        rows = [r for r in search(e["date"]) if same_event(e, r["event"])]
+        rows = ([r for x in EVENT_IDS[e["id"]] for r in event_rows(x, e["name"])] if e["id"] in EVENT_IDS
+                else [r for r in search(e["date"]) if same_event(e, r["event"])])
         cutoff = max([e["date"]] + [sets[c]["released"] for q in specs.get(e["id"], []) for c in (q.get("sets") or [])
                                     if sets.get(c, {}).get("released")])
         cutoff = (datetime.date.fromisoformat(cutoff) + datetime.timedelta(days=1)).isoformat()
         added, unresolved = 0, set()
         for st in need:
-            names = [st["player"]] + ALIASES.get(st["player"], [])
+            names = missing(st) + ALIASES.get(st["player"], [])
             mine = [r for r in rows if any(same_player(n, r["player"]) for n in names)]
             for r in mine:
+                member = next(n for n in names if same_player(n, r["player"]))
                 parsed = deck_text(r)
                 if not parsed:
                     continue
                 main_, side_ = [], []
                 for src, dst in ((parsed[0], main_), (parsed[1], side_)):
                     for q, name in src:
+                        for pat, to in CORRECTIONS.get(e["id"], []):
+                            name = re.sub(pat, to, name)
                         oid = resolve(name, cutoff)
                         if oid is None:
                             unresolved.add(name)
                         dst.append([q, oid, resolve.name(oid) if oid else name])
                 lim = r["format"].lower() in ("limited", "draft", "sealed")
-                deck = {"player": st["player"], "placing": st["place"],
+                deck = {"player": member, "placing": st["place"],
                         "archetype": None if lim else r["deck"], "format": r["format"],
                         "title": f'{r["event"]}: {r["deck"]}', "main": main_, "side": side_, "limited": lim,
                         "source_url": f'{BASE}event?e={r["e"]}&d={r["d"]}&f={r["f"]}', "source": "MTGTop8"}

@@ -3,22 +3,1765 @@
  "standings": [
   {
    "place": 1,
-   "player": "Jeroen Remie"
+   "player": "Jeroen Remie; Jelger Wiegersma; Kamiel Cornelissen (Von Dutch)",
+   "source": "mtg.wiki 2004 Pro Tour Seattle and Wizards final draft https://web.archive.org/web/20040826105432/http://www.wizards.com:80/default.asp?x=mtgevent/ptsea04/fdraft"
   },
   {
    "place": 2,
-   "player": "Itaru Ishida"
+   "player": "Itaru Ishida; Tsuyoshi Ikeda; Jin Okamoto (www.shop-fireball.com2)",
+   "source": "mtg.wiki 2004 Pro Tour Seattle and Wizards final draft https://web.archive.org/web/20040826105432/http://www.wizards.com:80/default.asp?x=mtgevent/ptsea04/fdraft"
   },
   {
    "place": 3,
-   "player": "Ichirou Shimura"
+   "player": "Ichirou Shimura; Masami Ibamoto; Ryuichi Arita (S.A.I.)",
+   "source": "mtg.wiki 2004 Pro Tour Seattle and Wizards final draft https://web.archive.org/web/20040826105432/http://www.wizards.com:80/default.asp?x=mtgevent/ptsea04/fdraft"
   },
   {
    "place": 4,
-   "player": "Paul Russell"
+   "player": "Paul Russell; Joseph Derro; Matthew Wood (Pocket Rockets)",
+   "source": "mtg.wiki 2004 Pro Tour Seattle and Wizards final draft https://web.archive.org/web/20040826105432/http://www.wizards.com:80/default.asp?x=mtgevent/ptsea04/fdraft"
   }
  ],
- "decks": [],
+ "decks": [
+  {
+   "player": "Kamiel Cornelissen",
+   "placing": 1,
+   "archetype": "2004 Pro Tour Seattle: Green / Blue / Splash Red and White",
+   "format": "Limited",
+   "title": "2004 Pro Tour Seattle: Green / Blue / Splash Red and White",
+   "main": [
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "03436524-197a-4941-a2a1-c7c4b71c4709",
+     "Arcbound Wanderer"
+    ],
+    [
+     1,
+     "bf4b9330-72df-426f-820c-77e37f7e9130",
+     "Glissa Sunseeker"
+    ],
+    [
+     1,
+     "d07d3be3-f69d-4484-8467-cffd43871788",
+     "Myr Retriever"
+    ],
+    [
+     1,
+     "910860ce-d617-48c1-b44d-b1d95cdd006f",
+     "Neurok Prodigy"
+    ],
+    [
+     1,
+     "08a64b22-49da-415e-98ce-e1a61d3dfff3",
+     "Neurok Transmuter"
+    ],
+    [
+     1,
+     "cec11318-4578-4c66-a9be-1704df0c296c",
+     "Qumulox"
+    ],
+    [
+     1,
+     "3a8f382e-0bc6-4e79-87e2-9f99d907d234",
+     "Sawtooth Thresher"
+    ],
+    [
+     1,
+     "66e8f7f8-3a6d-46ba-837c-b9713ddf7f40",
+     "Silver Myr"
+    ],
+    [
+     1,
+     "733c6e30-3c0c-41f0-b1e9-4c2eb76f7b82",
+     "Tangle Golem"
+    ],
+    [
+     1,
+     "d83d784e-e95b-48a1-9b4a-362f4fccc529",
+     "Tel-Jilad Outrider"
+    ],
+    [
+     1,
+     "e1fcab73-8a23-43ae-9d8b-9601ffa8663e",
+     "Tel-Jilad Wolf"
+    ],
+    [
+     1,
+     "b36accb4-cde6-4b1d-b549-8c975cfa999d",
+     "Vedalken Engineer"
+    ],
+    [
+     1,
+     "81728b98-8cf9-4734-a318-69184bb4d15c",
+     "Arrest"
+    ],
+    [
+     2,
+     "96cf3c10-733d-4110-9dab-43d0cd4e6629",
+     "Condescend"
+    ],
+    [
+     1,
+     "e04ca2dc-873e-4d80-b1d7-4873ffdb3af5",
+     "Echoing Ruin"
+    ],
+    [
+     1,
+     "3ceda405-8175-416a-beda-9a95f5acc60c",
+     "Grab the Reins"
+    ],
+    [
+     1,
+     "942216f7-6803-4ab3-9239-463002590f6f",
+     "Infused Arrows"
+    ],
+    [
+     1,
+     "2f292253-64d3-4cf2-881f-a3eea4fda388",
+     "Magma Jet"
+    ],
+    [
+     1,
+     "2fd61c9f-44d2-48d7-a271-8e4208407cca",
+     "Oblivion Stone"
+    ],
+    [
+     1,
+     "72e8d67a-41e6-4074-bcbd-b54ead995237",
+     "Pentad Prism"
+    ],
+    [
+     1,
+     "54bfd255-cce6-4c67-8a18-2bc01400f4b6",
+     "Stand Together"
+    ],
+    [
+     1,
+     "31f15274-301b-47c5-ba19-0ced04520878",
+     "Wayfarer's Bauble"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9213&d=252820&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "kamiel-cornelissen"
+  },
+  {
+   "player": "Jelger Wiegersma",
+   "placing": 1,
+   "archetype": "2004 Pro Tour Seattle: Green / White",
+   "format": "Limited",
+   "title": "2004 Pro Tour Seattle: Green / White",
+   "main": [
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     11,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "ee496b34-d8e0-482a-a2c2-3122ea376da0",
+     "Arcbound Crusher"
+    ],
+    [
+     2,
+     "77ec26f9-c7de-4bd8-bafb-8b9825891015",
+     "Auriok Glaivemaster"
+    ],
+    [
+     1,
+     "651220f7-223a-49b3-995d-32f08eb3a16a",
+     "Leonin Den-Guard"
+    ],
+    [
+     1,
+     "fa19c9d7-fe93-4e93-a5ef-9af9c6cd1a5e",
+     "Leonin Squire"
+    ],
+    [
+     1,
+     "c70dded8-658b-4250-8057-54894350455c",
+     "Loxodon Anchorite"
+    ],
+    [
+     1,
+     "f3e22884-a9ca-4479-b400-df1c1d2fd153",
+     "Loxodon Mystic"
+    ],
+    [
+     1,
+     "783c48b8-a760-4334-ac70-557af7802f33",
+     "Pteron Ghost"
+    ],
+    [
+     1,
+     "c7b2188a-7571-48b8-ac66-ca741bf2e779",
+     "Razor Golem"
+    ],
+    [
+     1,
+     "1e9ebdf3-306a-48e1-8096-6a1d289e108c",
+     "Skyhunter Cub"
+    ],
+    [
+     1,
+     "5e0d13b0-d5d0-4c5f-945e-5cda7d980670",
+     "Skyhunter Prowler"
+    ],
+    [
+     1,
+     "5aa6d553-a144-4c5b-83fa-65e931903899",
+     "Viridian Shaman"
+    ],
+    [
+     1,
+     "c94332ac-982a-4c0f-85d4-43e950ac3069",
+     "Wurmskin Forger"
+    ],
+    [
+     1,
+     "81728b98-8cf9-4734-a318-69184bb4d15c",
+     "Arrest"
+    ],
+    [
+     1,
+     "75564721-e4e9-463a-b49e-f0c7cd6f53a7",
+     "Cranial Plating"
+    ],
+    [
+     1,
+     "e95e100e-4886-4bde-825c-017e878ac825",
+     "Empyrial Plate"
+    ],
+    [
+     1,
+     "127b438d-e5c2-47ba-9554-d9d5af018d09",
+     "Horned Helm"
+    ],
+    [
+     1,
+     "fc401c08-514d-43ea-9f57-6c3afe7c2652",
+     "Pulse of the Fields"
+    ],
+    [
+     1,
+     "5b2364d7-a811-4595-a1b4-224c70555ffa",
+     "Raise the Alarm"
+    ],
+    [
+     1,
+     "e5fcc5d7-6a60-4a5b-9d02-6c30041a95b9",
+     "Talisman of Unity"
+    ],
+    [
+     1,
+     "6c853b95-3d98-44fd-b05a-02d05d5eb0b8",
+     "Tel-Jilad Justice"
+    ],
+    [
+     1,
+     "56828166-eaa3-4711-91b6-401a3e3b733f",
+     "Turn to Dust"
+    ],
+    [
+     1,
+     "12a8adc4-927f-4314-b2ef-9c647ace68d5",
+     "Vulshok Morningstar"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9213&d=252819&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "jelger-wiegersma"
+  },
+  {
+   "player": "Jeroen Remie",
+   "placing": 1,
+   "archetype": "2004 Pro Tour Seattle: Red / Black",
+   "format": "Limited",
+   "title": "2004 Pro Tour Seattle: Red / Black",
+   "main": [
+    [
+     1,
+     "f4819061-b0b5-48ab-af7b-6525c3d2eab7",
+     "Great Furnace"
+    ],
+    [
+     9,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "f3658894-3d3d-4cd4-b0ac-c53e1d08747c",
+     "Stalking Stones"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "4caa8e68-e599-416f-b839-3d009569ff29",
+     "Alpha Myr"
+    ],
+    [
+     1,
+     "02d4c3a8-c733-45c1-bca5-51eed47c9230",
+     "Blind Creeper"
+    ],
+    [
+     1,
+     "3eff8f21-9a1b-4afc-8a7b-75a740d0a4ea",
+     "Clockwork Condor"
+    ],
+    [
+     2,
+     "4abb4fb0-f674-44b5-962c-c66219fb0deb",
+     "Goblin Brawler"
+    ],
+    [
+     1,
+     "bd6af7b3-b30f-4a65-a18f-8655f778e76a",
+     "Gold Myr"
+    ],
+    [
+     1,
+     "f2e1bb32-de4c-4abc-ac15-6e6deaa8fe5f",
+     "Hematite Golem"
+    ],
+    [
+     1,
+     "6ec9f9a9-9e66-4d81-ae22-dc0de596acd5",
+     "Iron-Barb Hellion"
+    ],
+    [
+     1,
+     "4ac9116f-36bc-4d71-b696-d6ee064e1d58",
+     "Juggernaut"
+    ],
+    [
+     1,
+     "756b4bc9-6f3f-4eae-b6b0-63c94ed8482f",
+     "Krark-Clan Stoker"
+    ],
+    [
+     2,
+     "9c51d843-d155-44ed-ab1f-dfa2ff848f53",
+     "Oxidda Golem"
+    ],
+    [
+     1,
+     "0a64b683-7017-44cb-923f-b512fe3886f6",
+     "Rustmouth Ogre"
+    ],
+    [
+     1,
+     "ea1af948-686d-4b40-ad4e-cb48a0258269",
+     "Slith Firewalker"
+    ],
+    [
+     1,
+     "4641e86f-5370-4b25-bd76-07bea856c032",
+     "Vulshok War Boar"
+    ],
+    [
+     1,
+     "75564721-e4e9-463a-b49e-f0c7cd6f53a7",
+     "Cranial Plating"
+    ],
+    [
+     1,
+     "a1e46cc7-47da-4165-8c6b-f1cd2aa79aa5",
+     "Echoing Decay"
+    ],
+    [
+     1,
+     "6fc26faa-94a8-433f-8863-126c2d2e73b0",
+     "Electrostatic Bolt"
+    ],
+    [
+     1,
+     "ddd649f4-dbaf-48ec-8ff7-95581257772d",
+     "Isochron Scepter"
+    ],
+    [
+     2,
+     "4f6dbd90-f7fe-4adf-a00f-27573c0bd5c4",
+     "Lose Hope"
+    ],
+    [
+     1,
+     "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c",
+     "Talisman of Indulgence"
+    ],
+    [
+     1,
+     "b81f041d-98db-4408-9472-c483e4a502bc",
+     "Terror"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9213&d=252818&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "jeroen-remie"
+  },
+  {
+   "player": "Jin Okamoto",
+   "placing": 2,
+   "archetype": "2004 Pro Tour Seattle: Green / Red",
+   "format": "Limited",
+   "title": "2004 Pro Tour Seattle: Green / Red",
+   "main": [
+    [
+     1,
+     "f53732d3-d317-4042-a0ad-1a99c7ffc94f",
+     "Myr Quadropod"
+    ],
+    [
+     1,
+     "7e6e2c37-3a06-456a-ae0f-37b7dc1a3e2b",
+     "Arcbound Stinger"
+    ],
+    [
+     1,
+     "a20bb8b3-b724-4fec-b179-ca9e6adc4718",
+     "Baton of Courage"
+    ],
+    [
+     1,
+     "359db1e6-bed9-412f-9e7c-f827ff6f2229",
+     "Echoing Courage"
+    ],
+    [
+     1,
+     "e04ca2dc-873e-4d80-b1d7-4873ffdb3af5",
+     "Echoing Ruin"
+    ],
+    [
+     1,
+     "ddd97b56-a80f-4515-9883-ae5fc1de0c5d",
+     "Rebuking Ceremony"
+    ],
+    [
+     1,
+     "89d1cd45-8148-4396-a9b8-e0f495e94b5b",
+     "Savage Beating"
+    ],
+    [
+     1,
+     "d3c623f3-c7c9-47c0-8096-6dee3267baff",
+     "Shrapnel Blast"
+    ],
+    [
+     1,
+     "31f15274-301b-47c5-ba19-0ced04520878",
+     "Wayfarer's Bauble"
+    ],
+    [
+     2,
+     "6fc26faa-94a8-433f-8863-126c2d2e73b0",
+     "Electrostatic Bolt"
+    ],
+    [
+     1,
+     "4abb4fb0-f674-44b5-962c-c66219fb0deb",
+     "Goblin Brawler"
+    ],
+    [
+     1,
+     "81a38340-9558-49d3-8de6-d7d01babfd97",
+     "Goblin War Wagon"
+    ],
+    [
+     1,
+     "5de63529-7dea-4018-bf46-afb4bc8b69fd",
+     "Krark-Clan Ogre"
+    ],
+    [
+     1,
+     "756b4bc9-6f3f-4eae-b6b0-63c94ed8482f",
+     "Krark-Clan Stoker"
+    ],
+    [
+     1,
+     "3460e86f-c182-4ca9-bd90-7949b0759c98",
+     "Mirror Golem"
+    ],
+    [
+     1,
+     "597bd341-c5a0-47a3-9864-1fccab8a2a00",
+     "Tangle Spider"
+    ],
+    [
+     1,
+     "58987ca8-ee9b-412e-b08f-440588234e00",
+     "Tel-Jilad Exile"
+    ],
+    [
+     1,
+     "8b52f30c-5e38-4333-88ab-901b37105b36",
+     "Copper Myr"
+    ],
+    [
+     1,
+     "822cecd9-f93e-4fd4-a496-9bec653b4099",
+     "Tornado Elemental"
+    ],
+    [
+     1,
+     "0ba3b1e0-1790-4247-93ab-72a43e8fb580",
+     "Wizard Replica"
+    ],
+    [
+     2,
+     "355c2840-2cb8-431a-bcdc-f4b8824a1f5d",
+     "Thermal Navigator"
+    ],
+    [
+     1,
+     "8b4aa971-b919-4750-8388-33d4f42c9280",
+     "Tree of Tales"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     9,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9213&d=252817&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "jin-okamoto"
+  },
+  {
+   "player": "Tsuyoshi Ikeda",
+   "placing": 2,
+   "archetype": "2004 Pro Tour Seattle: White / Black",
+   "format": "Limited",
+   "title": "2004 Pro Tour Seattle: White / Black",
+   "main": [
+    [
+     9,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "72e6cc74-0574-4421-a6b8-97d180484950",
+     "Arcbound Fiend"
+    ],
+    [
+     1,
+     "7e6e2c37-3a06-456a-ae0f-37b7dc1a3e2b",
+     "Arcbound Stinger"
+    ],
+    [
+     1,
+     "2884e332-707c-4a97-adc1-e1317a513ff4",
+     "Auriok Bladewarden"
+    ],
+    [
+     1,
+     "fcd4f816-2de1-4b30-82fb-cb87f45747ea",
+     "Cathodion"
+    ],
+    [
+     1,
+     "028fa430-722d-45aa-b415-3f84076091a9",
+     "Dross Crocodile"
+    ],
+    [
+     1,
+     "336d51cf-dcb3-4257-bd6c-926820a2f9de",
+     "Dross Golem"
+    ],
+    [
+     1,
+     "04b1fb9e-4aef-46d9-b163-f9beff198bad",
+     "Fleshgrafter"
+    ],
+    [
+     1,
+     "f62cabf0-df0d-4c4f-a93a-9340967d1775",
+     "Leaden Myr"
+    ],
+    [
+     1,
+     "651220f7-223a-49b3-995d-32f08eb3a16a",
+     "Leonin Den-Guard"
+    ],
+    [
+     1,
+     "f3e22884-a9ca-4479-b400-df1c1d2fd153",
+     "Loxodon Mystic"
+    ],
+    [
+     1,
+     "f53732d3-d317-4042-a0ad-1a99c7ffc94f",
+     "Myr Quadropod"
+    ],
+    [
+     1,
+     "aadcff6f-9207-4d90-a12d-4913c96867e2",
+     "Skyhunter Patrol"
+    ],
+    [
+     1,
+     "5e0d13b0-d5d0-4c5f-945e-5cda7d980670",
+     "Skyhunter Prowler"
+    ],
+    [
+     1,
+     "355c2840-2cb8-431a-bcdc-f4b8824a1f5d",
+     "Thermal Navigator"
+    ],
+    [
+     1,
+     "81728b98-8cf9-4734-a318-69184bb4d15c",
+     "Arrest"
+    ],
+    [
+     1,
+     "452e3f5f-ce17-4682-966b-5cc100210aee",
+     "Bonesplitter"
+    ],
+    [
+     1,
+     "431838a8-f020-4e4e-a6f4-2d4ca27c56df",
+     "Darksteel Pendant"
+    ],
+    [
+     1,
+     "bf689834-dcb7-4370-a986-bf542f88aba5",
+     "Healer's Headdress"
+    ],
+    [
+     1,
+     "e911f9d9-da04-4997-a8d7-449b566cd1ce",
+     "Murderous Spoils"
+    ],
+    [
+     1,
+     "91c2f488-2b49-4499-8d5d-c1aff73a4b57",
+     "Shattered Dreams"
+    ],
+    [
+     1,
+     "ba11db54-149d-427e-b9ff-d1e29bbcbb11",
+     "Stasis Cocoon"
+    ],
+    [
+     1,
+     "7e46d2c7-59ae-4b0e-a2ec-d0ac1b68d594",
+     "Stir the Pride"
+    ],
+    [
+     1,
+     "b81f041d-98db-4408-9472-c483e4a502bc",
+     "Terror"
+    ],
+    [
+     1,
+     "9ad4f730-a18e-4a7c-a468-a926c718c741",
+     "Whispersilk Cloak"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9213&d=252816&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "tsuyoshi-ikeda"
+  },
+  {
+   "player": "Itaru Ishida",
+   "placing": 2,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Itaru Ishida's deck",
+   "main": [
+    [
+     1,
+     "ea53adbe-3f9a-4847-87c7-723ac2789918",
+     "Mirrodin's Core"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "8b4aa971-b919-4750-8388-33d4f42c9280",
+     "Tree of Tales"
+    ],
+    [
+     1,
+     "09496421-74e4-466a-9546-56f2a0c8eef4",
+     "Vault of Whispers"
+    ],
+    [
+     1,
+     "2d8e1054-654f-42e8-8c29-12c3cf13a3eb",
+     "Myr Enforcer"
+    ],
+    [
+     1,
+     "66e8f7f8-3a6d-46ba-837c-b9713ddf7f40",
+     "Silver Myr"
+    ],
+    [
+     1,
+     "0ba3b1e0-1790-4247-93ab-72a43e8fb580",
+     "Wizard Replica"
+    ],
+    [
+     1,
+     "51577a8b-28d6-4f9e-8d3f-6a1380270fab",
+     "Arcbound Bruiser"
+    ],
+    [
+     1,
+     "6d9af084-cd5d-4242-b0f0-24a36d0a75d4",
+     "Arcbound Worker"
+    ],
+    [
+     1,
+     "bfdc6bbc-7402-40ae-91be-658afca2f145",
+     "Spire Golem"
+    ],
+    [
+     2,
+     "65dc61a4-9052-49d4-bce8-9c16f0339382",
+     "Advanced Hoverguard"
+    ],
+    [
+     1,
+     "ffc95093-24a2-4616-a44a-24788e8df9c8",
+     "Trinket Mage"
+    ],
+    [
+     1,
+     "1ba85537-6dc2-459e-8850-619b41c0a881",
+     "Vedalken Mastermind"
+    ],
+    [
+     1,
+     "f53732d3-d317-4042-a0ad-1a99c7ffc94f",
+     "Myr Quadropod"
+    ],
+    [
+     1,
+     "3a8f382e-0bc6-4e79-87e2-9f99d907d234",
+     "Sawtooth Thresher"
+    ],
+    [
+     1,
+     "58eab745-9afa-4db7-9d8a-f5eb0b9dca6c",
+     "Skyreach Manta"
+    ],
+    [
+     1,
+     "cce9bbff-82dc-4b2f-addd-d6715588de20",
+     "Thoughtcast"
+    ],
+    [
+     1,
+     "84d45389-a085-44bc-a3fb-1a5f7cc6cbe0",
+     "Irradiate"
+    ],
+    [
+     1,
+     "d6b2c998-a226-426c-a40d-6e6007041bfe",
+     "Mask of Memory"
+    ],
+    [
+     1,
+     "288afdb9-708d-4a52-991a-e1b07f62ee99",
+     "Nuisance Engine"
+    ],
+    [
+     1,
+     "1ab0a315-0d0d-4247-9bb9-107b35b353d6",
+     "Scale of Chiss-Goria"
+    ],
+    [
+     1,
+     "ef100544-3e6d-4661-a1d1-8b02e58c059c",
+     "Echoing Truth"
+    ],
+    [
+     1,
+     "4bf5402f-7bba-4c0c-aebd-1b231768f2b2",
+     "Essence Drain"
+    ],
+    [
+     1,
+     "e04ca2dc-873e-4d80-b1d7-4873ffdb3af5",
+     "Echoing Ruin"
+    ],
+    [
+     1,
+     "96cf3c10-733d-4110-9dab-43d0cd4e6629",
+     "Condescend"
+    ],
+    [
+     1,
+     "a4d6cb66-698d-4b76-b922-f799ad9d8805",
+     "Opaline Bracers"
+    ],
+    [
+     1,
+     "72e8d67a-41e6-4074-bcbd-b54ead995237",
+     "Pentad Prism"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20040826105432/http://www.wizards.com:80/default.asp?x=mtgevent/ptsea04/fdraft",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "itaru-ishida"
+  },
+  {
+   "player": "Ichirou Shimura",
+   "placing": 3,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Ichirou Shimura's deck",
+   "main": [
+    [
+     10,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "651220f7-223a-49b3-995d-32f08eb3a16a",
+     "Leonin Den-Guard"
+    ],
+    [
+     1,
+     "f85a1752-c6fa-481b-997d-6b5dd4c6b54b",
+     "Leonin Elder"
+    ],
+    [
+     1,
+     "8d7cf56c-94fd-47d8-9e0f-cd3163688983",
+     "Luminous Angel"
+    ],
+    [
+     1,
+     "72f5095f-b4ba-45ba-82e5-9a22bddd544b",
+     "Slith Ascendant"
+    ],
+    [
+     1,
+     "bde427fa-8a00-4eff-9371-81324bc75364",
+     "Megatog"
+    ],
+    [
+     1,
+     "8b52f30c-5e38-4333-88ab-901b37105b36",
+     "Copper Myr"
+    ],
+    [
+     1,
+     "6c5cbab6-ee27-46f5-97a7-df85698d1e9f",
+     "Iron Myr"
+    ],
+    [
+     1,
+     "702693f0-09f6-4f19-8dc9-6b31641e3347",
+     "Soldier Replica"
+    ],
+    [
+     1,
+     "f3e22884-a9ca-4479-b400-df1c1d2fd153",
+     "Loxodon Mystic"
+    ],
+    [
+     1,
+     "275f70e9-a5b8-4eeb-935d-8f4cffc3293b",
+     "Pristine Angel"
+    ],
+    [
+     1,
+     "51577a8b-28d6-4f9e-8d3f-6a1380270fab",
+     "Arcbound Bruiser"
+    ],
+    [
+     1,
+     "c70dded8-658b-4250-8057-54894350455c",
+     "Loxodon Anchorite"
+    ],
+    [
+     1,
+     "6b2eb774-08f3-46cb-aeca-2ab82fdd5f03",
+     "Loxodon Stalwart"
+    ],
+    [
+     1,
+     "0c07d09e-e127-4573-b827-6c50246f7a31",
+     "Skyhunter Skirmisher"
+    ],
+    [
+     1,
+     "6f858405-dfe4-4ca2-b2e3-80ce8cda5522",
+     "Vulshok Sorcerer"
+    ],
+    [
+     1,
+     "355c2840-2cb8-431a-bcdc-f4b8824a1f5d",
+     "Thermal Navigator"
+    ],
+    [
+     1,
+     "994bcde3-4a76-403d-a6e1-88609a13a99c",
+     "Awe Strike"
+    ],
+    [
+     1,
+     "2e03e44a-9fff-4490-859f-b42e89e8563a",
+     "Chromatic Sphere"
+    ],
+    [
+     1,
+     "708df587-3b13-42cb-8341-f476ab4cbe45",
+     "Vulshok Battlegear"
+    ],
+    [
+     1,
+     "d5f72164-441e-4e04-8b2b-0d6ab618d22e",
+     "Leonin Bola"
+    ],
+    [
+     1,
+     "9ad4f730-a18e-4a7c-a468-a926c718c741",
+     "Whispersilk Cloak"
+    ],
+    [
+     1,
+     "074e467e-f574-4b44-b5a3-798b592a5a87",
+     "Rain of Rust"
+    ],
+    [
+     1,
+     "75564721-e4e9-463a-b49e-f0c7cd6f53a7",
+     "Cranial Plating"
+    ],
+    [
+     1,
+     "829d2e11-192f-4093-99f8-e13767b321a2",
+     "Guardian Idol"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20040826105435/http://www.wizards.com:80/default.asp?x=mtgevent/ptsea04/sfdr1a",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "ichirou-shimura"
+  },
+  {
+   "player": "Masami Ibamoto",
+   "placing": 3,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Masami Ibamoto's deck",
+   "main": [
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "939203ec-3de4-44d8-932e-63a32e5f2d47",
+     "Tel-Jilad Archers"
+    ],
+    [
+     1,
+     "58987ca8-ee9b-412e-b08f-440588234e00",
+     "Tel-Jilad Exile"
+    ],
+    [
+     1,
+     "68c3aa66-85f2-494c-8fb2-ad0348814506",
+     "Nim Replica"
+    ],
+    [
+     2,
+     "597bd341-c5a0-47a3-9864-1fccab8a2a00",
+     "Tangle Spider"
+    ],
+    [
+     1,
+     "d83d784e-e95b-48a1-9b4a-362f4fccc529",
+     "Tel-Jilad Outrider"
+    ],
+    [
+     1,
+     "9410ae41-b6db-47c6-ae0a-4e33aad1d3ce",
+     "Viridian Zealot"
+    ],
+    [
+     2,
+     "4ac9116f-36bc-4d71-b696-d6ee064e1d58",
+     "Juggernaut"
+    ],
+    [
+     1,
+     "7bee3848-24e2-4e12-a341-a759214308c0",
+     "Ouphe Vandals"
+    ],
+    [
+     1,
+     "cf7371c8-2fd8-4e70-abde-27495af85011",
+     "Sylvok Explorer"
+    ],
+    [
+     1,
+     "b9ea2e9c-a83b-40dd-ad52-b16d65989ba3",
+     "Tangle Asp"
+    ],
+    [
+     1,
+     "080c0557-59ee-4c46-afd9-5baabf0dc3d3",
+     "Viridian Lorebearers"
+    ],
+    [
+     1,
+     "066dfefd-eef5-4c81-8e8a-310bac01674f",
+     "Battered Golem"
+    ],
+    [
+     1,
+     "362b7838-3b70-4a00-8c26-1c8b8a3b6acf",
+     "Dawn's Reflection"
+    ],
+    [
+     1,
+     "84d32e68-72b9-432d-a023-7bc6a26b8ad0",
+     "Shatter"
+    ],
+    [
+     1,
+     "dba35ac5-7ad3-488a-a006-6b9a1d54eea5",
+     "Loxodon Warhammer"
+    ],
+    [
+     1,
+     "076fa82d-2a62-4590-bff7-69f0d3bee647",
+     "Skeleton Shard"
+    ],
+    [
+     1,
+     "54bfd255-cce6-4c67-8a18-2bc01400f4b6",
+     "Stand Together"
+    ],
+    [
+     1,
+     "d5f72164-441e-4e04-8b2b-0d6ab618d22e",
+     "Leonin Bola"
+    ],
+    [
+     1,
+     "ba11db54-149d-427e-b9ff-d1e29bbcbb11",
+     "Stasis Cocoon"
+    ],
+    [
+     2,
+     "4f6dbd90-f7fe-4adf-a00f-27573c0bd5c4",
+     "Lose Hope"
+    ],
+    [
+     1,
+     "c48cf069-eb20-4a61-b58c-b031ec22a5f0",
+     "Grafted Wargear"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20040826105435/http://www.wizards.com:80/default.asp?x=mtgevent/ptsea04/sfdr1a",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "masami-ibamoto"
+  },
+  {
+   "player": "Ryuichi Arita",
+   "placing": 3,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Ryuichi Arita's deck",
+   "main": [
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "8b4aa971-b919-4750-8388-33d4f42c9280",
+     "Tree of Tales"
+    ],
+    [
+     1,
+     "8e11d1f7-fa98-4cd2-9912-081e9c9e37ee",
+     "Neurok Familiar"
+    ],
+    [
+     1,
+     "3c88108e-d983-427a-9b85-b9cdd2d5083b",
+     "Somber Hoverguard"
+    ],
+    [
+     1,
+     "4caa8e68-e599-416f-b839-3d009569ff29",
+     "Alpha Myr"
+    ],
+    [
+     1,
+     "e1a64bba-eaff-4f59-b85d-7df0b13e2e6b",
+     "Clockwork Vorrac"
+    ],
+    [
+     1,
+     "8e69b322-4e66-4d5b-ab46-f002c40a913f",
+     "Goblin Dirigible"
+    ],
+    [
+     1,
+     "910860ce-d617-48c1-b44d-b1d95cdd006f",
+     "Neurok Prodigy"
+    ],
+    [
+     1,
+     "799f31fc-3b6f-419a-8e70-b41c8e97f000",
+     "Quicksilver Behemoth"
+    ],
+    [
+     1,
+     "b36accb4-cde6-4b1d-b549-8c975cfa999d",
+     "Vedalken Engineer"
+    ],
+    [
+     2,
+     "bfdc6bbc-7402-40ae-91be-658afca2f145",
+     "Spire Golem"
+    ],
+    [
+     1,
+     "06ea02f5-f296-4334-bb6f-9cb018e1e150",
+     "Thought Courier"
+    ],
+    [
+     1,
+     "ffc95093-24a2-4616-a44a-24788e8df9c8",
+     "Trinket Mage"
+    ],
+    [
+     1,
+     "066dfefd-eef5-4c81-8e8a-310bac01674f",
+     "Battered Golem"
+    ],
+    [
+     1,
+     "58eab745-9afa-4db7-9d8a-f5eb0b9dca6c",
+     "Skyreach Manta"
+    ],
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "84d32e68-72b9-432d-a023-7bc6a26b8ad0",
+     "Shatter"
+    ],
+    [
+     1,
+     "cd8ccb10-a2c8-4a84-aa41-6ce6018f9bb7",
+     "Crystal Shard"
+    ],
+    [
+     1,
+     "2c10cae2-951a-4f4f-94e4-8713b58d07dd",
+     "Pyrite Spellbomb"
+    ],
+    [
+     1,
+     "ef100544-3e6d-4661-a1d1-8b02e58c059c",
+     "Echoing Truth"
+    ],
+    [
+     1,
+     "fa360a9d-3cff-4833-9ce2-b2f53d26127f",
+     "Unforge"
+    ],
+    [
+     1,
+     "a2529491-7389-4cfa-92d2-145eda779603",
+     "Darksteel Ingot"
+    ],
+    [
+     1,
+     "0e4d2fbc-1b34-4501-9022-8ea800cb2d24",
+     "Talon of Pain"
+    ],
+    [
+     1,
+     "15feb59b-bbbe-462a-8d38-d20735bbc2f3",
+     "Beacon of Destruction"
+    ],
+    [
+     1,
+     "fddac567-c42c-453b-9c82-c3140b374a06",
+     "Vedalken Shackles"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20040826105435/http://www.wizards.com:80/default.asp?x=mtgevent/ptsea04/sfdr1a",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "ryuichi-arita"
+  },
+  {
+   "player": "Paul Russell",
+   "placing": 4,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Paul Russell's deck",
+   "main": [
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "f85a1752-c6fa-481b-997d-6b5dd4c6b54b",
+     "Leonin Elder"
+    ],
+    [
+     2,
+     "939203ec-3de4-44d8-932e-63a32e5f2d47",
+     "Tel-Jilad Archers"
+    ],
+    [
+     1,
+     "58987ca8-ee9b-412e-b08f-440588234e00",
+     "Tel-Jilad Exile"
+    ],
+    [
+     1,
+     "54b5e429-7a44-480d-bea4-4f8eeb7449b5",
+     "Bottle Gnomes"
+    ],
+    [
+     1,
+     "2dda5011-aaa1-48d0-afa8-76998278ab75",
+     "Elf Replica"
+    ],
+    [
+     1,
+     "857d94f7-113c-45a4-a88a-5d087347d57f",
+     "Leonin Shikari"
+    ],
+    [
+     1,
+     "2affbe3f-5292-43d9-a08c-23bf44629cc9",
+     "Fangren Firstborn"
+    ],
+    [
+     1,
+     "4ac9116f-36bc-4d71-b696-d6ee064e1d58",
+     "Juggernaut"
+    ],
+    [
+     1,
+     "1932a19a-0c2b-4d16-a2ba-34ed136d8e70",
+     "Spincrusher"
+    ],
+    [
+     1,
+     "733c6e30-3c0c-41f0-b1e9-4c2eb76f7b82",
+     "Tangle Golem"
+    ],
+    [
+     1,
+     "fa19c9d7-fe93-4e93-a5ef-9af9c6cd1a5e",
+     "Leonin Squire"
+    ],
+    [
+     1,
+     "cf7371c8-2fd8-4e70-abde-27495af85011",
+     "Sylvok Explorer"
+    ],
+    [
+     1,
+     "cde26d69-f3e7-4dd0-a53b-cd0ec812d717",
+     "Leonin Scimitar"
+    ],
+    [
+     1,
+     "1820af5c-9cc2-4b77-b4ca-86084442f087",
+     "Sun Droplet"
+    ],
+    [
+     1,
+     "8b9119b0-9948-497f-aa92-2879d07bed1c",
+     "Viridian Longbow"
+    ],
+    [
+     1,
+     "7e46d2c7-59ae-4b0e-a2ec-d0ac1b68d594",
+     "Stir the Pride"
+    ],
+    [
+     2,
+     "1a88a378-051c-42b4-bd0e-9c40ae8efea6",
+     "Thunderstaff"
+    ],
+    [
+     1,
+     "37f5d022-2989-4b44-9bca-dc6b606afe10",
+     "Retaliate"
+    ],
+    [
+     1,
+     "ba11db54-149d-427e-b9ff-d1e29bbcbb11",
+     "Stasis Cocoon"
+    ],
+    [
+     1,
+     "55f31c9c-a015-4965-a0c4-788b861dba21",
+     "Beacon of Creation"
+    ],
+    [
+     1,
+     "a7796af7-d41c-42a6-9033-a4d79dee84d6",
+     "Ferocious Charge"
+    ],
+    [
+     1,
+     "72e8d67a-41e6-4074-bcbd-b54ead995237",
+     "Pentad Prism"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20040826105134/http://www.wizards.com:80/default.asp?x=mtgevent/ptsea04/sfdr2",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "paul-russell"
+  },
+  {
+   "player": "Joseph Derro",
+   "placing": 4,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Joseph Derro's deck",
+   "main": [
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     5,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "39451b4d-cd7a-40da-b457-cb51b609173f",
+     "Seat of the Synod"
+    ],
+    [
+     1,
+     "3c88108e-d983-427a-9b85-b9cdd2d5083b",
+     "Somber Hoverguard"
+    ],
+    [
+     1,
+     "8b52f30c-5e38-4333-88ab-901b37105b36",
+     "Copper Myr"
+    ],
+    [
+     1,
+     "2d8e1054-654f-42e8-8c29-12c3cf13a3eb",
+     "Myr Enforcer"
+    ],
+    [
+     1,
+     "c9d2c69e-6a4a-45b0-aff1-c19bcbe3b490",
+     "Pewter Golem"
+    ],
+    [
+     1,
+     "66e8f7f8-3a6d-46ba-837c-b9713ddf7f40",
+     "Silver Myr"
+    ],
+    [
+     1,
+     "0ba3b1e0-1790-4247-93ab-72a43e8fb580",
+     "Wizard Replica"
+    ],
+    [
+     1,
+     "5ca8d756-a55a-4b36-b0a6-562a39484952",
+     "Hoverguard Observer"
+    ],
+    [
+     2,
+     "799f31fc-3b6f-419a-8e70-b41c8e97f000",
+     "Quicksilver Behemoth"
+    ],
+    [
+     1,
+     "4bd7b380-ed4b-46a1-8211-1c4b651a52c6",
+     "Arcbound Hybrid"
+    ],
+    [
+     2,
+     "bfdc6bbc-7402-40ae-91be-658afca2f145",
+     "Spire Golem"
+    ],
+    [
+     1,
+     "06ea02f5-f296-4334-bb6f-9cb018e1e150",
+     "Thought Courier"
+    ],
+    [
+     1,
+     "4fd493b3-63f9-4633-8f88-8755e489da32",
+     "Conjurer's Bauble"
+    ],
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "4b033a0a-c1ae-44d7-9662-72cbbfda024b",
+     "Aether Spellbomb"
+    ],
+    [
+     1,
+     "2e03e44a-9fff-4490-859f-b42e89e8563a",
+     "Chromatic Sphere"
+    ],
+    [
+     2,
+     "34993bd9-53bf-46b2-bc20-b6daf82382d9",
+     "Necrogen Spellbomb"
+    ],
+    [
+     1,
+     "ef100544-3e6d-4661-a1d1-8b02e58c059c",
+     "Echoing Truth"
+    ],
+    [
+     1,
+     "e911f9d9-da04-4997-a8d7-449b566cd1ce",
+     "Murderous Spoils"
+    ],
+    [
+     1,
+     "f1c3d749-5cdb-4af2-967f-6413d6cb04fe",
+     "Acquire"
+    ],
+    [
+     1,
+     "56956afd-db53-4542-816b-490c8b0bbcf7",
+     "Serum Visions"
+    ],
+    [
+     1,
+     "75564721-e4e9-463a-b49e-f0c7cd6f53a7",
+     "Cranial Plating"
+    ],
+    [
+     1,
+     "c0880a44-27d5-4e21-915c-678ee46fa3d9",
+     "Energy Chamber"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20040826105134/http://www.wizards.com:80/default.asp?x=mtgevent/ptsea04/sfdr2",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "joseph-derro"
+  },
+  {
+   "player": "Matthew Wood",
+   "placing": 4,
+   "archetype": null,
+   "format": "Team Rochester Draft",
+   "title": "Matthew Wood's deck",
+   "main": [
+    [
+     9,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "3cbd4c8e-fe3f-4a7c-90a5-7bc656d7bb10",
+     "Spikeshot Goblin"
+    ],
+    [
+     1,
+     "6c5cbab6-ee27-46f5-97a7-df85698d1e9f",
+     "Iron Myr"
+    ],
+    [
+     1,
+     "08dfe42e-35c0-4be0-abba-57269792ff3d",
+     "Chittering Rats"
+    ],
+    [
+     1,
+     "b0713b1e-544d-4549-9371-61ac7f6c2a6a",
+     "Nim Abomination"
+    ],
+    [
+     2,
+     "3ce2f3ad-23b3-40fe-bb31-25dbe9d1150d",
+     "Scavenging Scarab"
+    ],
+    [
+     1,
+     "756b4bc9-6f3f-4eae-b6b0-63c94ed8482f",
+     "Krark-Clan Stoker"
+    ],
+    [
+     1,
+     "adc8c55c-8fbe-4e07-b1be-8cb796db3d8a",
+     "Cackling Imp"
+    ],
+    [
+     1,
+     "028fa430-722d-45aa-b415-3f84076091a9",
+     "Dross Crocodile"
+    ],
+    [
+     1,
+     "8422f1e0-00ca-4ffb-a6b2-e2c9f96d7f23",
+     "Furnace Whelp"
+    ],
+    [
+     1,
+     "4abb4fb0-f674-44b5-962c-c66219fb0deb",
+     "Goblin Brawler"
+    ],
+    [
+     1,
+     "6f858405-dfe4-4ca2-b2e3-80ce8cda5522",
+     "Vulshok Sorcerer"
+    ],
+    [
+     1,
+     "43cee9b6-9853-4337-869a-45540c9db10f",
+     "Betrayal of Flesh"
+    ],
+    [
+     1,
+     "dcf503b5-c7ef-49e5-87ed-3b8758197446",
+     "Wail of the Nim"
+    ],
+    [
+     1,
+     "daa90a75-c600-41bd-9311-ec21cf51480b",
+     "Detonate"
+    ],
+    [
+     1,
+     "6fc26faa-94a8-433f-8863-126c2d2e73b0",
+     "Electrostatic Bolt"
+    ],
+    [
+     1,
+     "ccc168ef-b93b-4bff-89a3-80984d3625de",
+     "Fractured Loyalty"
+    ],
+    [
+     1,
+     "e5e7e7e4-a774-4d68-8767-8ba2bae38250",
+     "Tooth of Chiss-Goria"
+    ],
+    [
+     1,
+     "4bf5402f-7bba-4c0c-aebd-1b231768f2b2",
+     "Essence Drain"
+    ],
+    [
+     1,
+     "f6e1eb52-9f13-425c-8309-1b08ed6557db",
+     "Barbed Lightning"
+    ],
+    [
+     1,
+     "aa5865f5-aafc-4e46-995b-f005aeefde91",
+     "Ensouled Scimitar"
+    ],
+    [
+     1,
+     "829d2e11-192f-4093-99f8-e13767b321a2",
+     "Guardian Idol"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20040826105134/http://www.wizards.com:80/default.asp?x=mtgevent/ptsea04/sfdr2",
+   "source": "Wizards coverage (archived)",
+   "n_main": 39,
+   "n_side": 0,
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "matthew-wood"
+  }
+ ],
  "unmatched_decks": [],
  "unresolved": [],
  "fuzzy": {}

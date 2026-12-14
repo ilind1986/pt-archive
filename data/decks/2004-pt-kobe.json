@@ -36,11 +36,251 @@
  ],
  "decks": [
   {
+   "player": "Masashiro Kuroda",
+   "placing": 1,
+   "archetype": "Big Red",
+   "format": "Block",
+   "title": "2004 Pro Tour Kobe: Big Red",
+   "main": [
+    [
+     4,
+     "d3c623f3-c7c9-47c0-8096-6dee3267baff",
+     "Shrapnel Blast"
+    ],
+    [
+     4,
+     "f1c05ba3-7225-4d29-96aa-9d9c0b54de53",
+     "Pulse of the Forge"
+    ],
+    [
+     4,
+     "aa7714b0-2bfb-458a-8ebf-37ec2c53383e",
+     "Fireball"
+    ],
+    [
+     4,
+     "6fc26faa-94a8-433f-8863-126c2d2e73b0",
+     "Electrostatic Bolt"
+    ],
+    [
+     4,
+     "daa90a75-c600-41bd-9311-ec21cf51480b",
+     "Detonate"
+    ],
+    [
+     4,
+     "10403a8c-2534-421e-8809-5fc019623452",
+     "Damping Matrix"
+    ],
+    [
+     4,
+     "f6e1eb52-9f13-425c-8309-1b08ed6557db",
+     "Barbed Lightning"
+    ],
+    [
+     4,
+     "00c0543c-2a1f-4425-8283-4062d74a1637",
+     "Solemn Simulacrum"
+    ],
+    [
+     4,
+     "a28fc506-a98c-4b4d-a0f4-7d971489ccbb",
+     "Arc-Slogger"
+    ],
+    [
+     16,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "8dc067bf-f78f-4ac4-b6e7-b305c42cf0bc",
+     "Darksteel Citadel"
+    ],
+    [
+     4,
+     "40d45c02-6416-4e19-8fe3-0ddadf5ba627",
+     "Blinkmoth Nexus"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c",
+     "Talisman of Indulgence"
+    ],
+    [
+     2,
+     "f2ccc9e8-8e92-4f8c-8728-8c748630e0dd",
+     "Talisman of Impulse"
+    ],
+    [
+     4,
+     "e9774695-b2f1-4014-8504-04b2339be568",
+     "Molten Rain"
+    ],
+    [
+     3,
+     "13d92af9-a6e2-4847-b2e9-179fe0cc840e",
+     "Furnace Dragon"
+    ],
+    [
+     4,
+     "e04ca2dc-873e-4d80-b1d7-4873ffdb3af5",
+     "Echoing Ruin"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9211&d=252800&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "masashiro-kuroda"
+  },
+  {
+   "player": "Gabriel Nassif",
+   "placing": 2,
+   "archetype": "TwelvePost",
+   "format": "Block",
+   "title": "2004 Pro Tour Kobe: TwelvePost",
+   "main": [
+    [
+     4,
+     "382b7873-e78d-473b-8346-d92d16e8f634",
+     "Tooth and Nail"
+    ],
+    [
+     2,
+     "e5fcc5d7-6a60-4a5b-9d02-6c30041a95b9",
+     "Talisman of Unity"
+    ],
+    [
+     4,
+     "ee24bf27-484d-4e1c-998e-6a74e3d3f6c4",
+     "Sylvan Scrying"
+    ],
+    [
+     4,
+     "efce3575-66ee-412f-af5b-961fd242bbde",
+     "Reap and Sow"
+    ],
+    [
+     4,
+     "0ff78353-a26e-4b5a-948d-1c3b41d2dd1f",
+     "Oxidize"
+    ],
+    [
+     4,
+     "2fd61c9f-44d2-48d7-a271-8e4208407cca",
+     "Oblivion Stone"
+    ],
+    [
+     2,
+     "a806f4ee-f48a-46c3-8772-5aaabebe4c7e",
+     "Mindslaver"
+    ],
+    [
+     4,
+     "5aa6d553-a144-4c5b-83fa-65e931903899",
+     "Viridian Shaman"
+    ],
+    [
+     4,
+     "00c0543c-2a1f-4425-8283-4062d74a1637",
+     "Solemn Simulacrum"
+    ],
+    [
+     1,
+     "b148578c-c0bf-4785-b97c-4b6f83028008",
+     "Platinum Angel"
+    ],
+    [
+     1,
+     "10064324-34a0-47eb-a58e-01db10234ed9",
+     "Leonin Abunas"
+    ],
+    [
+     1,
+     "ea86abfa-6cab-4ef0-8463-34136fc25b59",
+     "Duplicant"
+    ],
+    [
+     1,
+     "1b09d0cf-403c-4a15-aeee-602a1bdaf0c1",
+     "Darksteel Colossus"
+    ],
+    [
+     3,
+     "f3658894-3d3d-4cd4-b0ac-c53e1d08747c",
+     "Stalking Stones"
+    ],
+    [
+     16,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "f705c0eb-9c6c-4315-a860-208ed0c5d93e",
+     "Cloudpost"
+    ],
+    [
+     1,
+     "40d45c02-6416-4e19-8fe3-0ddadf5ba627",
+     "Blinkmoth Nexus"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "de6854d1-bdb0-4b9a-b442-08d4d90a538d",
+     "Tel-Jilad Chosen"
+    ],
+    [
+     4,
+     "26f034b1-9a96-4371-a28e-be00b02d9d60",
+     "Pulse of the Tangle"
+    ],
+    [
+     4,
+     "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
+     "Chalice of the Void"
+    ],
+    [
+     1,
+     "a806f4ee-f48a-46c3-8772-5aaabebe4c7e",
+     "Mindslaver"
+    ],
+    [
+     1,
+     "b148578c-c0bf-4785-b97c-4b6f83028008",
+     "Platinum Angel"
+    ],
+    [
+     1,
+     "ea86abfa-6cab-4ef0-8463-34136fc25b59",
+     "Duplicant"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9211&d=252804&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "gabriel-nassif"
+  },
+  {
    "player": "Alexandre Peset",
    "placing": 3,
    "archetype": "Big Red",
    "format": "Block",
-   "title": "Pro Tour Kobe 2004: Big Red",
+   "title": "2004 Pro Tour Kobe: Big Red",
    "main": [
     [
      2,
@@ -165,7 +405,7 @@
    "placing": 4,
    "archetype": "Affinity",
    "format": "Block",
-   "title": "Pro Tour Kobe 2004: Affinity",
+   "title": "2004 Pro Tour Kobe: Affinity",
    "main": [
     [
      4,
@@ -310,7 +550,7 @@
    "placing": 5,
    "archetype": "Big Red",
    "format": "Block",
-   "title": "Pro Tour Kobe 2004: Big Red",
+   "title": "2004 Pro Tour Kobe: Big Red",
    "main": [
     [
      4,
@@ -410,7 +650,7 @@
    "placing": 6,
    "archetype": "Big Red",
    "format": "Block",
-   "title": "Pro Tour Kobe 2004: Big Red",
+   "title": "2004 Pro Tour Kobe: Big Red",
    "main": [
     [
      1,
@@ -535,7 +775,7 @@
    "placing": 7,
    "archetype": "Affinity",
    "format": "Block",
-   "title": "Pro Tour Kobe 2004: Affinity",
+   "title": "2004 Pro Tour Kobe: Affinity",
    "main": [
     [
      4,
@@ -680,7 +920,7 @@
    "placing": 8,
    "archetype": "Big Red",
    "format": "Block",
-   "title": "Pro Tour Kobe 2004: Big Red",
+   "title": "2004 Pro Tour Kobe: Big Red",
    "main": [
     [
      4,

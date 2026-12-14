@@ -3,25 +3,29 @@
  "standings": [
   {
    "place": 1,
-   "player": "Josh Utter-Leyton"
+   "player": "Allen Wu; Ben Hull; Gregory Orange",
+   "archetype": null
   },
   {
    "place": 2,
-   "player": "Eduardo Sajgalik"
+   "player": "Josh Utter-Leyton; Ben Stark; Martin Jůza",
+   "archetype": null
   },
   {
    "place": 3,
-   "player": "Jonathan Sukenik"
+   "player": "Marcio Carvalho; Thiago Saporito; Carlos Romão",
+   "archetype": null
   },
   {
    "place": 4,
-   "player": "Daniel Barkon"
+   "player": "Christophe Gregoir; Branco Neirynck; Thomas Van Der Paelt",
+   "archetype": null
   }
  ],
  "decks": [
   {
    "player": "Josh Utter-Leyton",
-   "placing": 1,
+   "placing": 2,
    "archetype": "Death's Shadow",
    "format": "Legacy",
    "title": "Legacy - Pro Tour 25th (Minneapolis): Death's Shadow",
@@ -198,171 +202,6 @@
    "family": null,
    "family_source": "keyword",
    "player_id": "josh-utter-leyton"
-  },
-  {
-   "player": "Jonathan Sukenik",
-   "placing": 3,
-   "archetype": "Grixis Delver",
-   "format": "Legacy",
-   "title": "Legacy - Pro Tour 25th (Minneapolis): Grixis Delver",
-   "main": [
-    [
-     3,
-     "315772f2-abd2-4681-b8c8-1db4b0ccbbcd",
-     "Gurmag Angler"
-    ],
-    [
-     4,
-     "edd531b9-f615-4399-8c8c-1c5e18c4acbf",
-     "Delver of Secrets // Insectile Aberration"
-    ],
-    [
-     3,
-     "112322ad-8f66-4cd4-98a1-f425d61a69ce",
-     "True-Name Nemesis"
-    ],
-    [
-     2,
-     "ac641490-ca14-48d7-8cc4-b69ce984befa",
-     "Preordain"
-    ],
-    [
-     1,
-     "e0548f0d-4aec-4c39-8c34-52bfa2bf7c60",
-     "Forked Bolt"
-    ],
-    [
-     4,
-     "02090581-61aa-4348-ad57-451be8ee91c2",
-     "Ponder"
-    ],
-    [
-     4,
-     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
-     "Inquisition of Kozilek"
-    ],
-    [
-     4,
-     "70486bee-6ee7-41ea-b834-8caf4699302b",
-     "Daze"
-    ],
-    [
-     2,
-     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
-     "Spell Pierce"
-    ],
-    [
-     4,
-     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
-     "Brainstorm"
-    ],
-    [
-     4,
-     "4457ed35-7c10-48c8-9776-456485fdf070",
-     "Lightning Bolt"
-    ],
-    [
-     4,
-     "956381ba-6d37-4a8a-846c-bad79222dbee",
-     "Force of Will"
-    ],
-    [
-     2,
-     "fb868840-09fa-49b1-85cb-b08ad065e972",
-     "Bitterblossom"
-    ],
-    [
-     2,
-     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
-     "Misty Rainforest"
-    ],
-    [
-     3,
-     "ef86989d-ce80-4e55-aece-7d11710eeffa",
-     "Polluted Delta"
-    ],
-    [
-     3,
-     "cb027150-848c-4a66-88ad-e20222304dd8",
-     "Scalding Tarn"
-    ],
-    [
-     4,
-     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
-     "Wasteland"
-    ],
-    [
-     4,
-     "4b22be3a-8ce1-47d1-b82e-6c3ccfb0548b",
-     "Underground Sea"
-    ],
-    [
-     3,
-     "c718911c-c955-4eb9-9e16-be4bd49a4e4e",
-     "Volcanic Island"
-    ]
-   ],
-   "side": [
-    [
-     2,
-     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
-     "Abrade"
-    ],
-    [
-     2,
-     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
-     "Liliana, the Last Hope"
-    ],
-    [
-     1,
-     "2bb2eda7-3b38-4c56-870f-c3218a1056f5",
-     "Snapcaster Mage"
-    ],
-    [
-     1,
-     "d2bd182c-532f-4c77-adb8-754f2c2fcd82",
-     "Marsh Casualties"
-    ],
-    [
-     2,
-     "3bfa088c-9a47-4123-aee5-4de44e355bef",
-     "Surgical Extraction"
-    ],
-    [
-     2,
-     "058917c1-21ab-488a-9f9c-591c55f3c596",
-     "Diabolic Edict"
-    ],
-    [
-     2,
-     "ecc435e2-deb1-420a-a79f-01dd08747314",
-     "Pyroblast"
-    ],
-    [
-     1,
-     "99fd4b51-1698-4168-9366-a6ea2df22361",
-     "Electrickery"
-    ],
-    [
-     1,
-     "86bf58f2-7f25-4e10-b797-25e0e8e67769",
-     "Flusterstorm"
-    ],
-    [
-     1,
-     "bb329a5c-b9f9-4973-a53f-090024146325",
-     "Red Elemental Blast"
-    ]
-   ],
-   "limited": false,
-   "source_url": "https://mtgtop8.com/event?e=19775&d=327457&f=LE",
-   "source": "MTGTop8",
-   "n_main": 60,
-   "n_side": 15,
-   "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jonathan-sukenik"
   }
  ],
  "unmatched_decks": [],

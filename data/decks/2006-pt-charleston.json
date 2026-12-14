@@ -3,41 +3,49 @@
  "standings": [
   {
    "place": 1,
-   "player": "Raaala Pumba"
+   "player": "Tomohiro Kaji; Shota Yasooka; Tomoharu Saito (Kajiharu80)",
+   "source": "Wizards Top 4 decks https://web.archive.org/web/20070826100810/http://www.wizards.com:80/default.asp?x=mtgevent/ptcha06/t8decks and mtg.wiki 2006 Pro Tour Charleston/Decks; places 5-8 from Wizards 'Top 25 Teams' decks"
   },
   {
    "place": 2,
-   "player": "Kajiharu80"
+   "player": "Celso Zampere; Willy Edel; Paulo Vitor Damo da Rosa (Raaala Pumba)",
+   "source": "Wizards Top 4 decks https://web.archive.org/web/20070826100810/http://www.wizards.com:80/default.asp?x=mtgevent/ptcha06/t8decks and mtg.wiki 2006 Pro Tour Charleston/Decks; places 5-8 from Wizards 'Top 25 Teams' decks"
   },
   {
    "place": 3,
-   "player": "D-25"
+   "player": "Chikara Nakajima; Ryuichi Arita; Kazuya Mitamura (D-25)",
+   "source": "Wizards Top 4 decks https://web.archive.org/web/20070826100810/http://www.wizards.com:80/default.asp?x=mtgevent/ptcha06/t8decks and mtg.wiki 2006 Pro Tour Charleston/Decks; places 5-8 from Wizards 'Top 25 Teams' decks"
   },
   {
    "place": 4,
-   "player": "Big Timing With Big Oots"
+   "player": "Chris McDaniel; Gadiel Szleifer; John Pelcak (Big Timing With Big Oots)",
+   "source": "Wizards Top 4 decks https://web.archive.org/web/20070826100810/http://www.wizards.com:80/default.asp?x=mtgevent/ptcha06/t8decks and mtg.wiki 2006 Pro Tour Charleston/Decks; places 5-8 from Wizards 'Top 25 Teams' decks"
   },
   {
    "place": 5,
-   "player": "Schere Stein Papier"
+   "player": "Simon Görtzen; Harald Stein; Simon Hockwin (Schere Stein Papier)",
+   "source": "Wizards Top 4 decks https://web.archive.org/web/20070826100810/http://www.wizards.com:80/default.asp?x=mtgevent/ptcha06/t8decks and mtg.wiki 2006 Pro Tour Charleston/Decks; places 5-8 from Wizards 'Top 25 Teams' decks"
   },
   {
    "place": 6,
-   "player": "Servus"
+   "player": "David Brucker; Sebastian Aljiaj; Helmut Summersberger (Servus)",
+   "source": "Wizards Top 4 decks https://web.archive.org/web/20070826100810/http://www.wizards.com:80/default.asp?x=mtgevent/ptcha06/t8decks and mtg.wiki 2006 Pro Tour Charleston/Decks; places 5-8 from Wizards 'Top 25 Teams' decks"
   },
   {
    "place": 7,
-   "player": "atogsic.com"
+   "player": "Steven Jarvis; John Sittner; Jack Stanton (atogslc.com)",
+   "source": "Wizards Top 4 decks https://web.archive.org/web/20070826100810/http://www.wizards.com:80/default.asp?x=mtgevent/ptcha06/t8decks and mtg.wiki 2006 Pro Tour Charleston/Decks; places 5-8 from Wizards 'Top 25 Teams' decks"
   },
   {
    "place": 8,
-   "player": "GG Jirou"
+   "player": "Takahiro Suzuki; Shingo Kurihara; Kentaro Nonaka (GG Jirou)",
+   "source": "Wizards Top 4 decks https://web.archive.org/web/20070826100810/http://www.wizards.com:80/default.asp?x=mtgevent/ptcha06/t8decks and mtg.wiki 2006 Pro Tour Charleston/Decks; places 5-8 from Wizards 'Top 25 Teams' decks"
   }
  ],
  "decks": [
   {
-   "player": "D-25",
-   "placing": 3,
+   "player": "Tomohiro Kaji",
+   "placing": 1,
    "archetype": null,
    "format": "Decks",
    "title": "Tomohiro Kaji's deck",
@@ -172,22 +180,3369 @@
    "fidelity": "complete",
    "family": null,
    "family_source": "keyword",
-   "player_id": "d-25"
+   "player_id": "tomohiro-kaji"
+  },
+  {
+   "player": "Shota Yasooka",
+   "placing": 1,
+   "archetype": null,
+   "format": "Decks",
+   "title": "Shota Yasooka's deck",
+   "main": [
+    [
+     3,
+     "02520741-d7f0-46e6-acbe-010b65fc24c0",
+     "Angel of Despair"
+    ],
+    [
+     4,
+     "74fedfc4-3eb7-4845-9d3e-9d5243a0062a",
+     "Court Hussar"
+    ],
+    [
+     3,
+     "1f8d4d5f-e82f-45f3-823e-1bb6b536eb18",
+     "Grand Arbiter Augustin IV"
+    ],
+    [
+     2,
+     "cd201ded-cfaf-4a51-9fcc-6a61b3c910b0",
+     "Convolute"
+    ],
+    [
+     3,
+     "faa01ed1-ccfa-4e58-951f-cd81f9068027",
+     "Mortify"
+    ],
+    [
+     1,
+     "fa43d688-99de-4774-ac2d-2d01866eef58",
+     "Overrule"
+    ],
+    [
+     4,
+     "d71cd08e-3e84-41ff-b9db-9e343c0af6b4",
+     "Remand"
+    ],
+    [
+     3,
+     "ec45caf7-2051-463d-bf70-3dda671d6ce2",
+     "Swift Silence"
+    ],
+    [
+     4,
+     "a40bebe3-6f00-4754-9f70-351055e3b524",
+     "Trial // Error"
+    ],
+    [
+     4,
+     "7d881c57-0bd9-4c57-aa4a-b10808b86143",
+     "Dimir Signet"
+    ],
+    [
+     1,
+     "a9ff368b-5208-4ada-bb99-eccbf8eaea28",
+     "Debtors' Knell"
+    ],
+    [
+     4,
+     "f947808c-a1cc-41ea-9d06-e1279a0da527",
+     "Compulsive Research"
+    ],
+    [
+     1,
+     "89c5dec1-cefe-4ce3-a9df-b5cb9fa73b35",
+     "Twisted Justice"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "189fc8f4-17ac-4f1d-82c8-8401445bdaf4",
+     "Azorius Chancery"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     1,
+     "37ff5ba6-0763-4c73-85bf-66856e67b8f3",
+     "Prahv, Spires of Order"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "2b2d76f5-4c9b-49dc-b202-68095e2d9b29",
+     "Faith's Fetters"
+    ],
+    [
+     2,
+     "56b69e46-a1e4-4545-99e2-ee4385b7e429",
+     "Keening Banshee"
+    ],
+    [
+     1,
+     "444dea65-9be7-4b64-afd1-eebe44b285be",
+     "Moonlight Bargain"
+    ],
+    [
+     2,
+     "f7dcb605-c48e-4e21-86e2-0d0bd4bd2ec7",
+     "Muse Vessel"
+    ],
+    [
+     1,
+     "9a53ef0d-8e29-4128-9cc4-fbdd3e4fdb84",
+     "Nightmare Void"
+    ],
+    [
+     2,
+     "3620ef25-d9e2-4460-b25f-592ff7df681b",
+     "Orzhov Pontiff"
+    ],
+    [
+     3,
+     "38877c68-b69b-4ee1-8e8f-5137a184a8f7",
+     "Spell Snare"
+    ],
+    [
+     2,
+     "97f11aed-7a5c-4a14-8c2c-5c230c1f05b4",
+     "Wit's End"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2006_Pro_Tour_Charleston/Decks#Seat_B:_Shota_Yasooka",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "shota-yasooka"
+  },
+  {
+   "player": "Tomoharu Saito",
+   "placing": 1,
+   "archetype": null,
+   "format": "Decks",
+   "title": "Tomoharu Saito's deck",
+   "main": [
+    [
+     4,
+     "2068185c-1b50-47d0-aa3f-bf505d199428",
+     "Dark Confidant"
+    ],
+    [
+     4,
+     "c590c1bd-430c-4515-9343-ba818c02bc5f",
+     "Giant Solifuge"
+    ],
+    [
+     4,
+     "0d80caeb-d2c2-4d0a-b903-dea170fee2cf",
+     "Lyzolda, the Blood Witch"
+    ],
+    [
+     4,
+     "650949ca-609b-46c5-bc6b-6f782cdcb6d2",
+     "Rakdos Guildmage"
+    ],
+    [
+     4,
+     "61178a6c-70b7-447d-87ee-a8d9369c3d15",
+     "Skyknight Legionnaire"
+    ],
+    [
+     4,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     4,
+     "2554a591-8592-4a9f-a4dc-eb9a7e6dc3eb",
+     "Hit // Run"
+    ],
+    [
+     4,
+     "314a5c76-1a68-433b-a383-1834400254a8",
+     "Demonfire"
+    ],
+    [
+     2,
+     "41c84665-1f99-40ab-aaca-1188649eb263",
+     "Boros Signet"
+    ],
+    [
+     3,
+     "348a345e-4639-41ca-b015-a5d43459eb64",
+     "Seal of Fire"
+    ],
+    [
+     5,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     2,
+     "8fa3ac81-3dfe-4565-be99-5554f7597b4b",
+     "Boros Garrison"
+    ],
+    [
+     4,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "e57d90ad-2f54-46ca-8237-aa383353a0de",
+     "Char"
+    ],
+    [
+     2,
+     "3620ef25-d9e2-4460-b25f-592ff7df681b",
+     "Orzhov Pontiff"
+    ],
+    [
+     3,
+     "814f06aa-b48e-4c7f-b4cd-595d89176d0e",
+     "Rise // Fall"
+    ],
+    [
+     1,
+     "348a345e-4639-41ca-b015-a5d43459eb64",
+     "Seal of Fire"
+    ],
+    [
+     1,
+     "7ed8a69b-fba0-4d4d-98b2-311a92373669",
+     "Skeletal Vampire"
+    ],
+    [
+     4,
+     "a4c6f546-ad58-41ba-aadd-724958cd4611",
+     "Sunhome Enforcer"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2006_Pro_Tour_Charleston/Decks#Seat_C:_Tomoharu_Saito",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "tomoharu-saito"
+  },
+  {
+   "player": "Celso Zampere",
+   "placing": 2,
+   "archetype": null,
+   "format": "Decks",
+   "title": "Celso Zampere's deck",
+   "main": [
+    [
+     4,
+     "bddf5e9a-7c41-45a8-8fa1-18093c408e15",
+     "Carven Caryatid"
+    ],
+    [
+     4,
+     "e5c48c6d-a7bf-45b3-b48c-dc884d49c5f7",
+     "Simic Sky Swallower"
+    ],
+    [
+     1,
+     "7ed8a69b-fba0-4d4d-98b2-311a92373669",
+     "Skeletal Vampire"
+    ],
+    [
+     3,
+     "a82c3860-4dd6-4ffd-aa8f-ab8df687db6c",
+     "Last Gasp"
+    ],
+    [
+     4,
+     "9b271430-f53d-42d6-a547-2f286dd9bcb6",
+     "Putrefy"
+    ],
+    [
+     4,
+     "d71cd08e-3e84-41ff-b9db-9e343c0af6b4",
+     "Remand"
+    ],
+    [
+     4,
+     "c4851768-e210-4aaf-935e-715942e198f9",
+     "Voidslime"
+    ],
+    [
+     4,
+     "f947808c-a1cc-41ea-9d06-e1279a0da527",
+     "Compulsive Research"
+    ],
+    [
+     3,
+     "f074c0d0-8455-484d-ae75-820fdfbc4740",
+     "Ribbons of Night"
+    ],
+    [
+     4,
+     "9abe09fb-17ab-41e8-9d89-1467ed62f87b",
+     "Rolling Spoil"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "1b301478-b14f-4ef8-94e6-9647d582eabe",
+     "Golgari Rot Farm"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     2,
+     "046f5783-cc7b-416a-8cf6-2bcef9c2cc1a",
+     "Simic Growth Chamber"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "64446130-46d0-4129-a718-ed6a04218100",
+     "Darkblast"
+    ],
+    [
+     1,
+     "a82c3860-4dd6-4ffd-aa8f-ab8df687db6c",
+     "Last Gasp"
+    ],
+    [
+     4,
+     "8c1ea1a5-5966-4d14-8361-ffc6a8d1bd79",
+     "Plaxcaster Frogling"
+    ],
+    [
+     2,
+     "a40bebe3-6f00-4754-9f70-351055e3b524",
+     "Trial // Error"
+    ],
+    [
+     4,
+     "62204fac-a367-475c-bfb9-80a87af2d2f1",
+     "Vinelasher Kudzu"
+    ],
+    [
+     2,
+     "97f11aed-7a5c-4a14-8c2c-5c230c1f05b4",
+     "Wit's End"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2006_Pro_Tour_Charleston/Decks#Seat_A:_Celso_Zampere",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "celso-zampere"
+  },
+  {
+   "player": "Willy Edel",
+   "placing": 2,
+   "archetype": null,
+   "format": "Decks",
+   "title": "Willy Edel's deck",
+   "main": [
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "8593e899-8e6f-4d40-96ab-98788b3d9486",
+     "Burning-Tree Shaman"
+    ],
+    [
+     4,
+     "2df404eb-fbfb-4902-b52b-71225b898dd4",
+     "Loxodon Hierarch"
+    ],
+    [
+     4,
+     "77275fc5-5f70-4d7f-938e-f32b5c19c532",
+     "Rumbling Slum"
+    ],
+    [
+     4,
+     "8fbdca3a-7aa3-4b5a-98d7-9168856045ac",
+     "Selesnya Guildmage"
+    ],
+    [
+     4,
+     "a35c2e20-eb90-4132-b65f-be1fcb569819",
+     "Watchwolf"
+    ],
+    [
+     2,
+     "8e862a8e-7954-43ad-9bc0-09ce7b9859f0",
+     "Bathe in Light"
+    ],
+    [
+     4,
+     "e57d90ad-2f54-46ca-8237-aa383353a0de",
+     "Char"
+    ],
+    [
+     4,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     2,
+     "314a5c76-1a68-433b-a383-1834400254a8",
+     "Demonfire"
+    ],
+    [
+     2,
+     "d1421070-a3cc-4af3-bf91-0f97372f4161",
+     "Sunforger"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "8fa3ac81-3dfe-4565-be99-5554f7597b4b",
+     "Boros Garrison"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     1,
+     "00ef1c55-dea1-4564-bd57-66de86cba4df",
+     "Selesnya Sanctuary"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "8e862a8e-7954-43ad-9bc0-09ce7b9859f0",
+     "Bathe in Light"
+    ],
+    [
+     2,
+     "2b2d76f5-4c9b-49dc-b202-68095e2d9b29",
+     "Faith's Fetters"
+    ],
+    [
+     4,
+     "c590c1bd-430c-4515-9343-ba818c02bc5f",
+     "Giant Solifuge"
+    ],
+    [
+     1,
+     "a9367efe-82f2-43e4-9692-205567be6a0c",
+     "Leave No Trace"
+    ],
+    [
+     3,
+     "a01071c5-aca5-4faa-8a8a-30b50b642f42",
+     "Parallectric Feedback"
+    ],
+    [
+     4,
+     "5268518e-7631-4149-8eea-c2475b9b14df",
+     "Savage Twister"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2006_Pro_Tour_Charleston/Decks#Seat_B:_Willy_Edel",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "willy-edel"
+  },
+  {
+   "player": "Paulo Vitor Damo da Rosa",
+   "placing": 2,
+   "archetype": "Orzhov Midrange",
+   "format": "Decks",
+   "title": "Paulo Vitor Damo da Rosa's Orzhov Midrange deck",
+   "main": [
+    [
+     3,
+     "c171065f-7947-4161-a481-1ea2d3ce8422",
+     "Belfry Spirit"
+    ],
+    [
+     4,
+     "2068185c-1b50-47d0-aa3f-bf505d199428",
+     "Dark Confidant"
+    ],
+    [
+     4,
+     "2ba16e4d-2de7-4906-801a-4ba2b90b5050",
+     "Ghost Council of Orzhova"
+    ],
+    [
+     4,
+     "3620ef25-d9e2-4460-b25f-592ff7df681b",
+     "Orzhov Pontiff"
+    ],
+    [
+     4,
+     "d6912f52-e478-4cc6-a34c-67e372abc4fa",
+     "Plagued Rusalka"
+    ],
+    [
+     3,
+     "7ed8a69b-fba0-4d4d-98b2-311a92373669",
+     "Skeletal Vampire"
+    ],
+    [
+     3,
+     "8191342b-b25e-4c4d-8f69-aee662148ff4",
+     "Teysa, Orzhov Scion"
+    ],
+    [
+     4,
+     "faa01ed1-ccfa-4e58-951f-cd81f9068027",
+     "Mortify"
+    ],
+    [
+     4,
+     "28a972a6-cf67-4ee3-aa91-f7b2549f6c48",
+     "Castigate"
+    ],
+    [
+     3,
+     "de3dcb5d-775a-479f-99f5-d1883ed9b1b5",
+     "Orzhov Signet"
+    ],
+    [
+     2,
+     "2b2d76f5-4c9b-49dc-b202-68095e2d9b29",
+     "Faith's Fetters"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     4,
+     "aa00ae0b-7c0f-427e-8102-ce0e2a6af5df",
+     "Orzhov Basilica"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "1fd5e5e7-f23d-4891-86c4-268195ea09fc",
+     "Bottled Cloister"
+    ],
+    [
+     4,
+     "94dc9937-91e3-4c38-a544-c1cdb6989222",
+     "Brain Pry"
+    ],
+    [
+     4,
+     "377d31b5-0a48-4d5b-91bd-b5a62d4f7899",
+     "Condemn"
+    ],
+    [
+     2,
+     "64446130-46d0-4129-a718-ed6a04218100",
+     "Darkblast"
+    ],
+    [
+     2,
+     "9a53ef0d-8e29-4128-9cc4-fbdd3e4fdb84",
+     "Nightmare Void"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2006_Pro_Tour_Charleston/Decks#Seat_C:_Paulo_Vitor_Damo_da_Rosa",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "midrange",
+   "family_source": "keyword",
+   "player_id": "paulo-vitor-damo-da-rosa"
+  },
+  {
+   "player": "Chikara Nakajima",
+   "placing": 3,
+   "archetype": null,
+   "format": "Decks",
+   "title": "Chikara Nakajima's deck",
+   "main": [
+    [
+     2,
+     "b9e53414-c21f-4479-b8c1-8b36c3e6e006",
+     "Civic Wayfinder"
+    ],
+    [
+     4,
+     "d0b17b41-bf8e-4ffd-9301-8db745b01112",
+     "Helldozer"
+    ],
+    [
+     4,
+     "63dd611e-1c36-4e5d-ba45-87c7f629cd54",
+     "Rakdos Pit Dragon"
+    ],
+    [
+     4,
+     "77275fc5-5f70-4d7f-938e-f32b5c19c532",
+     "Rumbling Slum"
+    ],
+    [
+     4,
+     "2554a591-8592-4a9f-a4dc-eb9a7e6dc3eb",
+     "Hit // Run"
+    ],
+    [
+     4,
+     "0a1b0910-3b0c-4aa3-b47f-8eb069122743",
+     "Wrecking Ball"
+    ],
+    [
+     4,
+     "314a5c76-1a68-433b-a383-1834400254a8",
+     "Demonfire"
+    ],
+    [
+     4,
+     "b1d2519e-7340-4ea4-a62e-cf0740d4e57a",
+     "Wreak Havoc"
+    ],
+    [
+     4,
+     "1cf51f50-24e4-48d0-95b3-1dad3ffa4bf5",
+     "Golgari Signet"
+    ],
+    [
+     4,
+     "3adb7681-977f-4a32-9ec8-51481b958268",
+     "Rakdos Signet"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     1,
+     "1b301478-b14f-4ef8-94e6-9647d582eabe",
+     "Golgari Rot Farm"
+    ],
+    [
+     1,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "0a023964-2905-4928-9c3e-dc63e6ebd218",
+     "Rakdos Carnarium"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "8593e899-8e6f-4d40-96ab-98788b3d9486",
+     "Burning-Tree Shaman"
+    ],
+    [
+     2,
+     "de47a1e8-9c69-4af6-9d72-1bdd41352b32",
+     "Indrik Stomphowler"
+    ],
+    [
+     2,
+     "9a53ef0d-8e29-4128-9cc4-fbdd3e4fdb84",
+     "Nightmare Void"
+    ],
+    [
+     4,
+     "5268518e-7631-4149-8eea-c2475b9b14df",
+     "Savage Twister"
+    ],
+    [
+     3,
+     "348a345e-4639-41ca-b015-a5d43459eb64",
+     "Seal of Fire"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2006_Pro_Tour_Charleston/Decks#Seat_A:_Chikara_Nakajima",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "chikara-nakajima"
+  },
+  {
+   "player": "Ryuichi Arita",
+   "placing": 3,
+   "archetype": null,
+   "format": "Decks",
+   "title": "Ryuichi Arita's deck",
+   "main": [
+    [
+     3,
+     "74fedfc4-3eb7-4845-9d3e-9d5243a0062a",
+     "Court Hussar"
+    ],
+    [
+     3,
+     "1f8d4d5f-e82f-45f3-823e-1bb6b536eb18",
+     "Grand Arbiter Augustin IV"
+    ],
+    [
+     4,
+     "959acb66-84ca-4535-bca2-ad591895735e",
+     "Niv-Mizzet, the Firemind"
+    ],
+    [
+     1,
+     "d6b6c27e-8028-49b1-90c6-ae0907159f85",
+     "Windreaver"
+    ],
+    [
+     3,
+     "cd201ded-cfaf-4a51-9fcc-6a61b3c910b0",
+     "Convolute"
+    ],
+    [
+     4,
+     "07b222d7-24f2-4994-9004-ff6672ebe161",
+     "Electrolyze"
+    ],
+    [
+     3,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     2,
+     "fa43d688-99de-4774-ac2d-2d01866eef58",
+     "Overrule"
+    ],
+    [
+     4,
+     "d71cd08e-3e84-41ff-b9db-9e343c0af6b4",
+     "Remand"
+    ],
+    [
+     2,
+     "b1f2b26c-91b2-4f3c-9f48-6429ec3fde48",
+     "Repeal"
+    ],
+    [
+     1,
+     "ec45caf7-2051-463d-bf70-3dda671d6ce2",
+     "Swift Silence"
+    ],
+    [
+     4,
+     "f947808c-a1cc-41ea-9d06-e1279a0da527",
+     "Compulsive Research"
+    ],
+    [
+     2,
+     "60e95faf-1496-4298-9588-52b50b05fc6b",
+     "Razia's Purification"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     5,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "189fc8f4-17ac-4f1d-82c8-8401445bdaf4",
+     "Azorius Chancery"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     2,
+     "1cb9d94a-3039-4f2e-8fcc-6996f9a45f74",
+     "Izzet Boilerworks"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     1,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "a9002245-0f33-48cb-96d3-fde884236eb5",
+     "Absolver Thrull"
+    ],
+    [
+     4,
+     "c590c1bd-430c-4515-9343-ba818c02bc5f",
+     "Giant Solifuge"
+    ],
+    [
+     2,
+     "7c3171da-7a95-4f8e-ba30-c31af21c1828",
+     "Goblin Flectomancer"
+    ],
+    [
+     1,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     2,
+     "82922f3a-a444-49cf-b136-f30a3c85f791",
+     "Odds // Ends"
+    ],
+    [
+     1,
+     "348a345e-4639-41ca-b015-a5d43459eb64",
+     "Seal of Fire"
+    ],
+    [
+     2,
+     "1602f8c7-fe00-4bc9-b4fc-b26b7223ac75",
+     "Smash"
+    ],
+    [
+     1,
+     "ec45caf7-2051-463d-bf70-3dda671d6ce2",
+     "Swift Silence"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2006_Pro_Tour_Charleston/Decks#Seat_B:_Ryuichi_Arita",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "ryuichi-arita"
+  },
+  {
+   "player": "Kazuya Mitamura",
+   "placing": 3,
+   "archetype": null,
+   "format": "Decks",
+   "title": "Kazuya Mitamura's deck",
+   "main": [
+    [
+     4,
+     "02520741-d7f0-46e6-acbe-010b65fc24c0",
+     "Angel of Despair"
+    ],
+    [
+     4,
+     "bddf5e9a-7c41-45a8-8fa1-18093c408e15",
+     "Carven Caryatid"
+    ],
+    [
+     2,
+     "9d954def-0045-4860-b154-cb64b6835fe0",
+     "Grave-Shell Scarab"
+    ],
+    [
+     4,
+     "2df404eb-fbfb-4902-b52b-71225b898dd4",
+     "Loxodon Hierarch"
+    ],
+    [
+     2,
+     "7ed8a69b-fba0-4d4d-98b2-311a92373669",
+     "Skeletal Vampire"
+    ],
+    [
+     1,
+     "21ea9501-9a0f-43a3-a2cc-e9648325c45e",
+     "Woebringer Demon"
+    ],
+    [
+     1,
+     "b63dad39-4dd5-4340-953e-b05df1a3c776",
+     "Congregation at Dawn"
+    ],
+    [
+     4,
+     "9b271430-f53d-42d6-a547-2f286dd9bcb6",
+     "Putrefy"
+    ],
+    [
+     4,
+     "28a972a6-cf67-4ee3-aa91-f7b2549f6c48",
+     "Castigate"
+    ],
+    [
+     4,
+     "495e52e6-4c2b-4574-9474-eadbdcc8b4ac",
+     "Farseek"
+    ],
+    [
+     4,
+     "9abe09fb-17ab-41e8-9d89-1467ed62f87b",
+     "Rolling Spoil"
+    ],
+    [
+     2,
+     "de3dcb5d-775a-479f-99f5-d1883ed9b1b5",
+     "Orzhov Signet"
+    ],
+    [
+     1,
+     "a9ff368b-5208-4ada-bb99-eccbf8eaea28",
+     "Debtors' Knell"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     1,
+     "1b301478-b14f-4ef8-94e6-9647d582eabe",
+     "Golgari Rot Farm"
+    ],
+    [
+     2,
+     "aa00ae0b-7c0f-427e-8102-ce0e2a6af5df",
+     "Orzhov Basilica"
+    ],
+    [
+     3,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "00ef1c55-dea1-4564-bd57-66de86cba4df",
+     "Selesnya Sanctuary"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     2,
+     "88fb9e82-28b9-4275-a1e2-cb3a9bfda127",
+     "Vitu-Ghazi, the City-Tree"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "8df1cbbc-87fc-4948-b224-9175b9f396d9",
+     "Caustic Rain"
+    ],
+    [
+     2,
+     "c3df3574-c4da-415f-a56b-807ed8e41d73",
+     "Crime // Punishment"
+    ],
+    [
+     1,
+     "de47a1e8-9c69-4af6-9d72-1bdd41352b32",
+     "Indrik Stomphowler"
+    ],
+    [
+     4,
+     "a82c3860-4dd6-4ffd-aa8f-ab8df687db6c",
+     "Last Gasp"
+    ],
+    [
+     1,
+     "faa01ed1-ccfa-4e58-951f-cd81f9068027",
+     "Mortify"
+    ],
+    [
+     1,
+     "7ed8a69b-fba0-4d4d-98b2-311a92373669",
+     "Skeletal Vampire"
+    ],
+    [
+     2,
+     "21ea9501-9a0f-43a3-a2cc-e9648325c45e",
+     "Woebringer Demon"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2006_Pro_Tour_Charleston/Decks#Seat_C:_Kazuya_Mitamura",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "kazuya-mitamura"
+  },
+  {
+   "player": "Chris McDaniel",
+   "placing": 4,
+   "archetype": null,
+   "format": "Decks",
+   "title": "Chris McDaniel's deck",
+   "main": [
+    [
+     3,
+     "02520741-d7f0-46e6-acbe-010b65fc24c0",
+     "Angel of Despair"
+    ],
+    [
+     1,
+     "9d954def-0045-4860-b154-cb64b6835fe0",
+     "Grave-Shell Scarab"
+    ],
+    [
+     4,
+     "2df404eb-fbfb-4902-b52b-71225b898dd4",
+     "Loxodon Hierarch"
+    ],
+    [
+     3,
+     "7ed8a69b-fba0-4d4d-98b2-311a92373669",
+     "Skeletal Vampire"
+    ],
+    [
+     1,
+     "21ea9501-9a0f-43a3-a2cc-e9648325c45e",
+     "Woebringer Demon"
+    ],
+    [
+     2,
+     "b63dad39-4dd5-4340-953e-b05df1a3c776",
+     "Congregation at Dawn"
+    ],
+    [
+     4,
+     "9b271430-f53d-42d6-a547-2f286dd9bcb6",
+     "Putrefy"
+    ],
+    [
+     4,
+     "c3df3574-c4da-415f-a56b-807ed8e41d73",
+     "Crime // Punishment"
+    ],
+    [
+     4,
+     "495e52e6-4c2b-4574-9474-eadbdcc8b4ac",
+     "Farseek"
+    ],
+    [
+     4,
+     "9abe09fb-17ab-41e8-9d89-1467ed62f87b",
+     "Rolling Spoil"
+    ],
+    [
+     2,
+     "1cf51f50-24e4-48d0-95b3-1dad3ffa4bf5",
+     "Golgari Signet"
+    ],
+    [
+     2,
+     "de3dcb5d-775a-479f-99f5-d1883ed9b1b5",
+     "Orzhov Signet"
+    ],
+    [
+     1,
+     "1436dd81-496e-42a5-b210-fb5b9cdf073f",
+     "Selesnya Signet"
+    ],
+    [
+     2,
+     "a9ff368b-5208-4ada-bb99-eccbf8eaea28",
+     "Debtors' Knell"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     2,
+     "1b301478-b14f-4ef8-94e6-9647d582eabe",
+     "Golgari Rot Farm"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     2,
+     "00ef1c55-dea1-4564-bd57-66de86cba4df",
+     "Selesnya Sanctuary"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "bddf5e9a-7c41-45a8-8fa1-18093c408e15",
+     "Carven Caryatid"
+    ],
+    [
+     4,
+     "28a972a6-cf67-4ee3-aa91-f7b2549f6c48",
+     "Castigate"
+    ],
+    [
+     1,
+     "9d954def-0045-4860-b154-cb64b6835fe0",
+     "Grave-Shell Scarab"
+    ],
+    [
+     2,
+     "faa01ed1-ccfa-4e58-951f-cd81f9068027",
+     "Mortify"
+    ],
+    [
+     3,
+     "9a53ef0d-8e29-4128-9cc4-fbdd3e4fdb84",
+     "Nightmare Void"
+    ],
+    [
+     1,
+     "21ea9501-9a0f-43a3-a2cc-e9648325c45e",
+     "Woebringer Demon"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2006_Pro_Tour_Charleston/Decks#Seat_A:_Chris_McDaniel",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "chris-mcdaniel"
+  },
+  {
+   "player": "Gadiel Szleifer",
+   "placing": 4,
+   "archetype": null,
+   "format": "Decks",
+   "title": "Gadiel Szleifer's deck",
+   "main": [
+    [
+     3,
+     "e5c48c6d-a7bf-45b3-b48c-dc884d49c5f7",
+     "Simic Sky Swallower"
+    ],
+    [
+     4,
+     "07b222d7-24f2-4994-9004-ff6672ebe161",
+     "Electrolyze"
+    ],
+    [
+     4,
+     "0826cf7d-7ccc-459b-a92f-29dc169628f8",
+     "Muddle the Mixture"
+    ],
+    [
+     4,
+     "d71cd08e-3e84-41ff-b9db-9e343c0af6b4",
+     "Remand"
+    ],
+    [
+     1,
+     "fa38394b-6ac4-460c-ae3a-54d50037715b",
+     "Research // Development"
+    ],
+    [
+     4,
+     "c4851768-e210-4aaf-935e-715942e198f9",
+     "Voidslime"
+    ],
+    [
+     4,
+     "f947808c-a1cc-41ea-9d06-e1279a0da527",
+     "Compulsive Research"
+    ],
+    [
+     2,
+     "2037659f-2efe-4321-afaf-961bbec35e9e",
+     "Invoke the Firemind"
+    ],
+    [
+     3,
+     "5268518e-7631-4149-8eea-c2475b9b14df",
+     "Savage Twister"
+    ],
+    [
+     1,
+     "90ba0366-57ff-4dc4-a290-3925548129ce",
+     "Train of Thought"
+    ],
+    [
+     3,
+     "2fda4fe7-8b0c-489c-a000-6d358e614e34",
+     "Izzet Signet"
+    ],
+    [
+     4,
+     "44503105-3e13-408d-a44f-37d503c61d72",
+     "Simic Signet"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     2,
+     "657243dd-e479-4f4b-99d2-09b55d833a35",
+     "Gruul Turf"
+    ],
+    [
+     3,
+     "046f5783-cc7b-416a-8cf6-2bcef9c2cc1a",
+     "Simic Growth Chamber"
+    ],
+    [
+     3,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     3,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "6ee51134-c4ad-4101-8ce2-23dde9359cd4",
+     "Drift of Phantasms"
+    ],
+    [
+     1,
+     "ac8fba34-512c-4f24-999a-ab72f1ce4acb",
+     "Life from the Loam"
+    ],
+    [
+     1,
+     "79b978b8-44c8-4ca8-bdd5-10490145398d",
+     "Mimeofacture"
+    ],
+    [
+     2,
+     "959acb66-84ca-4535-bca2-ad591895735e",
+     "Niv-Mizzet, the Firemind"
+    ],
+    [
+     4,
+     "77275fc5-5f70-4d7f-938e-f32b5c19c532",
+     "Rumbling Slum"
+    ],
+    [
+     1,
+     "5268518e-7631-4149-8eea-c2475b9b14df",
+     "Savage Twister"
+    ],
+    [
+     1,
+     "e8f6caf4-4c6c-468a-9388-88c323ffe30b",
+     "Steamcore Weird"
+    ],
+    [
+     1,
+     "90ba0366-57ff-4dc4-a290-3925548129ce",
+     "Train of Thought"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2006_Pro_Tour_Charleston/Decks#Seat_B:_Gadiel_Szleifer",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "gadiel-szleifer"
+  },
+  {
+   "player": "John Pelcak",
+   "placing": 4,
+   "archetype": null,
+   "format": "Decks",
+   "title": "John Pelcak's deck",
+   "main": [
+    [
+     4,
+     "266c2f49-82eb-48e9-a7ea-e0da787fa40e",
+     "Boros Guildmage"
+    ],
+    [
+     3,
+     "6ac470a1-c2be-4971-a5ca-10bb189ebe4d",
+     "Frenzied Goblin"
+    ],
+    [
+     4,
+     "c590c1bd-430c-4515-9343-ba818c02bc5f",
+     "Giant Solifuge"
+    ],
+    [
+     4,
+     "a084b37a-bfb2-4dde-9faa-4c55ad894300",
+     "Mistral Charger"
+    ],
+    [
+     4,
+     "dd05fd8e-f25e-4b9e-b162-afea1b248282",
+     "Scorched Rusalka"
+    ],
+    [
+     4,
+     "61178a6c-70b7-447d-87ee-a8d9369c3d15",
+     "Skyknight Legionnaire"
+    ],
+    [
+     4,
+     "e57d90ad-2f54-46ca-8237-aa383353a0de",
+     "Char"
+    ],
+    [
+     4,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     3,
+     "314a5c76-1a68-433b-a383-1834400254a8",
+     "Demonfire"
+    ],
+    [
+     4,
+     "348a345e-4639-41ca-b015-a5d43459eb64",
+     "Seal of Fire"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     10,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "8fa3ac81-3dfe-4565-be99-5554f7597b4b",
+     "Boros Garrison"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "8e862a8e-7954-43ad-9bc0-09ce7b9859f0",
+     "Bathe in Light"
+    ],
+    [
+     3,
+     "1fd5e5e7-f23d-4891-86c4-268195ea09fc",
+     "Bottled Cloister"
+    ],
+    [
+     4,
+     "2b2d76f5-4c9b-49dc-b202-68095e2d9b29",
+     "Faith's Fetters"
+    ],
+    [
+     1,
+     "6ac470a1-c2be-4971-a5ca-10bb189ebe4d",
+     "Frenzied Goblin"
+    ],
+    [
+     1,
+     "39a4416f-9b40-432e-aeb6-cc7bf519b37a",
+     "Hunted Dragon"
+    ],
+    [
+     3,
+     "a01071c5-aca5-4faa-8a8a-30b50b642f42",
+     "Parallectric Feedback"
+    ],
+    [
+     1,
+     "a9f8344c-1705-4254-81d6-aa05e0c69c29",
+     "Sunhome, Fortress of the Legion"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2006_Pro_Tour_Charleston/Decks#Seat_C:_John_Pelcak",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "john-pelcak"
+  },
+  {
+   "player": "Simon Görtzen",
+   "placing": 5,
+   "archetype": null,
+   "format": "Team Block Constructed",
+   "title": "Simon Görtzen's deck",
+   "main": [
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     2,
+     "1cb9d94a-3039-4f2e-8fcc-6996f9a45f74",
+     "Izzet Boilerworks"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     2,
+     "189fc8f4-17ac-4f1d-82c8-8401445bdaf4",
+     "Azorius Chancery"
+    ],
+    [
+     1,
+     "37ff5ba6-0763-4c73-85bf-66856e67b8f3",
+     "Prahv, Spires of Order"
+    ],
+    [
+     4,
+     "74fedfc4-3eb7-4845-9d3e-9d5243a0062a",
+     "Court Hussar"
+    ],
+    [
+     4,
+     "837e4452-3002-41e3-890b-3d54b469e7b9",
+     "Firemane Angel"
+    ],
+    [
+     2,
+     "41c84665-1f99-40ab-aaca-1188649eb263",
+     "Boros Signet"
+    ],
+    [
+     2,
+     "e018773f-95b3-49a3-9674-6f04ddef2092",
+     "Azorius Signet"
+    ],
+    [
+     4,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     4,
+     "f947808c-a1cc-41ea-9d06-e1279a0da527",
+     "Compulsive Research"
+    ],
+    [
+     4,
+     "87bc0b1f-49ef-4c06-9049-2c148b467882",
+     "Copy Enchantment"
+    ],
+    [
+     3,
+     "cd201ded-cfaf-4a51-9fcc-6a61b3c910b0",
+     "Convolute"
+    ],
+    [
+     4,
+     "2b2d76f5-4c9b-49dc-b202-68095e2d9b29",
+     "Faith's Fetters"
+    ],
+    [
+     3,
+     "b7fde102-7b89-48c7-818c-bdf0eb33c2ee",
+     "Dream Leash"
+    ],
+    [
+     2,
+     "2037659f-2efe-4321-afaf-961bbec35e9e",
+     "Invoke the Firemind"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "041e2a01-3652-46c1-a9d1-d38ae7ee0551",
+     "Rain of Embers"
+    ],
+    [
+     1,
+     "b7fde102-7b89-48c7-818c-bdf0eb33c2ee",
+     "Dream Leash"
+    ],
+    [
+     4,
+     "377d31b5-0a48-4d5b-91bd-b5a62d4f7899",
+     "Condemn"
+    ],
+    [
+     4,
+     "60e59923-ecd9-457e-b772-693138e05ab2",
+     "Hide // Seek"
+    ],
+    [
+     3,
+     "f7dcb605-c48e-4e21-86e2-0d0bd4bd2ec7",
+     "Muse Vessel"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20070221062633/http://www.wizards.com:80/default.asp?x=mtgevent/ptcha06/decks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "simon-gortzen"
+  },
+  {
+   "player": "Harald Stein",
+   "placing": 5,
+   "archetype": null,
+   "format": "Team Block Constructed",
+   "title": "Harald Stein's deck",
+   "main": [
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     2,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     2,
+     "046f5783-cc7b-416a-8cf6-2bcef9c2cc1a",
+     "Simic Growth Chamber"
+    ],
+    [
+     1,
+     "1cb9d94a-3039-4f2e-8fcc-6996f9a45f74",
+     "Izzet Boilerworks"
+    ],
+    [
+     2,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "62204fac-a367-475c-bfb9-80a87af2d2f1",
+     "Vinelasher Kudzu"
+    ],
+    [
+     4,
+     "c744b5f4-fbcf-48b8-9d60-5e9c6ac297e0",
+     "Trygon Predator"
+    ],
+    [
+     4,
+     "8593e899-8e6f-4d40-96ab-98788b3d9486",
+     "Burning-Tree Shaman"
+    ],
+    [
+     4,
+     "c590c1bd-430c-4515-9343-ba818c02bc5f",
+     "Giant Solifuge"
+    ],
+    [
+     3,
+     "e5c48c6d-a7bf-45b3-b48c-dc884d49c5f7",
+     "Simic Sky Swallower"
+    ],
+    [
+     4,
+     "00d8efa6-a2d9-4249-8da7-b45173675329",
+     "Utopia Sprawl"
+    ],
+    [
+     4,
+     "d71cd08e-3e84-41ff-b9db-9e343c0af6b4",
+     "Remand"
+    ],
+    [
+     4,
+     "c4851768-e210-4aaf-935e-715942e198f9",
+     "Voidslime"
+    ],
+    [
+     4,
+     "314a5c76-1a68-433b-a383-1834400254a8",
+     "Demonfire"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e5c48c6d-a7bf-45b3-b48c-dc884d49c5f7",
+     "Simic Sky Swallower"
+    ],
+    [
+     4,
+     "5268518e-7631-4149-8eea-c2475b9b14df",
+     "Savage Twister"
+    ],
+    [
+     4,
+     "b1f2b26c-91b2-4f3c-9f48-6429ec3fde48",
+     "Repeal"
+    ],
+    [
+     1,
+     "041e2a01-3652-46c1-a9d1-d38ae7ee0551",
+     "Rain of Embers"
+    ],
+    [
+     3,
+     "77275fc5-5f70-4d7f-938e-f32b5c19c532",
+     "Rumbling Slum"
+    ],
+    [
+     2,
+     "36780340-824d-420b-b41b-182f88d944de",
+     "Plaxmanta"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20070221062633/http://www.wizards.com:80/default.asp?x=mtgevent/ptcha06/decks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "harald-stein"
+  },
+  {
+   "player": "Simon Hockwin",
+   "placing": 5,
+   "archetype": null,
+   "format": "Team Block Constructed",
+   "title": "Simon Hockwin's deck",
+   "main": [
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     2,
+     "1b301478-b14f-4ef8-94e6-9647d582eabe",
+     "Golgari Rot Farm"
+    ],
+    [
+     1,
+     "00ef1c55-dea1-4564-bd57-66de86cba4df",
+     "Selesnya Sanctuary"
+    ],
+    [
+     1,
+     "aa00ae0b-7c0f-427e-8102-ce0e2a6af5df",
+     "Orzhov Basilica"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     4,
+     "b9e53414-c21f-4479-b8c1-8b36c3e6e006",
+     "Civic Wayfinder"
+    ],
+    [
+     3,
+     "bddf5e9a-7c41-45a8-8fa1-18093c408e15",
+     "Carven Caryatid"
+    ],
+    [
+     4,
+     "2df404eb-fbfb-4902-b52b-71225b898dd4",
+     "Loxodon Hierarch"
+    ],
+    [
+     1,
+     "7ed8a69b-fba0-4d4d-98b2-311a92373669",
+     "Skeletal Vampire"
+    ],
+    [
+     1,
+     "d0b17b41-bf8e-4ffd-9301-8db745b01112",
+     "Helldozer"
+    ],
+    [
+     4,
+     "02520741-d7f0-46e6-acbe-010b65fc24c0",
+     "Angel of Despair"
+    ],
+    [
+     4,
+     "495e52e6-4c2b-4574-9474-eadbdcc8b4ac",
+     "Farseek"
+    ],
+    [
+     3,
+     "faa01ed1-ccfa-4e58-951f-cd81f9068027",
+     "Mortify"
+    ],
+    [
+     2,
+     "9b271430-f53d-42d6-a547-2f286dd9bcb6",
+     "Putrefy"
+    ],
+    [
+     2,
+     "b63dad39-4dd5-4340-953e-b05df1a3c776",
+     "Congregation at Dawn"
+    ],
+    [
+     4,
+     "9abe09fb-17ab-41e8-9d89-1467ed62f87b",
+     "Rolling Spoil"
+    ],
+    [
+     4,
+     "c3df3574-c4da-415f-a56b-807ed8e41d73",
+     "Crime // Punishment"
+    ],
+    [
+     1,
+     "a9ff368b-5208-4ada-bb99-eccbf8eaea28",
+     "Debtors' Knell"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "faa01ed1-ccfa-4e58-951f-cd81f9068027",
+     "Mortify"
+    ],
+    [
+     2,
+     "9b271430-f53d-42d6-a547-2f286dd9bcb6",
+     "Putrefy"
+    ],
+    [
+     1,
+     "bddf5e9a-7c41-45a8-8fa1-18093c408e15",
+     "Carven Caryatid"
+    ],
+    [
+     1,
+     "3620ef25-d9e2-4460-b25f-592ff7df681b",
+     "Orzhov Pontiff"
+    ],
+    [
+     3,
+     "bb0d89e7-4ae6-4ac2-a0e6-51ab08226069",
+     "Moratorium Stone"
+    ],
+    [
+     4,
+     "28a972a6-cf67-4ee3-aa91-f7b2549f6c48",
+     "Castigate"
+    ],
+    [
+     3,
+     "9a53ef0d-8e29-4128-9cc4-fbdd3e4fdb84",
+     "Nightmare Void"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20070221062633/http://www.wizards.com:80/default.asp?x=mtgevent/ptcha06/decks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "simon-hockwin"
+  },
+  {
+   "player": "David Brucker",
+   "placing": 6,
+   "archetype": null,
+   "format": "Team Block Constructed",
+   "title": "David Brucker's deck",
+   "main": [
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "00ef1c55-dea1-4564-bd57-66de86cba4df",
+     "Selesnya Sanctuary"
+    ],
+    [
+     1,
+     "aa00ae0b-7c0f-427e-8102-ce0e2a6af5df",
+     "Orzhov Basilica"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     4,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     2,
+     "7ed8a69b-fba0-4d4d-98b2-311a92373669",
+     "Skeletal Vampire"
+    ],
+    [
+     4,
+     "02520741-d7f0-46e6-acbe-010b65fc24c0",
+     "Angel of Despair"
+    ],
+    [
+     4,
+     "8fbdca3a-7aa3-4b5a-98d7-9168856045ac",
+     "Selesnya Guildmage"
+    ],
+    [
+     4,
+     "a35c2e20-eb90-4132-b65f-be1fcb569819",
+     "Watchwolf"
+    ],
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "2df404eb-fbfb-4902-b52b-71225b898dd4",
+     "Loxodon Hierarch"
+    ],
+    [
+     1,
+     "3620ef25-d9e2-4460-b25f-592ff7df681b",
+     "Orzhov Pontiff"
+    ],
+    [
+     2,
+     "b63dad39-4dd5-4340-953e-b05df1a3c776",
+     "Congregation at Dawn"
+    ],
+    [
+     1,
+     "9b271430-f53d-42d6-a547-2f286dd9bcb6",
+     "Putrefy"
+    ],
+    [
+     2,
+     "faa01ed1-ccfa-4e58-951f-cd81f9068027",
+     "Mortify"
+    ],
+    [
+     4,
+     "9abe09fb-17ab-41e8-9d89-1467ed62f87b",
+     "Rolling Spoil"
+    ],
+    [
+     4,
+     "495e52e6-4c2b-4574-9474-eadbdcc8b4ac",
+     "Farseek"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "9b271430-f53d-42d6-a547-2f286dd9bcb6",
+     "Putrefy"
+    ],
+    [
+     1,
+     "faa01ed1-ccfa-4e58-951f-cd81f9068027",
+     "Mortify"
+    ],
+    [
+     1,
+     "3620ef25-d9e2-4460-b25f-592ff7df681b",
+     "Orzhov Pontiff"
+    ],
+    [
+     3,
+     "28a972a6-cf67-4ee3-aa91-f7b2549f6c48",
+     "Castigate"
+    ],
+    [
+     3,
+     "9a53ef0d-8e29-4128-9cc4-fbdd3e4fdb84",
+     "Nightmare Void"
+    ],
+    [
+     3,
+     "1fd5e5e7-f23d-4891-86c4-268195ea09fc",
+     "Bottled Cloister"
+    ],
+    [
+     2,
+     "2b2d76f5-4c9b-49dc-b202-68095e2d9b29",
+     "Faith's Fetters"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20070221062633/http://www.wizards.com:80/default.asp?x=mtgevent/ptcha06/decks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "david-brucker"
+  },
+  {
+   "player": "Sebastian Aljiaj",
+   "placing": 6,
+   "archetype": null,
+   "format": "Team Block Constructed",
+   "title": "Sebastian Aljiaj's deck",
+   "main": [
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     2,
+     "1cb9d94a-3039-4f2e-8fcc-6996f9a45f74",
+     "Izzet Boilerworks"
+    ],
+    [
+     4,
+     "8fa3ac81-3dfe-4565-be99-5554f7597b4b",
+     "Boros Garrison"
+    ],
+    [
+     2,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     3,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "837e4452-3002-41e3-890b-3d54b469e7b9",
+     "Firemane Angel"
+    ],
+    [
+     4,
+     "74fedfc4-3eb7-4845-9d3e-9d5243a0062a",
+     "Court Hussar"
+    ],
+    [
+     2,
+     "2b2d76f5-4c9b-49dc-b202-68095e2d9b29",
+     "Faith's Fetters"
+    ],
+    [
+     1,
+     "b1f2b26c-91b2-4f3c-9f48-6429ec3fde48",
+     "Repeal"
+    ],
+    [
+     1,
+     "f947808c-a1cc-41ea-9d06-e1279a0da527",
+     "Compulsive Research"
+    ],
+    [
+     2,
+     "90ba0366-57ff-4dc4-a290-3925548129ce",
+     "Train of Thought"
+    ],
+    [
+     2,
+     "0826cf7d-7ccc-459b-a92f-29dc169628f8",
+     "Muddle the Mixture"
+    ],
+    [
+     2,
+     "07b222d7-24f2-4994-9004-ff6672ebe161",
+     "Electrolyze"
+    ],
+    [
+     1,
+     "041e2a01-3652-46c1-a9d1-d38ae7ee0551",
+     "Rain of Embers"
+    ],
+    [
+     1,
+     "314a5c76-1a68-433b-a383-1834400254a8",
+     "Demonfire"
+    ],
+    [
+     2,
+     "2037659f-2efe-4321-afaf-961bbec35e9e",
+     "Invoke the Firemind"
+    ],
+    [
+     3,
+     "82922f3a-a444-49cf-b136-f30a3c85f791",
+     "Odds // Ends"
+    ],
+    [
+     4,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     2,
+     "2fda4fe7-8b0c-489c-a000-6d358e614e34",
+     "Izzet Signet"
+    ],
+    [
+     3,
+     "41c84665-1f99-40ab-aaca-1188649eb263",
+     "Boros Signet"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "041e2a01-3652-46c1-a9d1-d38ae7ee0551",
+     "Rain of Embers"
+    ],
+    [
+     2,
+     "d2458d63-c627-4e75-8bda-23bca38cae93",
+     "Psychic Possession"
+    ],
+    [
+     2,
+     "959acb66-84ca-4535-bca2-ad591895735e",
+     "Niv-Mizzet, the Firemind"
+    ],
+    [
+     2,
+     "c590c1bd-430c-4515-9343-ba818c02bc5f",
+     "Giant Solifuge"
+    ],
+    [
+     1,
+     "60e59923-ecd9-457e-b772-693138e05ab2",
+     "Hide // Seek"
+    ],
+    [
+     1,
+     "a9002245-0f33-48cb-96d3-fde884236eb5",
+     "Absolver Thrull"
+    ],
+    [
+     2,
+     "377d31b5-0a48-4d5b-91bd-b5a62d4f7899",
+     "Condemn"
+    ],
+    [
+     4,
+     "25ec6309-0ccb-4f27-80f1-ec6dcc6461fa",
+     "Seismic Spike"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20070221062633/http://www.wizards.com:80/default.asp?x=mtgevent/ptcha06/decks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "sebastian-aljiaj"
+  },
+  {
+   "player": "Helmut Summersberger",
+   "placing": 6,
+   "archetype": null,
+   "format": "Team Block Constructed",
+   "title": "Helmut Summersberger's deck",
+   "main": [
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     5,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     1,
+     "1cb9d94a-3039-4f2e-8fcc-6996f9a45f74",
+     "Izzet Boilerworks"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     3,
+     "046f5783-cc7b-416a-8cf6-2bcef9c2cc1a",
+     "Simic Growth Chamber"
+    ],
+    [
+     4,
+     "bddf5e9a-7c41-45a8-8fa1-18093c408e15",
+     "Carven Caryatid"
+    ],
+    [
+     3,
+     "e5c48c6d-a7bf-45b3-b48c-dc884d49c5f7",
+     "Simic Sky Swallower"
+    ],
+    [
+     1,
+     "314a5c76-1a68-433b-a383-1834400254a8",
+     "Demonfire"
+    ],
+    [
+     3,
+     "b1f2b26c-91b2-4f3c-9f48-6429ec3fde48",
+     "Repeal"
+    ],
+    [
+     3,
+     "f947808c-a1cc-41ea-9d06-e1279a0da527",
+     "Compulsive Research"
+    ],
+    [
+     2,
+     "90ba0366-57ff-4dc4-a290-3925548129ce",
+     "Train of Thought"
+    ],
+    [
+     2,
+     "0826cf7d-7ccc-459b-a92f-29dc169628f8",
+     "Muddle the Mixture"
+    ],
+    [
+     2,
+     "07b222d7-24f2-4994-9004-ff6672ebe161",
+     "Electrolyze"
+    ],
+    [
+     1,
+     "314a5c76-1a68-433b-a383-1834400254a8",
+     "Demonfire"
+    ],
+    [
+     3,
+     "5268518e-7631-4149-8eea-c2475b9b14df",
+     "Savage Twister"
+    ],
+    [
+     4,
+     "44503105-3e13-408d-a44f-37d503c61d72",
+     "Simic Signet"
+    ],
+    [
+     4,
+     "d71cd08e-3e84-41ff-b9db-9e343c0af6b4",
+     "Remand"
+    ],
+    [
+     4,
+     "c4851768-e210-4aaf-935e-715942e198f9",
+     "Voidslime"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "041e2a01-3652-46c1-a9d1-d38ae7ee0551",
+     "Rain of Embers"
+    ],
+    [
+     2,
+     "d2458d63-c627-4e75-8bda-23bca38cae93",
+     "Psychic Possession"
+    ],
+    [
+     2,
+     "959acb66-84ca-4535-bca2-ad591895735e",
+     "Niv-Mizzet, the Firemind"
+    ],
+    [
+     2,
+     "c590c1bd-430c-4515-9343-ba818c02bc5f",
+     "Giant Solifuge"
+    ],
+    [
+     1,
+     "5268518e-7631-4149-8eea-c2475b9b14df",
+     "Savage Twister"
+    ],
+    [
+     3,
+     "e119ba58-85e4-49ec-a2f8-3d094187c99d",
+     "Pure // Simple"
+    ],
+    [
+     4,
+     "b1d2519e-7340-4ea4-a62e-cf0740d4e57a",
+     "Wreak Havoc"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20070221062633/http://www.wizards.com:80/default.asp?x=mtgevent/ptcha06/decks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "helmut-summersberger"
+  },
+  {
+   "player": "Steven Jarvis",
+   "placing": 7,
+   "archetype": null,
+   "format": "Team Block Constructed",
+   "title": "Steven Jarvis's deck",
+   "main": [
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     3,
+     "d0b17b41-bf8e-4ffd-9301-8db745b01112",
+     "Helldozer"
+    ],
+    [
+     3,
+     "7ed8a69b-fba0-4d4d-98b2-311a92373669",
+     "Skeletal Vampire"
+    ],
+    [
+     4,
+     "b1d2519e-7340-4ea4-a62e-cf0740d4e57a",
+     "Wreak Havoc"
+    ],
+    [
+     4,
+     "c3df3574-c4da-415f-a56b-807ed8e41d73",
+     "Crime // Punishment"
+    ],
+    [
+     4,
+     "0a1b0910-3b0c-4aa3-b47f-8eb069122743",
+     "Wrecking Ball"
+    ],
+    [
+     4,
+     "5268518e-7631-4149-8eea-c2475b9b14df",
+     "Savage Twister"
+    ],
+    [
+     4,
+     "495e52e6-4c2b-4574-9474-eadbdcc8b4ac",
+     "Farseek"
+    ],
+    [
+     4,
+     "00d8efa6-a2d9-4249-8da7-b45173675329",
+     "Utopia Sprawl"
+    ],
+    [
+     4,
+     "9abe09fb-17ab-41e8-9d89-1467ed62f87b",
+     "Rolling Spoil"
+    ],
+    [
+     3,
+     "8df1cbbc-87fc-4948-b224-9175b9f396d9",
+     "Caustic Rain"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "8df1cbbc-87fc-4948-b224-9175b9f396d9",
+     "Caustic Rain"
+    ],
+    [
+     4,
+     "a82c3860-4dd6-4ffd-aa8f-ab8df687db6c",
+     "Last Gasp"
+    ],
+    [
+     4,
+     "9b271430-f53d-42d6-a547-2f286dd9bcb6",
+     "Putrefy"
+    ],
+    [
+     3,
+     "c590c1bd-430c-4515-9343-ba818c02bc5f",
+     "Giant Solifuge"
+    ],
+    [
+     3,
+     "97f11aed-7a5c-4a14-8c2c-5c230c1f05b4",
+     "Wit's End"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20070221062633/http://www.wizards.com:80/default.asp?x=mtgevent/ptcha06/decks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "steven-jarvis"
+  },
+  {
+   "player": "John Sittner",
+   "placing": 7,
+   "archetype": null,
+   "format": "Team Block Constructed",
+   "title": "John Sittner's deck",
+   "main": [
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     7,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     4,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     4,
+     "a084b37a-bfb2-4dde-9faa-4c55ad894300",
+     "Mistral Charger"
+    ],
+    [
+     4,
+     "7d595158-73a8-4ebf-aac5-0b5193cef9b7",
+     "Pride of the Clouds"
+    ],
+    [
+     3,
+     "1f8d4d5f-e82f-45f3-823e-1bb6b536eb18",
+     "Grand Arbiter Augustin IV"
+    ],
+    [
+     3,
+     "21b41dd6-bff7-4e3d-aa28-551a30194225",
+     "Sky Hussar"
+    ],
+    [
+     4,
+     "08d02fdb-4b3f-4f55-b5fc-6bb4d2a14b1f",
+     "Azorius First-Wing"
+    ],
+    [
+     4,
+     "a0476da9-51b1-4cd3-90c4-ad01d0e4c3d6",
+     "Azorius Herald"
+    ],
+    [
+     3,
+     "66418c65-a15f-489e-8a2d-6cee1b5d977c",
+     "Order of the Stars"
+    ],
+    [
+     4,
+     "74fedfc4-3eb7-4845-9d3e-9d5243a0062a",
+     "Court Hussar"
+    ],
+    [
+     4,
+     "8e862a8e-7954-43ad-9bc0-09ce7b9859f0",
+     "Bathe in Light"
+    ],
+    [
+     4,
+     "faa01ed1-ccfa-4e58-951f-cd81f9068027",
+     "Mortify"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "79b978b8-44c8-4ca8-bdd5-10490145398d",
+     "Mimeofacture"
+    ],
+    [
+     1,
+     "21b41dd6-bff7-4e3d-aa28-551a30194225",
+     "Sky Hussar"
+    ],
+    [
+     1,
+     "66418c65-a15f-489e-8a2d-6cee1b5d977c",
+     "Order of the Stars"
+    ],
+    [
+     3,
+     "3620ef25-d9e2-4460-b25f-592ff7df681b",
+     "Orzhov Pontiff"
+    ],
+    [
+     3,
+     "1b1214e9-1581-4008-b3d4-8b7af6b092fd",
+     "Veteran Armorer"
+    ],
+    [
+     4,
+     "5334dc24-040e-4094-80f4-8d1b9de01230",
+     "Devouring Light"
+    ],
+    [
+     1,
+     "abd62af0-c17d-4f62-af15-9ea83037b990",
+     "Privileged Position"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20070221062633/http://www.wizards.com:80/default.asp?x=mtgevent/ptcha06/decks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "john-sittner"
+  },
+  {
+   "player": "Jack Stanton",
+   "placing": 7,
+   "archetype": null,
+   "format": "Team Block Constructed",
+   "title": "Jack Stanton's deck",
+   "main": [
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     2,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     2,
+     "00ef1c55-dea1-4564-bd57-66de86cba4df",
+     "Selesnya Sanctuary"
+    ],
+    [
+     1,
+     "046f5783-cc7b-416a-8cf6-2bcef9c2cc1a",
+     "Simic Growth Chamber"
+    ],
+    [
+     2,
+     "88fb9e82-28b9-4275-a1e2-cb3a9bfda127",
+     "Vitu-Ghazi, the City-Tree"
+    ],
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "69fd4ddf-9ed8-4c56-bef3-9944daf05e4f",
+     "Coiling Oracle"
+    ],
+    [
+     4,
+     "8fbdca3a-7aa3-4b5a-98d7-9168856045ac",
+     "Selesnya Guildmage"
+    ],
+    [
+     1,
+     "16f61f69-cdde-4b6c-b855-c74db9038ceb",
+     "Azorius Guildmage"
+    ],
+    [
+     3,
+     "b9e53414-c21f-4479-b8c1-8b36c3e6e006",
+     "Civic Wayfinder"
+    ],
+    [
+     1,
+     "d2c68c15-761e-4aea-89d8-f7fe8f44905c",
+     "Trophy Hunter"
+    ],
+    [
+     4,
+     "2df404eb-fbfb-4902-b52b-71225b898dd4",
+     "Loxodon Hierarch"
+    ],
+    [
+     1,
+     "de47a1e8-9c69-4af6-9d72-1bdd41352b32",
+     "Indrik Stomphowler"
+    ],
+    [
+     1,
+     "30ee2790-1f5d-4073-aae7-5e7ae30421d2",
+     "Tolsimir Wolfblood"
+    ],
+    [
+     2,
+     "e5c48c6d-a7bf-45b3-b48c-dc884d49c5f7",
+     "Simic Sky Swallower"
+    ],
+    [
+     2,
+     "b63dad39-4dd5-4340-953e-b05df1a3c776",
+     "Congregation at Dawn"
+    ],
+    [
+     4,
+     "d7158101-f6ac-4d61-9570-a3adc3c8b583",
+     "Supply // Demand"
+    ],
+    [
+     3,
+     "bcfc112e-0482-4616-8ca9-32338a37fa82",
+     "Glare of Subdual"
+    ],
+    [
+     3,
+     "2b2d76f5-4c9b-49dc-b202-68095e2d9b29",
+     "Faith's Fetters"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "d2c68c15-761e-4aea-89d8-f7fe8f44905c",
+     "Trophy Hunter"
+    ],
+    [
+     2,
+     "de47a1e8-9c69-4af6-9d72-1bdd41352b32",
+     "Indrik Stomphowler"
+    ],
+    [
+     1,
+     "abd62af0-c17d-4f62-af15-9ea83037b990",
+     "Privileged Position"
+    ],
+    [
+     1,
+     "2b2d76f5-4c9b-49dc-b202-68095e2d9b29",
+     "Faith's Fetters"
+    ],
+    [
+     2,
+     "79b978b8-44c8-4ca8-bdd5-10490145398d",
+     "Mimeofacture"
+    ],
+    [
+     3,
+     "3bc13640-03f8-4b19-b0a4-7e7cb5271c0c",
+     "Hour of Reckoning"
+    ],
+    [
+     4,
+     "c4851768-e210-4aaf-935e-715942e198f9",
+     "Voidslime"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20070221062633/http://www.wizards.com:80/default.asp?x=mtgevent/ptcha06/decks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "jack-stanton"
+  },
+  {
+   "player": "Takahiro Suzuki",
+   "placing": 8,
+   "archetype": null,
+   "format": "Team Block Constructed",
+   "title": "Takahiro Suzuki's deck",
+   "main": [
+    [
+     1,
+     "37ff5ba6-0763-4c73-85bf-66856e67b8f3",
+     "Prahv, Spires of Order"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "189fc8f4-17ac-4f1d-82c8-8401445bdaf4",
+     "Azorius Chancery"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     4,
+     "74fedfc4-3eb7-4845-9d3e-9d5243a0062a",
+     "Court Hussar"
+    ],
+    [
+     3,
+     "1f8d4d5f-e82f-45f3-823e-1bb6b536eb18",
+     "Grand Arbiter Augustin IV"
+    ],
+    [
+     3,
+     "02520741-d7f0-46e6-acbe-010b65fc24c0",
+     "Angel of Despair"
+    ],
+    [
+     1,
+     "a9ff368b-5208-4ada-bb99-eccbf8eaea28",
+     "Debtors' Knell"
+    ],
+    [
+     1,
+     "a82c3860-4dd6-4ffd-aa8f-ab8df687db6c",
+     "Last Gasp"
+    ],
+    [
+     4,
+     "7d881c57-0bd9-4c57-aa4a-b10808b86143",
+     "Dimir Signet"
+    ],
+    [
+     4,
+     "d71cd08e-3e84-41ff-b9db-9e343c0af6b4",
+     "Remand"
+    ],
+    [
+     4,
+     "f947808c-a1cc-41ea-9d06-e1279a0da527",
+     "Compulsive Research"
+    ],
+    [
+     1,
+     "fa43d688-99de-4774-ac2d-2d01866eef58",
+     "Overrule"
+    ],
+    [
+     2,
+     "cd201ded-cfaf-4a51-9fcc-6a61b3c910b0",
+     "Convolute"
+    ],
+    [
+     4,
+     "a40bebe3-6f00-4754-9f70-351055e3b524",
+     "Trial // Error"
+    ],
+    [
+     3,
+     "ec45caf7-2051-463d-bf70-3dda671d6ce2",
+     "Swift Silence"
+    ],
+    [
+     3,
+     "faa01ed1-ccfa-4e58-951f-cd81f9068027",
+     "Mortify"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "38877c68-b69b-4ee1-8e8f-5137a184a8f7",
+     "Spell Snare"
+    ],
+    [
+     2,
+     "3620ef25-d9e2-4460-b25f-592ff7df681b",
+     "Orzhov Pontiff"
+    ],
+    [
+     2,
+     "56b69e46-a1e4-4545-99e2-ee4385b7e429",
+     "Keening Banshee"
+    ],
+    [
+     2,
+     "2b2d76f5-4c9b-49dc-b202-68095e2d9b29",
+     "Faith's Fetters"
+    ],
+    [
+     1,
+     "9a53ef0d-8e29-4128-9cc4-fbdd3e4fdb84",
+     "Nightmare Void"
+    ],
+    [
+     1,
+     "444dea65-9be7-4b64-afd1-eebe44b285be",
+     "Moonlight Bargain"
+    ],
+    [
+     2,
+     "97f11aed-7a5c-4a14-8c2c-5c230c1f05b4",
+     "Wit's End"
+    ],
+    [
+     2,
+     "f7dcb605-c48e-4e21-86e2-0d0bd4bd2ec7",
+     "Muse Vessel"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20070221062633/http://www.wizards.com:80/default.asp?x=mtgevent/ptcha06/decks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "takahiro-suzuki"
+  },
+  {
+   "player": "Shingo Kurihara",
+   "placing": 8,
+   "archetype": null,
+   "format": "Team Block Constructed",
+   "title": "Shingo Kurihara's deck",
+   "main": [
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     5,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     2,
+     "8fa3ac81-3dfe-4565-be99-5554f7597b4b",
+     "Boros Garrison"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     4,
+     "61178a6c-70b7-447d-87ee-a8d9369c3d15",
+     "Skyknight Legionnaire"
+    ],
+    [
+     4,
+     "0d80caeb-d2c2-4d0a-b903-dea170fee2cf",
+     "Lyzolda, the Blood Witch"
+    ],
+    [
+     4,
+     "2068185c-1b50-47d0-aa3f-bf505d199428",
+     "Dark Confidant"
+    ],
+    [
+     4,
+     "c590c1bd-430c-4515-9343-ba818c02bc5f",
+     "Giant Solifuge"
+    ],
+    [
+     4,
+     "650949ca-609b-46c5-bc6b-6f782cdcb6d2",
+     "Rakdos Guildmage"
+    ],
+    [
+     3,
+     "348a345e-4639-41ca-b015-a5d43459eb64",
+     "Seal of Fire"
+    ],
+    [
+     2,
+     "41c84665-1f99-40ab-aaca-1188649eb263",
+     "Boros Signet"
+    ],
+    [
+     4,
+     "2554a591-8592-4a9f-a4dc-eb9a7e6dc3eb",
+     "Hit // Run"
+    ],
+    [
+     4,
+     "314a5c76-1a68-433b-a383-1834400254a8",
+     "Demonfire"
+    ],
+    [
+     4,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "e57d90ad-2f54-46ca-8237-aa383353a0de",
+     "Char"
+    ],
+    [
+     3,
+     "814f06aa-b48e-4c7f-b4cd-595d89176d0e",
+     "Rise // Fall"
+    ],
+    [
+     2,
+     "3620ef25-d9e2-4460-b25f-592ff7df681b",
+     "Orzhov Pontiff"
+    ],
+    [
+     4,
+     "a4c6f546-ad58-41ba-aadd-724958cd4611",
+     "Sunhome Enforcer"
+    ],
+    [
+     1,
+     "7ed8a69b-fba0-4d4d-98b2-311a92373669",
+     "Skeletal Vampire"
+    ],
+    [
+     1,
+     "348a345e-4639-41ca-b015-a5d43459eb64",
+     "Seal of Fire"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20070221062633/http://www.wizards.com:80/default.asp?x=mtgevent/ptcha06/decks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "shingo-kurihara"
+  },
+  {
+   "player": "Kentaro Nonaka",
+   "placing": 8,
+   "archetype": null,
+   "format": "Team Block Constructed",
+   "title": "Kentaro Nonaka's deck",
+   "main": [
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     5,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     3,
+     "1b301478-b14f-4ef8-94e6-9647d582eabe",
+     "Golgari Rot Farm"
+    ],
+    [
+     4,
+     "bddf5e9a-7c41-45a8-8fa1-18093c408e15",
+     "Carven Caryatid"
+    ],
+    [
+     3,
+     "418be12f-b40a-4018-86c1-98c9000a999a",
+     "Moroii"
+    ],
+    [
+     3,
+     "e5c48c6d-a7bf-45b3-b48c-dc884d49c5f7",
+     "Simic Sky Swallower"
+    ],
+    [
+     3,
+     "7ed8a69b-fba0-4d4d-98b2-311a92373669",
+     "Skeletal Vampire"
+    ],
+    [
+     4,
+     "c4851768-e210-4aaf-935e-715942e198f9",
+     "Voidslime"
+    ],
+    [
+     4,
+     "495e52e6-4c2b-4574-9474-eadbdcc8b4ac",
+     "Farseek"
+    ],
+    [
+     4,
+     "9abe09fb-17ab-41e8-9d89-1467ed62f87b",
+     "Rolling Spoil"
+    ],
+    [
+     3,
+     "44503105-3e13-408d-a44f-37d503c61d72",
+     "Simic Signet"
+    ],
+    [
+     3,
+     "9b271430-f53d-42d6-a547-2f286dd9bcb6",
+     "Putrefy"
+    ],
+    [
+     2,
+     "89c5dec1-cefe-4ce3-a9df-b5cb9fa73b35",
+     "Twisted Justice"
+    ],
+    [
+     2,
+     "316cae8b-31b0-4b76-8b72-8122005e1b4e",
+     "Clutch of the Undercity"
+    ],
+    [
+     2,
+     "79b978b8-44c8-4ca8-bdd5-10490145398d",
+     "Mimeofacture"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "f074c0d0-8455-484d-ae75-820fdfbc4740",
+     "Ribbons of Night"
+    ],
+    [
+     3,
+     "a82c3860-4dd6-4ffd-aa8f-ab8df687db6c",
+     "Last Gasp"
+    ],
+    [
+     4,
+     "df39fbee-6ddc-4733-a32e-cdaf369ecccf",
+     "Bound // Determined"
+    ],
+    [
+     2,
+     "f7dcb605-c48e-4e21-86e2-0d0bd4bd2ec7",
+     "Muse Vessel"
+    ],
+    [
+     1,
+     "bc9f159b-984d-4b9f-8904-b38b5cb79636",
+     "Leyline of Singularity"
+    ],
+    [
+     1,
+     "046f5783-cc7b-416a-8cf6-2bcef9c2cc1a",
+     "Simic Growth Chamber"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://web.archive.org/web/20070221062633/http://www.wizards.com:80/default.asp?x=mtgevent/ptcha06/decks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "kentaro-nonaka"
   }
  ],
- "unmatched_decks": [
-  "Seat B: Shota Yasooka",
-  "Seat C: Tomoharu Saito",
-  "Seat A: Celso Zampere",
-  "Seat B: Willy Edel",
-  "Seat C: Paulo Vitor Damo da Rosa",
-  "Seat A: Chikara Nakajima",
-  "Seat B: Ryuichi Arita",
-  "Seat C: Kazuya Mitamura",
-  "Seat A: Chris McDaniel",
-  "Seat B: Gadiel Szleifer",
-  "Seat C: John Pelcak"
- ],
+ "unmatched_decks": [],
  "unresolved": [],
  "fuzzy": {}
 }

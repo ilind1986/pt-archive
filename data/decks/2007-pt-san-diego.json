@@ -3,28 +3,419 @@
  "standings": [
   {
    "place": 1,
-   "player": "Chris Lachmann"
+   "player": "Chris Lachmann; Jacob Van Lunen",
+   "source": "mtg.wiki 2007 Pro Tour San Diego and Wizards Top 4 decks https://web.archive.org/web/20070705052636/http://www.wizards.com:80/default.asp?x=mtgevent/ptsdg07/t4decks"
   },
   {
    "place": 2,
-   "player": "Yuuta Takahashi"
+   "player": "Yuuta Takahashi; Kentaro Yamamoto",
+   "source": "mtg.wiki 2007 Pro Tour San Diego and Wizards Top 4 decks https://web.archive.org/web/20070705052636/http://www.wizards.com:80/default.asp?x=mtgevent/ptsdg07/t4decks"
   },
   {
    "place": 3,
-   "player": "John Fiorillo"
+   "player": "John Fiorillo; Eugene Harvey",
+   "source": "mtg.wiki 2007 Pro Tour San Diego and Wizards Top 4 decks https://web.archive.org/web/20070705052636/http://www.wizards.com:80/default.asp?x=mtgevent/ptsdg07/t4decks"
   },
   {
    "place": 4,
-   "player": "Masami Kaneko"
+   "player": "Masami Kaneko; Genki Taru",
+   "source": "mtg.wiki 2007 Pro Tour San Diego and Wizards Top 4 decks https://web.archive.org/web/20070705052636/http://www.wizards.com:80/default.asp?x=mtgevent/ptsdg07/t4decks"
   }
  ],
  "decks": [
   {
+   "player": "Jacob Van Lunen",
+   "placing": 1,
+   "archetype": "2007 Pro Tour San Diego: Red / Green",
+   "format": "Limited",
+   "title": "2007 Pro Tour San Diego: Red / Green",
+   "main": [
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     9,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "a0f6834c-faa9-4d90-adad-847a8b337fe6",
+     "Bonesplitter Sliver"
+    ],
+    [
+     2,
+     "34b4d137-780b-446c-8cdd-fd1673180971",
+     "Homing Sliver"
+    ],
+    [
+     1,
+     "0f71416c-e244-48b4-acbe-2a8ef540db0f",
+     "Llanowar Empath"
+    ],
+    [
+     2,
+     "80e4e857-3f7e-4344-bf41-64d3b32f328f",
+     "Reflex Sliver"
+    ],
+    [
+     1,
+     "fbdec63e-0679-47e9-b82a-daa56df50481",
+     "Spinneret Sliver"
+    ],
+    [
+     2,
+     "3e8d1051-1739-4a10-9cef-78f7333b4979",
+     "Stingscourger"
+    ],
+    [
+     3,
+     "be857d6e-5bf2-491b-ab46-963b4d45adee",
+     "Two-Headed Sliver"
+    ],
+    [
+     3,
+     "767c896d-4ff6-4cd4-b3a4-80179e84e1cd",
+     "Virulent Sliver"
+    ],
+    [
+     1,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     1,
+     "18a45b81-1946-4be6-8f2c-8c21d11c86f8",
+     "Flowstone Embrace"
+    ],
+    [
+     2,
+     "3479a4e6-c67d-4958-8a47-43d3a2f69bb1",
+     "Ghostfire"
+    ],
+    [
+     1,
+     "ebd2d760-5ad8-4027-b124-171822f3edfe",
+     "Grapeshot"
+    ],
+    [
+     1,
+     "af224f6f-cedd-498f-a08e-7be0db5a11b7",
+     "Orcish Cannonade"
+    ],
+    [
+     1,
+     "cf4959bf-92ae-4c9b-b631-724ce100cbb8",
+     "Pact of the Titan"
+    ],
+    [
+     1,
+     "6cf5edd6-1ca2-46a5-83b4-7ddff590ef96",
+     "Shivan Meteor"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9225&d=252915&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "jacob-van-lunen"
+  },
+  {
+   "player": "Chris Lachmann",
+   "placing": 1,
+   "archetype": null,
+   "format": "Two-Headed Giant Booster Draft",
+   "title": "Chris Lachmann's deck",
+   "main": [
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     8,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     1,
+     "0bf619f9-4b19-404c-995f-f23a4b859dd4",
+     "Benalish Cavalry"
+    ],
+    [
+     1,
+     "1f35f5e3-ddd1-4293-96f8-1181bbda77eb",
+     "Essence Sliver"
+    ],
+    [
+     1,
+     "88485575-e491-4ab7-a020-e52dd92ae085",
+     "Screeching Sliver"
+    ],
+    [
+     2,
+     "46ddc2e1-386f-4aaf-b37b-37b1708e0d9c",
+     "Shadow Sliver"
+    ],
+    [
+     1,
+     "31ec6a73-f742-4dc6-809d-28d3c461c2a0",
+     "Telekinetic Sliver"
+    ],
+    [
+     1,
+     "a4d22abe-87c5-4f6b-ad14-4a7935883169",
+     "Aven Riftwatcher"
+    ],
+    [
+     1,
+     "6be3cf35-f774-4afb-8c1f-5c9b616a2b3f",
+     "Poultice Sliver"
+    ],
+    [
+     1,
+     "ffff90c3-63c4-4dee-a21d-6b2b113f4f80",
+     "Sinew Sliver"
+    ],
+    [
+     1,
+     "5297c493-59ec-43e9-9980-8ae03e3264d8",
+     "Veiling Oddity"
+    ],
+    [
+     1,
+     "8dfe5fb5-89f1-42be-9038-40d3c71ce59a",
+     "Knight of Sursi"
+    ],
+    [
+     1,
+     "c3469de8-4bdb-42d4-9fc0-75fe31c3f6e5",
+     "Lymph Sliver"
+    ],
+    [
+     2,
+     "21c82044-6e16-4e41-a6d0-e4d7cb42f37c",
+     "Mesmeric Sliver"
+    ],
+    [
+     1,
+     "244443f0-c92b-4640-88b6-308b0312c8be",
+     "Sliversmith"
+    ],
+    [
+     1,
+     "a3ec6b5d-08ec-4ae0-b1db-c4b87a1849c7",
+     "Momentary Blink"
+    ],
+    [
+     1,
+     "ad9b6737-22c4-45cc-976b-32743ed48462",
+     "Wipe Away"
+    ],
+    [
+     1,
+     "948217ac-289e-455f-8c7c-519aa75fa345",
+     "Mana Tithe"
+    ],
+    [
+     1,
+     "3c8cc7e2-7bff-46e0-bb5b-1e721a56a3ef",
+     "Sunlance"
+    ],
+    [
+     2,
+     "26e01261-2cf1-4746-b066-c2e65e7882d7",
+     "Erratic Mutation"
+    ],
+    [
+     1,
+     "dffde884-15bc-4985-90e2-a0888ef4cb48",
+     "Piracy Charm"
+    ],
+    [
+     1,
+     "9d687287-7b3f-48c8-b5df-0d7550b9ad66",
+     "Judge Unworthy"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://web.archive.org/web/20070705052636/http://www.wizards.com:80/default.asp?x=mtgevent/ptsdg07/t4decks",
+   "source": "Wizards coverage (archived)",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "chris-lachmann"
+  },
+  {
+   "player": "Kentaro Yamamoto",
+   "placing": 2,
+   "archetype": "2007 Pro Tour San Diego: Blue / Black / Splash Red",
+   "format": "Limited",
+   "title": "2007 Pro Tour San Diego: Blue / Black / Splash Red",
+   "main": [
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     1,
+     "723398f2-eaf2-4615-9078-418b9f540a33",
+     "Augur of Skulls"
+    ],
+    [
+     1,
+     "09de1136-8a8f-4539-92a2-611dcdd0790b",
+     "Ghost Ship"
+    ],
+    [
+     1,
+     "c1b4a6cf-ac9c-410f-9982-31e371d49aed",
+     "Jodah's Avenger"
+    ],
+    [
+     1,
+     "0f5da28f-b97c-45d5-87d4-b8ba8638ca8f",
+     "Shaper Parasite"
+    ],
+    [
+     1,
+     "aa1152cb-255f-43fa-81f5-430304ce4d98",
+     "Slipstream Serpent"
+    ],
+    [
+     1,
+     "bd7867f4-4f58-49c2-9c24-a124dfdb506d",
+     "Street Wraith"
+    ],
+    [
+     1,
+     "5297c493-59ec-43e9-9980-8ae03e3264d8",
+     "Veiling Oddity"
+    ],
+    [
+     1,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     1,
+     "ac2720d2-b010-4fa9-8c94-b13680b75aac",
+     "Dark Withering"
+    ],
+    [
+     1,
+     "26e01261-2cf1-4746-b066-c2e65e7882d7",
+     "Erratic Mutation"
+    ],
+    [
+     1,
+     "441de890-7b9f-42f7-859a-a154b8ed74ac",
+     "Foresee"
+    ],
+    [
+     1,
+     "b9a0977a-6364-4358-bab1-112898a1b942",
+     "Haunting Hymn"
+    ],
+    [
+     1,
+     "7a36fc2e-bb02-4222-a335-4c80e380e690",
+     "Ichor Slick"
+    ],
+    [
+     1,
+     "5f186092-0f87-4a0f-ac45-fff5359c93ae",
+     "Ignite Memories"
+    ],
+    [
+     2,
+     "d4bcbce9-9739-4828-9980-e21490b44346",
+     "Leaden Fists"
+    ],
+    [
+     1,
+     "b2da7acb-d80c-414c-9f7d-753a5d6ccad9",
+     "Logic Knot"
+    ],
+    [
+     1,
+     "58cc7682-f8ce-47cf-a291-0301fea9ddfd",
+     "Melancholy"
+    ],
+    [
+     1,
+     "ed228f67-3adf-46d4-ac45-e0278592850d",
+     "Midnight Charm"
+    ],
+    [
+     1,
+     "338c06ec-47b5-47e7-9fe1-39ff381b36a5",
+     "Mindstab"
+    ],
+    [
+     1,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     1,
+     "665e52f1-901b-49a1-bfbd-ee38bdee8983",
+     "Paradise Plume"
+    ],
+    [
+     1,
+     "1d8569c1-0b10-40a7-9a87-38571a782dd9",
+     "Second Wind"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9225&d=252912&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "kentaro-yamamoto"
+  },
+  {
    "player": "Yuuta Takahashi",
    "placing": 2,
-   "archetype": "Pro Tour San Diego 2007 (Two-Headed Giant): Red / Green / Splash White",
+   "archetype": "2007 Pro Tour San Diego: Red / Green / Splash White",
    "format": "Limited",
-   "title": "Pro Tour San Diego 2007 (Two-Headed Giant): Red / Green / Splash White",
+   "title": "2007 Pro Tour San Diego: Red / Green / Splash White",
    "main": [
     [
      8,
@@ -167,6 +558,562 @@
    "family": null,
    "family_source": "limited",
    "player_id": "yuuta-takahashi"
+  },
+  {
+   "player": "John Fiorillo",
+   "placing": 3,
+   "archetype": "2007 Pro Tour San Diego: Green / Blue / Splash White",
+   "format": "Limited",
+   "title": "2007 Pro Tour San Diego: Green / Blue / Splash White",
+   "main": [
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "c37537ae-616a-41e4-890c-f4b9475dbf31",
+     "Ana Battlemage"
+    ],
+    [
+     1,
+     "6f967951-99d3-4cce-bb26-b60b22bb99b0",
+     "Castle Raptors"
+    ],
+    [
+     1,
+     "53501112-bcdb-4bb5-9fd3-674cdba91951",
+     "Crookclaw Transmuter"
+    ],
+    [
+     1,
+     "c77b89ec-4514-4e62-a508-2012f38a3e15",
+     "Errant Ephemeron"
+    ],
+    [
+     1,
+     "6ca2a89e-7032-4864-b4e9-66f3178f90ab",
+     "Essence Warden"
+    ],
+    [
+     1,
+     "500663c1-390c-4598-b614-4168c4f7debe",
+     "Hedge Troll"
+    ],
+    [
+     2,
+     "09537e9f-6c8e-4849-9d35-d4f3950a64d7",
+     "Kavu Primarch"
+    ],
+    [
+     1,
+     "351988f0-59c6-492d-8a39-efa0329e1447",
+     "Maelstrom Djinn"
+    ],
+    [
+     1,
+     "ae2e6ffd-fb93-4c47-88e7-e84460eefbe5",
+     "Riftwing Cloudskate"
+    ],
+    [
+     1,
+     "d1961110-575b-4a1b-9cee-db0e1f0fdbc1",
+     "Scryb Ranger"
+    ],
+    [
+     1,
+     "aa1152cb-255f-43fa-81f5-430304ce4d98",
+     "Slipstream Serpent"
+    ],
+    [
+     1,
+     "071e15b5-6d21-4695-9ad0-69f40eb8f4ef",
+     "Sporoloth Ancient"
+    ],
+    [
+     1,
+     "70e165a1-494a-4728-8d7e-1a9f306414db",
+     "Whip-Spine Drake"
+    ],
+    [
+     1,
+     "e8d6084b-9b72-438e-a30a-851b888f3e4d",
+     "Whitemane Lion"
+    ],
+    [
+     1,
+     "1feeb881-ebe6-4afb-ba31-3d116d8ab7a1",
+     "Dismal Failure"
+    ],
+    [
+     2,
+     "42d86827-6459-42fc-86b6-6eb055604c36",
+     "Edge of Autumn"
+    ],
+    [
+     1,
+     "5f73fd4e-0d24-4daa-8d82-73c0cf7f801d",
+     "Evolution Charm"
+    ],
+    [
+     1,
+     "32452ccf-88c7-41d6-93e5-15d31f29726d",
+     "Frozen Aether"
+    ],
+    [
+     1,
+     "53fb8118-f332-407b-add8-1b329e420226",
+     "Mwonvuli Acid-Moss"
+    ],
+    [
+     1,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     1,
+     "5d19c68d-6eb8-4b34-9f31-c26931e59670",
+     "Weatherseed Totem"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9225&d=252916&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "john-fiorillo"
+  },
+  {
+   "player": "Eugene Harvey",
+   "placing": 3,
+   "archetype": "2007 Pro Tour San Diego: Red / Black / Splash White",
+   "format": "Limited",
+   "title": "2007 Pro Tour San Diego: Red / Black / Splash White",
+   "main": [
+    [
+     1,
+     "f73979bb-91a5-4388-b70b-0cd7a4e14291",
+     "Flagstones of Trokair"
+    ],
+    [
+     1,
+     "ec0ea7f7-52ce-40d1-b34c-e36dd4b26120",
+     "Keldon Megaliths"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "4001b868-ada1-43f4-92e2-27ab0e80c913",
+     "Vesuva"
+    ],
+    [
+     1,
+     "9a9877b5-9f75-4c83-b11b-f006aecb075b",
+     "Bog Serpent"
+    ],
+    [
+     2,
+     "bfcaa0a4-2fc5-4e27-8b79-802e365c71f2",
+     "Fomori Nomad"
+    ],
+    [
+     1,
+     "34ee9883-ed7f-4c63-987f-96a5474c195d",
+     "Goblin Skycutter"
+    ],
+    [
+     1,
+     "cbbad3da-695e-4527-9678-0942f3751287",
+     "Jaya Ballard, Task Mage"
+    ],
+    [
+     1,
+     "370c5e5f-709b-415b-9b65-3f224d6ef1c7",
+     "Nightshade Assassin"
+    ],
+    [
+     1,
+     "454b898f-b134-4d63-ae7b-1e736964cd48",
+     "Oros, the Avenger"
+    ],
+    [
+     2,
+     "d6608efe-b014-4b4d-a995-0be5047567c5",
+     "Urborg Syphon-Mage"
+    ],
+    [
+     1,
+     "738d8d1c-4ceb-4115-89e1-1f2149fb4f5f",
+     "Viscid Lemures"
+    ],
+    [
+     1,
+     "ce979f36-84f2-4419-b400-971263494cc6",
+     "Assassinate"
+    ],
+    [
+     1,
+     "514fdac0-95f4-4034-b891-283fe0fb6da6",
+     "Boom // Bust"
+    ],
+    [
+     1,
+     "9880ba09-d5b8-4675-bfb4-2161d86d2d41",
+     "Brute Force"
+    ],
+    [
+     1,
+     "a28ef7a5-4b47-4429-838b-a64a7c0701d0",
+     "Call to the Netherworld"
+    ],
+    [
+     1,
+     "e5d896f0-78ed-4374-bca0-9b1a70cab86c",
+     "Fatal Attraction"
+    ],
+    [
+     2,
+     "5a1d5b0d-335f-4ae4-94d8-60494fedb570",
+     "Festering March"
+    ],
+    [
+     1,
+     "b86b1878-65a9-48df-9727-1e80683d7e86",
+     "Fury Charm"
+    ],
+    [
+     1,
+     "44ae1c25-8622-4a58-92e0-12d76f084718",
+     "Kor Dirge"
+    ],
+    [
+     1,
+     "4a3f1110-919c-4fd0-8154-9c9441a7d770",
+     "Lost Hours"
+    ],
+    [
+     1,
+     "5e2bf834-7f92-4da5-beac-0dad817dc233",
+     "Rough // Tumble"
+    ],
+    [
+     1,
+     "6c9d3ad0-1ede-41de-a1b4-15de9c728216",
+     "Strangling Soot"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9225&d=252917&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "eugene-harvey"
+  },
+  {
+   "player": "Masami Kaneko",
+   "placing": 4,
+   "archetype": "2007 Pro Tour San Diego: Blue / Black / Splash Red",
+   "format": "Limited",
+   "title": "2007 Pro Tour San Diego: Blue / Black / Splash Red",
+   "main": [
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "32ebc862-3bf6-4754-b7b8-8bb73f1651cf",
+     "Cryptic Annelid"
+    ],
+    [
+     1,
+     "1f295f2f-969a-4b82-98d1-7fe307ec83a7",
+     "Deepcavern Imp"
+    ],
+    [
+     1,
+     "31ea0a21-9c47-4917-9df9-3469b6e5243d",
+     "Gathan Raiders"
+    ],
+    [
+     1,
+     "e6c9a699-0468-42f8-aad5-b9d45a3c1d37",
+     "Gorgon Recluse"
+    ],
+    [
+     2,
+     "1220e11f-aab0-459b-ae3f-b095aad37294",
+     "Merfolk Thaumaturgist"
+    ],
+    [
+     1,
+     "540c5225-845e-4498-baae-0fbb836c1f38",
+     "Primal Plasma"
+    ],
+    [
+     1,
+     "0920d6aa-eab7-4116-b2f8-b13080d5d7e3",
+     "Rathi Trapper"
+    ],
+    [
+     1,
+     "aa1152cb-255f-43fa-81f5-430304ce4d98",
+     "Slipstream Serpent"
+    ],
+    [
+     1,
+     "bf3e3004-4133-4542-9ee3-2fb98e759ffa",
+     "Sprite Noble"
+    ],
+    [
+     1,
+     "bef15918-c0e7-4f6d-a589-f91f3fa11ef1",
+     "Tolarian Sentinel"
+    ],
+    [
+     1,
+     "738d8d1c-4ceb-4115-89e1-1f2149fb4f5f",
+     "Viscid Lemures"
+    ],
+    [
+     1,
+     "0aae277e-e58e-4115-b5fd-0459451e17ec",
+     "Willbender"
+    ],
+    [
+     1,
+     "a86f9b53-ff44-4b08-a8e9-beef73595de1",
+     "Cradle to Grave"
+    ],
+    [
+     1,
+     "983caa3f-7089-4e66-825d-4086a5adb9bb",
+     "Delay"
+    ],
+    [
+     1,
+     "26e01261-2cf1-4746-b066-c2e65e7882d7",
+     "Erratic Mutation"
+    ],
+    [
+     1,
+     "e5d896f0-78ed-4374-bca0-9b1a70cab86c",
+     "Fatal Attraction"
+    ],
+    [
+     1,
+     "441de890-7b9f-42f7-859a-a154b8ed74ac",
+     "Foresee"
+    ],
+    [
+     1,
+     "338c06ec-47b5-47e7-9fe1-39ff381b36a5",
+     "Mindstab"
+    ],
+    [
+     1,
+     "98799336-a61e-4e35-ac30-51edb81301f6",
+     "Ovinize"
+    ],
+    [
+     1,
+     "daff0e7b-08f2-435f-97b9-9b000e94ffa8",
+     "Paradox Haze"
+    ],
+    [
+     1,
+     "0ac7bacd-944d-44f4-927b-28e8c0a4371d",
+     "Psychotic Episode"
+    ],
+    [
+     1,
+     "0ec36301-6282-49d4-85ea-6a46708e2f60",
+     "Walk the Aeons"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9225&d=252918&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "masami-kaneko"
+  },
+  {
+   "player": "Genki Taru",
+   "placing": 4,
+   "archetype": "2007 Pro Tour San Diego: Green / White / Splash Black",
+   "format": "Limited",
+   "title": "2007 Pro Tour San Diego: Green / White / Splash Black",
+   "main": [
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     7,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "27b945ad-92a9-4615-87ec-790682e8c3e7",
+     "Angel of Salvation"
+    ],
+    [
+     1,
+     "b7894010-fdba-498e-97de-22bd70332439",
+     "Blade of the Sixth Pride"
+    ],
+    [
+     1,
+     "3a2a6904-219a-4d16-b11a-1e0e2826814e",
+     "Deathspore Thallid"
+    ],
+    [
+     1,
+     "2fdde5f7-a235-43a4-88a5-2faaf5900bd6",
+     "Duskrider Peregrine"
+    ],
+    [
+     1,
+     "e9ced5d8-8337-403f-86a3-bddb9c77d658",
+     "Imperiosaur"
+    ],
+    [
+     1,
+     "8dfe5fb5-89f1-42be-9038-40d3c71ce59a",
+     "Knight of Sursi"
+    ],
+    [
+     1,
+     "692fdca7-0eff-4d2d-b744-213b6f6e18fb",
+     "Nacatl War-Pride"
+    ],
+    [
+     2,
+     "e76a1371-76c8-46dd-ba43-87fb0ab940d4",
+     "Pallid Mycoderm"
+    ],
+    [
+     1,
+     "384c61f2-17ed-4c7a-8722-e0a05e9dcaf9",
+     "Psychotrope Thallid"
+    ],
+    [
+     3,
+     "c87e056a-6067-49e6-b3f7-bba8234777de",
+     "Saltfield Recluse"
+    ],
+    [
+     1,
+     "dd840d84-bc4a-4420-b8ac-99093a5aa253",
+     "Sporesower Thallid"
+    ],
+    [
+     1,
+     "071e15b5-6d21-4695-9ad0-69f40eb8f4ef",
+     "Sporoloth Ancient"
+    ],
+    [
+     2,
+     "262bc269-3e70-46ae-b0a3-5f8030a6971a",
+     "Thallid Germinator"
+    ],
+    [
+     1,
+     "8940f80b-9c8d-48c0-97c0-c18d77797911",
+     "Vitaspore Thallid"
+    ],
+    [
+     1,
+     "277bd0c7-2400-4c94-ba82-4c9472badb60",
+     "Wormwood Dryad"
+    ],
+    [
+     1,
+     "9d687287-7b3f-48c8-b5df-0d7550b9ad66",
+     "Judge Unworthy"
+    ],
+    [
+     1,
+     "23195903-04e1-4461-a4ac-f0ce39f21c20",
+     "Strength in Numbers"
+    ],
+    [
+     1,
+     "3c8cc7e2-7bff-46e0-bb5b-1e721a56a3ef",
+     "Sunlance"
+    ],
+    [
+     1,
+     "917652c7-ac12-4cd7-ab2d-f2260a620d02",
+     "Utopia Vow"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9225&d=252919&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "genki-taru"
   }
  ],
  "unmatched_decks": [],
