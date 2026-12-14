@@ -10,6 +10,8 @@
     const d = ix.decks[Math.floor(Math.random() * ix.decks.length)];
     go(`event/${d.e}/deck/${d.i}`);
   }
+  const SPIKE_WEAVER = '7776b2dd-5795-458d-81da-54fed22d5ee2';
+  const weaver = ix.cards[SPIKE_WEAVER];
   let mode = $state('constructed');
   const topCards = $derived(Object.entries(ix.cardDecks)
     .map(([oid, ds]) => ({ oid, n: ds.filter((x) => !x.side && x.d.lim === (mode === 'limited')).length }))
@@ -25,17 +27,17 @@
 
 <section class="hero">
   <div>
-    <h1>Thirty years of the best Magic ever played, one Top 8 at a time.</h1>
-    <p class="lede">
-      Since the first Pro Tour in 1996, the game’s strongest players have shown up with an answer to the same
-      question: what is the best deck in this room? Spike Weaver keeps those answers, every Top 8 list card for card,
-      the bracket it fought through, and the pool of cards it was chosen from.
-    </p>
+    <h1>Exploring the history of the Magic: The Gathering Pro Tour.</h1>
     <p class="actions">
       <button class="cta" onclick={randomDeck}>Jump to a random deck</button>
       <a class="quiet" href={href('about')}>Why this exists →</a>
     </p>
   </div>
+  {#if weaver?.img}
+    <a class="art" href={href('card/' + SPIKE_WEAVER)} title="Spike Weaver: the card this site is named after">
+      <img src={weaver.img} alt="Spike Weaver, a Magic card from Exodus (1998)" width="488" height="680" />
+    </a>
+  {/if}
   <dl class="figures">
     {#each figures as [n, label, sub] (label)}
       <div><dt>{n.toLocaleString()}</dt><dd>{label}{#if sub}<span class="muted small">{sub}</span>{/if}</dd></div>
@@ -84,8 +86,22 @@
 </section>
 
 <style>
-  .hero { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 40px; align-items: end; margin-bottom: 40px; }
-  @media (max-width: 860px) { .hero { grid-template-columns: 1fr; } }
+  .hero {
+    display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(180px, 250px) minmax(0, 1fr);
+    gap: 40px; align-items: center; margin: 8px 0 44px;
+  }
+  .hero h1 { margin: 0 0 24px; }
+  .art { display: block; transition: transform .2s; }
+  .art:hover { transform: rotate(-1.5deg) translateY(-3px); }
+  .art img { width: 100%; height: auto; display: block; border-radius: 4.75% / 3.5%; box-shadow: 0 18px 40px rgb(0 0 0 / .22), 0 2px 6px rgb(0 0 0 / .15); }
+  @media (max-width: 1100px) {
+    .hero { grid-template-columns: minmax(160px, 220px) minmax(0, 1fr); }
+    .hero > div:first-child { grid-column: 1 / -1; }
+  }
+  @media (max-width: 560px) {
+    .hero { grid-template-columns: 1fr; }
+    .art { max-width: 200px; margin: 0 auto; }
+  }
   .lede { font-size: 18px; max-width: 60ch; color: var(--muted); }
   .actions { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
   .quiet { color: var(--muted); text-decoration: none; }
