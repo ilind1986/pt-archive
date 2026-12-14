@@ -12,6 +12,7 @@
   import CardView from './views/CardView.svelte';
   import DecksView from './views/DecksView.svelte';
   import SearchView from './views/SearchView.svelte';
+  import ReferencesView from './views/ReferencesView.svelte';
 
   let ix = $state.raw(null);
   let error = $state(null);
@@ -37,6 +38,7 @@
     {:else if view === 'player'}<PlayerView {ix} id={route.parts[1]} />
     {:else if view === 'card'}<CardView {ix} id={route.parts[1]} />
     {:else if view === 'decks'}<DecksView {ix} />
+    {:else if view === 'references'}<ReferencesView />
     {:else if view === 'search'}<SearchView {ix} q={route.query.get('q') || ''} />
     {:else}<Home {ix} />{/if}
   </main>

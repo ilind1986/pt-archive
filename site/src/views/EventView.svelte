@@ -68,9 +68,6 @@
         </div>
       </div>
 
-      {#if ev.bracket.length}
-        <div class="panel"><h2>Bracket</h2><div class="mt"><Bracket matches={ev.bracket} {deckOf} /></div></div>
-      {/if}
     </div>
 
     <aside class="col">
@@ -115,6 +112,9 @@
       {/if}
     </aside>
   </section>
+  {#if ev.bracket.length}
+    <section class="panel bracket"><h2>Bracket</h2><div class="mt"><Bracket matches={ev.bracket} {deckOf} /></div></section>
+  {/if}
 
   {/if}
 
@@ -133,6 +133,7 @@
   .layout { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px; align-items: start; }
   @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } }
   .col { display: grid; gap: 16px; }
+  .bracket { margin-top: 16px; }
   .fam { margin: 12px 0 8px; }
   .deck { display: flex; align-items: baseline; gap: 8px; text-decoration: none; padding: 1px 0; }
   .deck .dot { transform: translateY(-1px); }
