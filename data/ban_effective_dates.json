@@ -1,0 +1,8 @@
+{
+ "_comment": "format|announced-month -> effective date, where the Standard/Timeline page (or another source) gives it. Default is the 1st of the announced month.",
+ "standard|1998-12": {"effective": "1999-01-01", "source": "https://mtg.wiki/page/Standard/Timeline"},
+ "extended|1998-12": {"effective": "1999-01-01", "source": "same announcement as Standard, Dec 1 1998"},
+ "standard|1999-03": {"effective": "1999-04-01", "source": "https://mtg.wiki/page/Standard/Timeline"},
+ "urza's block|1999-03": {"effective": "1999-04-01", "source": "same announcement as Standard, Mar 1 1999"},
+ "standard|1999-06": {"effective": "1999-07-01", "source": "https://mtg.wiki/page/Standard/Timeline"}
+}

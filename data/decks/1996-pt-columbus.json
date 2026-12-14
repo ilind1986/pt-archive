@@ -1,0 +1,766 @@
+{
+ "event_id": "1996-pt-columbus",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Olle Råde",
+   "archetype": "Bugbind",
+   "refs": [
+    {
+     "page": "1996 Pro Tour Columbus/Block decks",
+     "anchor": "Olle Råde",
+     "label": "Bugbind"
+    }
+   ]
+  },
+  {
+   "place": 2,
+   "player": "Sean Fleischman",
+   "archetype": "GargoHaups",
+   "refs": [
+    {
+     "page": "1996 Pro Tour Columbus/Block decks",
+     "anchor": "Sean Fleischman",
+     "label": "GargoHaups"
+    }
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Alvaro Marques",
+   "archetype": "Blinkie-Haups",
+   "refs": [
+    {
+     "page": "1996 Pro Tour Columbus/Block decks",
+     "anchor": "Alvaro Marques",
+     "label": "Blinkie-Haups"
+    }
+   ]
+  },
+  {
+   "place": 4,
+   "player": "Peter Radonjic",
+   "archetype": "GargoHaups",
+   "refs": [
+    {
+     "page": "1996 Pro Tour Columbus/Block decks",
+     "anchor": "Peter Radonjic",
+     "label": "GargoHaups"
+    }
+   ]
+  },
+  {
+   "place": 5,
+   "player": "Brian Weissman",
+   "archetype": "<c>Necropotence</c>"
+  },
+  {
+   "place": 6,
+   "player": "Javier Garavito"
+  },
+  {
+   "place": 7,
+   "player": "John Immordino",
+   "archetype": "<c>Necropotence</c>"
+  },
+  {
+   "place": 8,
+   "player": "Scott Johns"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Olle Råde",
+   "placing": 1,
+   "archetype": "Bugbind",
+   "format": "Block decks",
+   "title": "Olle Råde's Bugbind deck",
+   "main": [
+    [
+     4,
+     "98273b0d-2b41-486b-9498-30a692c03982",
+     "Deadly Insect"
+    ],
+    [
+     4,
+     "df317532-7d36-40fd-938f-e972749c8792",
+     "Fyndhorn Elves"
+    ],
+    [
+     4,
+     "2c87565b-3902-4b11-b894-6922f66008ba",
+     "Giant Trap Door Spider"
+    ],
+    [
+     1,
+     "9f53b691-da24-4264-a2a0-d0b95a385963",
+     "Gorilla Shaman"
+    ],
+    [
+     2,
+     "9ebf3eeb-1a1b-4b88-a760-887c2188d287",
+     "Orcish Cannoneers"
+    ],
+    [
+     2,
+     "65e07c0f-4eff-4b38-9785-63684d67c0d8",
+     "Storm Shaman"
+    ],
+    [
+     4,
+     "811c6f52-03cb-49a9-a3c7-7f4ae40e7155",
+     "Woolly Spider"
+    ],
+    [
+     2,
+     "5748ebf1-24e3-499d-ab7c-c2cebd462a24",
+     "Giant Growth"
+    ],
+    [
+     4,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     2,
+     "f7be3da5-55b2-46f2-a5aa-277dee242b94",
+     "Lava Burst"
+    ],
+    [
+     1,
+     "7bdfe368-353c-4f8d-851f-05b7ea9f905d",
+     "Jokulhaups"
+    ],
+    [
+     3,
+     "0b137853-7cb9-424b-8285-12938991eafb",
+     "Pillage"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     4,
+     "17dbbca3-ac1c-4d4e-9618-3e66ac3ccd24",
+     "Urza's Bauble"
+    ],
+    [
+     2,
+     "6048b9ac-7d5e-4486-a89a-30adb45aab27",
+     "Lodestone Bauble"
+    ],
+    [
+     3,
+     "78f50668-36fc-4911-84f7-93667436b0c7",
+     "Stormbind"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "bd912666-f37f-4767-af6f-9e6d0fcccacf",
+     "Karplusan Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b91ed762-9232-4b77-abf4-97f66637f49c",
+     "Anarchy"
+    ],
+    [
+     2,
+     "b9f63388-d1ac-4895-84c5-e5b1db187463",
+     "Essence Filter"
+    ],
+    [
+     1,
+     "3608f1f7-8dc5-4dd1-ae91-c830e1de9529",
+     "Icy Manipulator"
+    ],
+    [
+     1,
+     "8783a94a-d0b2-4291-a550-dbcf8e16bf4b",
+     "Jester's Cap"
+    ],
+    [
+     1,
+     "7bdfe368-353c-4f8d-851f-05b7ea9f905d",
+     "Jokulhaups"
+    ],
+    [
+     1,
+     "a86e7de8-8448-406c-b162-22c62bdc3813",
+     "Monsoon"
+    ],
+    [
+     1,
+     "cf38ac6e-e370-4ca5-90cd-26a1b812c63a",
+     "Primitive Justice"
+    ],
+    [
+     2,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     2,
+     "2fd5b7e5-496c-4f6d-85e0-256afb7544d1",
+     "Vexing Arcanix"
+    ],
+    [
+     1,
+     "08cb8a30-9cb4-4517-bee5-8848aa60d1a2",
+     "Zuran Orb"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1996_Pro_Tour_Columbus/Block_decks#Olle_Råde",
+   "n_main": 61,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "olle-rade"
+  },
+  {
+   "player": "Sean Fleischman",
+   "placing": 2,
+   "archetype": "GargoHaups",
+   "format": "Block decks",
+   "title": "Sean Fleischman's ''ALICE Good-Stuff'' deck",
+   "main": [
+    [
+     2,
+     "a26f6958-9bc8-46f8-8ca7-7f55098e1291",
+     "Blinking Spirit"
+    ],
+    [
+     2,
+     "e8cc9f83-4e4c-4820-9a7a-f82f728e9767",
+     "Ivory Gargoyle"
+    ],
+    [
+     3,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     3,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     3,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     1,
+     "3f8e7a45-4c6e-4ee6-93d0-b7de9715ec97",
+     "Lim-Dûl's Vault"
+    ],
+    [
+     3,
+     "39412e6d-2837-4729-abf9-e64a5ba87e40",
+     "Power Sink"
+    ],
+    [
+     3,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     2,
+     "7bdfe368-353c-4f8d-851f-05b7ea9f905d",
+     "Jokulhaups"
+    ],
+    [
+     2,
+     "5109aa76-ca40-44d1-abb4-5e7a23a2c274",
+     "Mind Warp"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     2,
+     "6e880df6-fc00-43d2-a9c8-f575f40b78c6",
+     "Stone Rain"
+    ],
+    [
+     1,
+     "08cb8a30-9cb4-4517-bee5-8848aa60d1a2",
+     "Zuran Orb"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "d5ad26cc-2bdb-46b7-b8bf-dd099d5fa09b",
+     "Adarkar Wastes"
+    ],
+    [
+     2,
+     "8b370db5-dfb9-4ea0-9017-bae3e767b041",
+     "Kjeldoran Outpost"
+    ],
+    [
+     3,
+     "f5c38c01-4a40-469f-91a0-7479daf4e8e7",
+     "Sulfurous Springs"
+    ],
+    [
+     3,
+     "c6792d9f-8b74-43c4-814f-ba4adab2fdea",
+     "Thawing Glaciers"
+    ],
+    [
+     2,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "7a5a8414-4da4-4dd0-93ae-210d50f4d6f6",
+     "Circle of Protection: Black"
+    ],
+    [
+     1,
+     "41b0f347-1398-4778-bf3f-4007d8a77162",
+     "Circle of Protection: Green"
+    ],
+    [
+     1,
+     "5f46f86a-9779-4ed3-99cb-76a03d380598",
+     "Circle of Protection: White"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     3,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ],
+    [
+     1,
+     "8783a94a-d0b2-4291-a550-dbcf8e16bf4b",
+     "Jester's Cap"
+    ],
+    [
+     2,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "84d32e68-72b9-432d-a023-7bc6a26b8ad0",
+     "Shatter"
+    ],
+    [
+     1,
+     "6e880df6-fc00-43d2-a9c8-f575f40b78c6",
+     "Stone Rain"
+    ],
+    [
+     1,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1996_Pro_Tour_Columbus/Block_decks#Sean_Fleischman",
+   "n_main": 61,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "midrange",
+   "family_source": "keyword",
+   "player_id": "sean-fleischman"
+  },
+  {
+   "player": "Alvaro Marques",
+   "placing": 3,
+   "archetype": "Blinkie-Haups",
+   "format": "Block decks",
+   "title": "Alvaro Marques's ''Blinkie-Haups'' deck",
+   "main": [
+    [
+     1,
+     "fd2a94d3-901d-4b46-aa9b-a30ed6dea6bd",
+     "Balduvian Horde"
+    ],
+    [
+     4,
+     "a26f6958-9bc8-46f8-8ca7-7f55098e1291",
+     "Blinking Spirit"
+    ],
+    [
+     1,
+     "e600136a-8b4f-4725-a29e-021e0cfc7d0a",
+     "Rogue Skycaptain"
+    ],
+    [
+     2,
+     "dbdf076c-18ce-45e3-8f70-0a32391ea4b6",
+     "Wild Aesthir"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "8c91d50b-bf58-4d06-b3b7-4b6db867bfce",
+     "Exile"
+    ],
+    [
+     4,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     3,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     3,
+     "7bdfe368-353c-4f8d-851f-05b7ea9f905d",
+     "Jokulhaups"
+    ],
+    [
+     2,
+     "f7be3da5-55b2-46f2-a5aa-277dee242b94",
+     "Lava Burst"
+    ],
+    [
+     4,
+     "0b137853-7cb9-424b-8285-12938991eafb",
+     "Pillage"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     3,
+     "3608f1f7-8dc5-4dd1-ae91-c830e1de9529",
+     "Icy Manipulator"
+    ],
+    [
+     3,
+     "6048b9ac-7d5e-4486-a89a-30adb45aab27",
+     "Lodestone Bauble"
+    ],
+    [
+     1,
+     "e2ad4b4d-d5fe-4a64-9b40-296c8fc8bcce",
+     "Jeweled Amulet"
+    ],
+    [
+     1,
+     "08cb8a30-9cb4-4517-bee5-8848aa60d1a2",
+     "Zuran Orb"
+    ],
+    [
+     10,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     10,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "8b370db5-dfb9-4ea0-9017-bae3e767b041",
+     "Kjeldoran Outpost"
+    ],
+    [
+     3,
+     "c6792d9f-8b74-43c4-814f-ba4adab2fdea",
+     "Thawing Glaciers"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b91ed762-9232-4b77-abf4-97f66637f49c",
+     "Anarchy"
+    ],
+    [
+     1,
+     "90865918-2f9a-4ab6-a881-e86f61a527cc",
+     "Burnout"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "8c91d50b-bf58-4d06-b3b7-4b6db867bfce",
+     "Exile"
+    ],
+    [
+     1,
+     "16cadebf-c484-41f8-9e38-5c2c528f5b54",
+     "Helm of Obedience"
+    ],
+    [
+     2,
+     "8783a94a-d0b2-4291-a550-dbcf8e16bf4b",
+     "Jester's Cap"
+    ],
+    [
+     3,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "d001febc-d511-4e65-a631-91dc9415056b",
+     "Pyrokinesis"
+    ],
+    [
+     1,
+     "fae90808-bafa-44d8-972a-17ded87576ee",
+     "Reprisal"
+    ],
+    [
+     1,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1996_Pro_Tour_Columbus/Block_decks#Alvaro_Marques",
+   "n_main": 61,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "midrange",
+   "family_source": "keyword",
+   "player_id": "alvaro-marques"
+  },
+  {
+   "player": "Peter Radonjic",
+   "placing": 4,
+   "archetype": "GargoHaups",
+   "format": "Block decks",
+   "title": "Peter Radonjic's ''More Good Stuff'' deck",
+   "main": [
+    [
+     1,
+     "a26f6958-9bc8-46f8-8ca7-7f55098e1291",
+     "Blinking Spirit"
+    ],
+    [
+     3,
+     "e8cc9f83-4e4c-4820-9a7a-f82f728e9767",
+     "Ivory Gargoyle"
+    ],
+    [
+     4,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     3,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     1,
+     "7bdfe368-353c-4f8d-851f-05b7ea9f905d",
+     "Jokulhaups"
+    ],
+    [
+     2,
+     "f7be3da5-55b2-46f2-a5aa-277dee242b94",
+     "Lava Burst"
+    ],
+    [
+     4,
+     "0b137853-7cb9-424b-8285-12938991eafb",
+     "Pillage"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     4,
+     "6e880df6-fc00-43d2-a9c8-f575f40b78c6",
+     "Stone Rain"
+    ],
+    [
+     3,
+     "3608f1f7-8dc5-4dd1-ae91-c830e1de9529",
+     "Icy Manipulator"
+    ],
+    [
+     1,
+     "08cb8a30-9cb4-4517-bee5-8848aa60d1a2",
+     "Zuran Orb"
+    ],
+    [
+     2,
+     "78f50668-36fc-4911-84f7-93667436b0c7",
+     "Stormbind"
+    ],
+    [
+     11,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     9,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "bd912666-f37f-4767-af6f-9e6d0fcccacf",
+     "Karplusan Forest"
+    ],
+    [
+     2,
+     "8b370db5-dfb9-4ea0-9017-bae3e767b041",
+     "Kjeldoran Outpost"
+    ],
+    [
+     1,
+     "c6792d9f-8b74-43c4-814f-ba4adab2fdea",
+     "Thawing Glaciers"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "41b0f347-1398-4778-bf3f-4007d8a77162",
+     "Circle of Protection: Green"
+    ],
+    [
+     1,
+     "5f46f86a-9779-4ed3-99cb-76a03d380598",
+     "Circle of Protection: White"
+    ],
+    [
+     1,
+     "8c91d50b-bf58-4d06-b3b7-4b6db867bfce",
+     "Exile"
+    ],
+    [
+     2,
+     "8783a94a-d0b2-4291-a550-dbcf8e16bf4b",
+     "Jester's Cap"
+    ],
+    [
+     1,
+     "8b370db5-dfb9-4ea0-9017-bae3e767b041",
+     "Kjeldoran Outpost"
+    ],
+    [
+     2,
+     "6048b9ac-7d5e-4486-a89a-30adb45aab27",
+     "Lodestone Bauble"
+    ],
+    [
+     1,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "fae90808-bafa-44d8-972a-17ded87576ee",
+     "Reprisal"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1996_Pro_Tour_Columbus/Block_decks#Peter_Radonjic",
+   "n_main": 60,
+   "n_side": 11,
+   "fidelity": "partial",
+   "family": "midrange",
+   "family_source": "keyword",
+   "player_id": "peter-radonjic"
+  }
+ ],
+ "unmatched_decks": [
+  "Terry Borer and Paul McCabe",
+  "Jon Finkel",
+  "Daniel Brickwell",
+  "Evan Gridley"
+ ],
+ "unresolved": [],
+ "fuzzy": {
+  "Giant Trapdoor Spider": "Giant Trap Door Spider",
+  "Loadstone Bauble": "Lodestone Bauble",
+  "Powersink": "Power Sink"
+ }
+}

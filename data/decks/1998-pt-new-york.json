@@ -1,0 +1,1781 @@
+{
+ "event_id": "1998-pt-new-york",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Jon Finkel"
+  },
+  {
+   "place": 2,
+   "player": "Dominic Crapuchettes"
+  },
+  {
+   "place": 3,
+   "player": "John Chinnock"
+  },
+  {
+   "place": 4,
+   "player": "David Bachmann"
+  },
+  {
+   "place": 5,
+   "player": "Truc Bui"
+  },
+  {
+   "place": 6,
+   "player": "Nate Clarke"
+  },
+  {
+   "place": 7,
+   "player": "Mark Justice"
+  },
+  {
+   "place": 8,
+   "player": "Casey McCarrel"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Jon Finkel",
+   "placing": 1,
+   "archetype": "Top 8 draft",
+   "format": "Top 8 Decks",
+   "title": "Jon Finkel's Top 8 draft deck",
+   "main": [
+    [
+     1,
+     "2a885729-0618-4a25-b18d-b0587f14718d",
+     "Clot Sliver"
+    ],
+    [
+     1,
+     "07c20708-c305-46e7-a98e-c99f54aeafec",
+     "Dauthi Horror"
+    ],
+    [
+     1,
+     "25c04be3-f2e0-4f45-a1ca-9e75ffffa9b5",
+     "Foul Imp"
+    ],
+    [
+     2,
+     "1a2030cc-d7ee-4059-b2d7-fb95ea8e267b",
+     "Gravedigger"
+    ],
+    [
+     1,
+     "edb8a6d6-9e25-4048-a842-e854eece42c2",
+     "Hibernation Sliver"
+    ],
+    [
+     1,
+     "1523671c-0cf4-442c-a5f8-c74ae31016e6",
+     "Kezzerdrix"
+    ],
+    [
+     1,
+     "101a5c2d-b0b4-45a7-b236-df474ac47356",
+     "Mnemonic Sliver"
+    ],
+    [
+     1,
+     "75458175-eeb1-4a6b-93d9-c744c93b3759",
+     "Rats of Rath"
+    ],
+    [
+     1,
+     "c304777a-39a9-4a2a-8cec-8116afb34c5b",
+     "Thalakos Deceiver"
+    ],
+    [
+     1,
+     "d0314da0-da24-4f6e-b1f6-0d50617bcaaa",
+     "Tradewind Rider"
+    ],
+    [
+     1,
+     "d6ffdaf0-ac08-4de9-bbce-2eab2f86bcca",
+     "Wind Drake"
+    ],
+    [
+     1,
+     "058917c1-21ab-488a-9f9c-591c55f3c596",
+     "Diabolic Edict"
+    ],
+    [
+     2,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     1,
+     "39412e6d-2837-4729-abf9-e64a5ba87e40",
+     "Power Sink"
+    ],
+    [
+     1,
+     "a4a8af4e-8686-45ba-94fd-ccf6cc8adaae",
+     "Whispers of the Muse"
+    ],
+    [
+     1,
+     "68413337-ddb9-46f8-8c8e-f3d2d672c652",
+     "Coercion"
+    ],
+    [
+     1,
+     "c0d3dfc0-1ff2-4ac3-98eb-32eaa5b84c05",
+     "Evincar's Justice"
+    ],
+    [
+     1,
+     "6e060984-2015-4dc4-b53d-ab6bf2abdacc",
+     "Sift"
+    ],
+    [
+     1,
+     "30cc8f7b-3c28-40f5-8f8f-157e8212280b",
+     "Time Ebb"
+    ],
+    [
+     1,
+     "648bd03d-247e-4d6f-87a9-12a67688cbf5",
+     "Scroll Rack"
+    ],
+    [
+     1,
+     "6f4ac4a4-53ec-4bc9-8f5c-d4b801d867b2",
+     "Grave Pact"
+    ],
+    [
+     1,
+     "70b5eca0-c61b-4066-ae5f-90948912c04e",
+     "Spinal Graft"
+    ],
+    [
+     1,
+     "b53ec6e6-fcc9-4471-88c5-7ad0fbd7bbea",
+     "Torment"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "07c42f46-800e-4d2a-b844-c125ab93190d",
+     "Circle of Protection: Shadow"
+    ],
+    [
+     2,
+     "811c8364-fafb-49c8-a5bf-7b6cdfceb475",
+     "Contempt"
+    ],
+    [
+     1,
+     "81338d64-8fc3-41ac-afc8-e2a79df1159b",
+     "Dream Cache"
+    ],
+    [
+     1,
+     "75960649-93a4-4d56-b40f-f9fcbb4341d4",
+     "Echo Chamber"
+    ],
+    [
+     1,
+     "68879437-bbe2-4e99-b17b-ddec30bfd3d0",
+     "Endangered Armodon"
+    ],
+    [
+     1,
+     "fdd94383-b573-439a-8e1c-925af887c5a6",
+     "Evacuation"
+    ],
+    [
+     1,
+     "11eb31d9-cbcb-4ec5-abab-dfa646addbba",
+     "Hesitation"
+    ],
+    [
+     1,
+     "e89a3ce0-6b38-4326-a7af-8575af371baa",
+     "Leap"
+    ],
+    [
+     1,
+     "7efd5d62-6da2-428a-98e3-5b842f668656",
+     "Mogg Fanatic"
+    ],
+    [
+     1,
+     "240746f5-caab-46b9-914f-c2c7ecce6ca9",
+     "Mogg Raider"
+    ],
+    [
+     1,
+     "f7571a2e-aaf3-4148-ab76-2a2e35273c70",
+     "Natural Spring"
+    ],
+    [
+     1,
+     "75458175-eeb1-4a6b-93d9-c744c93b3759",
+     "Rats of Rath"
+    ],
+    [
+     2,
+     "7fcb8472-1e77-4dcd-b18f-8abf8806da08",
+     "Reap"
+    ],
+    [
+     1,
+     "2af22962-8f66-4868-a175-ad5d7f4c9d58",
+     "Sadistic Glee"
+    ],
+    [
+     1,
+     "04477339-7ed5-4770-9e5c-6e481ffcc858",
+     "Spell Blast"
+    ],
+    [
+     1,
+     "b0a4680f-9707-431c-b5d5-7d4424783602",
+     "Vec Townships"
+    ],
+    [
+     1,
+     "ef2a24f5-ce5e-4054-843a-2cae0c66318a",
+     "Youthful Knight"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1998_Pro_Tour_New_York/Top_8_Decks#Jon_Finkel",
+   "n_main": 41,
+   "n_side": 19,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "jon-finkel"
+  },
+  {
+   "player": "Dominic Crapuchettes",
+   "placing": 2,
+   "archetype": "Top 8 draft",
+   "format": "Top 8 Decks",
+   "title": "Dominic Crapuchettes's Top 8 draft deck",
+   "main": [
+    [
+     1,
+     "b13cc6be-ee35-491e-a437-f7fc191f24c7",
+     "Fighting Drake"
+    ],
+    [
+     1,
+     "a07b8619-224d-46d0-a17a-38d04aba574e",
+     "Gliding Licid"
+    ],
+    [
+     1,
+     "27c21086-8d19-4379-af37-f251b2ec2502",
+     "Heartwood Treefolk"
+    ],
+    [
+     1,
+     "e1208d39-86e7-4eae-8dd6-b5bfb29def84",
+     "Mongrel Pack"
+    ],
+    [
+     2,
+     "06e0459f-d691-4470-884a-27c09b6612d2",
+     "Muscle Sliver"
+    ],
+    [
+     1,
+     "0fae1c73-fd34-433e-8989-fbd80e3b1c70",
+     "Pincher Beetles"
+    ],
+    [
+     2,
+     "704723f3-0490-4d96-930a-aacc6d19ba8d",
+     "Seeker of Skybreak"
+    ],
+    [
+     2,
+     "15902a15-090a-44e6-b8d2-59e0f26ed46f",
+     "Spike Colony"
+    ],
+    [
+     2,
+     "dd6d15c0-c294-42c9-a6cf-57b0b5d40823",
+     "Spike Drone"
+    ],
+    [
+     1,
+     "5b147eab-39dd-4c2a-8f59-d778037788aa",
+     "Spike Feeder"
+    ],
+    [
+     1,
+     "3b2206ed-55e9-4735-b969-59d9e089bb10",
+     "Tempting Licid"
+    ],
+    [
+     1,
+     "4c9f5359-249e-488b-9a7e-db1a43c2b1f4",
+     "Trained Armodon"
+    ],
+    [
+     1,
+     "ef4d5fb3-70a3-433d-a9d3-18b2beb8d79f",
+     "Wall of Blossoms"
+    ],
+    [
+     1,
+     "77637eff-2963-4402-88f3-ca346f762fc8",
+     "Capsize"
+    ],
+    [
+     1,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     1,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     1,
+     "755dbf29-7484-444f-b5df-29ec4b4bbc82",
+     "Elven Rite"
+    ],
+    [
+     1,
+     "30cc8f7b-3c28-40f5-8f8f-157e8212280b",
+     "Time Ebb"
+    ],
+    [
+     1,
+     "79791c7f-dd33-406a-8c2e-6b722abd5161",
+     "Broken Fall"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "79791c7f-dd33-406a-8c2e-6b722abd5161",
+     "Broken Fall"
+    ],
+    [
+     1,
+     "97b386da-4bc0-4c39-a5cc-17e441c45127",
+     "Carnassid"
+    ],
+    [
+     1,
+     "fa7efcef-a688-4e25-a823-4d53b2e96508",
+     "Contemplation"
+    ],
+    [
+     1,
+     "ba3aa1eb-722a-47d3-83be-96daddb50265",
+     "Crystalline Sliver"
+    ],
+    [
+     1,
+     "51262155-f1be-45a8-a21f-94e920a93e55",
+     "Knight of Dawn"
+    ],
+    [
+     1,
+     "3eb49097-42f8-4388-907d-32a738749d8a",
+     "Krakilin"
+    ],
+    [
+     1,
+     "e89a3ce0-6b38-4326-a7af-8575af371baa",
+     "Leap"
+    ],
+    [
+     1,
+     "d04f1f62-5363-4bf2-bef2-fb3387fc5f48",
+     "Manta Riders"
+    ],
+    [
+     1,
+     "7f89c0ee-b914-406c-8a3f-98424a52ae14",
+     "Mirri's Guile"
+    ],
+    [
+     1,
+     "240746f5-caab-46b9-914f-c2c7ecce6ca9",
+     "Mogg Raider"
+    ],
+    [
+     1,
+     "12c03a03-36bf-487e-b8be-e55399525da5",
+     "Mulch"
+    ],
+    [
+     1,
+     "731821b1-89fd-4166-94b8-35a1364e4d9d",
+     "Provoke"
+    ],
+    [
+     1,
+     "a7b4a519-d85f-40ae-bb5f-08bc1d301418",
+     "Reality Anchor"
+    ],
+    [
+     1,
+     "d3edbb47-6892-4853-badc-cc01499d4e55",
+     "Rootbreaker Wurm"
+    ],
+    [
+     1,
+     "2af22962-8f66-4868-a175-ad5d7f4c9d58",
+     "Sadistic Glee"
+    ],
+    [
+     1,
+     "8f47a230-7500-4afb-97cd-dbd444c307c8",
+     "Skyshroud Ranger"
+    ],
+    [
+     1,
+     "dd6d15c0-c294-42c9-a6cf-57b0b5d40823",
+     "Spike Drone"
+    ],
+    [
+     1,
+     "1baec770-0785-4cbc-be18-83572fd8e9c1",
+     "Thalakos Seer"
+    ],
+    [
+     2,
+     "f4ff3efb-c9ed-4451-a7f2-5ff52ffb6cab",
+     "Volrath's Curse"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1998_Pro_Tour_New_York/Top_8_Decks#Dominic_Crapuchettes",
+   "n_main": 40,
+   "n_side": 24,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "dominic-crapuchettes"
+  },
+  {
+   "player": "John Chinnock",
+   "placing": 3,
+   "archetype": "Top 8 draft",
+   "format": "Top 8 Decks",
+   "title": "John Chinnock's Top 8 draft deck",
+   "main": [
+    [
+     1,
+     "9e1a6481-f460-4551-96e8-30b289f2cb92",
+     "Cloud Spirit"
+    ],
+    [
+     1,
+     "b0bdc033-29f0-4dcb-87ff-ccd56126f7e5",
+     "Coiled Tinviper"
+    ],
+    [
+     2,
+     "cb754749-a769-4c9c-b62b-4972dfc5069f",
+     "Dauthi Marauder"
+    ],
+    [
+     2,
+     "ce176172-6c7b-40b0-a6d0-68e9c32b3402",
+     "Hammerhead Shark"
+    ],
+    [
+     1,
+     "8e42ed82-8b56-46ad-a1ca-e29689a9d030",
+     "Rootwater Hunter"
+    ],
+    [
+     1,
+     "21b07ce7-b4f9-438c-8c09-e624557d62d2",
+     "Sea Monster"
+    ],
+    [
+     2,
+     "53599f89-1598-4d3d-8aa7-75b397b258eb",
+     "Spindrift Drake"
+    ],
+    [
+     1,
+     "c836f8e4-6154-4c7a-a8dd-165ff74f9115",
+     "Thalakos Mistfolk"
+    ],
+    [
+     2,
+     "77637eff-2963-4402-88f3-ca346f762fc8",
+     "Capsize"
+    ],
+    [
+     1,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     1,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     1,
+     "66810ef7-ea3a-4afa-92f0-b21ec52cc8d0",
+     "Shadow Rift"
+    ],
+    [
+     2,
+     "321fd970-a259-448d-bd98-e85e386174f9",
+     "Twitch"
+    ],
+    [
+     1,
+     "6e060984-2015-4dc4-b53d-ab6bf2abdacc",
+     "Sift"
+    ],
+    [
+     1,
+     "ea9709b6-4c37-4d5a-b04d-cd4c42e4f9dd",
+     "Propaganda"
+    ],
+    [
+     1,
+     "b53ec6e6-fcc9-4471-88c5-7ad0fbd7bbea",
+     "Torment"
+    ],
+    [
+     14,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "d87e580f-eca1-4f91-962b-82d684cba5e7",
+     "Brush with Death"
+    ],
+    [
+     1,
+     "c850a29e-dc40-4ab6-89f1-d501a1a350d1",
+     "Constant Mists"
+    ],
+    [
+     1,
+     "811c8364-fafb-49c8-a5bf-7b6cdfceb475",
+     "Contempt"
+    ],
+    [
+     1,
+     "0103b2f2-05dd-40af-954d-303c144edb04",
+     "Darkling Stalker"
+    ],
+    [
+     1,
+     "953a1a07-1bf2-480e-81a3-f2d5f19f6df5",
+     "Dungeon Shade"
+    ],
+    [
+     1,
+     "0e5a5cee-d068-42cf-bf58-8e1360720be0",
+     "Fireslinger"
+    ],
+    [
+     1,
+     "6dd1f375-e8f2-4725-8fbd-9750c4860820",
+     "Heart Sliver"
+    ],
+    [
+     1,
+     "c77afbeb-cc9b-4770-9a48-e7460562895f",
+     "Insight"
+    ],
+    [
+     1,
+     "effe239e-ade0-4ee2-99d7-f93b2f5ef585",
+     "Lowland Basilisk"
+    ],
+    [
+     1,
+     "1745fd57-467c-45f9-a46e-b9a2af87ec87",
+     "Mogg Hollows"
+    ],
+    [
+     1,
+     "3decbc45-3e79-455f-9d62-878ee31b458d",
+     "Pit Imp"
+    ],
+    [
+     1,
+     "a044474a-cd72-4e9d-bd8d-a08f2de9cdc0",
+     "Reanimate"
+    ],
+    [
+     1,
+     "7d892d61-5a69-4500-9fb2-7cf50728aedd",
+     "Shimmering Wings"
+    ],
+    [
+     1,
+     "b7b738e1-298d-489d-9939-efe1c983f0ae",
+     "Spike Breeder"
+    ],
+    [
+     1,
+     "ca65b908-e6fe-4ca3-8ecd-247df957aa0f",
+     "Thalakos Sentry"
+    ],
+    [
+     1,
+     "fa9dfcf7-069c-4441-9ea0-133de47ecada",
+     "Tortured Existence"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1998_Pro_Tour_New_York/Top_8_Decks#John_Chinnock",
+   "n_main": 39,
+   "n_side": 16,
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "john-chinnock"
+  },
+  {
+   "player": "David Bachmann",
+   "placing": 4,
+   "archetype": "Top 8 draft",
+   "format": "Top 8 Decks",
+   "title": "David Bachmann's Top 8 draft deck",
+   "main": [
+    [
+     1,
+     "c284b1fd-f238-478a-bcf1-c4b8f32f11f3",
+     "Armor Sliver"
+    ],
+    [
+     1,
+     "93d20859-249f-47ae-8f6d-095228e7b6e9",
+     "Calming Licid"
+    ],
+    [
+     1,
+     "dbf7b3ef-1ca4-4b0d-bec2-f5e60b150013",
+     "Canyon Wildcat"
+    ],
+    [
+     1,
+     "a5a1b4c9-474a-42b7-b412-c2d43a3353db",
+     "Clergy en-Vec"
+    ],
+    [
+     1,
+     "b0bdc033-29f0-4dcb-87ff-ccd56126f7e5",
+     "Coiled Tinviper"
+    ],
+    [
+     1,
+     "649300e2-c491-435d-92d5-f1b88f0e2e2e",
+     "Elite Javelineer"
+    ],
+    [
+     1,
+     "a0e40eb1-a909-405b-8fb4-3759df8edf7f",
+     "Flowstone Salamander"
+    ],
+    [
+     1,
+     "51262155-f1be-45a8-a21f-94e920a93e55",
+     "Knight of Dawn"
+    ],
+    [
+     1,
+     "b015686d-07e1-46c7-8e51-2bec646860d6",
+     "Mogg Conscripts"
+    ],
+    [
+     3,
+     "b92fc9c1-7264-4894-90b8-a193039489c5",
+     "Mogg Flunkies"
+    ],
+    [
+     1,
+     "240746f5-caab-46b9-914f-c2c7ecce6ca9",
+     "Mogg Raider"
+    ],
+    [
+     1,
+     "5c5cfa6d-857f-44a9-80f7-46f016ef71e4",
+     "Venerable Monk"
+    ],
+    [
+     1,
+     "91fd731c-e076-4f2d-9f22-872880c3cc3d",
+     "Lightning Blast"
+    ],
+    [
+     1,
+     "6cef0548-6010-4781-8e83-431d014dd1da",
+     "Serene Offering"
+    ],
+    [
+     1,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     1,
+     "1d5f0a1c-88e0-4603-97af-8ed47766812e",
+     "Fanning the Flames"
+    ],
+    [
+     1,
+     "9a345a67-0c6c-4f6f-b3c9-d525199cdbfa",
+     "Repentance"
+    ],
+    [
+     1,
+     "9c47888b-28a5-4c43-9ee4-a9059e3c367d",
+     "Rolling Thunder"
+    ],
+    [
+     1,
+     "3e2ae59a-40a1-46ca-8f24-3231ebd4e4eb",
+     "Flickering Ward"
+    ],
+    [
+     1,
+     "db85ba13-f00d-4cdd-99e1-22a4d39c8837",
+     "Giant Strength"
+    ],
+    [
+     1,
+     "5f5e0b10-c8cf-450c-bfd3-bcb0528ec330",
+     "Pacifism"
+    ],
+    [
+     9,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     8,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "44e02e70-07ab-4795-8037-55185bd11d54",
+     "Aluren"
+    ],
+    [
+     1,
+     "37f3733e-cc4e-4d84-b29b-d474f6e254a2",
+     "Canopy Spider"
+    ],
+    [
+     1,
+     "7a5a8414-4da4-4dd0-93ae-210d50f4d6f6",
+     "Circle of Protection: Black"
+    ],
+    [
+     1,
+     "a5a1b4c9-474a-42b7-b412-c2d43a3353db",
+     "Clergy en-Vec"
+    ],
+    [
+     1,
+     "d47a7aa5-3b64-4ff8-bb10-e46a34d1993c",
+     "Duct Crawler"
+    ],
+    [
+     1,
+     "2d5ebcd7-07c2-412e-b0d9-54e3a88895fd",
+     "Excavator"
+    ],
+    [
+     1,
+     "861c5374-a8e7-4684-9a1b-e6ce3b98e4a2",
+     "Frog Tongue"
+    ],
+    [
+     1,
+     "edb8a6d6-9e25-4048-a842-e854eece42c2",
+     "Hibernation Sliver"
+    ],
+    [
+     2,
+     "4ba82d8e-1857-40a9-8b42-5d8348c68859",
+     "Honor Guard"
+    ],
+    [
+     1,
+     "2dfafd63-83fb-4783-8e12-30018680a905",
+     "Metallic Sliver"
+    ],
+    [
+     2,
+     "69812cd2-9885-45ed-9d79-658597bfeb8b",
+     "Mogg Bombers"
+    ],
+    [
+     1,
+     "22517690-3ec1-49c9-951f-93eb3114423a",
+     "Mounted Archers"
+    ],
+    [
+     1,
+     "de9e8b71-897d-4a9d-942b-af10f31e0425",
+     "Sacred Guide"
+    ],
+    [
+     1,
+     "2effcd1c-5833-4e0e-bb67-2d2ffb22a014",
+     "Seething Anger"
+    ],
+    [
+     1,
+     "8f47a230-7500-4afb-97cd-dbd444c307c8",
+     "Skyshroud Ranger"
+    ],
+    [
+     1,
+     "d0e33a3f-659a-4889-98f6-d0f385e259f1",
+     "Squee's Toy"
+    ],
+    [
+     1,
+     "07bc407e-7ba1-45aa-a562-0597ebe56044",
+     "Starke of Rath"
+    ],
+    [
+     1,
+     "be738992-77fe-498d-b219-e5da4ce5bf07",
+     "Tidal Surge"
+    ],
+    [
+     1,
+     "6a951d2d-fc5a-4f41-bd77-3e301b76cf47",
+     "Watchdog"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1998_Pro_Tour_New_York/Top_8_Decks#David_Bachmann",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "david-bachmann"
+  },
+  {
+   "player": "Truc Bui",
+   "placing": 5,
+   "archetype": "Top 8 draft",
+   "format": "Top 8 Decks",
+   "title": "Truc Bui's Top 8 draft deck",
+   "main": [
+    [
+     1,
+     "8fbca9ba-8b83-40ca-9f7e-5c483ba76675",
+     "Barbed Sliver"
+    ],
+    [
+     1,
+     "54b5e429-7a44-480d-bea4-4f8eeb7449b5",
+     "Bottle Gnomes"
+    ],
+    [
+     1,
+     "c19ec6aa-aadd-4767-b695-384fd07b4ded",
+     "Coffin Queen"
+    ],
+    [
+     1,
+     "07c20708-c305-46e7-a98e-c99f54aeafec",
+     "Dauthi Horror"
+    ],
+    [
+     1,
+     "d47a7aa5-3b64-4ff8-bb10-e46a34d1993c",
+     "Duct Crawler"
+    ],
+    [
+     1,
+     "953a1a07-1bf2-480e-81a3-f2d5f19f6df5",
+     "Dungeon Shade"
+    ],
+    [
+     1,
+     "a0e40eb1-a909-405b-8fb4-3759df8edf7f",
+     "Flowstone Salamander"
+    ],
+    [
+     1,
+     "58aee5cb-7b88-446e-ab10-9f83c10d7227",
+     "Lightning Elemental"
+    ],
+    [
+     1,
+     "7efd5d62-6da2-428a-98e3-5b842f668656",
+     "Mogg Fanatic"
+    ],
+    [
+     1,
+     "fc759e09-34b2-4004-8474-a6500dd1280c",
+     "Morgue Thrull"
+    ],
+    [
+     1,
+     "05425f2f-7228-4bf5-8fe1-6fe99107e8e0",
+     "Spined Wurm"
+    ],
+    [
+     1,
+     "8202ff77-9afc-4e5b-895b-471bbfa67cce",
+     "Telethopter"
+    ],
+    [
+     2,
+     "ae42f803-f4ac-45f3-9ce7-227a59096f19",
+     "Wall of Diffusion"
+    ],
+    [
+     1,
+     "8d3d5e87-8b12-4549-a46e-70a103dbcf44",
+     "Blood Frenzy"
+    ],
+    [
+     1,
+     "9397a23b-770a-43fc-8bc2-2c3abb0683c5",
+     "Kindle"
+    ],
+    [
+     1,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     2,
+     "bf044267-92b9-4983-964f-2bc4ecf76bce",
+     "Cannibalize"
+    ],
+    [
+     1,
+     "cdbaa21d-5896-4b8b-9a08-f0839ccfddfc",
+     "Disturbed Burial"
+    ],
+    [
+     1,
+     "cee8ec5f-e36d-4bca-9b19-cb33113835b1",
+     "Flame Wave"
+    ],
+    [
+     1,
+     "79791c7f-dd33-406a-8c2e-6b722abd5161",
+     "Broken Fall"
+    ],
+    [
+     1,
+     "42b2db4c-4a1d-436f-9eeb-53a04db46c58",
+     "Enfeeblement"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "1745fd57-467c-45f9-a46e-b9a2af87ec87",
+     "Mogg Hollows"
+    ],
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1998_Pro_Tour_New_York/Top_8_Decks#Truc_Bui",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "truc-bui"
+  },
+  {
+   "player": "Nate Clarke",
+   "placing": 6,
+   "archetype": "Top 8 draft",
+   "format": "Top 8 Decks",
+   "title": "Nate Clarke's Top 8 draft deck",
+   "main": [
+    [
+     1,
+     "0103b2f2-05dd-40af-954d-303c144edb04",
+     "Darkling Stalker"
+    ],
+    [
+     1,
+     "5bf39f9e-4f06-4637-b0fc-5d21b926f6f4",
+     "Dauthi Ghoul"
+    ],
+    [
+     1,
+     "cb754749-a769-4c9c-b62b-4972dfc5069f",
+     "Dauthi Marauder"
+    ],
+    [
+     1,
+     "ecae5eba-8407-4c71-aeae-ab10fb1e5226",
+     "Dauthi Mindripper"
+    ],
+    [
+     1,
+     "f9558fa5-2513-47e0-9af9-85db5cae4146",
+     "Flowstone Giant"
+    ],
+    [
+     2,
+     "e72ae9ab-7405-4ea7-b075-42d0ddc352db",
+     "Flowstone Shambler"
+    ],
+    [
+     1,
+     "25c04be3-f2e0-4f45-a1ca-9e75ffffa9b5",
+     "Foul Imp"
+    ],
+    [
+     1,
+     "58aee5cb-7b88-446e-ab10-9f83c10d7227",
+     "Lightning Elemental"
+    ],
+    [
+     1,
+     "69812cd2-9885-45ed-9d79-658597bfeb8b",
+     "Mogg Bombers"
+    ],
+    [
+     1,
+     "3decbc45-3e79-455f-9d62-878ee31b458d",
+     "Pit Imp"
+    ],
+    [
+     2,
+     "fe249f27-db6c-4826-836e-a04efb1a3eaa",
+     "Serpent Warrior"
+    ],
+    [
+     1,
+     "53f7c868-b03e-4fc2-8dcf-a75bbfa3272b",
+     "Dark Ritual"
+    ],
+    [
+     2,
+     "9397a23b-770a-43fc-8bc2-2c3abb0683c5",
+     "Kindle"
+    ],
+    [
+     1,
+     "1cd9a3ba-a115-4e59-983d-605e4435f3a8",
+     "Searing Touch"
+    ],
+    [
+     2,
+     "d3491972-44c5-4962-a680-42b79357a189",
+     "Stun"
+    ],
+    [
+     1,
+     "e6bef0c4-3dfc-49a8-8fec-22b2570b704b",
+     "Aftershock"
+    ],
+    [
+     1,
+     "68413337-ddb9-46f8-8c8e-f3d2d672c652",
+     "Coercion"
+    ],
+    [
+     1,
+     "24227761-b50e-4b9e-93a2-e82d053b3e3d",
+     "Fling"
+    ],
+    [
+     1,
+     "cde3e29c-31fd-4dce-a008-283bbe90bfc6",
+     "Endless Scream"
+    ],
+    [
+     1,
+     "77a77622-dc5b-4ff2-a98b-732d44c8856e",
+     "Flowstone Blade"
+    ],
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "5563427d-ffdc-4bea-ad7d-1605894b8a6c",
+     "Awakening"
+    ],
+    [
+     1,
+     "e05c6c80-a91a-45e0-b991-0014fd5a6472",
+     "Blood Pet"
+    ],
+    [
+     1,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     1,
+     "b19a7ae7-3af5-4aa6-80e1-8888054427de",
+     "Dauthi Embrace"
+    ],
+    [
+     1,
+     "3aa64915-8b1b-4414-b11e-d2078c1732a5",
+     "Dauthi Trapper"
+    ],
+    [
+     1,
+     "d95aeeb0-b722-4f70-85fc-6866be4854bd",
+     "Havoc"
+    ],
+    [
+     1,
+     "51262155-f1be-45a8-a21f-94e920a93e55",
+     "Knight of Dawn"
+    ],
+    [
+     1,
+     "94a16609-8529-4301-8a3d-47ced194f7cd",
+     "Master Decoy"
+    ],
+    [
+     1,
+     "4dac142a-c8f8-45c8-85d3-40e170dee112",
+     "Mogg Squad"
+    ],
+    [
+     1,
+     "5b4a400b-435d-4140-984b-65f034c6a9fc",
+     "Ransack"
+    ],
+    [
+     2,
+     "2af22962-8f66-4868-a175-ad5d7f4c9d58",
+     "Sadistic Glee"
+    ],
+    [
+     1,
+     "4e389b61-7b31-42ba-a19b-2502f63fd34a",
+     "Servant of Volrath"
+    ],
+    [
+     1,
+     "42641a05-a6b6-4856-a72c-54181b97c190",
+     "Skyshroud Archer"
+    ],
+    [
+     1,
+     "84a666a0-e453-4b34-815c-48dbfc9b4f4b",
+     "Skyshroud Elf"
+    ],
+    [
+     1,
+     "04477339-7ed5-4770-9e5c-6e481ffcc858",
+     "Spell Blast"
+    ],
+    [
+     1,
+     "15902a15-090a-44e6-b8d2-59e0f26ed46f",
+     "Spike Colony"
+    ],
+    [
+     1,
+     "05425f2f-7228-4bf5-8fe1-6fe99107e8e0",
+     "Spined Wurm"
+    ],
+    [
+     2,
+     "6e880df6-fc00-43d2-a9c8-f575f40b78c6",
+     "Stone Rain"
+    ],
+    [
+     1,
+     "fa9dfcf7-069c-4441-9ea0-133de47ecada",
+     "Tortured Existence"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1998_Pro_Tour_New_York/Top_8_Decks#Nate_Clarke",
+   "n_main": 40,
+   "n_side": 25,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "nate-clarke"
+  },
+  {
+   "player": "Mark Justice",
+   "placing": 7,
+   "archetype": "Top 8 draft",
+   "format": "Top 8 Decks",
+   "title": "Mark Justice's Top 8 draft deck",
+   "main": [
+    [
+     1,
+     "add18787-2329-4355-a524-66fefda8d06e",
+     "Cloudchaser Eagle"
+    ],
+    [
+     1,
+     "608293f1-34aa-4e55-8389-73f975858de6",
+     "Dirtcowl Wurm"
+    ],
+    [
+     1,
+     "94a16609-8529-4301-8a3d-47ced194f7cd",
+     "Master Decoy"
+    ],
+    [
+     1,
+     "b7b51ab1-403e-4640-8827-b04965aa6760",
+     "Maze of Shadows"
+    ],
+    [
+     1,
+     "4dda5f21-11d6-40ce-be24-7c9529272c25",
+     "Rootwalla"
+    ],
+    [
+     1,
+     "877ab494-da90-4c26-a184-c6ba64ec30b5",
+     "Skyshroud Falcon"
+    ],
+    [
+     1,
+     "b5a40cd8-e1f9-4294-99ef-26fb455d4f95",
+     "Skyshroud Troopers"
+    ],
+    [
+     1,
+     "f8c9cb9f-3a37-4004-9cde-f51ca5579e1a",
+     "Soltari Priest"
+    ],
+    [
+     2,
+     "501109bb-3406-41d8-9433-a100e494f938",
+     "Soltari Trooper"
+    ],
+    [
+     1,
+     "05425f2f-7228-4bf5-8fe1-6fe99107e8e0",
+     "Spined Wurm"
+    ],
+    [
+     1,
+     "f066174a-a959-4365-920f-c04506d94a5a",
+     "Spirit en-Kor"
+    ],
+    [
+     1,
+     "1374ac18-01bd-452f-af72-a5f96285ed69",
+     "Wall of Essence"
+    ],
+    [
+     1,
+     "0df450be-9bd2-45be-ae59-fa8d19f6a391",
+     "Dark Banishing"
+    ],
+    [
+     1,
+     "058917c1-21ab-488a-9f9c-591c55f3c596",
+     "Diabolic Edict"
+    ],
+    [
+     3,
+     "367379f2-e1e4-48e7-b2c0-1003de55adbe",
+     "Smite"
+    ],
+    [
+     1,
+     "705509e9-a034-4a5a-9c65-66f58748b8a2",
+     "Harrow"
+    ],
+    [
+     1,
+     "8539f295-5d58-4436-a73a-b9277c4c7795",
+     "Rampant Growth"
+    ],
+    [
+     1,
+     "d4e7a9f5-5228-4e41-8f58-6e7453fe68dc",
+     "Bullwhip"
+    ],
+    [
+     1,
+     "595ae6f1-e66a-4774-943a-9d5368f4a3b4",
+     "Hornet Cannon"
+    ],
+    [
+     1,
+     "07c42f46-800e-4d2a-b844-c125ab93190d",
+     "Circle of Protection: Shadow"
+    ],
+    [
+     1,
+     "1854a99d-f8c7-45b3-83a2-98ae1c5b5b09",
+     "Hero's Resolve"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     7,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "b0a4680f-9707-431c-b5d5-7d4424783602",
+     "Vec Townships"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "fcb03c54-5b9a-428d-bbf6-ef8977770c8d",
+     "Anoint"
+    ],
+    [
+     1,
+     "f097a059-5505-4c3c-b879-7853ab6972ed",
+     "Armored Pegasus"
+    ],
+    [
+     1,
+     "7a5a8414-4da4-4dd0-93ae-210d50f4d6f6",
+     "Circle of Protection: Black"
+    ],
+    [
+     2,
+     "d7572f17-f85d-45c0-ac64-43aac760eafe",
+     "Circle of Protection: Blue"
+    ],
+    [
+     1,
+     "5f46f86a-9779-4ed3-99cb-76a03d380598",
+     "Circle of Protection: White"
+    ],
+    [
+     1,
+     "cb754749-a769-4c9c-b62b-4972dfc5069f",
+     "Dauthi Marauder"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "68879437-bbe2-4e99-b17b-ddec30bfd3d0",
+     "Endangered Armodon"
+    ],
+    [
+     1,
+     "861c5374-a8e7-4684-9a1b-e6ce3b98e4a2",
+     "Frog Tongue"
+    ],
+    [
+     1,
+     "780f029f-e2e1-431b-9a8b-a1af51d7da77",
+     "Giant Crab"
+    ],
+    [
+     1,
+     "705509e9-a034-4a5a-9c65-66f58748b8a2",
+     "Harrow"
+    ],
+    [
+     1,
+     "4ba82d8e-1857-40a9-8b42-5d8348c68859",
+     "Honor Guard"
+    ],
+    [
+     1,
+     "62674cfd-f400-44d9-bfff-15bdfbd243fe",
+     "Marble Titan"
+    ],
+    [
+     1,
+     "f1a16f6d-ea11-485e-8c5b-7f919a731fe0",
+     "Mask of the Mimic"
+    ],
+    [
+     1,
+     "f3c5978a-70fa-431f-933b-b954bd0db0ea",
+     "Mox Diamond"
+    ],
+    [
+     1,
+     "1f513d1e-03ca-4e0f-af48-6490d71d5c41",
+     "Needle Storm"
+    ],
+    [
+     1,
+     "1d260526-db57-486d-b0bc-d523139a0148",
+     "Rootwater Matriarch"
+    ],
+    [
+     1,
+     "fd1ce3e0-9c2d-48b6-9a14-4e71921cdfa4",
+     "Scorched Earth"
+    ],
+    [
+     1,
+     "f671e3c3-cd59-4d06-a1af-5d04892cf74d",
+     "Tranquility"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1998_Pro_Tour_New_York/Top_8_Decks#Mark_Justice",
+   "n_main": 40,
+   "n_side": 28,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "mark-justice"
+  },
+  {
+   "player": "Casey McCarrel",
+   "placing": 8,
+   "archetype": "Top 8 draft",
+   "format": "Top 8 Decks",
+   "title": "Casey McCarrel's Top 8 draft deck",
+   "main": [
+    [
+     1,
+     "add18787-2329-4355-a524-66fefda8d06e",
+     "Cloudchaser Eagle"
+    ],
+    [
+     1,
+     "b0bdc033-29f0-4dcb-87ff-ccd56126f7e5",
+     "Coiled Tinviper"
+    ],
+    [
+     1,
+     "ecae5eba-8407-4c71-aeae-ab10fb1e5226",
+     "Dauthi Mindripper"
+    ],
+    [
+     2,
+     "c1d0537b-954f-4d3b-b9fe-1dd7ffaa1197",
+     "Dauthi Slayer"
+    ],
+    [
+     1,
+     "22517690-3ec1-49c9-951f-93eb3114423a",
+     "Mounted Archers"
+    ],
+    [
+     1,
+     "75458175-eeb1-4a6b-93d9-c744c93b3759",
+     "Rats of Rath"
+    ],
+    [
+     1,
+     "877ab494-da90-4c26-a184-c6ba64ec30b5",
+     "Skyshroud Falcon"
+    ],
+    [
+     1,
+     "7a2b134d-9d7e-4d43-98fc-c776fc4bad45",
+     "Stronghold Taskmaster"
+    ],
+    [
+     1,
+     "5c5cfa6d-857f-44a9-80f7-46f016ef71e4",
+     "Venerable Monk"
+    ],
+    [
+     1,
+     "2c85c9ea-c3fd-4981-a65c-4405bd87764e",
+     "Wall of Souls"
+    ],
+    [
+     1,
+     "97140551-341a-40a1-93fe-0fcaa0c3be33",
+     "Warrior Angel"
+    ],
+    [
+     1,
+     "ef2a24f5-ce5e-4054-843a-2cae0c66318a",
+     "Youthful Knight"
+    ],
+    [
+     1,
+     "c664df64-0103-462b-a0f8-c483b152974a",
+     "Bandage"
+    ],
+    [
+     1,
+     "0df450be-9bd2-45be-ae59-fa8d19f6a391",
+     "Dark Banishing"
+    ],
+    [
+     1,
+     "3ebaa91f-5cbf-4a82-9759-9bd4d93a3e87",
+     "Death Stroke"
+    ],
+    [
+     1,
+     "9e6a3df4-67a3-452e-a6ef-f04dbadb21ef",
+     "Living Death"
+    ],
+    [
+     1,
+     "eb810d5c-903e-4ab4-874c-e49a686ca367",
+     "Puppet Strings"
+    ],
+    [
+     2,
+     "4374b6b1-e691-4823-802d-8de8530aa461",
+     "Conviction"
+    ],
+    [
+     1,
+     "42b2db4c-4a1d-436f-9eeb-53a04db46c58",
+     "Enfeeblement"
+    ],
+    [
+     1,
+     "5f5e0b10-c8cf-450c-bfd3-bcb0528ec330",
+     "Pacifism"
+    ],
+    [
+     1,
+     "e310c3ab-a729-404d-944f-9b477258495c",
+     "Safeguard"
+    ],
+    [
+     8,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     10,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "8adbba6e-03ef-4278-aec5-8a4496b377a8",
+     "Abandon Hope"
+    ],
+    [
+     1,
+     "831e2185-0bb2-45bb-99cd-d2091bad86f0",
+     "Advance Scout"
+    ],
+    [
+     2,
+     "eeb58cb4-b3da-400b-8bfb-ee985cd60f4b",
+     "Bayou Dragonfly"
+    ],
+    [
+     1,
+     "e05c6c80-a91a-45e0-b991-0014fd5a6472",
+     "Blood Pet"
+    ],
+    [
+     1,
+     "dbf7b3ef-1ca4-4b0d-bec2-f5e60b150013",
+     "Canyon Wildcat"
+    ],
+    [
+     1,
+     "26966ecb-15d3-47e5-ab63-e38510c87ecc",
+     "Charging Rhino"
+    ],
+    [
+     1,
+     "d7572f17-f85d-45c0-ac64-43aac760eafe",
+     "Circle of Protection: Blue"
+    ],
+    [
+     1,
+     "811c8364-fafb-49c8-a5bf-7b6cdfceb475",
+     "Contempt"
+    ],
+    [
+     2,
+     "d2343af0-468b-42bc-8a0c-347c10f7e2f3",
+     "Manakin"
+    ],
+    [
+     1,
+     "04eb4fc0-0cc5-44f1-af5a-44579125d5c2",
+     "Scapegoat"
+    ],
+    [
+     1,
+     "4e389b61-7b31-42ba-a19b-2502f63fd34a",
+     "Servant of Volrath"
+    ],
+    [
+     2,
+     "66810ef7-ea3a-4afa-92f0-b21ec52cc8d0",
+     "Shadow Rift"
+    ],
+    [
+     1,
+     "84d32e68-72b9-432d-a023-7bc6a26b8ad0",
+     "Shatter"
+    ],
+    [
+     1,
+     "6e060984-2015-4dc4-b53d-ab6bf2abdacc",
+     "Sift"
+    ],
+    [
+     1,
+     "587368eb-068c-44a3-ba8c-5ad0f59f880f",
+     "Tooth and Claw"
+    ],
+    [
+     1,
+     "fa9dfcf7-069c-4441-9ea0-133de47ecada",
+     "Tortured Existence"
+    ],
+    [
+     1,
+     "1245b165-e26f-4839-8468-2e95148fc6f6",
+     "Warrior en-Kor"
+    ],
+    [
+     1,
+     "ba14d185-9432-4a67-8bfb-544c2cebe71d",
+     "Wild Wurm"
+    ],
+    [
+     1,
+     "24e96682-14ca-4a62-a920-2d686c8a5dbf",
+     "Winged Sliver"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1998_Pro_Tour_New_York/Top_8_Decks#Casey_McCarrel",
+   "n_main": 41,
+   "n_side": 22,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "casey-mccarrel"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {
+  "Harow": "Harrow",
+  "Honour Guard": "Honor Guard"
+ }
+}

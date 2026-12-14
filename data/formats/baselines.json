@@ -1,0 +1,8 @@
+{
+ "_comment": "B&R state at a date before the parsed timeline is applied. Ante cards are banned in every sanctioned constructed format by rule (detected from Oracle text).",
+ "standard": {"date": "1995-11-01",
+   "banned": ["Channel"],
+   "restricted": ["Balance", "Feldon's Cane", "Ivory Tower", "Mind Twist", "Recall", "Zuran Orb"],
+   "source": "https://mtg.wiki/page/Standard/Timeline (1995-11 row)"},
+ "extended": {"date": "1997-07-01", "banned": [], "restricted": [], "source": "initial list comes from the timeline's July 1997 entry"}
+}

@@ -1,0 +1,16 @@
+{
+ "_comment": "Extended (Type 1.x) set windows. A card is legal if any printing is in a legal set. New sets join Extended when they become Standard-legal (data/formats/standard.json).",
+ "start": "1997-07-01",
+ "base_sets": ["3ed", "drk", "fem", "ice", "4ed", "chr", "hml", "all", "mir", "vis", "5ed", "wth"],
+ "add_with_standard": true,
+ "rotations": [
+  {"effective": "1999-10-01", "remove": ["3ed", "drk", "fem", "4ed", "chr"],
+   "keep_cards": ["Badlands", "Bayou", "Plateau", "Savannah", "Scrubland", "Taiga", "Tropical Island", "Tundra", "Underground Sea", "Volcanic Island"],
+   "source": "https://mtg.wiki/page/Extended (Previous rotations) and https://mtg.wiki/page/1999_Pro_Tour_Chicago (Format)"}
+ ],
+ "notes": [
+  "The 1997 Pro Tour Chicago page omits Chronicles from its legal-set list; 1998 Pro Tour Rome and 1999 Worlds include it. Treated as legal throughout pending a primary source.",
+  "The 1999 Pro Tour Chicago page omits Chronicles after the Oct 1999 rotation; treated as rotated out with the other pre-Ice Age sets."
+ ],
+ "sources": ["https://mtg.wiki/page/Extended", "https://mtg.wiki/page/1997_Pro_Tour_Chicago", "https://mtg.wiki/page/1998_Pro_Tour_Rome"]
+}

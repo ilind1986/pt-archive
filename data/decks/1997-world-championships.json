@@ -1,0 +1,1288 @@
+{
+ "event_id": "1997-world-championships",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Jakub Šlemr",
+   "archetype": "Standard: Five-Color Black; Extended: Czech Gun",
+   "refs": [
+    {
+     "page": "1997 World Championships/Standard decks",
+     "anchor": "Jakub Šlemr",
+     "label": "Five-Color Black"
+    },
+    {
+     "page": "1997 World Championships/Extended decks",
+     "anchor": "Jakub Šlemr",
+     "label": "Czech Gun"
+    }
+   ]
+  },
+  {
+   "place": 2,
+   "player": "Janosch Kühn",
+   "archetype": "Standard: Speed Control; Extended: Counter-Burn",
+   "refs": [
+    {
+     "page": "1997 World Championships/Standard decks",
+     "anchor": "Janosch Kühn",
+     "label": "Speed Control"
+    },
+    {
+     "page": "1997 World Championships/Extended decks",
+     "anchor": "Janosch Kühn",
+     "label": "Counter-Burn"
+    }
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Paul McCabe",
+   "archetype": "Standard: Canadian Beatdown; Extended:",
+   "refs": [
+    {
+     "page": "1997 World Championships/Standard decks",
+     "anchor": "Paul McCabe",
+     "label": "Canadian Beatdown"
+    }
+   ]
+  },
+  {
+   "place": 4,
+   "player": "Svend Geertsen",
+   "archetype": "Standard: Señor Stompy; Extended:",
+   "refs": [
+    {
+     "page": "1997 World Championships/Standard decks",
+     "anchor": "Svend Geertsen",
+     "label": "Señor Stompy"
+    }
+   ]
+  },
+  {
+   "place": 5,
+   "player": "Gabriel Tsang",
+   "archetype": "Standard: Blue Red Control; Extended: CounterPost",
+   "refs": [
+    {
+     "page": "1997 World Championships/Extended decks",
+     "anchor": "Gabriel Tsang",
+     "label": "CounterPost"
+    }
+   ]
+  },
+  {
+   "place": 6,
+   "player": "Nikolai Weibull",
+   "archetype": "Standard: Sligh<br/>Extended:"
+  },
+  {
+   "place": 7,
+   "player": "Nate Clark",
+   "archetype": "Standard: Black Red Necropotence<br/>Extended: Black Red Necropotence"
+  },
+  {
+   "place": 8,
+   "player": "John Chinnock",
+   "archetype": "Standard: Monoblack Necropotence; Extended: Four-color Necropotence",
+   "refs": [
+    {
+     "page": "1997 World Championships/Standard decks",
+     "anchor": "John Chinnock",
+     "label": "Monoblack Necropotence"
+    }
+   ]
+  }
+ ],
+ "decks": [
+  {
+   "player": "Jakub Šlemr",
+   "placing": 1,
+   "archetype": "Five-Color Black",
+   "format": "Standard decks",
+   "title": "Jakub Šlemr's Five-Color Black deck",
+   "main": [
+    [
+     4,
+     "9456c5b6-946d-403a-8ed0-dff9f921d98c",
+     "Black Knight"
+    ],
+    [
+     4,
+     "4956008e-d912-48ba-9b82-176258281060",
+     "Fallen Askari"
+    ],
+    [
+     4,
+     "8cf57287-21b0-4194-8da3-62d00160234f",
+     "Knight of Stromgald"
+    ],
+    [
+     4,
+     "67a3541c-8408-40c8-b44f-90035b860f57",
+     "Man-o'-War"
+    ],
+    [
+     1,
+     "9f820f1e-3cd1-4a3e-8d00-194c8a80b296",
+     "Necratog"
+    ],
+    [
+     4,
+     "d40adf5d-5edf-48a0-98f3-fcdbf1b5f25c",
+     "Nekrataal"
+    ],
+    [
+     2,
+     "cdda63d7-e3ea-455c-b7d4-c6cfdda2703c",
+     "Shadow Guildmage"
+    ],
+    [
+     2,
+     "6cc07a7e-e70c-45c5-83c5-a2704e57dbc5",
+     "Uktabi Orangutan"
+    ],
+    [
+     4,
+     "433e86ce-df04-4182-bb63-ad2607d67dbd",
+     "Contagion"
+    ],
+    [
+     4,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "3bcb7436-f7d9-4bb0-81be-7a3db9d8329f",
+     "Choking Sands"
+    ],
+    [
+     2,
+     "9a40614b-50a3-422c-849e-53c8b7d3d204",
+     "Earthquake"
+    ],
+    [
+     10,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     3,
+     "0c828f10-4775-492f-9224-1e2814ad2cad",
+     "Gemstone Mine"
+    ],
+    [
+     2,
+     "f5c38c01-4a40-469f-91a0-7479daf4e8e7",
+     "Sulfurous Springs"
+    ],
+    [
+     1,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     3,
+     "76c33d54-ce55-400e-bec5-79d33a5a20fb",
+     "Undiscovered Paradise"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "d0e6203b-cef2-470f-8c79-7b139290e2d5",
+     "Dystopia"
+    ],
+    [
+     2,
+     "2f3237fe-9e07-4aad-8bc8-7ef4b510dd36",
+     "Ebony Charm"
+    ],
+    [
+     1,
+     "8c91d50b-bf58-4d06-b3b7-4b6db867bfce",
+     "Exile"
+    ],
+    [
+     2,
+     "b9e61e68-9dc8-4295-95dc-dd66a0907c8c",
+     "Forsaken Wastes"
+    ],
+    [
+     1,
+     "66805334-1015-4b41-ba9b-116de94b0744",
+     "Honorable Passage"
+    ],
+    [
+     2,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ],
+    [
+     3,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_World_Championships/Standard_decks#Jakub_Šlemr",
+   "n_main": 61,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "jakub-slemr"
+  },
+  {
+   "player": "Jakub Šlemr",
+   "placing": 1,
+   "archetype": "Czech Gun",
+   "format": "Extended decks",
+   "title": "Jakub Šlemr's ''Czech Gun'' deck",
+   "main": [
+    [
+     4,
+     "d48a38c9-3dcd-4c18-8840-1b057ede3ff0",
+     "Erhnam Djinn"
+    ],
+    [
+     4,
+     "d8f5279f-c58e-4560-9c68-77d226a3c86c",
+     "Order of Leitbur"
+    ],
+    [
+     3,
+     "e0b3cfc1-68d4-46a8-9ae4-71bdb9c87889",
+     "Order of the White Shield"
+    ],
+    [
+     3,
+     "60ba93eb-39e6-4af2-9c66-cd38f72daff2",
+     "Savannah Lions"
+    ],
+    [
+     3,
+     "ddb021df-ae4a-4ac1-8353-d0b375761714",
+     "White Knight"
+    ],
+    [
+     2,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ],
+    [
+     3,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "65ad90f5-4dae-494b-83fb-8052e77e0b12",
+     "Guerrilla Tactics"
+    ],
+    [
+     3,
+     "66805334-1015-4b41-ba9b-116de94b0744",
+     "Honorable Passage"
+    ],
+    [
+     2,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     2,
+     "318304f5-0929-4cd3-97e6-08ac1ac48aa6",
+     "Tithe"
+    ],
+    [
+     2,
+     "c9ed8b01-959a-47d6-891e-0abbdccf6e4f",
+     "Armageddon"
+    ],
+    [
+     1,
+     "78f50668-36fc-4911-84f7-93667436b0c7",
+     "Stormbind"
+    ],
+    [
+     5,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "e80bd454-8bc5-4921-90cf-6ad28a27a88b",
+     "Grasslands"
+    ],
+    [
+     1,
+     "0b7393aa-d563-45bc-9946-8e7d1729d498",
+     "Mountain Valley"
+    ],
+    [
+     4,
+     "c7a15ca4-085f-4d92-8387-c3711c04c8fa",
+     "Plateau"
+    ],
+    [
+     4,
+     "703243f0-8cb3-420f-958f-5fd4bde30293",
+     "Savannah"
+    ],
+    [
+     4,
+     "22e3cf1d-3559-4ce1-954c-8dc815342979",
+     "Taiga"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "9a40614b-50a3-422c-849e-53c8b7d3d204",
+     "Earthquake"
+    ],
+    [
+     1,
+     "567d3de7-8d56-4b6d-a59a-f8674172f595",
+     "Energy Storm"
+    ],
+    [
+     2,
+     "8c91d50b-bf58-4d06-b3b7-4b6db867bfce",
+     "Exile"
+    ],
+    [
+     1,
+     "66805334-1015-4b41-ba9b-116de94b0744",
+     "Honorable Passage"
+    ],
+    [
+     2,
+     "fac4da47-f0b2-4b57-9703-e0ed100d3499",
+     "Karma"
+    ],
+    [
+     1,
+     "8b370db5-dfb9-4ea0-9017-bae3e767b041",
+     "Kjeldoran Outpost"
+    ],
+    [
+     3,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_World_Championships/Extended_decks#Jakub_Šlemr",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "jakub-slemr"
+  },
+  {
+   "player": "Janosch Kühn",
+   "placing": 2,
+   "archetype": "Speed Control",
+   "format": "Standard decks",
+   "title": "Janosch Kühn's ''Speed Control'' deck",
+   "main": [
+    [
+     4,
+     "c21d3360-8be0-477e-a592-7e64a76570d3",
+     "Frenetic Efreet"
+    ],
+    [
+     4,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ],
+    [
+     3,
+     "6300de53-6e71-4f0e-87e1-b0acd25c59a8",
+     "Abeyance"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     4,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     4,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     4,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     2,
+     "92d6af2f-728e-4e41-87cb-5c90878a2f2f",
+     "Disintegrate"
+    ],
+    [
+     2,
+     "3089bdd7-87e6-4d0e-ad98-c32e6f861c30",
+     "Hammer of Bogardan"
+    ],
+    [
+     1,
+     "0b137853-7cb9-424b-8285-12938991eafb",
+     "Pillage"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     4,
+     "c6792d9f-8b74-43c4-814f-ba4adab2fdea",
+     "Thawing Glaciers"
+    ],
+    [
+     1,
+     "76c33d54-ce55-400e-bec5-79d33a5a20fb",
+     "Undiscovered Paradise"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "7a5a8414-4da4-4dd0-93ae-210d50f4d6f6",
+     "Circle of Protection: Black"
+    ],
+    [
+     3,
+     "df2738fe-9cd1-4347-8808-105fcfde1190",
+     "Circle of Protection: Red"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "9a40614b-50a3-422c-849e-53c8b7d3d204",
+     "Earthquake"
+    ],
+    [
+     1,
+     "8b370db5-dfb9-4ea0-9017-bae3e767b041",
+     "Kjeldoran Outpost"
+    ],
+    [
+     2,
+     "e0eaa43f-1c46-4299-9ecd-5f4a32d292cd",
+     "Political Trickery"
+    ],
+    [
+     3,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_World_Championships/Standard_decks#Janosch_Kühn",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "janosch-kuhn"
+  },
+  {
+   "player": "Janosch Kühn",
+   "placing": 2,
+   "archetype": "Counter-Burn",
+   "format": "Extended decks",
+   "title": "Janosch Kühn's Counter/Burn/Abeyance deck",
+   "main": [
+    [
+     4,
+     "c21d3360-8be0-477e-a592-7e64a76570d3",
+     "Frenetic Efreet"
+    ],
+    [
+     3,
+     "6300de53-6e71-4f0e-87e1-b0acd25c59a8",
+     "Abeyance"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     2,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     2,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     3,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     3,
+     "318304f5-0929-4cd3-97e6-08ac1ac48aa6",
+     "Tithe"
+    ],
+    [
+     3,
+     "9a40614b-50a3-422c-849e-53c8b7d3d204",
+     "Earthquake"
+    ],
+    [
+     1,
+     "aa7714b0-2bfb-458a-8ebf-37ec2c53383e",
+     "Fireball"
+    ],
+    [
+     1,
+     "e0eaa43f-1c46-4299-9ecd-5f4a32d292cd",
+     "Political Trickery"
+    ],
+    [
+     2,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     2,
+     "96230edf-568a-47dd-b877-9d92aa58fac8",
+     "Nevinyrral's Disk"
+    ],
+    [
+     4,
+     "cd0d7141-46d2-4aa3-bc77-6b3b4513803e",
+     "Control Magic"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     1,
+     "8b370db5-dfb9-4ea0-9017-bae3e767b041",
+     "Kjeldoran Outpost"
+    ],
+    [
+     4,
+     "5963e0ef-e0bc-4611-ad4f-813a4c0eacfb",
+     "Mishra's Factory"
+    ],
+    [
+     4,
+     "c7a15ca4-085f-4d92-8387-c3711c04c8fa",
+     "Plateau"
+    ],
+    [
+     4,
+     "02418479-9455-417f-a6a1-004356faff37",
+     "Tundra"
+    ],
+    [
+     1,
+     "76c33d54-ce55-400e-bec5-79d33a5a20fb",
+     "Undiscovered Paradise"
+    ],
+    [
+     4,
+     "c718911c-c955-4eb9-9e16-be4bd49a4e4e",
+     "Volcanic Island"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "df2738fe-9cd1-4347-8808-105fcfde1190",
+     "Circle of Protection: Red"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     4,
+     "66805334-1015-4b41-ba9b-116de94b0744",
+     "Honorable Passage"
+    ],
+    [
+     1,
+     "8b370db5-dfb9-4ea0-9017-bae3e767b041",
+     "Kjeldoran Outpost"
+    ],
+    [
+     2,
+     "e0eaa43f-1c46-4299-9ecd-5f4a32d292cd",
+     "Political Trickery"
+    ],
+    [
+     3,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_World_Championships/Extended_decks#Janosch_Kühn",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "janosch-kuhn"
+  },
+  {
+   "player": "Paul McCabe",
+   "placing": 3,
+   "archetype": "Canadian Beatdown",
+   "format": "Standard decks",
+   "title": "Paul McCabe's ''Canadian Beatdown'' deck",
+   "main": [
+    [
+     4,
+     "0b751cc7-3a19-4207-9e64-83e18d279588",
+     "Cloud Elemental"
+    ],
+    [
+     2,
+     "c21d3360-8be0-477e-a592-7e64a76570d3",
+     "Frenetic Efreet"
+    ],
+    [
+     4,
+     "67a3541c-8408-40c8-b44f-90035b860f57",
+     "Man-o'-War"
+    ],
+    [
+     4,
+     "953bdefa-4639-4524-af5c-5055d1289f40",
+     "Ophidian"
+    ],
+    [
+     3,
+     "f348b326-8a73-4df9-8faf-e271a36ce373",
+     "Suq'Ata Lancer"
+    ],
+    [
+     1,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     2,
+     "76347258-71d5-4874-adde-ff7aa932b808",
+     "Disrupt"
+    ],
+    [
+     4,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     4,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     2,
+     "d001febc-d511-4e65-a631-91dc9415056b",
+     "Pyrokinesis"
+    ],
+    [
+     1,
+     "92d6af2f-728e-4e41-87cb-5c90878a2f2f",
+     "Disintegrate"
+    ],
+    [
+     3,
+     "c97361b5-af16-4a7b-af85-a429dbaf4ad2",
+     "Mind Stone"
+    ],
+    [
+     2,
+     "d0e1904e-1a37-41f6-8582-b9ea794bb886",
+     "Abduction"
+    ],
+    [
+     10,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     2,
+     "76c33d54-ce55-400e-bec5-79d33a5a20fb",
+     "Undiscovered Paradise"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
+     "Dissipate"
+    ],
+    [
+     1,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ],
+    [
+     4,
+     "e9893534-3d05-42c2-93ff-f28ffae89aa3",
+     "Knight of the Mists"
+    ],
+    [
+     1,
+     "96230edf-568a-47dd-b877-9d92aa58fac8",
+     "Nevinyrral's Disk"
+    ],
+    [
+     1,
+     "4aafb7e7-b9fc-44ae-9c54-da11fd9dcc17",
+     "Phyrexian Furnace"
+    ],
+    [
+     3,
+     "0b137853-7cb9-424b-8285-12938991eafb",
+     "Pillage"
+    ],
+    [
+     2,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     1,
+     "d001febc-d511-4e65-a631-91dc9415056b",
+     "Pyrokinesis"
+    ],
+    [
+     1,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_World_Championships/Standard_decks#Paul_McCabe",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "paul-mccabe"
+  },
+  {
+   "player": "Svend Geertsen",
+   "placing": 4,
+   "archetype": "Señor Stompy",
+   "format": "Standard decks",
+   "title": "Svend Geertsen's ''Señor Stompy'' deck",
+   "main": [
+    [
+     4,
+     "df317532-7d36-40fd-938f-e972749c8792",
+     "Fyndhorn Elves"
+    ],
+    [
+     4,
+     "d361bdd4-afb8-493d-9091-ebe22f215834",
+     "Ghazbán Ogre"
+    ],
+    [
+     3,
+     "cd539212-ef7b-4f78-8d62-c42289aedc51",
+     "Harvest Wurm"
+    ],
+    [
+     2,
+     "39b699e1-79c6-4960-97dc-d58574181bbe",
+     "Jolrael's Centaur"
+    ],
+    [
+     3,
+     "0fe76004-b2f4-4b11-abce-75fd76f68b4d",
+     "Lhurgoyf"
+    ],
+    [
+     4,
+     "3ecaefc8-ead2-47a3-a7ea-b030faab65a7",
+     "Quirion Ranger"
+    ],
+    [
+     4,
+     "bed7ac55-fe40-46d0-bc22-1c8d11f41459",
+     "Rogue Elephant"
+    ],
+    [
+     4,
+     "539899f3-f3f2-4f7a-a6f6-e80d4a39f753",
+     "Spectral Bears"
+    ],
+    [
+     2,
+     "6cc07a7e-e70c-45c5-83c5-a2704e57dbc5",
+     "Uktabi Orangutan"
+    ],
+    [
+     2,
+     "43f89524-4b22-4707-9aba-6eb4c01d75dc",
+     "Whirling Dervish"
+    ],
+    [
+     2,
+     "77a43c24-398f-42c6-a0d3-b28b33a0ce12",
+     "Bounty of the Hunt"
+    ],
+    [
+     4,
+     "5748ebf1-24e3-499d-ab7c-c2cebd462a24",
+     "Giant Growth"
+    ],
+    [
+     4,
+     "1dcbd583-3388-4b34-a7cd-131648aa6abd",
+     "Winter Orb"
+    ],
+    [
+     16,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "6c9a854c-0509-4ed4-9d94-c45b823b65e5",
+     "Heart of Yavimaya"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "77a43c24-398f-42c6-a0d3-b28b33a0ce12",
+     "Bounty of the Hunt"
+    ],
+    [
+     3,
+     "671458ac-7441-4332-9e59-a42ec8b62f31",
+     "City of Solitude"
+    ],
+    [
+     2,
+     "8d6e39b0-a190-40a0-a8e1-ee82f477376f",
+     "Crumble"
+    ],
+    [
+     4,
+     "904b3db5-70bc-4d49-9887-f504aff8666f",
+     "Emerald Charm"
+    ],
+    [
+     2,
+     "86187aed-77ce-4b2d-aab0-0a8f807a9451",
+     "River Boa"
+    ],
+    [
+     1,
+     "6cc07a7e-e70c-45c5-83c5-a2704e57dbc5",
+     "Uktabi Orangutan"
+    ],
+    [
+     2,
+     "43f89524-4b22-4707-9aba-6eb4c01d75dc",
+     "Whirling Dervish"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_World_Championships/Standard_decks#Svend_Geertsen",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "svend-geertsen"
+  },
+  {
+   "player": "Gabriel Tsang",
+   "placing": 5,
+   "archetype": "CounterPost",
+   "format": "Extended decks",
+   "title": "Gabe Tsang's CounterPost deck",
+   "main": [
+    [
+     4,
+     "6300de53-6e71-4f0e-87e1-b0acd25c59a8",
+     "Abeyance"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     4,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     4,
+     "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
+     "Dissipate"
+    ],
+    [
+     3,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     4,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     4,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     2,
+     "3e30e8f2-f437-4620-a3bc-dd9c29ae6570",
+     "Gerrard's Wisdom"
+    ],
+    [
+     3,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     5,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "8b370db5-dfb9-4ea0-9017-bae3e767b041",
+     "Kjeldoran Outpost"
+    ],
+    [
+     3,
+     "ef2bb4fa-f292-4d19-aaa4-cfbe445caf45",
+     "Quicksand"
+    ],
+    [
+     3,
+     "c6792d9f-8b74-43c4-814f-ba4adab2fdea",
+     "Thawing Glaciers"
+    ],
+    [
+     4,
+     "02418479-9455-417f-a6a1-004356faff37",
+     "Tundra"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "8345187a-a210-49d7-bdce-10fb2909e050",
+     "Amnesia"
+    ],
+    [
+     2,
+     "7a5a8414-4da4-4dd0-93ae-210d50f4d6f6",
+     "Circle of Protection: Black"
+    ],
+    [
+     2,
+     "df2738fe-9cd1-4347-8808-105fcfde1190",
+     "Circle of Protection: Red"
+    ],
+    [
+     2,
+     "cd30a128-4b23-476e-8066-2272fdc395d9",
+     "Disrupting Scepter"
+    ],
+    [
+     2,
+     "fac4da47-f0b2-4b57-9703-e0ed100d3499",
+     "Karma"
+    ],
+    [
+     2,
+     "5d9431de-7cf0-43d4-9b86-e0ef4a7756f9",
+     "Mangara's Blessing"
+    ],
+    [
+     4,
+     "0f9b78ca-1556-4157-a91c-55276fd78127",
+     "Sand Golem"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_World_Championships/Extended_decks#Gabriel_Tsang",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "gabriel-tsang"
+  },
+  {
+   "player": "John Chinnock",
+   "placing": 8,
+   "archetype": "Monoblack Necropotence",
+   "format": "Standard decks",
+   "title": "John Chinnock's ''Beatdown Necropotence'' deck",
+   "main": [
+    [
+     4,
+     "9456c5b6-946d-403a-8ed0-dff9f921d98c",
+     "Black Knight"
+    ],
+    [
+     4,
+     "8cf57287-21b0-4194-8da3-62d00160234f",
+     "Knight of Stromgald"
+    ],
+    [
+     4,
+     "d40adf5d-5edf-48a0-98f3-fcdbf1b5f25c",
+     "Nekrataal"
+    ],
+    [
+     4,
+     "53f7c868-b03e-4fc2-8dcf-a75bbfa3272b",
+     "Dark Ritual"
+    ],
+    [
+     2,
+     "3bcb7436-f7d9-4bb0-81be-7a3db9d8329f",
+     "Choking Sands"
+    ],
+    [
+     4,
+     "68413337-ddb9-46f8-8c8e-f3d2d672c652",
+     "Coercion"
+    ],
+    [
+     4,
+     "e75ba79f-4cc2-4ede-8641-559ab94e7e36",
+     "Drain Life"
+    ],
+    [
+     4,
+     "8c0a6ac1-b1cc-405a-95fb-f06b7fecbb54",
+     "Icequake"
+    ],
+    [
+     4,
+     "96230edf-568a-47dd-b877-9d92aa58fac8",
+     "Nevinyrral's Disk"
+    ],
+    [
+     3,
+     "94a844d2-0574-45a7-b347-e0e329767c42",
+     "Necropotence"
+    ],
+    [
+     17,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "bdf476e5-1d57-4b17-b45b-d52fd75aadeb",
+     "Lake of the Dead"
+    ],
+    [
+     4,
+     "ef2bb4fa-f292-4d19-aaa4-cfbe445caf45",
+     "Quicksand"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "433e86ce-df04-4182-bb63-ad2607d67dbd",
+     "Contagion"
+    ],
+    [
+     1,
+     "9a1412db-45ad-46ea-8f12-a85d203113d8",
+     "Demonic Consultation"
+    ],
+    [
+     4,
+     "d0e6203b-cef2-470f-8c79-7b139290e2d5",
+     "Dystopia"
+    ],
+    [
+     2,
+     "dd821fca-79a0-48a9-b1cf-5a496bc04f65",
+     "Infernal Darkness"
+    ],
+    [
+     1,
+     "5109aa76-ca40-44d1-abb4-5e7a23a2c274",
+     "Mind Warp"
+    ],
+    [
+     1,
+     "94a844d2-0574-45a7-b347-e0e329767c42",
+     "Necropotence"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_World_Championships/Standard_decks#John_Chinnock",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "john-chinnock"
+  }
+ ],
+ "unmatched_decks": [
+  "Bob Maher",
+  "Kim Ju-Neon",
+  "Jeff Donais",
+  "Dave Kearney",
+  "Ivan Wong",
+  "Tommi Hovi",
+  "Ivan Wong",
+  "Mark Justice",
+  "Draft one",
+  "Draft two"
+ ],
+ "unresolved": [],
+ "fuzzy": {
+  "Ernham Djinn": "Erhnam Djinn",
+  "Kjedoran Outpost": "Kjeldoran Outpost",
+  "Knights of the Mist": "Knight of the Mists",
+  "Man 'o War": "Man-o'-War",
+  "Man-o-War": "Man-o'-War",
+  "Order of White Shield": "Order of the White Shield",
+  "Sulferous Springs": "Sulfurous Springs"
+ }
+}

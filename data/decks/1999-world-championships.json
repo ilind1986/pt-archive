@@ -1,0 +1,2245 @@
+{
+ "event_id": "1999-world-championships",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Kai Budde",
+   "archetype": "Standard: Wildfire; Extended: High Tide",
+   "refs": [
+    {
+     "page": "1999 World Championships/Standard decks",
+     "anchor": "Kai Budde",
+     "label": "Wildfire"
+    },
+    {
+     "page": "1999 World Championships/Extended decks",
+     "anchor": "Kai Budde",
+     "label": "High Tide"
+    }
+   ]
+  },
+  {
+   "place": 2,
+   "player": "Mark LePine",
+   "archetype": "Standard: Sligh; Extended:  Forbidian",
+   "refs": [
+    {
+     "page": "1999 World Championships/Standard decks",
+     "anchor": "Mark Le Pine and Jamie Parke",
+     "label": "Sligh"
+    },
+    {
+     "page": "1999 World Championships/Extended decks",
+     "anchor": "Mark Le Pine and Jamie Parke",
+     "label": "Forbidian"
+    }
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Raffaele Lo Moro",
+   "archetype": "Standard: Monogreen Stompy; Extended: Monogreen Stompy",
+   "refs": [
+    {
+     "page": "1999 World Championships/Standard decks",
+     "anchor": "Raffaele Lo Moro",
+     "label": "Monogreen Stompy"
+    },
+    {
+     "page": "1999 World Championships/Extended decks",
+     "anchor": "Raffaele Lo Moro",
+     "label": "Monogreen Stompy"
+    }
+   ]
+  },
+  {
+   "place": 4,
+   "player": "Matt Linde",
+   "archetype": "Standard: Monogreen Stompy; Extended: High Tide",
+   "refs": [
+    {
+     "page": "1999 World Championships/Standard decks",
+     "anchor": "Matt Linde",
+     "label": "Monogreen Stompy"
+    },
+    {
+     "page": "1999 World Championships/Extended decks",
+     "anchor": "Matt Linde",
+     "label": "High Tide"
+    }
+   ]
+  },
+  {
+   "place": 5,
+   "player": "Jakub Šlemr",
+   "archetype": "Standard: Monoblack Control; Extended: Sligh",
+   "refs": [
+    {
+     "page": "1999 World Championships/Standard decks",
+     "anchor": "Jakub Šlemr",
+     "label": "Monoblack Control"
+    },
+    {
+     "page": "1999 World Championships/Extended decks",
+     "anchor": "Jakub Šlemr",
+     "label": "Sligh"
+    }
+   ]
+  },
+  {
+   "place": 6,
+   "player": "Jamie Parke",
+   "archetype": "Standard: Sligh; Extended:  Forbidian",
+   "refs": [
+    {
+     "page": "1999 World Championships/Standard decks",
+     "anchor": "Mark Le Pine and Jamie Parke",
+     "label": "Sligh"
+    },
+    {
+     "page": "1999 World Championships/Extended decks",
+     "anchor": "Mark Le Pine and Jamie Parke",
+     "label": "Forbidian"
+    }
+   ]
+  },
+  {
+   "place": 7,
+   "player": "Gary Wise",
+   "archetype": "Standard: Monoblack Control; Extended: Sligh",
+   "refs": [
+    {
+     "page": "1999 World Championships/Standard decks",
+     "anchor": "Gary Wise",
+     "label": "Monoblack Control"
+    },
+    {
+     "page": "1999 World Championships/Extended decks",
+     "anchor": "Gary Wise",
+     "label": "Sligh"
+    }
+   ]
+  },
+  {
+   "place": 8,
+   "player": "Nicolai Herzog",
+   "archetype": "Standard: Monogreen Stompy; Extended: Sligh",
+   "refs": [
+    {
+     "page": "1999 World Championships/Standard decks",
+     "anchor": "Nicolai Herzog",
+     "label": "Monogreen Stompy"
+    },
+    {
+     "page": "1999 World Championships/Extended decks",
+     "anchor": "Nicolai Herzog",
+     "label": "Sligh"
+    }
+   ]
+  }
+ ],
+ "decks": [
+  {
+   "player": "Kai Budde",
+   "placing": 1,
+   "archetype": "Wildfire",
+   "format": "Standard decks",
+   "title": "Kai Budde's ''The Dragon-deck''",
+   "main": [
+    [
+     4,
+     "bf7710cb-70cb-42fb-b840-cc4f385daa7a",
+     "Covetous Dragon"
+    ],
+    [
+     1,
+     "8a7c6391-020a-4d7a-8abb-702631bbee56",
+     "Karn, Silver Golem"
+    ],
+    [
+     3,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     4,
+     "0da68ca2-07fd-4359-95a9-fb2f815e6ed0",
+     "Wildfire"
+    ],
+    [
+     4,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     4,
+     "97b477d8-2e05-475e-8ed6-7d680cb21cd9",
+     "Fire Diamond"
+    ],
+    [
+     4,
+     "229d6627-1292-4ae1-8849-b0f956fa6540",
+     "Grim Monolith"
+    ],
+    [
+     2,
+     "6b1552f2-df64-485a-8509-b1916edf19cf",
+     "Mishra's Helix"
+    ],
+    [
+     4,
+     "549fe3ff-70aa-4543-b427-40b814b29894",
+     "Temporal Aperture"
+    ],
+    [
+     4,
+     "a699c663-8131-4045-9265-a83e86609374",
+     "Thran Dynamo"
+    ],
+    [
+     4,
+     "09aeea91-b1dc-443f-a509-4758f052c0a7",
+     "Voltaic Key"
+    ],
+    [
+     2,
+     "b166b670-febc-4821-855e-f8d465644c03",
+     "Worn Powerstone"
+    ],
+    [
+     13,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "23467047-6dba-4498-b783-1ebc4f74b8c2",
+     "Ancient Tomb"
+    ],
+    [
+     4,
+     "f161111d-9747-47b3-bb10-3c8bded32e21",
+     "City of Traitors"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "3a51485b-31b2-4fa5-824a-a919f9d28ca8",
+     "Boil"
+    ],
+    [
+     3,
+     "9a40614b-50a3-422c-849e-53c8b7d3d204",
+     "Earthquake"
+    ],
+    [
+     1,
+     "6b1552f2-df64-485a-8509-b1916edf19cf",
+     "Mishra's Helix"
+    ],
+    [
+     1,
+     "36c800cb-b1ca-4432-ad3c-4d8b90337f4c",
+     "Phyrexian Processor"
+    ],
+    [
+     2,
+     "e04552f4-41c1-40f3-996e-de796c9967e4",
+     "Rack and Ruin"
+    ],
+    [
+     2,
+     "77953b7a-813e-45f5-ad7f-ab72a79a0112",
+     "Shattering Pulse"
+    ],
+    [
+     4,
+     "6579bb00-3886-447b-a265-3e72e98bbe2c",
+     "Spellshock"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1999_World_Championships/Standard_decks#Kai_Budde",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "kai-budde"
+  },
+  {
+   "player": "Kai Budde",
+   "placing": 1,
+   "archetype": "High Tide",
+   "format": "Extended decks",
+   "title": "Kai Budde's High Tide deck",
+   "main": [
+    [
+     3,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     4,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     4,
+     "16e015b2-f8a3-4b1a-80be-58a8f5fb5e8c",
+     "Frantic Search"
+    ],
+    [
+     4,
+     "dc671205-f2fa-454f-9957-921a6069ad53",
+     "High Tide"
+    ],
+    [
+     4,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     4,
+     "f79f84c9-2023-4348-863b-a3b4bc382904",
+     "Meditate"
+    ],
+    [
+     1,
+     "0cc6d683-366f-4ae4-be60-20ad9621fdaf",
+     "Stroke of Genius"
+    ],
+    [
+     4,
+     "715d0777-4d36-463b-9102-6bb6bb00b7e9",
+     "Turnabout"
+    ],
+    [
+     3,
+     "86cebe2a-95e7-4f22-99cc-e805aeaf347e",
+     "Merchant Scroll"
+    ],
+    [
+     3,
+     "322f0459-f394-44f0-977b-55fd0cbe0712",
+     "Yawgmoth's Will"
+    ],
+    [
+     11,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "c6792d9f-8b74-43c4-814f-ba4adab2fdea",
+     "Thawing Glaciers"
+    ],
+    [
+     4,
+     "4b22be3a-8ce1-47d1-b82e-6c3ccfb0548b",
+     "Underground Sea"
+    ],
+    [
+     3,
+     "c718911c-c955-4eb9-9e16-be4bd49a4e4e",
+     "Volcanic Island"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "65e1558c-6b09-4ddc-b520-f19f4fb972af",
+     "Blue Elemental Blast"
+    ],
+    [
+     4,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ],
+    [
+     3,
+     "953bdefa-4639-4524-af5c-5055d1289f40",
+     "Ophidian"
+    ],
+    [
+     1,
+     "0023888e-7bec-43e0-8dee-d1a4eb94b372",
+     "Palinchron"
+    ],
+    [
+     4,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1999_World_Championships/Extended_decks#Kai_Budde",
+   "n_main": 61,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "combo",
+   "family_source": "keyword",
+   "player_id": "kai-budde"
+  },
+  {
+   "player": "Mark LePine",
+   "placing": 2,
+   "archetype": "Sligh",
+   "format": "Standard decks",
+   "title": "Mark Le Pine's ''Sped Red'' deck",
+   "main": [
+    [
+     4,
+     "c9048d35-aff7-45ae-ae97-db89397b3e74",
+     "Avalanche Riders"
+    ],
+    [
+     3,
+     "0e5a5cee-d068-42cf-bf58-8e1360720be0",
+     "Fireslinger"
+    ],
+    [
+     4,
+     "993e41e6-0643-4a1f-8ada-b7a4aae486d9",
+     "Jackal Pup"
+    ],
+    [
+     4,
+     "7efd5d62-6da2-428a-98e3-5b842f668656",
+     "Mogg Fanatic"
+    ],
+    [
+     4,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     2,
+     "5acc8b39-3c3e-4012-8cfd-ac3c2c4ca982",
+     "Arc Lightning"
+    ],
+    [
+     3,
+     "3089bdd7-87e6-4d0e-ad98-c32e6f861c30",
+     "Hammer of Bogardan"
+    ],
+    [
+     4,
+     "0b137853-7cb9-424b-8285-12938991eafb",
+     "Pillage"
+    ],
+    [
+     4,
+     "6e880df6-fc00-43d2-a9c8-f575f40b78c6",
+     "Stone Rain"
+    ],
+    [
+     2,
+     "23467047-6dba-4498-b783-1ebc4f74b8c2",
+     "Ancient Tomb"
+    ],
+    [
+     2,
+     "9cc02c16-8cf9-4ac7-9475-231c27121968",
+     "Ghitu Encampment"
+    ],
+    [
+     16,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "5acc8b39-3c3e-4012-8cfd-ac3c2c4ca982",
+     "Arc Lightning"
+    ],
+    [
+     1,
+     "0e5a5cee-d068-42cf-bf58-8e1360720be0",
+     "Fireslinger"
+    ],
+    [
+     1,
+     "7f77de5d-1088-42d0-8f68-5633aeab0d74",
+     "Flowstone Flood"
+    ],
+    [
+     2,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     4,
+     "1de0b522-f12a-4597-9d5f-9a246443487e",
+     "Scald"
+    ],
+    [
+     2,
+     "77953b7a-813e-45f5-ad7f-ab72a79a0112",
+     "Shattering Pulse"
+    ],
+    [
+     4,
+     "88079144-8d8e-4f98-9bee-3762540c94ca",
+     "Thran Foundry"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1999_World_Championships/Standard_decks#Mark_Le_Pine_and_Jamie_Parke",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "mark-lepine"
+  },
+  {
+   "player": "Mark LePine",
+   "placing": 2,
+   "archetype": "Forbidian",
+   "format": "Extended decks",
+   "title": "Mark Le Pine's Forbidian deck",
+   "main": [
+    [
+     2,
+     "19f233b2-8be6-4172-abf9-b132fc3393d9",
+     "Morphling"
+    ],
+    [
+     4,
+     "953bdefa-4639-4524-af5c-5055d1289f40",
+     "Ophidian"
+    ],
+    [
+     4,
+     "b318d94e-314f-4df8-a178-b5ddd756e1c4",
+     "Sea Sprite"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     3,
+     "6e26a525-2584-490d-b106-621c1a30e1fd",
+     "Forbid"
+    ],
+    [
+     4,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     3,
+     "896ea218-3019-47e4-b0a0-2487335872bb",
+     "Force Spike"
+    ],
+    [
+     3,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     4,
+     "ca1144c2-49a3-49b4-9085-3094141769ea",
+     "Powder Keg"
+    ],
+    [
+     13,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "5963e0ef-e0bc-4611-ad4f-813a4c0eacfb",
+     "Mishra's Factory"
+    ],
+    [
+     4,
+     "c6792d9f-8b74-43c4-814f-ba4adab2fdea",
+     "Thawing Glaciers"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "f5e3c26c-c28c-455f-a682-2597e4b92d10",
+     "Arcane Laboratory"
+    ],
+    [
+     2,
+     "65e1558c-6b09-4ddc-b520-f19f4fb972af",
+     "Blue Elemental Blast"
+    ],
+    [
+     4,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ],
+    [
+     1,
+     "96230edf-568a-47dd-b877-9d92aa58fac8",
+     "Nevinyrral's Disk"
+    ],
+    [
+     1,
+     "7c158405-d3ef-4c10-a504-7b061ef71a74",
+     "Rainbow Efreet"
+    ],
+    [
+     3,
+     "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
+     "Tormod's Crypt"
+    ],
+    [
+     3,
+     "a4a8af4e-8686-45ba-94fd-ccf6cc8adaae",
+     "Whispers of the Muse"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1999_World_Championships/Extended_decks#Mark_Le_Pine_and_Jamie_Parke",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "combo",
+   "family_source": "keyword",
+   "player_id": "mark-lepine"
+  },
+  {
+   "player": "Raffaele Lo Moro",
+   "placing": 3,
+   "archetype": "Monogreen Stompy",
+   "format": "Standard decks",
+   "title": "Raffaele Lo Moro's ''Green Lions'' deck",
+   "main": [
+    [
+     4,
+     "02079e18-ac14-4255-95c4-741eb76c4799",
+     "Albino Troll"
+    ],
+    [
+     4,
+     "e0de1c9b-f71f-4498-a968-d3c635cb4c5c",
+     "Elvish Lyrist"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     2,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     4,
+     "70a2b5ea-dae4-46e8-87eb-8c8d8dfb242b",
+     "Pouncing Jaguar"
+    ],
+    [
+     4,
+     "86187aed-77ce-4b2d-aab0-0a8f807a9451",
+     "River Boa"
+    ],
+    [
+     2,
+     "6cc07a7e-e70c-45c5-83c5-a2704e57dbc5",
+     "Uktabi Orangutan"
+    ],
+    [
+     4,
+     "711cda97-bf57-4b22-b9c1-854ef448d27a",
+     "Wild Dogs"
+    ],
+    [
+     4,
+     "5748ebf1-24e3-499d-ab7c-c2cebd462a24",
+     "Giant Growth"
+    ],
+    [
+     4,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     4,
+     "9d2d6479-531c-4ce1-b52b-00e36fa63b64",
+     "Rancor"
+    ],
+    [
+     14,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "7c427c3d-ecd8-45ef-bebd-8f10f4a311db",
+     "Gaea's Cradle"
+    ],
+    [
+     2,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "057fa60b-10b0-4612-be0d-157076c82241",
+     "Choke"
+    ],
+    [
+     2,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     1,
+     "90f01e9f-68f1-4e41-97dc-8de990a91504",
+     "Splinter"
+    ],
+    [
+     2,
+     "88079144-8d8e-4f98-9bee-3762540c94ca",
+     "Thran Foundry"
+    ],
+    [
+     2,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     2,
+     "6cc07a7e-e70c-45c5-83c5-a2704e57dbc5",
+     "Uktabi Orangutan"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1999_World_Championships/Standard_decks#Raffaele_Lo_Moro",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "raffaele-lo-moro"
+  },
+  {
+   "player": "Raffaele Lo Moro",
+   "placing": 3,
+   "archetype": "Monogreen Stompy",
+   "format": "Extended decks",
+   "title": "Raffaele Lo Moro's ''Suicide Green'' deck",
+   "main": [
+    [
+     4,
+     "6b0e23cf-7d68-4329-86db-7adc26abd86b",
+     "Elvish Spirit Guide"
+    ],
+    [
+     4,
+     "d361bdd4-afb8-493d-9091-ebe22f215834",
+     "Ghazbán Ogre"
+    ],
+    [
+     4,
+     "70a2b5ea-dae4-46e8-87eb-8c8d8dfb242b",
+     "Pouncing Jaguar"
+    ],
+    [
+     3,
+     "3ecaefc8-ead2-47a3-a7ea-b030faab65a7",
+     "Quirion Ranger"
+    ],
+    [
+     4,
+     "bed7ac55-fe40-46d0-bc22-1c8d11f41459",
+     "Rogue Elephant"
+    ],
+    [
+     4,
+     "84a666a0-e453-4b34-815c-48dbfc9b4f4b",
+     "Skyshroud Elf"
+    ],
+    [
+     3,
+     "539899f3-f3f2-4f7a-a6f6-e80d4a39f753",
+     "Spectral Bears"
+    ],
+    [
+     4,
+     "711cda97-bf57-4b22-b9c1-854ef448d27a",
+     "Wild Dogs"
+    ],
+    [
+     3,
+     "77a43c24-398f-42c6-a0d3-b28b33a0ce12",
+     "Bounty of the Hunt"
+    ],
+    [
+     4,
+     "5748ebf1-24e3-499d-ab7c-c2cebd462a24",
+     "Giant Growth"
+    ],
+    [
+     3,
+     "2315b044-bfd2-40dd-a73e-4cf064b36999",
+     "Hidden Gibbons"
+    ],
+    [
+     4,
+     "9d2d6479-531c-4ce1-b52b-00e36fa63b64",
+     "Rancor"
+    ],
+    [
+     16,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "02079e18-ac14-4255-95c4-741eb76c4799",
+     "Albino Troll"
+    ],
+    [
+     2,
+     "8d6e39b0-a190-40a0-a8e1-ee82f477376f",
+     "Crumble"
+    ],
+    [
+     3,
+     "904b3db5-70bc-4d49-9887-f504aff8666f",
+     "Emerald Charm"
+    ],
+    [
+     1,
+     "2315b044-bfd2-40dd-a73e-4cf064b36999",
+     "Hidden Gibbons"
+    ],
+    [
+     1,
+     "86187aed-77ce-4b2d-aab0-0a8f807a9451",
+     "River Boa"
+    ],
+    [
+     4,
+     "09c96077-3804-4f12-a613-5bebc5e0413f",
+     "Sphere of Resistance"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1999_World_Championships/Extended_decks#Raffaele_Lo_Moro",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "raffaele-lo-moro"
+  },
+  {
+   "player": "Matt Linde",
+   "placing": 4,
+   "archetype": "Monogreen Stompy",
+   "format": "Standard decks",
+   "title": "Matt Linde's Stompy deck",
+   "main": [
+    [
+     4,
+     "02079e18-ac14-4255-95c4-741eb76c4799",
+     "Albino Troll"
+    ],
+    [
+     4,
+     "e0de1c9b-f71f-4498-a968-d3c635cb4c5c",
+     "Elvish Lyrist"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "70a2b5ea-dae4-46e8-87eb-8c8d8dfb242b",
+     "Pouncing Jaguar"
+    ],
+    [
+     4,
+     "86187aed-77ce-4b2d-aab0-0a8f807a9451",
+     "River Boa"
+    ],
+    [
+     2,
+     "6cc07a7e-e70c-45c5-83c5-a2704e57dbc5",
+     "Uktabi Orangutan"
+    ],
+    [
+     4,
+     "711cda97-bf57-4b22-b9c1-854ef448d27a",
+     "Wild Dogs"
+    ],
+    [
+     4,
+     "5748ebf1-24e3-499d-ab7c-c2cebd462a24",
+     "Giant Growth"
+    ],
+    [
+     4,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     4,
+     "9d2d6479-531c-4ce1-b52b-00e36fa63b64",
+     "Rancor"
+    ],
+    [
+     14,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "7c427c3d-ecd8-45ef-bebd-8f10f4a311db",
+     "Gaea's Cradle"
+    ],
+    [
+     4,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "057fa60b-10b0-4612-be0d-157076c82241",
+     "Choke"
+    ],
+    [
+     2,
+     "c850a29e-dc40-4ab6-89f1-d501a1a350d1",
+     "Constant Mists"
+    ],
+    [
+     1,
+     "9c021685-4017-49c7-9f58-2ae0243361a0",
+     "Hurricane"
+    ],
+    [
+     2,
+     "204f9afe-c20b-4933-b5cd-aa572784762a",
+     "Overrun"
+    ],
+    [
+     3,
+     "88079144-8d8e-4f98-9bee-3762540c94ca",
+     "Thran Foundry"
+    ],
+    [
+     2,
+     "6cc07a7e-e70c-45c5-83c5-a2704e57dbc5",
+     "Uktabi Orangutan"
+    ],
+    [
+     2,
+     "4e9b878b-80a2-433b-941b-92d854e83d58",
+     "Weatherseed Treefolk"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1999_World_Championships/Standard_decks#Matt_Linde",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "matt-linde"
+  },
+  {
+   "player": "Matt Linde",
+   "placing": 4,
+   "archetype": "High Tide",
+   "format": "Extended decks",
+   "title": "Matt Linde's High Tide deck",
+   "main": [
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     4,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     4,
+     "16e015b2-f8a3-4b1a-80be-58a8f5fb5e8c",
+     "Frantic Search"
+    ],
+    [
+     4,
+     "dc671205-f2fa-454f-9957-921a6069ad53",
+     "High Tide"
+    ],
+    [
+     4,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     2,
+     "0cc6d683-366f-4ae4-be60-20ad9621fdaf",
+     "Stroke of Genius"
+    ],
+    [
+     4,
+     "715d0777-4d36-463b-9102-6bb6bb00b7e9",
+     "Turnabout"
+    ],
+    [
+     4,
+     "86cebe2a-95e7-4f22-99cc-e805aeaf347e",
+     "Merchant Scroll"
+    ],
+    [
+     4,
+     "322f0459-f394-44f0-977b-55fd0cbe0712",
+     "Yawgmoth's Will"
+    ],
+    [
+     13,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "c6792d9f-8b74-43c4-814f-ba4adab2fdea",
+     "Thawing Glaciers"
+    ],
+    [
+     4,
+     "4b22be3a-8ce1-47d1-b82e-6c3ccfb0548b",
+     "Underground Sea"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "22ba474e-f6e6-450d-a4cf-0739f0b51079",
+     "Defense Grid"
+    ],
+    [
+     4,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ],
+    [
+     2,
+     "93771480-2672-4bc7-81a8-011d3b8878b0",
+     "Interdict"
+    ],
+    [
+     2,
+     "0023888e-7bec-43e0-8dee-d1a4eb94b372",
+     "Palinchron"
+    ],
+    [
+     1,
+     "3f487c8e-a923-4031-b0a7-04f778544fe0",
+     "Rescind"
+    ],
+    [
+     2,
+     "fd9b5462-6578-4bf6-8026-23eaf5af3eee",
+     "Temporal Adept"
+    ],
+    [
+     2,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1999_World_Championships/Extended_decks#Matt_Linde",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "combo",
+   "family_source": "keyword",
+   "player_id": "matt-linde"
+  },
+  {
+   "player": "Jakub Šlemr",
+   "placing": 5,
+   "archetype": "Monoblack Control",
+   "format": "Standard decks",
+   "title": "Jakub Šlemr's Black Control deck",
+   "main": [
+    [
+     1,
+     "54b5e429-7a44-480d-bea4-4f8eeb7449b5",
+     "Bottle Gnomes"
+    ],
+    [
+     1,
+     "f22fcd17-bc24-41df-81ce-6d11208861b9",
+     "Phyrexian Negator"
+    ],
+    [
+     3,
+     "aff9e844-9e03-490b-b44f-10d385738cc6",
+     "Phyrexian Plaguelord"
+    ],
+    [
+     3,
+     "2fa1bbfd-92b5-482c-b32d-4cdc286474c4",
+     "Ravenous Rats"
+    ],
+    [
+     2,
+     "963de959-848d-48df-90fa-88a6d988b9fe",
+     "Ticking Gnomes"
+    ],
+    [
+     2,
+     "59b02ca7-e7bd-4820-ac32-87ea1a8c64c0",
+     "Corpse Dance"
+    ],
+    [
+     4,
+     "53f7c868-b03e-4fc2-8dcf-a75bbfa3272b",
+     "Dark Ritual"
+    ],
+    [
+     4,
+     "058917c1-21ab-488a-9f9c-591c55f3c596",
+     "Diabolic Edict"
+    ],
+    [
+     1,
+     "2c769dfc-79be-4fcb-840c-b72cafdd0a23",
+     "Rapid Decay"
+    ],
+    [
+     1,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "c19e3560-d304-4d91-aa2a-463d7dbb35bb",
+     "Stupor"
+    ],
+    [
+     3,
+     "322f0459-f394-44f0-977b-55fd0cbe0712",
+     "Yawgmoth's Will"
+    ],
+    [
+     3,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     4,
+     "ca1144c2-49a3-49b4-9085-3094141769ea",
+     "Powder Keg"
+    ],
+    [
+     2,
+     "f3bf22cf-0a6f-4fb6-ba82-63ce290308d6",
+     "Spawning Pool"
+    ],
+    [
+     15,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "73b8cf90-3c71-4f8b-a29f-61894b7f27c9",
+     "Volrath's Stronghold"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "54b5e429-7a44-480d-bea4-4f8eeb7449b5",
+     "Bottle Gnomes"
+    ],
+    [
+     2,
+     "d64a51be-2dd1-485f-98fa-c93d4c296e68",
+     "Carrion Beetles"
+    ],
+    [
+     1,
+     "c0d3dfc0-1ff2-4ac3-98eb-32eaa5b84c05",
+     "Evincar's Justice"
+    ],
+    [
+     1,
+     "40601061-1b25-4db8-8b99-33324ce945cf",
+     "Hatred"
+    ],
+    [
+     2,
+     "dd84d291-cb7a-4f44-81cd-9f1181bb5ae5",
+     "Perish"
+    ],
+    [
+     1,
+     "676c4cfa-f929-43aa-95cc-df81a596c2a2",
+     "Persecute"
+    ],
+    [
+     2,
+     "f22fcd17-bc24-41df-81ce-6d11208861b9",
+     "Phyrexian Negator"
+    ],
+    [
+     3,
+     "2c769dfc-79be-4fcb-840c-b72cafdd0a23",
+     "Rapid Decay"
+    ],
+    [
+     1,
+     "09c96077-3804-4f12-a613-5bebc5e0413f",
+     "Sphere of Resistance"
+    ],
+    [
+     1,
+     "c8312964-5cf0-435a-8757-ea1bb67258a4",
+     "Stromgald Cabal"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1999_World_Championships/Standard_decks#Jakub_Šlemr",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "jakub-slemr"
+  },
+  {
+   "player": "Jakub Šlemr",
+   "placing": 5,
+   "archetype": "Sligh",
+   "format": "Extended decks",
+   "title": "Jakub Šlemr's Lackey Sligh deck",
+   "main": [
+    [
+     3,
+     "32dc847a-d8e9-4bc5-aa73-dfe69ff330a2",
+     "Goblin Cadets"
+    ],
+    [
+     2,
+     "213fbbdd-f1bc-4bba-9124-7b26e9a706c8",
+     "Goblin Lackey"
+    ],
+    [
+     3,
+     "edf25cbe-fa28-44ca-b4be-1d2312e4f6ac",
+     "Goblin Patrol"
+    ],
+    [
+     2,
+     "50bebbb9-01b7-4eb6-8efd-307c9bcd2517",
+     "Goblin Vandal"
+    ],
+    [
+     4,
+     "993e41e6-0643-4a1f-8ada-b7a4aae486d9",
+     "Jackal Pup"
+    ],
+    [
+     4,
+     "7efd5d62-6da2-428a-98e3-5b842f668656",
+     "Mogg Fanatic"
+    ],
+    [
+     1,
+     "4b23a89c-89ba-41ad-b894-ec02221689eb",
+     "Death Spark"
+    ],
+    [
+     3,
+     "9dd7f27a-e862-47d7-9158-034cf4d353b8",
+     "Fireblast"
+    ],
+    [
+     1,
+     "50c53ae0-51ba-4046-ac74-87c65e688032",
+     "Fork"
+    ],
+    [
+     4,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     1,
+     "e9da499c-fa43-4e94-8395-5c030ff39502",
+     "Price of Progress"
+    ],
+    [
+     3,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     3,
+     "20aecb7b-7e37-4efe-ac27-f9f9042203f4",
+     "Goblin Grenade"
+    ],
+    [
+     2,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     16,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     1,
+     "4b23a89c-89ba-41ad-b894-ec02221689eb",
+     "Death Spark"
+    ],
+    [
+     2,
+     "65ad90f5-4dae-494b-83fb-8052e77e0b12",
+     "Guerrilla Tactics"
+    ],
+    [
+     2,
+     "e9da499c-fa43-4e94-8395-5c030ff39502",
+     "Price of Progress"
+    ],
+    [
+     4,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     4,
+     "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
+     "Tormod's Crypt"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1999_World_Championships/Extended_decks#Jakub_Šlemr",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "jakub-slemr"
+  },
+  {
+   "player": "Jamie Parke",
+   "placing": 6,
+   "archetype": "Sligh",
+   "format": "Standard decks",
+   "title": "Mark Le Pine's ''Sped Red'' deck",
+   "main": [
+    [
+     4,
+     "c9048d35-aff7-45ae-ae97-db89397b3e74",
+     "Avalanche Riders"
+    ],
+    [
+     3,
+     "0e5a5cee-d068-42cf-bf58-8e1360720be0",
+     "Fireslinger"
+    ],
+    [
+     4,
+     "993e41e6-0643-4a1f-8ada-b7a4aae486d9",
+     "Jackal Pup"
+    ],
+    [
+     4,
+     "7efd5d62-6da2-428a-98e3-5b842f668656",
+     "Mogg Fanatic"
+    ],
+    [
+     4,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     2,
+     "5acc8b39-3c3e-4012-8cfd-ac3c2c4ca982",
+     "Arc Lightning"
+    ],
+    [
+     3,
+     "3089bdd7-87e6-4d0e-ad98-c32e6f861c30",
+     "Hammer of Bogardan"
+    ],
+    [
+     4,
+     "0b137853-7cb9-424b-8285-12938991eafb",
+     "Pillage"
+    ],
+    [
+     4,
+     "6e880df6-fc00-43d2-a9c8-f575f40b78c6",
+     "Stone Rain"
+    ],
+    [
+     2,
+     "23467047-6dba-4498-b783-1ebc4f74b8c2",
+     "Ancient Tomb"
+    ],
+    [
+     2,
+     "9cc02c16-8cf9-4ac7-9475-231c27121968",
+     "Ghitu Encampment"
+    ],
+    [
+     16,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "5acc8b39-3c3e-4012-8cfd-ac3c2c4ca982",
+     "Arc Lightning"
+    ],
+    [
+     1,
+     "0e5a5cee-d068-42cf-bf58-8e1360720be0",
+     "Fireslinger"
+    ],
+    [
+     1,
+     "7f77de5d-1088-42d0-8f68-5633aeab0d74",
+     "Flowstone Flood"
+    ],
+    [
+     2,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     4,
+     "1de0b522-f12a-4597-9d5f-9a246443487e",
+     "Scald"
+    ],
+    [
+     2,
+     "77953b7a-813e-45f5-ad7f-ab72a79a0112",
+     "Shattering Pulse"
+    ],
+    [
+     4,
+     "88079144-8d8e-4f98-9bee-3762540c94ca",
+     "Thran Foundry"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1999_World_Championships/Standard_decks#Mark_Le_Pine_and_Jamie_Parke",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "jamie-parke"
+  },
+  {
+   "player": "Jamie Parke",
+   "placing": 6,
+   "archetype": "Forbidian",
+   "format": "Extended decks",
+   "title": "Mark Le Pine's Forbidian deck",
+   "main": [
+    [
+     2,
+     "19f233b2-8be6-4172-abf9-b132fc3393d9",
+     "Morphling"
+    ],
+    [
+     4,
+     "953bdefa-4639-4524-af5c-5055d1289f40",
+     "Ophidian"
+    ],
+    [
+     4,
+     "b318d94e-314f-4df8-a178-b5ddd756e1c4",
+     "Sea Sprite"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     3,
+     "6e26a525-2584-490d-b106-621c1a30e1fd",
+     "Forbid"
+    ],
+    [
+     4,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     3,
+     "896ea218-3019-47e4-b0a0-2487335872bb",
+     "Force Spike"
+    ],
+    [
+     3,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     4,
+     "ca1144c2-49a3-49b4-9085-3094141769ea",
+     "Powder Keg"
+    ],
+    [
+     13,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "5963e0ef-e0bc-4611-ad4f-813a4c0eacfb",
+     "Mishra's Factory"
+    ],
+    [
+     4,
+     "c6792d9f-8b74-43c4-814f-ba4adab2fdea",
+     "Thawing Glaciers"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "f5e3c26c-c28c-455f-a682-2597e4b92d10",
+     "Arcane Laboratory"
+    ],
+    [
+     2,
+     "65e1558c-6b09-4ddc-b520-f19f4fb972af",
+     "Blue Elemental Blast"
+    ],
+    [
+     4,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ],
+    [
+     1,
+     "96230edf-568a-47dd-b877-9d92aa58fac8",
+     "Nevinyrral's Disk"
+    ],
+    [
+     1,
+     "7c158405-d3ef-4c10-a504-7b061ef71a74",
+     "Rainbow Efreet"
+    ],
+    [
+     3,
+     "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
+     "Tormod's Crypt"
+    ],
+    [
+     3,
+     "a4a8af4e-8686-45ba-94fd-ccf6cc8adaae",
+     "Whispers of the Muse"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1999_World_Championships/Extended_decks#Mark_Le_Pine_and_Jamie_Parke",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "combo",
+   "family_source": "keyword",
+   "player_id": "jamie-parke"
+  },
+  {
+   "player": "Gary Wise",
+   "placing": 7,
+   "archetype": "Monoblack Control",
+   "format": "Standard decks",
+   "title": "Gary Wise's Black Control deck",
+   "main": [
+    [
+     1,
+     "54b5e429-7a44-480d-bea4-4f8eeb7449b5",
+     "Bottle Gnomes"
+    ],
+    [
+     1,
+     "f22fcd17-bc24-41df-81ce-6d11208861b9",
+     "Phyrexian Negator"
+    ],
+    [
+     3,
+     "aff9e844-9e03-490b-b44f-10d385738cc6",
+     "Phyrexian Plaguelord"
+    ],
+    [
+     3,
+     "2fa1bbfd-92b5-482c-b32d-4cdc286474c4",
+     "Ravenous Rats"
+    ],
+    [
+     2,
+     "963de959-848d-48df-90fa-88a6d988b9fe",
+     "Ticking Gnomes"
+    ],
+    [
+     2,
+     "59b02ca7-e7bd-4820-ac32-87ea1a8c64c0",
+     "Corpse Dance"
+    ],
+    [
+     4,
+     "53f7c868-b03e-4fc2-8dcf-a75bbfa3272b",
+     "Dark Ritual"
+    ],
+    [
+     4,
+     "058917c1-21ab-488a-9f9c-591c55f3c596",
+     "Diabolic Edict"
+    ],
+    [
+     1,
+     "2c769dfc-79be-4fcb-840c-b72cafdd0a23",
+     "Rapid Decay"
+    ],
+    [
+     1,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "c19e3560-d304-4d91-aa2a-463d7dbb35bb",
+     "Stupor"
+    ],
+    [
+     3,
+     "322f0459-f394-44f0-977b-55fd0cbe0712",
+     "Yawgmoth's Will"
+    ],
+    [
+     3,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     4,
+     "ca1144c2-49a3-49b4-9085-3094141769ea",
+     "Powder Keg"
+    ],
+    [
+     1,
+     "1861e642-21d5-4232-89f3-b5557f2946c1",
+     "Phyrexian Tower"
+    ],
+    [
+     2,
+     null,
+     "Spawning Pit"
+    ],
+    [
+     13,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "73b8cf90-3c71-4f8b-a29f-61894b7f27c9",
+     "Volrath's Stronghold"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     3,
+     "dd84d291-cb7a-4f44-81cd-9f1181bb5ae5",
+     "Perish"
+    ],
+    [
+     2,
+     "f22fcd17-bc24-41df-81ce-6d11208861b9",
+     "Phyrexian Negator"
+    ],
+    [
+     3,
+     "994e27e1-0bff-47c9-a1e6-b9e3ae4ffb1e",
+     "Planar Void"
+    ],
+    [
+     2,
+     "2c769dfc-79be-4fcb-840c-b72cafdd0a23",
+     "Rapid Decay"
+    ],
+    [
+     1,
+     "09c96077-3804-4f12-a613-5bebc5e0413f",
+     "Sphere of Resistance"
+    ],
+    [
+     1,
+     "c8312964-5cf0-435a-8757-ea1bb67258a4",
+     "Stromgald Cabal"
+    ],
+    [
+     1,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ],
+    [
+     1,
+     "f7f76f39-a0de-4bda-86b6-0f291892fcec",
+     "Yawgmoth's Bargain"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1999_World_Championships/Standard_decks#Gary_Wise",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "partial",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "gary-wise"
+  },
+  {
+   "player": "Gary Wise",
+   "placing": 7,
+   "archetype": "Sligh",
+   "format": "Extended decks",
+   "title": "Gary Wise's Sligh deck",
+   "main": [
+    [
+     4,
+     "7485cf25-eb41-4397-be13-7f0b8c10c70a",
+     "Ball Lightning"
+    ],
+    [
+     4,
+     "edf25cbe-fa28-44ca-b4be-1d2312e4f6ac",
+     "Goblin Patrol"
+    ],
+    [
+     4,
+     "993e41e6-0643-4a1f-8ada-b7a4aae486d9",
+     "Jackal Pup"
+    ],
+    [
+     4,
+     "7efd5d62-6da2-428a-98e3-5b842f668656",
+     "Mogg Fanatic"
+    ],
+    [
+     4,
+     "9dd7f27a-e862-47d7-9158-034cf4d353b8",
+     "Fireblast"
+    ],
+    [
+     2,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     2,
+     "3089bdd7-87e6-4d0e-ad98-c32e6f861c30",
+     "Hammer of Bogardan"
+    ],
+    [
+     4,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     4,
+     "5963e0ef-e0bc-4611-ad4f-813a4c0eacfb",
+     "Mishra's Factory"
+    ],
+    [
+     16,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b91ed762-9232-4b77-abf4-97f66637f49c",
+     "Anarchy"
+    ],
+    [
+     2,
+     "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
+     "Blood Moon"
+    ],
+    [
+     2,
+     "65ad90f5-4dae-494b-83fb-8052e77e0b12",
+     "Guerrilla Tactics"
+    ],
+    [
+     2,
+     "f6ea2b1b-1403-4ccd-a23c-48e0e81ceb91",
+     "Orgg"
+    ],
+    [
+     4,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     4,
+     "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
+     "Tormod's Crypt"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1999_World_Championships/Extended_decks#Gary_Wise",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "gary-wise"
+  },
+  {
+   "player": "Nicolai Herzog",
+   "placing": 8,
+   "archetype": "Monogreen Stompy",
+   "format": "Standard decks",
+   "title": "Nicolai Herzog's Stompy deck",
+   "main": [
+    [
+     4,
+     "02079e18-ac14-4255-95c4-741eb76c4799",
+     "Albino Troll"
+    ],
+    [
+     3,
+     "e0de1c9b-f71f-4498-a968-d3c635cb4c5c",
+     "Elvish Lyrist"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "70a2b5ea-dae4-46e8-87eb-8c8d8dfb242b",
+     "Pouncing Jaguar"
+    ],
+    [
+     4,
+     "86187aed-77ce-4b2d-aab0-0a8f807a9451",
+     "River Boa"
+    ],
+    [
+     2,
+     "6cc07a7e-e70c-45c5-83c5-a2704e57dbc5",
+     "Uktabi Orangutan"
+    ],
+    [
+     4,
+     "711cda97-bf57-4b22-b9c1-854ef448d27a",
+     "Wild Dogs"
+    ],
+    [
+     4,
+     "5748ebf1-24e3-499d-ab7c-c2cebd462a24",
+     "Giant Growth"
+    ],
+    [
+     1,
+     "204f9afe-c20b-4933-b5cd-aa572784762a",
+     "Overrun"
+    ],
+    [
+     4,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     4,
+     "9d2d6479-531c-4ce1-b52b-00e36fa63b64",
+     "Rancor"
+    ],
+    [
+     13,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "7c427c3d-ecd8-45ef-bebd-8f10f4a311db",
+     "Gaea's Cradle"
+    ],
+    [
+     2,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     3,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "057fa60b-10b0-4612-be0d-157076c82241",
+     "Choke"
+    ],
+    [
+     2,
+     "4681bcc2-8a46-44cd-8b04-6ab140904dea",
+     "Compost"
+    ],
+    [
+     1,
+     "c850a29e-dc40-4ab6-89f1-d501a1a350d1",
+     "Constant Mists"
+    ],
+    [
+     2,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     1,
+     "204f9afe-c20b-4933-b5cd-aa572784762a",
+     "Overrun"
+    ],
+    [
+     1,
+     "3a225d39-c1f8-4ab0-98ec-dad63bf268db",
+     "Repopulate"
+    ],
+    [
+     2,
+     "2f4abc5e-5aad-455e-b1ec-137d7ac4a10c",
+     "Root Maze"
+    ],
+    [
+     1,
+     "88079144-8d8e-4f98-9bee-3762540c94ca",
+     "Thran Foundry"
+    ],
+    [
+     2,
+     "6cc07a7e-e70c-45c5-83c5-a2704e57dbc5",
+     "Uktabi Orangutan"
+    ],
+    [
+     1,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1999_World_Championships/Standard_decks#Nicolai_Herzog",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "nicolai-herzog"
+  },
+  {
+   "player": "Nicolai Herzog",
+   "placing": 8,
+   "archetype": "Sligh",
+   "format": "Extended decks",
+   "title": "Nicolai Herzog's Sligh deck",
+   "main": [
+    [
+     3,
+     "7485cf25-eb41-4397-be13-7f0b8c10c70a",
+     "Ball Lightning"
+    ],
+    [
+     4,
+     "32dc847a-d8e9-4bc5-aa73-dfe69ff330a2",
+     "Goblin Cadets"
+    ],
+    [
+     2,
+     "edf25cbe-fa28-44ca-b4be-1d2312e4f6ac",
+     "Goblin Patrol"
+    ],
+    [
+     4,
+     "993e41e6-0643-4a1f-8ada-b7a4aae486d9",
+     "Jackal Pup"
+    ],
+    [
+     4,
+     "7efd5d62-6da2-428a-98e3-5b842f668656",
+     "Mogg Fanatic"
+    ],
+    [
+     4,
+     "9dd7f27a-e862-47d7-9158-034cf4d353b8",
+     "Fireblast"
+    ],
+    [
+     4,
+     "65ad90f5-4dae-494b-83fb-8052e77e0b12",
+     "Guerrilla Tactics"
+    ],
+    [
+     2,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     2,
+     "d001febc-d511-4e65-a631-91dc9415056b",
+     "Pyrokinesis"
+    ],
+    [
+     2,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     1,
+     "8d0adc5c-3fdd-4e22-b783-5651f8e57b65",
+     "Final Fortune"
+    ],
+    [
+     3,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     17,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "54b5e429-7a44-480d-bea4-4f8eeb7449b5",
+     "Bottle Gnomes"
+    ],
+    [
+     3,
+     "e9da499c-fa43-4e94-8395-5c030ff39502",
+     "Price of Progress"
+    ],
+    [
+     4,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     1,
+     "d001febc-d511-4e65-a631-91dc9415056b",
+     "Pyrokinesis"
+    ],
+    [
+     3,
+     "a9bdf857-0c6b-4afa-afbb-aff7e4b61b09",
+     "Sirocco"
+    ],
+    [
+     1,
+     "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
+     "Tormod's Crypt"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1999_World_Championships/Extended_decks#Nicolai_Herzog",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "nicolai-herzog"
+  }
+ ],
+ "unmatched_decks": [
+  "Charles Kornblith and Zvi Mowshowitz",
+  "Randy Buehler and Sigurd Eskeland",
+  "John Hunka",
+  "Xavier Curto",
+  "Antoine Menard",
+  "David Brucker",
+  "Draft 1",
+  "Draft 2",
+  "Draft 1",
+  "Draft 2",
+  "Draft 1",
+  "Draft 2",
+  "Jürgen Hahn",
+  "João Isidro",
+  "Bob Maher Jr.",
+  "Rob Dougherty",
+  "Ming Huang Royce Chai",
+  "Justin Gary",
+  "Randy Buehler"
+ ],
+ "unresolved": [
+  "Spawning Pit"
+ ],
+ "fuzzy": {
+  "Guerilla Tactics": "Guerrilla Tactics",
+  "Mishra's Factrory": "Mishra's Factory"
+ }
+}

@@ -1,0 +1,1200 @@
+{
+ "event_id": "1998-pt-rome",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Tommi Hovi",
+   "archetype": "Tolarian Academy combo",
+   "refs": [
+    {
+     "page": "1998 Pro Tour Rome/Decks",
+     "anchor": "Tommi Hovi",
+     "label": "Tolarian Academy combo"
+    }
+   ]
+  },
+  {
+   "place": 2,
+   "player": "Nicolas Labarre",
+   "archetype": "Fish (Monoblue Tempo)",
+   "refs": [
+    {
+     "page": "1998 Pro Tour Rome/Decks",
+     "anchor": "Nicolas Labarre",
+     "label": "Fish (Monoblue Tempo)"
+    }
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Mark LePine",
+   "archetype": "High Tide combo",
+   "refs": [
+    {
+     "page": "1998 Pro Tour Rome/Decks",
+     "anchor": "Mark LePine",
+     "label": "High Tide combo"
+    }
+   ]
+  },
+  {
+   "place": 4,
+   "player": "Federico Dato",
+   "archetype": "High Tide combo",
+   "refs": [
+    {
+     "page": "1998 Pro Tour Rome/Decks",
+     "anchor": "Federico Dato",
+     "label": "High Tide combo"
+    }
+   ]
+  },
+  {
+   "place": 5,
+   "player": "Olle Råde",
+   "archetype": "PT Jank (White Weenie)",
+   "refs": [
+    {
+     "page": "1998 Pro Tour Rome/Decks",
+     "anchor": "Olle Råde",
+     "label": "PT Jank (White Weenie)"
+    }
+   ]
+  },
+  {
+   "place": 6,
+   "player": "Justin Gary",
+   "archetype": "PT Jank (White Weenie)",
+   "refs": [
+    {
+     "page": "1998 Pro Tour Rome/Decks",
+     "anchor": "Justin Gary",
+     "label": "PT Jank (White Weenie)"
+    }
+   ]
+  },
+  {
+   "place": 7,
+   "player": "Erik Lauer",
+   "archetype": "Tolarian Academy combo",
+   "refs": [
+    {
+     "page": "1998 Pro Tour Rome/Decks",
+     "anchor": "Erik Lauer",
+     "label": "Tolarian Academy combo"
+    }
+   ]
+  },
+  {
+   "place": 8,
+   "player": "André Konstanczer",
+   "archetype": "Firestorm Necropotence",
+   "refs": [
+    {
+     "page": "1998 Pro Tour Rome/Decks",
+     "anchor": "André Konstanczer",
+     "label": "Firestorm Necropotence"
+    }
+   ]
+  }
+ ],
+ "decks": [
+  {
+   "player": "Tommi Hovi",
+   "placing": 1,
+   "archetype": "Tolarian Academy combo",
+   "format": "Decks",
+   "title": "Tommi Hovi's ''Draw & Go'' deck",
+   "main": [
+    [
+     3,
+     "6300de53-6e71-4f0e-87e1-b0acd25c59a8",
+     "Abeyance"
+    ],
+    [
+     3,
+     "3c9faba7-f2d3-4978-be94-020dc8003dc0",
+     "Intuition"
+    ],
+    [
+     3,
+     "39412e6d-2837-4729-abf9-e64a5ba87e40",
+     "Power Sink"
+    ],
+    [
+     4,
+     "0cc6d683-366f-4ae4-be60-20ad9621fdaf",
+     "Stroke of Genius"
+    ],
+    [
+     4,
+     "cac55e46-b730-4569-b92c-a4b5922fc20c",
+     "Time Spiral"
+    ],
+    [
+     4,
+     "08becc07-28bc-4a2f-a6b0-28a2998d2f50",
+     "Windfall"
+    ],
+    [
+     4,
+     "32e5339e-9e4f-46f8-b305-f9d6d3ba8bb5",
+     "Lotus Petal"
+    ],
+    [
+     4,
+     "736892cb-a34b-4bb9-b56c-e26e3db207a2",
+     "Mana Vault"
+    ],
+    [
+     4,
+     "f3c5978a-70fa-431f-933b-b954bd0db0ea",
+     "Mox Diamond"
+    ],
+    [
+     2,
+     "648bd03d-247e-4d6f-87a9-12a67688cbf5",
+     "Scroll Rack"
+    ],
+    [
+     3,
+     "09aeea91-b1dc-443f-a509-4758f052c0a7",
+     "Voltaic Key"
+    ],
+    [
+     3,
+     "656afde2-cdf3-4907-a0fc-7ac93f5d3e03",
+     "Mind Over Matter"
+    ],
+    [
+     4,
+     "23467047-6dba-4498-b783-1ebc4f74b8c2",
+     "Ancient Tomb"
+    ],
+    [
+     3,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     4,
+     "dba4fd31-8931-42dd-bd86-45479c2abf74",
+     "Tolarian Academy"
+    ],
+    [
+     4,
+     "02418479-9455-417f-a6a1-004356faff37",
+     "Tundra"
+    ],
+    [
+     4,
+     "c718911c-c955-4eb9-9e16-be4bd49a4e4e",
+     "Volcanic Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ab1cc360-b9de-48d9-9983-4dfe4a7d2a37",
+     "Arcane Denial"
+    ],
+    [
+     4,
+     "70a93d0f-9a02-4e60-a2b8-827fd2410604",
+     "Chill"
+    ],
+    [
+     4,
+     "9f53b691-da24-4264-a2a0-d0b95a385963",
+     "Gorilla Shaman"
+    ],
+    [
+     2,
+     "bb329a5c-b9f9-4973-a53f-090024146325",
+     "Red Elemental Blast"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1998_Pro_Tour_Rome/Decks#Tommi_Hovi",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "combo",
+   "family_source": "keyword",
+   "player_id": "tommi-hovi"
+  },
+  {
+   "player": "Nicolas Labarre",
+   "placing": 2,
+   "archetype": "Fish (Monoblue Tempo)",
+   "format": "Decks",
+   "title": "Nicolas Labarre's ''Tide Spiral'' deck",
+   "main": [
+    [
+     4,
+     "cc7f290f-ca00-4285-9bdb-4b4402444f30",
+     "Lord of Atlantis"
+    ],
+    [
+     4,
+     "67a3541c-8408-40c8-b44f-90035b860f57",
+     "Man-o'-War"
+    ],
+    [
+     4,
+     "d04f1f62-5363-4bf2-bef2-fb3387fc5f48",
+     "Manta Riders"
+    ],
+    [
+     4,
+     "19edc98c-edc2-47bf-b2da-00f536d7c158",
+     "Merfolk Raiders"
+    ],
+    [
+     4,
+     "c9c0bb7e-8dfc-481c-80f7-b6652b63df39",
+     "Suq'Ata Firewalker"
+    ],
+    [
+     3,
+     "050dac46-9ba0-4b8a-b61b-1c7ec6f3723a",
+     "Waterspout Djinn"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     4,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     2,
+     "896ea218-3019-47e4-b0a0-2487335872bb",
+     "Force Spike"
+    ],
+    [
+     3,
+     "96230edf-568a-47dd-b877-9d92aa58fac8",
+     "Nevinyrral's Disk"
+    ],
+    [
+     2,
+     "223fa044-d387-4884-bf4e-75f1b61c6a46",
+     "Curiosity"
+    ],
+    [
+     18,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "76347258-71d5-4874-adde-ff7aa932b808",
+     "Disrupt"
+    ],
+    [
+     2,
+     "896ea218-3019-47e4-b0a0-2487335872bb",
+     "Force Spike"
+    ],
+    [
+     2,
+     null,
+     "Glob Gnomes"
+    ],
+    [
+     4,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ],
+    [
+     1,
+     "96230edf-568a-47dd-b877-9d92aa58fac8",
+     "Nevinyrral's Disk"
+    ],
+    [
+     2,
+     "4aafb7e7-b9fc-44ae-9c54-da11fd9dcc17",
+     "Phyrexian Furnace"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1998_Pro_Tour_Rome/Decks#Nicolas_Labarre",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "partial",
+   "family": "tempo",
+   "family_source": "keyword",
+   "player_id": "nicolas-labarre"
+  },
+  {
+   "player": "Mark LePine",
+   "placing": 3,
+   "archetype": "High Tide combo",
+   "format": "Decks",
+   "title": "Mark Le Pine's High Tide deck",
+   "main": [
+    [
+     3,
+     "ab1cc360-b9de-48d9-9983-4dfe4a7d2a37",
+     "Arcane Denial"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     4,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     3,
+     "896ea218-3019-47e4-b0a0-2487335872bb",
+     "Force Spike"
+    ],
+    [
+     4,
+     "dc671205-f2fa-454f-9957-921a6069ad53",
+     "High Tide"
+    ],
+    [
+     4,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     4,
+     "3c9faba7-f2d3-4978-be94-020dc8003dc0",
+     "Intuition"
+    ],
+    [
+     4,
+     "0cc6d683-366f-4ae4-be60-20ad9621fdaf",
+     "Stroke of Genius"
+    ],
+    [
+     4,
+     "cac55e46-b730-4569-b92c-a4b5922fc20c",
+     "Time Spiral"
+    ],
+    [
+     3,
+     "656afde2-cdf3-4907-a0fc-7ac93f5d3e03",
+     "Mind Over Matter"
+    ],
+    [
+     23,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "dc4a4996-108a-4aac-850f-2d9f76403446",
+     "Boomerang"
+    ],
+    [
+     4,
+     "70a93d0f-9a02-4e60-a2b8-827fd2410604",
+     "Chill"
+    ],
+    [
+     4,
+     "7a756cd1-29a8-4edf-bb74-fbb5b4020022",
+     "Energy Flux"
+    ],
+    [
+     3,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ],
+    [
+     2,
+     "9769ed80-b546-49f5-9329-689e619dabdd",
+     "Rebound"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1998_Pro_Tour_Rome/Decks#Mark_Le_Pine",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "combo",
+   "family_source": "keyword",
+   "player_id": "mark-lepine"
+  },
+  {
+   "player": "Federico Dato",
+   "placing": 4,
+   "archetype": "High Tide combo",
+   "format": "Decks",
+   "title": "Federico Dato's High Tide deck",
+   "main": [
+    [
+     4,
+     "ab1cc360-b9de-48d9-9983-4dfe4a7d2a37",
+     "Arcane Denial"
+    ],
+    [
+     4,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     4,
+     "dc671205-f2fa-454f-9957-921a6069ad53",
+     "High Tide"
+    ],
+    [
+     4,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     4,
+     "3c9faba7-f2d3-4978-be94-020dc8003dc0",
+     "Intuition"
+    ],
+    [
+     1,
+     "3f487c8e-a923-4031-b0a7-04f778544fe0",
+     "Rescind"
+    ],
+    [
+     4,
+     "0cc6d683-366f-4ae4-be60-20ad9621fdaf",
+     "Stroke of Genius"
+    ],
+    [
+     4,
+     "715d0777-4d36-463b-9102-6bb6bb00b7e9",
+     "Turnabout"
+    ],
+    [
+     2,
+     "86cebe2a-95e7-4f22-99cc-e805aeaf347e",
+     "Merchant Scroll"
+    ],
+    [
+     4,
+     "cac55e46-b730-4569-b92c-a4b5922fc20c",
+     "Time Spiral"
+    ],
+    [
+     3,
+     "656afde2-cdf3-4907-a0fc-7ac93f5d3e03",
+     "Mind Over Matter"
+    ],
+    [
+     22,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     3,
+     "76347258-71d5-4874-adde-ff7aa932b808",
+     "Disrupt"
+    ],
+    [
+     3,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ],
+    [
+     2,
+     "82909ff4-f6f7-44f1-bbd0-6e54afa5ee6d",
+     "Mana Web"
+    ],
+    [
+     2,
+     "3f487c8e-a923-4031-b0a7-04f778544fe0",
+     "Rescind"
+    ],
+    [
+     2,
+     "c56d2c5b-c3e3-4236-bc38-286e250aa4f7",
+     "Vision Charm"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1998_Pro_Tour_Rome/Decks#Federico_Dato",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "combo",
+   "family_source": "keyword",
+   "player_id": "federico-dato"
+  },
+  {
+   "player": "Olle Råde",
+   "placing": 5,
+   "archetype": "PT Jank (White Weenie)",
+   "format": "Decks",
+   "title": "Olle Råde's PT Jank deck",
+   "main": [
+    [
+     4,
+     "993e41e6-0643-4a1f-8ada-b7a4aae486d9",
+     "Jackal Pup"
+    ],
+    [
+     3,
+     "fd8722e1-9c41-4037-ab7e-47e2aa9858a0",
+     "Paladin en-Vec"
+    ],
+    [
+     4,
+     "60ba93eb-39e6-4af2-9c66-cd38f72daff2",
+     "Savannah Lions"
+    ],
+    [
+     2,
+     "f8c9cb9f-3a37-4004-9cde-f51ca5579e1a",
+     "Soltari Priest"
+    ],
+    [
+     4,
+     "ddb021df-ae4a-4ac1-8353-d0b375761714",
+     "White Knight"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     2,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     4,
+     "318304f5-0929-4cd3-97e6-08ac1ac48aa6",
+     "Tithe"
+    ],
+    [
+     1,
+     "c9ed8b01-959a-47d6-891e-0abbdccf6e4f",
+     "Armageddon"
+    ],
+    [
+     3,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     4,
+     "f3c5978a-70fa-431f-933b-b954bd0db0ea",
+     "Mox Diamond"
+    ],
+    [
+     4,
+     "e7faf8eb-e829-4109-8dfe-42865a23ba86",
+     "Aura of Silence"
+    ],
+    [
+     2,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     2,
+     "0c828f10-4775-492f-9224-1e2814ad2cad",
+     "Gemstone Mine"
+    ],
+    [
+     2,
+     "8b370db5-dfb9-4ea0-9017-bae3e767b041",
+     "Kjeldoran Outpost"
+    ],
+    [
+     7,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "c7a15ca4-085f-4d92-8387-c3711c04c8fa",
+     "Plateau"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "fac4da47-f0b2-4b57-9703-e0ed100d3499",
+     "Karma"
+    ],
+    [
+     2,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     2,
+     "bb329a5c-b9f9-4973-a53f-090024146325",
+     "Red Elemental Blast"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     1,
+     "9888d67d-fcad-427f-8ba7-b6d421b3d88e",
+     "Suleiman's Legacy"
+    ],
+    [
+     1,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     4,
+     "cccc9664-0e3d-44c4-959c-abeaba25bbab",
+     "Warmth"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1998_Pro_Tour_Rome/Decks#Olle_Råde",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "olle-rade"
+  },
+  {
+   "player": "Justin Gary",
+   "placing": 6,
+   "archetype": "PT Jank (White Weenie)",
+   "format": "Decks",
+   "title": "Justin Gary's PT Jank deck",
+   "main": [
+    [
+     1,
+     "9f53b691-da24-4264-a2a0-d0b95a385963",
+     "Gorilla Shaman"
+    ],
+    [
+     4,
+     "60ba93eb-39e6-4af2-9c66-cd38f72daff2",
+     "Savannah Lions"
+    ],
+    [
+     4,
+     "f8c9cb9f-3a37-4004-9cde-f51ca5579e1a",
+     "Soltari Priest"
+    ],
+    [
+     2,
+     "f348b326-8a73-4df9-8faf-e271a36ce373",
+     "Suq'Ata Lancer"
+    ],
+    [
+     2,
+     "1245b165-e26f-4839-8468-2e95148fc6f6",
+     "Warrior en-Kor"
+    ],
+    [
+     4,
+     "ddb021df-ae4a-4ac1-8353-d0b375761714",
+     "White Knight"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     3,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     4,
+     "318304f5-0929-4cd3-97e6-08ac1ac48aa6",
+     "Tithe"
+    ],
+    [
+     4,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     2,
+     "e7faf8eb-e829-4109-8dfe-42865a23ba86",
+     "Aura of Silence"
+    ],
+    [
+     3,
+     "9043d8d5-b38a-406f-a44c-49f579c644f0",
+     "Flood Plain"
+    ],
+    [
+     4,
+     "5963e0ef-e0bc-4611-ad4f-813a4c0eacfb",
+     "Mishra's Factory"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "c7a15ca4-085f-4d92-8387-c3711c04c8fa",
+     "Plateau"
+    ],
+    [
+     1,
+     "02418479-9455-417f-a6a1-004356faff37",
+     "Tundra"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "6300de53-6e71-4f0e-87e1-b0acd25c59a8",
+     "Abeyance"
+    ],
+    [
+     2,
+     "e7faf8eb-e829-4109-8dfe-42865a23ba86",
+     "Aura of Silence"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "0935377b-384f-4e4c-9fbb-8d2a7d5dc280",
+     "Dwarven Miner"
+    ],
+    [
+     1,
+     "157813c8-af83-41b5-9ffb-4abd167c1bfc",
+     "Firestorm"
+    ],
+    [
+     2,
+     "9f53b691-da24-4264-a2a0-d0b95a385963",
+     "Gorilla Shaman"
+    ],
+    [
+     3,
+     "66805334-1015-4b41-ba9b-116de94b0744",
+     "Honorable Passage"
+    ],
+    [
+     4,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1998_Pro_Tour_Rome/Decks#Justin_Gary",
+   "n_main": 60,
+   "n_side": 16,
+   "fidelity": "partial",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "justin-gary"
+  },
+  {
+   "player": "Erik Lauer",
+   "placing": 7,
+   "archetype": "Tolarian Academy combo",
+   "format": "Decks",
+   "title": "Team CMU's Academy deck",
+   "main": [
+    [
+     3,
+     "6300de53-6e71-4f0e-87e1-b0acd25c59a8",
+     "Abeyance"
+    ],
+    [
+     3,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     4,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     1,
+     "0cc6d683-366f-4ae4-be60-20ad9621fdaf",
+     "Stroke of Genius"
+    ],
+    [
+     3,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ],
+    [
+     4,
+     "cac55e46-b730-4569-b92c-a4b5922fc20c",
+     "Time Spiral"
+    ],
+    [
+     4,
+     "08becc07-28bc-4a2f-a6b0-28a2998d2f50",
+     "Windfall"
+    ],
+    [
+     4,
+     "32e5339e-9e4f-46f8-b305-f9d6d3ba8bb5",
+     "Lotus Petal"
+    ],
+    [
+     4,
+     "736892cb-a34b-4bb9-b56c-e26e3db207a2",
+     "Mana Vault"
+    ],
+    [
+     4,
+     "f3c5978a-70fa-431f-933b-b954bd0db0ea",
+     "Mox Diamond"
+    ],
+    [
+     3,
+     "648bd03d-247e-4d6f-87a9-12a67688cbf5",
+     "Scroll Rack"
+    ],
+    [
+     3,
+     "17dbbca3-ac1c-4d4e-9618-3e66ac3ccd24",
+     "Urza's Bauble"
+    ],
+    [
+     1,
+     "656afde2-cdf3-4907-a0fc-7ac93f5d3e03",
+     "Mind Over Matter"
+    ],
+    [
+     3,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     4,
+     "dba4fd31-8931-42dd-bd86-45479c2abf74",
+     "Tolarian Academy"
+    ],
+    [
+     3,
+     "02418479-9455-417f-a6a1-004356faff37",
+     "Tundra"
+    ],
+    [
+     4,
+     "4b22be3a-8ce1-47d1-b82e-6c3ccfb0548b",
+     "Underground Sea"
+    ],
+    [
+     3,
+     "c718911c-c955-4eb9-9e16-be4bd49a4e4e",
+     "Volcanic Island"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "6300de53-6e71-4f0e-87e1-b0acd25c59a8",
+     "Abeyance"
+    ],
+    [
+     1,
+     "77637eff-2963-4402-88f3-ca346f762fc8",
+     "Capsize"
+    ],
+    [
+     4,
+     "70a93d0f-9a02-4e60-a2b8-827fd2410604",
+     "Chill"
+    ],
+    [
+     1,
+     "671458ac-7441-4332-9e59-a42ec8b62f31",
+     "City of Solitude"
+    ],
+    [
+     1,
+     "4d022f53-b1fb-4071-afcc-0af3214fe604",
+     "Gloom"
+    ],
+    [
+     1,
+     "9f53b691-da24-4264-a2a0-d0b95a385963",
+     "Gorilla Shaman"
+    ],
+    [
+     1,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ],
+    [
+     1,
+     "8783a94a-d0b2-4291-a550-dbcf8e16bf4b",
+     "Jester's Cap"
+    ],
+    [
+     1,
+     "dd84d291-cb7a-4f44-81cd-9f1181bb5ae5",
+     "Perish"
+    ],
+    [
+     3,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1998_Pro_Tour_Rome/Decks#Erik_Lauer",
+   "n_main": 62,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "combo",
+   "family_source": "keyword",
+   "player_id": "erik-lauer"
+  },
+  {
+   "player": "André Konstanczer",
+   "placing": 8,
+   "archetype": "Firestorm Necropotence",
+   "format": "Decks",
+   "title": "André Konstanczer's ''LauerPotence'' deck",
+   "main": [
+    [
+     4,
+     "8cf57287-21b0-4194-8da3-62d00160234f",
+     "Knight of Stromgald"
+    ],
+    [
+     2,
+     "a6a43190-cca2-4f07-afe9-8af681d777da",
+     "Sedge Troll"
+    ],
+    [
+     1,
+     "749141aa-f6c4-4ad8-b146-406e68ae9b0b",
+     "Sengir Vampire"
+    ],
+    [
+     3,
+     "433e86ce-df04-4182-bb63-ad2607d67dbd",
+     "Contagion"
+    ],
+    [
+     4,
+     "53f7c868-b03e-4fc2-8dcf-a75bbfa3272b",
+     "Dark Ritual"
+    ],
+    [
+     3,
+     "9a1412db-45ad-46ea-8f12-a85d203113d8",
+     "Demonic Consultation"
+    ],
+    [
+     2,
+     "157813c8-af83-41b5-9ffb-4abd167c1bfc",
+     "Firestorm"
+    ],
+    [
+     4,
+     "e75ba79f-4cc2-4ede-8641-559ab94e7e36",
+     "Drain Life"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "992d9a72-d34d-47d7-96fb-37f0efb515ef",
+     "Hymn to Tourach"
+    ],
+    [
+     2,
+     "322f0459-f394-44f0-977b-55fd0cbe0712",
+     "Yawgmoth's Will"
+    ],
+    [
+     4,
+     "94a844d2-0574-45a7-b347-e0e329767c42",
+     "Necropotence"
+    ],
+    [
+     2,
+     "259fc423-d078-4668-9e95-8c1a0d2e49ba",
+     "Bad River"
+    ],
+    [
+     4,
+     "13ff3222-91cb-4796-a34e-899ed817694c",
+     "Badlands"
+    ],
+    [
+     2,
+     "bdf476e5-1d57-4b17-b45b-d52fd75aadeb",
+     "Lake of the Dead"
+    ],
+    [
+     2,
+     "f5c38c01-4a40-469f-91a0-7479daf4e8e7",
+     "Sulfurous Springs"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "54b5e429-7a44-480d-bea4-4f8eeb7449b5",
+     "Bottle Gnomes"
+    ],
+    [
+     2,
+     "b431a73b-cf4c-4154-810f-82b7c6099e66",
+     "Dread of Night"
+    ],
+    [
+     2,
+     "8fd85a54-f0c7-4e9f-a4b4-b9b513b98d95",
+     "Meltdown"
+    ],
+    [
+     2,
+     "dd84d291-cb7a-4f44-81cd-9f1181bb5ae5",
+     "Perish"
+    ],
+    [
+     4,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     1,
+     "69eeee95-cc69-41d1-833b-8895ef72df82",
+     "Spinning Darkness"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1998_Pro_Tour_Rome/Decks#André_Konstanczer",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "andre-konstanczer"
+  }
+ ],
+ "unmatched_decks": [
+  "Brian Hacker",
+  "Svend Geertsen",
+  "Pierre Malherbaud",
+  "Erno Ekebom",
+  "Jon Finkel",
+  "Nate Heiss",
+  "Dave Humpherys",
+  "Raphaël Lévy",
+  "Adrian Sullivan"
+ ],
+ "unresolved": [
+  "Glob Gnomes",
+  "Targa"
+ ],
+ "fuzzy": {
+  "Ernham Djinn": "Erhnam Djinn",
+  "Gorrilla Shaman": "Gorilla Shaman",
+  "Hymn of Tourach": "Hymn to Tourach",
+  "Jesters Cap": "Jester's Cap",
+  "Knight of Stronghold": "Knight of Stromgald",
+  "Krovikian Horror": "Krovikan Horror",
+  "Lake of the Death": "Lake of the Dead",
+  "Lhurghoyf": "Lhurgoyf",
+  "Man-O-War": "Man-o'-War",
+  "Mirris Guile": "Mirri's Guile",
+  "Nevynirral's Disk": "Nevinyrral's Disk",
+  "Order of the Sacred Touch": "Order of the Sacred Torch",
+  "Sug'Ata Firewalker": "Suq'Ata Firewalker",
+  "Suleimans Legacy": "Suleiman's Legacy",
+  "Time Spinal": "Time Spiral",
+  "Titanias Song": "Titania's Song",
+  "Tranquil Groove": "Tranquil Grove",
+  "Water Spout Djinn": "Waterspout Djinn"
+ }
+}

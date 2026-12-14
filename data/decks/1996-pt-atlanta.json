@@ -1,0 +1,1378 @@
+{
+ "event_id": "1996-pt-atlanta",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Frank Adler"
+  },
+  {
+   "place": 2,
+   "player": "Darwin Kastle"
+  },
+  {
+   "place": 3,
+   "player": "Aaron Muranaka"
+  },
+  {
+   "place": 4,
+   "player": "John Yoo"
+  },
+  {
+   "place": 5,
+   "player": "Terry Borer"
+  },
+  {
+   "place": 6,
+   "player": "Mike Long"
+  },
+  {
+   "place": 7,
+   "player": "Chris Pikula"
+  },
+  {
+   "place": 8,
+   "player": "Matthew Vienneau"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Frank Adler",
+   "placing": 1,
+   "archetype": "sealed",
+   "format": "Top 8 decks",
+   "title": "Frank Adler's sealed deck",
+   "main": [
+    [
+     1,
+     null,
+     "Bay Falcon"
+    ],
+    [
+     1,
+     null,
+     "Blistering Barrier"
+    ],
+    [
+     2,
+     null,
+     "Ekundu Cyclops"
+    ],
+    [
+     1,
+     null,
+     "Locust Swarm"
+    ],
+    [
+     1,
+     null,
+     "Merfolk Raiders"
+    ],
+    [
+     1,
+     null,
+     "Pyric Salamander"
+    ],
+    [
+     1,
+     null,
+     "Quirion Elves"
+    ],
+    [
+     1,
+     null,
+     "Reckless Embermage"
+    ],
+    [
+     1,
+     null,
+     "Sandbar Crocodile"
+    ],
+    [
+     1,
+     null,
+     "Stalking Tiger"
+    ],
+    [
+     1,
+     null,
+     "Teferi's Drake"
+    ],
+    [
+     1,
+     null,
+     "Aleatory"
+    ],
+    [
+     1,
+     "39412e6d-2837-4729-abf9-e64a5ba87e40",
+     "Power Sink"
+    ],
+    [
+     1,
+     null,
+     "Reality Ripple"
+    ],
+    [
+     1,
+     null,
+     "Tidal Wave"
+    ],
+    [
+     1,
+     null,
+     "Builder's Bane"
+    ],
+    [
+     1,
+     null,
+     "Kaervek's Torch"
+    ],
+    [
+     1,
+     null,
+     "Savage Twister"
+    ],
+    [
+     1,
+     null,
+     "Tropical Storm"
+    ],
+    [
+     1,
+     null,
+     "Unyaro Bee Sting"
+    ],
+    [
+     1,
+     null,
+     "Lightning Reflexes"
+    ],
+    [
+     1,
+     "89390a33-b289-4edd-a114-6616e49a49c2",
+     "Regeneration"
+    ],
+    [
+     1,
+     null,
+     "Soar"
+    ],
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     null,
+     "Teferi's Isle"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1996_Pro_Tour_Atlanta/Top_8_decks#Frank_Adler",
+   "n_main": 42,
+   "n_side": 0,
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "frank-adler"
+  },
+  {
+   "player": "Darwin Kastle",
+   "placing": 2,
+   "archetype": "sealed",
+   "format": "Top 8 decks",
+   "title": "Darwin Kastle's sealed deck",
+   "main": [
+    [
+     1,
+     null,
+     "Breathstealer"
+    ],
+    [
+     1,
+     null,
+     "Cadaverous Knight"
+    ],
+    [
+     1,
+     null,
+     "Cerulean Wyvern"
+    ],
+    [
+     1,
+     null,
+     "Crash of Rhinos"
+    ],
+    [
+     1,
+     null,
+     "Dirtwater Wraith"
+    ],
+    [
+     1,
+     null,
+     "Feral Shadow"
+    ],
+    [
+     1,
+     null,
+     "Giant Mantis"
+    ],
+    [
+     1,
+     null,
+     "Gibbering Hyenas"
+    ],
+    [
+     1,
+     null,
+     "Merfolk Seer"
+    ],
+    [
+     1,
+     null,
+     "Ravenous Vampire"
+    ],
+    [
+     1,
+     null,
+     "Sandbar Crocodile"
+    ],
+    [
+     1,
+     null,
+     "Skulking Ghost"
+    ],
+    [
+     1,
+     null,
+     "Suq'Ata Firewalker"
+    ],
+    [
+     2,
+     null,
+     "Wild Elephant"
+    ],
+    [
+     1,
+     null,
+     "Jolt"
+    ],
+    [
+     1,
+     "e75ba79f-4cc2-4ede-8641-559ab94e7e36",
+     "Drain Life"
+    ],
+    [
+     1,
+     null,
+     "Dream Cache"
+    ],
+    [
+     1,
+     null,
+     "Unyaro Bee Sting"
+    ],
+    [
+     1,
+     null,
+     "Armor of Thorns"
+    ],
+    [
+     2,
+     null,
+     "Enfeeblement"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     null,
+     "Benevolent Unicorn"
+    ],
+    [
+     1,
+     null,
+     "Cadaverous Knight"
+    ],
+    [
+     2,
+     null,
+     "Chaos Charm"
+    ],
+    [
+     2,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     null,
+     "Pacifism"
+    ],
+    [
+     5,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     null,
+     "Searing Spear Askari"
+    ],
+    [
+     2,
+     null,
+     "Urborg Panther"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1996_Pro_Tour_Atlanta/Top_8_decks#Darwin_Kastle",
+   "n_main": 40,
+   "n_side": 19,
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "darwin-kastle"
+  },
+  {
+   "player": "Aaron Muranaka",
+   "placing": 3,
+   "archetype": "sealed",
+   "format": "Day 1 decks",
+   "title": "Aaron Muranaka's sealed deck",
+   "main": [
+    [
+     1,
+     null,
+     "Burning Shield Askari"
+    ],
+    [
+     1,
+     null,
+     "Crash of Rhinos"
+    ],
+    [
+     1,
+     "6c89e4e6-c4d7-416c-b985-41739c6f5b50",
+     "Ekundu Cyclops"
+    ],
+    [
+     1,
+     null,
+     "Femeref Archers"
+    ],
+    [
+     2,
+     null,
+     "Giant Mantis"
+    ],
+    [
+     1,
+     null,
+     "Jungle Wurm"
+    ],
+    [
+     1,
+     null,
+     "Patagia Golem"
+    ],
+    [
+     2,
+     null,
+     "Quirion Elves"
+    ],
+    [
+     1,
+     null,
+     "Raging Spirit"
+    ],
+    [
+     1,
+     null,
+     "Windreaper Falcon"
+    ],
+    [
+     1,
+     null,
+     "Bone Harvest"
+    ],
+    [
+     1,
+     "ff8fae94-3a34-4bc6-aaa2-7ab7d2e2d0dd",
+     "Flare"
+    ],
+    [
+     1,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     1,
+     "7bb41690-f8ec-462a-ba29-be453eb86fca",
+     "Sandstorm"
+    ],
+    [
+     1,
+     null,
+     "Volcanic Geyser"
+    ],
+    [
+     2,
+     null,
+     "Kaervek's Torch"
+    ],
+    [
+     1,
+     null,
+     "Spitting Earth"
+    ],
+    [
+     1,
+     null,
+     "Phyrexian Vault"
+    ],
+    [
+     1,
+     null,
+     "Preferred Selection"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     null,
+     "Grasslands"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1996_Pro_Tour_Atlanta/Day_1_decks#Aaron_Muranaka",
+   "note": "Listed on the source's Day 1 decks page; may not be the exact Top 8 deck.",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "aaron-muranaka"
+  },
+  {
+   "player": "John Yoo",
+   "placing": 4,
+   "archetype": "sealed",
+   "format": "Day 1 decks",
+   "title": "John Yoo's sealed deck",
+   "main": [
+    [
+     1,
+     null,
+     "Basalt Golem"
+    ],
+    [
+     1,
+     null,
+     "Benevolent Unicorn"
+    ],
+    [
+     1,
+     null,
+     "Burning Shield Askari"
+    ],
+    [
+     1,
+     "3247fca3-7458-47ee-875b-c55f2a3e2962",
+     "Desert Nomads"
+    ],
+    [
+     1,
+     null,
+     "Ekundu Griffin"
+    ],
+    [
+     1,
+     null,
+     "Femeref Scouts"
+    ],
+    [
+     1,
+     null,
+     "Giant Mantis"
+    ],
+    [
+     1,
+     null,
+     "Granger Guildmage"
+    ],
+    [
+     1,
+     null,
+     "Igneous Golem"
+    ],
+    [
+     1,
+     null,
+     "Mtenda Lion"
+    ],
+    [
+     2,
+     null,
+     "Patagia Golem"
+    ],
+    [
+     1,
+     null,
+     "Searing Spear Askari"
+    ],
+    [
+     1,
+     null,
+     "Uktabi Faerie"
+    ],
+    [
+     2,
+     null,
+     "Unseen Walker"
+    ],
+    [
+     1,
+     null,
+     "Unyaro Griffin"
+    ],
+    [
+     1,
+     null,
+     "Viashino Warrior"
+    ],
+    [
+     1,
+     null,
+     "Wild Elephant"
+    ],
+    [
+     1,
+     null,
+     "Windreaper Falcon"
+    ],
+    [
+     1,
+     null,
+     "Zuberi, Golden Feather"
+    ],
+    [
+     1,
+     "ff8fae94-3a34-4bc6-aaa2-7ab7d2e2d0dd",
+     "Flare"
+    ],
+    [
+     1,
+     null,
+     "Pacifism"
+    ],
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1996_Pro_Tour_Atlanta/Day_1_decks#John_Yoo",
+   "note": "Listed on the source's Day 1 decks page; may not be the exact Top 8 deck.",
+   "n_main": 41,
+   "n_side": 0,
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "john-yoo"
+  },
+  {
+   "player": "Terry Borer",
+   "placing": 5,
+   "archetype": "sealed",
+   "format": "Day 1 decks",
+   "title": "Terry Borer's sealed deck",
+   "main": [
+    [
+     1,
+     null,
+     "Blighted Shaman"
+    ],
+    [
+     1,
+     null,
+     "Breathstealer"
+    ],
+    [
+     1,
+     null,
+     "Crash of Rhinos"
+    ],
+    [
+     1,
+     null,
+     "Dirtwater Wraith"
+    ],
+    [
+     1,
+     null,
+     "Ekundu Cyclops"
+    ],
+    [
+     1,
+     null,
+     "Femeref Archers"
+    ],
+    [
+     1,
+     null,
+     "Fetid Horror"
+    ],
+    [
+     1,
+     null,
+     "Granger Guildmage"
+    ],
+    [
+     1,
+     null,
+     "Hivis of the Scale"
+    ],
+    [
+     1,
+     null,
+     "Jungle Wurm"
+    ],
+    [
+     2,
+     null,
+     "Quirion Elves"
+    ],
+    [
+     1,
+     null,
+     "Raging Spirit"
+    ],
+    [
+     1,
+     null,
+     "Skulking Ghost"
+    ],
+    [
+     1,
+     null,
+     "Stalking Tiger"
+    ],
+    [
+     1,
+     null,
+     "Subterranean Spirit"
+    ],
+    [
+     1,
+     null,
+     "Urborg Panther"
+    ],
+    [
+     1,
+     null,
+     "Soul Rend"
+    ],
+    [
+     1,
+     "e75ba79f-4cc2-4ede-8641-559ab94e7e36",
+     "Drain Life"
+    ],
+    [
+     1,
+     null,
+     "Kaervek's Purge"
+    ],
+    [
+     2,
+     null,
+     "Spitting Earth"
+    ],
+    [
+     1,
+     null,
+     "Unyaro Bee Sting"
+    ],
+    [
+     1,
+     null,
+     "Armor of Thorns"
+    ],
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     5,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1996_Pro_Tour_Atlanta/Day_1_decks#Terry_Borer",
+   "note": "Listed on the source's Day 1 decks page; may not be the exact Top 8 deck.",
+   "n_main": 41,
+   "n_side": 0,
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "terry-borer"
+  },
+  {
+   "player": "Mike Long",
+   "placing": 6,
+   "archetype": "sealed",
+   "format": "Day 1 decks",
+   "title": "Mike Long's sealed deck",
+   "main": [
+    [
+     2,
+     null,
+     "Breathstealer"
+    ],
+    [
+     1,
+     null,
+     "Burning Shield Askari"
+    ],
+    [
+     1,
+     null,
+     "Cadaverous Knight"
+    ],
+    [
+     1,
+     null,
+     "Crimson Roc"
+    ],
+    [
+     1,
+     null,
+     "Crystal Golem"
+    ],
+    [
+     1,
+     null,
+     "Ekundu Cyclops"
+    ],
+    [
+     1,
+     null,
+     "Raging Spirit"
+    ],
+    [
+     1,
+     null,
+     "Ravenous Vampire"
+    ],
+    [
+     1,
+     null,
+     "Reckless Embermage"
+    ],
+    [
+     1,
+     null,
+     "Shadow Guildmage"
+    ],
+    [
+     1,
+     null,
+     "Talruum Minotaur"
+    ],
+    [
+     1,
+     null,
+     "Viashino Warrior"
+    ],
+    [
+     1,
+     null,
+     "Chaos Charm"
+    ],
+    [
+     1,
+     "0df450be-9bd2-45be-ae59-fa8d19f6a391",
+     "Dark Banishing"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     null,
+     "Soul Rend"
+    ],
+    [
+     1,
+     "e75ba79f-4cc2-4ede-8641-559ab94e7e36",
+     "Drain Life"
+    ],
+    [
+     1,
+     null,
+     "Spitting Earth"
+    ],
+    [
+     1,
+     null,
+     "Torrent of Lava"
+    ],
+    [
+     1,
+     null,
+     "Chariot of the Sun"
+    ],
+    [
+     2,
+     null,
+     "Pacifism"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1996_Pro_Tour_Atlanta/Day_1_decks#Mike_Long",
+   "note": "Listed on the source's Day 1 decks page; may not be the exact Top 8 deck.",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "mike-long"
+  },
+  {
+   "player": "Chris Pikula",
+   "placing": 7,
+   "archetype": "Chris Pikula",
+   "format": "Day 1 decks",
+   "title": "Chris Pikula",
+   "main": [
+    [
+     1,
+     null,
+     "Azimaet Drake"
+    ],
+    [
+     1,
+     null,
+     "Daring Apprentice"
+    ],
+    [
+     2,
+     null,
+     "Granger Guildmage"
+    ],
+    [
+     1,
+     null,
+     "Harmattan Efreet"
+    ],
+    [
+     1,
+     null,
+     "Jungle Patrol"
+    ],
+    [
+     1,
+     null,
+     "Jungle Wurm"
+    ],
+    [
+     1,
+     null,
+     "Raging Spirit"
+    ],
+    [
+     1,
+     null,
+     "Sandbar Crocodile"
+    ],
+    [
+     1,
+     null,
+     "Searing Spear Askari"
+    ],
+    [
+     1,
+     null,
+     "Talruum Minotaur"
+    ],
+    [
+     1,
+     null,
+     "Vaporous Djinn"
+    ],
+    [
+     1,
+     null,
+     "Village Elder"
+    ],
+    [
+     1,
+     null,
+     "Chaos Charm"
+    ],
+    [
+     1,
+     null,
+     "Dissipate"
+    ],
+    [
+     1,
+     "ff8fae94-3a34-4bc6-aaa2-7ab7d2e2d0dd",
+     "Flare"
+    ],
+    [
+     1,
+     "39412e6d-2837-4729-abf9-e64a5ba87e40",
+     "Power Sink"
+    ],
+    [
+     1,
+     null,
+     "Hammer of Bogardan"
+    ],
+    [
+     1,
+     null,
+     "Kaervek's Torch"
+    ],
+    [
+     1,
+     null,
+     "Unyaro Bee Sting"
+    ],
+    [
+     1,
+     null,
+     "Chariot of the Sun"
+    ],
+    [
+     1,
+     null,
+     "Mangara's Tome"
+    ],
+    [
+     1,
+     null,
+     "Soar"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1996_Pro_Tour_Atlanta/Day_1_decks#Chris_Pikula",
+   "note": "Listed on the source's Day 1 decks page; may not be the exact Top 8 deck.",
+   "n_main": 23,
+   "n_side": 0,
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "chris-pikula"
+  },
+  {
+   "player": "Matthew Vienneau",
+   "placing": 8,
+   "archetype": "sealed",
+   "format": "Day 1 decks",
+   "title": "Matthew Vienneau's sealed deck",
+   "main": [
+    [
+     1,
+     null,
+     "Crash of Rhinos"
+    ],
+    [
+     1,
+     null,
+     "Dream Fighter"
+    ],
+    [
+     1,
+     null,
+     "Giant Mantis"
+    ],
+    [
+     1,
+     null,
+     "Gibbering Hyenas"
+    ],
+    [
+     1,
+     null,
+     "Goblin Scouts"
+    ],
+    [
+     1,
+     null,
+     "Jungle Troll"
+    ],
+    [
+     1,
+     null,
+     "Jungle Wurm"
+    ],
+    [
+     1,
+     null,
+     "Searing Spear Askari"
+    ],
+    [
+     1,
+     null,
+     "Talruum Minotaur"
+    ],
+    [
+     1,
+     null,
+     "Wall of Roots"
+    ],
+    [
+     1,
+     "dc4a4996-108a-4aac-850f-2d9f76403446",
+     "Boomerang"
+    ],
+    [
+     1,
+     null,
+     "Chaos Charm"
+    ],
+    [
+     1,
+     null,
+     "Cinder Cloud"
+    ],
+    [
+     1,
+     null,
+     "Dissipate"
+    ],
+    [
+     1,
+     "ff8fae94-3a34-4bc6-aaa2-7ab7d2e2d0dd",
+     "Flare"
+    ],
+    [
+     1,
+     "27e9db49-7af7-4bef-ad4c-bf5dfb92030d",
+     "Fog"
+    ],
+    [
+     1,
+     "39412e6d-2837-4729-abf9-e64a5ba87e40",
+     "Power Sink"
+    ],
+    [
+     1,
+     "adf41d29-403d-4936-9689-3148d103e700",
+     "Ray of Command"
+    ],
+    [
+     1,
+     null,
+     "Grinning Totem"
+    ],
+    [
+     1,
+     null,
+     "Moss Diamond"
+    ],
+    [
+     1,
+     null,
+     "Armor of Thorns"
+    ],
+    [
+     1,
+     null,
+     "Barbed Foliage"
+    ],
+    [
+     1,
+     null,
+     "Thirst"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1996_Pro_Tour_Atlanta/Day_1_decks#Matthew_Vienneau",
+   "note": "Listed on the source's Day 1 decks page; may not be the exact Top 8 deck.",
+   "n_main": 40,
+   "n_side": 0,
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "matthew-vienneau"
+  }
+ ],
+ "unmatched_decks": [
+  "Aaron Sounders",
+  "Louis Beryl",
+  "Mark Chalice",
+  "Scott Johns",
+  "Mark Justice",
+  "Preston Poulter",
+  "Mario Robaina",
+  "Dave Lyon",
+  "Mike Reinking",
+  "Chris Stelzer",
+  "Kevin Stelzer",
+  "Jeff Sternal",
+  "Darwin Kastle",
+  "Frank Adler",
+  "Jason Gordon",
+  "Louis Beryl",
+  "David Lively",
+  "Trevor Blackwell"
+ ],
+ "unresolved": [
+  "Afterlife",
+  "Alarum",
+  "Aleatory",
+  "Amber Prison",
+  "Armor of Thorns",
+  "Azimaet Drake",
+  "Bad River",
+  "Barbed Foliage",
+  "Barreling Attack",
+  "Basalt Golem",
+  "Bay Falcon",
+  "Benevolent Unicorn",
+  "Benthic Djinn",
+  "Blighted Shaman",
+  "Blistering Barrier",
+  "Bone Harvest",
+  "Breathstealer",
+  "Builder's Bane",
+  "Burning Palm Efreet",
+  "Burning Shield Askari",
+  "Cadaverous Knight",
+  "Canopy Dragon",
+  "Cerulean Wyvern",
+  "Chaos Charm",
+  "Charcoal Diamond",
+  "Chariot of the Sun",
+  "Cinder Cloud",
+  "Crash of Rhinos",
+  "Crimson Roc",
+  "Crystal Golem",
+  "Daring Apprentice",
+  "Dazzling Beauty",
+  "Delirium",
+  "Dirtwater Wraith",
+  "Dissipate",
+  "Dread Specter",
+  "Dream Cache",
+  "Dream Fighter",
+  "Dwarven Nomad",
+  "Ekundu Cyclops",
+  "Ekundu Griffin",
+  "Enfeeblement",
+  "Femeref Archers",
+  "Femeref Scouts",
+  "Feral Shadow",
+  "Fetid Horror",
+  "Fire Diamond",
+  "Flame Elemental",
+  "Giant Mantis",
+  "Giant Melting",
+  "Gibbering Hyenas",
+  "Goblin Scouts",
+  "Goblin Tinkerer",
+  "Granger Guildmage",
+  "Grasslands",
+  "Grave Servitude",
+  "Gravebane Zombie",
+  "Grinning Totem",
+  "Hammer of Bogardan",
+  "Harmattan Efreet",
+  "Haunting Apparition",
+  "Hivis of the Scale",
+  "Igneous Golem",
+  "Jolt",
+  "Jungle Patrol",
+  "Jungle Troll",
+  "Jungle Wurm",
+  "Kaervek's Purge",
+  "Kaervek's Torch",
+  "Kaervek’s Purge",
+  "Kaervek’s Torch",
+  "Kukemssa Serpent",
+  "Lightning Reflexes",
+  "Locust Swarm",
+  "Mangara's Tome",
+  "Merfolk Raiders",
+  "Merfolk Seer",
+  "Moss Diamond",
+  "Mountain Valley",
+  "Mtenda Herder",
+  "Mtenda Lion",
+  "Nettletooth Djinn",
+  "Pacifism",
+  "Patagia Golem",
+  "Phyrexian Vault",
+  "Preferred Selection",
+  "Pyric Salamander",
+  "Quirion Elves",
+  "Raging Spirit",
+  "Ravenous Vampire",
+  "Reality Ripple",
+  "Reckless Embermage",
+  "Restless Dead",
+  "Rocky Tar Pit",
+  "Sandbar Crocodile",
+  "Savage Twister",
+  "Sealed Fate",
+  "Searing Spear Askari",
+  "Seedling Charm",
+  "Sewer Rats",
+  "Shadow Guildmage",
+  "Shauku's Minion",
+  "Skulking Ghost",
+  "Soar",
+  "Soul Rend",
+  "Soulshriek",
+  "Spitting Earth",
+  "Stalking Tiger",
+  "Stupor",
+  "Subterranean Spirit",
+  "Suq'Ata Firewalker",
+  "Talruum Minotaur",
+  "Teferi's Drake",
+  "Teferi's Isle",
+  "Telim'Tor",
+  "Telim'Tor's Darts",
+  "Teremko Griffin",
+  "Thirst",
+  "Tidal Wave",
+  "Torrent of Lava",
+  "Tranquil Domain",
+  "Tropical Storm",
+  "Uktabi Faerie",
+  "Unseen Walker",
+  "Unyaro Bee Sting",
+  "Unyaro Griffin",
+  "Urborg Panther",
+  "Vaporous Djinn",
+  "Viashino Warrior",
+  "Village Elder",
+  "Volcanic Dragon",
+  "Volcanic Geyser",
+  "Wall of Resistance",
+  "Wall of Roots",
+  "Walls of Mist",
+  "Wild Elephant",
+  "Wildfire Emissary",
+  "Windreaper Falcon",
+  "Withering Boon",
+  "Zhalfirin Knight",
+  "Zuberi, Golden Feather"
+ ],
+ "fuzzy": {
+  "Adarkar Unicom": "Adarkar Unicorn",
+  "Dark Banishinmg": "Dark Banishing",
+  "Dream of the Dead": "Dreams of the Dead",
+  "Evervate": "Enervate",
+  "Ice Berg": "Iceberg",
+  "Lapis Lauli Talisman": "Lapis Lazuli Talisman",
+  "Lim-Dal's Hex": "Lim-Dûl's Hex",
+  "Venemous Breath": "Venomous Breath"
+ }
+}

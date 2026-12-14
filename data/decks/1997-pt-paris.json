@@ -1,0 +1,1163 @@
+{
+ "event_id": "1997-pt-paris",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Mike Long",
+   "archetype": "ProsBloom",
+   "refs": [
+    {
+     "page": "1997 Pro Tour Paris/Block decks",
+     "anchor": "Mike Long",
+     "label": "ProsBloom"
+    }
+   ]
+  },
+  {
+   "place": 2,
+   "player": "Mark Justice",
+   "archetype": "Black/Red Aggro",
+   "refs": [
+    {
+     "page": "1997 Pro Tour Paris/Block decks",
+     "anchor": "Mark Justice",
+     "label": "Black/Red Aggro"
+    }
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Darwin Kastle",
+   "archetype": "Blue/Red Tempo",
+   "refs": []
+  },
+  {
+   "place": 4,
+   "player": "Henning Rimkus",
+   "archetype": "ProsBloom",
+   "refs": [
+    {
+     "page": "1997 Pro Tour Paris/Block decks",
+     "anchor": "Henning Rimkus",
+     "label": "ProsBloom"
+    }
+   ]
+  },
+  {
+   "place": 5,
+   "player": "Sturla Bingen",
+   "archetype": "ProsBloom",
+   "refs": [
+    {
+     "page": "1997 Pro Tour Paris/Block decks",
+     "anchor": "Sturla Bingen",
+     "label": "ProsBloom"
+    }
+   ]
+  },
+  {
+   "place": 6,
+   "player": "Paul Ferker",
+   "archetype": "Monored Aggro",
+   "refs": [
+    {
+     "page": "1997 Pro Tour Paris/Block decks",
+     "anchor": "Paul Ferker",
+     "label": "Monored Aggro"
+    }
+   ]
+  },
+  {
+   "place": 7,
+   "player": "Jason Gordon",
+   "archetype": "Monoblue Tempo",
+   "refs": [
+    {
+     "page": "1997 Pro Tour Paris/Block decks",
+     "anchor": "Jason Gordon",
+     "label": "Monoblue Tempo"
+    }
+   ]
+  },
+  {
+   "place": 8,
+   "player": "Jason Zila",
+   "archetype": "3 Color Black",
+   "refs": [
+    {
+     "page": "1997 Pro Tour Paris/Block decks",
+     "anchor": "Jason Zila",
+     "label": "3 Color Black"
+    }
+   ]
+  }
+ ],
+ "decks": [
+  {
+   "player": "Mike Long",
+   "placing": 1,
+   "archetype": "ProsBloom",
+   "format": "Block decks",
+   "title": "Mike Long's ''Wishing Well'' deck",
+   "main": [
+    [
+     1,
+     "904b3db5-70bc-4d49-9887-f504aff8666f",
+     "Emerald Charm"
+    ],
+    [
+     4,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     2,
+     "bbfb3e4a-b389-4391-8141-13b68c0ef2e0",
+     "Memory Lapse"
+    ],
+    [
+     1,
+     "39412e6d-2837-4729-abf9-e64a5ba87e40",
+     "Power Sink"
+    ],
+    [
+     1,
+     "6b3110a5-fd38-4d09-9073-c8a6f3f17840",
+     "Three Wishes"
+    ],
+    [
+     4,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ],
+    [
+     1,
+     "e75ba79f-4cc2-4ede-8641-559ab94e7e36",
+     "Drain Life"
+    ],
+    [
+     1,
+     "8a922366-ee2a-4ddb-a904-683dcf4f191a",
+     "Elven Cache"
+    ],
+    [
+     4,
+     "4372205f-45e6-49c7-b1fd-13a41e20d4de",
+     "Infernal Contract"
+    ],
+    [
+     4,
+     "69acaa6f-3ba2-420c-9069-02958f844121",
+     "Natural Balance"
+    ],
+    [
+     4,
+     "c586312d-d04a-4bfb-bbb2-b41186ca178e",
+     "Prosperity"
+    ],
+    [
+     4,
+     "fbb0f73b-5e30-4632-99c1-e49582e41f8d",
+     "Cadaverous Bloom"
+    ],
+    [
+     4,
+     "620d0572-6d22-43e2-83a9-000e605c8a2b",
+     "Squandered Resources"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "259fc423-d078-4668-9e95-8c1a0d2e49ba",
+     "Bad River"
+    ],
+    [
+     4,
+     "76c33d54-ce55-400e-bec5-79d33a5a20fb",
+     "Undiscovered Paradise"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "671458ac-7441-4332-9e59-a42ec8b62f31",
+     "City of Solitude"
+    ],
+    [
+     4,
+     "53cc4b93-538d-4193-8bbb-5b73d3ce9d79",
+     "Elephant Grass"
+    ],
+    [
+     1,
+     "8a922366-ee2a-4ddb-a904-683dcf4f191a",
+     "Elven Cache"
+    ],
+    [
+     3,
+     "904b3db5-70bc-4d49-9887-f504aff8666f",
+     "Emerald Charm"
+    ],
+    [
+     1,
+     "bbfb3e4a-b389-4391-8141-13b68c0ef2e0",
+     "Memory Lapse"
+    ],
+    [
+     1,
+     "39412e6d-2837-4729-abf9-e64a5ba87e40",
+     "Power Sink"
+    ],
+    [
+     2,
+     "3a21a6ae-b2f2-4f0c-acfd-5f3e8d63fd2f",
+     "Wall of Roots"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Paris/Block_decks#Mike_Long",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "combo",
+   "family_source": "keyword",
+   "player_id": "mike-long"
+  },
+  {
+   "player": "Mark Justice",
+   "placing": 2,
+   "archetype": "Black/Red Aggro",
+   "format": "Block decks",
+   "title": "Mark Justice's ''Voodoo'' deck",
+   "main": [
+    [
+     4,
+     "4956008e-d912-48ba-9b82-176258281060",
+     "Fallen Askari"
+    ],
+    [
+     3,
+     "cdda63d7-e3ea-455c-b7d4-c6cfdda2703c",
+     "Shadow Guildmage"
+    ],
+    [
+     4,
+     "c5661500-c48f-4f6d-bbe7-c8bd7118d862",
+     "Talruum Minotaur"
+    ],
+    [
+     4,
+     "cbfccfc0-3117-4ca0-b7ce-8e2d67ec49ab",
+     "Viashino Sandstalker"
+    ],
+    [
+     4,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "9dd7f27a-e862-47d7-9158-034cf4d353b8",
+     "Fireblast"
+    ],
+    [
+     4,
+     "68413337-ddb9-46f8-8c8e-f3d2d672c652",
+     "Coercion"
+    ],
+    [
+     1,
+     "3089bdd7-87e6-4d0e-ad98-c32e6f861c30",
+     "Hammer of Bogardan"
+    ],
+    [
+     1,
+     "7d69be1e-701a-4bcb-a83e-38b4174f7828",
+     "Kaervek's Spite"
+    ],
+    [
+     3,
+     "c629feae-084c-452f-9c09-4b9716331498",
+     "Kaervek's Torch"
+    ],
+    [
+     1,
+     "699b192c-f3f2-4ac5-9ca9-e35bcf08ad8a",
+     "Necromancy"
+    ],
+    [
+     1,
+     "c19e3560-d304-4d91-aa2a-463d7dbb35bb",
+     "Stupor"
+    ],
+    [
+     1,
+     "12236231-7c6e-4edc-87dc-737115843185",
+     "Snake Basket"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     10,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "8709b5b1-ef9e-45b2-bf4f-ef4c4d613dcd",
+     "Rocky Tar Pit"
+    ],
+    [
+     2,
+     "ef2bb4fa-f292-4d19-aaa4-cfbe445caf45",
+     "Quicksand"
+    ],
+    [
+     1,
+     "76c33d54-ce55-400e-bec5-79d33a5a20fb",
+     "Undiscovered Paradise"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b3488947-7142-4e6c-9c92-2728469b3ad9",
+     "Elkin Lair"
+    ],
+    [
+     3,
+     "8866272d-89cb-478c-82ae-20e1d510eab7",
+     "Funeral Charm"
+    ],
+    [
+     1,
+     "699b192c-f3f2-4ac5-9ca9-e35bcf08ad8a",
+     "Necromancy"
+    ],
+    [
+     4,
+     "d40adf5d-5edf-48a0-98f3-fcdbf1b5f25c",
+     "Nekrataal"
+    ],
+    [
+     3,
+     "c19e3560-d304-4d91-aa2a-463d7dbb35bb",
+     "Stupor"
+    ],
+    [
+     3,
+     "f467ec85-ffe2-4963-82e0-509a7873fd63",
+     "Torrent of Lava"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Paris/Block_decks#Mark_Justice",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "mark-justice"
+  },
+  {
+   "player": "Darwin Kastle",
+   "placing": 3,
+   "archetype": "Blue/Red Tempo",
+   "format": "Block decks",
+   "title": "Darwin Kastle's ''Sumu'' deck",
+   "main": [
+    [
+     4,
+     "0b751cc7-3a19-4207-9e64-83e18d279588",
+     "Cloud Elemental"
+    ],
+    [
+     4,
+     "c21d3360-8be0-477e-a592-7e64a76570d3",
+     "Frenetic Efreet"
+    ],
+    [
+     4,
+     "a6a8861c-b6fe-45a6-86e4-9160c36362ff",
+     "Goblin Elite Infantry"
+    ],
+    [
+     4,
+     "67a3541c-8408-40c8-b44f-90035b860f57",
+     "Man-o'-War"
+    ],
+    [
+     4,
+     "f348b326-8a73-4df9-8faf-e271a36ce373",
+     "Suq'Ata Lancer"
+    ],
+    [
+     2,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ],
+    [
+     4,
+     "9dd7f27a-e862-47d7-9158-034cf4d353b8",
+     "Fireblast"
+    ],
+    [
+     4,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "bbfb3e4a-b389-4391-8141-13b68c0ef2e0",
+     "Memory Lapse"
+    ],
+    [
+     4,
+     "c629feae-084c-452f-9c09-4b9716331498",
+     "Kaervek's Torch"
+    ],
+    [
+     10,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     14,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "814adb99-6100-4c36-96d9-763bc20dca5d",
+     "Builder's Bane"
+    ],
+    [
+     2,
+     "b81e5dbd-47a5-4994-91b7-e2a50c8e098d",
+     "Chaos Charm"
+    ],
+    [
+     2,
+     "0935377b-384f-4e4c-9fbb-8d2a7d5dc280",
+     "Dwarven Miner"
+    ],
+    [
+     1,
+     "8d0adc5c-3fdd-4e22-b783-5651f8e57b65",
+     "Final Fortune"
+    ],
+    [
+     2,
+     "e9893534-3d05-42c2-93ff-f28ffae89aa3",
+     "Knight of the Mists"
+    ],
+    [
+     2,
+     "bba30360-c54a-4906-8b2e-84bb1209c43d",
+     "Mind Harness"
+    ],
+    [
+     2,
+     "adf41d29-403d-4936-9689-3148d103e700",
+     "Ray of Command"
+    ],
+    [
+     1,
+     "0f9b78ca-1556-4157-a91c-55276fd78127",
+     "Sand Golem"
+    ],
+    [
+     2,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Paris/Block_decks#Darwin_Kastle",
+   "n_main": 62,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "tempo",
+   "family_source": "keyword",
+   "player_id": "darwin-kastle"
+  },
+  {
+   "player": "Henning Rimkus",
+   "placing": 4,
+   "archetype": "ProsBloom",
+   "format": "Block decks",
+   "title": "Henning Rimkus's ProsBloom deck",
+   "main": [
+    [
+     2,
+     "3a21a6ae-b2f2-4f0c-acfd-5f3e8d63fd2f",
+     "Wall of Roots"
+    ],
+    [
+     2,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     3,
+     "fb81f95c-70f8-4eb7-8d15-15d0ae23ec03",
+     "Mystical Tutor"
+    ],
+    [
+     4,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ],
+    [
+     3,
+     "e75ba79f-4cc2-4ede-8641-559ab94e7e36",
+     "Drain Life"
+    ],
+    [
+     4,
+     "4372205f-45e6-49c7-b1fd-13a41e20d4de",
+     "Infernal Contract"
+    ],
+    [
+     4,
+     "69acaa6f-3ba2-420c-9069-02958f844121",
+     "Natural Balance"
+    ],
+    [
+     4,
+     "c586312d-d04a-4bfb-bbb2-b41186ca178e",
+     "Prosperity"
+    ],
+    [
+     4,
+     "fbb0f73b-5e30-4632-99c1-e49582e41f8d",
+     "Cadaverous Bloom"
+    ],
+    [
+     2,
+     "671458ac-7441-4332-9e59-a42ec8b62f31",
+     "City of Solitude"
+    ],
+    [
+     4,
+     "620d0572-6d22-43e2-83a9-000e605c8a2b",
+     "Squandered Resources"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "76c33d54-ce55-400e-bec5-79d33a5a20fb",
+     "Undiscovered Paradise"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "671458ac-7441-4332-9e59-a42ec8b62f31",
+     "City of Solitude"
+    ],
+    [
+     3,
+     "68413337-ddb9-46f8-8c8e-f3d2d672c652",
+     "Coercion"
+    ],
+    [
+     3,
+     "53cc4b93-538d-4193-8bbb-5b73d3ce9d79",
+     "Elephant Grass"
+    ],
+    [
+     4,
+     "904b3db5-70bc-4d49-9887-f504aff8666f",
+     "Emerald Charm"
+    ],
+    [
+     1,
+     "bba30360-c54a-4906-8b2e-84bb1209c43d",
+     "Mind Harness"
+    ],
+    [
+     2,
+     "39412e6d-2837-4729-abf9-e64a5ba87e40",
+     "Power Sink"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Paris/Block_decks#Henning_Rimkus",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "combo",
+   "family_source": "keyword",
+   "player_id": "henning-rimkus"
+  },
+  {
+   "player": "Sturla Bingen",
+   "placing": 5,
+   "archetype": "ProsBloom",
+   "format": "Block decks",
+   "title": "Sturla Bingen's ProsBloom deck",
+   "main": [
+    [
+     3,
+     "3a21a6ae-b2f2-4f0c-acfd-5f3e8d63fd2f",
+     "Wall of Roots"
+    ],
+    [
+     3,
+     "fb81f95c-70f8-4eb7-8d15-15d0ae23ec03",
+     "Mystical Tutor"
+    ],
+    [
+     4,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ],
+    [
+     2,
+     "e75ba79f-4cc2-4ede-8641-559ab94e7e36",
+     "Drain Life"
+    ],
+    [
+     4,
+     "4372205f-45e6-49c7-b1fd-13a41e20d4de",
+     "Infernal Contract"
+    ],
+    [
+     4,
+     "69acaa6f-3ba2-420c-9069-02958f844121",
+     "Natural Balance"
+    ],
+    [
+     4,
+     "c586312d-d04a-4bfb-bbb2-b41186ca178e",
+     "Prosperity"
+    ],
+    [
+     4,
+     "fbb0f73b-5e30-4632-99c1-e49582e41f8d",
+     "Cadaverous Bloom"
+    ],
+    [
+     3,
+     "671458ac-7441-4332-9e59-a42ec8b62f31",
+     "City of Solitude"
+    ],
+    [
+     4,
+     "620d0572-6d22-43e2-83a9-000e605c8a2b",
+     "Squandered Resources"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "76c33d54-ce55-400e-bec5-79d33a5a20fb",
+     "Undiscovered Paradise"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "671458ac-7441-4332-9e59-a42ec8b62f31",
+     "City of Solitude"
+    ],
+    [
+     4,
+     "68413337-ddb9-46f8-8c8e-f3d2d672c652",
+     "Coercion"
+    ],
+    [
+     4,
+     "53cc4b93-538d-4193-8bbb-5b73d3ce9d79",
+     "Elephant Grass"
+    ],
+    [
+     1,
+     "8a922366-ee2a-4ddb-a904-683dcf4f191a",
+     "Elven Cache"
+    ],
+    [
+     3,
+     "904b3db5-70bc-4d49-9887-f504aff8666f",
+     "Emerald Charm"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "3a21a6ae-b2f2-4f0c-acfd-5f3e8d63fd2f",
+     "Wall of Roots"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Paris/Block_decks#Sturla_Bingen",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "combo",
+   "family_source": "keyword",
+   "player_id": "sturla-bingen"
+  },
+  {
+   "player": "Paul Ferker",
+   "placing": 6,
+   "archetype": "Monored Aggro",
+   "format": "Block decks",
+   "title": "Paul Ferker's ''Agression'' deck",
+   "main": [
+    [
+     2,
+     "0935377b-384f-4e4c-9fbb-8d2a7d5dc280",
+     "Dwarven Miner"
+    ],
+    [
+     3,
+     "a9277df9-1417-45bc-bebf-d9a7595f54c9",
+     "Goblin Soothsayer"
+    ],
+    [
+     3,
+     "0afc2d2f-4fdb-440f-9c35-45bf103c0437",
+     "Goblin Tinkerer"
+    ],
+    [
+     4,
+     "97417270-e525-4261-b7d9-0dde3360e666",
+     "Keeper of Kookus"
+    ],
+    [
+     1,
+     "d3c68573-95b1-4db5-bbea-363b86f713c1",
+     "Searing Spear Askari"
+    ],
+    [
+     4,
+     "f348b326-8a73-4df9-8faf-e271a36ce373",
+     "Suq'Ata Lancer"
+    ],
+    [
+     1,
+     "c5661500-c48f-4f6d-bbe7-c8bd7118d862",
+     "Talruum Minotaur"
+    ],
+    [
+     3,
+     "cbfccfc0-3117-4ca0-b7ce-8e2d67ec49ab",
+     "Viashino Sandstalker"
+    ],
+    [
+     1,
+     "8d0adc5c-3fdd-4e22-b783-5651f8e57b65",
+     "Final Fortune"
+    ],
+    [
+     4,
+     "9dd7f27a-e862-47d7-9158-034cf4d353b8",
+     "Fireblast"
+    ],
+    [
+     4,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "3089bdd7-87e6-4d0e-ad98-c32e6f861c30",
+     "Hammer of Bogardan"
+    ],
+    [
+     3,
+     "c629feae-084c-452f-9c09-4b9716331498",
+     "Kaervek's Torch"
+    ],
+    [
+     19,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "ef2bb4fa-f292-4d19-aaa4-cfbe445caf45",
+     "Quicksand"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "72586a7a-3c73-4012-8664-1db0f268eb60",
+     "Bogardan Phoenix"
+    ],
+    [
+     1,
+     "814adb99-6100-4c36-96d9-763bc20dca5d",
+     "Builder's Bane"
+    ],
+    [
+     2,
+     "0f9b78ca-1556-4157-a91c-55276fd78127",
+     "Sand Golem"
+    ],
+    [
+     2,
+     "58917163-584d-4c74-8243-f56c5d4b49e7",
+     "Subterranean Spirit"
+    ],
+    [
+     2,
+     "4281a153-665b-44cf-bcff-9cf88c14c2b5",
+     "Tremor"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Paris/Block_decks#Paul_Ferker",
+   "n_main": 60,
+   "n_side": 9,
+   "fidelity": "partial",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "paul-ferker"
+  },
+  {
+   "player": "Jason Gordon",
+   "placing": 7,
+   "archetype": "Monoblue Tempo",
+   "format": "Block decks",
+   "title": "Jason Gordon's ''BigBlue'' deck",
+   "main": [
+    [
+     4,
+     "0b751cc7-3a19-4207-9e64-83e18d279588",
+     "Cloud Elemental"
+    ],
+    [
+     3,
+     "f5a85674-fd09-42d8-bba7-5656be25fcea",
+     "Floodgate"
+    ],
+    [
+     4,
+     "67a3541c-8408-40c8-b44f-90035b860f57",
+     "Man-o'-War"
+    ],
+    [
+     4,
+     "050dac46-9ba0-4b8a-b61b-1c7ec6f3723a",
+     "Waterspout Djinn"
+    ],
+    [
+     4,
+     "dc4a4996-108a-4aac-850f-2d9f76403446",
+     "Boomerang"
+    ],
+    [
+     2,
+     "ee3d1f44-e0ca-4ce9-be76-4b675a115156",
+     "Desertion"
+    ],
+    [
+     4,
+     "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
+     "Dissipate"
+    ],
+    [
+     3,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     4,
+     "bbfb3e4a-b389-4391-8141-13b68c0ef2e0",
+     "Memory Lapse"
+    ],
+    [
+     2,
+     "12236231-7c6e-4edc-87dc-737115843185",
+     "Snake Basket"
+    ],
+    [
+     1,
+     "01fd889f-1839-44b9-b936-0e62c8f8a730",
+     "Flooded Shoreline"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     16,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "9043d8d5-b38a-406f-a44c-49f579c644f0",
+     "Flood Plain"
+    ],
+    [
+     4,
+     "ef2bb4fa-f292-4d19-aaa4-cfbe445caf45",
+     "Quicksand"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     3,
+     "66805334-1015-4b41-ba9b-116de94b0744",
+     "Honorable Passage"
+    ],
+    [
+     4,
+     "bba30360-c54a-4906-8b2e-84bb1209c43d",
+     "Mind Harness"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "39412e6d-2837-4729-abf9-e64a5ba87e40",
+     "Power Sink"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Paris/Block_decks#Jason_Gordon",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "tempo",
+   "family_source": "keyword",
+   "player_id": "jason-gordon"
+  },
+  {
+   "player": "Jason Zila",
+   "placing": 8,
+   "archetype": "3 Color Black",
+   "format": "Block decks",
+   "title": "Jason Zila's ''3 Color Black'' deck",
+   "main": [
+    [
+     3,
+     "250a027f-2b3e-4eaf-899a-a9da8be20070",
+     "Cadaverous Knight"
+    ],
+    [
+     1,
+     "6732a587-e3cc-4c30-9267-f8949dd8724a",
+     "Necrosavant"
+    ],
+    [
+     4,
+     "d40adf5d-5edf-48a0-98f3-fcdbf1b5f25c",
+     "Nekrataal"
+    ],
+    [
+     3,
+     "cdda63d7-e3ea-455c-b7d4-c6cfdda2703c",
+     "Shadow Guildmage"
+    ],
+    [
+     3,
+     "cd97f8b4-e751-4b52-987b-a442aef57809",
+     "Skulking Ghost"
+    ],
+    [
+     3,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     4,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     3,
+     "39412e6d-2837-4729-abf9-e64a5ba87e40",
+     "Power Sink"
+    ],
+    [
+     1,
+     "68413337-ddb9-46f8-8c8e-f3d2d672c652",
+     "Coercion"
+    ],
+    [
+     2,
+     "c629feae-084c-452f-9c09-4b9716331498",
+     "Kaervek's Torch"
+    ],
+    [
+     4,
+     "c19e3560-d304-4d91-aa2a-463d7dbb35bb",
+     "Stupor"
+    ],
+    [
+     2,
+     "1c69fdcf-ba87-480a-88df-70aa4ec9fff0",
+     "Amber Prison"
+    ],
+    [
+     1,
+     "12236231-7c6e-4edc-87dc-737115843185",
+     "Snake Basket"
+    ],
+    [
+     2,
+     "699b192c-f3f2-4ac5-9ca9-e35bcf08ad8a",
+     "Necromancy"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "259fc423-d078-4668-9e95-8c1a0d2e49ba",
+     "Bad River"
+    ],
+    [
+     3,
+     "8709b5b1-ef9e-45b2-bf4f-ef4c4d613dcd",
+     "Rocky Tar Pit"
+    ],
+    [
+     2,
+     "76c33d54-ce55-400e-bec5-79d33a5a20fb",
+     "Undiscovered Paradise"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "68413337-ddb9-46f8-8c8e-f3d2d672c652",
+     "Coercion"
+    ],
+    [
+     2,
+     "104095ed-55e3-408e-bf70-4fe06bb16d2f",
+     "Crypt Rats"
+    ],
+    [
+     2,
+     "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
+     "Dissipate"
+    ],
+    [
+     2,
+     "bbfb3e4a-b389-4391-8141-13b68c0ef2e0",
+     "Memory Lapse"
+    ],
+    [
+     3,
+     "bba30360-c54a-4906-8b2e-84bb1209c43d",
+     "Mind Harness"
+    ],
+    [
+     1,
+     "6732a587-e3cc-4c30-9267-f8949dd8724a",
+     "Necrosavant"
+    ],
+    [
+     1,
+     "39412e6d-2837-4729-abf9-e64a5ba87e40",
+     "Power Sink"
+    ],
+    [
+     1,
+     "0b2e7c1a-dc07-4138-a560-dc80fa723860",
+     "Rock Slide"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Paris/Block_decks#Jason_Zila",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "jason-zila"
+  }
+ ],
+ "unmatched_decks": [
+  "Stephen Edney",
+  "Chris Pikula",
+  "Daniel Brickwell",
+  "Daniel Brickwell"
+ ],
+ "unresolved": [],
+ "fuzzy": {
+  "Kaervak's Torch": "Kaervek's Torch",
+  "Neckrataal": "Nekrataal",
+  "Rocky Tarpit": "Rocky Tar Pit",
+  "Suqa'tar Lancers": "Suq'Ata Lancer",
+  "Wildifre Emissary": "Wildfire Emissary"
+ }
+}

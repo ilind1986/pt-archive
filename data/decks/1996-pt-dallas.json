@@ -1,0 +1,1213 @@
+{
+ "event_id": "1996-pt-dallas",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Paul McCabe",
+   "archetype": "Monoblack Necropotence",
+   "refs": [
+    {
+     "page": "1996 Pro Tour Dallas/Standard decks",
+     "anchor": "Paul McCabe",
+     "label": "Monoblack Necropotence"
+    }
+   ]
+  },
+  {
+   "place": 2,
+   "player": "Jason Zila",
+   "archetype": "Blue White Prison",
+   "refs": [
+    {
+     "page": "1996 Pro Tour Dallas/Standard decks",
+     "anchor": "Jason Zila",
+     "label": "Blue White Prison"
+    }
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Brian Hacker",
+   "archetype": "Monoblack Aggro",
+   "refs": [
+    {
+     "page": "1996 Pro Tour Dallas/Standard decks",
+     "anchor": "Brian Hacker",
+     "label": "Monoblack Aggro"
+    }
+   ]
+  },
+  {
+   "place": 4,
+   "player": "Chris Pikula",
+   "archetype": "Black Red Necropotence",
+   "refs": [
+    {
+     "page": "1996 Pro Tour Dallas/Standard decks",
+     "anchor": "Chris Pikula",
+     "label": "Black Red Necropotence"
+    }
+   ]
+  },
+  {
+   "place": 5,
+   "player": "George Baxter",
+   "archetype": "Monowhite Prison",
+   "refs": [
+    {
+     "page": "1996 Pro Tour Dallas/Standard decks",
+     "anchor": "Jeremy Baca and George Baxter",
+     "label": "Monowhite Prison"
+    }
+   ]
+  },
+  {
+   "place": 6,
+   "player": "Olle Råde",
+   "archetype": "Counter Hammer",
+   "refs": [
+    {
+     "page": "1996 Pro Tour Dallas/Standard decks",
+     "anchor": "Olle Råde",
+     "label": "Counter Hammer"
+    }
+   ]
+  },
+  {
+   "place": 7,
+   "player": "Robert Thornburg",
+   "archetype": "Monoblack Aggro"
+  },
+  {
+   "place": 8,
+   "player": "Peer Kröger",
+   "archetype": "White Weenie"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Paul McCabe",
+   "placing": 1,
+   "archetype": "Monoblack Necropotence",
+   "format": "Standard decks",
+   "title": "Paul McCabe's Necropotence Deck",
+   "main": [
+    [
+     4,
+     "759af941-f6a3-4726-91f2-9b1e4e55ea71",
+     "Hypnotic Specter"
+    ],
+    [
+     1,
+     "5eb29367-4ec3-4bd2-887e-13eeeecae8fa",
+     "Ihsan's Shade"
+    ],
+    [
+     2,
+     "749141aa-f6c4-4ad8-b146-406e68ae9b0b",
+     "Sengir Vampire"
+    ],
+    [
+     3,
+     "433e86ce-df04-4182-bb63-ad2607d67dbd",
+     "Contagion"
+    ],
+    [
+     4,
+     "53f7c868-b03e-4fc2-8dcf-a75bbfa3272b",
+     "Dark Ritual"
+    ],
+    [
+     2,
+     "9a1412db-45ad-46ea-8f12-a85d203113d8",
+     "Demonic Consultation"
+    ],
+    [
+     4,
+     "e75ba79f-4cc2-4ede-8641-559ab94e7e36",
+     "Drain Life"
+    ],
+    [
+     1,
+     "992d9a72-d34d-47d7-96fb-37f0efb515ef",
+     "Hymn to Tourach"
+    ],
+    [
+     2,
+     "5109aa76-ca40-44d1-abb4-5e7a23a2c274",
+     "Mind Warp"
+    ],
+    [
+     3,
+     "c19e3560-d304-4d91-aa2a-463d7dbb35bb",
+     "Stupor"
+    ],
+    [
+     1,
+     "d416a4ed-9f16-4a8b-8aee-03c630e1eb6c",
+     "Ivory Tower"
+    ],
+    [
+     4,
+     "96230edf-568a-47dd-b877-9d92aa58fac8",
+     "Nevinyrral's Disk"
+    ],
+    [
+     1,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     1,
+     "08cb8a30-9cb4-4517-bee5-8848aa60d1a2",
+     "Zuran Orb"
+    ],
+    [
+     4,
+     "94a844d2-0574-45a7-b347-e0e329767c42",
+     "Necropotence"
+    ],
+    [
+     18,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "bdf476e5-1d57-4b17-b45b-d52fd75aadeb",
+     "Lake of the Dead"
+    ],
+    [
+     2,
+     "5963e0ef-e0bc-4611-ad4f-813a4c0eacfb",
+     "Mishra's Factory"
+    ],
+    [
+     1,
+     "d21a89eb-7c5b-459a-acc7-12b20b13bf79",
+     "Strip Mine"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "433e86ce-df04-4182-bb63-ad2607d67dbd",
+     "Contagion"
+    ],
+    [
+     4,
+     "d0e6203b-cef2-470f-8c79-7b139290e2d5",
+     "Dystopia"
+    ],
+    [
+     3,
+     "dd821fca-79a0-48a9-b1cf-5a496bc04f65",
+     "Infernal Darkness"
+    ],
+    [
+     1,
+     "6048b9ac-7d5e-4486-a89a-30adb45aab27",
+     "Lodestone Bauble"
+    ],
+    [
+     1,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     1,
+     "063b0f5d-af27-4681-87b9-b553f6887061",
+     "Soul Burn"
+    ],
+    [
+     3,
+     "4d4fbb16-0421-4e9c-af9e-e2c12a11c4ed",
+     "Stench of Decay"
+    ],
+    [
+     1,
+     "c19e3560-d304-4d91-aa2a-463d7dbb35bb",
+     "Stupor"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1996_Pro_Tour_Dallas/Standard_decks#Paul_McCabe",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "paul-mccabe"
+  },
+  {
+   "player": "Jason Zila",
+   "placing": 2,
+   "archetype": "Blue White Prison",
+   "format": "Standard decks",
+   "title": "Jason Zila's Prison Deck",
+   "main": [
+    [
+     4,
+     "ab1cc360-b9de-48d9-9983-4dfe4a7d2a37",
+     "Arcane Denial"
+    ],
+    [
+     4,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "c5229c17-b7be-4b05-b683-f2277edc4849",
+     "Enlightened Tutor"
+    ],
+    [
+     1,
+     "fb81f95c-70f8-4eb7-8d15-15d0ae23ec03",
+     "Mystical Tutor"
+    ],
+    [
+     4,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     2,
+     "c9ed8b01-959a-47d6-891e-0abbdccf6e4f",
+     "Armageddon"
+    ],
+    [
+     1,
+     "17fa98cd-ed8f-483f-9525-7e989a82ebb2",
+     "Balance"
+    ],
+    [
+     3,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     1,
+     "de7839fb-7040-48ab-a6d4-d1952972943d",
+     "Black Vise"
+    ],
+    [
+     1,
+     "9b884dfd-59f4-45c0-bf1e-6ad9f5b58895",
+     "Feldon's Cane"
+    ],
+    [
+     4,
+     "3608f1f7-8dc5-4dd1-ae91-c830e1de9529",
+     "Icy Manipulator"
+    ],
+    [
+     3,
+     "910488bf-66ab-415e-973b-1262b2ab7454",
+     "Marble Diamond"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     1,
+     "2224b6e0-c5ff-45d0-84e3-83758c5fc99f",
+     "Sky Diamond"
+    ],
+    [
+     3,
+     "1dcbd583-3388-4b34-a7cd-131648aa6abd",
+     "Winter Orb"
+    ],
+    [
+     1,
+     "08cb8a30-9cb4-4517-bee5-8848aa60d1a2",
+     "Zuran Orb"
+    ],
+    [
+     1,
+     "d2d9ecea-7925-420e-98b9-2f87f41f387c",
+     "Land Tax"
+    ],
+    [
+     10,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "d5ad26cc-2bdb-46b7-b8bf-dd099d5fa09b",
+     "Adarkar Wastes"
+    ],
+    [
+     3,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     1,
+     "8b370db5-dfb9-4ea0-9017-bae3e767b041",
+     "Kjeldoran Outpost"
+    ],
+    [
+     1,
+     "d21a89eb-7c5b-459a-acc7-12b20b13bf79",
+     "Strip Mine"
+    ],
+    [
+     2,
+     "c6792d9f-8b74-43c4-814f-ba4adab2fdea",
+     "Thawing Glaciers"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "7a5a8414-4da4-4dd0-93ae-210d50f4d6f6",
+     "Circle of Protection: Black"
+    ],
+    [
+     3,
+     "231f8edb-4ea1-44be-8794-b76a31462dfc",
+     "Divine Offering"
+    ],
+    [
+     1,
+     "ed1e5d24-c8a8-48fe-a88f-1003ad432477",
+     "Hurkyl's Recall"
+    ],
+    [
+     2,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ],
+    [
+     2,
+     "8783a94a-d0b2-4291-a550-dbcf8e16bf4b",
+     "Jester's Cap"
+    ],
+    [
+     1,
+     "fac4da47-f0b2-4b57-9703-e0ed100d3499",
+     "Karma"
+    ],
+    [
+     1,
+     "8b370db5-dfb9-4ea0-9017-bae3e767b041",
+     "Kjeldoran Outpost"
+    ],
+    [
+     2,
+     "e0eaa43f-1c46-4299-9ecd-5f4a32d292cd",
+     "Political Trickery"
+    ],
+    [
+     1,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1996_Pro_Tour_Dallas/Standard_decks#Jason_Zila",
+   "n_main": 61,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "prison",
+   "family_source": "keyword",
+   "player_id": "jason-zila"
+  },
+  {
+   "player": "Brian Hacker",
+   "placing": 3,
+   "archetype": "Monoblack Aggro",
+   "format": "Standard decks",
+   "title": "Brain Hacker's Monoblack Aggro Deck",
+   "main": [
+    [
+     4,
+     "9456c5b6-946d-403a-8ed0-dff9f921d98c",
+     "Black Knight"
+    ],
+    [
+     3,
+     "7feba745-7d27-4225-bc9d-9b7a8692872d",
+     "Erg Raiders"
+    ],
+    [
+     4,
+     "759af941-f6a3-4726-91f2-9b1e4e55ea71",
+     "Hypnotic Specter"
+    ],
+    [
+     4,
+     "8cf57287-21b0-4194-8da3-62d00160234f",
+     "Knight of Stromgald"
+    ],
+    [
+     4,
+     "2f65f16f-c6c2-48f0-b556-63cf7d162000",
+     "Order of the Ebon Hand"
+    ],
+    [
+     2,
+     "433e86ce-df04-4182-bb63-ad2607d67dbd",
+     "Contagion"
+    ],
+    [
+     3,
+     "53f7c868-b03e-4fc2-8dcf-a75bbfa3272b",
+     "Dark Ritual"
+    ],
+    [
+     2,
+     "b81f041d-98db-4408-9472-c483e4a502bc",
+     "Terror"
+    ],
+    [
+     4,
+     "3bcb7436-f7d9-4bb0-81be-7a3db9d8329f",
+     "Choking Sands"
+    ],
+    [
+     1,
+     "e75ba79f-4cc2-4ede-8641-559ab94e7e36",
+     "Drain Life"
+    ],
+    [
+     1,
+     "992d9a72-d34d-47d7-96fb-37f0efb515ef",
+     "Hymn to Tourach"
+    ],
+    [
+     1,
+     "96230edf-568a-47dd-b877-9d92aa58fac8",
+     "Nevinyrral's Disk"
+    ],
+    [
+     4,
+     "fc5d3341-cbce-49e5-93cc-8add92479dca",
+     "Bad Moon"
+    ],
+    [
+     2,
+     "94a844d2-0574-45a7-b347-e0e329767c42",
+     "Necropotence"
+    ],
+    [
+     16,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "5963e0ef-e0bc-4611-ad4f-813a4c0eacfb",
+     "Mishra's Factory"
+    ],
+    [
+     1,
+     "d21a89eb-7c5b-459a-acc7-12b20b13bf79",
+     "Strip Mine"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "de7839fb-7040-48ab-a6d4-d1952972943d",
+     "Black Vise"
+    ],
+    [
+     2,
+     "433e86ce-df04-4182-bb63-ad2607d67dbd",
+     "Contagion"
+    ],
+    [
+     2,
+     "9a1412db-45ad-46ea-8f12-a85d203113d8",
+     "Demonic Consultation"
+    ],
+    [
+     4,
+     "d0e6203b-cef2-470f-8c79-7b139290e2d5",
+     "Dystopia"
+    ],
+    [
+     2,
+     "4d022f53-b1fb-4071-afcc-0af3214fe604",
+     "Gloom"
+    ],
+    [
+     2,
+     "dd821fca-79a0-48a9-b1cf-5a496bc04f65",
+     "Infernal Darkness"
+    ],
+    [
+     1,
+     "94a844d2-0574-45a7-b347-e0e329767c42",
+     "Necropotence"
+    ],
+    [
+     1,
+     "08cb8a30-9cb4-4517-bee5-8848aa60d1a2",
+     "Zuran Orb"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1996_Pro_Tour_Dallas/Standard_decks#Brian_Hacker",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "brian-hacker"
+  },
+  {
+   "player": "Chris Pikula",
+   "placing": 4,
+   "archetype": "Black Red Necropotence",
+   "format": "Standard decks",
+   "title": "Chris Pikula's ''Pikulapotence'' deck",
+   "main": [
+    [
+     4,
+     "9456c5b6-946d-403a-8ed0-dff9f921d98c",
+     "Black Knight"
+    ],
+    [
+     4,
+     "759af941-f6a3-4726-91f2-9b1e4e55ea71",
+     "Hypnotic Specter"
+    ],
+    [
+     2,
+     "8cf57287-21b0-4194-8da3-62d00160234f",
+     "Knight of Stromgald"
+    ],
+    [
+     4,
+     "2f65f16f-c6c2-48f0-b556-63cf7d162000",
+     "Order of the Ebon Hand"
+    ],
+    [
+     4,
+     "53f7c868-b03e-4fc2-8dcf-a75bbfa3272b",
+     "Dark Ritual"
+    ],
+    [
+     3,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     2,
+     "84d32e68-72b9-432d-a023-7bc6a26b8ad0",
+     "Shatter"
+    ],
+    [
+     3,
+     "e75ba79f-4cc2-4ede-8641-559ab94e7e36",
+     "Drain Life"
+    ],
+    [
+     1,
+     "aa7714b0-2bfb-458a-8ebf-37ec2c53383e",
+     "Fireball"
+    ],
+    [
+     1,
+     "992d9a72-d34d-47d7-96fb-37f0efb515ef",
+     "Hymn to Tourach"
+    ],
+    [
+     1,
+     "de7839fb-7040-48ab-a6d4-d1952972943d",
+     "Black Vise"
+    ],
+    [
+     3,
+     "94a844d2-0574-45a7-b347-e0e329767c42",
+     "Necropotence"
+    ],
+    [
+     1,
+     "08cb8a30-9cb4-4517-bee5-8848aa60d1a2",
+     "Zuran Orb"
+    ],
+    [
+     12,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     1,
+     "2ffb2647-60bb-4916-b919-cbcf18e5e424",
+     "Lava Tubes"
+    ],
+    [
+     1,
+     "d21a89eb-7c5b-459a-acc7-12b20b13bf79",
+     "Strip Mine"
+    ],
+    [
+     4,
+     "f5c38c01-4a40-469f-91a0-7479daf4e8e7",
+     "Sulfurous Springs"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "b91ed762-9232-4b77-abf4-97f66637f49c",
+     "Anarchy"
+    ],
+    [
+     4,
+     "d0e6203b-cef2-470f-8c79-7b139290e2d5",
+     "Dystopia"
+    ],
+    [
+     1,
+     "dd821fca-79a0-48a9-b1cf-5a496bc04f65",
+     "Infernal Darkness"
+    ],
+    [
+     1,
+     "d416a4ed-9f16-4a8b-8aee-03c630e1eb6c",
+     "Ivory Tower"
+    ],
+    [
+     1,
+     "94a844d2-0574-45a7-b347-e0e329767c42",
+     "Necropotence"
+    ],
+    [
+     2,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     2,
+     "84d32e68-72b9-432d-a023-7bc6a26b8ad0",
+     "Shatter"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1996_Pro_Tour_Dallas/Standard_decks#Chris_Pikula_and_Worth_Wollpert",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "chris-pikula"
+  },
+  {
+   "player": "George Baxter",
+   "placing": 5,
+   "archetype": "Monowhite Prison",
+   "format": "Standard decks",
+   "title": "Jeremy Baca's ''White Trash'' deck",
+   "main": [
+    [
+     3,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "231f8edb-4ea1-44be-8794-b76a31462dfc",
+     "Divine Offering"
+    ],
+    [
+     4,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     3,
+     "c9ed8b01-959a-47d6-891e-0abbdccf6e4f",
+     "Armageddon"
+    ],
+    [
+     1,
+     "17fa98cd-ed8f-483f-9525-7e989a82ebb2",
+     "Balance"
+    ],
+    [
+     3,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     1,
+     "de7839fb-7040-48ab-a6d4-d1952972943d",
+     "Black Vise"
+    ],
+    [
+     2,
+     "95560508-7ac9-4be9-8a3f-3c7d5b52807b",
+     "Fellwar Stone"
+    ],
+    [
+     4,
+     "3608f1f7-8dc5-4dd1-ae91-c830e1de9529",
+     "Icy Manipulator"
+    ],
+    [
+     4,
+     "910488bf-66ab-415e-973b-1262b2ab7454",
+     "Marble Diamond"
+    ],
+    [
+     4,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     3,
+     "1dcbd583-3388-4b34-a7cd-131648aa6abd",
+     "Winter Orb"
+    ],
+    [
+     1,
+     "08cb8a30-9cb4-4517-bee5-8848aa60d1a2",
+     "Zuran Orb"
+    ],
+    [
+     1,
+     "d2d9ecea-7925-420e-98b9-2f87f41f387c",
+     "Land Tax"
+    ],
+    [
+     16,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "8b370db5-dfb9-4ea0-9017-bae3e767b041",
+     "Kjeldoran Outpost"
+    ],
+    [
+     4,
+     "5963e0ef-e0bc-4611-ad4f-813a4c0eacfb",
+     "Mishra's Factory"
+    ],
+    [
+     1,
+     "d21a89eb-7c5b-459a-acc7-12b20b13bf79",
+     "Strip Mine"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "0897adea-2759-40e8-a05a-c722473e1cf3",
+     "Aeolipile"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "231f8edb-4ea1-44be-8794-b76a31462dfc",
+     "Divine Offering"
+    ],
+    [
+     1,
+     "9b884dfd-59f4-45c0-bf1e-6ad9f5b58895",
+     "Feldon's Cane"
+    ],
+    [
+     3,
+     "ee8fd844-4551-4e44-9740-00d2e76eb337",
+     "Hallowed Ground"
+    ],
+    [
+     1,
+     "d416a4ed-9f16-4a8b-8aee-03c630e1eb6c",
+     "Ivory Tower"
+    ],
+    [
+     1,
+     "8783a94a-d0b2-4291-a550-dbcf8e16bf4b",
+     "Jester's Cap"
+    ],
+    [
+     1,
+     "81fdd1c4-d43b-4f8b-8712-7c2bf45a3e0b",
+     "Kismet"
+    ],
+    [
+     2,
+     "3212e47a-5492-4c50-9d4a-6ea562f1a6e1",
+     "Millstone"
+    ],
+    [
+     1,
+     "1dcbd583-3388-4b34-a7cd-131648aa6abd",
+     "Winter Orb"
+    ],
+    [
+     1,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1996_Pro_Tour_Dallas/Standard_decks#Jeremy_Baca_and_George_Baxter",
+   "n_main": 61,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "prison",
+   "family_source": "keyword",
+   "player_id": "george-baxter"
+  },
+  {
+   "player": "Olle Råde",
+   "placing": 6,
+   "archetype": "Counter Hammer",
+   "format": "Standard decks",
+   "title": "Olle Råde's deck",
+   "main": [
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     1,
+     "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
+     "Dissipate"
+    ],
+    [
+     3,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     2,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     1,
+     "17fa98cd-ed8f-483f-9525-7e989a82ebb2",
+     "Balance"
+    ],
+    [
+     4,
+     "aa7714b0-2bfb-458a-8ebf-37ec2c53383e",
+     "Fireball"
+    ],
+    [
+     2,
+     "3089bdd7-87e6-4d0e-ad98-c32e6f861c30",
+     "Hammer of Bogardan"
+    ],
+    [
+     4,
+     "0b137853-7cb9-424b-8285-12938991eafb",
+     "Pillage"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "4158f397-4ee4-4f53-90f2-3b64bfe4f9b8",
+     "Recall"
+    ],
+    [
+     3,
+     "96230edf-568a-47dd-b877-9d92aa58fac8",
+     "Nevinyrral's Disk"
+    ],
+    [
+     1,
+     "08cb8a30-9cb4-4517-bee5-8848aa60d1a2",
+     "Zuran Orb"
+    ],
+    [
+     3,
+     "cd0d7141-46d2-4aa3-bc77-6b3b4513803e",
+     "Control Magic"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     4,
+     "5963e0ef-e0bc-4611-ad4f-813a4c0eacfb",
+     "Mishra's Factory"
+    ],
+    [
+     1,
+     "d21a89eb-7c5b-459a-acc7-12b20b13bf79",
+     "Strip Mine"
+    ],
+    [
+     4,
+     "c6792d9f-8b74-43c4-814f-ba4adab2fdea",
+     "Thawing Glaciers"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b91ed762-9232-4b77-abf4-97f66637f49c",
+     "Anarchy"
+    ],
+    [
+     1,
+     "cd0d7141-46d2-4aa3-bc77-6b3b4513803e",
+     "Control Magic"
+    ],
+    [
+     1,
+     "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
+     "Dissipate"
+    ],
+    [
+     2,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ],
+    [
+     1,
+     "8783a94a-d0b2-4291-a550-dbcf8e16bf4b",
+     "Jester's Cap"
+    ],
+    [
+     1,
+     "96230edf-568a-47dd-b877-9d92aa58fac8",
+     "Nevinyrral's Disk"
+    ],
+    [
+     2,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "d001febc-d511-4e65-a631-91dc9415056b",
+     "Pyrokinesis"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     2,
+     "84d32e68-72b9-432d-a023-7bc6a26b8ad0",
+     "Shatter"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1996_Pro_Tour_Dallas/Standard_decks#Olle_Råde",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "olle-rade"
+  },
+  {
+   "player": "Robert Thornburg",
+   "placing": 7,
+   "archetype": "Monoblack Aggro",
+   "format": "Standard decks",
+   "title": "Robert Thornburg's deck (Partial)",
+   "main": [
+    [
+     1,
+     "759af941-f6a3-4726-91f2-9b1e4e55ea71",
+     "Hypnotic Specter"
+    ],
+    [
+     1,
+     "bf526a0d-65cc-445f-b2b8-19a2cfdd836b",
+     "Sewer Rats"
+    ],
+    [
+     1,
+     "433e86ce-df04-4182-bb63-ad2607d67dbd",
+     "Contagion"
+    ],
+    [
+     1,
+     "8c0a6ac1-b1cc-405a-95fb-f06b7fecbb54",
+     "Icequake"
+    ],
+    [
+     1,
+     "27a3faa1-4f1a-4581-9e19-9265faa9c10b",
+     "Painful Memories"
+    ],
+    [
+     1,
+     "0897adea-2759-40e8-a05a-c722473e1cf3",
+     "Aeolipile"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1996_Pro_Tour_Dallas/Standard_decks#Robert_Thornburg",
+   "n_main": 7,
+   "n_side": 0,
+   "fidelity": "partial",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "robert-thornburg"
+  },
+  {
+   "player": "Peer Kröger",
+   "placing": 8,
+   "archetype": "White Weenie",
+   "format": "Standard decks",
+   "title": "Peer Kröger's White Weenie (Partial)",
+   "main": [
+    [
+     1,
+     "d8f5279f-c58e-4560-9c68-77d226a3c86c",
+     "Order of Leitbur"
+    ],
+    [
+     1,
+     "e0b3cfc1-68d4-46a8-9ae4-71bdb9c87889",
+     "Order of the White Shield"
+    ],
+    [
+     1,
+     "60ba93eb-39e6-4af2-9c66-cd38f72daff2",
+     "Savannah Lions"
+    ],
+    [
+     1,
+     "ddb021df-ae4a-4ac1-8353-d0b375761714",
+     "White Knight"
+    ],
+    [
+     4,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     3,
+     "3608f1f7-8dc5-4dd1-ae91-c830e1de9529",
+     "Icy Manipulator"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     1,
+     "8b370db5-dfb9-4ea0-9017-bae3e767b041",
+     "Kjeldoran Outpost"
+    ],
+    [
+     1,
+     "5963e0ef-e0bc-4611-ad4f-813a4c0eacfb",
+     "Mishra's Factory"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1996_Pro_Tour_Dallas/Standard_decks#Peer_Kröger",
+   "n_main": 16,
+   "n_side": 0,
+   "fidelity": "partial",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "peer-kroger"
+  }
+ ],
+ "unmatched_decks": [
+  "Yubin Tao",
+  "Jason Moungey",
+  "Vinnie Falcone",
+  "Adam Jansen",
+  "Joseph Tan",
+  "Jeff Simoneau",
+  "Peter Radonjic",
+  "Justin Schneider",
+  "Patrick Chapin",
+  "Stefano Genestreti",
+  "Scott Johns",
+  "Huei-Saint Shwe",
+  "Steven O'Mahoney-Schwartz",
+  "Jeffrey Kuta",
+  "Brian Weissman",
+  "Chris Otwell"
+ ],
+ "unresolved": [
+  "Undiscovered Paradise"
+ ],
+ "fuzzy": {
+  "Black Vice": "Black Vise",
+  "Ernham Djinn": "Erhnam Djinn",
+  "Hurkul's Recall": "Hurkyl's Recall",
+  "Jokulhaps": "Jokulhaups",
+  "Seed of Innocence": "Seeds of Innocence",
+  "Serated Arrows": "Serrated Arrows"
+ }
+}

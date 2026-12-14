@@ -1,0 +1,1813 @@
+{
+ "event_id": "1998-world-championships",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Brian Selden",
+   "archetype": "Standard: RecSur; Block: Turbo-Awakening",
+   "refs": [
+    {
+     "page": "1998 World Championships/Standard Decks",
+     "anchor": "Brian Selden",
+     "label": "RecSur"
+    },
+    {
+     "page": "1998 World Championships/Block constructed decks",
+     "anchor": "Turbo-Awakening",
+     "label": "Turbo-Awakening"
+    }
+   ]
+  },
+  {
+   "place": 2,
+   "player": "Ben Rubin",
+   "archetype": "Standard:Sligh; Block: Turbo-Awakening",
+   "refs": [
+    {
+     "page": "1998 World Championships/Standard Decks",
+     "anchor": "Ben Rubin",
+     "label": "Sligh"
+    },
+    {
+     "page": "1998 World Championships/Block constructed decks",
+     "anchor": "Ben Rubin",
+     "label": "Turbo-Awakening"
+    }
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Jon Finkel",
+   "archetype": "Standard: Sligh; Block: Survival-Death",
+   "refs": [
+    {
+     "page": "1998 World Championships/Standard decks",
+     "anchor": "Jon Finkel and Chris Pikula",
+     "label": "Sligh"
+    },
+    {
+     "page": "1998 World Championships/Block constructed decks",
+     "anchor": "Matt Place",
+     "label": "Survival-Death"
+    }
+   ]
+  },
+  {
+   "place": 4,
+   "player": "Raphaël Lévy",
+   "archetype": "Standard: RecSur; Block: Survival-Death",
+   "refs": [
+    {
+     "page": "1998 World Championships/Standard decks",
+     "anchor": "Raphaël Lévy",
+     "label": "RecSur"
+    },
+    {
+     "page": "1998 World Championships/Block constructed decks",
+     "anchor": "Survival-Death",
+     "label": "Survival-Death"
+    }
+   ]
+  },
+  {
+   "place": 5,
+   "player": "Scott Johns",
+   "archetype": "Standard: RecSur; Block: Turbo-Awakening",
+   "refs": [
+    {
+     "page": "1998 World Championships/Standard decks",
+     "anchor": "Scott Johns",
+     "label": "RecSur"
+    },
+    {
+     "page": "1998 World Championships/Block constructed decks",
+     "anchor": "Turbo-Awakening",
+     "label": "Turbo-Awakening"
+    }
+   ]
+  },
+  {
+   "place": 6,
+   "player": "Chris Pikula",
+   "archetype": "Standard: Sligh; Block: Survival-Death",
+   "refs": [
+    {
+     "page": "1998 World Championships/Standard decks",
+     "anchor": "Jon Finkel and Chris Pikula",
+     "label": "Sligh"
+    },
+    {
+     "page": "1998 World Championships/Block constructed decks",
+     "anchor": "Matt Place",
+     "label": "Survival-Death"
+    }
+   ]
+  },
+  {
+   "place": 7,
+   "player": "Brian Hacker",
+   "archetype": "Standard: White Weenie; Block: White Blue Control",
+   "refs": [
+    {
+     "page": "1998 World Championships/Decks",
+     "anchor": "Brian Hacker",
+     "label": "White Weenie"
+    },
+    {
+     "page": "1998 World Championships/Block constructed decks",
+     "anchor": "Brian Hacker",
+     "label": "White Blue Control"
+    }
+   ]
+  },
+  {
+   "place": 8,
+   "player": "Alan Comer",
+   "archetype": "Standard: RecSur; Block: Turbo-Awakening",
+   "refs": [
+    {
+     "page": "1998 World Championships/Standard decks",
+     "anchor": "Alan Comer",
+     "label": "RecSur"
+    },
+    {
+     "page": "1998 World Championships/Block constructed decks",
+     "anchor": "Turbo-Awakening",
+     "label": "Turbo-Awakening"
+    }
+   ]
+  }
+ ],
+ "decks": [
+  {
+   "player": "Brian Selden",
+   "placing": 1,
+   "archetype": "RecSur",
+   "format": "Standard decks",
+   "title": "Brian Selden's ''Cali-Nightmare'' deck",
+   "main": [
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     1,
+     "add18787-2329-4355-a524-66fefda8d06e",
+     "Cloudchaser Eagle"
+    ],
+    [
+     1,
+     "67a3541c-8408-40c8-b44f-90035b860f57",
+     "Man-o'-War"
+    ],
+    [
+     2,
+     "d40adf5d-5edf-48a0-98f3-fcdbf1b5f25c",
+     "Nekrataal"
+    ],
+    [
+     1,
+     "8b8d4ae0-0d18-4f06-a883-0edff494d06b",
+     "Orcish Settlers"
+    ],
+    [
+     2,
+     "5b147eab-39dd-4c2a-8f59-d778037788aa",
+     "Spike Feeder"
+    ],
+    [
+     1,
+     "7776b2dd-5795-458d-81da-54fed22d5ee2",
+     "Spike Weaver"
+    ],
+    [
+     1,
+     "73016220-2436-4072-96dd-65c0cb05fff4",
+     "Spirit of the Night"
+    ],
+    [
+     1,
+     "ead5a2bf-f48a-43a2-89bb-df3cc587c843",
+     "Thrull Surgeon"
+    ],
+    [
+     1,
+     "d0314da0-da24-4f6e-b1f6-0d50617bcaaa",
+     "Tradewind Rider"
+    ],
+    [
+     2,
+     "6cc07a7e-e70c-45c5-83c5-a2704e57dbc5",
+     "Uktabi Orangutan"
+    ],
+    [
+     1,
+     "7a21ea22-3cd7-4c11-8895-5943c0d93a0d",
+     "Verdant Force"
+    ],
+    [
+     4,
+     "ef4d5fb3-70a3-433d-a9d3-18b2beb8d79f",
+     "Wall of Blossoms"
+    ],
+    [
+     2,
+     "3a21a6ae-b2f2-4f0c-acfd-5f3e8d63fd2f",
+     "Wall of Roots"
+    ],
+    [
+     2,
+     "157813c8-af83-41b5-9ffb-4abd167c1bfc",
+     "Firestorm"
+    ],
+    [
+     2,
+     "a7ebe748-c3de-402f-8a6e-236a6413c0f8",
+     "Lobotomy"
+    ],
+    [
+     2,
+     "648bd03d-247e-4d6f-87a9-12a67688cbf5",
+     "Scroll Rack"
+    ],
+    [
+     4,
+     "a6708b11-1bcd-4208-a967-fe91f2e3313c",
+     "Recurring Nightmare"
+    ],
+    [
+     4,
+     "119d719d-e965-45b4-9bc9-ac03211b10c2",
+     "Survival of the Fittest"
+    ],
+    [
+     3,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "0c828f10-4775-492f-9224-1e2814ad2cad",
+     "Gemstone Mine"
+    ],
+    [
+     2,
+     "bd912666-f37f-4767-af6f-9e6d0fcccacf",
+     "Karplusan Forest"
+    ],
+    [
+     2,
+     "67f43ac6-2a58-4b53-b5d7-0330e2a252e2",
+     "Reflecting Pool"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     2,
+     "76c33d54-ce55-400e-bec5-79d33a5a20fb",
+     "Undiscovered Paradise"
+    ],
+    [
+     1,
+     "73b8cf90-3c71-4f8b-a29f-61894b7f27c9",
+     "Volrath's Stronghold"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "3a51485b-31b2-4fa5-824a-a919f9d28ca8",
+     "Boil"
+    ],
+    [
+     2,
+     "b431a73b-cf4c-4154-810f-82b7c6099e66",
+     "Dread of Night"
+    ],
+    [
+     3,
+     "904b3db5-70bc-4d49-9887-f504aff8666f",
+     "Emerald Charm"
+    ],
+    [
+     1,
+     "3da9fecc-064a-44e6-b88e-4b10194e367e",
+     "Hall of Gemstone"
+    ],
+    [
+     2,
+     "4aafb7e7-b9fc-44ae-9c54-da11fd9dcc17",
+     "Phyrexian Furnace"
+    ],
+    [
+     2,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     1,
+     "ec8bf245-4b2c-432b-9b2a-8d7b9224258c",
+     "Staunch Defenders"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1998_World_Championships/Standard_decks#Brian_Selden",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "combo",
+   "family_source": "keyword",
+   "player_id": "brian-selden"
+  },
+  {
+   "player": "Brian Selden",
+   "placing": 1,
+   "archetype": "Turbo-Awakening",
+   "format": "Block constructed decks",
+   "title": "Sigurd Eskeland's Turbo-Awakening deck",
+   "main": [
+    [
+     2,
+     "5b147eab-39dd-4c2a-8f59-d778037788aa",
+     "Spike Feeder"
+    ],
+    [
+     3,
+     "7776b2dd-5795-458d-81da-54fed22d5ee2",
+     "Spike Weaver"
+    ],
+    [
+     4,
+     "d0314da0-da24-4f6e-b1f6-0d50617bcaaa",
+     "Tradewind Rider"
+    ],
+    [
+     4,
+     "ef4d5fb3-70a3-433d-a9d3-18b2beb8d79f",
+     "Wall of Blossoms"
+    ],
+    [
+     4,
+     "77637eff-2963-4402-88f3-ca346f762fc8",
+     "Capsize"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     4,
+     "6e26a525-2584-490d-b106-621c1a30e1fd",
+     "Forbid"
+    ],
+    [
+     4,
+     "a4a8af4e-8686-45ba-94fd-ccf6cc8adaae",
+     "Whispers of the Muse"
+    ],
+    [
+     4,
+     "5563427d-ffdc-4bea-ad7d-1605894b8a6c",
+     "Awakening"
+    ],
+    [
+     4,
+     "106ca7bd-6dad-43fe-af58-8667ebddb2eb",
+     "Legacy's Allure"
+    ],
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     10,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "67f43ac6-2a58-4b53-b5d7-0330e2a252e2",
+     "Reflecting Pool"
+    ],
+    [
+     2,
+     "117a5fae-7fc4-4e24-b646-5727ea392fa7",
+     "Skyshroud Forest"
+    ]
+   ],
+   "side": [],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1998_World_Championships/Block_constructed_decks#Sigurd_Eskeland",
+   "n_main": 61,
+   "n_side": 0,
+   "fidelity": "maindeck-only",
+   "family": "combo",
+   "family_source": "keyword",
+   "player_id": "brian-selden"
+  },
+  {
+   "player": "Ben Rubin",
+   "placing": 2,
+   "archetype": "Sligh",
+   "format": "Standard decks",
+   "title": "Ben Rubin's ''Cursed Sligh'' deck",
+   "main": [
+    [
+     4,
+     "7485cf25-eb41-4397-be13-7f0b8c10c70a",
+     "Ball Lightning"
+    ],
+    [
+     2,
+     "50bebbb9-01b7-4eb6-8efd-307c9bcd2517",
+     "Goblin Vandal"
+    ],
+    [
+     4,
+     "c645a616-0d7d-416c-b5f3-057b3a1666a0",
+     "Ironclaw Orcs"
+    ],
+    [
+     4,
+     "993e41e6-0643-4a1f-8ada-b7a4aae486d9",
+     "Jackal Pup"
+    ],
+    [
+     4,
+     "7efd5d62-6da2-428a-98e3-5b842f668656",
+     "Mogg Fanatic"
+    ],
+    [
+     2,
+     "b92fc9c1-7264-4894-90b8-a193039489c5",
+     "Mogg Flunkies"
+    ],
+    [
+     1,
+     "cbfccfc0-3117-4ca0-b7ce-8e2d67ec49ab",
+     "Viashino Sandstalker"
+    ],
+    [
+     4,
+     "9dd7f27a-e862-47d7-9158-034cf4d353b8",
+     "Fireblast"
+    ],
+    [
+     2,
+     "3089bdd7-87e6-4d0e-ad98-c32e6f861c30",
+     "Hammer of Bogardan"
+    ],
+    [
+     4,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     4,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     17,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "54b5e429-7a44-480d-bea4-4f8eeb7449b5",
+     "Bottle Gnomes"
+    ],
+    [
+     2,
+     "0935377b-384f-4e4c-9fbb-8d2a7d5dc280",
+     "Dwarven Miner"
+    ],
+    [
+     2,
+     "019d0013-52fd-4261-9cc8-7efcee5a4616",
+     "Dwarven Thaumaturgist"
+    ],
+    [
+     1,
+     "8d0adc5c-3fdd-4e22-b783-5651f8e57b65",
+     "Final Fortune"
+    ],
+    [
+     1,
+     "157813c8-af83-41b5-9ffb-4abd167c1bfc",
+     "Firestorm"
+    ],
+    [
+     4,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     2,
+     "77953b7a-813e-45f5-ad7f-ab72a79a0112",
+     "Shattering Pulse"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1998_World_Championships/Standard_decks#Ben_Rubin",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "ben-rubin"
+  },
+  {
+   "player": "Ben Rubin",
+   "placing": 2,
+   "archetype": "Turbo-Awakening",
+   "format": "Block constructed decks",
+   "title": "Ben Rubin's Turbo-Awakening deck",
+   "main": [
+    [
+     3,
+     "5b147eab-39dd-4c2a-8f59-d778037788aa",
+     "Spike Feeder"
+    ],
+    [
+     3,
+     "7776b2dd-5795-458d-81da-54fed22d5ee2",
+     "Spike Weaver"
+    ],
+    [
+     4,
+     "d0314da0-da24-4f6e-b1f6-0d50617bcaaa",
+     "Tradewind Rider"
+    ],
+    [
+     4,
+     "ef4d5fb3-70a3-433d-a9d3-18b2beb8d79f",
+     "Wall of Blossoms"
+    ],
+    [
+     3,
+     "77637eff-2963-4402-88f3-ca346f762fc8",
+     "Capsize"
+    ],
+    [
+     3,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     4,
+     "6e26a525-2584-490d-b106-621c1a30e1fd",
+     "Forbid"
+    ],
+    [
+     3,
+     "a4a8af4e-8686-45ba-94fd-ccf6cc8adaae",
+     "Whispers of the Muse"
+    ],
+    [
+     3,
+     "5563427d-ffdc-4bea-ad7d-1605894b8a6c",
+     "Awakening"
+    ],
+    [
+     4,
+     "106ca7bd-6dad-43fe-af58-8667ebddb2eb",
+     "Legacy's Allure"
+    ],
+    [
+     4,
+     "ea9709b6-4c37-4d5a-b04d-cd4c42e4f9dd",
+     "Propaganda"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "67f43ac6-2a58-4b53-b5d7-0330e2a252e2",
+     "Reflecting Pool"
+    ],
+    [
+     4,
+     "117a5fae-7fc4-4e24-b646-5727ea392fa7",
+     "Skyshroud Forest"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "70a93d0f-9a02-4e60-a2b8-827fd2410604",
+     "Chill"
+    ],
+    [
+     1,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     2,
+     "4baa8f05-1ef8-4770-8c66-ef5f0f02a717",
+     "Silver Wyvern"
+    ],
+    [
+     2,
+     "c304777a-39a9-4a2a-8cec-8116afb34c5b",
+     "Thalakos Deceiver"
+    ],
+    [
+     3,
+     "12436f2f-eaed-4b46-8570-81316ce15962",
+     "Torture Chamber"
+    ],
+    [
+     3,
+     "f671e3c3-cd59-4d06-a1af-5d04892cf74d",
+     "Tranquility"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1998_World_Championships/Block_constructed_decks#Ben_Rubin",
+   "n_main": 61,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "combo",
+   "family_source": "keyword",
+   "player_id": "ben-rubin"
+  },
+  {
+   "player": "Jon Finkel",
+   "placing": 3,
+   "archetype": "Sligh",
+   "format": "Standard decks",
+   "title": "Jon Finkel's ''Deadguy Red'' deck",
+   "main": [
+    [
+     4,
+     "7485cf25-eb41-4397-be13-7f0b8c10c70a",
+     "Ball Lightning"
+    ],
+    [
+     3,
+     "0e5a5cee-d068-42cf-bf58-8e1360720be0",
+     "Fireslinger"
+    ],
+    [
+     4,
+     "c645a616-0d7d-416c-b5f3-057b3a1666a0",
+     "Ironclaw Orcs"
+    ],
+    [
+     4,
+     "993e41e6-0643-4a1f-8ada-b7a4aae486d9",
+     "Jackal Pup"
+    ],
+    [
+     4,
+     "7efd5d62-6da2-428a-98e3-5b842f668656",
+     "Mogg Fanatic"
+    ],
+    [
+     4,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "9dd7f27a-e862-47d7-9158-034cf4d353b8",
+     "Fireblast"
+    ],
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     3,
+     "3089bdd7-87e6-4d0e-ad98-c32e6f861c30",
+     "Hammer of Bogardan"
+    ],
+    [
+     4,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     18,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "54b5e429-7a44-480d-bea4-4f8eeb7449b5",
+     "Bottle Gnomes"
+    ],
+    [
+     1,
+     "8d0adc5c-3fdd-4e22-b783-5651f8e57b65",
+     "Final Fortune"
+    ],
+    [
+     3,
+     "4aafb7e7-b9fc-44ae-9c54-da11fd9dcc17",
+     "Phyrexian Furnace"
+    ],
+    [
+     4,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     2,
+     "77953b7a-813e-45f5-ad7f-ab72a79a0112",
+     "Shattering Pulse"
+    ],
+    [
+     1,
+     "12436f2f-eaed-4b46-8570-81316ce15962",
+     "Torture Chamber"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1998_World_Championships/Standard_decks#Jon_Finkel_and_Chris_Pikula",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "jon-finkel"
+  },
+  {
+   "player": "Jon Finkel",
+   "placing": 3,
+   "archetype": "Survival-Death",
+   "format": "Block constructed decks",
+   "title": "Matt Place's Survival-Death deck",
+   "main": [
+    [
+     1,
+     "82b9ad93-df75-4417-9746-798db8fe6ba0",
+     "Anarchist"
+    ],
+    [
+     1,
+     "add18787-2329-4355-a524-66fefda8d06e",
+     "Cloudchaser Eagle"
+    ],
+    [
+     1,
+     "c19ec6aa-aadd-4767-b695-384fd07b4ded",
+     "Coffin Queen"
+    ],
+    [
+     4,
+     "16f6438d-2a29-41cb-bf0c-4d02bd66112b",
+     "Hermit Druid"
+    ],
+    [
+     1,
+     "4145c153-1ee3-4583-8a60-8471959656eb",
+     "Rootwater Diver"
+    ],
+    [
+     3,
+     "5b147eab-39dd-4c2a-8f59-d778037788aa",
+     "Spike Feeder"
+    ],
+    [
+     1,
+     "7776b2dd-5795-458d-81da-54fed22d5ee2",
+     "Spike Weaver"
+    ],
+    [
+     1,
+     "35826db0-b6ff-47b5-be16-c5b878d9e842",
+     "Stronghold Assassin"
+    ],
+    [
+     1,
+     "ead5a2bf-f48a-43a2-89bb-df3cc587c843",
+     "Thrull Surgeon"
+    ],
+    [
+     3,
+     "d0314da0-da24-4f6e-b1f6-0d50617bcaaa",
+     "Tradewind Rider"
+    ],
+    [
+     1,
+     "7a21ea22-3cd7-4c11-8895-5943c0d93a0d",
+     "Verdant Force"
+    ],
+    [
+     4,
+     "ef4d5fb3-70a3-433d-a9d3-18b2beb8d79f",
+     "Wall of Blossoms"
+    ],
+    [
+     1,
+     "8973bd99-20f8-4867-90ef-50392147ee1b",
+     "Wood Elves"
+    ],
+    [
+     4,
+     "9e6a3df4-67a3-452e-a6ef-f04dbadb21ef",
+     "Living Death"
+    ],
+    [
+     2,
+     "a7ebe748-c3de-402f-8a6e-236a6413c0f8",
+     "Lobotomy"
+    ],
+    [
+     2,
+     "f3c5978a-70fa-431f-933b-b954bd0db0ea",
+     "Mox Diamond"
+    ],
+    [
+     3,
+     "a6708b11-1bcd-4208-a967-fe91f2e3313c",
+     "Recurring Nightmare"
+    ],
+    [
+     4,
+     "119d719d-e965-45b4-9bc9-ac03211b10c2",
+     "Survival of the Fittest"
+    ],
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "603dc263-270c-4a16-9b75-41f36fd7dfde",
+     "Pine Barrens"
+    ],
+    [
+     2,
+     "67f43ac6-2a58-4b53-b5d7-0330e2a252e2",
+     "Reflecting Pool"
+    ],
+    [
+     3,
+     "2d28c83a-7415-4eb0-95a6-6245f2169d17",
+     "Rootwater Depths"
+    ],
+    [
+     1,
+     "117a5fae-7fc4-4e24-b646-5727ea392fa7",
+     "Skyshroud Forest"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "73b8cf90-3c71-4f8b-a29f-61894b7f27c9",
+     "Volrath's Stronghold"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "77637eff-2963-4402-88f3-ca346f762fc8",
+     "Capsize"
+    ],
+    [
+     1,
+     "50d33663-5d83-4e3c-9ed7-074fe29a9fc8",
+     "Cartographer"
+    ],
+    [
+     2,
+     "b431a73b-cf4c-4154-810f-82b7c6099e66",
+     "Dread of Night"
+    ],
+    [
+     1,
+     "a7ebe748-c3de-402f-8a6e-236a6413c0f8",
+     "Lobotomy"
+    ],
+    [
+     2,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     3,
+     "b9490b52-6c3f-437b-b2c2-9e81c4b43b61",
+     "Oath of Ghouls"
+    ],
+    [
+     3,
+     "6230c179-0263-4fa4-b0ff-f2cb621de147",
+     "Portcullis"
+    ],
+    [
+     1,
+     "9e66f2d6-cc51-4747-914d-2c04e439da2b",
+     "Scragnoth"
+    ],
+    [
+     1,
+     "7776b2dd-5795-458d-81da-54fed22d5ee2",
+     "Spike Weaver"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1998_World_Championships/Block_constructed_decks#Matt_Place",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "jon-finkel"
+  },
+  {
+   "player": "Raphaël Lévy",
+   "placing": 4,
+   "archetype": "RecSur",
+   "format": "Standard decks",
+   "title": "Raphaël Lévy's deck",
+   "main": [
+    [
+     1,
+     "add18787-2329-4355-a524-66fefda8d06e",
+     "Cloudchaser Eagle"
+    ],
+    [
+     1,
+     "c19ec6aa-aadd-4767-b695-384fd07b4ded",
+     "Coffin Queen"
+    ],
+    [
+     3,
+     "16f6438d-2a29-41cb-bf0c-4d02bd66112b",
+     "Hermit Druid"
+    ],
+    [
+     2,
+     "d40adf5d-5edf-48a0-98f3-fcdbf1b5f25c",
+     "Nekrataal"
+    ],
+    [
+     3,
+     "5b147eab-39dd-4c2a-8f59-d778037788aa",
+     "Spike Feeder"
+    ],
+    [
+     1,
+     "7776b2dd-5795-458d-81da-54fed22d5ee2",
+     "Spike Weaver"
+    ],
+    [
+     1,
+     "73016220-2436-4072-96dd-65c0cb05fff4",
+     "Spirit of the Night"
+    ],
+    [
+     4,
+     "ead5a2bf-f48a-43a2-89bb-df3cc587c843",
+     "Thrull Surgeon"
+    ],
+    [
+     3,
+     "6cc07a7e-e70c-45c5-83c5-a2704e57dbc5",
+     "Uktabi Orangutan"
+    ],
+    [
+     1,
+     "7a21ea22-3cd7-4c11-8895-5943c0d93a0d",
+     "Verdant Force"
+    ],
+    [
+     4,
+     "ef4d5fb3-70a3-433d-a9d3-18b2beb8d79f",
+     "Wall of Blossoms"
+    ],
+    [
+     2,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ],
+    [
+     2,
+     "9e6a3df4-67a3-452e-a6ef-f04dbadb21ef",
+     "Living Death"
+    ],
+    [
+     1,
+     "b9490b52-6c3f-437b-b2c2-9e81c4b43b61",
+     "Oath of Ghouls"
+    ],
+    [
+     4,
+     "a6708b11-1bcd-4208-a967-fe91f2e3313c",
+     "Recurring Nightmare"
+    ],
+    [
+     4,
+     "119d719d-e965-45b4-9bc9-ac03211b10c2",
+     "Survival of the Fittest"
+    ],
+    [
+     1,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     11,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "73b8cf90-3c71-4f8b-a29f-61894b7f27c9",
+     "Volrath's Stronghold"
+    ],
+    [
+     1,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "54b5e429-7a44-480d-bea4-4f8eeb7449b5",
+     "Bottle Gnomes"
+    ],
+    [
+     3,
+     "904b3db5-70bc-4d49-9887-f504aff8666f",
+     "Emerald Charm"
+    ],
+    [
+     3,
+     "3da9fecc-064a-44e6-b88e-4b10194e367e",
+     "Hall of Gemstone"
+    ],
+    [
+     1,
+     "9e6a3df4-67a3-452e-a6ef-f04dbadb21ef",
+     "Living Death"
+    ],
+    [
+     1,
+     "d40adf5d-5edf-48a0-98f3-fcdbf1b5f25c",
+     "Nekrataal"
+    ],
+    [
+     3,
+     "4aafb7e7-b9fc-44ae-9c54-da11fd9dcc17",
+     "Phyrexian Furnace"
+    ],
+    [
+     1,
+     "5b147eab-39dd-4c2a-8f59-d778037788aa",
+     "Spike Feeder"
+    ],
+    [
+     1,
+     "7776b2dd-5795-458d-81da-54fed22d5ee2",
+     "Spike Weaver"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1998_World_Championships/Standard_decks#Raphaël_Lévy",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "combo",
+   "family_source": "keyword",
+   "player_id": "raphael-levy"
+  },
+  {
+   "player": "Scott Johns",
+   "placing": 5,
+   "archetype": "RecSur",
+   "format": "Standard decks",
+   "title": "Scott Johns' deck",
+   "main": [
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     1,
+     "add18787-2329-4355-a524-66fefda8d06e",
+     "Cloudchaser Eagle"
+    ],
+    [
+     1,
+     "16f6438d-2a29-41cb-bf0c-4d02bd66112b",
+     "Hermit Druid"
+    ],
+    [
+     2,
+     "67a3541c-8408-40c8-b44f-90035b860f57",
+     "Man-o'-War"
+    ],
+    [
+     3,
+     "d40adf5d-5edf-48a0-98f3-fcdbf1b5f25c",
+     "Nekrataal"
+    ],
+    [
+     1,
+     "8b8d4ae0-0d18-4f06-a883-0edff494d06b",
+     "Orcish Settlers"
+    ],
+    [
+     1,
+     "3b629793-0efb-4d60-9d82-38b7b400abfd",
+     "Shard Phoenix"
+    ],
+    [
+     2,
+     "5b147eab-39dd-4c2a-8f59-d778037788aa",
+     "Spike Feeder"
+    ],
+    [
+     2,
+     "7776b2dd-5795-458d-81da-54fed22d5ee2",
+     "Spike Weaver"
+    ],
+    [
+     1,
+     "73016220-2436-4072-96dd-65c0cb05fff4",
+     "Spirit of the Night"
+    ],
+    [
+     1,
+     "ead5a2bf-f48a-43a2-89bb-df3cc587c843",
+     "Thrull Surgeon"
+    ],
+    [
+     1,
+     "6cc07a7e-e70c-45c5-83c5-a2704e57dbc5",
+     "Uktabi Orangutan"
+    ],
+    [
+     1,
+     "7a21ea22-3cd7-4c11-8895-5943c0d93a0d",
+     "Verdant Force"
+    ],
+    [
+     4,
+     "ef4d5fb3-70a3-433d-a9d3-18b2beb8d79f",
+     "Wall of Blossoms"
+    ],
+    [
+     2,
+     "157813c8-af83-41b5-9ffb-4abd167c1bfc",
+     "Firestorm"
+    ],
+    [
+     2,
+     "9e6a3df4-67a3-452e-a6ef-f04dbadb21ef",
+     "Living Death"
+    ],
+    [
+     2,
+     "a7ebe748-c3de-402f-8a6e-236a6413c0f8",
+     "Lobotomy"
+    ],
+    [
+     4,
+     "a6708b11-1bcd-4208-a967-fe91f2e3313c",
+     "Recurring Nightmare"
+    ],
+    [
+     4,
+     "119d719d-e965-45b4-9bc9-ac03211b10c2",
+     "Survival of the Fittest"
+    ],
+    [
+     2,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "0c828f10-4775-492f-9224-1e2814ad2cad",
+     "Gemstone Mine"
+    ],
+    [
+     1,
+     "bd912666-f37f-4767-af6f-9e6d0fcccacf",
+     "Karplusan Forest"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     2,
+     "76c33d54-ce55-400e-bec5-79d33a5a20fb",
+     "Undiscovered Paradise"
+    ],
+    [
+     1,
+     "73b8cf90-3c71-4f8b-a29f-61894b7f27c9",
+     "Volrath's Stronghold"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "3a51485b-31b2-4fa5-824a-a919f9d28ca8",
+     "Boil"
+    ],
+    [
+     2,
+     "b431a73b-cf4c-4154-810f-82b7c6099e66",
+     "Dread of Night"
+    ],
+    [
+     3,
+     "904b3db5-70bc-4d49-9887-f504aff8666f",
+     "Emerald Charm"
+    ],
+    [
+     1,
+     "3da9fecc-064a-44e6-b88e-4b10194e367e",
+     "Hall of Gemstone"
+    ],
+    [
+     1,
+     "a7ebe748-c3de-402f-8a6e-236a6413c0f8",
+     "Lobotomy"
+    ],
+    [
+     2,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     1,
+     "ec8bf245-4b2c-432b-9b2a-8d7b9224258c",
+     "Staunch Defenders"
+    ],
+    [
+     1,
+     "6cc07a7e-e70c-45c5-83c5-a2704e57dbc5",
+     "Uktabi Orangutan"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1998_World_Championships/Standard_decks#Scott_Johns",
+   "n_main": 61,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "combo",
+   "family_source": "keyword",
+   "player_id": "scott-johns"
+  },
+  {
+   "player": "Chris Pikula",
+   "placing": 6,
+   "archetype": "Sligh",
+   "format": "Standard decks",
+   "title": "Jon Finkel's ''Deadguy Red'' deck",
+   "main": [
+    [
+     4,
+     "7485cf25-eb41-4397-be13-7f0b8c10c70a",
+     "Ball Lightning"
+    ],
+    [
+     3,
+     "0e5a5cee-d068-42cf-bf58-8e1360720be0",
+     "Fireslinger"
+    ],
+    [
+     4,
+     "c645a616-0d7d-416c-b5f3-057b3a1666a0",
+     "Ironclaw Orcs"
+    ],
+    [
+     4,
+     "993e41e6-0643-4a1f-8ada-b7a4aae486d9",
+     "Jackal Pup"
+    ],
+    [
+     4,
+     "7efd5d62-6da2-428a-98e3-5b842f668656",
+     "Mogg Fanatic"
+    ],
+    [
+     4,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "9dd7f27a-e862-47d7-9158-034cf4d353b8",
+     "Fireblast"
+    ],
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     3,
+     "3089bdd7-87e6-4d0e-ad98-c32e6f861c30",
+     "Hammer of Bogardan"
+    ],
+    [
+     4,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     18,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "54b5e429-7a44-480d-bea4-4f8eeb7449b5",
+     "Bottle Gnomes"
+    ],
+    [
+     1,
+     "8d0adc5c-3fdd-4e22-b783-5651f8e57b65",
+     "Final Fortune"
+    ],
+    [
+     3,
+     "4aafb7e7-b9fc-44ae-9c54-da11fd9dcc17",
+     "Phyrexian Furnace"
+    ],
+    [
+     4,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     2,
+     "77953b7a-813e-45f5-ad7f-ab72a79a0112",
+     "Shattering Pulse"
+    ],
+    [
+     1,
+     "12436f2f-eaed-4b46-8570-81316ce15962",
+     "Torture Chamber"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1998_World_Championships/Standard_decks#Jon_Finkel_and_Chris_Pikula",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "chris-pikula"
+  },
+  {
+   "player": "Brian Hacker",
+   "placing": 7,
+   "archetype": "White Blue Control",
+   "format": "Block constructed decks",
+   "title": "Brian Hacker's Humility/Prayer deck",
+   "main": [
+    [
+     1,
+     "77637eff-2963-4402-88f3-ca346f762fc8",
+     "Capsize"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     4,
+     "6e26a525-2584-490d-b106-621c1a30e1fd",
+     "Forbid"
+    ],
+    [
+     4,
+     "3c9faba7-f2d3-4978-be94-020dc8003dc0",
+     "Intuition"
+    ],
+    [
+     2,
+     "797155cd-faf4-4321-8629-c8c352392748",
+     "Reclaim"
+    ],
+    [
+     3,
+     "a4a8af4e-8686-45ba-94fd-ccf6cc8adaae",
+     "Whispers of the Muse"
+    ],
+    [
+     2,
+     "97560adc-814e-450c-9ca7-f9364e910a0b",
+     "Grindstone"
+    ],
+    [
+     3,
+     "f3c5978a-70fa-431f-933b-b954bd0db0ea",
+     "Mox Diamond"
+    ],
+    [
+     2,
+     "648bd03d-247e-4d6f-87a9-12a67688cbf5",
+     "Scroll Rack"
+    ],
+    [
+     4,
+     "ed7bdb3e-5c51-4547-9266-76a791e0b2b0",
+     "Humility"
+    ],
+    [
+     3,
+     "f387b1c6-25a6-4fff-90d3-fff027b247a5",
+     "Orim's Prayer"
+    ],
+    [
+     3,
+     "ea9709b6-4c37-4d5a-b04d-cd4c42e4f9dd",
+     "Propaganda"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "67f43ac6-2a58-4b53-b5d7-0330e2a252e2",
+     "Reflecting Pool"
+    ],
+    [
+     4,
+     "5a54d6a3-b1d0-42fe-9531-604b34d197f1",
+     "Thalakos Lowlands"
+    ],
+    [
+     2,
+     "b0a4680f-9707-431c-b5d5-7d4424783602",
+     "Vec Townships"
+    ],
+    [
+     1,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3a51485b-31b2-4fa5-824a-a919f9d28ca8",
+     "Boil"
+    ],
+    [
+     1,
+     "df2738fe-9cd1-4347-8808-105fcfde1190",
+     "Circle of Protection: Red"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "5c828a5e-10ae-4f63-86fd-2f160af43cc3",
+     "Dismiss"
+    ],
+    [
+     2,
+     "97560adc-814e-450c-9ca7-f9364e910a0b",
+     "Grindstone"
+    ],
+    [
+     1,
+     "cd854e00-c9da-4593-8402-4bae637f5185",
+     "Light of Day"
+    ],
+    [
+     1,
+     "4f8c5fd7-f280-4b0c-bb84-6ff9b258c50f",
+     "Peace of Mind"
+    ],
+    [
+     3,
+     "cccc9664-0e3d-44c4-959c-abeaba25bbab",
+     "Warmth"
+    ],
+    [
+     1,
+     "a4a8af4e-8686-45ba-94fd-ccf6cc8adaae",
+     "Whispers of the Muse"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1998_World_Championships/Block_constructed_decks#Brian_Hacker",
+   "n_main": 61,
+   "n_side": 14,
+   "fidelity": "partial",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "brian-hacker"
+  },
+  {
+   "player": "Alan Comer",
+   "placing": 8,
+   "archetype": "RecSur",
+   "format": "Standard decks",
+   "title": "Alan Comer's deck",
+   "main": [
+    [
+     1,
+     "82b9ad93-df75-4417-9746-798db8fe6ba0",
+     "Anarchist"
+    ],
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     1,
+     "add18787-2329-4355-a524-66fefda8d06e",
+     "Cloudchaser Eagle"
+    ],
+    [
+     2,
+     "67a3541c-8408-40c8-b44f-90035b860f57",
+     "Man-o'-War"
+    ],
+    [
+     3,
+     "d40adf5d-5edf-48a0-98f3-fcdbf1b5f25c",
+     "Nekrataal"
+    ],
+    [
+     1,
+     "8b8d4ae0-0d18-4f06-a883-0edff494d06b",
+     "Orcish Settlers"
+    ],
+    [
+     1,
+     "3b629793-0efb-4d60-9d82-38b7b400abfd",
+     "Shard Phoenix"
+    ],
+    [
+     2,
+     "5b147eab-39dd-4c2a-8f59-d778037788aa",
+     "Spike Feeder"
+    ],
+    [
+     2,
+     "7776b2dd-5795-458d-81da-54fed22d5ee2",
+     "Spike Weaver"
+    ],
+    [
+     1,
+     "73016220-2436-4072-96dd-65c0cb05fff4",
+     "Spirit of the Night"
+    ],
+    [
+     1,
+     "6cc07a7e-e70c-45c5-83c5-a2704e57dbc5",
+     "Uktabi Orangutan"
+    ],
+    [
+     1,
+     "7a21ea22-3cd7-4c11-8895-5943c0d93a0d",
+     "Verdant Force"
+    ],
+    [
+     4,
+     "ef4d5fb3-70a3-433d-a9d3-18b2beb8d79f",
+     "Wall of Blossoms"
+    ],
+    [
+     1,
+     "157813c8-af83-41b5-9ffb-4abd167c1bfc",
+     "Firestorm"
+    ],
+    [
+     3,
+     "9e6a3df4-67a3-452e-a6ef-f04dbadb21ef",
+     "Living Death"
+    ],
+    [
+     3,
+     "a7ebe748-c3de-402f-8a6e-236a6413c0f8",
+     "Lobotomy"
+    ],
+    [
+     1,
+     "648bd03d-247e-4d6f-87a9-12a67688cbf5",
+     "Scroll Rack"
+    ],
+    [
+     3,
+     "a6708b11-1bcd-4208-a967-fe91f2e3313c",
+     "Recurring Nightmare"
+    ],
+    [
+     4,
+     "119d719d-e965-45b4-9bc9-ac03211b10c2",
+     "Survival of the Fittest"
+    ],
+    [
+     2,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     1,
+     "0c828f10-4775-492f-9224-1e2814ad2cad",
+     "Gemstone Mine"
+    ],
+    [
+     4,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     2,
+     "76c33d54-ce55-400e-bec5-79d33a5a20fb",
+     "Undiscovered Paradise"
+    ],
+    [
+     1,
+     "73b8cf90-3c71-4f8b-a29f-61894b7f27c9",
+     "Volrath's Stronghold"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "3a51485b-31b2-4fa5-824a-a919f9d28ca8",
+     "Boil"
+    ],
+    [
+     3,
+     "b431a73b-cf4c-4154-810f-82b7c6099e66",
+     "Dread of Night"
+    ],
+    [
+     3,
+     "904b3db5-70bc-4d49-9887-f504aff8666f",
+     "Emerald Charm"
+    ],
+    [
+     1,
+     "a7ebe748-c3de-402f-8a6e-236a6413c0f8",
+     "Lobotomy"
+    ],
+    [
+     3,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     1,
+     "9769ed80-b546-49f5-9329-689e619dabdd",
+     "Rebound"
+    ],
+    [
+     1,
+     "9e66f2d6-cc51-4747-914d-2c04e439da2b",
+     "Scragnoth"
+    ],
+    [
+     1,
+     "ead5a2bf-f48a-43a2-89bb-df3cc587c843",
+     "Thrull Surgeon"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1998_World_Championships/Standard_decks#Alan_Comer",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "combo",
+   "family_source": "keyword",
+   "player_id": "alan-comer"
+  }
+ ],
+ "unmatched_decks": [
+  "Brian Hacker",
+  "Randy Buehler",
+  "Donnie Gallitz",
+  "Daniel Brickwell",
+  "Paco Francisco Llopis",
+  "Dave Price",
+  "Rod Ho",
+  "Mike Long",
+  "Brian Weissman",
+  "Darwin Kastle",
+  "Mike Turian",
+  "Erik Lauer",
+  "Draft 1",
+  "Draft 2",
+  "Draft 1",
+  "Draft 2"
+ ],
+ "unresolved": [],
+ "fuzzy": {
+  "Man-o-War": "Man-o'-War"
+ }
+}

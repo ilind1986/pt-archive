@@ -1,0 +1,1362 @@
+{
+ "event_id": "1997-pt-chicago",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Randy Buehler",
+   "archetype": "\"Lauer-Potence\"",
+   "refs": [
+    {
+     "page": "1997 Pro Tour Chicago/Extended decks",
+     "anchor": "Randy Buehler",
+     "label": "\"Lauer-Potence\""
+    }
+   ]
+  },
+  {
+   "place": 2,
+   "player": "David Mills",
+   "archetype": "Frenetic Control",
+   "refs": [
+    {
+     "page": "1997 Pro Tour Chicago/Extended decks",
+     "anchor": "David Mills and Justin Schneider",
+     "label": "Frenetic Control"
+    }
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Jon Finkel",
+   "archetype": "Prison",
+   "refs": [
+    {
+     "page": "1997 Pro Tour Chicago/Extended decks",
+     "anchor": "Jon Finkel",
+     "label": "Prison"
+    }
+   ]
+  },
+  {
+   "place": 4,
+   "player": "Max Suver",
+   "archetype": "Blue Red Tempo",
+   "refs": [
+    {
+     "page": "1997 Pro Tour Chicago/Extended decks",
+     "anchor": "Max Suver",
+     "label": "Blue Red Tempo"
+    }
+   ]
+  },
+  {
+   "place": 5,
+   "player": "Adrian Sayers",
+   "archetype": "Black Red Necropotence",
+   "refs": [
+    {
+     "page": "1997 Pro Tour Chicago/Extended decks",
+     "anchor": "Adrian Sayers",
+     "label": "Black Red Necropotence"
+    }
+   ]
+  },
+  {
+   "place": 6,
+   "player": "Justin Schneider",
+   "archetype": "Frenetic Control",
+   "refs": [
+    {
+     "page": "1997 Pro Tour Chicago/Extended decks",
+     "anchor": "David Mills and Justin Schneider",
+     "label": "Frenetic Control"
+    }
+   ]
+  },
+  {
+   "place": 7,
+   "player": "Kyle Rose",
+   "archetype": "PT Jank",
+   "refs": [
+    {
+     "page": "1997 Pro Tour Chicago/Extended decks",
+     "anchor": "Kyle Rose and Olle Råde",
+     "label": "PT Jank"
+    }
+   ]
+  },
+  {
+   "place": 8,
+   "player": "Olle Råde",
+   "archetype": "PT Jank",
+   "refs": [
+    {
+     "page": "1997 Pro Tour Chicago/Extended decks",
+     "anchor": "Kyle Rose and Olle Råde",
+     "label": "PT Jank"
+    }
+   ]
+  }
+ ],
+ "decks": [
+  {
+   "player": "Randy Buehler",
+   "placing": 1,
+   "archetype": "\"Lauer-Potence\"",
+   "format": "Extended decks",
+   "title": "Randy Buehler's ''Lauer-Potence'' deck",
+   "main": [
+    [
+     1,
+     "5eb29367-4ec3-4bd2-887e-13eeeecae8fa",
+     "Ihsan's Shade"
+    ],
+    [
+     4,
+     "8cf57287-21b0-4194-8da3-62d00160234f",
+     "Knight of Stromgald"
+    ],
+    [
+     4,
+     "2f65f16f-c6c2-48f0-b556-63cf7d162000",
+     "Order of the Ebon Hand"
+    ],
+    [
+     4,
+     "9a1412db-45ad-46ea-8f12-a85d203113d8",
+     "Demonic Consultation"
+    ],
+    [
+     3,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "157813c8-af83-41b5-9ffb-4abd167c1bfc",
+     "Firestorm"
+    ],
+    [
+     2,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "e75ba79f-4cc2-4ede-8641-559ab94e7e36",
+     "Drain Life"
+    ],
+    [
+     4,
+     "992d9a72-d34d-47d7-96fb-37f0efb515ef",
+     "Hymn to Tourach"
+    ],
+    [
+     4,
+     "94a844d2-0574-45a7-b347-e0e329767c42",
+     "Necropotence"
+    ],
+    [
+     2,
+     "259fc423-d078-4668-9e95-8c1a0d2e49ba",
+     "Bad River"
+    ],
+    [
+     4,
+     "13ff3222-91cb-4796-a34e-899ed817694c",
+     "Badlands"
+    ],
+    [
+     3,
+     "0c828f10-4775-492f-9224-1e2814ad2cad",
+     "Gemstone Mine"
+    ],
+    [
+     3,
+     "bdf476e5-1d57-4b17-b45b-d52fd75aadeb",
+     "Lake of the Dead"
+    ],
+    [
+     4,
+     "c8d95ca8-7d12-4072-aeaf-e20f248c7e39",
+     "Scrubland"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "7a5a8414-4da4-4dd0-93ae-210d50f4d6f6",
+     "Circle of Protection: Black"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "157813c8-af83-41b5-9ffb-4abd167c1bfc",
+     "Firestorm"
+    ],
+    [
+     3,
+     "66805334-1015-4b41-ba9b-116de94b0744",
+     "Honorable Passage"
+    ],
+    [
+     2,
+     "5109aa76-ca40-44d1-abb4-5e7a23a2c274",
+     "Mind Warp"
+    ],
+    [
+     3,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     3,
+     "b81f041d-98db-4408-9472-c483e4a502bc",
+     "Terror"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Chicago/Extended_decks#Randy_Buehler",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "randy-buehler"
+  },
+  {
+   "player": "David Mills",
+   "placing": 2,
+   "archetype": "Frenetic Control",
+   "format": "Extended decks",
+   "title": "David Mills's ''Frenetic Control'' deck",
+   "main": [
+    [
+     4,
+     "c21d3360-8be0-477e-a592-7e64a76570d3",
+     "Frenetic Efreet"
+    ],
+    [
+     1,
+     "c9c0bb7e-8dfc-481c-80f7-b6652b63df39",
+     "Suq'Ata Firewalker"
+    ],
+    [
+     2,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     1,
+     "ee3d1f44-e0ca-4ce9-be76-4b675a115156",
+     "Desertion"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "76347258-71d5-4874-adde-ff7aa932b808",
+     "Disrupt"
+    ],
+    [
+     2,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     4,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     1,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     4,
+     "318304f5-0929-4cd3-97e6-08ac1ac48aa6",
+     "Tithe"
+    ],
+    [
+     1,
+     "9a40614b-50a3-422c-849e-53c8b7d3d204",
+     "Earthquake"
+    ],
+    [
+     2,
+     "aa7714b0-2bfb-458a-8ebf-37ec2c53383e",
+     "Fireball"
+    ],
+    [
+     1,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     2,
+     "cd0d7141-46d2-4aa3-bc77-6b3b4513803e",
+     "Control Magic"
+    ],
+    [
+     2,
+     "9043d8d5-b38a-406f-a44c-49f579c644f0",
+     "Flood Plain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "8b370db5-dfb9-4ea0-9017-bae3e767b041",
+     "Kjeldoran Outpost"
+    ],
+    [
+     4,
+     "5963e0ef-e0bc-4611-ad4f-813a4c0eacfb",
+     "Mishra's Factory"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "c7a15ca4-085f-4d92-8387-c3711c04c8fa",
+     "Plateau"
+    ],
+    [
+     4,
+     "02418479-9455-417f-a6a1-004356faff37",
+     "Tundra"
+    ],
+    [
+     4,
+     "c718911c-c955-4eb9-9e16-be4bd49a4e4e",
+     "Volcanic Island"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "65e1558c-6b09-4ddc-b520-f19f4fb972af",
+     "Blue Elemental Blast"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     4,
+     "0935377b-384f-4e4c-9fbb-8d2a7d5dc280",
+     "Dwarven Miner"
+    ],
+    [
+     2,
+     "3e30e8f2-f437-4620-a3bc-dd9c29ae6570",
+     "Gerrard's Wisdom"
+    ],
+    [
+     2,
+     "82909ff4-f6f7-44f1-bbd0-6e54afa5ee6d",
+     "Mana Web"
+    ],
+    [
+     3,
+     "96230edf-568a-47dd-b877-9d92aa58fac8",
+     "Nevinyrral's Disk"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Chicago/Extended_decks#David_Mills",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "david-mills"
+  },
+  {
+   "player": "Jon Finkel",
+   "placing": 3,
+   "archetype": "Prison",
+   "format": "Extended decks",
+   "title": "Jon Finkel's ''Finkel-Prison'' deck",
+   "main": [
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     2,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     4,
+     "318304f5-0929-4cd3-97e6-08ac1ac48aa6",
+     "Tithe"
+    ],
+    [
+     3,
+     "c9ed8b01-959a-47d6-891e-0abbdccf6e4f",
+     "Armageddon"
+    ],
+    [
+     2,
+     "bd5478df-3854-404b-8634-9debcef69b99",
+     "Gaea's Blessing"
+    ],
+    [
+     2,
+     "3e30e8f2-f437-4620-a3bc-dd9c29ae6570",
+     "Gerrard's Wisdom"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     3,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     4,
+     "3608f1f7-8dc5-4dd1-ae91-c830e1de9529",
+     "Icy Manipulator"
+    ],
+    [
+     4,
+     "910488bf-66ab-415e-973b-1262b2ab7454",
+     "Marble Diamond"
+    ],
+    [
+     3,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     3,
+     "2224b6e0-c5ff-45d0-84e3-83758c5fc99f",
+     "Sky Diamond"
+    ],
+    [
+     3,
+     "1dcbd583-3388-4b34-a7cd-131648aa6abd",
+     "Winter Orb"
+    ],
+    [
+     3,
+     "e7faf8eb-e829-4109-8dfe-42865a23ba86",
+     "Aura of Silence"
+    ],
+    [
+     2,
+     "92eed395-62ca-4293-882b-8565c40daab5",
+     "Sylvan Library"
+    ],
+    [
+     1,
+     "9043d8d5-b38a-406f-a44c-49f579c644f0",
+     "Flood Plain"
+    ],
+    [
+     4,
+     "5963e0ef-e0bc-4611-ad4f-813a4c0eacfb",
+     "Mishra's Factory"
+    ],
+    [
+     2,
+     "c7a15ca4-085f-4d92-8387-c3711c04c8fa",
+     "Plateau"
+    ],
+    [
+     3,
+     "703243f0-8cb3-420f-958f-5fd4bde30293",
+     "Savannah"
+    ],
+    [
+     4,
+     "02418479-9455-417f-a6a1-004356faff37",
+     "Tundra"
+    ],
+    [
+     2,
+     "76c33d54-ce55-400e-bec5-79d33a5a20fb",
+     "Undiscovered Paradise"
+    ],
+    [
+     1,
+     "c718911c-c955-4eb9-9e16-be4bd49a4e4e",
+     "Volcanic Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e7faf8eb-e829-4109-8dfe-42865a23ba86",
+     "Aura of Silence"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     3,
+     "d48a38c9-3dcd-4c18-8840-1b057ede3ff0",
+     "Erhnam Djinn"
+    ],
+    [
+     1,
+     "bd5478df-3854-404b-8634-9debcef69b99",
+     "Gaea's Blessing"
+    ],
+    [
+     2,
+     "3e30e8f2-f437-4620-a3bc-dd9c29ae6570",
+     "Gerrard's Wisdom"
+    ],
+    [
+     1,
+     "ed1e5d24-c8a8-48fe-a88f-1003ad432477",
+     "Hurkyl's Recall"
+    ],
+    [
+     2,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     1,
+     "bb329a5c-b9f9-4973-a53f-090024146325",
+     "Red Elemental Blast"
+    ],
+    [
+     3,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Chicago/Extended_decks#Jon_Finkel",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "prison",
+   "family_source": "keyword",
+   "player_id": "jon-finkel"
+  },
+  {
+   "player": "Max Suver",
+   "placing": 4,
+   "archetype": "Blue Red Tempo",
+   "format": "Extended decks",
+   "title": "Max Suver's ''Flying Beatdown'' deck",
+   "main": [
+    [
+     2,
+     "7744bae4-a8b7-44a5-9b4c-0048ad4cc448",
+     "Air Elemental"
+    ],
+    [
+     2,
+     "67a3541c-8408-40c8-b44f-90035b860f57",
+     "Man-o'-War"
+    ],
+    [
+     3,
+     "0c93c418-e10b-4a6d-bddb-3b786bb6a928",
+     "Phyrexian War Beast"
+    ],
+    [
+     3,
+     "c9c0bb7e-8dfc-481c-80f7-b6652b63df39",
+     "Suq'Ata Firewalker"
+    ],
+    [
+     4,
+     "050dac46-9ba0-4b8a-b61b-1c7ec6f3723a",
+     "Waterspout Djinn"
+    ],
+    [
+     3,
+     "ab1cc360-b9de-48d9-9983-4dfe4a7d2a37",
+     "Arcane Denial"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     4,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     2,
+     "9a40614b-50a3-422c-849e-53c8b7d3d204",
+     "Earthquake"
+    ],
+    [
+     2,
+     "3608f1f7-8dc5-4dd1-ae91-c830e1de9529",
+     "Icy Manipulator"
+    ],
+    [
+     4,
+     "2224b6e0-c5ff-45d0-84e3-83758c5fc99f",
+     "Sky Diamond"
+    ],
+    [
+     4,
+     "1dcbd583-3388-4b34-a7cd-131648aa6abd",
+     "Winter Orb"
+    ],
+    [
+     3,
+     "9043d8d5-b38a-406f-a44c-49f579c644f0",
+     "Flood Plain"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "ef2bb4fa-f292-4d19-aaa4-cfbe445caf45",
+     "Quicksand"
+    ],
+    [
+     4,
+     "5baa7abe-5bdf-40ce-9a83-a93b7cae71a3",
+     "Soldevi Excavations"
+    ],
+    [
+     4,
+     "c718911c-c955-4eb9-9e16-be4bd49a4e4e",
+     "Volcanic Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "65e1558c-6b09-4ddc-b520-f19f4fb972af",
+     "Blue Elemental Blast"
+    ],
+    [
+     3,
+     "cd0d7141-46d2-4aa3-bc77-6b3b4513803e",
+     "Control Magic"
+    ],
+    [
+     2,
+     "ed1e5d24-c8a8-48fe-a88f-1003ad432477",
+     "Hurkyl's Recall"
+    ],
+    [
+     3,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ],
+    [
+     1,
+     "48207d1c-448a-4e1b-974a-642dfea75933",
+     "Mana Short"
+    ],
+    [
+     2,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     2,
+     "0f9b78ca-1556-4157-a91c-55276fd78127",
+     "Sand Golem"
+    ],
+    [
+     1,
+     "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
+     "Tormod's Crypt"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Chicago/Extended_decks#Max_Suver",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "tempo",
+   "family_source": "keyword",
+   "player_id": "max-suver"
+  },
+  {
+   "player": "Adrian Sayers",
+   "placing": 5,
+   "archetype": "Black Red Necropotence",
+   "format": "Extended decks",
+   "title": "Adrian Sayers's ''Pimpsta-Potence'' deck",
+   "main": [
+    [
+     4,
+     "9456c5b6-946d-403a-8ed0-dff9f921d98c",
+     "Black Knight"
+    ],
+    [
+     1,
+     "8cf57287-21b0-4194-8da3-62d00160234f",
+     "Knight of Stromgald"
+    ],
+    [
+     4,
+     "2f65f16f-c6c2-48f0-b556-63cf7d162000",
+     "Order of the Ebon Hand"
+    ],
+    [
+     2,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ],
+    [
+     2,
+     "433e86ce-df04-4182-bb63-ad2607d67dbd",
+     "Contagion"
+    ],
+    [
+     3,
+     "9a1412db-45ad-46ea-8f12-a85d203113d8",
+     "Demonic Consultation"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "e75ba79f-4cc2-4ede-8641-559ab94e7e36",
+     "Drain Life"
+    ],
+    [
+     1,
+     "aa7714b0-2bfb-458a-8ebf-37ec2c53383e",
+     "Fireball"
+    ],
+    [
+     4,
+     "992d9a72-d34d-47d7-96fb-37f0efb515ef",
+     "Hymn to Tourach"
+    ],
+    [
+     3,
+     "96230edf-568a-47dd-b877-9d92aa58fac8",
+     "Nevinyrral's Disk"
+    ],
+    [
+     1,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     4,
+     "94a844d2-0574-45a7-b347-e0e329767c42",
+     "Necropotence"
+    ],
+    [
+     4,
+     "259fc423-d078-4668-9e95-8c1a0d2e49ba",
+     "Bad River"
+    ],
+    [
+     4,
+     "13ff3222-91cb-4796-a34e-899ed817694c",
+     "Badlands"
+    ],
+    [
+     2,
+     "bdf476e5-1d57-4b17-b45b-d52fd75aadeb",
+     "Lake of the Dead"
+    ],
+    [
+     2,
+     "5963e0ef-e0bc-4611-ad4f-813a4c0eacfb",
+     "Mishra's Factory"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "4b22be3a-8ce1-47d1-b82e-6c3ccfb0548b",
+     "Underground Sea"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "433e86ce-df04-4182-bb63-ad2607d67dbd",
+     "Contagion"
+    ],
+    [
+     1,
+     "96230edf-568a-47dd-b877-9d92aa58fac8",
+     "Nevinyrral's Disk"
+    ],
+    [
+     1,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     2,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     2,
+     "84d32e68-72b9-432d-a023-7bc6a26b8ad0",
+     "Shatter"
+    ],
+    [
+     2,
+     "b81f041d-98db-4408-9472-c483e4a502bc",
+     "Terror"
+    ],
+    [
+     3,
+     "d0e6203b-cef2-470f-8c79-7b139290e2d5",
+     "Dystopia"
+    ],
+    [
+     3,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Chicago/Extended_decks#Adrian_Sayers",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "adrian-sayers"
+  },
+  {
+   "player": "Justin Schneider",
+   "placing": 6,
+   "archetype": "Frenetic Control",
+   "format": "Extended decks",
+   "title": "Justin Schneider's ''Frenetic Control'' deck",
+   "main": [
+    [
+     4,
+     "c21d3360-8be0-477e-a592-7e64a76570d3",
+     "Frenetic Efreet"
+    ],
+    [
+     1,
+     "c9c0bb7e-8dfc-481c-80f7-b6652b63df39",
+     "Suq'Ata Firewalker"
+    ],
+    [
+     2,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     4,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     4,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     1,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     4,
+     "318304f5-0929-4cd3-97e6-08ac1ac48aa6",
+     "Tithe"
+    ],
+    [
+     3,
+     "aa7714b0-2bfb-458a-8ebf-37ec2c53383e",
+     "Fireball"
+    ],
+    [
+     1,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     2,
+     "cd0d7141-46d2-4aa3-bc77-6b3b4513803e",
+     "Control Magic"
+    ],
+    [
+     2,
+     "9043d8d5-b38a-406f-a44c-49f579c644f0",
+     "Flood Plain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "8b370db5-dfb9-4ea0-9017-bae3e767b041",
+     "Kjeldoran Outpost"
+    ],
+    [
+     4,
+     "5963e0ef-e0bc-4611-ad4f-813a4c0eacfb",
+     "Mishra's Factory"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "c7a15ca4-085f-4d92-8387-c3711c04c8fa",
+     "Plateau"
+    ],
+    [
+     4,
+     "02418479-9455-417f-a6a1-004356faff37",
+     "Tundra"
+    ],
+    [
+     4,
+     "c718911c-c955-4eb9-9e16-be4bd49a4e4e",
+     "Volcanic Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "cd0d7141-46d2-4aa3-bc77-6b3b4513803e",
+     "Control Magic"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     3,
+     "0935377b-384f-4e4c-9fbb-8d2a7d5dc280",
+     "Dwarven Miner"
+    ],
+    [
+     2,
+     "3e30e8f2-f437-4620-a3bc-dd9c29ae6570",
+     "Gerrard's Wisdom"
+    ],
+    [
+     3,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ],
+    [
+     2,
+     "96230edf-568a-47dd-b877-9d92aa58fac8",
+     "Nevinyrral's Disk"
+    ],
+    [
+     2,
+     "e0eaa43f-1c46-4299-9ecd-5f4a32d292cd",
+     "Political Trickery"
+    ],
+    [
+     1,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Chicago/Extended_decks#Justin_Schneider",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "justin-schneider"
+  },
+  {
+   "player": "Kyle Rose",
+   "placing": 7,
+   "archetype": "PT Jank",
+   "format": "Extended decks",
+   "title": "Kyle Rose's ''Swedish Gun'' deck",
+   "main": [
+    [
+     3,
+     "d48a38c9-3dcd-4c18-8840-1b057ede3ff0",
+     "Erhnam Djinn"
+    ],
+    [
+     4,
+     "d8f5279f-c58e-4560-9c68-77d226a3c86c",
+     "Order of Leitbur"
+    ],
+    [
+     3,
+     "60ba93eb-39e6-4af2-9c66-cd38f72daff2",
+     "Savannah Lions"
+    ],
+    [
+     4,
+     "f348b326-8a73-4df9-8faf-e271a36ce373",
+     "Suq'Ata Lancer"
+    ],
+    [
+     4,
+     "ddb021df-ae4a-4ac1-8353-d0b375761714",
+     "White Knight"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     3,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     2,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     4,
+     "318304f5-0929-4cd3-97e6-08ac1ac48aa6",
+     "Tithe"
+    ],
+    [
+     3,
+     "c9ed8b01-959a-47d6-891e-0abbdccf6e4f",
+     "Armageddon"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     2,
+     "9043d8d5-b38a-406f-a44c-49f579c644f0",
+     "Flood Plain"
+    ],
+    [
+     3,
+     "8b370db5-dfb9-4ea0-9017-bae3e767b041",
+     "Kjeldoran Outpost"
+    ],
+    [
+     4,
+     "5963e0ef-e0bc-4611-ad4f-813a4c0eacfb",
+     "Mishra's Factory"
+    ],
+    [
+     3,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "c7a15ca4-085f-4d92-8387-c3711c04c8fa",
+     "Plateau"
+    ],
+    [
+     4,
+     "703243f0-8cb3-420f-958f-5fd4bde30293",
+     "Savannah"
+    ],
+    [
+     2,
+     "02418479-9455-417f-a6a1-004356faff37",
+     "Tundra"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ],
+    [
+     2,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     3,
+     "66805334-1015-4b41-ba9b-116de94b0744",
+     "Honorable Passage"
+    ],
+    [
+     3,
+     "fac4da47-f0b2-4b57-9703-e0ed100d3499",
+     "Karma"
+    ],
+    [
+     3,
+     "6e48981b-8971-4b7c-ae05-29c7e4091a05",
+     "Straw Golem"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Chicago/Extended_decks#Kyle_Rose",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "kyle-rose"
+  },
+  {
+   "player": "Olle Råde",
+   "placing": 8,
+   "archetype": "PT Jank",
+   "format": "Extended decks",
+   "title": "Olle Råde's ''Zila Good Thingy'' deck",
+   "main": [
+    [
+     4,
+     "d8f5279f-c58e-4560-9c68-77d226a3c86c",
+     "Order of Leitbur"
+    ],
+    [
+     4,
+     "e0b3cfc1-68d4-46a8-9ae4-71bdb9c87889",
+     "Order of the White Shield"
+    ],
+    [
+     4,
+     "60ba93eb-39e6-4af2-9c66-cd38f72daff2",
+     "Savannah Lions"
+    ],
+    [
+     4,
+     "ddb021df-ae4a-4ac1-8353-d0b375761714",
+     "White Knight"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     1,
+     "39412e6d-2837-4729-abf9-e64a5ba87e40",
+     "Power Sink"
+    ],
+    [
+     2,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     4,
+     "318304f5-0929-4cd3-97e6-08ac1ac48aa6",
+     "Tithe"
+    ],
+    [
+     1,
+     "c9ed8b01-959a-47d6-891e-0abbdccf6e4f",
+     "Armageddon"
+    ],
+    [
+     2,
+     "aa7714b0-2bfb-458a-8ebf-37ec2c53383e",
+     "Fireball"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     2,
+     "cd0d7141-46d2-4aa3-bc77-6b3b4513803e",
+     "Control Magic"
+    ],
+    [
+     4,
+     "9043d8d5-b38a-406f-a44c-49f579c644f0",
+     "Flood Plain"
+    ],
+    [
+     3,
+     "8b370db5-dfb9-4ea0-9017-bae3e767b041",
+     "Kjeldoran Outpost"
+    ],
+    [
+     2,
+     "5963e0ef-e0bc-4611-ad4f-813a4c0eacfb",
+     "Mishra's Factory"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "c7a15ca4-085f-4d92-8387-c3711c04c8fa",
+     "Plateau"
+    ],
+    [
+     2,
+     "02418479-9455-417f-a6a1-004356faff37",
+     "Tundra"
+    ],
+    [
+     1,
+     "76c33d54-ce55-400e-bec5-79d33a5a20fb",
+     "Undiscovered Paradise"
+    ],
+    [
+     4,
+     "c718911c-c955-4eb9-9e16-be4bd49a4e4e",
+     "Volcanic Island"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "63c1eda1-3e6f-4e9c-adf3-a43164df98bb",
+     "Ankh of Mishra"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ],
+    [
+     3,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     2,
+     "66805334-1015-4b41-ba9b-116de94b0744",
+     "Honorable Passage"
+    ],
+    [
+     2,
+     "fac4da47-f0b2-4b57-9703-e0ed100d3499",
+     "Karma"
+    ],
+    [
+     1,
+     "f4f751c0-02dc-45a2-a4b0-980592509944",
+     "Serenity"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Chicago/Extended_decks#Olle_Råde",
+   "n_main": 62,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "olle-rade"
+  }
+ ],
+ "unmatched_decks": [
+  "Tom Guevin"
+ ],
+ "unresolved": [],
+ "fuzzy": {
+  "Ernham Djinn": "Erhnam Djinn"
+ }
+}

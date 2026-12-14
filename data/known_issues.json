@@ -1,0 +1,7 @@
+{
+ "_comment": "Validation findings that are source problems we cannot yet fix. They are reported as warnings, not errors. Remove an entry once fixed.",
+ "issues": [
+  {"event": "1996-pt-atlanta", "player": "John Yoo", "card": "Desert Nomads",
+   "why": "Arabian Nights card listed in a Mirage sealed deck on mtg.wiki; likely a transcription error for a Mirage card. Needs the original coverage to check."}
+ ]
+}

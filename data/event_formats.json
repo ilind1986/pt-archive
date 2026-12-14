@@ -1,0 +1,48 @@
+{
+ "_comment": "Format spec per event part. 'match' = words that identify a deck subpage (e.g. 'Standard decks') belonging to this part. type: standard | extended | block | limited | vintage | legacy. sets = Scryfall set codes. null sets = not yet curated (validation skipped).",
+ "1996-pt-new-york": [{"label": "Standard (New York Style)", "type": "standard", "match": ["standard", "top 8", "decks"],
+   "note": "New York Style: each deck had to contain at least 5 cards from every set printed to date. https://mtg.wiki/page/New_York_Style"}],
+ "1996-pt-los-angeles": [{"label": "Booster Draft", "type": "limited", "sets": ["4ed", "hml"], "match": ["top 8", "decks"]}],
+ "1996-pt-columbus": [{"label": "Block Constructed (Ice Age / Alliances)", "type": "block", "sets": ["ice", "all"], "ban_format": "ice age block", "match": ["block", "decks"]}],
+ "1996-world-championships": [
+   {"label": "Standard", "type": "standard", "match": ["standard"]},
+   {"label": "Other (Draft, Type 1.5, Team Sealed)", "type": "limited", "sets": null, "match": ["other"]}],
+ "1996-pt-atlanta": [
+   {"label": "Sealed Deck (Mirage)", "type": "limited", "sets": ["mir"], "match": ["top 8", "day 1"]},
+   {"label": "Team Sealed (Ice Age block)", "type": "limited", "sets": ["ice", "all"], "match": ["team"]}],
+ "1996-pt-dallas": [
+   {"label": "Standard", "type": "standard", "match": ["standard"]},
+   {"label": "Classic (Type I) side event", "type": "vintage", "sets": null, "match": ["classic"]}],
+ "1997-pt-los-angeles": [{"label": "Rochester Draft (Mirage / Visions)", "type": "limited", "sets": ["mir", "vis"], "match": ["top 8", "decks"]}],
+ "1997-pt-paris": [{"label": "Block Constructed (Mirage)", "type": "block", "sets": ["mir", "vis"], "ban_format": "mirage block", "match": ["block", "decks"]}],
+ "1997-pt-new-york": [{"label": "Booster Draft (Fifth Edition / Visions)", "type": "limited", "sets": ["5ed", "vis"], "match": ["top 8", "decks"]}],
+ "1997-world-championships": [
+   {"label": "Standard", "type": "standard", "match": ["standard"]},
+   {"label": "Extended", "type": "extended", "match": ["extended"]},
+   {"label": "Rochester Draft (Mirage block) / Team Sealed (5th + Weatherlight)", "type": "limited", "sets": ["mir", "vis", "wth", "5ed"], "match": ["limited"]}],
+ "1997-pt-chicago": [{"label": "Extended", "type": "extended", "match": ["extended", "decks"],
+   "page_banned": ["Balance", "Black Vise", "Braingeyser", "Channel", "Demonic Tutor", "Fastbond", "Hypnotic Specter", "Ivory Tower", "Kird Ape", "Mana Crypt", "Maze of Ith", "Mind Twist", "Regrowth", "Serendib Efreet", "Sol Ring", "Strip Mine", "Wheel of Fortune", "Zuran Orb"]}],
+ "1997-pt-mainz": [{"label": "Rochester Draft (Tempest)", "type": "limited", "sets": ["tmp"], "match": ["draft", "decks"]}],
+ "1998-pt-los-angeles": [{"label": "Block Constructed (Tempest only)", "type": "block", "sets": ["tmp"], "ban_format": "tempest block", "match": ["block", "decks"]}],
+ "1998-pt-new-york": [{"label": "Booster Draft (Tempest / Stronghold)", "type": "limited", "sets": ["tmp", "sth"], "match": ["top 8", "decks", "draft"]}],
+ "1998-world-championships": [
+   {"label": "Standard", "type": "standard", "match": ["standard"]},
+   {"label": "Block Constructed (Rath Cycle)", "type": "block", "sets": ["tmp", "sth", "exo"], "ban_format": "tempest block", "match": ["block"]},
+   {"label": "Booster Draft (Rath Cycle) / Team Sealed (5th)", "type": "limited", "sets": ["tmp", "sth", "exo", "5ed"], "match": ["limited"]}],
+ "1998-pt-chicago": [{"label": "Booster Draft (Rath Cycle)", "type": "limited", "sets": ["tmp", "sth", "exo"], "match": ["top 8", "decks", "draft"]}],
+ "1998-pt-rome": [{"label": "Extended", "type": "extended", "match": ["decks", "extended"],
+   "page_banned": ["Balance", "Black Vise", "Braingeyser", "Channel", "Demonic Tutor", "Fastbond", "Hypnotic Specter", "Ivory Tower", "Kird Ape", "Land Tax", "Mana Crypt", "Maze of Ith", "Mind Twist", "Regrowth", "Serendib Efreet", "Sol Ring", "Strip Mine", "Wheel of Fortune", "Zuran Orb"]}],
+ "1999-pt-los-angeles": [{"label": "Rochester Draft (Urza's Saga)", "type": "limited", "sets": ["usg"], "match": ["decks", "top 8"]}],
+ "1999-pt-new-york": [{"label": "Block Constructed (Urza's Saga / Legacy)", "type": "block", "sets": ["usg", "ulg"], "ban_format": "urza's block", "match": ["decks", "block"],
+   "page_banned": ["Time Spiral", "Windfall"]}],
+ "1999-world-championships": [
+   {"label": "Standard", "type": "standard", "match": ["standard"],
+    "page_banned": ["Dream Halls", "Earthcraft", "Fluctuator", "Lotus Petal", "Memory Jar", "Mind Over Matter", "Recurring Nightmare", "Time Spiral", "Tolarian Academy", "Windfall"]},
+   {"label": "Extended", "type": "extended", "match": ["extended"],
+    "page_banned": ["Balance", "Black Vise", "Braingeyser", "Channel", "Demonic Tutor", "Fastbond", "Hypnotic Specter", "Ivory Tower", "Kird Ape", "Land Tax", "Mana Crypt", "Maze of Ith", "Memory Jar", "Mind Twist", "Regrowth", "Serendib Efreet", "Sol Ring", "Strip Mine", "Tolarian Academy", "Wheel of Fortune", "Zuran Orb"]},
+   {"label": "Rochester Draft / Team Sealed (Urza block)", "type": "limited", "sets": ["usg", "ulg", "uds"], "match": ["limited"]}],
+ "1999-pt-washington-d-c": [{"label": "Team Sealed / Team Rochester (Urza block)", "type": "limited", "sets": ["usg", "ulg", "uds"], "match": []}],
+ "1999-pt-london": [{"label": "Booster Draft (Urza block)", "type": "limited", "sets": ["usg", "ulg", "uds"], "match": []}],
+ "1999-pt-chicago": [{"label": "Extended", "type": "extended", "match": ["decks", "extended"],
+   "page_banned": ["Dream Halls", "Earthcraft", "Lotus Petal", "Mind Over Matter", "Yawgmoth's Will"]}]
+}

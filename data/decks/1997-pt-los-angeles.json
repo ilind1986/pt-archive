@@ -1,0 +1,1856 @@
+{
+ "event_id": "1997-pt-los-angeles",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Tommi Hovi"
+  },
+  {
+   "place": 2,
+   "player": "David Mills"
+  },
+  {
+   "place": 3,
+   "player": "Alan Comer"
+  },
+  {
+   "place": 4,
+   "player": "John Yoo"
+  },
+  {
+   "place": 5,
+   "player": "Truc Bui"
+  },
+  {
+   "place": 6,
+   "player": "John Immordino"
+  },
+  {
+   "place": 7,
+   "player": "Brian Weissman"
+  },
+  {
+   "place": 8,
+   "player": "Ben Possemiers"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Tommi Hovi",
+   "placing": 1,
+   "archetype": null,
+   "format": "Top 8 decks",
+   "title": "",
+   "main": [
+    [
+     1,
+     "4ed04ece-64d2-41a4-bf36-b993cbbf2aac",
+     "Bull Elephant"
+    ],
+    [
+     1,
+     "b49baf80-237c-41ee-8a22-2b6a68a313e7",
+     "Dwarven Vigilantes"
+    ],
+    [
+     1,
+     "6c89e4e6-c4d7-416c-b985-41739c6f5b50",
+     "Ekundu Cyclops"
+    ],
+    [
+     1,
+     "975226a4-2d03-4993-9337-cfd6595011bd",
+     "Flame Elemental"
+    ],
+    [
+     1,
+     "2a073f00-0d03-43d0-a0a8-f5bcee0855fc",
+     "Gibbering Hyenas"
+    ],
+    [
+     1,
+     "f1bb17d7-5396-4c99-88bb-f7ab7d47b023",
+     "Jungle Troll"
+    ],
+    [
+     1,
+     "457705c9-5b0c-4c3a-89dd-80286fac6a6c",
+     "Jungle Wurm"
+    ],
+    [
+     3,
+     "137e0ad2-e10a-4327-86a3-5ac7bc7fc469",
+     "Raging Spirit"
+    ],
+    [
+     2,
+     "86187aed-77ce-4b2d-aab0-0a8f807a9451",
+     "River Boa"
+    ],
+    [
+     1,
+     "adea6cb4-1e74-4137-9c80-1dde004a6b26",
+     "Village Elder"
+    ],
+    [
+     2,
+     "3b2ce431-7101-4256-827d-a14de9f867fd",
+     "Wild Elephant"
+    ],
+    [
+     1,
+     "f8f3fc11-25b4-4a23-9d79-f380a14f0420",
+     "Feral Instinct"
+    ],
+    [
+     1,
+     "e8863518-0bfa-49c3-8c6e-6c9116a81051",
+     "Worldly Tutor"
+    ],
+    [
+     1,
+     "8a922366-ee2a-4ddb-a904-683dcf4f191a",
+     "Elven Cache"
+    ],
+    [
+     1,
+     "c629feae-084c-452f-9c09-4b9716331498",
+     "Kaervek's Torch"
+    ],
+    [
+     1,
+     "31ead5a5-aa01-4601-8d3e-267b65fce3bb",
+     "Armor of Thorns"
+    ],
+    [
+     1,
+     "2b0c82f1-078a-4e8b-8e43-407f5c5d8549",
+     "Lightning Reflexes"
+    ],
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "f922f90a-b1a2-4630-9266-40726ca89f74",
+     "Jungle Basin"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "0b7393aa-d563-45bc-9946-8e7d1729d498",
+     "Mountain Valley"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b437c963-def5-40d6-b567-ae9f1d2a0fa5",
+     "Benevolent Unicorn"
+    ],
+    [
+     1,
+     "8783533d-dd98-4b80-b348-29051e1b5c28",
+     "Blistering Barrier"
+    ],
+    [
+     1,
+     "4ad57fbf-69f3-4367-b061-ed8e0b83b9af",
+     "Circle of Despair"
+    ],
+    [
+     1,
+     "68b06917-7f83-47d4-a466-4e6698cae56d",
+     "Cloak of Invisibility"
+    ],
+    [
+     1,
+     "ff9f4bfe-1585-4eaa-943c-1e85ed79a820",
+     "Disempower"
+    ],
+    [
+     1,
+     "27e9db49-7af7-4bef-ad4c-bf5dfb92030d",
+     "Fog"
+    ],
+    [
+     1,
+     "4c8196e0-c392-4402-b77c-e3d009e9899c",
+     "Kookus"
+    ],
+    [
+     1,
+     "4a574140-0657-4f49-b497-331447f17b29",
+     "Lightning Cloud"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "af029853-cfb0-403b-af51-141ba02ae2e4",
+     "Mtenda Lion"
+    ],
+    [
+     1,
+     "99dd6f15-855f-431f-a3c8-31f1421af88f",
+     "Noble Elephant"
+    ],
+    [
+     1,
+     "ef7788af-8edc-46df-a5b6-895c734ea423",
+     "Panther Warriors"
+    ],
+    [
+     1,
+     "405674c5-607a-43d3-8b46-8741d2339f80",
+     "Phyrexian Marauder"
+    ],
+    [
+     1,
+     "7af75024-6c9b-4844-aeb6-81de25464822",
+     "Phyrexian Walker"
+    ],
+    [
+     2,
+     "3ecaefc8-ead2-47a3-a7ea-b030faab65a7",
+     "Quirion Ranger"
+    ],
+    [
+     1,
+     "2ea2bf6c-a427-4d0c-b447-159959327697",
+     "Sapphire Charm"
+    ],
+    [
+     1,
+     "f38b03dd-a200-48a6-ab65-fb2ac47456df",
+     "Serene Heart"
+    ],
+    [
+     1,
+     "dfbce321-d3c1-4b76-a3fa-27f875015085",
+     "Shaper Guildmage"
+    ],
+    [
+     1,
+     "6053a192-fcf9-4b06-9f46-e84eaadaa882",
+     "Solfatara"
+    ],
+    [
+     2,
+     "6e880df6-fc00-43d2-a9c8-f575f40b78c6",
+     "Stone Rain"
+    ],
+    [
+     1,
+     "e5df4597-1647-4ac2-bdb3-a517598d1431",
+     "Summer Bloom"
+    ],
+    [
+     1,
+     "0e768d03-b2a3-4783-9cf5-7470f0203349",
+     "Telim'Tor's Edict"
+    ],
+    [
+     2,
+     "447f1cce-bbc5-473b-a838-34070f8fd2dc",
+     "Uktabi Faerie"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Los_Angeles/Top_8_decks#Tommi_Hovi",
+   "n_main": 40,
+   "n_side": 28,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "tommi-hovi"
+  },
+  {
+   "player": "David Mills",
+   "placing": 2,
+   "archetype": null,
+   "format": "Top 8 decks",
+   "title": "",
+   "main": [
+    [
+     1,
+     "2f14e92d-307f-4854-b7ec-a2f6ce03dced",
+     "Blighted Shaman"
+    ],
+    [
+     1,
+     "17d18e2f-2d8d-449e-9356-a7351bf0f8c2",
+     "Breathstealer"
+    ],
+    [
+     1,
+     "138439ad-76c6-4d75-8025-e68b94f68fa3",
+     "Breezekeeper"
+    ],
+    [
+     1,
+     "104095ed-55e3-408e-bf70-4fe06bb16d2f",
+     "Crypt Rats"
+    ],
+    [
+     1,
+     "0126f620-1dbf-405c-b5cf-f48b7ef02d32",
+     "Dirtwater Wraith"
+    ],
+    [
+     1,
+     "cf26dcb4-e181-4ba5-bc03-b56f57032b85",
+     "Feral Shadow"
+    ],
+    [
+     1,
+     "b558541f-ae57-41f7-a5bd-e23fa35e68b4",
+     "Jamuraan Lion"
+    ],
+    [
+     1,
+     "67a3541c-8408-40c8-b44f-90035b860f57",
+     "Man-o'-War"
+    ],
+    [
+     1,
+     "bf526a0d-65cc-445f-b2b8-19a2cfdd836b",
+     "Sewer Rats"
+    ],
+    [
+     1,
+     "2948b1d5-c12c-45c4-a3e8-aa470fcee1af",
+     "Wake of Vultures"
+    ],
+    [
+     1,
+     "1053a778-da6a-4b8e-81fb-537a355d4bfe",
+     "Zhalfirin Commander"
+    ],
+    [
+     1,
+     "0df450be-9bd2-45be-ae59-fa8d19f6a391",
+     "Dark Banishing"
+    ],
+    [
+     1,
+     "67d6fbcb-2df7-4b5a-8464-158f6b720a2e",
+     "Meddle"
+    ],
+    [
+     1,
+     "adf41d29-403d-4936-9689-3148d103e700",
+     "Ray of Command"
+    ],
+    [
+     1,
+     "c644f190-63e5-4496-8612-bbe7be91afc9",
+     "Remedy"
+    ],
+    [
+     1,
+     "68413337-ddb9-46f8-8c8e-f3d2d672c652",
+     "Coercion"
+    ],
+    [
+     1,
+     "e75ba79f-4cc2-4ede-8641-559ab94e7e36",
+     "Drain Life"
+    ],
+    [
+     2,
+     "6f54e7ea-bb87-4ce0-96b6-4fc82605ed2a",
+     "Grave Servitude"
+    ],
+    [
+     1,
+     "5f5e0b10-c8cf-450c-bfd3-bcb0528ec330",
+     "Pacifism"
+    ],
+    [
+     1,
+     "cb8f5ee4-285a-4c37-adcb-514b3e4bdad3",
+     "Sun Clasp"
+    ],
+    [
+     1,
+     "edc05b33-2bfa-4692-bb3b-26b7cf111ce8",
+     "Ward of Lights"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     5,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "ef2bb4fa-f292-4d19-aaa4-cfbe445caf45",
+     "Quicksand"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "dcd41ed1-4a12-416b-8ba0-51a9c0927ddb",
+     "Binding Agony"
+    ],
+    [
+     1,
+     "10e95489-a94d-4523-964c-ec9753103a62",
+     "Blanket of Night"
+    ],
+    [
+     1,
+     "8783533d-dd98-4b80-b348-29051e1b5c28",
+     "Blistering Barrier"
+    ],
+    [
+     1,
+     "dc4a4996-108a-4aac-850f-2d9f76403446",
+     "Boomerang"
+    ],
+    [
+     1,
+     "b81e5dbd-47a5-4994-91b7-e2a50c8e098d",
+     "Chaos Charm"
+    ],
+    [
+     1,
+     "37a1f340-10d5-407e-bf2b-cbbbb6cab985",
+     "Crimson Hellkite"
+    ],
+    [
+     1,
+     "29f4c69a-ca59-4e9f-a808-87ba85b34f2f",
+     "Dark Privilege"
+    ],
+    [
+     1,
+     "53f7c868-b03e-4fc2-8dcf-a75bbfa3272b",
+     "Dark Ritual"
+    ],
+    [
+     1,
+     "ff9f4bfe-1585-4eaa-943c-1e85ed79a820",
+     "Disempower"
+    ],
+    [
+     1,
+     "231f8edb-4ea1-44be-8794-b76a31462dfc",
+     "Divine Offering"
+    ],
+    [
+     1,
+     "53cc4b93-538d-4193-8bbb-5b73d3ce9d79",
+     "Elephant Grass"
+    ],
+    [
+     1,
+     "ea016b84-7f77-42e7-bd14-2e62a1e35f3b",
+     "Ersatz Gnomes"
+    ],
+    [
+     1,
+     "4ce95005-82b3-4921-b1c4-60d775a012a2",
+     "Hearth Charm"
+    ],
+    [
+     1,
+     "cd1a6508-aaba-4515-9496-057915d02040",
+     "Illumination"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "2b0c82f1-078a-4e8b-8e43-407f5c5d8549",
+     "Lightning Reflexes"
+    ],
+    [
+     1,
+     "f7b70077-5518-45f9-9833-01a4f8afac71",
+     "Mortal Wound"
+    ],
+    [
+     1,
+     "5b4b08a5-3af8-4c33-ab5e-7bee7f79e77a",
+     "Nocturnal Raid"
+    ],
+    [
+     1,
+     "7af75024-6c9b-4844-aeb6-81de25464822",
+     "Phyrexian Walker"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "022dae2e-7fc3-486e-9168-59652d9ab21c",
+     "Prismatic Circle"
+    ],
+    [
+     1,
+     "504d5c29-7c37-4c31-8549-2a49eeef74c8",
+     "Reality Ripple"
+    ],
+    [
+     1,
+     "0af91b63-a874-4184-8f8f-3871429fd1ad",
+     "Ritual of Steel"
+    ],
+    [
+     1,
+     "7bb41690-f8ec-462a-ba29-be453eb86fca",
+     "Sandstorm"
+    ],
+    [
+     1,
+     "2a8e14be-6f93-428d-a204-e2399dc93797",
+     "Shrieking Drake"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "87547bf0-02cf-4d83-9a1f-c82d2f1a22f1",
+     "Tranquil Domain"
+    ],
+    [
+     1,
+     "c56f0f4c-c85a-4931-b22a-42dc5d1dc7dd",
+     "Zombie Mob"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Los_Angeles/Top_8_decks#David_Mills",
+   "n_main": 40,
+   "n_side": 29,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "david-mills"
+  },
+  {
+   "player": "Alan Comer",
+   "placing": 3,
+   "archetype": null,
+   "format": "Top 8 decks",
+   "title": "",
+   "main": [
+    [
+     1,
+     "c39112ab-ee1f-4f00-b18b-692b5fe32b80",
+     "Army Ants"
+    ],
+    [
+     1,
+     "0df450be-9bd2-45be-ae59-fa8d19f6a391",
+     "Dark Banishing"
+    ],
+    [
+     1,
+     "042fd95a-5e85-4ce5-bb68-066a295c54fb",
+     "Burning Shield Askari"
+    ],
+    [
+     1,
+     "104095ed-55e3-408e-bf70-4fe06bb16d2f",
+     "Crypt Rats"
+    ],
+    [
+     1,
+     "a00e5eb6-b916-4cd6-8ff2-c02f4929abc7",
+     "Delirium"
+    ],
+    [
+     1,
+     "4863e1cf-3ef2-4c2d-a0ea-b73ca60c660d",
+     "Fetid Horror"
+    ],
+    [
+     1,
+     "d04a836b-7e42-424d-9600-42a40d0dfccd",
+     "Gravebane Zombie"
+    ],
+    [
+     1,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     1,
+     "b8c8cde9-34db-4185-86f5-4289969880c5",
+     "Infernal Harvest"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "7c69cb2b-14f1-4215-aba8-c107493c3036",
+     "Kaervek's Hex"
+    ],
+    [
+     1,
+     "8a2726a4-29b7-4836-bd0a-9c0d914ed915",
+     "Magma Mine"
+    ],
+    [
+     5,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "1dd6df3f-eac4-4f30-b832-4a3f3a97632f",
+     "Raging Gorilla"
+    ],
+    [
+     1,
+     "e11926bf-ca14-4e1e-aca5-9ffedb91868c",
+     "Sandbar Crocodile"
+    ],
+    [
+     1,
+     "f17954dd-c8e0-4983-b81e-5440cca41afc",
+     "Sea Scryer"
+    ],
+    [
+     2,
+     "d3c68573-95b1-4db5-bbea-363b86f713c1",
+     "Searing Spear Askari"
+    ],
+    [
+     1,
+     "cd97f8b4-e751-4b52-987b-a442aef57809",
+     "Skulking Ghost"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "05a7ca83-e820-433f-b9e9-151e817d3708",
+     "Tar Pit Warrior"
+    ],
+    [
+     1,
+     "3605c5ac-3b35-41a5-9266-286fb1d11716",
+     "Teferi's Drake"
+    ],
+    [
+     1,
+     "61b3ad9d-485f-4479-b18f-506847af43f2",
+     "Thirst"
+    ],
+    [
+     2,
+     "b446c3bd-3c7d-4d59-ba59-3dd80818465e",
+     "Undo"
+    ],
+    [
+     1,
+     "0678beaf-564c-4e98-b45f-a544925683a1",
+     "Urborg Panther"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "709e99f1-288b-49e0-80a1-f817b457a2cf",
+     "Bay Falcon"
+    ],
+    [
+     1,
+     "5dbfd316-a0a9-4caa-99b1-069931d2aaa4",
+     "Blind Fury"
+    ],
+    [
+     1,
+     "ddfc7dac-f921-4529-935c-6c588890c522",
+     "Bone Mask"
+    ],
+    [
+     1,
+     "c9a9550c-e6bb-4fe3-930f-6266024dbead",
+     "Breathstealer's Crypt"
+    ],
+    [
+     1,
+     "3f347ebf-e0d2-4ae0-ad84-df7a460404e0",
+     "Coral Atoll"
+    ],
+    [
+     1,
+     "82246ef2-4267-4daf-9463-908c2e142e7d",
+     "Crystal Golem"
+    ],
+    [
+     1,
+     "ff9f4bfe-1585-4eaa-943c-1e85ed79a820",
+     "Disempower"
+    ],
+    [
+     1,
+     "231f8edb-4ea1-44be-8794-b76a31462dfc",
+     "Divine Offering"
+    ],
+    [
+     1,
+     "db130ff4-7525-421f-b7e7-200921ecbdec",
+     "Dwarven Nomad"
+    ],
+    [
+     1,
+     "904b3db5-70bc-4d49-9887-f504aff8666f",
+     "Emerald Charm"
+    ],
+    [
+     1,
+     "0afc2d2f-4fdb-440f-9c35-45bf103c0437",
+     "Goblin Tinkerer"
+    ],
+    [
+     1,
+     "4ce95005-82b3-4921-b1c4-60d775a012a2",
+     "Hearth Charm"
+    ],
+    [
+     1,
+     "9344ae2e-cb2e-400d-9157-e8158ce31813",
+     "Juju Bubble"
+    ],
+    [
+     1,
+     "f4669822-716b-45c7-a7f2-040062509fe9",
+     "Mana Prism"
+    ],
+    [
+     3,
+     "19edc98c-edc2-47bf-b2da-00f536d7c158",
+     "Merfolk Raiders"
+    ],
+    [
+     1,
+     "0edf5bac-36a9-4f35-afd1-73f7e1aab51b",
+     "Mtenda Herder"
+    ],
+    [
+     1,
+     "4e73634a-9df8-4c36-b1d2-f366eae902fc",
+     "Parapet"
+    ],
+    [
+     1,
+     "745a2815-8487-4b78-93b7-d1d4ef6adc8f",
+     "Pyric Salamander"
+    ],
+    [
+     1,
+     "5315ba59-ca80-498e-b21a-ed87e6a4c955",
+     "Restless Dead"
+    ],
+    [
+     1,
+     "86187aed-77ce-4b2d-aab0-0a8f807a9451",
+     "River Boa"
+    ],
+    [
+     1,
+     "77ae796e-fc56-47b9-b8a0-97e24fbd60f7",
+     "Soulshriek"
+    ],
+    [
+     1,
+     "87547bf0-02cf-4d83-9a1f-c82d2f1a22f1",
+     "Tranquil Domain"
+    ],
+    [
+     1,
+     "aaf176ff-646f-4182-a546-fe648498587d",
+     "Vitalizing Cascade"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Los_Angeles/Top_8_decks#Alan_Comer",
+   "n_main": 41,
+   "n_side": 25,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "alan-comer"
+  },
+  {
+   "player": "John Yoo",
+   "placing": 4,
+   "archetype": null,
+   "format": "Top 8 decks",
+   "title": "",
+   "main": [
+    [
+     1,
+     "7b75b74c-6003-4b34-bae3-2c9e2f880042",
+     "Armorer Guildmage"
+    ],
+    [
+     2,
+     "138439ad-76c6-4d75-8025-e68b94f68fa3",
+     "Breezekeeper"
+    ],
+    [
+     1,
+     "55cbc0e8-eeec-433a-b70c-3501238b658b",
+     "Burning Palm Efreet"
+    ],
+    [
+     1,
+     "042fd95a-5e85-4ce5-bb68-066a295c54fb",
+     "Burning Shield Askari"
+    ],
+    [
+     1,
+     "250a027f-2b3e-4eaf-899a-a9da8be20070",
+     "Cadaverous Knight"
+    ],
+    [
+     2,
+     "b49baf80-237c-41ee-8a22-2b6a68a313e7",
+     "Dwarven Vigilantes"
+    ],
+    [
+     2,
+     "a9277df9-1417-45bc-bebf-d9a7595f54c9",
+     "Goblin Soothsayer"
+    ],
+    [
+     1,
+     "84b1d4e1-ca8a-4eed-b5c4-364876938aee",
+     "Harmattan Efreet"
+    ],
+    [
+     1,
+     "04936918-7ef3-42fa-b0cd-87d18cb69d2c",
+     "Hulking Cyclops"
+    ],
+    [
+     1,
+     "cdda63d7-e3ea-455c-b7d4-c6cfdda2703c",
+     "Shadow Guildmage"
+    ],
+    [
+     1,
+     "cd97f8b4-e751-4b52-987b-a442aef57809",
+     "Skulking Ghost"
+    ],
+    [
+     1,
+     "f348b326-8a73-4df9-8faf-e271a36ce373",
+     "Suq'Ata Lancer"
+    ],
+    [
+     1,
+     "05a7ca83-e820-433f-b9e9-151e817d3708",
+     "Tar Pit Warrior"
+    ],
+    [
+     3,
+     "c5661500-c48f-4f6d-bbe7-c8bd7118d862",
+     "Talruum Minotaur"
+    ],
+    [
+     1,
+     "0678beaf-564c-4e98-b45f-a544925683a1",
+     "Urborg Panther"
+    ],
+    [
+     1,
+     "b446c3bd-3c7d-4d59-ba59-3dd80818465e",
+     "Undo"
+    ],
+    [
+     1,
+     "42b2db4c-4a1d-436f-9eeb-53a04db46c58",
+     "Enfeeblement"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     5,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "dc4a4996-108a-4aac-850f-2d9f76403446",
+     "Boomerang"
+    ],
+    [
+     1,
+     "3bcb7436-f7d9-4bb0-81be-7a3db9d8329f",
+     "Choking Sands"
+    ],
+    [
+     1,
+     "53f7c868-b03e-4fc2-8dcf-a75bbfa3272b",
+     "Dark Ritual"
+    ],
+    [
+     1,
+     "6f5b6cba-3b57-4e6a-afa7-0cb62e5cc7d4",
+     "Death Watch"
+    ],
+    [
+     1,
+     "d9583aab-3eff-4d88-84d5-7219ab982636",
+     "Dream Tides"
+    ],
+    [
+     1,
+     "ee04afb0-184f-4a13-8d44-0fbe121b1eff",
+     "Favorable Destiny"
+    ],
+    [
+     1,
+     "18710b5e-5403-48cd-9541-8154ba0a0b30",
+     "Femeref Scouts"
+    ],
+    [
+     1,
+     "27e9db49-7af7-4bef-ad4c-bf5dfb92030d",
+     "Fog"
+    ],
+    [
+     1,
+     "8b34b211-985b-4934-bb3b-8e6672685ac2",
+     "Forbidden Crypt"
+    ],
+    [
+     1,
+     "a6a8861c-b6fe-45a6-86e4-9160c36362ff",
+     "Goblin Elite Infantry"
+    ],
+    [
+     1,
+     "792e1072-00bf-4f63-b956-5f20cdf09f11",
+     "Goblin Recruiter"
+    ],
+    [
+     1,
+     "331233ba-0ddc-4cb2-b3b7-1b782e03529f",
+     "Grim Feast"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "bbfb3e4a-b389-4391-8141-13b68c0ef2e0",
+     "Memory Lapse"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "b0f87e25-6604-4723-9467-1e4fedc1157a",
+     "Peace Talks"
+    ],
+    [
+     1,
+     "3ecaefc8-ead2-47a3-a7ea-b030faab65a7",
+     "Quirion Ranger"
+    ],
+    [
+     1,
+     "6e7bb687-8243-4377-80b5-67ce6b65f9b7",
+     "Rock Basilisk"
+    ],
+    [
+     2,
+     "115c7ca7-c27b-43ca-9281-be6913e90059",
+     "Sabertooth Cobra"
+    ],
+    [
+     1,
+     "cb8f5ee4-285a-4c37-adcb-514b3e4bdad3",
+     "Sun Clasp"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "6fb6e37e-d774-4a50-8ea3-b955535c2065",
+     "Teeka's Dragon"
+    ],
+    [
+     1,
+     "0c978da4-9caa-4b4b-be52-889677962ec9",
+     "Telim'Tor's Darts"
+    ],
+    [
+     1,
+     "318304f5-0929-4cd3-97e6-08ac1ac48aa6",
+     "Tithe"
+    ],
+    [
+     1,
+     "cd2791e8-0b61-49b8-8b72-ff2737df1049",
+     "Vanishing"
+    ],
+    [
+     1,
+     "16a7895a-ca23-4112-a91f-4b1528e75cea",
+     "Wall of Corpses"
+    ],
+    [
+     1,
+     "2f91818f-a6fe-4472-b52b-ab574f790905",
+     "Zebra Unicorn"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Los_Angeles/Top_8_decks#John_Yoo",
+   "n_main": 40,
+   "n_side": 32,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "john-yoo"
+  },
+  {
+   "player": "Truc Bui",
+   "placing": 5,
+   "archetype": null,
+   "format": "Top 8 decks",
+   "title": "",
+   "main": [
+    [
+     1,
+     "042fd95a-5e85-4ce5-bb68-066a295c54fb",
+     "Burning Shield Askari"
+    ],
+    [
+     1,
+     "250a027f-2b3e-4eaf-899a-a9da8be20070",
+     "Cadaverous Knight"
+    ],
+    [
+     1,
+     "b49baf80-237c-41ee-8a22-2b6a68a313e7",
+     "Dwarven Vigilantes"
+    ],
+    [
+     1,
+     "4956008e-d912-48ba-9b82-176258281060",
+     "Fallen Askari"
+    ],
+    [
+     1,
+     "4863e1cf-3ef2-4c2d-a0ea-b73ca60c660d",
+     "Fetid Horror"
+    ],
+    [
+     2,
+     "1dd6df3f-eac4-4f30-b832-4a3f3a97632f",
+     "Raging Gorilla"
+    ],
+    [
+     2,
+     "cdda63d7-e3ea-455c-b7d4-c6cfdda2703c",
+     "Shadow Guildmage"
+    ],
+    [
+     1,
+     "cd97f8b4-e751-4b52-987b-a442aef57809",
+     "Skulking Ghost"
+    ],
+    [
+     1,
+     "f348b326-8a73-4df9-8faf-e271a36ce373",
+     "Suq'Ata Lancer"
+    ],
+    [
+     1,
+     "9352e742-9a22-4463-b41f-3117ff1540ed",
+     "Talruum Champion"
+    ],
+    [
+     1,
+     "f46e06e2-1658-4bec-b94e-91935cc667fb",
+     "Viashino Warrior"
+    ],
+    [
+     1,
+     "c56f0f4c-c85a-4931-b22a-42dc5d1dc7dd",
+     "Zombie Mob"
+    ],
+    [
+     2,
+     "0df450be-9bd2-45be-ae59-fa8d19f6a391",
+     "Dark Banishing"
+    ],
+    [
+     1,
+     "53f7c868-b03e-4fc2-8dcf-a75bbfa3272b",
+     "Dark Ritual"
+    ],
+    [
+     1,
+     "e75ba79f-4cc2-4ede-8641-559ab94e7e36",
+     "Drain Life"
+    ],
+    [
+     1,
+     "8d0adc5c-3fdd-4e22-b783-5651f8e57b65",
+     "Final Fortune"
+    ],
+    [
+     1,
+     "b8c8cde9-34db-4185-86f5-4289969880c5",
+     "Infernal Harvest"
+    ],
+    [
+     1,
+     "dc1c0e8c-d0c1-445c-968f-7dec91e5d5fc",
+     "Relentless Assault"
+    ],
+    [
+     2,
+     "42b2db4c-4a1d-436f-9eeb-53a04db46c58",
+     "Enfeeblement"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     10,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "dcd41ed1-4a12-416b-8ba0-51a9c0927ddb",
+     "Binding Agony"
+    ],
+    [
+     1,
+     "b0af249d-9255-42f5-bafc-ac61ee281930",
+     "Chariot of the Sun"
+    ],
+    [
+     1,
+     "6f5b6cba-3b57-4e6a-afa7-0cb62e5cc7d4",
+     "Death Watch"
+    ],
+    [
+     1,
+     "62817ef5-9b8d-4bca-bdd4-ab3bc4e063d0",
+     "Decomposition"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "81338d64-8fc3-41ac-afc8-e2a79df1159b",
+     "Dream Cache"
+    ],
+    [
+     1,
+     "ea8d1c55-e045-4a3f-92f0-4ecd86362b97",
+     "Dream Fighter"
+    ],
+    [
+     1,
+     "635cc10e-ca25-49a2-af44-3b064263a254",
+     "Elixir of Vitality"
+    ],
+    [
+     1,
+     "9ebe32fc-3b6e-4cb9-9af0-1a6c3c6ad885",
+     "Goblin Swine-Rider"
+    ],
+    [
+     1,
+     "13f69c70-dc93-4983-b649-d91b22633eb9",
+     "Jolt"
+    ],
+    [
+     1,
+     "c474b52f-2f50-416e-b6c2-07043c7b339d",
+     "Guiding Spirit"
+    ],
+    [
+     1,
+     "ced9130c-2865-49df-abdd-84069aa1b180",
+     "Haunting Apparition"
+    ],
+    [
+     1,
+     "9963b6a9-d715-430e-9b5e-576fb688d944",
+     "Locust Swarm"
+    ],
+    [
+     1,
+     "f1d300b6-f9cf-40a9-8520-d78cd7d813cf",
+     "Nettletooth Djinn"
+    ],
+    [
+     1,
+     "89390a33-b289-4edd-a114-6616e49a49c2",
+     "Regeneration"
+    ],
+    [
+     2,
+     "5bf93d4f-be59-4aa7-83d5-7c35d1f07fae",
+     "Righteous Aura"
+    ],
+    [
+     2,
+     "7bb41690-f8ec-462a-ba29-be453eb86fca",
+     "Sandstorm"
+    ],
+    [
+     1,
+     "0b9b5856-9396-4a55-8675-58cd171df708",
+     "Sealed Fate"
+    ],
+    [
+     1,
+     "6e422d5e-d9f5-492d-b82a-31f7274d4153",
+     "Teferi's Curse"
+    ],
+    [
+     1,
+     "8a3a8a02-b7da-4648-a772-c9efb7c332da",
+     "Teferi's Honor Guard"
+    ],
+    [
+     1,
+     "4281a153-665b-44cf-bcff-9cf88c14c2b5",
+     "Tremor"
+    ],
+    [
+     1,
+     "10a52a73-157f-475e-975a-eb00c80573d4",
+     "Unerring Sling"
+    ],
+    [
+     1,
+     "7aad0a80-cf7b-4224-8e72-d611e0be3383",
+     "Wicked Reward"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Los_Angeles/Top_8_decks#Truc_Bui",
+   "n_main": 40,
+   "n_side": 25,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "truc-bui"
+  },
+  {
+   "player": "John Immordino",
+   "placing": 6,
+   "archetype": null,
+   "format": "Top 8 decks",
+   "title": "",
+   "main": [
+    [
+     1,
+     "138439ad-76c6-4d75-8025-e68b94f68fa3",
+     "Breezekeeper"
+    ],
+    [
+     1,
+     "e2117373-6f0a-41c8-ab6a-9014b9628e64",
+     "Femeref Healer"
+    ],
+    [
+     1,
+     "4365521e-996d-4eca-bbc9-b0988fa973ae",
+     "Femeref Knight"
+    ],
+    [
+     3,
+     "18710b5e-5403-48cd-9541-8154ba0a0b30",
+     "Femeref Scouts"
+    ],
+    [
+     1,
+     "cf26dcb4-e181-4ba5-bc03-b56f57032b85",
+     "Feral Shadow"
+    ],
+    [
+     1,
+     "f5a85674-fd09-42d8-bba7-5656be25fcea",
+     "Floodgate"
+    ],
+    [
+     1,
+     "f2edb543-de33-4eed-892c-98038eec96e2",
+     "Knight of Valor"
+    ],
+    [
+     1,
+     "49e3ac82-7c22-4dec-b61a-b581148c0419",
+     "Kukemssa Serpent"
+    ],
+    [
+     1,
+     "5315ba59-ca80-498e-b21a-ed87e6a4c955",
+     "Restless Dead"
+    ],
+    [
+     2,
+     "050dac46-9ba0-4b8a-b61b-1c7ec6f3723a",
+     "Waterspout Djinn"
+    ],
+    [
+     2,
+     "0df450be-9bd2-45be-ae59-fa8d19f6a391",
+     "Dark Banishing"
+    ],
+    [
+     1,
+     "66805334-1015-4b41-ba9b-116de94b0744",
+     "Honorable Passage"
+    ],
+    [
+     1,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     1,
+     "dded2874-e80f-401a-b700-52c54dd6da60",
+     "Ivory Charm"
+    ],
+    [
+     1,
+     "13f69c70-dc93-4983-b649-d91b22633eb9",
+     "Jolt"
+    ],
+    [
+     1,
+     "39412e6d-2837-4729-abf9-e64a5ba87e40",
+     "Power Sink"
+    ],
+    [
+     1,
+     "68413337-ddb9-46f8-8c8e-f3d2d672c652",
+     "Coercion"
+    ],
+    [
+     1,
+     "81338d64-8fc3-41ac-afc8-e2a79df1159b",
+     "Dream Cache"
+    ],
+    [
+     1,
+     "1386d111-a2a7-4df1-91d7-947664126989",
+     "Charcoal Diamond"
+    ],
+    [
+     1,
+     "5f5e0b10-c8cf-450c-bfd3-bcb0528ec330",
+     "Pacifism"
+    ],
+    [
+     1,
+     "9043d8d5-b38a-406f-a44c-49f579c644f0",
+     "Flood Plain"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     5,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "18e96674-6fd8-4046-a3fe-7ba80138d85d",
+     "Alarum"
+    ],
+    [
+     1,
+     "68b06917-7f83-47d4-a466-4e6698cae56d",
+     "Cloak of Invisibility"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "29f4c69a-ca59-4e9f-a808-87ba85b34f2f",
+     "Dark Privilege"
+    ],
+    [
+     1,
+     "de96ef93-a2e0-409d-9d25-fcb2405039b5",
+     "Dazzling Beauty"
+    ],
+    [
+     1,
+     "a80c3af8-470e-4e95-9579-cfdf18fbdbfa",
+     "Desolation"
+    ],
+    [
+     1,
+     "231f8edb-4ea1-44be-8794-b76a31462dfc",
+     "Divine Offering"
+    ],
+    [
+     1,
+     "e75ba79f-4cc2-4ede-8641-559ab94e7e36",
+     "Drain Life"
+    ],
+    [
+     1,
+     "32001382-3079-4bbe-8d86-05da654c0d1a",
+     "Early Harvest"
+    ],
+    [
+     1,
+     "8603bf74-faab-4910-8e45-0f2e3b318efb",
+     "Firebreathing"
+    ],
+    [
+     1,
+     "8cdda36f-5e82-4c2f-8eaa-75b9bbc93a02",
+     "Freewind Falcon"
+    ],
+    [
+     1,
+     "42798e2b-9a5c-4f93-8f77-b7bb7a916d07",
+     "Infantry Veteran"
+    ],
+    [
+     1,
+     "39b699e1-79c6-4960-97dc-d58574181bbe",
+     "Jolrael's Centaur"
+    ],
+    [
+     1,
+     "0edf5bac-36a9-4f35-afd1-73f7e1aab51b",
+     "Mtenda Herder"
+    ],
+    [
+     1,
+     "4e73634a-9df8-4c36-b1d2-f366eae902fc",
+     "Parapet"
+    ],
+    [
+     1,
+     "7af75024-6c9b-4844-aeb6-81de25464822",
+     "Phyrexian Walker"
+    ],
+    [
+     1,
+     "504d5c29-7c37-4c31-8549-2a49eeef74c8",
+     "Reality Ripple"
+    ],
+    [
+     1,
+     "dfbce321-d3c1-4b76-a3fa-27f875015085",
+     "Shaper Guildmage"
+    ],
+    [
+     1,
+     "8f5822ae-651f-410e-9316-5522eeb52d72",
+     "Sisay's Ring"
+    ],
+    [
+     1,
+     "6053a192-fcf9-4b06-9f46-e84eaadaa882",
+     "Solfatara"
+    ],
+    [
+     1,
+     "8bc5546e-554f-430d-80b1-99578b5ea188",
+     "Soul Echo"
+    ],
+    [
+     1,
+     "c56d2c5b-c3e3-4236-bc38-286e250aa4f7",
+     "Vision Charm"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Los_Angeles/Top_8_decks#John_Immordino",
+   "n_main": 40,
+   "n_side": 23,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "john-immordino"
+  },
+  {
+   "player": "Brian Weissman",
+   "placing": 7,
+   "archetype": null,
+   "format": "Top 8 decks",
+   "title": "",
+   "main": [
+    [
+     1,
+     "a82d9c9b-ec17-4f51-a6bf-5984ca4433e5",
+     "Azimaet Drake"
+    ],
+    [
+     1,
+     "8783533d-dd98-4b80-b348-29051e1b5c28",
+     "Blistering Barrier"
+    ],
+    [
+     1,
+     "ea8d1c55-e045-4a3f-92f0-4ecd86362b97",
+     "Dream Fighter"
+    ],
+    [
+     1,
+     "6c89e4e6-c4d7-416c-b985-41739c6f5b50",
+     "Ekundu Cyclops"
+    ],
+    [
+     1,
+     "f203671b-76f7-4be0-80a9-826fbb450fe7",
+     "Ethereal Champion"
+    ],
+    [
+     1,
+     "4365521e-996d-4eca-bbc9-b0988fa973ae",
+     "Femeref Knight"
+    ],
+    [
+     1,
+     "d72b69aa-fb61-441e-9b62-4534d7a32a69",
+     "Harbor Guardian"
+    ],
+    [
+     1,
+     "b9be76a3-e14f-48dd-8824-17d5708ac7e0",
+     "Hazerider Drake"
+    ],
+    [
+     1,
+     "e9893534-3d05-42c2-93ff-f28ffae89aa3",
+     "Knight of the Mists"
+    ],
+    [
+     1,
+     "49e3ac82-7c22-4dec-b61a-b581148c0419",
+     "Kukemssa Serpent"
+    ],
+    [
+     1,
+     "2351a9fa-17b5-41fc-93d0-34731d54f915",
+     "Merfolk Seer"
+    ],
+    [
+     1,
+     "99dd6f15-855f-431f-a3c8-31f1421af88f",
+     "Noble Elephant"
+    ],
+    [
+     1,
+     "f46e06e2-1658-4bec-b94e-91935cc667fb",
+     "Viashino Warrior"
+    ],
+    [
+     1,
+     "994db177-03f5-43dd-bf7b-2994e8d430d3",
+     "Volcanic Dragon"
+    ],
+    [
+     1,
+     "050dac46-9ba0-4b8a-b61b-1c7ec6f3723a",
+     "Waterspout Djinn"
+    ],
+    [
+     1,
+     "5a43b164-61a4-4dcb-9397-45356ad4260e",
+     "Zuberi, Golden Feather"
+    ],
+    [
+     1,
+     "13f69c70-dc93-4983-b649-d91b22633eb9",
+     "Jolt"
+    ],
+    [
+     1,
+     "c644f190-63e5-4496-8612-bbe7be91afc9",
+     "Remedy"
+    ],
+    [
+     2,
+     "0b2e7c1a-dc07-4138-a560-dc80fa723860",
+     "Rock Slide"
+    ],
+    [
+     1,
+     "c3c9da49-ef4f-48c7-99c8-0f226b485285",
+     "Warrior's Honor"
+    ],
+    [
+     1,
+     "af3936ab-0156-438d-9fef-a924d2fcffc3",
+     "Gossamer Chains"
+    ],
+    [
+     1,
+     "43c88fcd-aac9-4741-8fd6-31ac81c5bb6f",
+     "Mystic Veil"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     5,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "10e95489-a94d-4523-964c-ec9753103a62",
+     "Blanket of Night"
+    ],
+    [
+     1,
+     "dc4a4996-108a-4aac-850f-2d9f76403446",
+     "Boomerang"
+    ],
+    [
+     1,
+     "6e93cb9a-44c8-49fb-b6a7-bfdf7bd725fe",
+     "Civic Guildmage"
+    ],
+    [
+     1,
+     "68b06917-7f83-47d4-a466-4e6698cae56d",
+     "Cloak of Invisibility"
+    ],
+    [
+     1,
+     "b2d7251e-2848-4b85-8d99-7c43be163dfb",
+     "Crash of Rhinos"
+    ],
+    [
+     1,
+     "616d6013-24f4-4999-9bf3-5b0764e52fa6",
+     "Crystal Vein"
+    ],
+    [
+     1,
+     "38ba1956-5505-4a7a-b6af-e75715b1401f",
+     "Dormant Volcano"
+    ],
+    [
+     1,
+     "2f3237fe-9e07-4aad-8bc8-7ef4b510dd36",
+     "Ebony Charm"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "8cdda36f-5e82-4c2f-8eaa-75b9bbc93a02",
+     "Freewind Falcon"
+    ],
+    [
+     1,
+     "0afc2d2f-4fdb-440f-9c35-45bf103c0437",
+     "Goblin Tinkerer"
+    ],
+    [
+     1,
+     "a1b5c83e-cf8b-4644-8315-35387a4f491f",
+     "Hope Charm"
+    ],
+    [
+     1,
+     "79bfef02-3586-424a-aff9-a6ec0d4f1135",
+     "Horrible Hordes"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "39b699e1-79c6-4960-97dc-d58574181bbe",
+     "Jolrael's Centaur"
+    ],
+    [
+     1,
+     "f9ca35e1-24c5-46f4-a666-0dfe2c920e8b",
+     "King Cheetah"
+    ],
+    [
+     1,
+     "280148c5-3a2f-48f7-a147-4578f2068073",
+     "Kukemssa Pirates"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "f7b70077-5518-45f9-9833-01a4f8afac71",
+     "Mortal Wound"
+    ],
+    [
+     1,
+     "ef7788af-8edc-46df-a5b6-895c734ea423",
+     "Panther Warriors"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "48e2f2c3-9d99-4535-915f-551fbb59ade5",
+     "Radiant Essence"
+    ],
+    [
+     1,
+     "8539f295-5d58-4436-a73a-b9277c4c7795",
+     "Rampant Growth"
+    ],
+    [
+     1,
+     "504d5c29-7c37-4c31-8549-2a49eeef74c8",
+     "Reality Ripple"
+    ],
+    [
+     1,
+     "89390a33-b289-4edd-a114-6616e49a49c2",
+     "Regeneration"
+    ],
+    [
+     1,
+     "0af91b63-a874-4184-8f8f-3871429fd1ad",
+     "Ritual of Steel"
+    ],
+    [
+     1,
+     "77ae796e-fc56-47b9-b8a0-97e24fbd60f7",
+     "Soulshriek"
+    ],
+    [
+     1,
+     "aa17782b-d8e7-423b-9f03-01ccb600f69a",
+     "Windreaper Falcon"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtg.wiki/page/1997_Pro_Tour_Los_Angeles/Top_8_decks#Brian_Weissman",
+   "n_main": 41,
+   "n_side": 35,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "brian-weissman"
+  }
+ ],
+ "unmatched_decks": [
+  "Jess Means",
+  "Zvi Mowshowitz",
+  "Aaron Kline",
+  "Brian Harding"
+ ],
+ "unresolved": [
+  "Spider Charm"
+ ],
+ "fuzzy": {
+  "Rockslide": "Rock Slide",
+  "Telim Tor's Darts": "Telim'Tor's Darts",
+  "Telim Tor's Edict": "Telim'Tor's Edict"
+ }
+}

@@ -1,0 +1,64 @@
+"""Card-name resolution against the Scryfall index (build/cards.json).
+
+resolver(name, before=date) -> oracle_id or None.
+Order: data/aliases.json (hand-curated) -> exact (normalised) -> simple
+plural / "xN" clean-up -> fuzzy match among cards printed before `before`.
+Fuzzy hits are recorded in resolver.fuzzy so a human can review them
+(scripts write them to data/review/).
+"""
+import difflib, json, os, re, unicodedata
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def norm(s):
+    s = s.replace("’", "'").replace("‘", "'").replace("`", "'").replace("Æ", "Ae").replace("æ", "ae")
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"[^a-z0-9' ]+", " ", s.replace("//", " "))
+    return re.sub(r"\s+", " ", s).strip()
+
+
+class Resolver:
+    def __init__(self):
+        self.cards = json.load(open(os.path.join(ROOT, "build", "cards.json")))
+        self.by = {}
+        for oid, c in self.cards.items():
+            if c["type"].startswith(("Card", "Token")) or "Conspiracy" in c["type"]:
+                continue
+            self.by.setdefault(norm(c["name"]), oid)
+            if " // " in c["name"]:
+                self.by.setdefault(norm(c["name"].split(" // ")[0]), oid)
+        ap = os.path.join(ROOT, "data", "aliases.json")
+        self.aliases = {norm(k): v for k, v in (json.load(open(ap)).items() if os.path.exists(ap) else []) if not k.startswith("_")}
+        self.fuzzy = {}  # raw name -> resolved name
+        self._pool_cache = {}
+
+    def _pool(self, before):
+        if before not in self._pool_cache:
+            self._pool_cache[before] = {norm(c["name"]): oid for oid, c in self.cards.items()
+                                        if c["printings"] and (c["printings"][0][1] or "9") < before}
+        return self._pool_cache[before]
+
+    def __call__(self, name, before=None):
+        n = norm(name)
+        if n in self.aliases:
+            target = self.aliases[n]
+            return None if target is None else self.by.get(norm(target))
+        def existed(oid):  # a card first printed after the event can't be in the deck: treat as a typo
+            return not before or (self.cards[oid]["printings"][0][1] or "9") < before
+        if n in self.by and existed(self.by[n]):
+            return self.by[n]
+        n2 = re.sub(r"\s+x\s*\d+$", "", n)
+        for cand in (n2, re.sub(r"s$", "", n2), re.sub(r"es$", "", n2), n2 + "s"):
+            if cand in self.by and existed(self.by[cand]):
+                return self.by[cand]
+        pool = self._pool(before) if before else self.by
+        hit = difflib.get_close_matches(n2, pool.keys(), n=1, cutoff=0.86)
+        if hit:
+            oid = pool[hit[0]]
+            self.fuzzy[name] = self.cards[oid]["name"]
+            return oid
+        return None
+
+    def name(self, oid):
+        return self.cards[oid]["name"]
