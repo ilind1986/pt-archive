@@ -1,19 +1,16 @@
 <script>
-  // {2}{W}{U} -> small round pips. Generic/hybrid symbols show their text.
-  let { cost = '' } = $props();
-  const COLORS = new Set(['W', 'U', 'B', 'R', 'G']);
+  // {2}{W}{U/P} -> the official mana symbols (Scryfall's symbol SVGs; used under the Fan Content Policy).
+  // Scryfall names its files by the symbol with the slash removed: {W/U} -> WU.svg, {2/W} -> 2W.svg.
+  let { cost = '', size = 16 } = $props();
   const syms = $derived([...(cost || '').matchAll(/\{([^}]+)\}/g)].map((m) => m[1]));
+  const src = (s) => `https://svgs.scryfall.io/card-symbols/${s.replace(/\//g, '').replace('½', 'HALF')}.svg`;
 </script>
-<span class="mana" aria-label={cost}>
+<span class="mana" role="img" aria-label={cost}>
   {#each syms as s, i (i)}
-    {#if COLORS.has(s)}<span class="pip c" style:--pip="var(--{s})"></span>{:else}<span class="pip">{s}</span>{/if}
+    <img src={src(s)} alt="" width={size} height={size} loading="lazy" decoding="async" />
   {/each}
 </span>
 <style>
-  .mana { display: inline-flex; gap: 2px; vertical-align: -2px; }
-  .pip {
-    width: 15px; height: 15px; border-radius: 50%; font-size: 10px; font-weight: 600; line-height: 15px;
-    text-align: center; background: var(--C); color: #1c1c1a;
-  }
-  .pip.c { background: var(--pip); box-shadow: inset 0 0 0 1px rgb(0 0 0 / .15); }
+  .mana { display: inline-flex; gap: 2px; vertical-align: -3px; flex: none; }
+  img { display: block; border-radius: 50%; box-shadow: -0.5px 1px 0 rgb(0 0 0 / .35); }
 </style>

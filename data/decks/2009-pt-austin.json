@@ -1,0 +1,1298 @@
+{
+ "event_id": "2009-pt-austin",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Brian Kibler"
+  },
+  {
+   "place": 2,
+   "player": "Tsuyoshi Ikeda"
+  },
+  {
+   "place": 3,
+   "player": "Naoki Shimizu"
+  },
+  {
+   "place": 4,
+   "player": "Hunter Burton"
+  },
+  {
+   "place": 5,
+   "player": "Evangelos Papatrarouchas"
+  },
+  {
+   "place": 6,
+   "player": "Yuuya Watanabe"
+  },
+  {
+   "place": 7,
+   "player": "Martin Jůza"
+  },
+  {
+   "place": 8,
+   "player": "Paulo Vitor Damo da Rosa"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Brian Kibler",
+   "placing": 1,
+   "archetype": "Grove Zoo",
+   "format": "Extended",
+   "title": "Pro Tour Austin 2009: Grove Zoo",
+   "main": [
+    [
+     1,
+     "eab0d8b9-c66f-402f-b259-f46f15cefd78",
+     "Elspeth, Knight-Errant"
+    ],
+    [
+     2,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     4,
+     "1890ef1b-38e5-432d-b040-f33cea7814e7",
+     "Punishing Fire"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     3,
+     "98aa9424-5912-4bd6-9300-b3972a31d8af",
+     "Noble Hierarch"
+    ],
+    [
+     3,
+     "10821e37-8a83-4d8e-a12f-249a10933a22",
+     "Qasali Pridemage"
+    ],
+    [
+     3,
+     "0e11792b-7fe5-4208-aa0b-e5d09b2b65fe",
+     "Baneslayer Angel"
+    ],
+    [
+     4,
+     "393e5331-4456-4ba3-b410-bb630bb053db",
+     "Knight of the Reliquary"
+    ],
+    [
+     4,
+     "35d3d96a-d303-4bf5-b972-f311331ec07a",
+     "Wild Nacatl"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     1,
+     "2ec4288e-34c6-4831-a2c0-ba1ca1d9d1dc",
+     "Ghost Quarter"
+    ],
+    [
+     1,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ],
+    [
+     2,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     2,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     4,
+     "d33c3fbb-8306-4c2d-b0dd-88f12639da94",
+     "Grove of the Burnwillows"
+    ],
+    [
+     4,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     4,
+     "c5acf2a5-40f4-433d-a74d-1cb56c521464",
+     "Arid Mesa"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "27ffa6e9-c161-4f53-8b41-7fae5f199f41",
+     "Kataki, War's Wage"
+    ],
+    [
+     1,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     3,
+     "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
+     "Blood Moon"
+    ],
+    [
+     3,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     4,
+     "a5d02339-9f6d-486e-87d8-5ec2274cf680",
+     "Meddling Mage"
+    ],
+    [
+     3,
+     "2ec4288e-34c6-4831-a2c0-ba1ca1d9d1dc",
+     "Ghost Quarter"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=441&d=160644&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Tsuyoshi Ikeda",
+   "placing": 2,
+   "archetype": "Spectral Zoo",
+   "format": "Extended",
+   "title": "Pro Tour Austin 2009: Spectral Zoo",
+   "main": [
+    [
+     2,
+     "1da10d5c-36a8-473f-a5d4-782ad61d8057",
+     "Umezawa's Jitte"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     4,
+     "376271a6-80f0-47a6-990a-5ec5517aae42",
+     "Spectral Procession"
+    ],
+    [
+     4,
+     "393e5331-4456-4ba3-b410-bb630bb053db",
+     "Knight of the Reliquary"
+    ],
+    [
+     4,
+     "fbbc3acb-c917-44ff-ac6f-9dd6ebe3f4ad",
+     "Kird Ape"
+    ],
+    [
+     4,
+     "35d3d96a-d303-4bf5-b972-f311331ec07a",
+     "Wild Nacatl"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     4,
+     "10821e37-8a83-4d8e-a12f-249a10933a22",
+     "Qasali Pridemage"
+    ],
+    [
+     1,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     2,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     3,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     3,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     4,
+     "c5acf2a5-40f4-433d-a74d-1cb56c521464",
+     "Arid Mesa"
+    ],
+    [
+     4,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "2ec4288e-34c6-4831-a2c0-ba1ca1d9d1dc",
+     "Ghost Quarter"
+    ],
+    [
+     3,
+     "e0bea449-7601-48ee-a522-f1bbe6905f6d",
+     "Ravenous Trap"
+    ],
+    [
+     3,
+     "bd6ce147-c991-40ac-b276-65b630fad8b6",
+     "Volcanic Fallout"
+    ],
+    [
+     2,
+     "c281f436-8c77-48f7-b31c-d40cd7f9ed6a",
+     "Flashfires"
+    ],
+    [
+     2,
+     "1ba0dce5-e767-47cc-9967-174e52bce120",
+     "Riftsweeper"
+    ],
+    [
+     2,
+     "4a080242-412d-4968-ad57-2667dab977f5",
+     "Otherworldly Journey"
+    ],
+    [
+     2,
+     "1636c4d2-f699-4af7-8508-dbce2f0b7b52",
+     "Countryside Crusher"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=441&d=160645&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Naoki Shimizu",
+   "placing": 3,
+   "archetype": "Dredge",
+   "format": "Extended",
+   "title": "Pro Tour Austin 2009: Dredge",
+   "main": [
+    [
+     1,
+     "64446130-46d0-4129-a718-ed6a04218100",
+     "Darkblast"
+    ],
+    [
+     2,
+     "ac8fba34-512c-4f24-999a-ab72f1ce4acb",
+     "Life from the Loam"
+    ],
+    [
+     4,
+     "6b4d34bc-fa64-4c42-90e0-190671a5b988",
+     "Ideas Unbound"
+    ],
+    [
+     4,
+     "0f071f64-b69b-4fa0-999c-5028429e3cfb",
+     "Bridge from Below"
+    ],
+    [
+     4,
+     "352b64d2-2ae5-44ee-a64f-94932ef545d3",
+     "Dread Return"
+    ],
+    [
+     1,
+     "e97f9c2b-b41e-4f36-9245-77c0ac125647",
+     "Bloodghast"
+    ],
+    [
+     1,
+     "5e816472-561d-43d1-ad28-80a829e2a91a",
+     "Iona, Shield of Emeria"
+    ],
+    [
+     1,
+     "25597913-aa17-4e3b-a4e9-371ce1459160",
+     "Sphinx of Lost Truths"
+    ],
+    [
+     1,
+     "4af23012-16eb-47be-b666-3e536d8f6c1b",
+     "Flame-Kin Zealot"
+    ],
+    [
+     2,
+     "693d8203-4405-4488-9067-cc1cd8041cb4",
+     "Greenseeker"
+    ],
+    [
+     4,
+     "7216f974-3c84-40ef-b904-82019900c204",
+     "Hedron Crab"
+    ],
+    [
+     4,
+     "e005bc76-4985-4ec6-b9f6-cf6d0d9f5df4",
+     "Stinkweed Imp"
+    ],
+    [
+     4,
+     "e08d264d-5731-4e2a-ae6d-5a74ef648575",
+     "Magus of the Bazaar"
+    ],
+    [
+     4,
+     "dc65bb62-4ba2-4ec1-b3b9-9c51e64cbfc8",
+     "Narcomoeba"
+    ],
+    [
+     4,
+     "686f4a37-b5e4-46d4-9e0e-11794b2d12cd",
+     "Golgari Grave-Troll"
+    ],
+    [
+     1,
+     "e996cd67-739c-40f4-b276-0042acf26c71",
+     "Dryad Arbor"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     2,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ],
+    [
+     2,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     4,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "ef100544-3e6d-4661-a1d1-8b02e58c059c",
+     "Echoing Truth"
+    ],
+    [
+     3,
+     "944735ad-3f17-421a-b8fa-40f3bb8456f2",
+     "Tombstalker"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     1,
+     "64446130-46d0-4129-a718-ed6a04218100",
+     "Darkblast"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=441&d=160646&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Hunter Burton",
+   "placing": 4,
+   "archetype": "Zoo",
+   "format": "Extended",
+   "title": "Pro Tour Austin 2009: Zoo",
+   "main": [
+    [
+     3,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     4,
+     "e9774695-b2f1-4014-8504-04b2339be568",
+     "Molten Rain"
+    ],
+    [
+     2,
+     "393e5331-4456-4ba3-b410-bb630bb053db",
+     "Knight of the Reliquary"
+    ],
+    [
+     4,
+     "fbbc3acb-c917-44ff-ac6f-9dd6ebe3f4ad",
+     "Kird Ape"
+    ],
+    [
+     4,
+     "d1efc4fd-2978-4434-8fdf-ddc05484ebb1",
+     "Plated Geopede"
+    ],
+    [
+     4,
+     "b16cef02-dcf8-4866-ac42-6ee929ddbea2",
+     "Steppe Lynx"
+    ],
+    [
+     4,
+     "35d3d96a-d303-4bf5-b972-f311331ec07a",
+     "Wild Nacatl"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     3,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     3,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ],
+    [
+     4,
+     "c5acf2a5-40f4-433d-a74d-1cb56c521464",
+     "Arid Mesa"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ecb2fd58-b880-4d9e-93cb-c4d2b28233c9",
+     "Duergar Hedge-Mage"
+    ],
+    [
+     2,
+     "5470dcfa-4eff-43da-abf7-19922841f719",
+     "Kitchen Finks"
+    ],
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     3,
+     "e0bea449-7601-48ee-a522-f1bbe6905f6d",
+     "Ravenous Trap"
+    ],
+    [
+     3,
+     "98dd6d43-cc56-4656-9e0c-240d0679b404",
+     "Gaddock Teeg"
+    ],
+    [
+     4,
+     "ec3471ad-b65c-4e35-a7d1-68da9555a9ec",
+     "Ethersworn Canonist"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=441&d=160648&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Evangelos Papatrarouchas",
+   "placing": 5,
+   "archetype": "Hypergenesis",
+   "format": "Extended",
+   "title": "Pro Tour Austin 2009: Hypergenesis",
+   "main": [
+    [
+     2,
+     "b090f1e5-1f7e-4492-9928-c5911a8ef95b",
+     "Demonic Dread"
+    ],
+    [
+     3,
+     "eb2524ae-899a-4f91-9feb-0716cf689db3",
+     "Firespout"
+    ],
+    [
+     3,
+     "cf288b0a-a343-4ef7-ba02-4f83a6dabeaf",
+     "Hypergenesis"
+    ],
+    [
+     3,
+     "939e6f71-185e-41f2-9d54-72cce06f1dce",
+     "Thirst for Knowledge"
+    ],
+    [
+     4,
+     "c0f69063-9079-4e7a-98dc-c29da8171d33",
+     "Violent Outburst"
+    ],
+    [
+     4,
+     "49a8ca54-30d3-42d3-b122-334d24805e1b",
+     "Ardent Plea"
+    ],
+    [
+     1,
+     "2b80faaf-92fd-4fa0-a3f6-8bb263e7ff1d",
+     "Akroma, Angel of Fury"
+    ],
+    [
+     4,
+     "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
+     "Bogardan Hellkite"
+    ],
+    [
+     4,
+     "44e0ffa3-8915-4c1f-8f1a-4aeea1365f07",
+     "Simian Spirit Guide"
+    ],
+    [
+     4,
+     "2d7e00b6-12f0-4b03-82a6-50e3d1b5395e",
+     "Progenitus"
+    ],
+    [
+     4,
+     "d17d071d-dbee-4d65-8435-137f35cd89ca",
+     "Sundering Titan"
+    ],
+    [
+     4,
+     "02520741-d7f0-46e6-acbe-010b65fc24c0",
+     "Angel of Despair"
+    ],
+    [
+     1,
+     "2031bc31-81cc-407a-8615-29832f586bbc",
+     "Calciform Pools"
+    ],
+    [
+     1,
+     "c0adbddc-b070-4c5f-afe0-0474c72a9251",
+     "Gemstone Caverns"
+    ],
+    [
+     3,
+     "6f18ea44-3efa-4a45-abc6-86a0627e40f2",
+     "Fungal Reaches"
+    ],
+    [
+     4,
+     "67f43ac6-2a58-4b53-b5d7-0330e2a252e2",
+     "Reflecting Pool"
+    ],
+    [
+     4,
+     "cfd60d1f-9832-4408-b84e-0fd3018b015b",
+     "Forbidden Orchard"
+    ],
+    [
+     4,
+     "0c828f10-4775-492f-9224-1e2814ad2cad",
+     "Gemstone Mine"
+    ],
+    [
+     4,
+     "9e006a4b-8dde-4416-8cb4-8401562d0fd5",
+     "Tendo Ice Bridge"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "127795e6-3f0e-4318-95ad-ccb1912580ac",
+     "Ingot Chewer"
+    ],
+    [
+     2,
+     "9b271430-f53d-42d6-a547-2f286dd9bcb6",
+     "Putrefy"
+    ],
+    [
+     3,
+     "0f41cefc-d6ff-4db7-ba35-502b7e081de1",
+     "Venser, Shaper Savant"
+    ],
+    [
+     3,
+     "a20a7cf8-2075-47ad-9229-36264b112e61",
+     "Vexing Shusher"
+    ],
+    [
+     3,
+     "a5d02339-9f6d-486e-87d8-5ec2274cf680",
+     "Meddling Mage"
+    ],
+    [
+     1,
+     "eb2524ae-899a-4f91-9feb-0716cf689db3",
+     "Firespout"
+    ],
+    [
+     1,
+     "2b80faaf-92fd-4fa0-a3f6-8bb263e7ff1d",
+     "Akroma, Angel of Fury"
+    ],
+    [
+     1,
+     "6f18ea44-3efa-4a45-abc6-86a0627e40f2",
+     "Fungal Reaches"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=441&d=160649&f=EX",
+   "source": "MTGTop8",
+   "n_main": 61,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Yuuya Watanabe",
+   "placing": 6,
+   "archetype": "Dredge",
+   "format": "Extended",
+   "title": "Pro Tour Austin 2009: Dredge",
+   "main": [
+    [
+     1,
+     "ac8fba34-512c-4f24-999a-ab72f1ce4acb",
+     "Life from the Loam"
+    ],
+    [
+     3,
+     "6b4d34bc-fa64-4c42-90e0-190671a5b988",
+     "Ideas Unbound"
+    ],
+    [
+     3,
+     "352b64d2-2ae5-44ee-a64f-94932ef545d3",
+     "Dread Return"
+    ],
+    [
+     4,
+     "0f071f64-b69b-4fa0-999c-5028429e3cfb",
+     "Bridge from Below"
+    ],
+    [
+     4,
+     "552f0163-a19d-4671-888f-044fc0354875",
+     "Glimpse the Unthinkable"
+    ],
+    [
+     1,
+     "5e816472-561d-43d1-ad28-80a829e2a91a",
+     "Iona, Shield of Emeria"
+    ],
+    [
+     1,
+     "25597913-aa17-4e3b-a4e9-371ce1459160",
+     "Sphinx of Lost Truths"
+    ],
+    [
+     1,
+     "4af23012-16eb-47be-b666-3e536d8f6c1b",
+     "Flame-Kin Zealot"
+    ],
+    [
+     3,
+     "e97f9c2b-b41e-4f36-9245-77c0ac125647",
+     "Bloodghast"
+    ],
+    [
+     4,
+     "7216f974-3c84-40ef-b904-82019900c204",
+     "Hedron Crab"
+    ],
+    [
+     4,
+     "e005bc76-4985-4ec6-b9f6-cf6d0d9f5df4",
+     "Stinkweed Imp"
+    ],
+    [
+     4,
+     "dc65bb62-4ba2-4ec1-b3b9-9c51e64cbfc8",
+     "Narcomoeba"
+    ],
+    [
+     4,
+     "62e86e38-2f8d-4cee-aa7e-4519add79d4d",
+     "Drowned Rusalka"
+    ],
+    [
+     4,
+     "686f4a37-b5e4-46d4-9e0e-11794b2d12cd",
+     "Golgari Grave-Troll"
+    ],
+    [
+     1,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     3,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     3,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     4,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     4,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "64446130-46d0-4129-a718-ed6a04218100",
+     "Darkblast"
+    ],
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     3,
+     "ef100544-3e6d-4661-a1d1-8b02e58c059c",
+     "Echoing Truth"
+    ],
+    [
+     3,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     1,
+     "ac8fba34-512c-4f24-999a-ab72f1ce4acb",
+     "Life from the Loam"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=441&d=160650&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Martin Jůza",
+   "placing": 7,
+   "archetype": "Tribal Zoo",
+   "format": "Extended",
+   "title": "Pro Tour Austin 2009: Tribal Zoo",
+   "main": [
+    [
+     2,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     3,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     3,
+     "44570849-b2b0-47a8-9d77-f7c738896a0a",
+     "Might of Alara"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "c82eda61-d195-49c9-8ff0-a78dfa650689",
+     "Tribal Flames"
+    ],
+    [
+     3,
+     "98dd6d43-cc56-4656-9e0c-240d0679b404",
+     "Gaddock Teeg"
+    ],
+    [
+     4,
+     "fbbc3acb-c917-44ff-ac6f-9dd6ebe3f4ad",
+     "Kird Ape"
+    ],
+    [
+     4,
+     "51d9564b-44fc-4de1-9119-09d7b4089378",
+     "Goblin Guide"
+    ],
+    [
+     4,
+     "b16cef02-dcf8-4866-ac42-6ee929ddbea2",
+     "Steppe Lynx"
+    ],
+    [
+     4,
+     "35d3d96a-d303-4bf5-b972-f311331ec07a",
+     "Wild Nacatl"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     1,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     1,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     1,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     1,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     2,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     4,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ],
+    [
+     4,
+     "c5acf2a5-40f4-433d-a74d-1cb56c521464",
+     "Arid Mesa"
+    ],
+    [
+     4,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e0bea449-7601-48ee-a522-f1bbe6905f6d",
+     "Ravenous Trap"
+    ],
+    [
+     3,
+     "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
+     "Oblivion Ring"
+    ],
+    [
+     3,
+     "5470dcfa-4eff-43da-abf7-19922841f719",
+     "Kitchen Finks"
+    ],
+    [
+     3,
+     "2ec4288e-34c6-4831-a2c0-ba1ca1d9d1dc",
+     "Ghost Quarter"
+    ],
+    [
+     2,
+     "1da10d5c-36a8-473f-a5d4-782ad61d8057",
+     "Umezawa's Jitte"
+    ],
+    [
+     1,
+     "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
+     "Tormod's Crypt"
+    ],
+    [
+     1,
+     "1f55303e-1369-4e42-9ed4-36609887c7c1",
+     "Yixlid Jailer"
+    ],
+    [
+     1,
+     "ecb2fd58-b880-4d9e-93cb-c4d2b28233c9",
+     "Duergar Hedge-Mage"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=441&d=160651&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Paulo Vitor Damo da Rosa",
+   "placing": 8,
+   "archetype": "Dark Depths",
+   "format": "Extended",
+   "title": "Pro Tour Austin 2009: Dark Depths",
+   "main": [
+    [
+     3,
+     "b1f2b26c-91b2-4f3c-9f48-6429ec3fde48",
+     "Repeal"
+    ],
+    [
+     3,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     3,
+     "cf94cafc-527e-4b27-8a28-7807435aaccf",
+     "Beseech the Queen"
+    ],
+    [
+     4,
+     "0826cf7d-7ccc-459b-a92f-29dc169628f8",
+     "Muddle the Mixture"
+    ],
+    [
+     4,
+     "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
+     "Chrome Mox"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
+     "Chalice of the Void"
+    ],
+    [
+     3,
+     "244d4807-0802-41bc-9460-55ac38a28a72",
+     "Vendilion Clique"
+    ],
+    [
+     4,
+     "2068185c-1b50-47d0-aa3f-bf505d199428",
+     "Dark Confidant"
+    ],
+    [
+     4,
+     "fcb2a95b-cef0-4b29-8b2b-538f380aff2b",
+     "Vampire Hexmage"
+    ],
+    [
+     1,
+     "2ec4288e-34c6-4831-a2c0-ba1ca1d9d1dc",
+     "Ghost Quarter"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     4,
+     "46eefc72-2d9e-4389-8ae1-26d9ee472b5c",
+     "Tolaria West"
+    ],
+    [
+     4,
+     "c9b82110-7dfd-4617-9399-9510be449043",
+     "Dark Depths"
+    ],
+    [
+     4,
+     "8a83d284-75a0-4901-b7d9-c4b7586ee327",
+     "River of Tears"
+    ],
+    [
+     4,
+     "e6415ffb-8b7a-41c3-bedf-0d4112b7b795",
+     "Sunken Ruins"
+    ],
+    [
+     4,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "67c4b1d5-757c-46cf-8bb1-9889d9ed1a1f",
+     "Slaughter Pact"
+    ],
+    [
+     4,
+     "fb868840-09fa-49b1-85cb-b08ad065e972",
+     "Bitterblossom"
+    ],
+    [
+     2,
+     "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
+     "Tormod's Crypt"
+    ],
+    [
+     2,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     2,
+     "9d86735c-12e5-457a-beb4-057ab220d18b",
+     "Threads of Disloyalty"
+    ],
+    [
+     1,
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
+    ],
+    [
+     1,
+     "1f55303e-1369-4e42-9ed4-36609887c7c1",
+     "Yixlid Jailer"
+    ],
+    [
+     1,
+     "59e7f2ae-4535-4191-98be-3e65b6b2befa",
+     "Doom Blade"
+    ],
+    [
+     1,
+     "3b96b8c3-b9c8-4712-a3b1-243a67cc013a",
+     "Meloku the Clouded Mirror"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=441&d=160652&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

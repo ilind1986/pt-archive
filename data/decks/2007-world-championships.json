@@ -1,0 +1,1933 @@
+{
+ "event_id": "2007-world-championships",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Uri Peleg",
+   "archetype": "Standard: Junk Aggro; Legacy: LandStill",
+   "refs": [
+    {
+     "page": "2007 World Championships/Standard decks",
+     "anchor": "Uri Peleg",
+     "label": "Junk Aggro"
+    },
+    {
+     "page": "2007 World Championships/Legacy decks",
+     "anchor": "Uri Peleg",
+     "label": "LandStill"
+    }
+   ]
+  },
+  {
+   "place": 2,
+   "player": "Patrick Chapin",
+   "archetype": "Standard: Dragonstorm; Legacy: Four-Color Counterbalance",
+   "refs": [
+    {
+     "page": "2007 World Championships/Standard decks",
+     "anchor": "Patrick Chapin",
+     "label": "Dragonstorm"
+    },
+    {
+     "page": "2007 World Championships/Legacy decks",
+     "anchor": "Patrick Chapin and Daniel O'Mahoney-Schwartz",
+     "label": "Four-Color Counterbalance"
+    }
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Gabriel Nassif",
+   "archetype": "Standard: Dragonstorm; Legacy: LandStill",
+   "refs": [
+    {
+     "page": "2007 World Championships/Standard decks",
+     "anchor": "Gabriel Nassif",
+     "label": "Dragonstorm"
+    }
+   ]
+  },
+  {
+   "place": 4,
+   "player": "Koutarou Ootsuka",
+   "archetype": "Standard: Makeshift Mannequin; Legacy: Belcher",
+   "refs": [
+    {
+     "page": "2007 World Championships/Standard decks",
+     "anchor": "Kotaro Otsuka",
+     "label": "Makeshift Mannequin"
+    }
+   ]
+  },
+  {
+   "place": 5,
+   "player": "Christoph Huber",
+   "archetype": "Standard: Black Green Aggro; Legacy: Monowhite Stax",
+   "refs": [
+    {
+     "page": "2007 World Championships/Standard decks",
+     "anchor": "Christoph Huber",
+     "label": "Black Green Aggro"
+    }
+   ]
+  },
+  {
+   "place": 6,
+   "player": "Yoshitaka Nakano",
+   "archetype": "Standard: Black Green Elves; Legacy: Belcher",
+   "refs": [
+    {
+     "page": "2007 World Championships/Standard decks",
+     "anchor": "Yoshitaka Nakano",
+     "label": "Black Green Elves"
+    }
+   ]
+  },
+  {
+   "place": 7,
+   "player": "Katsuhiro Mori",
+   "archetype": "Standard: Black Green Elves; Legacy: TrinketStalker",
+   "refs": [
+    {
+     "page": "2007 World Championships/Standard decks",
+     "anchor": "Katsuhiro Mori",
+     "label": "Black Green Elves"
+    },
+    {
+     "page": "2007 World Championships/Legacy decks",
+     "anchor": "Katsuhiro Mori",
+     "label": "TrinketStalker"
+    }
+   ]
+  },
+  {
+   "place": 8,
+   "player": "Roel van Heeswijk",
+   "archetype": "Standard: Black Green Aggro; Legacy: PT Junk",
+   "refs": [
+    {
+     "page": "2007 World Championships/Standard decks",
+     "anchor": "Roel van Heeswijk",
+     "label": "Black Green Aggro"
+    },
+    {
+     "page": "2007 World Championships/Legacy decks",
+     "anchor": "Roel van Heeswijk",
+     "label": "PT Junk"
+    }
+   ]
+  }
+ ],
+ "decks": [
+  {
+   "player": "Uri Peleg",
+   "placing": 1,
+   "archetype": "Junk Aggro",
+   "format": "Standard decks",
+   "title": "Uri Peleg's Junk Aggro deck",
+   "main": [
+    [
+     3,
+     "186b4def-4fff-4a2b-bcbf-5318b0ac5fa9",
+     "Garruk Wildspeaker"
+    ],
+    [
+     1,
+     "a6c05941-2cfb-4dac-a7c0-ab808187eb7c",
+     "Liliana Vess"
+    ],
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "a46d96d9-8e59-4777-8208-7730b9e33240",
+     "Doran, the Siege Tower"
+    ],
+    [
+     1,
+     "759af941-f6a3-4726-91f2-9b1e4e55ea71",
+     "Hypnotic Specter"
+    ],
+    [
+     3,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "879fdcd8-62ea-4d39-abd4-44e6d82adf4d",
+     "Ohran Viper"
+    ],
+    [
+     3,
+     "717bbb9d-0a5b-4979-a24b-9d54aac7657a",
+     "Shriekmaw"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     2,
+     "9f3e1eef-31db-4e1a-b5a9-ac835f6a3eab",
+     "Eyeblight's Ending"
+    ],
+    [
+     2,
+     "d6911456-42cb-4b23-a560-dc98784530f5",
+     "Nameless Inversion"
+    ],
+    [
+     2,
+     "6f9ecfc4-85bd-4171-9031-dbe0e39e0135",
+     "Profane Command"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "5eb8b497-ec9a-4a89-ad29-1ec3ca82da7c",
+     "Brushland"
+    ],
+    [
+     3,
+     "33de01e9-ce5a-42d4-afcb-343cd54a6d80",
+     "Caves of Koilos"
+    ],
+    [
+     2,
+     "0c828f10-4775-492f-9224-1e2814ad2cad",
+     "Gemstone Mine"
+    ],
+    [
+     4,
+     "85573a3d-2993-491a-8f8d-bbdb844fa84e",
+     "Gilt-Leaf Palace"
+    ],
+    [
+     1,
+     "262a5d83-506c-4781-9bc9-1a2b5d83955c",
+     "Horizon Canopy"
+    ],
+    [
+     4,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     1,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     4,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     2,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "ab0e2aa0-1ddd-4a4c-b7cd-4063caaa8bcd",
+     "Cloudthresher"
+    ],
+    [
+     2,
+     "dba35ac5-7ad3-488a-a006-6b9a1d54eea5",
+     "Loxodon Warhammer"
+    ],
+    [
+     2,
+     "87a44a87-a2a5-4193-a163-e4846e5b8387",
+     "Nath of the Gilt-Leaf"
+    ],
+    [
+     1,
+     "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
+     "Oblivion Ring"
+    ],
+    [
+     3,
+     "1ba0dce5-e767-47cc-9967-174e52bce120",
+     "Riftsweeper"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     1,
+     "717bbb9d-0a5b-4979-a24b-9d54aac7657a",
+     "Shriekmaw"
+    ],
+    [
+     2,
+     "c19e3560-d304-4d91-aa2a-463d7dbb35bb",
+     "Stupor"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2007_World_Championships/Standard_decks#Uri_Peleg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Uri Peleg",
+   "placing": 1,
+   "archetype": "LandStill",
+   "format": "Legacy decks",
+   "title": "Uri Peleg's LandStill deck",
+   "main": [
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     2,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     4,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     4,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     3,
+     "b3b00911-ece7-4484-bc36-f211ce72b6cc",
+     "Stifle"
+    ],
+    [
+     2,
+     "33c722cf-b4bf-431f-aefd-ee96241a7fbf",
+     "Crucible of Worlds"
+    ],
+    [
+     4,
+     "fea4cb32-0329-4199-9abe-bff0cc45882a",
+     "Standstill"
+    ],
+    [
+     4,
+     "62e44e0d-eda0-4275-8367-49dab9a087c3",
+     "Pernicious Deed"
+    ],
+    [
+     3,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
+    ],
+    [
+     4,
+     "5963e0ef-e0bc-4611-ad4f-813a4c0eacfb",
+     "Mishra's Factory"
+    ],
+    [
+     1,
+     "c6de0ee9-785d-4cd8-8a7f-5bb715763131",
+     "Nantuko Monastery"
+    ],
+    [
+     3,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     4,
+     "74b7fe23-5d3a-4092-8d78-7c0eba8f6f73",
+     "Tropical Island"
+    ],
+    [
+     3,
+     "02418479-9455-417f-a6a1-004356faff37",
+     "Tundra"
+    ],
+    [
+     3,
+     "4b22be3a-8ce1-47d1-b82e-6c3ccfb0548b",
+     "Underground Sea"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "65e1558c-6b09-4ddc-b520-f19f4fb972af",
+     "Blue Elemental Blast"
+    ],
+    [
+     4,
+     "dc8210b4-8e17-4156-994b-e95e215e3e34",
+     "Engineered Plague"
+    ],
+    [
+     4,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     2,
+     "acdf9fb0-96eb-4520-bd4b-b6480c7c9b29",
+     "Smother"
+    ],
+    [
+     1,
+     "b3b00911-ece7-4484-bc36-f211ce72b6cc",
+     "Stifle"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2007_World_Championships/Legacy_decks#Uri_Peleg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Patrick Chapin",
+   "placing": 2,
+   "archetype": "Dragonstorm",
+   "format": "Standard decks",
+   "title": "Patrick Chapin's Dragonstorm deck",
+   "main": [
+    [
+     4,
+     "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
+     "Bogardan Hellkite"
+    ],
+    [
+     4,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     2,
+     "f07b821c-bbc1-4def-b009-6c03689478d0",
+     "Tarfire"
+    ],
+    [
+     4,
+     "d74c3871-018a-4450-a613-f67703bb0d72",
+     "Dragonstorm"
+    ],
+    [
+     4,
+     "ebd2d760-5ad8-4027-b124-171822f3edfe",
+     "Grapeshot"
+    ],
+    [
+     3,
+     "2b8afa9f-4236-4c02-a8d5-3c145caecfd6",
+     "Rift Bolt"
+    ],
+    [
+     4,
+     "8a2e53f9-8100-488f-8504-b59e9bd1cc29",
+     "Rite of Flame"
+    ],
+    [
+     4,
+     "04cf02dc-f053-414e-87d8-1537f25bcbf4",
+     "Lotus Bloom"
+    ],
+    [
+     3,
+     "9931a999-ee1b-465b-a912-9f4697a01014",
+     "Pyromancer's Swath"
+    ],
+    [
+     12,
+     "ca9f660b-e07d-4f42-a46e-abd0ca72510c",
+     "Snow-Covered Mountain"
+    ],
+    [
+     4,
+     "6f18ea44-3efa-4a45-abc6-86a0627e40f2",
+     "Fungal Reaches"
+    ],
+    [
+     4,
+     "33587cb2-0fd3-4e4c-bc5e-e7299cc9dab5",
+     "Molten Slagheap"
+    ],
+    [
+     4,
+     "690c7f8e-fea2-4920-afa7-02ff120701a1",
+     "Spinerock Knoll"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     4,
+     "2c189e3b-90d3-49b4-bebe-a4f14c8a275b",
+     "Dodecapod"
+    ],
+    [
+     2,
+     "3a59c882-8bb8-49ba-862f-125020dd5bec",
+     "Empty the Warrens"
+    ],
+    [
+     2,
+     "5f186092-0f87-4a0f-ac45-fff5359c93ae",
+     "Ignite Memories"
+    ],
+    [
+     3,
+     "f2b4f37b-270b-4746-83b3-51ff88ee3491",
+     "Sulfurous Blast"
+    ],
+    [
+     2,
+     "15e4938d-1cd3-4670-9de5-2dc10abe4c19",
+     "Wheel of Fate"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2007_World_Championships/Standard_decks#Patrick_Chapin",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Patrick Chapin",
+   "placing": 2,
+   "archetype": "Four-Color Counterbalance",
+   "format": "Legacy decks",
+   "title": "Patrick Chapin's Four-Color Counterbalance deck",
+   "main": [
+    [
+     4,
+     "2068185c-1b50-47d0-aa3f-bf505d199428",
+     "Dark Confidant"
+    ],
+    [
+     4,
+     "1059f089-2693-4c89-92c5-39fe49beebb3",
+     "Nimble Mongoose"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     3,
+     "70486bee-6ee7-41ea-b834-8caf4699302b",
+     "Daze"
+    ],
+    [
+     4,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     1,
+     "b3b00911-ece7-4484-bc36-f211ce72b6cc",
+     "Stifle"
+    ],
+    [
+     4,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     4,
+     "02090581-61aa-4348-ad57-451be8ee91c2",
+     "Ponder"
+    ],
+    [
+     1,
+     "56956afd-db53-4542-816b-490c8b0bbcf7",
+     "Serum Visions"
+    ],
+    [
+     2,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     3,
+     "088dfd02-c0e0-41d1-9923-efe023fb2ad1",
+     "Counterbalance"
+    ],
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     3,
+     "13575cf9-65c1-4861-b21e-eb2155e07766",
+     "Sensei's Divining Top"
+    ],
+    [
+     4,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     4,
+     "74b7fe23-5d3a-4092-8d78-7c0eba8f6f73",
+     "Tropical Island"
+    ],
+    [
+     2,
+     "02418479-9455-417f-a6a1-004356faff37",
+     "Tundra"
+    ],
+    [
+     3,
+     "4b22be3a-8ce1-47d1-b82e-6c3ccfb0548b",
+     "Underground Sea"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     4,
+     "dc8210b4-8e17-4156-994b-e95e215e3e34",
+     "Engineered Plague"
+    ],
+    [
+     2,
+     "3e39224c-72ce-4ecc-aa17-12c071ea1f3e",
+     "Krosan Grip"
+    ],
+    [
+     3,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     2,
+     "b3b00911-ece7-4484-bc36-f211ce72b6cc",
+     "Stifle"
+    ],
+    [
+     3,
+     "9d86735c-12e5-457a-beb4-057ab220d18b",
+     "Threads of Disloyalty"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2007_World_Championships/Legacy_decks#Patrick_Chapin_and_Daniel_O'Mahoney-Schwartz",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Gabriel Nassif",
+   "placing": 3,
+   "archetype": "Dragonstorm",
+   "format": "Standard decks",
+   "title": "Gabriel Nassif's Dragonstorm deck",
+   "main": [
+    [
+     4,
+     "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
+     "Bogardan Hellkite"
+    ],
+    [
+     4,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     4,
+     "d74c3871-018a-4450-a613-f67703bb0d72",
+     "Dragonstorm"
+    ],
+    [
+     4,
+     "ebd2d760-5ad8-4027-b124-171822f3edfe",
+     "Grapeshot"
+    ],
+    [
+     4,
+     "2b8afa9f-4236-4c02-a8d5-3c145caecfd6",
+     "Rift Bolt"
+    ],
+    [
+     4,
+     "8a2e53f9-8100-488f-8504-b59e9bd1cc29",
+     "Rite of Flame"
+    ],
+    [
+     4,
+     "04cf02dc-f053-414e-87d8-1537f25bcbf4",
+     "Lotus Bloom"
+    ],
+    [
+     4,
+     "9931a999-ee1b-465b-a912-9f4697a01014",
+     "Pyromancer's Swath"
+    ],
+    [
+     12,
+     "ca9f660b-e07d-4f42-a46e-abd0ca72510c",
+     "Snow-Covered Mountain"
+    ],
+    [
+     4,
+     "6f18ea44-3efa-4a45-abc6-86a0627e40f2",
+     "Fungal Reaches"
+    ],
+    [
+     4,
+     "33587cb2-0fd3-4e4c-bc5e-e7299cc9dab5",
+     "Molten Slagheap"
+    ],
+    [
+     4,
+     "690c7f8e-fea2-4920-afa7-02ff120701a1",
+     "Spinerock Knoll"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "2b80faaf-92fd-4fa0-a3f6-8bb263e7ff1d",
+     "Akroma, Angel of Fury"
+    ],
+    [
+     4,
+     "2c189e3b-90d3-49b4-bebe-a4f14c8a275b",
+     "Dodecapod"
+    ],
+    [
+     2,
+     "5f186092-0f87-4a0f-ac45-fff5359c93ae",
+     "Ignite Memories"
+    ],
+    [
+     2,
+     "127795e6-3f0e-4318-95ad-ccb1912580ac",
+     "Ingot Chewer"
+    ],
+    [
+     2,
+     "7f00bc45-7c65-4455-9db0-58bd79bcdb4b",
+     "Martyr of Ashes"
+    ],
+    [
+     1,
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
+    ],
+    [
+     2,
+     "15e4938d-1cd3-4670-9de5-2dc10abe4c19",
+     "Wheel of Fate"
+    ],
+    [
+     1,
+     "8c35fd11-be45-4984-bd83-6e4f3fbc47a9",
+     "Wild Ricochet"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2007_World_Championships/Standard_decks#Gabriel_Nassif",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Koutarou Ootsuka",
+   "placing": 4,
+   "archetype": "Makeshift Mannequin",
+   "format": "Standard decks",
+   "title": "Kotaro Otsuka's Mannequin deck",
+   "main": [
+    [
+     4,
+     "54e2d2ff-51d2-48a5-ab2e-7d9de8c78b7e",
+     "Epochrasite"
+    ],
+    [
+     4,
+     "24d0f5e7-0d9e-4b76-900e-a7274e80312d",
+     "Mulldrifter"
+    ],
+    [
+     3,
+     "83b4acd0-751d-4882-a32d-6c089bc652ee",
+     "Phyrexian Ironfoot"
+    ],
+    [
+     4,
+     "ae2e6ffd-fb93-4c47-88e7-e84460eefbe5",
+     "Riftwing Cloudskate"
+    ],
+    [
+     4,
+     "3a6f886b-2043-47e9-9c0f-f7913a6fa67d",
+     "Shadowmage Infiltrator"
+    ],
+    [
+     4,
+     "717bbb9d-0a5b-4979-a24b-9d54aac7657a",
+     "Shriekmaw"
+    ],
+    [
+     3,
+     "a3e51a35-09df-4189-b131-08a21e6a557d",
+     "Cryptic Command"
+    ],
+    [
+     4,
+     "d9dfdbbb-75b3-43d3-8ed6-371cb98a0124",
+     "Makeshift Mannequin"
+    ],
+    [
+     2,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     1,
+     "dba35ac5-7ad3-488a-a006-6b9a1d54eea5",
+     "Loxodon Warhammer"
+    ],
+    [
+     3,
+     "c97361b5-af16-4a7b-af85-a429dbaf4ad2",
+     "Mind Stone"
+    ],
+    [
+     5,
+     "5b2460a5-6ae5-4cad-ba94-1a9e98e6e4c0",
+     "Snow-Covered Island"
+    ],
+    [
+     4,
+     "d8239a86-7184-4005-ba1e-2dddcd756c47",
+     "Snow-Covered Swamp"
+    ],
+    [
+     4,
+     "0c25f6b1-8fb3-4406-9605-0282d2dbbcec",
+     "Faerie Conclave"
+    ],
+    [
+     2,
+     "7c05d239-39fc-4d34-a853-e3d591f4a235",
+     "Mouth of Ronom"
+    ],
+    [
+     4,
+     "8a83d284-75a0-4901-b7d9-c4b7586ee327",
+     "River of Tears"
+    ],
+    [
+     4,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     2,
+     "a6c05941-2cfb-4dac-a7c0-ab808187eb7c",
+     "Liliana Vess"
+    ],
+    [
+     3,
+     "d6911456-42cb-4b23-a560-dc98784530f5",
+     "Nameless Inversion"
+    ],
+    [
+     2,
+     "a503d302-6b12-4d82-9ba6-73efbcb1b1a2",
+     "Persuasion"
+    ],
+    [
+     2,
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2007_World_Championships/Standard_decks#Kotaro_Otsuka",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Christoph Huber",
+   "placing": 5,
+   "archetype": "Black Green Aggro",
+   "format": "Standard decks",
+   "title": "Christoph Huber's deck",
+   "main": [
+    [
+     3,
+     "186b4def-4fff-4a2b-bcbf-5318b0ac5fa9",
+     "Garruk Wildspeaker"
+    ],
+    [
+     3,
+     "a6c05941-2cfb-4dac-a7c0-ab808187eb7c",
+     "Liliana Vess"
+    ],
+    [
+     2,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     2,
+     "ea97fc76-3a32-414c-aa12-87be1a0eb9f3",
+     "Masked Admirers"
+    ],
+    [
+     4,
+     "879fdcd8-62ea-4d39-abd4-44e6d82adf4d",
+     "Ohran Viper"
+    ],
+    [
+     3,
+     "717bbb9d-0a5b-4979-a24b-9d54aac7657a",
+     "Shriekmaw"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     1,
+     "9f3e1eef-31db-4e1a-b5a9-ac835f6a3eab",
+     "Eyeblight's Ending"
+    ],
+    [
+     3,
+     "d6911456-42cb-4b23-a560-dc98784530f5",
+     "Nameless Inversion"
+    ],
+    [
+     3,
+     "6f9ecfc4-85bd-4171-9031-dbe0e39e0135",
+     "Profane Command"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     1,
+     "dba35ac5-7ad3-488a-a006-6b9a1d54eea5",
+     "Loxodon Warhammer"
+    ],
+    [
+     3,
+     "d8239a86-7184-4005-ba1e-2dddcd756c47",
+     "Snow-Covered Swamp"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "85573a3d-2993-491a-8f8d-bbdb844fa84e",
+     "Gilt-Leaf Palace"
+    ],
+    [
+     1,
+     "262a5d83-506c-4781-9bc9-1a2b5d83955c",
+     "Horizon Canopy"
+    ],
+    [
+     4,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     1,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     4,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     1,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     4,
+     "3c59ab03-8744-4148-be06-eb1b0147f2cc",
+     "Eyes of the Wisent"
+    ],
+    [
+     2,
+     "d2a65ff4-ab82-42f7-9d90-feb29132121e",
+     "Graveborn Muse"
+    ],
+    [
+     1,
+     "d6911456-42cb-4b23-a560-dc98784530f5",
+     "Nameless Inversion"
+    ],
+    [
+     1,
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
+    ],
+    [
+     1,
+     "1ba0dce5-e767-47cc-9967-174e52bce120",
+     "Riftsweeper"
+    ],
+    [
+     1,
+     "717bbb9d-0a5b-4979-a24b-9d54aac7657a",
+     "Shriekmaw"
+    ],
+    [
+     3,
+     "5aa6d553-a144-4c5b-83fa-65e931903899",
+     "Viridian Shaman"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2007_World_Championships/Standard_decks#Christoph_Huber",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Yoshitaka Nakano",
+   "placing": 6,
+   "archetype": "Black Green Elves",
+   "format": "Standard decks",
+   "title": "Yoshitaka Nakano's deck",
+   "main": [
+    [
+     2,
+     "186b4def-4fff-4a2b-bcbf-5318b0ac5fa9",
+     "Garruk Wildspeaker"
+    ],
+    [
+     1,
+     "2fcc69ff-8ab5-4e14-afe3-db892049a872",
+     "Boreal Druid"
+    ],
+    [
+     2,
+     "b9e53414-c21f-4479-b8c1-8b36c3e6e006",
+     "Civic Wayfinder"
+    ],
+    [
+     3,
+     "3fa71348-fa4d-4f39-a451-cf1570591991",
+     "Imperious Perfect"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     3,
+     "ea97fc76-3a32-414c-aa12-87be1a0eb9f3",
+     "Masked Admirers"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     3,
+     "0585ea6a-ef78-4386-a22c-6b8d8fc6c03c",
+     "Troll Ascetic"
+    ],
+    [
+     4,
+     "fe9cdd15-a390-4a1e-bae9-474ce8d355b8",
+     "Wren's Run Vanquisher"
+    ],
+    [
+     3,
+     "9f3e1eef-31db-4e1a-b5a9-ac835f6a3eab",
+     "Eyeblight's Ending"
+    ],
+    [
+     1,
+     "d6911456-42cb-4b23-a560-dc98784530f5",
+     "Nameless Inversion"
+    ],
+    [
+     4,
+     "6f9ecfc4-85bd-4171-9031-dbe0e39e0135",
+     "Profane Command"
+    ],
+    [
+     3,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "85573a3d-2993-491a-8f8d-bbdb844fa84e",
+     "Gilt-Leaf Palace"
+    ],
+    [
+     4,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     1,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     4,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "ab0e2aa0-1ddd-4a4c-b7cd-4063caaa8bcd",
+     "Cloudthresher"
+    ],
+    [
+     1,
+     "3e39224c-72ce-4ecc-aa17-12c071ea1f3e",
+     "Krosan Grip"
+    ],
+    [
+     3,
+     "a6c05941-2cfb-4dac-a7c0-ab808187eb7c",
+     "Liliana Vess"
+    ],
+    [
+     2,
+     "dba35ac5-7ad3-488a-a006-6b9a1d54eea5",
+     "Loxodon Warhammer"
+    ],
+    [
+     2,
+     "d40adf5d-5edf-48a0-98f3-fcdbf1b5f25c",
+     "Nekrataal"
+    ],
+    [
+     2,
+     "67c4b1d5-757c-46cf-8bb1-9889d9ed1a1f",
+     "Slaughter Pact"
+    ],
+    [
+     1,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "5aa6d553-a144-4c5b-83fa-65e931903899",
+     "Viridian Shaman"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2007_World_Championships/Standard_decks#Yoshitaka_Nakano",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Katsuhiro Mori",
+   "placing": 7,
+   "archetype": "Black Green Elves",
+   "format": "Standard decks",
+   "title": "Katsuhiro Mori's deck",
+   "main": [
+    [
+     2,
+     "186b4def-4fff-4a2b-bcbf-5318b0ac5fa9",
+     "Garruk Wildspeaker"
+    ],
+    [
+     1,
+     "2fcc69ff-8ab5-4e14-afe3-db892049a872",
+     "Boreal Druid"
+    ],
+    [
+     1,
+     "b9e53414-c21f-4479-b8c1-8b36c3e6e006",
+     "Civic Wayfinder"
+    ],
+    [
+     4,
+     "3fa71348-fa4d-4f39-a451-cf1570591991",
+     "Imperious Perfect"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     2,
+     "ea97fc76-3a32-414c-aa12-87be1a0eb9f3",
+     "Masked Admirers"
+    ],
+    [
+     1,
+     "19d6a20b-4641-4c79-ae70-ed1ad5085472",
+     "Mirri the Cursed"
+    ],
+    [
+     3,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     3,
+     "0585ea6a-ef78-4386-a22c-6b8d8fc6c03c",
+     "Troll Ascetic"
+    ],
+    [
+     4,
+     "fe9cdd15-a390-4a1e-bae9-474ce8d355b8",
+     "Wren's Run Vanquisher"
+    ],
+    [
+     2,
+     "9f3e1eef-31db-4e1a-b5a9-ac835f6a3eab",
+     "Eyeblight's Ending"
+    ],
+    [
+     1,
+     "d6911456-42cb-4b23-a560-dc98784530f5",
+     "Nameless Inversion"
+    ],
+    [
+     4,
+     "6f9ecfc4-85bd-4171-9031-dbe0e39e0135",
+     "Profane Command"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     1,
+     "dba35ac5-7ad3-488a-a006-6b9a1d54eea5",
+     "Loxodon Warhammer"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "85573a3d-2993-491a-8f8d-bbdb844fa84e",
+     "Gilt-Leaf Palace"
+    ],
+    [
+     4,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     1,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     4,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "ab0e2aa0-1ddd-4a4c-b7cd-4063caaa8bcd",
+     "Cloudthresher"
+    ],
+    [
+     1,
+     "3e39224c-72ce-4ecc-aa17-12c071ea1f3e",
+     "Krosan Grip"
+    ],
+    [
+     3,
+     "a6c05941-2cfb-4dac-a7c0-ab808187eb7c",
+     "Liliana Vess"
+    ],
+    [
+     1,
+     "dba35ac5-7ad3-488a-a006-6b9a1d54eea5",
+     "Loxodon Warhammer"
+    ],
+    [
+     2,
+     "65afedc9-9446-4417-8576-807279061342",
+     "Phyrexian Totem"
+    ],
+    [
+     2,
+     "ee45b588-b424-49d3-9e37-270f2ae9490d",
+     "Razormane Masticore"
+    ],
+    [
+     2,
+     "67c4b1d5-757c-46cf-8bb1-9889d9ed1a1f",
+     "Slaughter Pact"
+    ],
+    [
+     2,
+     "5aa6d553-a144-4c5b-83fa-65e931903899",
+     "Viridian Shaman"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2007_World_Championships/Standard_decks#Katsuhiro_Mori",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Katsuhiro Mori",
+   "placing": 7,
+   "archetype": "TrinketStalker",
+   "format": "Legacy decks",
+   "title": "Katsuhiro Mori's TrinketStalker deck",
+   "main": [
+    [
+     4,
+     "944735ad-3f17-421a-b8fa-40f3bb8456f2",
+     "Tombstalker"
+    ],
+    [
+     3,
+     "ffc95093-24a2-4616-a44a-24788e8df9c8",
+     "Trinket Mage"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     2,
+     "c5229c17-b7be-4b05-b683-f2277edc4849",
+     "Enlightened Tutor"
+    ],
+    [
+     4,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "992d9a72-d34d-47d7-96fb-37f0efb515ef",
+     "Hymn to Tourach"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     1,
+     "1fd5e5e7-f23d-4891-86c4-268195ea09fc",
+     "Bottled Cloister"
+    ],
+    [
+     1,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     3,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     1,
+     "13575cf9-65c1-4861-b21e-eb2155e07766",
+     "Sensei's Divining Top"
+    ],
+    [
+     2,
+     "dc8210b4-8e17-4156-994b-e95e215e3e34",
+     "Engineered Plague"
+    ],
+    [
+     1,
+     "02f16726-f2f6-4943-b71a-93f8e26251d3",
+     "Ancient Den"
+    ],
+    [
+     3,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     4,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     2,
+     "c8d95ca8-7d12-4072-aeaf-e20f248c7e39",
+     "Scrubland"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "02418479-9455-417f-a6a1-004356faff37",
+     "Tundra"
+    ],
+    [
+     3,
+     "4b22be3a-8ce1-47d1-b82e-6c3ccfb0548b",
+     "Underground Sea"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "7a756cd1-29a8-4edf-bb74-fbb5b4020022",
+     "Energy Flux"
+    ],
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     2,
+     "dc8210b4-8e17-4156-994b-e95e215e3e34",
+     "Engineered Plague"
+    ],
+    [
+     2,
+     "2f6e9ab8-6951-4c5f-bcde-0e96e0fe87f2",
+     "Exalted Angel"
+    ],
+    [
+     2,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ],
+    [
+     4,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     1,
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
+    ],
+    [
+     1,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2007_World_Championships/Legacy_decks#Katsuhiro_Mori",
+   "n_main": 59,
+   "n_side": 15,
+   "fidelity": "partial"
+  },
+  {
+   "player": "Roel van Heeswijk",
+   "placing": 8,
+   "archetype": "Black Green Aggro",
+   "format": "Standard decks",
+   "title": "Roel van Heeswijk's BG Aggro deck",
+   "main": [
+    [
+     4,
+     "186b4def-4fff-4a2b-bcbf-5318b0ac5fa9",
+     "Garruk Wildspeaker"
+    ],
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     1,
+     "87a44a87-a2a5-4193-a163-e4846e5b8387",
+     "Nath of the Gilt-Leaf"
+    ],
+    [
+     4,
+     "879fdcd8-62ea-4d39-abd4-44e6d82adf4d",
+     "Ohran Viper"
+    ],
+    [
+     2,
+     "717bbb9d-0a5b-4979-a24b-9d54aac7657a",
+     "Shriekmaw"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     1,
+     "944735ad-3f17-421a-b8fa-40f3bb8456f2",
+     "Tombstalker"
+    ],
+    [
+     3,
+     "0585ea6a-ef78-4386-a22c-6b8d8fc6c03c",
+     "Troll Ascetic"
+    ],
+    [
+     3,
+     "9f3e1eef-31db-4e1a-b5a9-ac835f6a3eab",
+     "Eyeblight's Ending"
+    ],
+    [
+     1,
+     "d6911456-42cb-4b23-a560-dc98784530f5",
+     "Nameless Inversion"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "dba35ac5-7ad3-488a-a006-6b9a1d54eea5",
+     "Loxodon Warhammer"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "85573a3d-2993-491a-8f8d-bbdb844fa84e",
+     "Gilt-Leaf Palace"
+    ],
+    [
+     4,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     1,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     4,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ab0e2aa0-1ddd-4a4c-b7cd-4063caaa8bcd",
+     "Cloudthresher"
+    ],
+    [
+     1,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     1,
+     "9f3e1eef-31db-4e1a-b5a9-ac835f6a3eab",
+     "Eyeblight's Ending"
+    ],
+    [
+     2,
+     "3c59ab03-8744-4148-be06-eb1b0147f2cc",
+     "Eyes of the Wisent"
+    ],
+    [
+     2,
+     "3e39224c-72ce-4ecc-aa17-12c071ea1f3e",
+     "Krosan Grip"
+    ],
+    [
+     2,
+     "a6c05941-2cfb-4dac-a7c0-ab808187eb7c",
+     "Liliana Vess"
+    ],
+    [
+     1,
+     "6f9ecfc4-85bd-4171-9031-dbe0e39e0135",
+     "Profane Command"
+    ],
+    [
+     2,
+     "717bbb9d-0a5b-4979-a24b-9d54aac7657a",
+     "Shriekmaw"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "944735ad-3f17-421a-b8fa-40f3bb8456f2",
+     "Tombstalker"
+    ],
+    [
+     1,
+     "0585ea6a-ef78-4386-a22c-6b8d8fc6c03c",
+     "Troll Ascetic"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2007_World_Championships/Standard_decks#Roel_van_Heeswijk",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Roel van Heeswijk",
+   "placing": 8,
+   "archetype": "PT Junk",
+   "format": "Legacy decks",
+   "title": "Roel van Heeswijk's PT Junk deck",
+   "main": [
+    [
+     4,
+     "2068185c-1b50-47d0-aa3f-bf505d199428",
+     "Dark Confidant"
+    ],
+    [
+     4,
+     "759af941-f6a3-4726-91f2-9b1e4e55ea71",
+     "Hypnotic Specter"
+    ],
+    [
+     4,
+     "40d02b8c-fb0e-4607-855f-49fbcec2e209",
+     "Nantuko Shade"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     4,
+     "53f7c868-b03e-4fc2-8dcf-a75bbfa3272b",
+     "Dark Ritual"
+    ],
+    [
+     3,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "992d9a72-d34d-47d7-96fb-37f0efb515ef",
+     "Hymn to Tourach"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
+     "Vindicate"
+    ],
+    [
+     1,
+     "1da10d5c-36a8-473f-a5d4-782ad61d8057",
+     "Umezawa's Jitte"
+    ],
+    [
+     4,
+     "b76d1ae6-ad1d-4bac-b4c3-2e03e0e84d9b",
+     "Bayou"
+    ],
+    [
+     4,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     4,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     4,
+     "c8d95ca8-7d12-4072-aeaf-e20f248c7e39",
+     "Scrubland"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "dc8210b4-8e17-4156-994b-e95e215e3e34",
+     "Engineered Plague"
+    ],
+    [
+     3,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     1,
+     "d6850616-7db5-4141-9ab0-ae8d1f08114f",
+     "Infest"
+    ],
+    [
+     4,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     2,
+     "acdf9fb0-96eb-4520-bd4b-b6480c7c9b29",
+     "Smother"
+    ],
+    [
+     1,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2007_World_Championships/Legacy_decks#Roel_van_Heeswijk",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [
+  "Chris Lachmann",
+  "Gerardo Godínez Estrada",
+  "Mikko Nurmi",
+  "Jan Doise",
+  "Hong Fei Yeung",
+  "Zvi Mowshowitz",
+  "Sam Black",
+  "Simon Englund",
+  "Adam Yurchick",
+  "Grgur Petric Maretić",
+  "Shōta Yasooka",
+  "Julien Nuijten",
+  "Andrés Camargo",
+  "Shu Komuro",
+  "Marijn Lybaert",
+  "Jia Wu",
+  "Stuart Wright"
+ ],
+ "unresolved": [],
+ "fuzzy": {
+  "Nomad en-kor": "Nomads en-Kor"
+ }
+}

@@ -46,7 +46,7 @@
       </span>
     </label>
     <fieldset><legend>Format</legend>
-      {#each Object.entries(TYPES).filter(([k]) => k !== 'vintage') as [k, l] (k)}
+      {#each Object.entries(TYPES).filter(([k]) => ix.decks.some((d) => d.t === k)) as [k, l] (k)}
         <button class="chip" class:on={types.includes(k)} onclick={() => toggle('type', types, k)}>{l}</button>
       {/each}
     </fieldset>

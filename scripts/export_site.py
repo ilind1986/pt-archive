@@ -21,6 +21,17 @@ def dump(obj, *path):
 COLOR_LABEL = re.compile(r"^[WUBRG]{1,5}$")
 
 
+def deck_colors(d, cards):
+    """Colour identity at a glance: colours with at least two non-land cards in the main deck, in WUBRG order."""
+    n = {c: 0 for c in "WUBRG"}
+    for q, oid, _ in d["main"]:
+        c = cards.get(oid) if oid else None
+        if c and "Land" not in c["type"]:
+            for col in c["colors"]:
+                n[col] += q
+    return "".join(c for c in "WUBRG" if n[c] >= 2)
+
+
 def limited_label(d, cards):
     """A limited deck's archetype is its colours; the source's section titles ("final draft") are not archetypes."""
     if d.get("archetype") and COLOR_LABEL.match(d["archetype"]):
@@ -37,6 +48,11 @@ def limited_label(d, cards):
 
 
 IMG = "https://cards.scryfall.io/normal/front/"
+
+
+def img_key(url):
+    m = re.search(r"/([0-9a-f-]{36})\.jpg", url or "")
+    return m.group(1).replace("-", "") if m else ""
 pool_cards_rev = {}
 
 
@@ -63,7 +79,8 @@ def pool_part(spec, pool, pdecks, cards, pool_cards, rel):
             pool_cards[oid] = len(pool_cards)
             pool_cards_rev[pool_cards[oid]] = oid
         home = next((p[0] for p in c["printings"] if p[0] in pool["sets"]), sets[0])
-        rows.append([pool_cards[oid], sets.index(home)] + use.get(oid, [0, 0, 0]))
+        u = use.get(oid)
+        rows.append([pool_cards[oid], sets.index(home)] + (u if u else []))  # never-played cards: [card, set] only
     for oid in use:
         if oid not in pool["legal"] and not cards[oid]["type"].startswith("Basic Land"):
             outside.append(cards[oid]["name"])
@@ -96,7 +113,7 @@ def main():
         stats = json.load(open(stats_path)) if os.path.exists(stats_path) else {}
         parts, pools = [], []
         for p in specs.get(e["id"], []):
-            fmt = p.get("ban_format") or p["type"]
+            fmt = L.ban_format(p, e["date"])
             s = sorted(L.sets_for(p, e["date"]), key=lambda c: sets.get(c, {}).get("released") or "")
             b, r = (set(), set()) if p["type"] == "limited" else L.bans_at(fmt, e["date"])
             pool = L.pool(p, e["date"]) if s else None
@@ -128,6 +145,8 @@ def main():
                                "a": d.get("archetype"), "f": d.get("family"), "lim": d["limited"],
                                "c": sorted({oid for _, oid, _ in d["main"] if oid}),
                                "s": sorted({oid for _, oid, _ in d["side"] if oid})})
+        rec["win"] = [{"c": deck_colors(d, cards), "a": d["archetype"], "f": d["format"] or None, "i": d["i"]}
+                      for d in decks if d["placing"] == 1]
         rec.update(covered=True, n_decks=len(decks), n_top8=len(dk["standings"]),
                    with_deck=len({d["placing"] for d in decks}), parts=[p["label"] for p in parts],
                    families=stats.get("families"))
@@ -154,18 +173,25 @@ def main():
         for part in pf["parts"]:
             part["cards"] = [[remap[pool_cards_rev[c[0]]]] + c[1:] for c in part["cards"]]
         json.dump(pf, open(f, "w"), separators=(",", ":"), ensure_ascii=False)
-    dump([[o, cards[o]["name"], cards[o]["mana"], cards[o]["cmc"], cards[o]["type"], "".join(cards[o]["colors"]),
-           (cards[o]["img"] or "").removeprefix(IMG)] for o in order], "pool-cards.json")
-    card_out = {}
-    for oid in used:
-        c = cards[oid]
-        card_out[oid] = {"n": c["name"], "m": c["mana"], "c": c["cmc"], "t": c["type"], "pt": c["pt"],
-                         "x": c["text"], "k": c["kw"], "col": c["colors"], "img": c["img"],
-                         "first": c["printings"][0][1] if c["printings"] else None}
+    # name, mana, mana value, type, colours, Scryfall image id (hex, no dashes; the URL is rebuilt client-side)
+    dump([[cards[o]["name"], cards[o]["mana"], cards[o]["cmc"], cards[o]["type"], "".join(cards[o]["colors"]),
+           img_key(cards[o]["img"])] for o in order], "pool-cards.json")
+    # Compact index: cards as arrays in a fixed order, decks refer to cards by position; rules text lives in
+    # cards-text.json, which only the card page loads.
+    ids = sorted(used, key=lambda o: cards[o]["name"])
+    pos = {o: i for i, o in enumerate(ids)}
+    card_rows = [[o, cards[o]["name"], cards[o]["mana"], cards[o]["cmc"], cards[o]["type"], cards[o]["pt"],
+                  "".join(cards[o]["colors"]), (cards[o]["img"] or "").removeprefix(IMG),
+                  cards[o]["printings"][0][1] if cards[o]["printings"] else None] for o in ids]
+    for d in deck_index:
+        d["c"] = [pos[o] for o in d["c"]]
+        d["s"] = [pos[o] for o in d["s"]]
     dump({"generated": __import__("datetime").date.today().isoformat(),
           "events": ev_index,
           "players": [{"id": p["id"], "name": p["name"], "aliases": p["aliases"], "top8s": p["top8s"]} for p in players],
-          "decks": deck_index, "cards": card_out}, "index.json")
+          "decks": deck_index, "cards": card_rows}, "index.json")
+    dump({o: cards[o]["text"] for o in ids}, "cards-text.json")
+    card_out = card_rows
     size = os.path.getsize(os.path.join(OUT, "index.json")) // 1024
     print(f"exported {sum(1 for e in ev_index if e.get('covered'))} events, {len(deck_index)} decks, "
           f"{len(card_out)} cards; index.json {size} KB")

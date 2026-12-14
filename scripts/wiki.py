@@ -16,7 +16,7 @@ def raw(title, follow=True):
     fn = os.path.join(CACHE, re.sub(r"[^\w.-]+", "_", title) + ".txt")
     if not os.path.exists(fn):
         req = urllib.request.Request(page_url(title) + "?action=raw",
-                                     headers={"User-Agent": "PTArchive/0.1"})
+                                     headers={"User-Agent": "SpikeWeaver/0.1"})
         try:
             with urllib.request.urlopen(req) as r:
                 txt = r.read().decode("utf-8")

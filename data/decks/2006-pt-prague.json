@@ -1,0 +1,1853 @@
+{
+ "event_id": "2006-pt-prague",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Takuya Osawa"
+  },
+  {
+   "place": 2,
+   "player": "Aaron Brackmann"
+  },
+  {
+   "place": 3,
+   "player": "Shuhei Nakamura"
+  },
+  {
+   "place": 4,
+   "player": "Christian Hüttenberger"
+  },
+  {
+   "place": 5,
+   "player": "Rasmus Sibast"
+  },
+  {
+   "place": 6,
+   "player": "Antonino De Rosa"
+  },
+  {
+   "place": 7,
+   "player": "Joe Crosby"
+  },
+  {
+   "place": 8,
+   "player": "Quentin Martin"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Takuya Osawa",
+   "placing": 1,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Prague 2006: Red / Green / Splash Black",
+   "main": [
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "cea79fa0-2a76-41f3-846f-4d1a6ff5f629",
+     "Aquastrand Spider"
+    ],
+    [
+     1,
+     "c9ed4397-e7b7-469c-94e3-8fc70d88664f",
+     "Cytoplast Root-Kin"
+    ],
+    [
+     1,
+     "cd2ae326-1a74-4b67-9718-92b6a209303b",
+     "Exhumer Thrull"
+    ],
+    [
+     1,
+     "28f35fa1-befa-40b4-95ab-30bb53d339ab",
+     "Ghor-Clan Savage"
+    ],
+    [
+     2,
+     "75df9e6a-a17c-4311-a4e7-ff0d75728337",
+     "Golgari Rotwurm"
+    ],
+    [
+     2,
+     "878e8980-a2cc-4335-aafe-f5166ef48f79",
+     "Gruul Scrapper"
+    ],
+    [
+     1,
+     "a5122d52-cebc-435b-a077-cc64376d7a86",
+     "Mortipede"
+    ],
+    [
+     1,
+     "db0b6e35-d7f2-435a-87d7-9e8c36426f4d",
+     "Scab-Clan Mauler"
+    ],
+    [
+     2,
+     "c7c37369-47f8-4027-a016-a2055307dd24",
+     "Simic Initiate"
+    ],
+    [
+     1,
+     "339bddf5-a8fb-46d3-877e-b0441ca8a597",
+     "Sporeback Troll"
+    ],
+    [
+     1,
+     "38bdb4f8-012e-460c-ad20-e51bec1e6745",
+     "Streetbreaker Wurm"
+    ],
+    [
+     1,
+     "58d39991-420b-4eca-967d-49ad3f9a4702",
+     "War-Torch Goblin"
+    ],
+    [
+     1,
+     "e57d90ad-2f54-46ca-8237-aa383353a0de",
+     "Char"
+    ],
+    [
+     1,
+     "1fd754fd-c053-4638-b379-46d903357b01",
+     "Douse in Gloom"
+    ],
+    [
+     1,
+     "c17d5153-cc74-4fbb-9d75-f7ee7b557b0a",
+     "Scatter the Seeds"
+    ],
+    [
+     1,
+     "71d54ba3-91fe-4a14-8b99-c284b4c75013",
+     "Seal of Doom"
+    ],
+    [
+     2,
+     "00d8efa6-a2d9-4249-8da7-b45173675329",
+     "Utopia Sprawl"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ae033eb6-47ec-4b9e-9cdb-6d023aca07d1",
+     "Gather Courage"
+    ],
+    [
+     1,
+     "0a992ad5-136f-482d-8390-fdfe745fe764",
+     "Incite Hysteria"
+    ],
+    [
+     1,
+     "beb9c5c9-d4ab-423f-8937-91d308e09770",
+     "Infectious Host"
+    ],
+    [
+     1,
+     "6783c46d-e4e5-4b43-9d97-6eae8aab4cb9",
+     "Living Inferno"
+    ],
+    [
+     1,
+     "cf75dbd8-b65a-48d9-b96b-4afb43f336d1",
+     "Macabre Waltz"
+    ],
+    [
+     1,
+     "494895db-3da1-4a19-b7a5-ea47817f4e4f",
+     "Necromantic Thirst"
+    ],
+    [
+     2,
+     "65dc05d0-f885-4fe5-9a23-d6b75185c179",
+     "Peel from Reality"
+    ],
+    [
+     1,
+     "b416d7ac-ec56-40e2-ba3d-bcecd1b73175",
+     "Primeval Light"
+    ],
+    [
+     1,
+     "13d301d1-c1e1-4656-8700-3f1c1c7c4485",
+     "Sabertooth Alley Cat"
+    ],
+    [
+     1,
+     "fe725b27-49ef-41bc-91f9-9cd9871ad863",
+     "Shattering Spree"
+    ],
+    [
+     1,
+     "5b15dcac-38dc-4957-bc01-40153ea07559",
+     "Silhana Ledgewalker"
+    ],
+    [
+     1,
+     "e2ce99b9-7098-4de1-95bf-609bd448848d",
+     "Skarrgan Pit-Skulk"
+    ],
+    [
+     1,
+     "132c8a62-00bc-4b89-b775-099d8909f200",
+     "Sundering Vitae"
+    ],
+    [
+     1,
+     "c45562ce-5d1a-4ad4-82f8-92199520ae87",
+     "Vesper Ghoul"
+    ],
+    [
+     1,
+     "0be157fa-b2d3-415e-acb0-173fd1603fde",
+     "Vigean Intuition"
+    ],
+    [
+     1,
+     "6d42dff5-97ec-4768-b112-84a3584d0b87",
+     "Vision Skeins"
+    ],
+    [
+     1,
+     "21ea9501-9a0f-43a3-a2cc-e9648325c45e",
+     "Woebringer Demon"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9220&d=252868&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 18,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Aaron Brackmann",
+   "placing": 2,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Prague 2006: Green / Blue / Splash Black",
+   "main": [
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "657243dd-e479-4f4b-99d2-09b55d833a35",
+     "Gruul Turf"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "1cb9d94a-3039-4f2e-8fcc-6996f9a45f74",
+     "Izzet Boilerworks"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "ac5c0078-e2f1-4ac1-8748-575d69e09cf8",
+     "Bramble Elemental"
+    ],
+    [
+     1,
+     "69fd4ddf-9ed8-4c56-bef3-9944daf05e4f",
+     "Coiling Oracle"
+    ],
+    [
+     1,
+     "c9cb34df-75b1-4dda-8f22-daadf59c5332",
+     "Dowsing Shaman"
+    ],
+    [
+     1,
+     "bb7389fa-ab01-4ca2-bd18-03cf5b4cedf6",
+     "Gleancrawler"
+    ],
+    [
+     1,
+     "4ad09b75-6d7a-46c7-95a2-d7f90995fdd1",
+     "Lurking Informant"
+    ],
+    [
+     1,
+     "4dcfd397-9d29-420c-8fd8-c7c2a99de122",
+     "Nullmage Shepherd"
+    ],
+    [
+     1,
+     "b9985370-d908-431c-ad33-ec532fe07d1f",
+     "Patagia Viper"
+    ],
+    [
+     1,
+     "8c1ea1a5-5966-4d14-8361-ffc6a8d1bd79",
+     "Plaxcaster Frogling"
+    ],
+    [
+     1,
+     "36780340-824d-420b-b41b-182f88d944de",
+     "Plaxmanta"
+    ],
+    [
+     3,
+     "3b4b6af2-f929-4082-a5ae-61a4e074bf14",
+     "Silhana Starfletcher"
+    ],
+    [
+     1,
+     "5d8c4172-eb14-47a4-993a-6d68906a26c5",
+     "Simic Ragworm"
+    ],
+    [
+     1,
+     "339bddf5-a8fb-46d3-877e-b0441ca8a597",
+     "Sporeback Troll"
+    ],
+    [
+     1,
+     "e8f6caf4-4c6c-468a-9388-88c323ffe30b",
+     "Steamcore Weird"
+    ],
+    [
+     1,
+     "683089a8-d5a9-438a-a463-77cc6148125e",
+     "Terraformer"
+    ],
+    [
+     1,
+     "b7fde102-7b89-48c7-818c-bdf0eb33c2ee",
+     "Dream Leash"
+    ],
+    [
+     1,
+     "07b222d7-24f2-4994-9004-ff6672ebe161",
+     "Electrolyze"
+    ],
+    [
+     1,
+     "6dba119e-1b08-42e0-8d0a-b606bd90af02",
+     "Gruul War Plow"
+    ],
+    [
+     1,
+     "e649614a-ff23-4234-92f4-6f564cbfe648",
+     "Ocular Halo"
+    ],
+    [
+     1,
+     "c17d5153-cc74-4fbb-9d75-f7ee7b557b0a",
+     "Scatter the Seeds"
+    ],
+    [
+     1,
+     "71d54ba3-91fe-4a14-8b99-c284b4c75013",
+     "Seal of Doom"
+    ],
+    [
+     1,
+     "348a345e-4639-41ca-b015-a5d43459eb64",
+     "Seal of Fire"
+    ],
+    [
+     1,
+     "44503105-3e13-408d-a44f-37d503c61d72",
+     "Simic Signet"
+    ],
+    [
+     1,
+     "e1f439c7-217f-4b20-a77d-b9014c5de8c0",
+     "Wildsize"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b63dad39-4dd5-4340-953e-b05df1a3c776",
+     "Congregation at Dawn"
+    ],
+    [
+     1,
+     "2b455d6a-dfee-4828-8873-094caf85c584",
+     "Cry of Contrition"
+    ],
+    [
+     1,
+     "c44f40da-867e-4237-b4b1-ed6feb1f37b7",
+     "Dark Heart of the Wood"
+    ],
+    [
+     1,
+     "7397036f-8114-47cc-b52f-c532a6845d16",
+     "Delirium Skeins"
+    ],
+    [
+     1,
+     "e5cf7b75-b59b-4cac-bfd2-13e452457d74",
+     "Enemy of the Guildpact"
+    ],
+    [
+     1,
+     "5f08f79e-bbbe-4af0-ade6-9ad006a5a0d3",
+     "Fencer's Magemark"
+    ],
+    [
+     1,
+     "beebed34-3a9b-4b51-aacb-1e85d76cf326",
+     "Feral Animist"
+    ],
+    [
+     1,
+     "34242c44-a987-412c-9652-5242b9b5200c",
+     "Golgari Brownscale"
+    ],
+    [
+     1,
+     "bc9f159b-984d-4b9f-8904-b38b5cb79636",
+     "Leyline of Singularity"
+    ],
+    [
+     1,
+     "5058b9f1-9941-495d-9eed-554ae2f6d500",
+     "Lionheart Maverick"
+    ],
+    [
+     1,
+     "494895db-3da1-4a19-b7a5-ea47817f4e4f",
+     "Necromantic Thirst"
+    ],
+    [
+     1,
+     "904f9e0c-cb7f-4611-8bf7-2e408e8ab237",
+     "Perplex"
+    ],
+    [
+     1,
+     "7cc809ed-5ce1-40d1-896d-014ca8e2b5a6",
+     "Stomp and Howl"
+    ],
+    [
+     1,
+     "60e7517f-7cc5-4073-9f2c-3e6acb891128",
+     "Taste for Mayhem"
+    ],
+    [
+     1,
+     "04cc5292-a485-4bb8-a143-9364229d480f",
+     "Vedalken Entrancer"
+    ],
+    [
+     1,
+     "6de27cba-5500-4448-abef-68e69fe519dc",
+     "Vigor Mortis"
+    ],
+    [
+     1,
+     "ebf2816b-e042-43e9-8734-d3a896334c69",
+     "Withstand"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9220&d=252873&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 17,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Shuhei Nakamura",
+   "placing": 3,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Prague 2006: Red / White / Splash Black",
+   "main": [
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "aa00ae0b-7c0f-427e-8102-ce0e2a6af5df",
+     "Orzhov Basilica"
+    ],
+    [
+     5,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "4127794b-84d1-4efb-b0e9-543a02b07fa8",
+     "Conclave Equenaut"
+    ],
+    [
+     1,
+     "4489a526-0e07-4d37-9e83-628f7eb256c6",
+     "Enigma Eidolon"
+    ],
+    [
+     1,
+     "028335db-58f6-47fe-8c6a-f336d0d91fb1",
+     "Freewind Equenaut"
+    ],
+    [
+     1,
+     "75645b1f-0e12-4a05-b47f-0d2e2616c3ca",
+     "Gruul Guildmage"
+    ],
+    [
+     2,
+     "5a51a0ee-bc81-4c42-bb17-a41cea957d9a",
+     "Minister of Impediments"
+    ],
+    [
+     1,
+     "0406a534-c69c-40bb-801f-228a662ac1a2",
+     "Mourning Thrull"
+    ],
+    [
+     2,
+     "f44a8a72-2c51-429e-8447-7bd8155b6f72",
+     "Ordruun Commando"
+    ],
+    [
+     1,
+     "1c99c9d9-3ea8-43bc-96d7-4dea12770b5c",
+     "Ostiary Thrull"
+    ],
+    [
+     1,
+     "13d301d1-c1e1-4656-8700-3f1c1c7c4485",
+     "Sabertooth Alley Cat"
+    ],
+    [
+     1,
+     "7f08c592-8ddd-4f52-95c3-5649cbb24d3a",
+     "Sadistic Augermage"
+    ],
+    [
+     1,
+     "84fe1c59-3f7b-4c1c-9bc4-78a185cfcc0c",
+     "Sandstorm Eidolon"
+    ],
+    [
+     1,
+     "20c8b03c-303d-4e19-96ec-3fabae843352",
+     "Shrieking Grotesque"
+    ],
+    [
+     1,
+     "9a5b404c-b55f-47ad-8f5d-322a1ec6650f",
+     "Squealing Devil"
+    ],
+    [
+     1,
+     "6ad87598-5b57-496c-96ec-c04fe0616b6b",
+     "Thundersong Trumpeter"
+    ],
+    [
+     1,
+     "a33073bf-66c1-425b-9f25-748b343f33fe",
+     "Tin Street Hooligan"
+    ],
+    [
+     1,
+     "6473eac1-6786-47dd-8124-9f1c4b790ddf",
+     "Brightflame"
+    ],
+    [
+     1,
+     "64446130-46d0-4129-a718-ed6a04218100",
+     "Darkblast"
+    ],
+    [
+     1,
+     "91af3c81-615a-4b89-acf2-34c72001ebbd",
+     "Fiery Conclusion"
+    ],
+    [
+     1,
+     "6562f141-7f57-4218-b873-f2fc0211e124",
+     "Kindle the Carnage"
+    ],
+    [
+     1,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     1,
+     "5d4d064e-c4f4-4eca-955c-4539e66d230b",
+     "Rally the Righteous"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3ff2fc3c-0871-4ba7-9b7c-8634ec770d6b",
+     "Benediction of Moons"
+    ],
+    [
+     1,
+     "d215127b-5f1d-4d3c-935b-c228c9c7f874",
+     "Dimir Infiltrator"
+    ],
+    [
+     1,
+     "62e86e38-2f8d-4cee-aa7e-4519add79d4d",
+     "Drowned Rusalka"
+    ],
+    [
+     1,
+     "61f84dbb-e9bb-45b1-a30e-c631be6ad25c",
+     "Goblin Fire Fiend"
+    ],
+    [
+     1,
+     "7aa39b85-6646-4365-99c3-9de31ab0594f",
+     "Isperia the Inscrutable"
+    ],
+    [
+     1,
+     "cf3b1070-2c08-49b9-aa78-fe676fab38aa",
+     "Leap of Flame"
+    ],
+    [
+     1,
+     "21bf5ae1-d7a0-406d-88fd-009dfa919096",
+     "Martyred Rusalka"
+    ],
+    [
+     1,
+     "dffa7c06-096a-47f8-9645-1ba7306ba5b0",
+     "Necromancer's Magemark"
+    ],
+    [
+     1,
+     "a742308c-4047-487f-b95b-0fa5bec2f09a",
+     "Peregrine Mask"
+    ],
+    [
+     1,
+     "1bf982e9-5868-46bf-81e3-f29ada33d169",
+     "Psychotic Fury"
+    ],
+    [
+     1,
+     "98e7b75b-f24d-4317-8b45-9397a4742081",
+     "Sinstriker's Will"
+    ],
+    [
+     1,
+     "82076865-7917-4d3b-8fe8-c21bfcd64d29",
+     "Slaughterhouse Bouncer"
+    ],
+    [
+     1,
+     "c454d5af-5617-4ddf-a9be-dd7d154b55ad",
+     "Steeling Stance"
+    ],
+    [
+     1,
+     "331b44e4-cf08-44f4-8afd-a7374e5dc5ed",
+     "Tidespout Tyrant"
+    ],
+    [
+     1,
+     "80b4a9f7-008d-4979-a3df-7637fae68167",
+     "Tidewater Minion"
+    ],
+    [
+     1,
+     "58e754ad-88b4-47c5-b105-8b50e54143c8",
+     "Utvara Scalper"
+    ],
+    [
+     1,
+     "4c209165-a159-4cd7-8e99-1e533d3a22a6",
+     "Vigean Graftmage"
+    ],
+    [
+     1,
+     "e9e56b1d-5ad2-4807-8c4c-1a1a6a25ecbf",
+     "Wee Dragonauts"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9220&d=252874&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 18,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Christian Hüttenberger",
+   "placing": 4,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Prague 2006: White / Black / Multisplash",
+   "main": [
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "657243dd-e479-4f4b-99d2-09b55d833a35",
+     "Gruul Turf"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "0a023964-2905-4928-9c3e-dc63e6ebd218",
+     "Rakdos Carnarium"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "4fc8a155-4eb8-4b86-8ccc-2569630d3bfa",
+     "Aurora Eidolon"
+    ],
+    [
+     1,
+     "ee414d20-b18e-4bed-97fc-3c7535089ec1",
+     "Benevolent Ancestor"
+    ],
+    [
+     1,
+     "468604f2-52e6-4bb1-8a4f-ad0851288cba",
+     "Centaur Safeguard"
+    ],
+    [
+     1,
+     "35c027cd-f754-4e41-9242-8a9d0481171c",
+     "Dimir House Guard"
+    ],
+    [
+     1,
+     "028335db-58f6-47fe-8c6a-f336d0d91fb1",
+     "Freewind Equenaut"
+    ],
+    [
+     1,
+     "d4a61685-7149-4d14-bc17-85b060945687",
+     "Mausoleum Turnkey"
+    ],
+    [
+     1,
+     "5a51a0ee-bc81-4c42-bb17-a41cea957d9a",
+     "Minister of Impediments"
+    ],
+    [
+     1,
+     "d6912f52-e478-4cc6-a34c-67e372abc4fa",
+     "Plagued Rusalka"
+    ],
+    [
+     1,
+     "20c8b03c-303d-4e19-96ec-3fabae843352",
+     "Shrieking Grotesque"
+    ],
+    [
+     1,
+     "82076865-7917-4d3b-8fe8-c21bfcd64d29",
+     "Slaughterhouse Bouncer"
+    ],
+    [
+     1,
+     "e005bc76-4985-4ec6-b9f6-cf6d0d9f5df4",
+     "Stinkweed Imp"
+    ],
+    [
+     1,
+     "6ad87598-5b57-496c-96ec-c04fe0616b6b",
+     "Thundersong Trumpeter"
+    ],
+    [
+     1,
+     "a33073bf-66c1-425b-9f25-748b343f33fe",
+     "Tin Street Hooligan"
+    ],
+    [
+     1,
+     "5140cd2f-af30-4405-b5e4-996ef6349f59",
+     "Viashino Fangtail"
+    ],
+    [
+     1,
+     "28a972a6-cf67-4ee3-aa91-f7b2549f6c48",
+     "Castigate"
+    ],
+    [
+     1,
+     "2b2d76f5-4c9b-49dc-b202-68095e2d9b29",
+     "Faith's Fetters"
+    ],
+    [
+     1,
+     "2f6a5278-23bf-47b2-a2b9-dfff7d96f3dd",
+     "Fists of Ironwood"
+    ],
+    [
+     1,
+     "dffa7c06-096a-47f8-9645-1ba7306ba5b0",
+     "Necromancer's Magemark"
+    ],
+    [
+     1,
+     "de3dcb5d-775a-479f-99f5-d1883ed9b1b5",
+     "Orzhov Signet"
+    ],
+    [
+     1,
+     "74776491-29c3-46e6-989b-cf9a00bbfcef",
+     "Pillory of the Sleepless"
+    ],
+    [
+     1,
+     "3adb7681-977f-4a32-9ec8-51481b958268",
+     "Rakdos Signet"
+    ],
+    [
+     1,
+     "3df676fe-c4f8-41c0-9743-781090bdc547",
+     "Riot Spikes"
+    ],
+    [
+     1,
+     "5268518e-7631-4149-8eea-c2475b9b14df",
+     "Savage Twister"
+    ],
+    [
+     1,
+     "132c8a62-00bc-4b89-b775-099d8909f200",
+     "Sundering Vitae"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "12971527-aa8e-4517-9b00-71474caebfd0",
+     "Azorius Aethermage"
+    ],
+    [
+     1,
+     "0904cc0e-e2c9-4a85-89c7-4254fd423bf8",
+     "Blessing of the Nephilim"
+    ],
+    [
+     1,
+     "cab67380-4e1a-4210-a98b-d2a21022b4b7",
+     "Dimir Machinations"
+    ],
+    [
+     1,
+     "01546b7d-a233-4176-8843-d732074dc5b6",
+     "Doubling Season"
+    ],
+    [
+     1,
+     "c8981af1-b0aa-4c19-8520-a7fb59018bc8",
+     "Ghostway"
+    ],
+    [
+     1,
+     "659c749d-2852-4cce-9eba-7ea962f7af6d",
+     "Pain Magnification"
+    ],
+    [
+     1,
+     "38872730-0fd1-414e-8015-29d1bc649913",
+     "Poisonbelly Ogre"
+    ],
+    [
+     1,
+     "b6c6e872-1363-480f-9a8d-c393361ccbc1",
+     "Restless Bones"
+    ],
+    [
+     1,
+     "7f08c592-8ddd-4f52-95c3-5649cbb24d3a",
+     "Sadistic Augermage"
+    ],
+    [
+     1,
+     "e2ce99b9-7098-4de1-95bf-609bd448848d",
+     "Skarrgan Pit-Skulk"
+    ],
+    [
+     1,
+     "bd50ba7a-e360-4074-99dc-e3d4c6824d77",
+     "Slithering Shade"
+    ],
+    [
+     2,
+     "1602f8c7-fe00-4bc9-b4fc-b26b7223ac75",
+     "Smash"
+    ],
+    [
+     1,
+     "60e7517f-7cc5-4073-9f2c-3e6acb891128",
+     "Taste for Mayhem"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9220&d=252871&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 14,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Rasmus Sibast",
+   "placing": 5,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Prague 2006: Green / Multisplash",
+   "main": [
+    [
+     1,
+     "189fc8f4-17ac-4f1d-82c8-8401445bdaf4",
+     "Azorius Chancery"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "aa00ae0b-7c0f-427e-8102-ce0e2a6af5df",
+     "Orzhov Basilica"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "046f5783-cc7b-416a-8cf6-2bcef9c2cc1a",
+     "Simic Growth Chamber"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "88fb9e82-28b9-4275-a1e2-cb3a9bfda127",
+     "Vitu-Ghazi, the City-Tree"
+    ],
+    [
+     1,
+     "cea79fa0-2a76-41f3-846f-4d1a6ff5f629",
+     "Aquastrand Spider"
+    ],
+    [
+     1,
+     "8049dbff-6b57-454a-a2e6-7e2ae39bb606",
+     "Assault Zeppelid"
+    ],
+    [
+     1,
+     "c171065f-7947-4161-a481-1ea2d3ce8422",
+     "Belfry Spirit"
+    ],
+    [
+     1,
+     "f39777be-39af-4a97-a70d-824d713bf145",
+     "Bioplasm"
+    ],
+    [
+     1,
+     "a731f5bc-892c-4857-9590-4fa31c1caf00",
+     "Blind Hunter"
+    ],
+    [
+     1,
+     "ac5c0078-e2f1-4ac1-8748-575d69e09cf8",
+     "Bramble Elemental"
+    ],
+    [
+     1,
+     "689c5a47-24ec-4cbf-bc93-ebb492732cad",
+     "Daggerclaw Imp"
+    ],
+    [
+     1,
+     "75df9e6a-a17c-4311-a4e7-ff0d75728337",
+     "Golgari Rotwurm"
+    ],
+    [
+     1,
+     "68fc3611-8d82-4f87-ab50-603790a27455",
+     "Gruul Nodorog"
+    ],
+    [
+     1,
+     "de47a1e8-9c69-4af6-9d72-1bdd41352b32",
+     "Indrik Stomphowler"
+    ],
+    [
+     1,
+     "5a51a0ee-bc81-4c42-bb17-a41cea957d9a",
+     "Minister of Impediments"
+    ],
+    [
+     1,
+     "5b15dcac-38dc-4957-bc01-40153ea07559",
+     "Silhana Ledgewalker"
+    ],
+    [
+     2,
+     "3eab4c00-a8ae-4912-bee1-68376de700a3",
+     "Vigean Hydropon"
+    ],
+    [
+     1,
+     "24472823-d33c-4d96-add1-233116f6f4f7",
+     "Wild Cantor"
+    ],
+    [
+     1,
+     "e018773f-95b3-49a3-9674-6f04ddef2092",
+     "Azorius Signet"
+    ],
+    [
+     1,
+     "7d881c57-0bd9-4c57-aa4a-b10808b86143",
+     "Dimir Signet"
+    ],
+    [
+     1,
+     "d36e0c9f-c025-4dfe-9644-9cad2461ce38",
+     "Gruul Signet"
+    ],
+    [
+     1,
+     "df82b67f-f685-4278-a108-f3689a3a121b",
+     "Infiltrator's Magemark"
+    ],
+    [
+     1,
+     "dd106f2d-5ede-43f0-928a-1ab392b90854",
+     "Moldervine Cloak"
+    ],
+    [
+     1,
+     "e649614a-ff23-4234-92f4-6f564cbfe648",
+     "Ocular Halo"
+    ],
+    [
+     1,
+     "582c8030-1d41-4c63-8ed6-06aad398a96c",
+     "Pollenbright Wings"
+    ],
+    [
+     1,
+     "44503105-3e13-408d-a44f-37d503c61d72",
+     "Simic Signet"
+    ],
+    [
+     1,
+     "e1f439c7-217f-4b20-a77d-b9014c5de8c0",
+     "Wildsize"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3eab4c00-a8ae-4912-bee1-68376de700a3",
+     "Vigean Hydropon"
+    ],
+    [
+     1,
+     "3ff2fc3c-0871-4ba7-9b7c-8634ec770d6b",
+     "Benediction of Moons"
+    ],
+    [
+     1,
+     "20eff2ce-f26d-48a2-8a1f-435a7e2968c8",
+     "Boros Fury-Shield"
+    ],
+    [
+     1,
+     "a9be4be0-71fe-41d9-8f30-351385753fc9",
+     "Burning-Tree Bloodscale"
+    ],
+    [
+     1,
+     "7661484b-1faa-4ed7-b77b-fc1e625d23e3",
+     "Caregiver"
+    ],
+    [
+     1,
+     "7df07d16-e5cf-4c58-980a-632909aa1357",
+     "Dryad's Caress"
+    ],
+    [
+     1,
+     "f557697a-4c1b-44f6-a989-4879bbe26eb5",
+     "Elvish Skysweeper"
+    ],
+    [
+     1,
+     "5f08f79e-bbbe-4af0-ade6-9ad006a5a0d3",
+     "Fencer's Magemark"
+    ],
+    [
+     1,
+     "ce916c92-350c-4546-882b-555dc450413d",
+     "Hammerfist Giant"
+    ],
+    [
+     1,
+     "bb482f90-5624-4e2c-9916-85fb09a3639a",
+     "Nightguard Patrol"
+    ],
+    [
+     1,
+     "f05e3fb4-a7e0-4dfa-9f3e-5109be79ef16",
+     "Sewerdreg"
+    ],
+    [
+     2,
+     "0a57ac2e-276b-41ea-89f4-287f530114c6",
+     "Starved Rusalka"
+    ],
+    [
+     1,
+     "5bd1348c-51cc-4426-b995-8bb6d4a5bd2e",
+     "Valor Made Real"
+    ],
+    [
+     1,
+     "af55096c-af6b-479f-8257-144e596e89d8",
+     "Vindictive Mob"
+    ],
+    [
+     1,
+     "ba4e4afb-24bb-47de-aba8-89d21b11d45c",
+     "War's Toll"
+    ],
+    [
+     1,
+     "164b21ce-834b-4ec2-9094-33e51a46f9ef",
+     "Wojek Siren"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9220&d=252869&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 17,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Antonino De Rosa",
+   "placing": 6,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Prague 2006: White / Blue / Splash Red",
+   "main": [
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     7,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "a9002245-0f33-48cb-96d3-fde884236eb5",
+     "Absolver Thrull"
+    ],
+    [
+     2,
+     "edf7c98a-c2ed-4ba2-ac08-e83db0d968cb",
+     "Beacon Hawk"
+    ],
+    [
+     1,
+     "ee414d20-b18e-4bed-97fc-3c7535089ec1",
+     "Benevolent Ancestor"
+    ],
+    [
+     1,
+     "468604f2-52e6-4bb1-8a4f-ad0851288cba",
+     "Centaur Safeguard"
+    ],
+    [
+     1,
+     "028335db-58f6-47fe-8c6a-f336d0d91fb1",
+     "Freewind Equenaut"
+    ],
+    [
+     1,
+     "20822aa7-5f84-442d-add3-b56167e6eb38",
+     "Guardian of the Guildpact"
+    ],
+    [
+     2,
+     "2ce12817-a7b5-475a-87d0-718d77349a6d",
+     "Ogre Savant"
+    ],
+    [
+     1,
+     "4c76db22-1992-448d-be4a-a9095420b8cc",
+     "Silkwing Scout"
+    ],
+    [
+     2,
+     "e15060c3-3773-4548-8747-ff59dcf2b519",
+     "Snapping Drake"
+    ],
+    [
+     1,
+     "06424141-2c26-4ee8-83c2-dac62e3d3540",
+     "Soulsworn Jury"
+    ],
+    [
+     3,
+     "e8f6caf4-4c6c-468a-9388-88c323ffe30b",
+     "Steamcore Weird"
+    ],
+    [
+     1,
+     "80b4a9f7-008d-4979-a3df-7637fae68167",
+     "Tidewater Minion"
+    ],
+    [
+     1,
+     "8408f99a-aa3c-40d0-9e26-dd527343e62b",
+     "Torch Drake"
+    ],
+    [
+     1,
+     "c1b8cfe9-e8fc-4321-94ce-86ab1f1ae2d0",
+     "Vertigo Spawn"
+    ],
+    [
+     1,
+     "11284767-7095-4e0e-bc60-c69d58098348",
+     "Wakestone Gargoyle"
+    ],
+    [
+     1,
+     "314a5c76-1a68-433b-a383-1834400254a8",
+     "Demonfire"
+    ],
+    [
+     1,
+     "36a247d6-0d40-4f61-935c-60f42aa98562",
+     "Halcyon Glaze"
+    ],
+    [
+     1,
+     "90ba0366-57ff-4dc4-a290-3925548129ce",
+     "Train of Thought"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b79c4066-66a9-4a53-8716-23f7a340a85f",
+     "Abyssal Nocturnus"
+    ],
+    [
+     1,
+     "a9be4be0-71fe-41d9-8f30-351385753fc9",
+     "Burning-Tree Bloodscale"
+    ],
+    [
+     1,
+     "514c6831-63ac-4fc0-8950-526813591710",
+     "Cytospawn Shambler"
+    ],
+    [
+     1,
+     "4af23012-16eb-47be-b666-3e536d8f6c1b",
+     "Flame-Kin Zealot"
+    ],
+    [
+     3,
+     "9cc64a91-82d2-4be1-812f-531863e99801",
+     "Gigadrowse"
+    ],
+    [
+     1,
+     "59483597-4d8c-4cdc-8bb5-226b1eef10f5",
+     "Grayscaled Gharial"
+    ],
+    [
+     1,
+     "68fc3611-8d82-4f87-ab50-603790a27455",
+     "Gruul Nodorog"
+    ],
+    [
+     1,
+     "a9367efe-82f2-43e4-9692-205567be6a0c",
+     "Leave No Trace"
+    ],
+    [
+     1,
+     "9e500094-c430-4c10-89cc-97f4f18b08bc",
+     "Magewright's Stone"
+    ],
+    [
+     1,
+     "0b88bc94-99c4-4be5-b474-a7dad68057b3",
+     "Ogre Gatecrasher"
+    ],
+    [
+     1,
+     "b3eb4527-dd8b-4aff-922a-7a4bff72f6be",
+     "Palliation Accord"
+    ],
+    [
+     1,
+     "d2458d63-c627-4e75-8bda-23bca38cae93",
+     "Psychic Possession"
+    ],
+    [
+     1,
+     "13d301d1-c1e1-4656-8700-3f1c1c7c4485",
+     "Sabertooth Alley Cat"
+    ],
+    [
+     1,
+     "8a802eae-abfb-47fd-8458-1689055531ef",
+     "Siege Wurm"
+    ],
+    [
+     1,
+     "61178a6c-70b7-447d-87ee-a8d9369c3d15",
+     "Skyknight Legionnaire"
+    ],
+    [
+     1,
+     "69003cbc-8e5a-41dc-ac53-18f6e776217b",
+     "Sparkmage Apprentice"
+    ],
+    [
+     1,
+     "d7158101-f6ac-4d61-9570-a3adc3c8b583",
+     "Supply // Demand"
+    ],
+    [
+     1,
+     "04cc5292-a485-4bb8-a143-9364229d480f",
+     "Vedalken Entrancer"
+    ],
+    [
+     1,
+     "d57079ae-7760-4a81-895f-dc8990896ed7",
+     "Whiptail Moloch"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9220&d=252870&f=LI",
+   "source": "MTGTop8",
+   "n_main": 41,
+   "n_side": 21,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Joe Crosby",
+   "placing": 7,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Prague 2006: White / Blue / Splash Black",
+   "main": [
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     7,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "632ccf7e-eaf4-42a6-9069-6ad915d03a5b",
+     "Agent of Masks"
+    ],
+    [
+     1,
+     "08d02fdb-4b3f-4f55-b5fc-6bb4d2a14b1f",
+     "Azorius First-Wing"
+    ],
+    [
+     1,
+     "a0476da9-51b1-4cd3-90c4-ad01d0e4c3d6",
+     "Azorius Herald"
+    ],
+    [
+     1,
+     "edf7c98a-c2ed-4ba2-ac08-e83db0d968cb",
+     "Beacon Hawk"
+    ],
+    [
+     1,
+     "a731f5bc-892c-4857-9590-4fa31c1caf00",
+     "Blind Hunter"
+    ],
+    [
+     1,
+     "24e48968-bfeb-4965-9e06-8b04397fcb53",
+     "Glass Golem"
+    ],
+    [
+     1,
+     "5462d711-037b-4c62-9238-c557a66534f8",
+     "Graven Dominator"
+    ],
+    [
+     1,
+     "5a51a0ee-bc81-4c42-bb17-a41cea957d9a",
+     "Minister of Impediments"
+    ],
+    [
+     1,
+     "d3828907-1321-40ca-9531-30401e82a6b8",
+     "Oathsworn Giant"
+    ],
+    [
+     1,
+     "4a2fea39-99d6-4766-9f2c-0a63925349cb",
+     "Selesnya Evangel"
+    ],
+    [
+     1,
+     "20c8b03c-303d-4e19-96ec-3fabae843352",
+     "Shrieking Grotesque"
+    ],
+    [
+     2,
+     "449142ff-7190-471b-99a5-f77095a827dd",
+     "Surveilling Sprite"
+    ],
+    [
+     1,
+     "04cc5292-a485-4bb8-a143-9364229d480f",
+     "Vedalken Entrancer"
+    ],
+    [
+     1,
+     "e018773f-95b3-49a3-9674-6f04ddef2092",
+     "Azorius Signet"
+    ],
+    [
+     1,
+     "f250fb94-e519-4bfa-921e-eddeeafcf76c",
+     "Brace for Impact"
+    ],
+    [
+     2,
+     "f947808c-a1cc-41ea-9d06-e1279a0da527",
+     "Compulsive Research"
+    ],
+    [
+     1,
+     "7d881c57-0bd9-4c57-aa4a-b10808b86143",
+     "Dimir Signet"
+    ],
+    [
+     1,
+     "36a247d6-0d40-4f61-935c-60f42aa98562",
+     "Halcyon Glaze"
+    ],
+    [
+     1,
+     "5526dcae-90e8-4102-808d-56c89027898c",
+     "Plumes of Peace"
+    ],
+    [
+     1,
+     "c454d5af-5617-4ddf-a9be-dd7d154b55ad",
+     "Steeling Stance"
+    ],
+    [
+     1,
+     "90ba0366-57ff-4dc4-a290-3925548129ce",
+     "Train of Thought"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "a9be4be0-71fe-41d9-8f30-351385753fc9",
+     "Burning-Tree Bloodscale"
+    ],
+    [
+     1,
+     "8df1cbbc-87fc-4948-b224-9175b9f396d9",
+     "Caustic Rain"
+    ],
+    [
+     1,
+     "69fd4ddf-9ed8-4c56-bef3-9944daf05e4f",
+     "Coiling Oracle"
+    ],
+    [
+     2,
+     "6df2e8c9-d87e-4f0d-a3d3-b8eee5cdafd0",
+     "Haazda Exonerator"
+    ],
+    [
+     1,
+     "5058b9f1-9941-495d-9eed-554ae2f6d500",
+     "Lionheart Maverick"
+    ],
+    [
+     1,
+     "93d575b3-0fff-4fc6-85c6-3a8a9d672d6f",
+     "Nettling Curse"
+    ],
+    [
+     1,
+     "38872730-0fd1-414e-8015-29d1bc649913",
+     "Poisonbelly Ogre"
+    ],
+    [
+     1,
+     "b416d7ac-ec56-40e2-ba3d-bcecd1b73175",
+     "Primeval Light"
+    ],
+    [
+     1,
+     "fc2e441c-bc0b-439f-af71-daba3b033381",
+     "Seed Spark"
+    ],
+    [
+     1,
+     "e9bdb194-745d-4abb-9312-a65a68c40a18",
+     "Shielding Plax"
+    ],
+    [
+     1,
+     "38877c68-b69b-4ee1-8e8f-5137a184a8f7",
+     "Spell Snare"
+    ],
+    [
+     1,
+     "24dca209-9781-4bde-ad61-18c20e8ccbd8",
+     "Surge of Zeal"
+    ],
+    [
+     1,
+     "a34a70b8-02e5-4e8c-a9e7-b21c5a11dddf",
+     "Svogthos, the Restless Tomb"
+    ],
+    [
+     1,
+     "e9e56b1d-5ad2-4807-8c4c-1a1a6a25ecbf",
+     "Wee Dragonauts"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9220&d=252872&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Quentin Martin",
+   "placing": 8,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Prague 2006: Red / Black / Splash White",
+   "main": [
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "da67c329-ca12-45fc-a9cd-8fb6f27501a9",
+     "Demon's Jester"
+    ],
+    [
+     1,
+     "35c027cd-f754-4e41-9242-8a9d0481171c",
+     "Dimir House Guard"
+    ],
+    [
+     1,
+     "17f930a9-64ee-46f9-8a7c-8877e532c94f",
+     "Gnat Alley Creeper"
+    ],
+    [
+     1,
+     "aa254e74-583d-4681-8169-5ac0dbdb10e5",
+     "Gobhobbler Rats"
+    ],
+    [
+     1,
+     "7491e0bf-8335-44e4-8e05-b9a737a0f2e7",
+     "Hellhole Rats"
+    ],
+    [
+     1,
+     "0d80caeb-d2c2-4d0a-b903-dea170fee2cf",
+     "Lyzolda, the Blood Witch"
+    ],
+    [
+     1,
+     "3cc82a02-2906-4411-aebf-474b0735bb53",
+     "Orzhov Euthanist"
+    ],
+    [
+     1,
+     "1c99c9d9-3ea8-43bc-96d7-4dea12770b5c",
+     "Ostiary Thrull"
+    ],
+    [
+     2,
+     "545c516f-85a4-4a59-8cfa-03da27121a57",
+     "Petrahydrox"
+    ],
+    [
+     1,
+     "329f6e2e-6c37-4e98-bd45-bd252f1a2bd9",
+     "Rakdos Ickspitter"
+    ],
+    [
+     1,
+     "82076865-7917-4d3b-8fe8-c21bfcd64d29",
+     "Slaughterhouse Bouncer"
+    ],
+    [
+     1,
+     "69003cbc-8e5a-41dc-ac53-18f6e776217b",
+     "Sparkmage Apprentice"
+    ],
+    [
+     1,
+     "9a5b404c-b55f-47ad-8f5d-322a1ec6650f",
+     "Squealing Devil"
+    ],
+    [
+     1,
+     "3ff2fc3c-0871-4ba7-9b7c-8634ec770d6b",
+     "Benediction of Moons"
+    ],
+    [
+     1,
+     "dd464a76-5f96-4e21-b7c6-4a476e7f9ce6",
+     "Brainspoil"
+    ],
+    [
+     1,
+     "5c208258-f987-4d41-8eee-62e188d47ffb",
+     "Cleansing Beam"
+    ],
+    [
+     1,
+     "5ad3abf3-1ae5-4c4c-9950-ba7bff0d75ad",
+     "Clinging Darkness"
+    ],
+    [
+     1,
+     "0a992ad5-136f-482d-8390-fdfe745fe764",
+     "Incite Hysteria"
+    ],
+    [
+     1,
+     "faa01ed1-ccfa-4e58-951f-cd81f9068027",
+     "Mortify"
+    ],
+    [
+     1,
+     "de3dcb5d-775a-479f-99f5-d1883ed9b1b5",
+     "Orzhov Signet"
+    ],
+    [
+     1,
+     "74776491-29c3-46e6-989b-cf9a00bbfcef",
+     "Pillory of the Sleepless"
+    ],
+    [
+     1,
+     "348a345e-4639-41ca-b015-a5d43459eb64",
+     "Seal of Fire"
+    ],
+    [
+     1,
+     "ebf2816b-e042-43e9-8734-d3a896334c69",
+     "Withstand"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "82076865-7917-4d3b-8fe8-c21bfcd64d29",
+     "Slaughterhouse Bouncer"
+    ],
+    [
+     1,
+     "7397036f-8114-47cc-b52f-c532a6845d16",
+     "Delirium Skeins"
+    ],
+    [
+     1,
+     "67b2cd0c-ecc8-4129-b1ac-820c9924190c",
+     "Duskmantle, House of Shadow"
+    ],
+    [
+     1,
+     "ae033eb6-47ec-4b9e-9cdb-6d023aca07d1",
+     "Gather Courage"
+    ],
+    [
+     1,
+     "1cf51f50-24e4-48d0-95b3-1dad3ffa4bf5",
+     "Golgari Signet"
+    ],
+    [
+     1,
+     "95348ba4-038d-4f86-8be0-eb1a68a1f231",
+     "Guardian's Magemark"
+    ],
+    [
+     1,
+     "cf3b1070-2c08-49b9-aa78-fe676fab38aa",
+     "Leap of Flame"
+    ],
+    [
+     1,
+     "c34cf404-729d-46ef-8661-1095e5581766",
+     "Light of Sanction"
+    ],
+    [
+     1,
+     "93d575b3-0fff-4fc6-85c6-3a8a9d672d6f",
+     "Nettling Curse"
+    ],
+    [
+     1,
+     "9c482f1d-08b4-4882-918c-448a556d3fbe",
+     "Nivix, Aerie of the Firemind"
+    ],
+    [
+     1,
+     "a01071c5-aca5-4faa-8a8a-30b50b642f42",
+     "Parallectric Feedback"
+    ],
+    [
+     1,
+     "84fe1c59-3f7b-4c1c-9bc4-78a185cfcc0c",
+     "Sandstorm Eidolon"
+    ],
+    [
+     1,
+     "00ef1c55-dea1-4564-bd57-66de86cba4df",
+     "Selesnya Sanctuary"
+    ],
+    [
+     1,
+     "1436dd81-496e-42a5-b210-fb5b9cdf073f",
+     "Selesnya Signet"
+    ],
+    [
+     1,
+     "16cae855-d93a-445d-9cac-dbc5a7c18cb1",
+     "Shred Memory"
+    ],
+    [
+     1,
+     "e6ed8820-4276-4ead-ba82-4654a92c415d",
+     "Vedalken Dismisser"
+    ],
+    [
+     1,
+     "1ea7f839-e3b8-4aff-b850-c0a98b06ae14",
+     "Writ of Passage"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9220&d=252875&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 17,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

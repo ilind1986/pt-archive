@@ -1,0 +1,120 @@
+#!/usr/bin/env python3
+"""Derive format specs for events that have no hand-curated entry in data/event_formats.json.
+
+Reads each event's format label ("Standard†, Booster Draft") and writes parts marked "auto": true:
+  constructed formats -> a type the legality engine knows by rule (standard, extended, modern, pioneer,
+                         legacy, vintage, block)
+  draft / sealed      -> the set named in the event ("Pro Tour March of the Machine"), else the newest
+                         expansion or core set at the time, widened to its block
+  Arena-only formats  -> type "arena": decks are kept, but no card pool is computed
+The part marked † in the label is where the Top 8 was played; decks whose page names no format go there.
+Hand-curated entries are never touched; re-running replaces only "auto" entries.
+"""
+import json, os, re, sys, unicodedata
+
+sys.path.insert(0, os.path.dirname(__file__))
+from legality import Legality, D
+
+CONSTRUCTED = [  # (label words, type, deck-page match words)
+    (("block constructed", "block"), "block", ["block"]),
+    (("extended",), "extended", ["extended"]),
+    (("standard", "type 2", "type ii"), "standard", ["standard"]),
+    (("modern",), "modern", ["modern"]),
+    (("pioneer",), "pioneer", ["pioneer"]),
+    (("legacy",), "legacy", ["legacy"]),
+    (("vintage",), "vintage", ["vintage"]),
+    (("historic", "alchemy", "explorer", "timeless"), "arena", ["historic", "alchemy", "explorer", "timeless"]),
+]
+LIMITED = ("draft", "sealed", "rochester", "limited")
+
+
+def fold(s):
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9 ]+", " ", s).split()
+
+
+def named_set(L, event_name, date):
+    """'Pro Tour March of the Machine' -> 'mom' (the set the event was named after), if any."""
+    tail = " ".join(w for w in fold(event_name) if w not in ("pro", "tour", "pt"))
+    tail = re.sub(r"^\d{4} ", "", tail)
+    if len(tail) < 4:
+        return None
+    best = None
+    for code, v in L.setinfo.items():
+        if v["type"] not in ("expansion", "core", "draft_innovation") or v.get("digital"):
+            continue
+        name = " ".join(fold(v["name"]))
+        if name == tail or name.startswith(tail + " ") or (len(name) > 6 and tail.startswith(name)):
+            if best is None or (name == tail) or v["released"] < L.setinfo[best]["released"]:
+                best = code
+    return best
+
+
+def limited_sets(L, e):
+    code = named_set(L, e["name"], e["date"])
+    if code:
+        return [code], f"named after {L.setinfo[code]['name']}"
+    top = L.latest_set(e["date"], ("expansion",))  # PT drafts used the current block, not core sets
+    if not top:
+        return [], "no set found"
+    blk = L.setinfo[top].get("block")
+    if blk:
+        sets = sorted((c for c, v in L.setinfo.items() if v.get("block") == blk and v["type"] == "expansion"
+                       and v["released"] <= e["date"]), key=lambda c: L.setinfo[c]["released"])
+        return sets, f"newest block at the time ({L.setinfo[top]['name']} block); verify against coverage"
+    return [top], f"newest set at the time ({L.setinfo[top]['name']}); verify against coverage"
+
+
+def parts_for(L, e):
+    label = e["format_label"]
+    chunks = [c.strip() for c in re.split(r",(?![^()]*\))|;", label) if c.strip()]
+    parts = []
+    for chunk in chunks:
+        low = chunk.lower()
+        top8 = "†" in chunk
+        if low.startswith("team"):
+            continue  # team portions: decks aren't individual Top 8 lists
+        if any(w in low for w in LIMITED):
+            sets, why = limited_sets(L, e)
+            parts.append({"label": chunk.replace("†", "").strip(), "type": "limited", "sets": sets,
+                          "match": ["draft", "sealed", "limited"], "note": f"Auto: {why}.", "default": top8})
+            continue
+        for words, t, match in CONSTRUCTED:
+            if any(w in low for w in words):
+                note = "Played on MTG Arena: Arena-only cards and rebalanced versions are not modelled, so no card pool is computed." \
+                    if t == "arena" or "arena" in low else None
+                parts.append({"label": chunk.replace("†", "").strip(), "type": t if not note else "arena",
+                              "ban_format": t if t != "arena" else None, "match": match, "note": note, "default": top8})
+                break
+    # one Top 8 format: if nothing carries †, the first constructed part (else the only part) takes stray decks
+    if parts and not any(p["default"] for p in parts):
+        (next((p for p in parts if p["type"] != "limited"), parts[0]))["default"] = True
+    for p in parts:
+        p["auto"] = True
+        if not p.get("note"):
+            p.pop("note", None)
+        if not p.get("ban_format"):
+            p.pop("ban_format", None)
+    return parts
+
+
+def main():
+    L = Legality()
+    path = D("data", "event_formats.json")
+    specs = json.load(open(path))
+    events = json.load(open(D("data", "events.json")))
+    made = 0
+    for e in events:
+        cur = specs.get(e["id"])
+        if cur and not all(p.get("auto") for p in cur):
+            continue  # hand-curated
+        parts = parts_for(L, e)
+        if parts:
+            specs[e["id"]] = parts
+            made += 1
+    json.dump(specs, open(path, "w"), indent=1, ensure_ascii=False)
+    print(f"auto format specs for {made} events")
+
+
+if __name__ == "__main__":
+    main()

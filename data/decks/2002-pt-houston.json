@@ -1,0 +1,1308 @@
+{
+ "event_id": "2002-pt-houston",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Justin Gary"
+  },
+  {
+   "place": 2,
+   "player": "Rob Dougherty"
+  },
+  {
+   "place": 3,
+   "player": "Darwin Kastle"
+  },
+  {
+   "place": 4,
+   "player": "John Larkin"
+  },
+  {
+   "place": 5,
+   "player": "Peter Myrvig"
+  },
+  {
+   "place": 6,
+   "player": "Mattias Jorstedt"
+  },
+  {
+   "place": 7,
+   "player": "Bob Maher, Jr."
+  },
+  {
+   "place": 8,
+   "player": "Jeroen Remie"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Justin Gary",
+   "placing": 1,
+   "archetype": "Turbo Oath",
+   "format": "Extended",
+   "title": "Pro Tour Houston 2002: Turbo Oath",
+   "main": [
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     2,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ],
+    [
+     2,
+     "8b4aae48-be01-4b42-8d32-45071650da03",
+     "Cognivore"
+    ],
+    [
+     4,
+     "1ca25379-d194-4670-a7bf-525ad11cf436",
+     "Accumulated Knowledge"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     3,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     1,
+     "7dde4eb6-e9d7-4259-abc2-3af738e0f00f",
+     "Foil"
+    ],
+    [
+     2,
+     "6e26a525-2584-490d-b106-621c1a30e1fd",
+     "Forbid"
+    ],
+    [
+     3,
+     "896ea218-3019-47e4-b0a0-2487335872bb",
+     "Force Spike"
+    ],
+    [
+     2,
+     "3c9faba7-f2d3-4978-be94-020dc8003dc0",
+     "Intuition"
+    ],
+    [
+     1,
+     "e69252a6-8c27-4af9-8cbe-11eb416a6a46",
+     "Krosan Reclamation"
+    ],
+    [
+     2,
+     "b9d186f5-1c92-4539-a5b5-e7fbd4b726fe",
+     "Living Wish"
+    ],
+    [
+     1,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     4,
+     "cf0dcb27-f02e-4065-81dc-75fbbb09ea3f",
+     "Oath of Druids"
+    ],
+    [
+     3,
+     "62e44e0d-eda0-4275-8367-49dab9a087c3",
+     "Pernicious Deed"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "d3df7128-31dd-4d71-90be-87e2e9ff51b4",
+     "Dust Bowl"
+    ],
+    [
+     3,
+     "dc8210b4-8e17-4156-994b-e95e215e3e34",
+     "Engineered Plague"
+    ],
+    [
+     2,
+     "7f06c098-6482-4bf3-a9a1-110d6d5b5703",
+     "Gilded Drake"
+    ],
+    [
+     2,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     2,
+     "bdb3ca68-ec1f-4e16-81cc-d23f8f52c728",
+     "Naturalize"
+    ],
+    [
+     2,
+     "0023888e-7bec-43e0-8dee-d1a4eb94b372",
+     "Palinchron"
+    ],
+    [
+     2,
+     "ca1144c2-49a3-49b4-9085-3094141769ea",
+     "Powder Keg"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9163&d=252410&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Rob Dougherty",
+   "placing": 2,
+   "archetype": "Mono Black Reanimator",
+   "format": "Extended",
+   "title": "Pro Tour Houston 2002: Mono Black Reanimator",
+   "main": [
+    [
+     4,
+     "f161111d-9747-47b3-bb10-3c8bded32e21",
+     "City of Traitors"
+    ],
+    [
+     19,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "5237a105-60c4-4597-b24e-84c12ce7b01f",
+     "Faceless Butcher"
+    ],
+    [
+     1,
+     "194e2563-c0bf-4151-bbb0-0d626130b055",
+     "Nether Spirit"
+    ],
+    [
+     1,
+     "ef2e711f-7362-4eed-8f91-f3d653e7f434",
+     "Petradon"
+    ],
+    [
+     1,
+     "e43e06fb-52b7-4f38-8fac-f31973b043f7",
+     "Phantom Nishoba"
+    ],
+    [
+     1,
+     "7a2b134d-9d7e-4d43-98fc-c776fc4bad45",
+     "Stronghold Taskmaster"
+    ],
+    [
+     1,
+     "99e3b8ee-29e3-41de-af31-a4e8800c4619",
+     "Symbiotic Wurm"
+    ],
+    [
+     1,
+     "7a21ea22-3cd7-4c11-8895-5943c0d93a0d",
+     "Verdant Force"
+    ],
+    [
+     1,
+     "79b999bc-2d4b-41e1-b64e-f0c080a9a2c5",
+     "Visara the Dreadful"
+    ],
+    [
+     4,
+     "018107d1-ebf7-4657-bc91-c8374af55cc5",
+     "Cabal Therapy"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "299fc083-0834-4064-8344-f895aff68867",
+     "Entomb"
+    ],
+    [
+     4,
+     "fbe61f74-1b3c-4e12-8758-7029872c9ff1",
+     "Exhume"
+    ],
+    [
+     4,
+     "3196e1f4-7f94-4eb6-ae2b-ed11ba392552",
+     "Last Rites"
+    ],
+    [
+     4,
+     "a044474a-cd72-4e9d-bd8d-a08f2de9cdc0",
+     "Reanimate"
+    ],
+    [
+     4,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "5237a105-60c4-4597-b24e-84c12ce7b01f",
+     "Faceless Butcher"
+    ],
+    [
+     4,
+     "058917c1-21ab-488a-9f9c-591c55f3c596",
+     "Diabolic Edict"
+    ],
+    [
+     2,
+     "dc8210b4-8e17-4156-994b-e95e215e3e34",
+     "Engineered Plague"
+    ],
+    [
+     3,
+     "f22fcd17-bc24-41df-81ce-6d11208861b9",
+     "Phyrexian Negator"
+    ],
+    [
+     2,
+     "994e27e1-0bff-47c9-a1e6-b9e3ae4ffb1e",
+     "Planar Void"
+    ],
+    [
+     1,
+     "7947a210-32d0-4c99-82b4-4b5969447832",
+     "Urborg Shambler"
+    ],
+    [
+     1,
+     "d0653734-9eb7-48c6-9042-65ffdd50fd2a",
+     "Woodripper"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9163&d=252411&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Darwin Kastle",
+   "placing": 3,
+   "archetype": "The Rock",
+   "format": "Extended",
+   "title": "Pro Tour Houston 2002: The Rock",
+   "main": [
+    [
+     1,
+     "d3df7128-31dd-4d71-90be-87e2e9ff51b4",
+     "Dust Bowl"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     2,
+     "3913c7f2-86b7-4dd4-84a6-9bd4c1c66781",
+     "Spiritmonger"
+    ],
+    [
+     4,
+     "7fd4c452-07f2-492c-9c78-d1c6362d9eec",
+     "Yavimaya Elder"
+    ],
+    [
+     4,
+     "018107d1-ebf7-4657-bc91-c8374af55cc5",
+     "Cabal Therapy"
+    ],
+    [
+     1,
+     "7975cb9d-d37e-44f8-9614-86d2ad453c35",
+     "Chainer's Edict"
+    ],
+    [
+     4,
+     "058917c1-21ab-488a-9f9c-591c55f3c596",
+     "Diabolic Edict"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "b9d186f5-1c92-4539-a5b5-e7fbd4b726fe",
+     "Living Wish"
+    ],
+    [
+     1,
+     "bdb3ca68-ec1f-4e16-81cc-d23f8f52c728",
+     "Naturalize"
+    ],
+    [
+     4,
+     "62e44e0d-eda0-4275-8367-49dab9a087c3",
+     "Pernicious Deed"
+    ],
+    [
+     4,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "d3df7128-31dd-4d71-90be-87e2e9ff51b4",
+     "Dust Bowl"
+    ],
+    [
+     1,
+     "3913c7f2-86b7-4dd4-84a6-9bd4c1c66781",
+     "Spiritmonger"
+    ],
+    [
+     2,
+     "bdb3ca68-ec1f-4e16-81cc-d23f8f52c728",
+     "Naturalize"
+    ],
+    [
+     1,
+     "5237a105-60c4-4597-b24e-84c12ce7b01f",
+     "Faceless Butcher"
+    ],
+    [
+     1,
+     "15afdd88-05fc-4335-8a55-c6ee702f3bef",
+     "Genesis"
+    ],
+    [
+     1,
+     "3abd345a-69a5-486e-ada9-dd1ca0decc28",
+     "Haunting Echoes"
+    ],
+    [
+     1,
+     "9e6a3df4-67a3-452e-a6ef-f04dbadb21ef",
+     "Living Death"
+    ],
+    [
+     1,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     1,
+     "994e27e1-0bff-47c9-a1e6-b9e3ae4ffb1e",
+     "Planar Void"
+    ],
+    [
+     4,
+     "ee771e66-72f8-480f-9920-92c68ab93c3b",
+     "Ravenous Baloth"
+    ],
+    [
+     1,
+     "7a2b134d-9d7e-4d43-98fc-c776fc4bad45",
+     "Stronghold Taskmaster"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9163&d=252412&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "John Larkin",
+   "placing": 4,
+   "archetype": "U/B Reanimator",
+   "format": "Extended",
+   "title": "Pro Tour Houston 2002: U/B Reanimator",
+   "main": [
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     1,
+     "7f06c098-6482-4bf3-a9a1-110d6d5b5703",
+     "Gilded Drake"
+    ],
+    [
+     4,
+     "fb46b300-8a39-40d2-8bc7-31b90c822e22",
+     "Mesmeric Fiend"
+    ],
+    [
+     1,
+     "bce5b327-7da1-4136-b76f-069e2fef5d2a",
+     "Multani, Maro-Sorcerer"
+    ],
+    [
+     1,
+     "ef220824-fab4-4d8e-9ba4-65ff5ba1db66",
+     "Thrashing Wumpus"
+    ],
+    [
+     1,
+     "7a21ea22-3cd7-4c11-8895-5943c0d93a0d",
+     "Verdant Force"
+    ],
+    [
+     1,
+     "79b999bc-2d4b-41e1-b64e-f0c080a9a2c5",
+     "Visara the Dreadful"
+    ],
+    [
+     1,
+     "232284f7-c623-4895-9ab9-8b1a39926830",
+     "Wonder"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     4,
+     "32e9aa23-fc0a-4b82-82f9-1659c304428c",
+     "Careful Study"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "299fc083-0834-4064-8344-f895aff68867",
+     "Entomb"
+    ],
+    [
+     4,
+     "fbe61f74-1b3c-4e12-8758-7029872c9ff1",
+     "Exhume"
+    ],
+    [
+     1,
+     "bbfb3e4a-b389-4391-8141-13b68c0ef2e0",
+     "Memory Lapse"
+    ],
+    [
+     4,
+     "a044474a-cd72-4e9d-bd8d-a08f2de9cdc0",
+     "Reanimate"
+    ],
+    [
+     1,
+     "6e2a695d-305a-4bbe-b302-11fdc5c2a451",
+     "Rushing River"
+    ],
+    [
+     4,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "7f06c098-6482-4bf3-a9a1-110d6d5b5703",
+     "Gilded Drake"
+    ],
+    [
+     1,
+     "f5e3c26c-c28c-455f-a682-2597e4b92d10",
+     "Arcane Laboratory"
+    ],
+    [
+     2,
+     "018107d1-ebf7-4657-bc91-c8374af55cc5",
+     "Cabal Therapy"
+    ],
+    [
+     1,
+     "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
+     "Coffin Purge"
+    ],
+    [
+     1,
+     "5115eb6b-efae-4561-912a-f7909cc75775",
+     "Gainsay"
+    ],
+    [
+     1,
+     "55f9a9a2-2842-4555-8b54-03aebc8d6fb8",
+     "Llawan, Cephalid Empress"
+    ],
+    [
+     1,
+     "ce1866e9-28de-4bcc-9999-11958e6c13a6",
+     "Massacre"
+    ],
+    [
+     1,
+     "e43e06fb-52b7-4f38-8fac-f31973b043f7",
+     "Phantom Nishoba"
+    ],
+    [
+     4,
+     "3a6f886b-2043-47e9-9c0f-f7913a6fa67d",
+     "Shadowmage Infiltrator"
+    ],
+    [
+     1,
+     "7a2b134d-9d7e-4d43-98fc-c776fc4bad45",
+     "Stronghold Taskmaster"
+    ],
+    [
+     1,
+     "73b8cf90-3c71-4f8b-a29f-61894b7f27c9",
+     "Volrath's Stronghold"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9163&d=252413&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Peter Myrvig",
+   "placing": 5,
+   "archetype": "Psychatog",
+   "format": "Extended",
+   "title": "Pro Tour Houston 2002: Psychatog",
+   "main": [
+    [
+     13,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     4,
+     "d7c4da85-d1a5-4a27-812d-65d8ee1494dd",
+     "Psychatog"
+    ],
+    [
+     1,
+     "232284f7-c623-4895-9ab9-8b1a39926830",
+     "Wonder"
+    ],
+    [
+     4,
+     "1ca25379-d194-4670-a7bf-525ad11cf436",
+     "Accumulated Knowledge"
+    ],
+    [
+     3,
+     "dc4a4996-108a-4aac-850f-2d9f76403446",
+     "Boomerang"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     2,
+     "bdf80a55-b524-4d17-9be8-a0005403a0e7",
+     "Cunning Wish"
+    ],
+    [
+     3,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     4,
+     "896ea218-3019-47e4-b0a0-2487335872bb",
+     "Force Spike"
+    ],
+    [
+     3,
+     "3c9faba7-f2d3-4978-be94-020dc8003dc0",
+     "Intuition"
+    ],
+    [
+     4,
+     "bbfb3e4a-b389-4391-8141-13b68c0ef2e0",
+     "Memory Lapse"
+    ],
+    [
+     1,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     3,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "058917c1-21ab-488a-9f9c-591c55f3c596",
+     "Diabolic Edict"
+    ],
+    [
+     4,
+     "dc8210b4-8e17-4156-994b-e95e215e3e34",
+     "Engineered Plague"
+    ],
+    [
+     2,
+     "5115eb6b-efae-4561-912a-f7909cc75775",
+     "Gainsay"
+    ],
+    [
+     1,
+     "633b541b-e37f-451a-be73-3398e61e0f75",
+     "Hibernation"
+    ],
+    [
+     1,
+     "c39e5fb0-6de3-4105-ad3c-0ecb8951a1d5",
+     "Misdirection"
+    ],
+    [
+     1,
+     "b2faa8b6-e433-4171-9774-9170484530c4",
+     "Teferi's Response"
+    ],
+    [
+     1,
+     "715d0777-4d36-463b-9102-6bb6bb00b7e9",
+     "Turnabout"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9163&d=252414&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Mattias Jorstedt",
+   "placing": 6,
+   "archetype": "Aluren",
+   "format": "Extended",
+   "title": "Pro Tour Houston 2002: Aluren",
+   "main": [
+    [
+     3,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "1cea9b82-d2e9-4758-8ec8-729fcf4bb7d7",
+     "Grand Coliseum"
+    ],
+    [
+     4,
+     "26259c65-8f4e-42a6-b8a7-f65c36d35c4d",
+     "Hickory Woodlot"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ],
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     3,
+     "81c40bd8-b989-41e8-9527-eae8fb87311d",
+     "Cavern Harpy"
+    ],
+    [
+     2,
+     "adc1f3b4-cce7-42c9-a208-dbab1d1924f5",
+     "Cloud of Faeries"
+    ],
+    [
+     3,
+     "47aabd9d-0f68-490a-a2ae-5cd9ef689be6",
+     "Raven Familiar"
+    ],
+    [
+     1,
+     "f3fad295-1af2-4ecc-8546-b121ad6be27b",
+     "Soul Warden"
+    ],
+    [
+     3,
+     "45579312-499f-41de-b16e-a231d65a2053",
+     "Wirewood Savage"
+    ],
+    [
+     4,
+     "44e02e70-07ab-4795-8037-55185bd11d54",
+     "Aluren"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     4,
+     "018107d1-ebf7-4657-bc91-c8374af55cc5",
+     "Cabal Therapy"
+    ],
+    [
+     4,
+     "3c9faba7-f2d3-4978-be94-020dc8003dc0",
+     "Intuition"
+    ],
+    [
+     4,
+     "b9d186f5-1c92-4539-a5b5-e7fbd4b726fe",
+     "Living Wish"
+    ],
+    [
+     1,
+     "0cc6d683-366f-4ae4-be60-20ad9621fdaf",
+     "Stroke of Genius"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     1,
+     "81c40bd8-b989-41e8-9527-eae8fb87311d",
+     "Cavern Harpy"
+    ],
+    [
+     1,
+     "47aabd9d-0f68-490a-a2ae-5cd9ef689be6",
+     "Raven Familiar"
+    ],
+    [
+     1,
+     "f3fad295-1af2-4ecc-8546-b121ad6be27b",
+     "Soul Warden"
+    ],
+    [
+     1,
+     "e3c85068-b4b6-40b9-a16c-5c3b2d059ec4",
+     "Academy Rector"
+    ],
+    [
+     1,
+     "7f06c098-6482-4bf3-a9a1-110d6d5b5703",
+     "Gilded Drake"
+    ],
+    [
+     1,
+     "e4ad4b81-3685-4f95-84c0-755263b9d3b1",
+     "Maggot Carrier"
+    ],
+    [
+     1,
+     "8df64d89-64ee-4388-826d-dd091db4510a",
+     "Monk Realist"
+    ],
+    [
+     3,
+     "26d3a818-7faf-443a-a6bd-9773edaedf17",
+     "Orim's Chant"
+    ],
+    [
+     3,
+     "62e44e0d-eda0-4275-8367-49dab9a087c3",
+     "Pernicious Deed"
+    ],
+    [
+     1,
+     "6cc07a7e-e70c-45c5-83c5-a2704e57dbc5",
+     "Uktabi Orangutan"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9163&d=252415&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Bob Maher, Jr.",
+   "placing": 7,
+   "archetype": "Angry Ghoul",
+   "format": "Extended",
+   "title": "Pro Tour Houston 2002: Angry Ghoul",
+   "main": [
+    [
+     4,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     4,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     2,
+     "19b58ec9-bb88-4193-8ea8-c8f09ceec1ed",
+     "Darigaaz's Caldera"
+    ],
+    [
+     4,
+     "6bb00a28-8b5a-4049-93b7-3db02de88aeb",
+     "Forsaken City"
+    ],
+    [
+     4,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "67f43ac6-2a58-4b53-b5d7-0330e2a252e2",
+     "Reflecting Pool"
+    ],
+    [
+     1,
+     "66ae2562-68e9-4c77-ba0a-57f8ff37f656",
+     "Tarnished Citadel"
+    ],
+    [
+     1,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     2,
+     "eaabd151-2160-4bff-82c0-3fa88659be98",
+     "Anger"
+    ],
+    [
+     1,
+     "2da5aa33-3794-4f83-936c-9d8640833d86",
+     "Avatar of Woe"
+    ],
+    [
+     4,
+     "16f6438d-2a29-41cb-bf0c-4d02bd66112b",
+     "Hermit Druid"
+    ],
+    [
+     1,
+     "703ab192-7e0a-4f02-8381-568ad2d999ca",
+     "Krosan Colossus"
+    ],
+    [
+     2,
+     "8b4715b0-63d9-4ff8-a667-21a762518687",
+     "Sutured Ghoul"
+    ],
+    [
+     2,
+     "7a21ea22-3cd7-4c11-8895-5943c0d93a0d",
+     "Verdant Force"
+    ],
+    [
+     2,
+     "018107d1-ebf7-4657-bc91-c8374af55cc5",
+     "Cabal Therapy"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "299fc083-0834-4064-8344-f895aff68867",
+     "Entomb"
+    ],
+    [
+     4,
+     "fbe61f74-1b3c-4e12-8758-7029872c9ff1",
+     "Exhume"
+    ],
+    [
+     1,
+     "e69252a6-8c27-4af9-8cbe-11eb416a6a46",
+     "Krosan Reclamation"
+    ],
+    [
+     4,
+     "f3c5978a-70fa-431f-933b-b954bd0db0ea",
+     "Mox Diamond"
+    ],
+    [
+     2,
+     "a044474a-cd72-4e9d-bd8d-a08f2de9cdc0",
+     "Reanimate"
+    ],
+    [
+     4,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3745aea4-4455-4859-9772-bcfd14e4067b",
+     "Addle"
+    ],
+    [
+     3,
+     "70a93d0f-9a02-4e60-a2b8-827fd2410604",
+     "Chill"
+    ],
+    [
+     1,
+     "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
+     "Coffin Purge"
+    ],
+    [
+     4,
+     "22ba474e-f6e6-450d-a4cf-0739f0b51079",
+     "Defense Grid"
+    ],
+    [
+     1,
+     "dc8210b4-8e17-4156-994b-e95e215e3e34",
+     "Engineered Plague"
+    ],
+    [
+     2,
+     "bdb3ca68-ec1f-4e16-81cc-d23f8f52c728",
+     "Naturalize"
+    ],
+    [
+     1,
+     "e43e06fb-52b7-4f38-8fac-f31973b043f7",
+     "Phantom Nishoba"
+    ],
+    [
+     1,
+     "4620bfa8-7198-44ae-a162-51a19ca0f555",
+     "Ray of Revelation"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9163&d=252416&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jeroen Remie",
+   "placing": 8,
+   "archetype": "The Rock",
+   "format": "Extended",
+   "title": "Pro Tour Houston 2002: The Rock",
+   "main": [
+    [
+     1,
+     "d3df7128-31dd-4d71-90be-87e2e9ff51b4",
+     "Dust Bowl"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     5,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     1,
+     "73b8cf90-3c71-4f8b-a29f-61894b7f27c9",
+     "Volrath's Stronghold"
+    ],
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "5b147eab-39dd-4c2a-8f59-d778037788aa",
+     "Spike Feeder"
+    ],
+    [
+     4,
+     "3913c7f2-86b7-4dd4-84a6-9bd4c1c66781",
+     "Spiritmonger"
+    ],
+    [
+     3,
+     "ef4d5fb3-70a3-433d-a9d3-18b2beb8d79f",
+     "Wall of Blossoms"
+    ],
+    [
+     4,
+     "7fd4c452-07f2-492c-9c78-d1c6362d9eec",
+     "Yavimaya Elder"
+    ],
+    [
+     3,
+     "018107d1-ebf7-4657-bc91-c8374af55cc5",
+     "Cabal Therapy"
+    ],
+    [
+     1,
+     "7975cb9d-d37e-44f8-9614-86d2ad453c35",
+     "Chainer's Edict"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "9e6a3df4-67a3-452e-a6ef-f04dbadb21ef",
+     "Living Death"
+    ],
+    [
+     2,
+     "b9d186f5-1c92-4539-a5b5-e7fbd4b726fe",
+     "Living Wish"
+    ],
+    [
+     4,
+     "62e44e0d-eda0-4275-8367-49dab9a087c3",
+     "Pernicious Deed"
+    ],
+    [
+     2,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
+     "Coffin Purge"
+    ],
+    [
+     1,
+     "5237a105-60c4-4597-b24e-84c12ce7b01f",
+     "Faceless Butcher"
+    ],
+    [
+     1,
+     "15afdd88-05fc-4335-8a55-c6ee702f3bef",
+     "Genesis"
+    ],
+    [
+     4,
+     "bdb3ca68-ec1f-4e16-81cc-d23f8f52c728",
+     "Naturalize"
+    ],
+    [
+     3,
+     "994e27e1-0bff-47c9-a1e6-b9e3ae4ffb1e",
+     "Planar Void"
+    ],
+    [
+     1,
+     "ee771e66-72f8-480f-9920-92c68ab93c3b",
+     "Ravenous Baloth"
+    ],
+    [
+     1,
+     "7a2b134d-9d7e-4d43-98fc-c776fc4bad45",
+     "Stronghold Taskmaster"
+    ],
+    [
+     1,
+     "6cc07a7e-e70c-45c5-83c5-a2704e57dbc5",
+     "Uktabi Orangutan"
+    ],
+    [
+     1,
+     "79b999bc-2d4b-41e1-b64e-f0c080a9a2c5",
+     "Visara the Dreadful"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9163&d=252417&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

@@ -1,0 +1,1198 @@
+{
+ "event_id": "2008-pt-hollywood",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Charles Gindy"
+  },
+  {
+   "place": 2,
+   "player": "Jan Ruess"
+  },
+  {
+   "place": 3,
+   "player": "Shuhei Nakamura"
+  },
+  {
+   "place": 4,
+   "player": "Yong Han Choo"
+  },
+  {
+   "place": 5,
+   "player": "Nico Bohny"
+  },
+  {
+   "place": 6,
+   "player": "Makihito Mihara"
+  },
+  {
+   "place": 7,
+   "player": "Marijn Lybaert"
+  },
+  {
+   "place": 8,
+   "player": "Paulo Vitor Damo da Rosa"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Charles Gindy",
+   "placing": 1,
+   "archetype": "GB Elves",
+   "format": "Standard",
+   "title": "Pro Tour Hollywood 2008: GB Elves",
+   "main": [
+    [
+     4,
+     "fe9cdd15-a390-4a1e-bae9-474ce8d355b8",
+     "Wren's Run Vanquisher"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "b9e53414-c21f-4479-b8c1-8b36c3e6e006",
+     "Civic Wayfinder"
+    ],
+    [
+     4,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     4,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     4,
+     "85573a3d-2993-491a-8f8d-bbdb844fa84e",
+     "Gilt-Leaf Palace"
+    ],
+    [
+     4,
+     "3fa71348-fa4d-4f39-a451-cf1570591991",
+     "Imperious Perfect"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     4,
+     "b81f041d-98db-4408-9472-c483e4a502bc",
+     "Terror"
+    ],
+    [
+     4,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     3,
+     "7b8f1458-c638-4907-9363-f7cc22d04605",
+     "Chameleon Colossus"
+    ],
+    [
+     3,
+     "6f9ecfc4-85bd-4171-9031-dbe0e39e0135",
+     "Profane Command"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "186b4def-4fff-4a2b-bcbf-5318b0ac5fa9",
+     "Garruk Wildspeaker"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "2fcc69ff-8ab5-4e14-afe3-db892049a872",
+     "Boreal Druid"
+    ],
+    [
+     1,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "5470dcfa-4eff-43da-abf7-19922841f719",
+     "Kitchen Finks"
+    ],
+    [
+     3,
+     "ab0e2aa0-1ddd-4a4c-b7cd-4063caaa8bcd",
+     "Cloudthresher"
+    ],
+    [
+     2,
+     "350f5c0a-563f-41c5-8f7b-10f409bb4d3b",
+     "Primal Command"
+    ],
+    [
+     2,
+     "cdf9fab2-bfdb-4bf3-a06a-b21e07600e23",
+     "Squall Line"
+    ],
+    [
+     2,
+     "717bbb9d-0a5b-4979-a24b-9d54aac7657a",
+     "Shriekmaw"
+    ],
+    [
+     2,
+     "67c4b1d5-757c-46cf-8bb1-9889d9ed1a1f",
+     "Slaughter Pact"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=324&d=119972&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jan Ruess",
+   "placing": 2,
+   "archetype": "Merfolk",
+   "format": "Standard",
+   "title": "Pro Tour Hollywood 2008: Merfolk",
+   "main": [
+    [
+     11,
+     "5b2460a5-6ae5-4cad-ba94-1a9e98e6e4c0",
+     "Snow-Covered Island"
+    ],
+    [
+     4,
+     "a59a23f2-158f-4dea-8593-75fe7b31b726",
+     "Cursecatcher"
+    ],
+    [
+     4,
+     "c3b46bd6-b3ef-452d-a916-995c44f1da07",
+     "Wanderwine Hub"
+    ],
+    [
+     4,
+     "cb66c5ec-e7a4-4bd2-b825-6c9b846ba40d",
+     "Silvergill Adept"
+    ],
+    [
+     4,
+     "d5ad26cc-2bdb-46b7-b8bf-dd099d5fa09b",
+     "Adarkar Wastes"
+    ],
+    [
+     4,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     4,
+     "6b7e6ae4-2ee1-44bf-ac93-79fc87494515",
+     "Merrow Reejerey"
+    ],
+    [
+     4,
+     "cc7f290f-ca00-4285-9bdb-4b4402444f30",
+     "Lord of Atlantis"
+    ],
+    [
+     3,
+     "a3e51a35-09df-4189-b131-08a21e6a557d",
+     "Cryptic Command"
+    ],
+    [
+     3,
+     "5881aac2-4f31-45cb-bdb5-64a29ec23316",
+     "Sower of Temptation"
+    ],
+    [
+     3,
+     "374f550a-a761-4994-a4aa-b05a2ec415de",
+     "Sage's Dousing"
+    ],
+    [
+     3,
+     "0d6202c7-b19c-429a-85c4-332024381dd7",
+     "Stonybrook Banneret"
+    ],
+    [
+     2,
+     "3eec0ca6-e461-4583-9989-e4f6b15a53f8",
+     "Tideshaper Mystic"
+    ],
+    [
+     2,
+     "73f6da1e-b8ce-4b5a-9da0-84ca67adaf1c",
+     "Sygg, River Guide"
+    ],
+    [
+     2,
+     "0f41cefc-d6ff-4db7-ba35-502b7e081de1",
+     "Venser, Shaper Savant"
+    ],
+    [
+     2,
+     "9728dec9-d482-4c7a-8cdc-44d010dc878d",
+     "Ancestral Vision"
+    ],
+    [
+     1,
+     "0c25f6b1-8fb3-4406-9605-0282d2dbbcec",
+     "Faerie Conclave"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "a3e51a35-09df-4189-b131-08a21e6a557d",
+     "Cryptic Command"
+    ],
+    [
+     1,
+     "5881aac2-4f31-45cb-bdb5-64a29ec23316",
+     "Sower of Temptation"
+    ],
+    [
+     4,
+     "70bb275b-3458-4690-a50f-b231fbf0bccb",
+     "Burrenton Forge-Tender"
+    ],
+    [
+     3,
+     "3c8cc7e2-7bff-46e0-bb5b-1e721a56a3ef",
+     "Sunlance"
+    ],
+    [
+     2,
+     "837182db-1bf3-4a2c-bd01-1af9d9873561",
+     "Unsummon"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     2,
+     "1be13ede-98f8-497e-800c-03e5802932b3",
+     "Reveillark"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=324&d=119975&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Shuhei Nakamura",
+   "placing": 3,
+   "archetype": "GB Elves",
+   "format": "Standard",
+   "title": "Pro Tour Hollywood 2008: GB Elves",
+   "main": [
+    [
+     2,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "2fcc69ff-8ab5-4e14-afe3-db892049a872",
+     "Boreal Druid"
+    ],
+    [
+     3,
+     "d6911456-42cb-4b23-a560-dc98784530f5",
+     "Nameless Inversion"
+    ],
+    [
+     3,
+     "b9e53414-c21f-4479-b8c1-8b36c3e6e006",
+     "Civic Wayfinder"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "3fa71348-fa4d-4f39-a451-cf1570591991",
+     "Imperious Perfect"
+    ],
+    [
+     4,
+     "85573a3d-2993-491a-8f8d-bbdb844fa84e",
+     "Gilt-Leaf Palace"
+    ],
+    [
+     4,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     4,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     4,
+     "186b4def-4fff-4a2b-bcbf-5318b0ac5fa9",
+     "Garruk Wildspeaker"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "fe9cdd15-a390-4a1e-bae9-474ce8d355b8",
+     "Wren's Run Vanquisher"
+    ],
+    [
+     4,
+     "6f9ecfc4-85bd-4171-9031-dbe0e39e0135",
+     "Profane Command"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "717bbb9d-0a5b-4979-a24b-9d54aac7657a",
+     "Shriekmaw"
+    ],
+    [
+     4,
+     "fb868840-09fa-49b1-85cb-b08ad065e972",
+     "Bitterblossom"
+    ],
+    [
+     3,
+     "350f5c0a-563f-41c5-8f7b-10f409bb4d3b",
+     "Primal Command"
+    ],
+    [
+     2,
+     "159cd205-6afc-4d8c-a4b9-501911a9c345",
+     "Incremental Blight"
+    ],
+    [
+     2,
+     "b81f041d-98db-4408-9472-c483e4a502bc",
+     "Terror"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=324&d=119970&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Yong Han Choo",
+   "placing": 4,
+   "archetype": "Reveillark",
+   "format": "Standard",
+   "title": "Pro Tour Hollywood 2008: Reveillark",
+   "main": [
+    [
+     4,
+     "49bf3805-cc9e-4550-8a01-171282aa49c9",
+     "Rune Snag"
+    ],
+    [
+     4,
+     "21d700e8-0255-418e-96a0-6fe05b3f836d",
+     "Coldsteel Heart"
+    ],
+    [
+     4,
+     "6b75b94e-83b7-457e-ac41-7ca90b5a59aa",
+     "Battlefield Forge"
+    ],
+    [
+     4,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     4,
+     "e9f5feb2-2c1a-46ce-885a-4f378d7d10af",
+     "Mystic Gate"
+    ],
+    [
+     4,
+     "5881aac2-4f31-45cb-bdb5-64a29ec23316",
+     "Sower of Temptation"
+    ],
+    [
+     4,
+     "1be13ede-98f8-497e-800c-03e5802932b3",
+     "Reveillark"
+    ],
+    [
+     4,
+     "24d0f5e7-0d9e-4b76-900e-a7274e80312d",
+     "Mulldrifter"
+    ],
+    [
+     4,
+     "5b2460a5-6ae5-4cad-ba94-1a9e98e6e4c0",
+     "Snow-Covered Island"
+    ],
+    [
+     2,
+     "a4d22abe-87c5-4f6b-ad14-4a7935883169",
+     "Aven Riftwatcher"
+    ],
+    [
+     2,
+     "2b34b361-7b0e-4464-874c-ceb501bc5ecc",
+     "Careful Consideration"
+    ],
+    [
+     2,
+     "67f43ac6-2a58-4b53-b5d7-0330e2a252e2",
+     "Reflecting Pool"
+    ],
+    [
+     2,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     2,
+     "0c25f6b1-8fb3-4406-9605-0282d2dbbcec",
+     "Faerie Conclave"
+    ],
+    [
+     2,
+     "895527a6-e3b2-454d-a3be-c0036630ec73",
+     "Body Double"
+    ],
+    [
+     2,
+     "406b4b1d-756b-4062-897d-3693832086a0",
+     "Greater Gargadon"
+    ],
+    [
+     2,
+     "f3e213a4-ba5a-468a-93b3-c0a34e1bd725",
+     "Pact of Negation"
+    ],
+    [
+     2,
+     "c97361b5-af16-4a7b-af85-a429dbaf4ad2",
+     "Mind Stone"
+    ],
+    [
+     2,
+     "2da7c49f-cc1e-45d9-9cbf-067e92b0daef",
+     "Vivid Creek"
+    ],
+    [
+     2,
+     "a3ec6b5d-08ec-4ae0-b1db-c4b87a1849c7",
+     "Momentary Blink"
+    ],
+    [
+     2,
+     "0f41cefc-d6ff-4db7-ba35-502b7e081de1",
+     "Venser, Shaper Savant"
+    ],
+    [
+     1,
+     "ac8cc74d-e43b-4118-bba0-dfa8b9c04d45",
+     "Snow-Covered Plains"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "a4d22abe-87c5-4f6b-ad14-4a7935883169",
+     "Aven Riftwatcher"
+    ],
+    [
+     3,
+     "0cbf6ad8-9bf1-455d-bd74-9c142e17acb0",
+     "Crovax, Ascendant Hero"
+    ],
+    [
+     2,
+     "dafd319e-1d4a-4e08-9167-a82ad8670f6f",
+     "Teferi's Moat"
+    ],
+    [
+     2,
+     "5470dcfa-4eff-43da-abf7-19922841f719",
+     "Kitchen Finks"
+    ],
+    [
+     2,
+     "6b6e4ee2-52e6-452b-af15-c90eab5fc746",
+     "Wheel of Sun and Moon"
+    ],
+    [
+     2,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     1,
+     "ec577886-fb25-455b-9c3d-5fd610959436",
+     "Vesuvan Shapeshifter"
+    ],
+    [
+     1,
+     "a3bb8ce0-e61e-438d-8875-32473bb5b61c",
+     "Wispmare"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=324&d=119971&f=ST",
+   "source": "MTGTop8",
+   "n_main": 61,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Nico Bohny",
+   "placing": 5,
+   "archetype": "Doran",
+   "format": "Standard",
+   "title": "Pro Tour Hollywood 2008: Doran",
+   "main": [
+    [
+     4,
+     "42b9d383-3fe2-4fc8-ab86-f80a288d502b",
+     "Murmuring Bosk"
+    ],
+    [
+     4,
+     "a46d96d9-8e59-4777-8208-7730b9e33240",
+     "Doran, the Siege Tower"
+    ],
+    [
+     4,
+     "5470dcfa-4eff-43da-abf7-19922841f719",
+     "Kitchen Finks"
+    ],
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "85573a3d-2993-491a-8f8d-bbdb844fa84e",
+     "Gilt-Leaf Palace"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     4,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     3,
+     "7b8f1458-c638-4907-9363-f7cc22d04605",
+     "Chameleon Colossus"
+    ],
+    [
+     3,
+     "6f9ecfc4-85bd-4171-9031-dbe0e39e0135",
+     "Profane Command"
+    ],
+    [
+     3,
+     "d6911456-42cb-4b23-a560-dc98784530f5",
+     "Nameless Inversion"
+    ],
+    [
+     3,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     3,
+     "1ba0dce5-e767-47cc-9967-174e52bce120",
+     "Riftsweeper"
+    ],
+    [
+     3,
+     "67c4b1d5-757c-46cf-8bb1-9889d9ed1a1f",
+     "Slaughter Pact"
+    ],
+    [
+     2,
+     "67f43ac6-2a58-4b53-b5d7-0330e2a252e2",
+     "Reflecting Pool"
+    ],
+    [
+     2,
+     "61b85077-64aa-4bcc-890d-2d88da9543c0",
+     "Wooded Bastion"
+    ],
+    [
+     2,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     1,
+     "5eb8b497-ec9a-4a89-ad29-1ec3ca82da7c",
+     "Brushland"
+    ],
+    [
+     1,
+     "262a5d83-506c-4781-9bc9-1a2b5d83955c",
+     "Horizon Canopy"
+    ],
+    [
+     1,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
+     "Oblivion Ring"
+    ],
+    [
+     3,
+     "a3bb8ce0-e61e-438d-8875-32473bb5b61c",
+     "Wispmare"
+    ],
+    [
+     3,
+     "26809033-a823-4251-887e-0410a545f993",
+     "Mind Shatter"
+    ],
+    [
+     2,
+     "350f5c0a-563f-41c5-8f7b-10f409bb4d3b",
+     "Primal Command"
+    ],
+    [
+     2,
+     "fb868840-09fa-49b1-85cb-b08ad065e972",
+     "Bitterblossom"
+    ],
+    [
+     1,
+     "a498bc70-36e7-4454-bc44-906893df38b8",
+     "Murderous Redcap"
+    ],
+    [
+     1,
+     "717bbb9d-0a5b-4979-a24b-9d54aac7657a",
+     "Shriekmaw"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=324&d=119976&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Makihito Mihara",
+   "placing": 6,
+   "archetype": "Reveillark",
+   "format": "Standard",
+   "title": "Pro Tour Hollywood 2008: Reveillark",
+   "main": [
+    [
+     5,
+     "5b2460a5-6ae5-4cad-ba94-1a9e98e6e4c0",
+     "Snow-Covered Island"
+    ],
+    [
+     4,
+     "49bf3805-cc9e-4550-8a01-171282aa49c9",
+     "Rune Snag"
+    ],
+    [
+     4,
+     "6b75b94e-83b7-457e-ac41-7ca90b5a59aa",
+     "Battlefield Forge"
+    ],
+    [
+     4,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     4,
+     "e9f5feb2-2c1a-46ce-885a-4f378d7d10af",
+     "Mystic Gate"
+    ],
+    [
+     4,
+     "5881aac2-4f31-45cb-bdb5-64a29ec23316",
+     "Sower of Temptation"
+    ],
+    [
+     4,
+     "1be13ede-98f8-497e-800c-03e5802932b3",
+     "Reveillark"
+    ],
+    [
+     4,
+     "24d0f5e7-0d9e-4b76-900e-a7274e80312d",
+     "Mulldrifter"
+    ],
+    [
+     3,
+     "79d34537-4633-4728-a1b3-5822119f0c84",
+     "Bonded Fetch"
+    ],
+    [
+     3,
+     "21d700e8-0255-418e-96a0-6fe05b3f836d",
+     "Coldsteel Heart"
+    ],
+    [
+     3,
+     "895527a6-e3b2-454d-a3be-c0036630ec73",
+     "Body Double"
+    ],
+    [
+     3,
+     "406b4b1d-756b-4062-897d-3693832086a0",
+     "Greater Gargadon"
+    ],
+    [
+     3,
+     "c97361b5-af16-4a7b-af85-a429dbaf4ad2",
+     "Mind Stone"
+    ],
+    [
+     2,
+     "0c25f6b1-8fb3-4406-9605-0282d2dbbcec",
+     "Faerie Conclave"
+    ],
+    [
+     2,
+     "f3e213a4-ba5a-468a-93b3-c0a34e1bd725",
+     "Pact of Negation"
+    ],
+    [
+     2,
+     "2da7c49f-cc1e-45d9-9cbf-067e92b0daef",
+     "Vivid Creek"
+    ],
+    [
+     2,
+     "a3ec6b5d-08ec-4ae0-b1db-c4b87a1849c7",
+     "Momentary Blink"
+    ],
+    [
+     2,
+     "0f41cefc-d6ff-4db7-ba35-502b7e081de1",
+     "Venser, Shaper Savant"
+    ],
+    [
+     1,
+     "67f43ac6-2a58-4b53-b5d7-0330e2a252e2",
+     "Reflecting Pool"
+    ],
+    [
+     1,
+     "d5ad26cc-2bdb-46b7-b8bf-dd099d5fa09b",
+     "Adarkar Wastes"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "0cbf6ad8-9bf1-455d-bd74-9c142e17acb0",
+     "Crovax, Ascendant Hero"
+    ],
+    [
+     2,
+     "a4d22abe-87c5-4f6b-ad14-4a7935883169",
+     "Aven Riftwatcher"
+    ],
+    [
+     2,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     2,
+     "dafd319e-1d4a-4e08-9167-a82ad8670f6f",
+     "Teferi's Moat"
+    ],
+    [
+     2,
+     "5470dcfa-4eff-43da-abf7-19922841f719",
+     "Kitchen Finks"
+    ],
+    [
+     1,
+     "ec577886-fb25-455b-9c3d-5fd610959436",
+     "Vesuvan Shapeshifter"
+    ],
+    [
+     1,
+     "a3bb8ce0-e61e-438d-8875-32473bb5b61c",
+     "Wispmare"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=324&d=119973&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Marijn Lybaert",
+   "placing": 7,
+   "archetype": "Snow Mana Ramp",
+   "format": "Standard",
+   "title": "Pro Tour Hollywood 2008: Snow Mana Ramp",
+   "main": [
+    [
+     10,
+     "5f0d3be8-e63e-4ade-ae58-6b0c14f2ce6d",
+     "Snow-Covered Forest"
+    ],
+    [
+     4,
+     "d33c3fbb-8306-4c2d-b0dd-88f12639da94",
+     "Grove of the Burnwillows"
+    ],
+    [
+     4,
+     "7b8f1458-c638-4907-9363-f7cc22d04605",
+     "Chameleon Colossus"
+    ],
+    [
+     4,
+     "5470dcfa-4eff-43da-abf7-19922841f719",
+     "Kitchen Finks"
+    ],
+    [
+     4,
+     "7eff84f1-f772-497a-b350-bbc93d0230f7",
+     "Harmonize"
+    ],
+    [
+     4,
+     "3a21a6ae-b2f2-4f0c-acfd-5f3e8d63fd2f",
+     "Wall of Roots"
+    ],
+    [
+     4,
+     "026318be-e3dd-4d5c-bd77-53ce23a2e7cc",
+     "Skred"
+    ],
+    [
+     4,
+     "eb2524ae-899a-4f91-9feb-0716cf689db3",
+     "Firespout"
+    ],
+    [
+     4,
+     "30aefabc-5fd2-451b-aa93-8e5a972c7691",
+     "Into the North"
+    ],
+    [
+     4,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     3,
+     "ab0e2aa0-1ddd-4a4c-b7cd-4063caaa8bcd",
+     "Cloudthresher"
+    ],
+    [
+     3,
+     "7c05d239-39fc-4d34-a853-e3d591f4a235",
+     "Mouth of Ronom"
+    ],
+    [
+     2,
+     "350f5c0a-563f-41c5-8f7b-10f409bb4d3b",
+     "Primal Command"
+    ],
+    [
+     2,
+     "42d86827-6459-42fc-86b6-6eb055604c36",
+     "Edge of Autumn"
+    ],
+    [
+     2,
+     "66d845a2-be4c-41bb-a357-3650461c03ed",
+     "Highland Weald"
+    ],
+    [
+     1,
+     "43e0dbaf-3c81-47e2-b0c2-364f7ac7295f",
+     "Grim Poppet"
+    ],
+    [
+     1,
+     "ca9f660b-e07d-4f42-a46e-abd0ca72510c",
+     "Snow-Covered Mountain"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ab0e2aa0-1ddd-4a4c-b7cd-4063caaa8bcd",
+     "Cloudthresher"
+    ],
+    [
+     4,
+     "6800d01c-345d-4932-a2a4-8df0fb1902f2",
+     "Magus of the Moon"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     3,
+     "186b4def-4fff-4a2b-bcbf-5318b0ac5fa9",
+     "Garruk Wildspeaker"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "c7d8beb6-472c-4758-9876-e8cbf98f4f72",
+     "Faerie Macabre"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=324&d=119974&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Paulo Vitor Damo da Rosa",
+   "placing": 8,
+   "archetype": "Faeries",
+   "format": "Standard",
+   "title": "Pro Tour Hollywood 2008: Faeries",
+   "main": [
+    [
+     4,
+     "49bf3805-cc9e-4550-8a01-171282aa49c9",
+     "Rune Snag"
+    ],
+    [
+     4,
+     "d1946f91-0653-4647-b3de-95d78b9597c4",
+     "Mistbind Clique"
+    ],
+    [
+     4,
+     "a3e51a35-09df-4189-b131-08a21e6a557d",
+     "Cryptic Command"
+    ],
+    [
+     4,
+     "32e60fb4-e841-4f82-9c83-5e63766e8e6f",
+     "Spellstutter Sprite"
+    ],
+    [
+     4,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     4,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     4,
+     "b34601d2-2aeb-4649-9d73-d0895611bd69",
+     "Scion of Oona"
+    ],
+    [
+     4,
+     "b81f041d-98db-4408-9472-c483e4a502bc",
+     "Terror"
+    ],
+    [
+     4,
+     "09f52275-99e6-45e0-b2db-cafe26d5fb91",
+     "Secluded Glen"
+    ],
+    [
+     4,
+     "9728dec9-d482-4c7a-8cdc-44d010dc878d",
+     "Ancestral Vision"
+    ],
+    [
+     4,
+     "fb868840-09fa-49b1-85cb-b08ad065e972",
+     "Bitterblossom"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "244d4807-0802-41bc-9460-55ac38a28a72",
+     "Vendilion Clique"
+    ],
+    [
+     3,
+     "8a83d284-75a0-4901-b7d9-c4b7586ee327",
+     "River of Tears"
+    ],
+    [
+     2,
+     "0c25f6b1-8fb3-4406-9605-0282d2dbbcec",
+     "Faerie Conclave"
+    ],
+    [
+     2,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     2,
+     "e6415ffb-8b7a-41c3-bedf-0d4112b7b795",
+     "Sunken Ruins"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     3,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     3,
+     "54b5e429-7a44-480d-bea4-4f8eeb7449b5",
+     "Bottle Gnomes"
+    ],
+    [
+     3,
+     "ee45b588-b424-49d3-9e37-270f2ae9490d",
+     "Razormane Masticore"
+    ],
+    [
+     2,
+     "a498bc70-36e7-4454-bc44-906893df38b8",
+     "Murderous Redcap"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=324&d=119977&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

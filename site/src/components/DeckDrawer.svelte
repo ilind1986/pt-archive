@@ -51,7 +51,7 @@
   </div>
   {#if d.note}<p class="small muted">{d.note}</p>{/if}
 
-  {#if !d.limited || d.curve}
+  {#if d.curve}
     <div class="stats">
       <div>
         <h3 class="small muted">Mana curve</h3>

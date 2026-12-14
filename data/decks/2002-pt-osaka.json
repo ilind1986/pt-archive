@@ -1,0 +1,1061 @@
+{
+ "event_id": "2002-pt-osaka",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Ken Ho",
+   "archetype": "Blue Green Madness",
+   "refs": [
+    {
+     "page": "2002 Pro Tour Osaka/Decks",
+     "anchor": "Ken Ho",
+     "label": "Blue Green Madness"
+    }
+   ]
+  },
+  {
+   "place": 2,
+   "player": "Olivier Ruel",
+   "archetype": "Mono-Black Control",
+   "refs": [
+    {
+     "page": "2002 Pro Tour Osaka/Decks",
+     "anchor": "Olivier Ruel",
+     "label": "Mono-Black Control"
+    }
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Rob Dougherty",
+   "archetype": "Mono-Black Control",
+   "refs": [
+    {
+     "page": "2002 Pro Tour Osaka/Decks",
+     "anchor": "Robert Dougherty",
+     "label": "Mono-Black Control"
+    }
+   ]
+  },
+  {
+   "place": 4,
+   "player": "Jens Thorén",
+   "archetype": "Mono-Black Control",
+   "refs": [
+    {
+     "page": "2002 Pro Tour Osaka/Decks",
+     "anchor": "Jens Thorén",
+     "label": "Mono-Black Control"
+    }
+   ]
+  },
+  {
+   "place": 5,
+   "player": "Sylvain Lauriol",
+   "archetype": "Blue Green Threshold",
+   "refs": [
+    {
+     "page": "2002 Pro Tour Osaka/Decks",
+     "anchor": "Sylvain Lauriol",
+     "label": "Blue Green Threshold"
+    }
+   ]
+  },
+  {
+   "place": 6,
+   "player": "Nicolas Olivieri",
+   "archetype": "Blue Black Midrange",
+   "refs": [
+    {
+     "page": "2002 Pro Tour Osaka/Decks",
+     "anchor": "Nicolas Olivieri",
+     "label": "Blue Black Midrange"
+    }
+   ]
+  },
+  {
+   "place": 7,
+   "player": "Osyp Lebedowicz",
+   "archetype": "Blue Black Pyschatog",
+   "refs": [
+    {
+     "page": "2002 Pro Tour Osaka/Decks",
+     "anchor": "Osyp Lebedowicz",
+     "label": "Blue Black Pyschatog"
+    }
+   ]
+  },
+  {
+   "place": 8,
+   "player": "Christophe Haim",
+   "archetype": "Blue Green Madness",
+   "refs": [
+    {
+     "page": "2002 Pro Tour Osaka/Decks",
+     "anchor": "Christophe Haim",
+     "label": "Blue Green Madness"
+    }
+   ]
+  }
+ ],
+ "decks": [
+  {
+   "player": "Ken Ho",
+   "placing": 1,
+   "archetype": "Blue Green Madness",
+   "format": "Decks",
+   "title": "Ken Ho's UG Madness deck",
+   "main": [
+    [
+     4,
+     "55de434c-0fb9-4127-81b6-47c1c0b088fe",
+     "Aquamoeba"
+    ],
+    [
+     4,
+     "dc7f0c33-80ea-453e-a237-473f077f038e",
+     "Arrogant Wurm"
+    ],
+    [
+     4,
+     "b2ec080f-ad5d-4274-91e3-bc6ac89fc3e4",
+     "Basking Rootwalla"
+    ],
+    [
+     3,
+     "96cf3320-c730-4618-8768-28a179f4d9c0",
+     "Werebear"
+    ],
+    [
+     4,
+     "e9441ab3-7a17-4f9b-a873-e5e82f6e9690",
+     "Wild Mongrel"
+    ],
+    [
+     4,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     4,
+     "b8b9e6fd-b3ed-4fbc-8753-74018fa33caa",
+     "Roar of the Wurm"
+    ],
+    [
+     3,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ],
+    [
+     3,
+     "2d584333-b25e-4291-a2c9-80c6d9f8732a",
+     "Squirrel Nest"
+    ],
+    [
+     4,
+     "fea4cb32-0329-4199-9abe-bff0cc45882a",
+     "Standstill"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     13,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "66ae2562-68e9-4c77-ba0a-57f8ff37f656",
+     "Tarnished Citadel"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "00317e4f-0228-469a-9789-fb6c39976860",
+     "Aura Graft"
+    ],
+    [
+     3,
+     "b6d22228-a45e-4296-9ae2-1649e04b1c53",
+     "Moment's Peace"
+    ],
+    [
+     3,
+     "c40bd057-d1be-45e2-9ebf-4ab176195f17",
+     "Nantuko Blightcutter"
+    ],
+    [
+     2,
+     "a503d302-6b12-4d82-9ba6-73efbcb1b1a2",
+     "Persuasion"
+    ],
+    [
+     3,
+     "55159adc-36f0-4088-8930-5d9b45f76365",
+     "Still Life"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_Pro_Tour_Osaka/Decks#Ken_Ho",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Olivier Ruel",
+   "placing": 2,
+   "archetype": "Mono-Black Control",
+   "format": "Decks",
+   "title": "Olivier Ruel's MBC deck",
+   "main": [
+    [
+     4,
+     "693ddb18-00d2-4784-90a0-701a64195034",
+     "Laquatus's Champion"
+    ],
+    [
+     4,
+     "40d02b8c-fb0e-4607-855f-49fbcec2e209",
+     "Nantuko Shade"
+    ],
+    [
+     2,
+     "7807122e-917f-4a79-876e-d1c10f7a38ed",
+     "Shambling Swarm"
+    ],
+    [
+     3,
+     "561c68d8-b727-48d8-a832-2e42d1345fac",
+     "Skeletal Scrying"
+    ],
+    [
+     4,
+     "7975cb9d-d37e-44f8-9614-86d2ad453c35",
+     "Chainer's Edict"
+    ],
+    [
+     2,
+     "14589b6b-1814-46f9-a364-83cc15dacac2",
+     "Diabolic Tutor"
+    ],
+    [
+     1,
+     "3abd345a-69a5-486e-ada9-dd1ca0decc28",
+     "Haunting Echoes"
+    ],
+    [
+     4,
+     "6791ec3c-c397-4087-8c8c-84d3797df415",
+     "Innocent Blood"
+    ],
+    [
+     4,
+     "86e64a29-6ed1-451b-a114-f74341322eeb",
+     "Mind Sludge"
+    ],
+    [
+     1,
+     "6e7e9685-ebe9-4db2-b52c-f6ce95e37e56",
+     "Morbid Hunger"
+    ],
+    [
+     3,
+     "698e79ec-c2bc-4973-a095-f3c57b50e39c",
+     "Mutilate"
+    ],
+    [
+     1,
+     "c1972a20-5308-4ee4-b234-751b805d30e4",
+     "Rancid Earth"
+    ],
+    [
+     23,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "7358e164-5704-4e78-9b21-6a9bf2a968ce",
+     "Cabal Coffers"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9",
+     "Braids, Cabal Minion"
+    ],
+    [
+     3,
+     "fb46b300-8a39-40d2-8bc7-31b90c822e22",
+     "Mesmeric Fiend"
+    ],
+    [
+     1,
+     "6e7e9685-ebe9-4db2-b52c-f6ce95e37e56",
+     "Morbid Hunger"
+    ],
+    [
+     1,
+     "698e79ec-c2bc-4973-a095-f3c57b50e39c",
+     "Mutilate"
+    ],
+    [
+     3,
+     "c1972a20-5308-4ee4-b234-751b805d30e4",
+     "Rancid Earth"
+    ],
+    [
+     2,
+     "7807122e-917f-4a79-876e-d1c10f7a38ed",
+     "Shambling Swarm"
+    ],
+    [
+     1,
+     "561c68d8-b727-48d8-a832-2e42d1345fac",
+     "Skeletal Scrying"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_Pro_Tour_Osaka/Decks#Olivier_Ruel",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Rob Dougherty",
+   "placing": 3,
+   "archetype": "Mono-Black Control",
+   "format": "Decks",
+   "title": "Robert Dougherty's MBC deck",
+   "main": [
+    [
+     4,
+     "40d02b8c-fb0e-4607-855f-49fbcec2e209",
+     "Nantuko Shade"
+    ],
+    [
+     2,
+     "7807122e-917f-4a79-876e-d1c10f7a38ed",
+     "Shambling Swarm"
+    ],
+    [
+     2,
+     "5ed1f550-b558-4e4b-ae89-9e19df035c81",
+     "Stalking Bloodsucker"
+    ],
+    [
+     1,
+     "561c68d8-b727-48d8-a832-2e42d1345fac",
+     "Skeletal Scrying"
+    ],
+    [
+     4,
+     "7975cb9d-d37e-44f8-9614-86d2ad453c35",
+     "Chainer's Edict"
+    ],
+    [
+     4,
+     "14589b6b-1814-46f9-a364-83cc15dacac2",
+     "Diabolic Tutor"
+    ],
+    [
+     1,
+     "3abd345a-69a5-486e-ada9-dd1ca0decc28",
+     "Haunting Echoes"
+    ],
+    [
+     3,
+     "6791ec3c-c397-4087-8c8c-84d3797df415",
+     "Innocent Blood"
+    ],
+    [
+     4,
+     "86e64a29-6ed1-451b-a114-f74341322eeb",
+     "Mind Sludge"
+    ],
+    [
+     4,
+     "698e79ec-c2bc-4973-a095-f3c57b50e39c",
+     "Mutilate"
+    ],
+    [
+     4,
+     "c1972a20-5308-4ee4-b234-751b805d30e4",
+     "Rancid Earth"
+    ],
+    [
+     25,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "7358e164-5704-4e78-9b21-6a9bf2a968ce",
+     "Cabal Coffers"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9",
+     "Braids, Cabal Minion"
+    ],
+    [
+     4,
+     "5237a105-60c4-4597-b24e-84c12ce7b01f",
+     "Faceless Butcher"
+    ],
+    [
+     2,
+     "e02e7239-304b-4755-b913-bb65bc693e86",
+     "Ghastly Demise"
+    ],
+    [
+     2,
+     "561c68d8-b727-48d8-a832-2e42d1345fac",
+     "Skeletal Scrying"
+    ],
+    [
+     3,
+     "fb46b300-8a39-40d2-8bc7-31b90c822e22",
+     "Mesmeric Fiend"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_Pro_Tour_Osaka/Decks#Robert_Dougherty",
+   "n_main": 61,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jens Thorén",
+   "placing": 4,
+   "archetype": "Mono-Black Control",
+   "format": "Decks",
+   "title": "Jens Thorén's MBC deck",
+   "main": [
+    [
+     4,
+     "40d02b8c-fb0e-4607-855f-49fbcec2e209",
+     "Nantuko Shade"
+    ],
+    [
+     4,
+     "7807122e-917f-4a79-876e-d1c10f7a38ed",
+     "Shambling Swarm"
+    ],
+    [
+     1,
+     "561c68d8-b727-48d8-a832-2e42d1345fac",
+     "Skeletal Scrying"
+    ],
+    [
+     4,
+     "7975cb9d-d37e-44f8-9614-86d2ad453c35",
+     "Chainer's Edict"
+    ],
+    [
+     4,
+     "14589b6b-1814-46f9-a364-83cc15dacac2",
+     "Diabolic Tutor"
+    ],
+    [
+     1,
+     "3abd345a-69a5-486e-ada9-dd1ca0decc28",
+     "Haunting Echoes"
+    ],
+    [
+     4,
+     "6791ec3c-c397-4087-8c8c-84d3797df415",
+     "Innocent Blood"
+    ],
+    [
+     4,
+     "86e64a29-6ed1-451b-a114-f74341322eeb",
+     "Mind Sludge"
+    ],
+    [
+     4,
+     "698e79ec-c2bc-4973-a095-f3c57b50e39c",
+     "Mutilate"
+    ],
+    [
+     4,
+     "c1972a20-5308-4ee4-b234-751b805d30e4",
+     "Rancid Earth"
+    ],
+    [
+     24,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "7358e164-5704-4e78-9b21-6a9bf2a968ce",
+     "Cabal Coffers"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "e02e7239-304b-4755-b913-bb65bc693e86",
+     "Ghastly Demise"
+    ],
+    [
+     2,
+     "3abd345a-69a5-486e-ada9-dd1ca0decc28",
+     "Haunting Echoes"
+    ],
+    [
+     2,
+     "693ddb18-00d2-4784-90a0-701a64195034",
+     "Laquatus's Champion"
+    ],
+    [
+     2,
+     "3196e1f4-7f94-4eb6-ae2b-ed11ba392552",
+     "Last Rites"
+    ],
+    [
+     4,
+     "fb46b300-8a39-40d2-8bc7-31b90c822e22",
+     "Mesmeric Fiend"
+    ],
+    [
+     2,
+     "561c68d8-b727-48d8-a832-2e42d1345fac",
+     "Skeletal Scrying"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_Pro_Tour_Osaka/Decks#Jens_Thorén",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Sylvain Lauriol",
+   "placing": 5,
+   "archetype": "Blue Green Threshold",
+   "format": "Decks",
+   "title": "Sylvain Lauriol's UG Threshold deck",
+   "main": [
+    [
+     4,
+     "b2ec080f-ad5d-4274-91e3-bc6ac89fc3e4",
+     "Basking Rootwalla"
+    ],
+    [
+     1,
+     "1059f089-2693-4c89-92c5-39fe49beebb3",
+     "Nimble Mongoose"
+    ],
+    [
+     2,
+     "7b2a32ca-ef5b-40a5-acf7-aefac1d09e5b",
+     "Seton's Scout"
+    ],
+    [
+     2,
+     "81de0cb1-6665-41eb-8dfc-bb30192e1359",
+     "Spellbane Centaur"
+    ],
+    [
+     2,
+     "88e18dc9-8b11-4369-9860-a687925cdcb4",
+     "Thought Eater"
+    ],
+    [
+     4,
+     "96cf3320-c730-4618-8768-28a179f4d9c0",
+     "Werebear"
+    ],
+    [
+     4,
+     "e9441ab3-7a17-4f9b-a873-e5e82f6e9690",
+     "Wild Mongrel"
+    ],
+    [
+     3,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     4,
+     "c6b26c1f-121f-4b7c-921e-429b623ca934",
+     "Breakthrough"
+    ],
+    [
+     4,
+     "32e9aa23-fc0a-4b82-82f9-1659c304428c",
+     "Careful Study"
+    ],
+    [
+     4,
+     "b8b9e6fd-b3ed-4fbc-8753-74018fa33caa",
+     "Roar of the Wurm"
+    ],
+    [
+     1,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ],
+    [
+     1,
+     "3fafb6b2-5cae-45b6-8550-3ff8daa02802",
+     "Compulsion"
+    ],
+    [
+     2,
+     "566eafea-c8c2-43d6-b491-f20de276cdb6",
+     "Stupefying Touch"
+    ],
+    [
+     11,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "5cf92fd4-7c0b-4d8e-92f1-53dc2e0476fc",
+     "Centaur Garden"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "d4d44264-b276-4bd7-8fbe-6af292b08773",
+     "Aboshan, Cephalid Emperor"
+    ],
+    [
+     1,
+     "00317e4f-0228-469a-9789-fb6c39976860",
+     "Aura Graft"
+    ],
+    [
+     2,
+     "55f9a9a2-2842-4555-8b54-03aebc8d6fb8",
+     "Llawan, Cephalid Empress"
+    ],
+    [
+     2,
+     "b6d22228-a45e-4296-9ae2-1649e04b1c53",
+     "Moment's Peace"
+    ],
+    [
+     1,
+     "81de0cb1-6665-41eb-8dfc-bb30192e1359",
+     "Spellbane Centaur"
+    ],
+    [
+     3,
+     "fea4cb32-0329-4199-9abe-bff0cc45882a",
+     "Standstill"
+    ],
+    [
+     2,
+     "55159adc-36f0-4088-8930-5d9b45f76365",
+     "Still Life"
+    ],
+    [
+     1,
+     "566eafea-c8c2-43d6-b491-f20de276cdb6",
+     "Stupefying Touch"
+    ],
+    [
+     1,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_Pro_Tour_Osaka/Decks#Sylvain_Lauriol",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Nicolas Olivieri",
+   "placing": 6,
+   "archetype": "Blue Black Midrange",
+   "format": "Decks",
+   "title": "Nicolas Olivieri's ''Black/Blue Beatdown'' deck",
+   "main": [
+    [
+     4,
+     "d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9",
+     "Braids, Cabal Minion"
+    ],
+    [
+     2,
+     "5261ba70-b641-461d-9d9f-fce17764ad67",
+     "Ichorid"
+    ],
+    [
+     4,
+     "fb46b300-8a39-40d2-8bc7-31b90c822e22",
+     "Mesmeric Fiend"
+    ],
+    [
+     2,
+     "76c229d2-4bdd-4520-97dd-afb40f8c65ec",
+     "Mindslicer"
+    ],
+    [
+     4,
+     "40d02b8c-fb0e-4607-855f-49fbcec2e209",
+     "Nantuko Shade"
+    ],
+    [
+     4,
+     "3a6f886b-2043-47e9-9c0f-f7913a6fa67d",
+     "Shadowmage Infiltrator"
+    ],
+    [
+     4,
+     "7807122e-917f-4a79-876e-d1c10f7a38ed",
+     "Shambling Swarm"
+    ],
+    [
+     4,
+     "7975cb9d-d37e-44f8-9614-86d2ad453c35",
+     "Chainer's Edict"
+    ],
+    [
+     3,
+     "6791ec3c-c397-4087-8c8c-84d3797df415",
+     "Innocent Blood"
+    ],
+    [
+     4,
+     "c1972a20-5308-4ee4-b234-751b805d30e4",
+     "Rancid Earth"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     16,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "4869a530-757f-4364-8d8e-4dc8001f433c",
+     "Darkwater Catacombs"
+    ],
+    [
+     4,
+     "0222414f-98b5-458a-a0fd-831a66cd8b07",
+     "Tainted Isle"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "00317e4f-0228-469a-9789-fb6c39976860",
+     "Aura Graft"
+    ],
+    [
+     4,
+     "5237a105-60c4-4597-b24e-84c12ce7b01f",
+     "Faceless Butcher"
+    ],
+    [
+     1,
+     "3abd345a-69a5-486e-ada9-dd1ca0decc28",
+     "Haunting Echoes"
+    ],
+    [
+     1,
+     "76c229d2-4bdd-4520-97dd-afb40f8c65ec",
+     "Mindslicer"
+    ],
+    [
+     1,
+     "a503d302-6b12-4d82-9ba6-73efbcb1b1a2",
+     "Persuasion"
+    ],
+    [
+     3,
+     "561c68d8-b727-48d8-a832-2e42d1345fac",
+     "Skeletal Scrying"
+    ],
+    [
+     2,
+     "0c31edd0-a471-4994-8209-b0a7370fc27b",
+     "Slithery Stalker"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_Pro_Tour_Osaka/Decks#Nicolas_Olivieri",
+   "n_main": 60,
+   "n_side": 14,
+   "fidelity": "partial"
+  },
+  {
+   "player": "Osyp Lebedowicz",
+   "placing": 7,
+   "archetype": "Blue Black Pyschatog",
+   "format": "Decks",
+   "title": "Osyp Lebedowicz's Psychatog deck",
+   "main": [
+    [
+     4,
+     "d7c4da85-d1a5-4a27-812d-65d8ee1494dd",
+     "Psychatog"
+    ],
+    [
+     2,
+     "3a6f886b-2043-47e9-9c0f-f7913a6fa67d",
+     "Shadowmage Infiltrator"
+    ],
+    [
+     4,
+     "1e33f39b-a61a-4a09-a541-16cc1bd53d02",
+     "Aether Burst"
+    ],
+    [
+     4,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     2,
+     "116ee88e-9e13-4f21-bc6a-efa994b5bf75",
+     "Obsessive Search"
+    ],
+    [
+     4,
+     "873abbf4-c9b5-4b8f-8cd0-613cf3b9b1d5",
+     "Peek"
+    ],
+    [
+     4,
+     "72a7faa0-cb0c-4841-84f3-e340b19fe045",
+     "Predict"
+    ],
+    [
+     3,
+     "318f7f70-e374-40ef-8afb-3389c10461d8",
+     "Syncopate"
+    ],
+    [
+     4,
+     "7975cb9d-d37e-44f8-9614-86d2ad453c35",
+     "Chainer's Edict"
+    ],
+    [
+     4,
+     "a3d287ec-1a39-4f91-acf1-7c1d2c00ed89",
+     "Concentrate"
+    ],
+    [
+     2,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ],
+    [
+     12,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "4869a530-757f-4364-8d8e-4dc8001f433c",
+     "Darkwater Catacombs"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "e02e7239-304b-4755-b913-bb65bc693e86",
+     "Ghastly Demise"
+    ],
+    [
+     2,
+     "cfc1156c-b787-4212-96e0-a8e3609069b7",
+     "Gloomdrifter"
+    ],
+    [
+     2,
+     "6791ec3c-c397-4087-8c8c-84d3797df415",
+     "Innocent Blood"
+    ],
+    [
+     3,
+     "561c68d8-b727-48d8-a832-2e42d1345fac",
+     "Skeletal Scrying"
+    ],
+    [
+     1,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ],
+    [
+     4,
+     "bdce1af0-3643-4e77-88f9-320206a191d4",
+     "Zombie Infestation"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_Pro_Tour_Osaka/Decks#Osyp_Lebedowicz",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Christophe Haim",
+   "placing": 8,
+   "archetype": "Blue Green Madness",
+   "format": "Decks",
+   "title": "Christophe Haim's UG Madness deck",
+   "main": [
+    [
+     2,
+     "55de434c-0fb9-4127-81b6-47c1c0b088fe",
+     "Aquamoeba"
+    ],
+    [
+     3,
+     "dc7f0c33-80ea-453e-a237-473f077f038e",
+     "Arrogant Wurm"
+    ],
+    [
+     4,
+     "b2ec080f-ad5d-4274-91e3-bc6ac89fc3e4",
+     "Basking Rootwalla"
+    ],
+    [
+     4,
+     "1059f089-2693-4c89-92c5-39fe49beebb3",
+     "Nimble Mongoose"
+    ],
+    [
+     4,
+     "96cf3320-c730-4618-8768-28a179f4d9c0",
+     "Werebear"
+    ],
+    [
+     4,
+     "e9441ab3-7a17-4f9b-a873-e5e82f6e9690",
+     "Wild Mongrel"
+    ],
+    [
+     4,
+     "1e33f39b-a61a-4a09-a541-16cc1bd53d02",
+     "Aether Burst"
+    ],
+    [
+     3,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     4,
+     "c6b26c1f-121f-4b7c-921e-429b623ca934",
+     "Breakthrough"
+    ],
+    [
+     3,
+     "32e9aa23-fc0a-4b82-82f9-1659c304428c",
+     "Careful Study"
+    ],
+    [
+     3,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     2,
+     "fea4cb32-0329-4199-9abe-bff0cc45882a",
+     "Standstill"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "5cf92fd4-7c0b-4d8e-92f1-53dc2e0476fc",
+     "Centaur Garden"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "8d4d70c4-0490-4239-ac8f-dd1d1a008f08",
+     "Anurid Scavenger"
+    ],
+    [
+     2,
+     "00317e4f-0228-469a-9789-fb6c39976860",
+     "Aura Graft"
+    ],
+    [
+     1,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     2,
+     "561aed01-322b-4699-b7b0-f4416075aa9b",
+     "Divert"
+    ],
+    [
+     2,
+     "b6d22228-a45e-4296-9ae2-1649e04b1c53",
+     "Moment's Peace"
+    ],
+    [
+     3,
+     "81de0cb1-6665-41eb-8dfc-bb30192e1359",
+     "Spellbane Centaur"
+    ],
+    [
+     2,
+     "fea4cb32-0329-4199-9abe-bff0cc45882a",
+     "Standstill"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_Pro_Tour_Osaka/Decks#Christophe_Haim",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [
+  "Takayuki Nagaoka",
+  "Ben Rubin and Brian Kibler",
+  "Dan Clegg and Team Antartica",
+  "Morgan Karlsson and Mattias Kettil"
+ ],
+ "unresolved": [],
+ "fuzzy": {
+  "Sungrass Prarie": "Sungrass Prairie"
+ }
+}

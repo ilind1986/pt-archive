@@ -1,0 +1,1926 @@
+{
+ "event_id": "2011-world-championships",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Jun'ya Iyanaga",
+   "archetype": "Standard: Wolf Run Ramp; Modern: Mystical Teachings",
+   "refs": [
+    {
+     "page": "2011 World Championships/Standard decks",
+     "anchor": "Jun'ya Iyanaga",
+     "label": "Wolf Run Ramp"
+    },
+    {
+     "page": "2011 World Championships/Modern decks",
+     "anchor": "Jun'ya Iyanaga",
+     "label": "Mystical Teachings"
+    }
+   ]
+  },
+  {
+   "place": 2,
+   "player": "Richard Bland",
+   "archetype": "Standard: Green White Tokens; Modern: Naya Zoo",
+   "refs": [
+    {
+     "page": "2011 World Championships/Standard decks",
+     "anchor": "Richard Bland and Kristoffer Jonassen",
+     "label": "Green White Tokens"
+    },
+    {
+     "page": "2011 World Championships/Modern decks",
+     "anchor": "Richard Bland",
+     "label": "Naya Zoo"
+    }
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Conley Woods",
+   "archetype": "Standard: Tempered Steel; Modern: Four-Color Zoo",
+   "refs": [
+    {
+     "page": "2011 World Championships/Standard decks",
+     "anchor": "Team Channel Fireball",
+     "label": "Tempered Steel"
+    },
+    {
+     "page": "2011 World Championships/Modern decks",
+     "anchor": "Conley Woods",
+     "label": "Four-Color Zoo"
+    }
+   ]
+  },
+  {
+   "place": 4,
+   "player": "David Caplan",
+   "archetype": "Standard: Monored Aggro; Modern: Five-Colour Zoo",
+   "refs": [
+    {
+     "page": "2011 World Championships/Standard decks",
+     "anchor": "David Caplan",
+     "label": "Monored Aggro"
+    },
+    {
+     "page": "2011 World Championships/Modern decks",
+     "anchor": "David Caplan",
+     "label": "Five-Colour Zoo"
+    }
+   ]
+  },
+  {
+   "place": 5,
+   "player": "Paulo Vitor Damo da Rosa",
+   "archetype": "Standard: Tempered Steel; Modern: Domain Zoo",
+   "refs": [
+    {
+     "page": "2011 World Championships/Standard decks",
+     "anchor": "Team Channel Fireball",
+     "label": "Tempered Steel"
+    },
+    {
+     "page": "2011 World Championships/Modern decks",
+     "anchor": "Team Channel Fireball",
+     "label": "Domain Zoo"
+    }
+   ]
+  },
+  {
+   "place": 6,
+   "player": "Luis Scott-Vargas",
+   "archetype": "Standard: Tempered Steel; Modern: Domain Zoo",
+   "refs": [
+    {
+     "page": "2011 World Championships/Standard decks",
+     "anchor": "Team Channel Fireball",
+     "label": "Tempered Steel"
+    },
+    {
+     "page": "2011 World Championships/Modern decks",
+     "anchor": "Team Channel Fireball",
+     "label": "Domain Zoo"
+    }
+   ]
+  },
+  {
+   "place": 7,
+   "player": "Josh Utter-Leyton",
+   "archetype": "Standard: Tempered Steel; Modern: Domain Zoo",
+   "refs": [
+    {
+     "page": "2011 World Championships/Standard decks",
+     "anchor": "Team Channel Fireball",
+     "label": "Tempered Steel"
+    },
+    {
+     "page": "2011 World Championships/Modern decks",
+     "anchor": "Team Channel Fireball",
+     "label": "Domain Zoo"
+    }
+   ]
+  },
+  {
+   "place": 8,
+   "player": "Craig Wescoe",
+   "archetype": "Standard: Blue White Weenie; Modern: Bant",
+   "refs": [
+    {
+     "page": "2011 World Championships/Standard decks",
+     "anchor": "Craig Wescoe",
+     "label": "Blue White Weenie"
+    },
+    {
+     "page": "2011 World Championships/Modern decks",
+     "anchor": "Craig Wescoe",
+     "label": "Bant"
+    }
+   ]
+  }
+ ],
+ "decks": [
+  {
+   "player": "Jun'ya Iyanaga",
+   "placing": 1,
+   "archetype": "Wolf Run Ramp",
+   "format": "Standard decks",
+   "title": "Jun'ya Iyanaga's Wolf Run deck",
+   "main": [
+    [
+     1,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "0ce47c8b-1e1f-463f-94f0-35ca00be89e6",
+     "Inferno Titan"
+    ],
+    [
+     4,
+     "ae83ef2c-960f-4c5b-97cc-52465c687c18",
+     "Primeval Titan"
+    ],
+    [
+     4,
+     "00c0543c-2a1f-4425-8283-4062d74a1637",
+     "Solemn Simulacrum"
+    ],
+    [
+     1,
+     "1149e5ac-554a-41b1-84ae-bac42579c1aa",
+     "Thrun, the Last Troll"
+    ],
+    [
+     4,
+     "d211c03a-03cd-40c5-b7c8-ada352fd01a6",
+     "Galvanic Blast"
+    ],
+    [
+     1,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     2,
+     "ee9f0b29-8a54-4cb8-8e2c-7bd67c2184ba",
+     "Devil's Play"
+    ],
+    [
+     2,
+     "0d96b60b-a060-48ee-bb83-93f1c4a10669",
+     "Green Sun's Zenith"
+    ],
+    [
+     4,
+     "8539f295-5d58-4436-a73a-b9277c4c7795",
+     "Rampant Growth"
+    ],
+    [
+     3,
+     "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
+     "Slagstorm"
+    ],
+    [
+     4,
+     "7c709413-dacf-48af-8ac9-8f61b2699bf1",
+     "Sphere of the Suns"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "a05f641c-15c9-43dc-ae0d-1ea372fd33d5",
+     "Copperline Gorge"
+    ],
+    [
+     4,
+     "675281ff-b81f-4e5e-9f85-9f8cd202b50b",
+     "Inkmoth Nexus"
+    ],
+    [
+     3,
+     "c6911265-54ef-4c16-bcf2-1ffb24b7d426",
+     "Kessig Wolf Run"
+    ],
+    [
+     4,
+     "9516c4c1-d72d-434f-97e1-6a862434a169",
+     "Rootbound Crag"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     4,
+     "03f5946b-e000-4b39-a49f-1c31668b51bd",
+     "Autumn's Veil"
+    ],
+    [
+     1,
+     "7735eeba-693b-47e2-bd51-414379cf1016",
+     "Beast Within"
+    ],
+    [
+     1,
+     "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
+     "Slagstorm"
+    ],
+    [
+     2,
+     "d0901053-6de0-46d0-9ee3-8d40510236c1",
+     "Sword of Feast and Famine"
+    ],
+    [
+     2,
+     "1149e5ac-554a-41b1-84ae-bac42579c1aa",
+     "Thrun, the Last Troll"
+    ],
+    [
+     2,
+     "1372dd15-cdb9-470c-b3e8-3423697e46e8",
+     "Tree of Redemption"
+    ],
+    [
+     1,
+     "8ba5e97b-3eac-4291-8674-4b402a5554bc",
+     "Viridian Corrupter"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2011_World_Championships/Standard_decks#Jun'ya_Iyanaga",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jun'ya Iyanaga",
+   "placing": 1,
+   "archetype": "Mystical Teachings",
+   "format": "Modern decks",
+   "title": "Jun'ya Iyanaga's Teachings deck",
+   "main": [
+    [
+     3,
+     "2bb2eda7-3b38-4c56-870f-c3218a1056f5",
+     "Snapcaster Mage"
+    ],
+    [
+     1,
+     "c2555c38-1bfc-48c1-85aa-7e40117db78b",
+     "Consume the Meek"
+    ],
+    [
+     1,
+     "a3e51a35-09df-4189-b131-08a21e6a557d",
+     "Cryptic Command"
+    ],
+    [
+     1,
+     "59e7f2ae-4535-4191-98be-3e65b6b2befa",
+     "Doom Blade"
+    ],
+    [
+     4,
+     "d40ea3d9-8c48-4846-b1f4-99018d4fd789",
+     "Esper Charm"
+    ],
+    [
+     1,
+     "58aec411-167d-4709-8560-793eaaed62c5",
+     "Gifts Ungiven"
+    ],
+    [
+     4,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     1,
+     "f3e213a4-ba5a-468a-93b3-c0a34e1bd725",
+     "Pact of Negation"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     1,
+     "c7f08962-6c54-4fd5-a55e-7513e758af32",
+     "Rest for the Weary"
+    ],
+    [
+     1,
+     "acdf9fb0-96eb-4520-bd4b-b6480c7c9b29",
+     "Smother"
+    ],
+    [
+     1,
+     "3bfa088c-9a47-4123-aee5-4de44e355bef",
+     "Surgical Extraction"
+    ],
+    [
+     2,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     4,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     1,
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "250cb58b-2924-4dff-92fe-ac0ebbbeb218",
+     "Creeping Tar Pit"
+    ],
+    [
+     1,
+     "a2b48695-f7d7-42ce-a8a0-2a723428542a",
+     "Darkslick Shores"
+    ],
+    [
+     2,
+     "42bf259d-4bb9-49c3-b4ec-223dca62f4d6",
+     "Fetid Heath"
+    ],
+    [
+     1,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     1,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     3,
+     "7e5d9efe-48a9-434b-bb09-056e0e09cc9a",
+     "Isolated Chapel"
+    ],
+    [
+     4,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ],
+    [
+     4,
+     "8a83d284-75a0-4901-b7d9-c4b7586ee327",
+     "River of Tears"
+    ],
+    [
+     1,
+     "008f2698-1721-45a3-8353-10f2f400dc8f",
+     "Shizo, Death's Storehouse"
+    ],
+    [
+     1,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     1,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     2,
+     "cf09b0af-3cf1-4486-8f65-8cfd2410314a",
+     "Deathmark"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     3,
+     "eab0d8b9-c66f-402f-b259-f46f15cefd78",
+     "Elspeth, Knight-Errant"
+    ],
+    [
+     4,
+     "4304035c-c3e4-4a19-aa1f-92a83d8aed1f",
+     "Geist of Saint Traft"
+    ],
+    [
+     4,
+     "64f4f0ed-e924-459e-86a4-8202fae6ef3e",
+     "Timely Reinforcements"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2011_World_Championships/Modern_decks#Jun'ya_Iyanaga",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Richard Bland",
+   "placing": 2,
+   "archetype": "Green White Tokens",
+   "format": "Standard decks",
+   "title": "Runner-up ''White-Green Token Town'' deck",
+   "main": [
+    [
+     3,
+     "5f815e69-fdd6-4186-9317-25f5c7e0b08e",
+     "Elspeth Tirel"
+    ],
+    [
+     4,
+     "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
+     "Garruk Relentless // Garruk, the Veil-Cursed"
+    ],
+    [
+     4,
+     "069f6530-e65c-4d52-85f3-e0a2acd148c5",
+     "Avacyn's Pilgrim"
+    ],
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "194166ad-0179-42a3-86b9-ba7f322ec576",
+     "Blade Splicer"
+    ],
+    [
+     1,
+     "e5deac0b-4417-42cc-b145-db0afe34f6e0",
+     "Geist-Honored Monk"
+    ],
+    [
+     4,
+     "454a8902-8120-4373-96ee-bbf352b04e8d",
+     "Hero of Bladehold"
+    ],
+    [
+     2,
+     "fe69d9bd-2a60-4b33-a0d8-1ca18c2b6705",
+     "Mirran Crusader"
+    ],
+    [
+     2,
+     "9afb3b6e-4909-4efa-aa79-81c0229411c9",
+     "Gut Shot"
+    ],
+    [
+     3,
+     "77248a76-373c-48fc-939f-aa378ab57f7c",
+     "Mortarpod"
+    ],
+    [
+     4,
+     "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
+     "Oblivion Ring"
+    ],
+    [
+     5,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "8a44e4e7-dfa2-427b-bbff-11c398fa60bb",
+     "Gavony Township"
+    ],
+    [
+     4,
+     "94f6c407-e665-4032-be13-a01e40c1f306",
+     "Razorverge Thicket"
+    ],
+    [
+     4,
+     "402ec768-76fb-474e-ae74-babc90d833c4",
+     "Sunpetal Grove"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "ec1f6188-2516-46ac-8a03-7b7285b23a62",
+     "Celestial Purge"
+    ],
+    [
+     2,
+     "9afb3b6e-4909-4efa-aa79-81c0229411c9",
+     "Gut Shot"
+    ],
+    [
+     1,
+     "82f3faa8-39fa-450b-843f-d60a4c36d8f7",
+     "Mikaeus, the Lunarch"
+    ],
+    [
+     2,
+     "bdb3ca68-ec1f-4e16-81cc-d23f8f52c728",
+     "Naturalize"
+    ],
+    [
+     2,
+     "d0901053-6de0-46d0-9ee3-8d40510236c1",
+     "Sword of Feast and Famine"
+    ],
+    [
+     1,
+     "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
+     "Sword of War and Peace"
+    ],
+    [
+     2,
+     "1149e5ac-554a-41b1-84ae-bac42579c1aa",
+     "Thrun, the Last Troll"
+    ],
+    [
+     3,
+     "64f4f0ed-e924-459e-86a4-8202fae6ef3e",
+     "Timely Reinforcements"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2011_World_Championships/Standard_decks#Richard_Bland_and_Kristoffer_Jonassen",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Richard Bland",
+   "placing": 2,
+   "archetype": "Naya Zoo",
+   "format": "Modern decks",
+   "title": "Richard Bland's deck",
+   "main": [
+    [
+     2,
+     "eab0d8b9-c66f-402f-b259-f46f15cefd78",
+     "Elspeth, Knight-Errant"
+    ],
+    [
+     2,
+     "7340dbcb-4b26-4038-be8c-a89e76294221",
+     "Gideon Jura"
+    ],
+    [
+     4,
+     "393e5331-4456-4ba3-b410-bb630bb053db",
+     "Knight of the Reliquary"
+    ],
+    [
+     4,
+     "98aa9424-5912-4bd6-9300-b3972a31d8af",
+     "Noble Hierarch"
+    ],
+    [
+     2,
+     "10821e37-8a83-4d8e-a12f-249a10933a22",
+     "Qasali Pridemage"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     4,
+     "35d3d96a-d303-4bf5-b972-f311331ec07a",
+     "Wild Nacatl"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     2,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     4,
+     "1890ef1b-38e5-432d-b040-f33cea7814e7",
+     "Punishing Fire"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "c5acf2a5-40f4-433d-a74d-1cb56c521464",
+     "Arid Mesa"
+    ],
+    [
+     4,
+     "d33c3fbb-8306-4c2d-b0dd-88f12639da94",
+     "Grove of the Burnwillows"
+    ],
+    [
+     1,
+     "262a5d83-506c-4781-9bc9-1a2b5d83955c",
+     "Horizon Canopy"
+    ],
+    [
+     4,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     2,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     1,
+     "e900f211-dc8b-40f7-a217-1b1462b15c26",
+     "Stirring Wildwood"
+    ],
+    [
+     2,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "4927150d-7ff6-4232-b20e-d2ea245ac710",
+     "Tectonic Edge"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     2,
+     "f1ba56e3-3d09-4610-88e7-8681b5736105",
+     "Combust"
+    ],
+    [
+     1,
+     "eab0d8b9-c66f-402f-b259-f46f15cefd78",
+     "Elspeth, Knight-Errant"
+    ],
+    [
+     1,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     2,
+     "10821e37-8a83-4d8e-a12f-249a10933a22",
+     "Qasali Pridemage"
+    ],
+    [
+     2,
+     "6a9c3401-570c-41cb-a605-75dfa57d6ab7",
+     "Relic of Progenitus"
+    ],
+    [
+     3,
+     "53e88e64-6f82-4154-a66e-6aeb0154b368",
+     "Rule of Law"
+    ],
+    [
+     2,
+     "d0901053-6de0-46d0-9ee3-8d40510236c1",
+     "Sword of Feast and Famine"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2011_World_Championships/Modern_decks#Richard_Bland",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Conley Woods",
+   "placing": 3,
+   "archetype": "Tempered Steel",
+   "format": "Standard decks",
+   "title": "Channel Fireball's Tempered Steel deck",
+   "main": [
+    [
+     4,
+     "7cd7102d-6413-4f46-9434-9130aefa2f88",
+     "Etched Champion"
+    ],
+    [
+     4,
+     "5d24525f-dbac-434b-bda7-ff8af55245ff",
+     "Glint Hawk"
+    ],
+    [
+     4,
+     "7663ac7c-1de3-4250-b96a-fae9dbd66a27",
+     "Memnite"
+    ],
+    [
+     1,
+     "82f3faa8-39fa-450b-843f-d60a4c36d8f7",
+     "Mikaeus, the Lunarch"
+    ],
+    [
+     4,
+     "724f3d2f-0513-4efd-961f-56a7ea7b5731",
+     "Signal Pest"
+    ],
+    [
+     4,
+     "64cf5d59-7bcd-4b0b-a160-c8468d4c0f60",
+     "Vault Skirge"
+    ],
+    [
+     4,
+     "133c99c0-3652-410f-8100-68015a47af9f",
+     "Dispatch"
+    ],
+    [
+     4,
+     "575f032a-6ae8-4f4f-ab0b-983e7c76ad7f",
+     "Glint Hawk Idol"
+    ],
+    [
+     4,
+     "de2440de-e948-4811-903c-0bbe376ff64d",
+     "Mox Opal"
+    ],
+    [
+     4,
+     "3de0e14f-c917-4c00-8341-1170ac9b3cbc",
+     "Origin Spellbomb"
+    ],
+    [
+     4,
+     "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
+     "Tempered Steel"
+    ],
+    [
+     9,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "675281ff-b81f-4e5e-9f85-9f8cd202b50b",
+     "Inkmoth Nexus"
+    ],
+    [
+     2,
+     "5324192b-6687-41e4-8e56-326b21a5dbf3",
+     "Moorland Haunt"
+    ],
+    [
+     4,
+     "9e7a240d-dc33-47ac-9f17-77fab4c1c340",
+     "Seachrome Coast"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     1,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     3,
+     "454a8902-8120-4373-96ee-bbf352b04e8d",
+     "Hero of Bladehold"
+    ],
+    [
+     1,
+     "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
+     "Oblivion Ring"
+    ],
+    [
+     4,
+     "9696ad3d-2e17-4ab7-88ee-3c56a632b7a8",
+     "Shrine of Loyal Legions"
+    ],
+    [
+     3,
+     "e0aa6ce0-ca31-433b-ac6c-32b8675cdb71",
+     "Spellskite"
+    ],
+    [
+     1,
+     "64f4f0ed-e924-459e-86a4-8202fae6ef3e",
+     "Timely Reinforcements"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2011_World_Championships/Standard_decks#Team_Channel_Fireball",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Conley Woods",
+   "placing": 3,
+   "archetype": "Four-Color Zoo",
+   "format": "Modern decks",
+   "title": "Conley Woods's Four-Colour Zoo deck",
+   "main": [
+    [
+     1,
+     "4304035c-c3e4-4a19-aa1f-92a83d8aed1f",
+     "Geist of Saint Traft"
+    ],
+    [
+     2,
+     "5470dcfa-4eff-43da-abf7-19922841f719",
+     "Kitchen Finks"
+    ],
+    [
+     4,
+     "393e5331-4456-4ba3-b410-bb630bb053db",
+     "Knight of the Reliquary"
+    ],
+    [
+     4,
+     "98aa9424-5912-4bd6-9300-b3972a31d8af",
+     "Noble Hierarch"
+    ],
+    [
+     2,
+     "10821e37-8a83-4d8e-a12f-249a10933a22",
+     "Qasali Pridemage"
+    ],
+    [
+     1,
+     "2bb2eda7-3b38-4c56-870f-c3218a1056f5",
+     "Snapcaster Mage"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     4,
+     "35d3d96a-d303-4bf5-b972-f311331ec07a",
+     "Wild Nacatl"
+    ],
+    [
+     2,
+     "324889d6-c857-41ed-bb60-408809fc9964",
+     "Bant Charm"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "c5acf2a5-40f4-433d-a74d-1cb56c521464",
+     "Arid Mesa"
+    ],
+    [
+     1,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     1,
+     "262a5d83-506c-4781-9bc9-1a2b5d83955c",
+     "Horizon Canopy"
+    ],
+    [
+     1,
+     "c6911265-54ef-4c16-bcf2-1ffb24b7d426",
+     "Kessig Wolf Run"
+    ],
+    [
+     4,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     1,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     3,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ],
+    [
+     1,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     2,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     2,
+     "f1ba56e3-3d09-4610-88e7-8681b5736105",
+     "Combust"
+    ],
+    [
+     2,
+     "7340dbcb-4b26-4038-be8c-a89e76294221",
+     "Gideon Jura"
+    ],
+    [
+     2,
+     "5470dcfa-4eff-43da-abf7-19922841f719",
+     "Kitchen Finks"
+    ],
+    [
+     1,
+     "48712d36-5c13-4ded-87a4-68106da4a5cd",
+     "Mindbreak Trap"
+    ],
+    [
+     1,
+     "b9c8b929-f3ee-457f-9cbc-9de18eb69dc5",
+     "Ranger of Eos"
+    ],
+    [
+     1,
+     "53e88e64-6f82-4154-a66e-6aeb0154b368",
+     "Rule of Law"
+    ],
+    [
+     1,
+     "f14dbb39-c9f9-4f64-b22a-38dba28f5b1e",
+     "Seal of Primordium"
+    ],
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2011_World_Championships/Modern_decks#Conley_Woods",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "David Caplan",
+   "placing": 4,
+   "archetype": "Monored Aggro",
+   "format": "Standard decks",
+   "title": "David Caplan's Monored deck",
+   "main": [
+    [
+     4,
+     "65ddd04c-7207-4f6c-ae1b-c5e02a520a51",
+     "Chandra's Phoenix"
+    ],
+    [
+     4,
+     "396564be-3747-49dd-98dc-afb81a375f18",
+     "Goblin Fireslinger"
+    ],
+    [
+     3,
+     "37445e06-88a1-4e2e-a432-383736c9b977",
+     "Grim Lavamancer"
+    ],
+    [
+     1,
+     "8307bfb0-3ab2-467f-b13c-ad4acadf319c",
+     "Spikeshot Elder"
+    ],
+    [
+     4,
+     "84e56125-3fbb-4229-8aa0-8f8acff27038",
+     "Stormblood Berserker"
+    ],
+    [
+     4,
+     "c55909d3-1f67-4a4a-9d53-8513d6cf96d8",
+     "Stromkirk Noble"
+    ],
+    [
+     3,
+     "d211c03a-03cd-40c5-b7c8-ada352fd01a6",
+     "Galvanic Blast"
+    ],
+    [
+     4,
+     "9afb3b6e-4909-4efa-aa79-81c0229411c9",
+     "Gut Shot"
+    ],
+    [
+     2,
+     "d8fd7a34-8418-4e98-b79b-119c4348c667",
+     "Incinerate"
+    ],
+    [
+     4,
+     "c57907d1-c5a1-45c7-80a8-38fedf86dd19",
+     "Volt Charge"
+    ],
+    [
+     2,
+     "f1c26b25-371e-4fbf-a43d-7fd59a364d3a",
+     "Arc Trail"
+    ],
+    [
+     4,
+     "e2535383-79f5-4900-8dce-227b0b3650c4",
+     "Shrine of Burning Rage"
+    ],
+    [
+     21,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "f1c26b25-371e-4fbf-a43d-7fd59a364d3a",
+     "Arc Trail"
+    ],
+    [
+     4,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     2,
+     "589186e0-3ebe-46a3-a9e7-798b1712fa93",
+     "Koth of the Hammer"
+    ],
+    [
+     1,
+     "9c12bdbf-80cd-4edb-bebb-b4efcf532272",
+     "Manic Vandal"
+    ],
+    [
+     2,
+     "7f1a9248-8e7b-46a8-942b-ca18c7da8c4a",
+     "Traitorous Blood"
+    ],
+    [
+     4,
+     "7220769a-9d63-4211-9365-9feaf4d9a518",
+     "Vulshok Refugee"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2011_World_Championships/Standard_decks#David_Caplan",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "David Caplan",
+   "placing": 4,
+   "archetype": "Five-Colour Zoo",
+   "format": "Modern decks",
+   "title": "David Caplan's ''Counter Cat'' deck",
+   "main": [
+    [
+     4,
+     "fbbc3acb-c917-44ff-ac6f-9dd6ebe3f4ad",
+     "Kird Ape"
+    ],
+    [
+     4,
+     "18961e25-3feb-4dba-a77f-240a4d664ecb",
+     "Loam Lion"
+    ],
+    [
+     4,
+     "2bb2eda7-3b38-4c56-870f-c3218a1056f5",
+     "Snapcaster Mage"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     4,
+     "35d3d96a-d303-4bf5-b972-f311331ec07a",
+     "Wild Nacatl"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     3,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "c82eda61-d195-49c9-8ff0-a78dfa650689",
+     "Tribal Flames"
+    ],
+    [
+     4,
+     "c5acf2a5-40f4-433d-a74d-1cb56c521464",
+     "Arid Mesa"
+    ],
+    [
+     1,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     1,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     1,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     1,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     3,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ],
+    [
+     1,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     1,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     3,
+     "cf09b0af-3cf1-4486-8f65-8cfd2410314a",
+     "Deathmark"
+    ],
+    [
+     2,
+     "eab0d8b9-c66f-402f-b259-f46f15cefd78",
+     "Elspeth, Knight-Errant"
+    ],
+    [
+     1,
+     "98dd6d43-cc56-4656-9e0c-240d0679b404",
+     "Gaddock Teeg"
+    ],
+    [
+     2,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     1,
+     "10821e37-8a83-4d8e-a12f-249a10933a22",
+     "Qasali Pridemage"
+    ],
+    [
+     2,
+     "67c4b1d5-757c-46cf-8bb1-9889d9ed1a1f",
+     "Slaughter Pact"
+    ],
+    [
+     1,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     1,
+     "1149e5ac-554a-41b1-84ae-bac42579c1aa",
+     "Thrun, the Last Troll"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2011_World_Championships/Modern_decks#David_Caplan",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Paulo Vitor Damo da Rosa",
+   "placing": 5,
+   "archetype": "Domain Zoo",
+   "format": "Modern decks",
+   "title": "Paulo Vitor Damo da Rosa's Domain Zoo deck",
+   "main": [
+    [
+     2,
+     "fbbc3acb-c917-44ff-ac6f-9dd6ebe3f4ad",
+     "Kird Ape"
+    ],
+    [
+     3,
+     "393e5331-4456-4ba3-b410-bb630bb053db",
+     "Knight of the Reliquary"
+    ],
+    [
+     3,
+     "2bb2eda7-3b38-4c56-870f-c3218a1056f5",
+     "Snapcaster Mage"
+    ],
+    [
+     4,
+     "b16cef02-dcf8-4866-ac42-6ee929ddbea2",
+     "Steppe Lynx"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     4,
+     "35d3d96a-d303-4bf5-b972-f311331ec07a",
+     "Wild Nacatl"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     4,
+     "c82eda61-d195-49c9-8ff0-a78dfa650689",
+     "Tribal Flames"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "c5acf2a5-40f4-433d-a74d-1cb56c521464",
+     "Arid Mesa"
+    ],
+    [
+     1,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     1,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     1,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ],
+    [
+     4,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     1,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     4,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ],
+    [
+     1,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     1,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     2,
+     "f1ba56e3-3d09-4610-88e7-8681b5736105",
+     "Combust"
+    ],
+    [
+     2,
+     "cf09b0af-3cf1-4486-8f65-8cfd2410314a",
+     "Deathmark"
+    ],
+    [
+     1,
+     "5470dcfa-4eff-43da-abf7-19922841f719",
+     "Kitchen Finks"
+    ],
+    [
+     2,
+     "48712d36-5c13-4ded-87a4-68106da4a5cd",
+     "Mindbreak Trap"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "b9c8b929-f3ee-457f-9cbc-9de18eb69dc5",
+     "Ranger of Eos"
+    ],
+    [
+     2,
+     "f14dbb39-c9f9-4f64-b22a-38dba28f5b1e",
+     "Seal of Primordium"
+    ],
+    [
+     1,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2011_World_Championships/Modern_decks#Team_Channel_Fireball",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Craig Wescoe",
+   "placing": 8,
+   "archetype": "Blue White Weenie",
+   "format": "Standard decks",
+   "title": "Craig Wescoe's Blue White Weenie deck",
+   "main": [
+    [
+     4,
+     "a30907c0-fbde-4fd3-a8c7-f304305fcea7",
+     "Doomed Traveler"
+    ],
+    [
+     4,
+     "cb9d557a-fc06-428c-8be6-7d28add33028",
+     "Fiend Hunter"
+    ],
+    [
+     3,
+     "4304035c-c3e4-4a19-aa1f-92a83d8aed1f",
+     "Geist of Saint Traft"
+    ],
+    [
+     3,
+     "bae86bb0-5a97-4f6a-8a3f-4e6848bfacc0",
+     "Gideon's Lawkeeper"
+    ],
+    [
+     4,
+     "454a8902-8120-4373-96ee-bbf352b04e8d",
+     "Hero of Bladehold"
+    ],
+    [
+     2,
+     "8e720216-a980-4a34-8aef-62ac3ef15a6e",
+     "Leonin Relic-Warder"
+    ],
+    [
+     4,
+     "fe69d9bd-2a60-4b33-a0d8-1ca18c2b6705",
+     "Mirran Crusader"
+    ],
+    [
+     2,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     3,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     1,
+     "77248a76-373c-48fc-939f-aa378ab57f7c",
+     "Mortarpod"
+    ],
+    [
+     4,
+     "eb4188bb-62df-4309-bde1-f66318fe2f05",
+     "Honor of the Pure"
+    ],
+    [
+     2,
+     "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
+     "Oblivion Ring"
+    ],
+    [
+     11,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     4,
+     "5324192b-6687-41e4-8e56-326b21a5dbf3",
+     "Moorland Haunt"
+    ],
+    [
+     4,
+     "9e7a240d-dc33-47ac-9f17-77fab4c1c340",
+     "Seachrome Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "8ba36878-0816-44c7-b543-8ebfc28c2ecd",
+     "Angelic Destiny"
+    ],
+    [
+     1,
+     "ec1f6188-2516-46ac-8a03-7b7285b23a62",
+     "Celestial Purge"
+    ],
+    [
+     1,
+     "d057289d-5e28-43d5-8ff3-4a1bc723477d",
+     "Day of Judgment"
+    ],
+    [
+     2,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     1,
+     "231f8edb-4ea1-44be-8794-b76a31462dfc",
+     "Divine Offering"
+    ],
+    [
+     1,
+     "4304035c-c3e4-4a19-aa1f-92a83d8aed1f",
+     "Geist of Saint Traft"
+    ],
+    [
+     1,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     1,
+     "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
+     "Oblivion Ring"
+    ],
+    [
+     2,
+     "289e1a7c-b301-4395-baf8-e9a1c6d38aab",
+     "Revoke Existence"
+    ],
+    [
+     4,
+     "64f4f0ed-e924-459e-86a4-8202fae6ef3e",
+     "Timely Reinforcements"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2011_World_Championships/Standard_decks#Craig_Wescoe",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Craig Wescoe",
+   "placing": 8,
+   "archetype": "Bant",
+   "format": "Modern decks",
+   "title": "Craig Wescoe's Bant deck",
+   "main": [
+    [
+     4,
+     "eab0d8b9-c66f-402f-b259-f46f15cefd78",
+     "Elspeth, Knight-Errant"
+    ],
+    [
+     2,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "4304035c-c3e4-4a19-aa1f-92a83d8aed1f",
+     "Geist of Saint Traft"
+    ],
+    [
+     4,
+     "98aa9424-5912-4bd6-9300-b3972a31d8af",
+     "Noble Hierarch"
+    ],
+    [
+     4,
+     "10821e37-8a83-4d8e-a12f-249a10933a22",
+     "Qasali Pridemage"
+    ],
+    [
+     4,
+     "5c05c350-1b11-4dda-9de6-01c7e0f07ffc",
+     "Rhox War Monk"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     2,
+     "244d4807-0802-41bc-9460-55ac38a28a72",
+     "Vendilion Clique"
+    ],
+    [
+     2,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     2,
+     "05a039ad-1689-4d13-b393-6c1219583b5d",
+     "Sleight of Hand"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     2,
+     "262a5d83-506c-4781-9bc9-1a2b5d83955c",
+     "Horizon Canopy"
+    ],
+    [
+     3,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ],
+    [
+     4,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     2,
+     "94f6c407-e665-4032-be13-a01e40c1f306",
+     "Razorverge Thicket"
+    ],
+    [
+     2,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     1,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "33eefb22-51a6-4630-9bd2-0895997f6f33",
+     "Creeping Corrosion"
+    ],
+    [
+     2,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     1,
+     "ed1e5d24-c8a8-48fe-a88f-1003ad432477",
+     "Hurkyl's Recall"
+    ],
+    [
+     2,
+     "48712d36-5c13-4ded-87a4-68106da4a5cd",
+     "Mindbreak Trap"
+    ],
+    [
+     3,
+     "53e88e64-6f82-4154-a66e-6aeb0154b368",
+     "Rule of Law"
+    ],
+    [
+     3,
+     "9937dae8-e639-46ad-849b-7e7be93bbbad",
+     "Shining Shoal"
+    ],
+    [
+     2,
+     "e0aa6ce0-ca31-433b-ac6c-32b8675cdb71",
+     "Spellskite"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2011_World_Championships/Modern_decks#Craig_Wescoe",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [
+  "Tomoya Fujimoto",
+  "Phillip Lorren",
+  "Ruben Snijdewind",
+  "Ali Aintrazi",
+  "Kyle Stoll and Matthias Hunt",
+  "Ryuuichiro Ishida",
+  "Andrew Cuneo",
+  "Reid Duke",
+  "Patrick Chapin",
+  "Sveinung Bjørnerud",
+  "Andrew Roystan",
+  "Makihito Mihara",
+  "Kuo Tzu Ching",
+  "Shuhei Nakamura",
+  "Scott Richards",
+  "Alan Warnock",
+  "Ruben Snijdewind",
+  "Andrew Cuneo",
+  "Nico Bohny",
+  "Hannu Vallin and Max Sjoblom",
+  "Tommy Ashton",
+  "Fujimoto Tomoya",
+  "Andreas Nordahl"
+ ],
+ "unresolved": [],
+ "fuzzy": {}
+}

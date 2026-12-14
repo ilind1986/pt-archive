@@ -1,0 +1,1504 @@
+{
+ "event_id": "2005-world-championships",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Katsuhiro Mori",
+   "archetype": "Standard: GhaziGlare; Extended: Scepter-Chant",
+   "refs": [
+    {
+     "page": "2005 World Championships/Standard decks",
+     "anchor": "Katsuhiro Mori",
+     "label": "GhaziGlare"
+    }
+   ]
+  },
+  {
+   "place": 2,
+   "player": "Frank Karsten",
+   "archetype": "Standard: Gifts Ungiven; Extended: CAL",
+   "refs": [
+    {
+     "page": "2005 World Championships/Standard decks",
+     "anchor": "Frank Karsten",
+     "label": "Gifts Ungiven"
+    }
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Tomohiro Kaji",
+   "archetype": "Standard: GhaziGlare; Extended: Scepter-Chant",
+   "refs": [
+    {
+     "page": "2005 World Championships/Standard decks",
+     "anchor": "Tomohiro Kaji",
+     "label": "GhaziGlare"
+    }
+   ]
+  },
+  {
+   "place": 4,
+   "player": "Akira Asahara",
+   "archetype": "Standard: Epic Combo; Extended: Balance-Tooth Combo",
+   "refs": [
+    {
+     "page": "2005 World Championships/Standard decks",
+     "anchor": "Akira Asahara",
+     "label": "Epic Combo"
+    }
+   ]
+  },
+  {
+   "place": 5,
+   "player": "Márcio Carvalho",
+   "archetype": "Standard: BUG Midrange; Extended: Aggro Rock",
+   "refs": [
+    {
+     "page": "2005 World Championships/Standard decks",
+     "anchor": "Márcio Carvalho",
+     "label": "BUG Midrange"
+    }
+   ]
+  },
+  {
+   "place": 6,
+   "player": "Ding Leong",
+   "archetype": "Standard: BUG Midrange; Extended: Boros Deck Wins",
+   "refs": [
+    {
+     "page": "2005 World Championships/Standard decks",
+     "anchor": "Ding Leong",
+     "label": "BUG Midrange"
+    },
+    {
+     "page": "2005 World Championships/Extended decks",
+     "anchor": "Ding Leong",
+     "label": "Boros Deck Wins"
+    }
+   ]
+  },
+  {
+   "place": 7,
+   "player": "Shuhei Nakamura",
+   "archetype": "Standard: GhaziGlare; Extended: Scepter-Chant",
+   "refs": [
+    {
+     "page": "2005 World Championships/Standard decks",
+     "anchor": "Shuhei Nakamura",
+     "label": "GhaziGlare"
+    }
+   ]
+  },
+  {
+   "place": 8,
+   "player": "André Coimbra",
+   "archetype": "Standard: BUG Midrange; Extended: Aggro Rock",
+   "refs": [
+    {
+     "page": "2005 World Championships/Standard decks",
+     "anchor": "André Coimbra",
+     "label": "BUG Midrange"
+    }
+   ]
+  }
+ ],
+ "decks": [
+  {
+   "player": "Katsuhiro Mori",
+   "placing": 1,
+   "archetype": "GhaziGlare",
+   "format": "Standard decks",
+   "title": "Katsuhiro Mori's GhaziGlare deck",
+   "main": [
+    [
+     3,
+     "9277b680-a146-4d4f-9649-39cddafdb585",
+     "Arashi, the Sky Asunder"
+    ],
+    [
+     1,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     3,
+     "15d8f129-2518-45f4-9f34-a4fcd4d859af",
+     "Kodama of the North Tree"
+    ],
+    [
+     3,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "2df404eb-fbfb-4902-b52b-71225b898dd4",
+     "Loxodon Hierarch"
+    ],
+    [
+     4,
+     "8fbdca3a-7aa3-4b5a-98d7-9168856045ac",
+     "Selesnya Guildmage"
+    ],
+    [
+     4,
+     "8973bd99-20f8-4867-90ef-50392147ee1b",
+     "Wood Elves"
+    ],
+    [
+     2,
+     "5c2d0ead-8bfc-4ca7-9b38-2fc07af1c1d5",
+     "Yosei, the Morning Star"
+    ],
+    [
+     2,
+     "b63dad39-4dd5-4340-953e-b05df1a3c776",
+     "Congregation at Dawn"
+    ],
+    [
+     2,
+     "fc2e441c-bc0b-439f-af71-daba3b033381",
+     "Seed Spark"
+    ],
+    [
+     3,
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
+    ],
+    [
+     3,
+     "1da10d5c-36a8-473f-a5d4-782ad61d8057",
+     "Umezawa's Jitte"
+    ],
+    [
+     3,
+     "bcfc112e-0482-4616-8ca9-32338a37fa82",
+     "Glare of Subdual"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "5eb8b497-ec9a-4a89-ad29-1ec3ca82da7c",
+     "Brushland"
+    ],
+    [
+     1,
+     "3ad69bfb-2e51-4fe9-8d2f-7d071a4f1c69",
+     "Okina, Temple to the Grandfathers"
+    ],
+    [
+     4,
+     "00ef1c55-dea1-4564-bd57-66de86cba4df",
+     "Selesnya Sanctuary"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     4,
+     "88fb9e82-28b9-4275-a1e2-cb3a9bfda127",
+     "Vitu-Ghazi, the City-Tree"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "bddf5e9a-7c41-45a8-8fa1-18093c408e15",
+     "Carven Caryatid"
+    ],
+    [
+     2,
+     "dc0593c2-ccb4-4648-a592-c5bcd121dc72",
+     "Greater Good"
+    ],
+    [
+     3,
+     "d2aaf485-8c74-4a27-b80b-f600c20d8b9c",
+     "Hokori, Dust Drinker"
+    ],
+    [
+     1,
+     "15d8f129-2518-45f4-9f34-a4fcd4d859af",
+     "Kodama of the North Tree"
+    ],
+    [
+     1,
+     "1593ea18-2f2f-4ab4-83fb-6ccc0bec8a90",
+     "Kodama's Reach"
+    ],
+    [
+     2,
+     "bdb3ca68-ec1f-4e16-81cc-d23f8f52c728",
+     "Naturalize"
+    ],
+    [
+     1,
+     "463865bc-087e-477b-9e86-84e77f1ad931",
+     "Seedborn Muse"
+    ],
+    [
+     1,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     2,
+     "5c2d0ead-8bfc-4ca7-9b38-2fc07af1c1d5",
+     "Yosei, the Morning Star"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2005_World_Championships/Standard_decks#Katsuhiro_Mori",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Frank Karsten",
+   "placing": 2,
+   "archetype": "Gifts Ungiven",
+   "format": "Standard decks",
+   "title": "Frank Karsten's Gifts deck",
+   "main": [
+    [
+     1,
+     "da3e399f-6801-4e4d-9b1d-ba15fcfb7ee4",
+     "Kagemaro, First to Suffer"
+    ],
+    [
+     2,
+     "cf631c93-b7fb-4e4f-b405-3778c15b1117",
+     "Kokusho, the Evening Star"
+    ],
+    [
+     4,
+     "e3afc704-220f-498f-9eaa-0821b17dc24c",
+     "Sakura-Tribe Elder"
+    ],
+    [
+     4,
+     "5c2d0ead-8bfc-4ca7-9b38-2fc07af1c1d5",
+     "Yosei, the Morning Star"
+    ],
+    [
+     3,
+     "58aec411-167d-4709-8560-793eaaed62c5",
+     "Gifts Ungiven"
+    ],
+    [
+     3,
+     "3ea3c681-f0ad-45a2-bc25-2813efd8d560",
+     "Goryo's Vengeance"
+    ],
+    [
+     1,
+     "a82c3860-4dd6-4ffd-aa8f-ab8df687db6c",
+     "Last Gasp"
+    ],
+    [
+     1,
+     "9b271430-f53d-42d6-a547-2f286dd9bcb6",
+     "Putrefy"
+    ],
+    [
+     1,
+     "797155cd-faf4-4321-8629-c8c352392748",
+     "Reclaim"
+    ],
+    [
+     2,
+     "495e52e6-4c2b-4574-9474-eadbdcc8b4ac",
+     "Farseek"
+    ],
+    [
+     4,
+     "1593ea18-2f2f-4ab4-83fb-6ccc0bec8a90",
+     "Kodama's Reach"
+    ],
+    [
+     1,
+     "5b38fafb-3999-46dc-928b-1677625c1943",
+     "Recollect"
+    ],
+    [
+     4,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     3,
+     "13575cf9-65c1-4861-b21e-eb2155e07766",
+     "Sensei's Divining Top"
+    ],
+    [
+     3,
+     "dc0593c2-ccb4-4648-a592-c5bcd121dc72",
+     "Greater Good"
+    ],
+    [
+     3,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "5eb8b497-ec9a-4a89-ad29-1ec3ca82da7c",
+     "Brushland"
+    ],
+    [
+     1,
+     "03fe19bb-8e22-4030-8299-2ddd2d5a7eb2",
+     "Miren, the Moaning Well"
+    ],
+    [
+     1,
+     "3ad69bfb-2e51-4fe9-8d2f-7d071a4f1c69",
+     "Okina, Temple to the Grandfathers"
+    ],
+    [
+     2,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "008f2698-1721-45a3-8353-10f2f400dc8f",
+     "Shizo, Death's Storehouse"
+    ],
+    [
+     2,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     2,
+     "9e006a4b-8dde-4416-8cb4-8401562d0fd5",
+     "Tendo Ice Bridge"
+    ],
+    [
+     1,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "33528049-6ef7-4ace-89e1-b83993492193",
+     "Cranial Extraction"
+    ],
+    [
+     1,
+     "94f23a93-cd98-4ee7-9e62-9b7b49ace6fd",
+     "Death Denied"
+    ],
+    [
+     4,
+     "22ba474e-f6e6-450d-a4cf-0739f0b51079",
+     "Defense Grid"
+    ],
+    [
+     1,
+     "70e4025f-41de-4b47-a590-3c922dc1e209",
+     "Dosan the Falling Leaf"
+    ],
+    [
+     1,
+     "7ac433a7-c107-46de-b36b-d7419c9ec565",
+     "Hana Kami"
+    ],
+    [
+     1,
+     "e9022d1c-2f5c-4a1f-a44e-0e4f9651e729",
+     "Hideous Laughter"
+    ],
+    [
+     1,
+     "5d520476-740a-4005-801e-472b24fa6497",
+     "Ink-Eyes, Servant of Oni"
+    ],
+    [
+     1,
+     "a82c3860-4dd6-4ffd-aa8f-ab8df687db6c",
+     "Last Gasp"
+    ],
+    [
+     1,
+     "2df404eb-fbfb-4902-b52b-71225b898dd4",
+     "Loxodon Hierarch"
+    ],
+    [
+     1,
+     "3b96b8c3-b9c8-4712-a3b1-243a67cc013a",
+     "Meloku the Clouded Mirror"
+    ],
+    [
+     1,
+     "64ab6dfe-ed87-47ec-afd5-a7f2e7e6bbd2",
+     "Rending Vines"
+    ],
+    [
+     1,
+     "5f00dcc4-38e7-4dde-96d4-f8d4c08b334a",
+     "Soulless Revival"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2005_World_Championships/Standard_decks#Frank_Karsten",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Tomohiro Kaji",
+   "placing": 3,
+   "archetype": "GhaziGlare",
+   "format": "Standard decks",
+   "title": "Tomohiro Kaji's GhaziGlare deck",
+   "main": [
+    [
+     2,
+     "9277b680-a146-4d4f-9649-39cddafdb585",
+     "Arashi, the Sky Asunder"
+    ],
+    [
+     3,
+     "15d8f129-2518-45f4-9f34-a4fcd4d859af",
+     "Kodama of the North Tree"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "2df404eb-fbfb-4902-b52b-71225b898dd4",
+     "Loxodon Hierarch"
+    ],
+    [
+     4,
+     "8fbdca3a-7aa3-4b5a-98d7-9168856045ac",
+     "Selesnya Guildmage"
+    ],
+    [
+     4,
+     "8973bd99-20f8-4867-90ef-50392147ee1b",
+     "Wood Elves"
+    ],
+    [
+     2,
+     "5c2d0ead-8bfc-4ca7-9b38-2fc07af1c1d5",
+     "Yosei, the Morning Star"
+    ],
+    [
+     2,
+     "b63dad39-4dd5-4340-953e-b05df1a3c776",
+     "Congregation at Dawn"
+    ],
+    [
+     2,
+     "fc2e441c-bc0b-439f-af71-daba3b033381",
+     "Seed Spark"
+    ],
+    [
+     3,
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
+    ],
+    [
+     4,
+     "1da10d5c-36a8-473f-a5d4-782ad61d8057",
+     "Umezawa's Jitte"
+    ],
+    [
+     3,
+     "bcfc112e-0482-4616-8ca9-32338a37fa82",
+     "Glare of Subdual"
+    ],
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "5eb8b497-ec9a-4a89-ad29-1ec3ca82da7c",
+     "Brushland"
+    ],
+    [
+     1,
+     "3ad69bfb-2e51-4fe9-8d2f-7d071a4f1c69",
+     "Okina, Temple to the Grandfathers"
+    ],
+    [
+     4,
+     "00ef1c55-dea1-4564-bd57-66de86cba4df",
+     "Selesnya Sanctuary"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     4,
+     "88fb9e82-28b9-4275-a1e2-cb3a9bfda127",
+     "Vitu-Ghazi, the City-Tree"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "9277b680-a146-4d4f-9649-39cddafdb585",
+     "Arashi, the Sky Asunder"
+    ],
+    [
+     4,
+     "bddf5e9a-7c41-45a8-8fa1-18093c408e15",
+     "Carven Caryatid"
+    ],
+    [
+     3,
+     "dc0593c2-ccb4-4648-a592-c5bcd121dc72",
+     "Greater Good"
+    ],
+    [
+     1,
+     "d2aaf485-8c74-4a27-b80b-f600c20d8b9c",
+     "Hokori, Dust Drinker"
+    ],
+    [
+     2,
+     "bdb3ca68-ec1f-4e16-81cc-d23f8f52c728",
+     "Naturalize"
+    ],
+    [
+     1,
+     "463865bc-087e-477b-9e86-84e77f1ad931",
+     "Seedborn Muse"
+    ],
+    [
+     2,
+     "5c2d0ead-8bfc-4ca7-9b38-2fc07af1c1d5",
+     "Yosei, the Morning Star"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2005_World_Championships/Standard_decks#Tomohiro_Kaji",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Akira Asahara",
+   "placing": 4,
+   "archetype": "Epic Combo",
+   "format": "Standard decks",
+   "title": "Akira Asahara's Epic deck",
+   "main": [
+    [
+     4,
+     "192f3c8a-1120-4f7f-ae0f-fe9bde59cd08",
+     "Telling Time"
+    ],
+    [
+     1,
+     "f947808c-a1cc-41ea-9d06-e1279a0da527",
+     "Compulsive Research"
+    ],
+    [
+     4,
+     "d2045055-197c-436a-9874-199db5fe1c96",
+     "Enduring Ideal"
+    ],
+    [
+     4,
+     "05a039ad-1689-4d13-b393-6c1219583b5d",
+     "Sleight of Hand"
+    ],
+    [
+     4,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     4,
+     "41c84665-1f99-40ab-aaca-1188649eb263",
+     "Boros Signet"
+    ],
+    [
+     4,
+     "95560508-7ac9-4be9-8a3f-3c7d5b52807b",
+     "Fellwar Stone"
+    ],
+    [
+     3,
+     "d599a38c-7719-443e-bb59-55bd43a8fee6",
+     "Confiscate"
+    ],
+    [
+     4,
+     "2b2d76f5-4c9b-49dc-b202-68095e2d9b29",
+     "Faith's Fetters"
+    ],
+    [
+     3,
+     "7b389f2b-fddc-46fb-85d5-4470565323f3",
+     "Form of the Dragon"
+    ],
+    [
+     1,
+     "028bc726-0e86-4c53-9648-625153ae4b01",
+     "Ivory Mask"
+    ],
+    [
+     1,
+     "c6eaa147-3566-43a9-999a-d58b877496f5",
+     "Zur's Weirding"
+    ],
+    [
+     3,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "d5ad26cc-2bdb-46b7-b8bf-dd099d5fa09b",
+     "Adarkar Wastes"
+    ],
+    [
+     1,
+     "36937483-30cb-449a-8028-75017a124922",
+     "Boseiju, Who Shelters All"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     4,
+     "9e006a4b-8dde-4416-8cb4-8401562d0fd5",
+     "Tendo Ice Bridge"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "22ba474e-f6e6-450d-a4cf-0739f0b51079",
+     "Defense Grid"
+    ],
+    [
+     1,
+     "1da3a0c0-43f0-4feb-b20a-414b023e710c",
+     "Genju of the Realm"
+    ],
+    [
+     1,
+     "028bc726-0e86-4c53-9648-625153ae4b01",
+     "Ivory Mask"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     1,
+     "abd62af0-c17d-4f62-af15-9ea83037b990",
+     "Privileged Position"
+    ],
+    [
+     4,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2005_World_Championships/Standard_decks#Akira_Asahara",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Márcio Carvalho",
+   "placing": 5,
+   "archetype": "BUG Midrange",
+   "format": "Standard decks",
+   "title": "Márcio Carvalho's deck",
+   "main": [
+    [
+     3,
+     "0f8b97fe-3e5e-47c2-9a9d-7f77482aa159",
+     "Azami, Lady of Scrolls"
+    ],
+    [
+     1,
+     "5d520476-740a-4005-801e-472b24fa6497",
+     "Ink-Eyes, Servant of Oni"
+    ],
+    [
+     4,
+     "2b565791-1b94-4dad-a48d-be7fc2198e19",
+     "Jushi Apprentice // Tomoya the Revealer"
+    ],
+    [
+     1,
+     "521b1598-58c6-47a0-a7b3-021d70bf2b05",
+     "Keiga, the Tide Star"
+    ],
+    [
+     3,
+     "3b96b8c3-b9c8-4712-a3b1-243a67cc013a",
+     "Meloku the Clouded Mirror"
+    ],
+    [
+     3,
+     "dc4a4996-108a-4aac-850f-2d9f76403446",
+     "Boomerang"
+    ],
+    [
+     3,
+     "2912d93d-ed51-41ef-b64f-3cb6581c09e5",
+     "Disrupting Shoal"
+    ],
+    [
+     2,
+     "e9022d1c-2f5c-4a1f-a44e-0e4f9651e729",
+     "Hideous Laughter"
+    ],
+    [
+     4,
+     "c9db6b94-a7b1-4b93-b454-4dead8f85e34",
+     "Hinder"
+    ],
+    [
+     3,
+     "a82c3860-4dd6-4ffd-aa8f-ab8df687db6c",
+     "Last Gasp"
+    ],
+    [
+     3,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     3,
+     "bb27bfdf-fe8d-45bd-ad62-8118dce06eda",
+     "Rewind"
+    ],
+    [
+     2,
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "17784f90-89a1-47a5-83ef-ae60dfc30bd1",
+     "Minamo, School at Water's Edge"
+    ],
+    [
+     1,
+     "03fe19bb-8e22-4030-8299-2ddd2d5a7eb2",
+     "Miren, the Moaning Well"
+    ],
+    [
+     1,
+     "645fb11b-d684-4bec-8532-8fa97e8f7b28",
+     "Oboro, Palace in the Clouds"
+    ],
+    [
+     1,
+     "008f2698-1721-45a3-8353-10f2f400dc8f",
+     "Shizo, Death's Storehouse"
+    ],
+    [
+     4,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "36937483-30cb-449a-8028-75017a124922",
+     "Boseiju, Who Shelters All"
+    ],
+    [
+     2,
+     "64446130-46d0-4129-a718-ed6a04218100",
+     "Darkblast"
+    ],
+    [
+     1,
+     "e9022d1c-2f5c-4a1f-a44e-0e4f9651e729",
+     "Hideous Laughter"
+    ],
+    [
+     2,
+     "8038337b-aff9-49aa-800c-0e12d2688765",
+     "Overwhelming Intellect"
+    ],
+    [
+     3,
+     "676c4cfa-f929-43aa-95cc-df81a596c2a2",
+     "Persecute"
+    ],
+    [
+     1,
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
+    ],
+    [
+     4,
+     "9d86735c-12e5-457a-beb4-057ab220d18b",
+     "Threads of Disloyalty"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2005_World_Championships/Standard_decks#Márcio_Carvalho",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ding Leong",
+   "placing": 6,
+   "archetype": "BUG Midrange",
+   "format": "Standard decks",
+   "title": "Ding Leong's BUG deck",
+   "main": [
+    [
+     3,
+     "521b1598-58c6-47a0-a7b3-021d70bf2b05",
+     "Keiga, the Tide Star"
+    ],
+    [
+     4,
+     "15d8f129-2518-45f4-9f34-a4fcd4d859af",
+     "Kodama of the North Tree"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "3b96b8c3-b9c8-4712-a3b1-243a67cc013a",
+     "Meloku the Clouded Mirror"
+    ],
+    [
+     4,
+     "e3afc704-220f-498f-9eaa-0821b17dc24c",
+     "Sakura-Tribe Elder"
+    ],
+    [
+     4,
+     "8973bd99-20f8-4867-90ef-50392147ee1b",
+     "Wood Elves"
+    ],
+    [
+     4,
+     "c9db6b94-a7b1-4b93-b454-4dead8f85e34",
+     "Hinder"
+    ],
+    [
+     3,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     3,
+     "13575cf9-65c1-4861-b21e-eb2155e07766",
+     "Sensei's Divining Top"
+    ],
+    [
+     4,
+     "1da10d5c-36a8-473f-a5d4-782ad61d8057",
+     "Umezawa's Jitte"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "17784f90-89a1-47a5-83ef-ae60dfc30bd1",
+     "Minamo, School at Water's Edge"
+    ],
+    [
+     1,
+     "03fe19bb-8e22-4030-8299-2ddd2d5a7eb2",
+     "Miren, the Moaning Well"
+    ],
+    [
+     1,
+     "645fb11b-d684-4bec-8532-8fa97e8f7b28",
+     "Oboro, Palace in the Clouds"
+    ],
+    [
+     1,
+     "3ad69bfb-2e51-4fe9-8d2f-7d071a4f1c69",
+     "Okina, Temple to the Grandfathers"
+    ],
+    [
+     1,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "9e006a4b-8dde-4416-8cb4-8401562d0fd5",
+     "Tendo Ice Bridge"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "9277b680-a146-4d4f-9649-39cddafdb585",
+     "Arashi, the Sky Asunder"
+    ],
+    [
+     3,
+     "33528049-6ef7-4ace-89e1-b83993492193",
+     "Cranial Extraction"
+    ],
+    [
+     3,
+     "2b565791-1b94-4dad-a48d-be7fc2198e19",
+     "Jushi Apprentice // Tomoya the Revealer"
+    ],
+    [
+     3,
+     "bdb3ca68-ec1f-4e16-81cc-d23f8f52c728",
+     "Naturalize"
+    ],
+    [
+     4,
+     "9d86735c-12e5-457a-beb4-057ab220d18b",
+     "Threads of Disloyalty"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2005_World_Championships/Standard_decks#Ding_Leong",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ding Leong",
+   "placing": 6,
+   "archetype": "Boros Deck Wins",
+   "format": "Extended decks",
+   "title": "Ding Leong's Boros deck",
+   "main": [
+    [
+     4,
+     "582fdfbe-c5fe-45d0-b3ff-e66db5183725",
+     "Goblin Legionnaire"
+    ],
+    [
+     4,
+     "37445e06-88a1-4e2e-a432-383736c9b977",
+     "Grim Lavamancer"
+    ],
+    [
+     3,
+     "cfb756dd-6fe1-430a-8f04-8b10cac62a86",
+     "Isamaru, Hound of Konda"
+    ],
+    [
+     3,
+     "27ffa6e9-c161-4f53-8b41-7fae5f199f41",
+     "Kataki, War's Wage"
+    ],
+    [
+     4,
+     "60ba93eb-39e6-4af2-9c66-cd38f72daff2",
+     "Savannah Lions"
+    ],
+    [
+     3,
+     "aa7cd6e6-35a6-4c18-9d66-dc2a95206401",
+     "Silver Knight"
+    ],
+    [
+     3,
+     "e57d90ad-2f54-46ca-8237-aa383353a0de",
+     "Char"
+    ],
+    [
+     3,
+     "e48891e3-30a2-4fc8-a858-cec33c6e4ab5",
+     "Lava Dart"
+    ],
+    [
+     4,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     4,
+     "2f292253-64d3-4cf2-881f-a3eea4fda388",
+     "Magma Jet"
+    ],
+    [
+     4,
+     "7aa31280-12c3-479d-a6dd-f1c669043083",
+     "Firebolt"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     1,
+     "895a0e00-20a9-44f8-9215-66edcdf016b7",
+     "Eiganjo Castle"
+    ],
+    [
+     1,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     1,
+     "255b937f-c9c9-4ae9-815e-17418eba0602",
+     "Shinka, the Bloodsoaked Keep"
+    ],
+    [
+     2,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ],
+    [
+     3,
+     "6587a463-a108-4854-b6d1-944e89b8c8a4",
+     "Wooded Foothills"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "e937e0f5-ca35-4dce-9f05-8f2075731628",
+     "Kami of Ancient Law"
+    ],
+    [
+     3,
+     "fd8722e1-9c41-4037-ab7e-47e2aa9858a0",
+     "Paladin en-Vec"
+    ],
+    [
+     3,
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
+    ],
+    [
+     2,
+     "d06f0f7c-0270-44be-991a-a5ebbddb0900",
+     "Purge"
+    ],
+    [
+     1,
+     "aa7cd6e6-35a6-4c18-9d66-dc2a95206401",
+     "Silver Knight"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2005_World_Championships/Extended_decks#Ding_Leong",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Shuhei Nakamura",
+   "placing": 7,
+   "archetype": "GhaziGlare",
+   "format": "Standard decks",
+   "title": "Shuhei Nakamura's deck",
+   "main": [
+    [
+     3,
+     "9277b680-a146-4d4f-9649-39cddafdb585",
+     "Arashi, the Sky Asunder"
+    ],
+    [
+     3,
+     "15d8f129-2518-45f4-9f34-a4fcd4d859af",
+     "Kodama of the North Tree"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "2df404eb-fbfb-4902-b52b-71225b898dd4",
+     "Loxodon Hierarch"
+    ],
+    [
+     4,
+     "8fbdca3a-7aa3-4b5a-98d7-9168856045ac",
+     "Selesnya Guildmage"
+    ],
+    [
+     4,
+     "8973bd99-20f8-4867-90ef-50392147ee1b",
+     "Wood Elves"
+    ],
+    [
+     3,
+     "5c2d0ead-8bfc-4ca7-9b38-2fc07af1c1d5",
+     "Yosei, the Morning Star"
+    ],
+    [
+     1,
+     "b63dad39-4dd5-4340-953e-b05df1a3c776",
+     "Congregation at Dawn"
+    ],
+    [
+     2,
+     "fc2e441c-bc0b-439f-af71-daba3b033381",
+     "Seed Spark"
+    ],
+    [
+     3,
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
+    ],
+    [
+     3,
+     "1da10d5c-36a8-473f-a5d4-782ad61d8057",
+     "Umezawa's Jitte"
+    ],
+    [
+     3,
+     "bcfc112e-0482-4616-8ca9-32338a37fa82",
+     "Glare of Subdual"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "5eb8b497-ec9a-4a89-ad29-1ec3ca82da7c",
+     "Brushland"
+    ],
+    [
+     1,
+     "895a0e00-20a9-44f8-9215-66edcdf016b7",
+     "Eiganjo Castle"
+    ],
+    [
+     1,
+     "03fe19bb-8e22-4030-8299-2ddd2d5a7eb2",
+     "Miren, the Moaning Well"
+    ],
+    [
+     4,
+     "00ef1c55-dea1-4564-bd57-66de86cba4df",
+     "Selesnya Sanctuary"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     4,
+     "88fb9e82-28b9-4275-a1e2-cb3a9bfda127",
+     "Vitu-Ghazi, the City-Tree"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "2b2d76f5-4c9b-49dc-b202-68095e2d9b29",
+     "Faith's Fetters"
+    ],
+    [
+     3,
+     "dc0593c2-ccb4-4648-a592-c5bcd121dc72",
+     "Greater Good"
+    ],
+    [
+     2,
+     "d2aaf485-8c74-4a27-b80b-f600c20d8b9c",
+     "Hokori, Dust Drinker"
+    ],
+    [
+     1,
+     "15d8f129-2518-45f4-9f34-a4fcd4d859af",
+     "Kodama of the North Tree"
+    ],
+    [
+     2,
+     "bdb3ca68-ec1f-4e16-81cc-d23f8f52c728",
+     "Naturalize"
+    ],
+    [
+     1,
+     "fc2e441c-bc0b-439f-af71-daba3b033381",
+     "Seed Spark"
+    ],
+    [
+     3,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     1,
+     "5c2d0ead-8bfc-4ca7-9b38-2fc07af1c1d5",
+     "Yosei, the Morning Star"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2005_World_Championships/Standard_decks#Shuhei_Nakamura",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "André Coimbra",
+   "placing": 8,
+   "archetype": "BUG Midrange",
+   "format": "Standard decks",
+   "title": "André Coimbra's BUG deck",
+   "main": [
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "56c1a548-c80c-432b-bf92-d4ef6117b298",
+     "Dimir Cutpurse"
+    ],
+    [
+     4,
+     "20347559-95a9-4689-bb79-c5bb3809b719",
+     "Elves of Deep Shadow"
+    ],
+    [
+     4,
+     "759af941-f6a3-4726-91f2-9b1e4e55ea71",
+     "Hypnotic Specter"
+    ],
+    [
+     2,
+     "3b96b8c3-b9c8-4712-a3b1-243a67cc013a",
+     "Meloku the Clouded Mirror"
+    ],
+    [
+     4,
+     "1f3c2b00-0000-4ae1-9650-9553accac52e",
+     "Ninja of the Deep Hours"
+    ],
+    [
+     3,
+     "c9db6b94-a7b1-4b93-b454-4dead8f85e34",
+     "Hinder"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     3,
+     "9b271430-f53d-42d6-a547-2f286dd9bcb6",
+     "Putrefy"
+    ],
+    [
+     3,
+     "1da10d5c-36a8-473f-a5d4-782ad61d8057",
+     "Umezawa's Jitte"
+    ],
+    [
+     3,
+     "9d86735c-12e5-457a-beb4-057ab220d18b",
+     "Threads of Disloyalty"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "17784f90-89a1-47a5-83ef-ae60dfc30bd1",
+     "Minamo, School at Water's Edge"
+    ],
+    [
+     1,
+     "645fb11b-d684-4bec-8532-8fa97e8f7b28",
+     "Oboro, Palace in the Clouds"
+    ],
+    [
+     1,
+     "3ad69bfb-2e51-4fe9-8d2f-7d071a4f1c69",
+     "Okina, Temple to the Grandfathers"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "df2738fe-9cd1-4347-8808-105fcfde1190",
+     "Circle of Protection: Red"
+    ],
+    [
+     3,
+     "2b2d76f5-4c9b-49dc-b202-68095e2d9b29",
+     "Faith's Fetters"
+    ],
+    [
+     2,
+     "1593ea18-2f2f-4ab4-83fb-6ccc0bec8a90",
+     "Kodama's Reach"
+    ],
+    [
+     4,
+     "2df404eb-fbfb-4902-b52b-71225b898dd4",
+     "Loxodon Hierarch"
+    ],
+    [
+     4,
+     "e3afc704-220f-498f-9eaa-0821b17dc24c",
+     "Sakura-Tribe Elder"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2005_World_Championships/Standard_decks#André_Coimbra",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [
+  "John Pelcak",
+  "Antoine Ruel",
+  "Julien Nuijten",
+  "Werner Cloete",
+  "Gadiel Szleifer",
+  "Bernardo da Costa Cabral",
+  "Josh Ravitz",
+  "Pierre Canali",
+  "Javier Domínguez"
+ ],
+ "unresolved": [],
+ "fuzzy": {
+  "Blinkmouth Nexus": "Blinkmoth Nexus",
+  "Eigango Castle": "Eiganjo Castle",
+  "Zo-Zu the Punnisher": "Zo-Zu the Punisher"
+ }
+}

@@ -1,16 +1,22 @@
 <script>
-  import { href } from '../lib/router.svelte.js';
+  import { href, go } from '../lib/router.svelte.js';
   import { fmtDate } from '../lib/data.js';
+  import CardName from '../components/CardName.svelte';
   let { ix } = $props();
-  const covered = ix.events.filter((e) => e.covered);
+  const covered = ix.events.filter((e) => e.n_decks > 0);
   const eras = Object.entries(Object.groupBy(ix.events, (e) => e.year)).sort((a, b) => a[0] - b[0]);
   const topPlayers = [...ix.players].sort((a, b) => b.top8s.length - a.top8s.length).slice(0, 8);
-  const topCards = Object.entries(ix.cardDecks)
-    .map(([oid, ds]) => ({ oid, n: ds.filter((x) => !x.side && !x.d.lim).length }))
-    .filter((c) => !ix.cards[c.oid].t.startsWith('Basic'))
-    .sort((a, b) => b.n - a.n).slice(0, 8);
+  function randomDeck() {
+    const d = ix.decks[Math.floor(Math.random() * ix.decks.length)];
+    go(`event/${d.e}/deck/${d.i}`);
+  }
+  let mode = $state('constructed');
+  const topCards = $derived(Object.entries(ix.cardDecks)
+    .map(([oid, ds]) => ({ oid, n: ds.filter((x) => !x.side && x.d.lim === (mode === 'limited')).length }))
+    .filter((c) => c.n && !ix.cards[c.oid].t.startsWith('Basic'))
+    .sort((a, b) => b.n - a.n).slice(0, 8));
   const figures = [
-    [covered.length, 'events archived', `of ${ix.events.length} since 1996`],
+    [covered.length, 'events with decklists', `of ${ix.events.length} since 1996`],
     [ix.decks.length, 'Top 8 decklists', 'every one linked to its source'],
     [ix.players.length, 'Top 8 players', ''],
     [Object.keys(ix.cards).length, 'different cards played', ''],
@@ -19,12 +25,16 @@
 
 <section class="hero">
   <div>
-    <h1>Every Pro Tour Top 8, and the cards that were legal on the day.</h1>
+    <h1>Thirty years of the best Magic ever played, one Top 8 at a time.</h1>
     <p class="lede">
-      Pick a year on the dial above. Open any event to see its formats, banned list, bracket and the exact
-      deck each player brought. Archive coverage currently runs from the first Pro Tour in February 1996 through 1999.
+      Since the first Pro Tour in 1996, the game’s strongest players have shown up with an answer to the same
+      question: what is the best deck in this room? Spike Weaver keeps those answers, every Top 8 list card for card,
+      the bracket it fought through, and the pool of cards it was chosen from.
     </p>
-    <p><a class="cta" href={href('event/1998-pt-rome')}>Start with Combo Winter: PT Rome 1998</a></p>
+    <p class="actions">
+      <button class="cta" onclick={randomDeck}>Jump to a random deck</button>
+      <a class="quiet" href={href('about')}>Why this exists →</a>
+    </p>
   </div>
   <dl class="figures">
     {#each figures as [n, label, sub] (label)}
@@ -43,10 +53,17 @@
     </ol>
   </div>
   <div class="panel">
-    <h2>Most-played cards in constructed Top 8s</h2>
+    <div class="ph">
+      <h2>Most-played cards in Top 8s</h2>
+      <div class="seg" role="tablist" aria-label="Deck type">
+        {#each [['constructed', 'Constructed'], ['limited', 'Limited']] as [k, l] (k)}
+          <button role="tab" aria-selected={mode === k} class:on={mode === k} onclick={() => (mode = k)}>{l}</button>
+        {/each}
+      </div>
+    </div>
     <ol class="rank">
       {#each topCards as c (c.oid)}
-        <li><a href={href('card/' + c.oid)}>{ix.cards[c.oid].n}</a><span>{c.n} decks</span></li>
+        <li><span class="nm"><CardName {ix} oid={c.oid} name={ix.cards[c.oid].n} /></span><span>{c.n} decks</span></li>
       {/each}
     </ol>
   </div>
@@ -59,7 +76,7 @@
       <a class="y" href={href('year/' + y)}>{y}</a>
       <div class="evs">
         {#each evs as e (e.id)}
-          <a href={href(e.covered ? 'event/' + e.id : 'year/' + y)} class="chip" class:muted={!e.covered} title={fmtDate(e.date)}>{e.name}</a>
+          <a href={href(e.covered ? 'event/' + e.id : 'year/' + y)} class="chip" class:muted={!e.covered} title="{e.name}, {fmtDate(e.date)}">{e.name.replace(/^\d{4} /, "")}</a>
         {/each}
       </div>
     </div>
@@ -70,7 +87,10 @@
   .hero { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 40px; align-items: end; margin-bottom: 40px; }
   @media (max-width: 860px) { .hero { grid-template-columns: 1fr; } }
   .lede { font-size: 18px; max-width: 60ch; color: var(--muted); }
-  .cta { display: inline-block; background: var(--accent); color: var(--accent-ink); text-decoration: none; padding: 10px 18px; border-radius: 99px; font-weight: 600; }
+  .actions { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+  .quiet { color: var(--muted); text-decoration: none; }
+  .quiet:hover { color: var(--ink); }
+  .cta { border: 0; cursor: pointer; font: inherit; display: inline-block; background: var(--accent); color: var(--accent-ink); text-decoration: none; padding: 10px 18px; border-radius: 99px; font-weight: 600; }
   .figures { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; margin: 0; background: var(--line); border-radius: var(--radius); overflow: hidden; }
   .figures div { background: var(--panel); padding: 18px; }
   dt { font-size: 40px; font-weight: 700; line-height: 1; }
@@ -78,11 +98,17 @@
   .rank { margin: 12px 0 0; padding: 0; list-style: none; counter-reset: r; }
   .rank li { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--line); counter-increment: r; }
   .rank li::before { content: counter(r); color: var(--muted); width: 1.6em; }
-  .rank li a { flex: 1; text-decoration: none; }
+  .rank li a, .rank .nm { flex: 1; text-decoration: none; }
+  .ph { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .seg { display: inline-flex; background: var(--bg); border-radius: 99px; padding: 3px; }
+  .seg button { border: 0; background: none; padding: 5px 12px; border-radius: 99px; font-size: 13px; color: var(--muted); min-height: 32px; }
+  .seg button.on { background: var(--raise); color: var(--ink); box-shadow: 0 1px 2px rgb(0 0 0 / .12); font-weight: 600; }
   .rank li span { color: var(--muted); }
   .eras { margin-top: 40px; }
   .era { display: grid; grid-template-columns: 64px 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
   .y { font-weight: 600; text-decoration: none; }
   .evs { display: flex; flex-wrap: wrap; gap: 6px; }
-  .evs a { text-decoration: none; }
+  .evs a { text-decoration: none; transition: background .15s, color .15s, border-color .15s, transform .15s, box-shadow .15s; }
+  .evs a:hover { background: var(--ink); color: var(--bg); border-color: var(--ink); transform: translateY(-1px); box-shadow: 0 3px 10px rgb(0 0 0 / .12); }
+  .evs a.muted:hover { background: var(--raise); color: var(--ink); border-color: var(--accent); }
 </style>

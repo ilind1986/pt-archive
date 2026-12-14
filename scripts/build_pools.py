@@ -17,7 +17,9 @@ def part_for(deck, parts):
     for p in parts:
         if any(w in label for w in p.get("match", [])):
             return p
-    return parts[0] if len(parts) == 1 else None
+    if len(parts) == 1:
+        return parts[0]
+    return next((p for p in parts if p.get("default")), None)
 
 
 def main():
@@ -33,21 +35,26 @@ def main():
     for e in events:
         errs, warns = [], []
         parts = specs.get(e["id"])
-        if not parts:
-            errs.append("no format spec in data/event_formats.json")
+        dkp = D("data", "decks", e["id"] + ".json")
+        if not parts or not os.path.exists(dkp):
+            if not parts:
+                warns.append({"check": "no format spec (team event or unrecognised format label)"})
+            if not os.path.exists(dkp):
+                warns.append({"check": "no Top 8 data parsed"})
             report[e["id"]] = {"errors": errs, "warnings": warns}
-            n_err += 1
+            n_warn += len(warns)
             continue
+        auto = all(p.get("auto") for p in parts)
         pools = []
         for p in parts:
-            pool = L.pool(p, e["date"]) if p.get("sets", True) is not None or p["type"] in ("standard", "extended") else None
+            pool = L.pool(p, e["date"]) if L.sets_for(p, e["date"]) else None
             p["_pool"] = pool
             if pool:
                 pools.append({"label": p["label"], "type": p["type"], "sets": pool["sets"],
                               "legal": sorted(pool["legal"]), "banned": sorted(pool["banned"]),
                               "restricted": sorted(pool["restricted"])})
                 if p.get("page_banned") is not None:
-                    bn, _ = L.bans_at(p.get("ban_format") or p["type"], e["date"])
+                    bn, _ = L.bans_at(L.ban_format(p, e["date"]), e["date"])
                     in_sets = lambda n: L.r(n) in pool["legal"]  # ignore bans on cards rotated out anyway
                     bn = {n for n in bn if in_sets(n)}
                     page = {n for n in p["page_banned"] if in_sets(n)}
@@ -57,7 +64,7 @@ def main():
         with open(D("build", "pools", e["id"] + ".json"), "w") as f:
             json.dump(pools, f, separators=(",", ":"))
 
-        dk = json.load(open(D("data", "decks", e["id"] + ".json")))
+        dk = json.load(open(dkp))
         if len(dk["standings"]) < 8 and e.get("kind") != "team":
             warns.append({"check": f"only {len(dk['standings'])} Top 8 placings parsed"})
         have = {d["placing"] for d in dk["decks"]}
@@ -93,11 +100,15 @@ def main():
                 if res:
                     errs.append({"check": "restricted card with >1 copy", "deck": who, "cards": res})
                 over = sorted(L.cards[o]["name"] for o, q in counts.items()
-                              if q > 4 and L.cards[o]["name"] not in BASIC and not L.cards[o]["type"].startswith("Basic"))
+                              if q > 4 and L.cards[o]["name"] not in BASIC and not L.cards[o]["type"].startswith("Basic")
+                              and "any number of cards named" not in (L.cards[o]["text"] or ""))
                 if over:
                     errs.append({"check": "more than 4 copies", "deck": who, "cards": over})
                 if d["fidelity"] == "complete" and d["n_main"] < 60:
                     errs.append({"check": "complete deck under 60 cards", "deck": who})
+        if auto and errs:  # auto-derived formats are approximate: problems go to review, not the build gate
+            warns += [{**x, "check": "review (auto format): " + x["check"]} for x in errs]
+            errs = []
         report[e["id"]] = {"errors": errs, "warnings": warns}
         n_err += len(errs)
         n_warn += len(warns)

@@ -1,0 +1,1323 @@
+{
+ "event_id": "2003-pt-new-orleans",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Rickard Österberg"
+  },
+  {
+   "place": 2,
+   "player": "Gabriel Nassif"
+  },
+  {
+   "place": 3,
+   "player": "Yann Hamon"
+  },
+  {
+   "place": 4,
+   "player": "Masashi Oiso"
+  },
+  {
+   "place": 5,
+   "player": "Hans Joachim Höh"
+  },
+  {
+   "place": 6,
+   "player": "Eugene Harvey"
+  },
+  {
+   "place": 7,
+   "player": "Tomohiro Yokosuka"
+  },
+  {
+   "place": 8,
+   "player": "Nicolas Labarre"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Rickard Österberg",
+   "placing": 1,
+   "archetype": "George W. Bosh",
+   "format": "Extended",
+   "title": "Pro Tour New Orleans 2003: George W. Bosh",
+   "main": [
+    [
+     4,
+     "23467047-6dba-4498-b783-1ebc4f74b8c2",
+     "Ancient Tomb"
+    ],
+    [
+     3,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     4,
+     "f161111d-9747-47b3-bb10-3c8bded32e21",
+     "City of Traitors"
+    ],
+    [
+     2,
+     "f4819061-b0b5-48ab-af7b-6525c3d2eab7",
+     "Great Furnace"
+    ],
+    [
+     4,
+     "39451b4d-cd7a-40da-b457-cb51b609173f",
+     "Seat of the Synod"
+    ],
+    [
+     4,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     1,
+     "2fb6f65f-a0fb-4d45-be1b-d6405e61d47a",
+     "Bosh, Iron Golem"
+    ],
+    [
+     4,
+     "9fc28e1f-f4ea-4bf8-9442-a36dba3b3b29",
+     "Goblin Welder"
+    ],
+    [
+     1,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     4,
+     "9ed9accb-9f0c-40fa-aeea-2d1e1c9d1bd1",
+     "Metalworker"
+    ],
+    [
+     1,
+     "1c0d4f28-2494-45b0-acb8-921fee602c01",
+     "Pentavus"
+    ],
+    [
+     1,
+     "b148578c-c0bf-4785-b97c-4b6f83028008",
+     "Platinum Angel"
+    ],
+    [
+     2,
+     "2e03e44a-9fff-4490-859f-b42e89e8563a",
+     "Chromatic Sphere"
+    ],
+    [
+     1,
+     "6b8183bb-20c4-4d45-b944-508a6a874bb3",
+     "Citanul Flute"
+    ],
+    [
+     1,
+     "9a02a9a7-39d9-4763-85d3-747a0540b60b",
+     "Gilded Lotus"
+    ],
+    [
+     4,
+     "229d6627-1292-4ae1-8849-b0f956fa6540",
+     "Grim Monolith"
+    ],
+    [
+     3,
+     "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+     "Lightning Greaves"
+    ],
+    [
+     1,
+     "a806f4ee-f48a-46c3-8772-5aaabebe4c7e",
+     "Mindslaver"
+    ],
+    [
+     4,
+     "c4ea0931-43e0-4214-9e0b-213eee3a7e69",
+     "Tangle Wire"
+    ],
+    [
+     4,
+     "939e6f71-185e-41f2-9d54-72cce06f1dce",
+     "Thirst for Knowledge"
+    ],
+    [
+     4,
+     "254878f0-be90-4653-a395-0c41258fceaf",
+     "Tinker"
+    ],
+    [
+     3,
+     "09aeea91-b1dc-443f-a509-4758f052c0a7",
+     "Voltaic Key"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "a806f4ee-f48a-46c3-8772-5aaabebe4c7e",
+     "Mindslaver"
+    ],
+    [
+     3,
+     "22ba474e-f6e6-450d-a4cf-0739f0b51079",
+     "Defense Grid"
+    ],
+    [
+     1,
+     "2dda5011-aaa1-48d0-afa8-76998278ab75",
+     "Elf Replica"
+    ],
+    [
+     3,
+     "e04552f4-41c1-40f3-996e-de796c9967e4",
+     "Rack and Ruin"
+    ],
+    [
+     2,
+     "77953b7a-813e-45f5-ad7f-ab72a79a0112",
+     "Shattering Pulse"
+    ],
+    [
+     1,
+     "74f67dcf-5afb-45aa-8d4b-3cdb23f6f2a1",
+     "Triskelion"
+    ],
+    [
+     4,
+     "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
+     "Welding Jar"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9172&d=252476&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Gabriel Nassif",
+   "placing": 2,
+   "archetype": "Mana Severance/Charbelcher",
+   "format": "Extended",
+   "title": "Pro Tour New Orleans 2003: Mana Severance/Charbelcher",
+   "main": [
+    [
+     4,
+     "23467047-6dba-4498-b783-1ebc4f74b8c2",
+     "Ancient Tomb"
+    ],
+    [
+     4,
+     "f161111d-9747-47b3-bb10-3c8bded32e21",
+     "City of Traitors"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     2,
+     "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
+     "Chrome Mox"
+    ],
+    [
+     4,
+     "896ea218-3019-47e4-b0a0-2487335872bb",
+     "Force Spike"
+    ],
+    [
+     1,
+     "9a02a9a7-39d9-4763-85d3-747a0540b60b",
+     "Gilded Lotus"
+    ],
+    [
+     4,
+     "c9b1557b-70b1-44f2-9fc2-7aa0b035b187",
+     "Goblin Charbelcher"
+    ],
+    [
+     4,
+     "229d6627-1292-4ae1-8849-b0f956fa6540",
+     "Grim Monolith"
+    ],
+    [
+     4,
+     "34c66f52-dcbf-4d0a-bf7f-cb294bd93e9c",
+     "Mana Severance"
+    ],
+    [
+     1,
+     "a806f4ee-f48a-46c3-8772-5aaabebe4c7e",
+     "Mindslaver"
+    ],
+    [
+     4,
+     "fb81f95c-70f8-4eb7-8d15-15d0ae23ec03",
+     "Mystical Tutor"
+    ],
+    [
+     1,
+     "6e2a695d-305a-4bbe-b302-11fdc5c2a451",
+     "Rushing River"
+    ],
+    [
+     2,
+     "4c0a0448-b9d6-43a0-8549-64066dac63f0",
+     "Talisman of Dominance"
+    ],
+    [
+     3,
+     "00e35322-1a9a-41e3-9ce1-359c8eaa3bc7",
+     "Talisman of Progress"
+    ],
+    [
+     4,
+     "254878f0-be90-4653-a395-0c41258fceaf",
+     "Tinker"
+    ],
+    [
+     2,
+     "09aeea91-b1dc-443f-a509-4758f052c0a7",
+     "Voltaic Key"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "2167ac25-d042-4b48-b770-8b94acc1a965",
+     "Chain of Vapor"
+    ],
+    [
+     4,
+     "70a93d0f-9a02-4e60-a2b8-827fd2410604",
+     "Chill"
+    ],
+    [
+     2,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     1,
+     "dade5835-ccaf-45e3-b9a3-46017e0384b3",
+     "Ensnaring Bridge"
+    ],
+    [
+     1,
+     "b148578c-c0bf-4785-b97c-4b6f83028008",
+     "Platinum Angel"
+    ],
+    [
+     3,
+     "f9701c1f-66c7-4ac7-8106-074d6f557ad6",
+     "Quicksilver Dragon"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9172&d=252474&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Yann Hamon",
+   "placing": 3,
+   "archetype": "Mana Severance/Charbelcher",
+   "format": "Extended",
+   "title": "Pro Tour New Orleans 2003: Mana Severance/Charbelcher",
+   "main": [
+    [
+     4,
+     "23467047-6dba-4498-b783-1ebc4f74b8c2",
+     "Ancient Tomb"
+    ],
+    [
+     4,
+     "f161111d-9747-47b3-bb10-3c8bded32e21",
+     "City of Traitors"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     3,
+     "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
+     "Chrome Mox"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "c9b1557b-70b1-44f2-9fc2-7aa0b035b187",
+     "Goblin Charbelcher"
+    ],
+    [
+     4,
+     "229d6627-1292-4ae1-8849-b0f956fa6540",
+     "Grim Monolith"
+    ],
+    [
+     4,
+     "34c66f52-dcbf-4d0a-bf7f-cb294bd93e9c",
+     "Mana Severance"
+    ],
+    [
+     1,
+     "a806f4ee-f48a-46c3-8772-5aaabebe4c7e",
+     "Mindslaver"
+    ],
+    [
+     3,
+     "fb81f95c-70f8-4eb7-8d15-15d0ae23ec03",
+     "Mystical Tutor"
+    ],
+    [
+     1,
+     "6e2a695d-305a-4bbe-b302-11fdc5c2a451",
+     "Rushing River"
+    ],
+    [
+     4,
+     "4c0a0448-b9d6-43a0-8549-64066dac63f0",
+     "Talisman of Dominance"
+    ],
+    [
+     1,
+     "00e35322-1a9a-41e3-9ce1-359c8eaa3bc7",
+     "Talisman of Progress"
+    ],
+    [
+     1,
+     "a699c663-8131-4045-9265-a83e86609374",
+     "Thran Dynamo"
+    ],
+    [
+     4,
+     "254878f0-be90-4653-a395-0c41258fceaf",
+     "Tinker"
+    ],
+    [
+     4,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "70a93d0f-9a02-4e60-a2b8-827fd2410604",
+     "Chill"
+    ],
+    [
+     1,
+     "6225a704-430a-4f56-ad87-0e8d87f285f5",
+     "Cursed Totem"
+    ],
+    [
+     3,
+     "22ba474e-f6e6-450d-a4cf-0739f0b51079",
+     "Defense Grid"
+    ],
+    [
+     1,
+     "dc8210b4-8e17-4156-994b-e95e215e3e34",
+     "Engineered Plague"
+    ],
+    [
+     2,
+     "a7ebe748-c3de-402f-8a6e-236a6413c0f8",
+     "Lobotomy"
+    ],
+    [
+     1,
+     "b148578c-c0bf-4785-b97c-4b6f83028008",
+     "Platinum Angel"
+    ],
+    [
+     1,
+     "ea9709b6-4c37-4d5a-b04d-cd4c42e4f9dd",
+     "Propaganda"
+    ],
+    [
+     1,
+     "cd8ae9f2-edac-473a-8846-c08219e617c3",
+     "Steal Artifact"
+    ],
+    [
+     2,
+     "b3b00911-ece7-4484-bc36-f211ce72b6cc",
+     "Stifle"
+    ],
+    [
+     1,
+     "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
+     "Welding Jar"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9172&d=252472&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Masashi Oiso",
+   "placing": 4,
+   "archetype": "Tinker",
+   "format": "Extended",
+   "title": "Pro Tour New Orleans 2003: Tinker",
+   "main": [
+    [
+     3,
+     "23467047-6dba-4498-b783-1ebc4f74b8c2",
+     "Ancient Tomb"
+    ],
+    [
+     4,
+     "f161111d-9747-47b3-bb10-3c8bded32e21",
+     "City of Traitors"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ],
+    [
+     4,
+     "39451b4d-cd7a-40da-b457-cb51b609173f",
+     "Seat of the Synod"
+    ],
+    [
+     4,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     4,
+     "9ed9accb-9f0c-40fa-aeea-2d1e1c9d1bd1",
+     "Metalworker"
+    ],
+    [
+     4,
+     "229d6627-1292-4ae1-8849-b0f956fa6540",
+     "Grim Monolith"
+    ],
+    [
+     2,
+     "a806f4ee-f48a-46c3-8772-5aaabebe4c7e",
+     "Mindslaver"
+    ],
+    [
+     1,
+     "6b1552f2-df64-485a-8509-b1916edf19cf",
+     "Mishra's Helix"
+    ],
+    [
+     2,
+     "36c800cb-b1ca-4432-ad3c-4d8b90337f4c",
+     "Phyrexian Processor"
+    ],
+    [
+     3,
+     "0cc6d683-366f-4ae4-be60-20ad9621fdaf",
+     "Stroke of Genius"
+    ],
+    [
+     4,
+     "c4ea0931-43e0-4214-9e0b-213eee3a7e69",
+     "Tangle Wire"
+    ],
+    [
+     4,
+     "a699c663-8131-4045-9265-a83e86609374",
+     "Thran Dynamo"
+    ],
+    [
+     4,
+     "254878f0-be90-4653-a395-0c41258fceaf",
+     "Tinker"
+    ],
+    [
+     2,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ],
+    [
+     4,
+     "09aeea91-b1dc-443f-a509-4758f052c0a7",
+     "Voltaic Key"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "6b1552f2-df64-485a-8509-b1916edf19cf",
+     "Mishra's Helix"
+    ],
+    [
+     1,
+     "36c800cb-b1ca-4432-ad3c-4d8b90337f4c",
+     "Phyrexian Processor"
+    ],
+    [
+     1,
+     "0cc6d683-366f-4ae4-be60-20ad9621fdaf",
+     "Stroke of Genius"
+    ],
+    [
+     1,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ],
+    [
+     3,
+     "4b033a0a-c1ae-44d7-9662-72cbbfda024b",
+     "Aether Spellbomb"
+    ],
+    [
+     1,
+     "d4b10505-2b7a-4099-aacb-ff2359b24310",
+     "Planar Portal"
+    ],
+    [
+     1,
+     "c1ebe189-db71-47cd-a763-8cb8c305383a",
+     "Rejuvenation Chamber"
+    ],
+    [
+     3,
+     "b3b00911-ece7-4484-bc36-f211ce72b6cc",
+     "Stifle"
+    ],
+    [
+     3,
+     "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
+     "Welding Jar"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9172&d=252478&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Hans Joachim Höh",
+   "placing": 5,
+   "archetype": "Tinker",
+   "format": "Extended",
+   "title": "Pro Tour New Orleans 2003: Tinker",
+   "main": [
+    [
+     3,
+     "23467047-6dba-4498-b783-1ebc4f74b8c2",
+     "Ancient Tomb"
+    ],
+    [
+     4,
+     "f161111d-9747-47b3-bb10-3c8bded32e21",
+     "City of Traitors"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ],
+    [
+     4,
+     "39451b4d-cd7a-40da-b457-cb51b609173f",
+     "Seat of the Synod"
+    ],
+    [
+     4,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     1,
+     "2fb6f65f-a0fb-4d45-be1b-d6405e61d47a",
+     "Bosh, Iron Golem"
+    ],
+    [
+     3,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     4,
+     "9ed9accb-9f0c-40fa-aeea-2d1e1c9d1bd1",
+     "Metalworker"
+    ],
+    [
+     1,
+     "10403a8c-2534-421e-8809-5fc019623452",
+     "Damping Matrix"
+    ],
+    [
+     1,
+     "9a02a9a7-39d9-4763-85d3-747a0540b60b",
+     "Gilded Lotus"
+    ],
+    [
+     4,
+     "229d6627-1292-4ae1-8849-b0f956fa6540",
+     "Grim Monolith"
+    ],
+    [
+     1,
+     "a806f4ee-f48a-46c3-8772-5aaabebe4c7e",
+     "Mindslaver"
+    ],
+    [
+     1,
+     "fb81f95c-70f8-4eb7-8d15-15d0ae23ec03",
+     "Mystical Tutor"
+    ],
+    [
+     4,
+     "0cc6d683-366f-4ae4-be60-20ad9621fdaf",
+     "Stroke of Genius"
+    ],
+    [
+     4,
+     "c4ea0931-43e0-4214-9e0b-213eee3a7e69",
+     "Tangle Wire"
+    ],
+    [
+     3,
+     "a699c663-8131-4045-9265-a83e86609374",
+     "Thran Dynamo"
+    ],
+    [
+     4,
+     "254878f0-be90-4653-a395-0c41258fceaf",
+     "Tinker"
+    ],
+    [
+     2,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ],
+    [
+     1,
+     "ad75efdb-3e36-4253-be47-1df5a3cf8204",
+     "Urza's Blueprints"
+    ],
+    [
+     4,
+     "09aeea91-b1dc-443f-a509-4758f052c0a7",
+     "Voltaic Key"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "70a93d0f-9a02-4e60-a2b8-827fd2410604",
+     "Chill"
+    ],
+    [
+     1,
+     "f9269fda-e1e6-4e10-9a64-26e8c0f38b0c",
+     "Crumbling Sanctuary"
+    ],
+    [
+     3,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     1,
+     "d0a493af-551e-4475-af5d-ec4e080728cb",
+     "Myr Incubator"
+    ],
+    [
+     1,
+     "1c0d4f28-2494-45b0-acb8-921fee602c01",
+     "Pentavus"
+    ],
+    [
+     4,
+     "e04552f4-41c1-40f3-996e-de796c9967e4",
+     "Rack and Ruin"
+    ],
+    [
+     1,
+     "09c96077-3804-4f12-a613-5bebc5e0413f",
+     "Sphere of Resistance"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9172&d=252471&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Eugene Harvey",
+   "placing": 6,
+   "archetype": "Tinker",
+   "format": "Extended",
+   "title": "Pro Tour New Orleans 2003: Tinker",
+   "main": [
+    [
+     4,
+     "23467047-6dba-4498-b783-1ebc4f74b8c2",
+     "Ancient Tomb"
+    ],
+    [
+     3,
+     "f161111d-9747-47b3-bb10-3c8bded32e21",
+     "City of Traitors"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ],
+    [
+     4,
+     "39451b4d-cd7a-40da-b457-cb51b609173f",
+     "Seat of the Synod"
+    ],
+    [
+     2,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     4,
+     "9ed9accb-9f0c-40fa-aeea-2d1e1c9d1bd1",
+     "Metalworker"
+    ],
+    [
+     3,
+     "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
+     "Chalice of the Void"
+    ],
+    [
+     1,
+     "9a02a9a7-39d9-4763-85d3-747a0540b60b",
+     "Gilded Lotus"
+    ],
+    [
+     4,
+     "229d6627-1292-4ae1-8849-b0f956fa6540",
+     "Grim Monolith"
+    ],
+    [
+     1,
+     "a806f4ee-f48a-46c3-8772-5aaabebe4c7e",
+     "Mindslaver"
+    ],
+    [
+     1,
+     "6b1552f2-df64-485a-8509-b1916edf19cf",
+     "Mishra's Helix"
+    ],
+    [
+     1,
+     "d0a493af-551e-4475-af5d-ec4e080728cb",
+     "Myr Incubator"
+    ],
+    [
+     1,
+     "caab555c-7852-418a-bdc3-f908af7e0932",
+     "Phyrexian Colossus"
+    ],
+    [
+     3,
+     "0cc6d683-366f-4ae4-be60-20ad9621fdaf",
+     "Stroke of Genius"
+    ],
+    [
+     4,
+     "c4ea0931-43e0-4214-9e0b-213eee3a7e69",
+     "Tangle Wire"
+    ],
+    [
+     3,
+     "a699c663-8131-4045-9265-a83e86609374",
+     "Thran Dynamo"
+    ],
+    [
+     4,
+     "254878f0-be90-4653-a395-0c41258fceaf",
+     "Tinker"
+    ],
+    [
+     3,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ],
+    [
+     4,
+     "09aeea91-b1dc-443f-a509-4758f052c0a7",
+     "Voltaic Key"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     1,
+     "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
+     "Chalice of the Void"
+    ],
+    [
+     3,
+     "2167ac25-d042-4b48-b770-8b94acc1a965",
+     "Chain of Vapor"
+    ],
+    [
+     1,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     1,
+     "0cd5eef6-6830-4c6d-8578-2726900c39a5",
+     "Kill Switch"
+    ],
+    [
+     1,
+     "fb81f95c-70f8-4eb7-8d15-15d0ae23ec03",
+     "Mystical Tutor"
+    ],
+    [
+     1,
+     "2fd61c9f-44d2-48d7-a271-8e4208407cca",
+     "Oblivion Stone"
+    ],
+    [
+     4,
+     "ea9709b6-4c37-4d5a-b04d-cd4c42e4f9dd",
+     "Propaganda"
+    ],
+    [
+     1,
+     "74f67dcf-5afb-45aa-8d4b-3cdb23f6f2a1",
+     "Triskelion"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9172&d=252473&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Tomohiro Yokosuka",
+   "placing": 7,
+   "archetype": "Psychatog",
+   "format": "Extended",
+   "title": "Pro Tour New Orleans 2003: Psychatog",
+   "main": [
+    [
+     1,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     1,
+     "4869a530-757f-4364-8d8e-4dc8001f433c",
+     "Darkwater Catacombs"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     4,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     1,
+     "f5c38c01-4a40-469f-91a0-7479daf4e8e7",
+     "Sulfurous Springs"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     2,
+     "d7c4da85-d1a5-4a27-812d-65d8ee1494dd",
+     "Psychatog"
+    ],
+    [
+     4,
+     "1ca25379-d194-4670-a7bf-525ad11cf436",
+     "Accumulated Knowledge"
+    ],
+    [
+     2,
+     "dc4a4996-108a-4aac-850f-2d9f76403446",
+     "Boomerang"
+    ],
+    [
+     2,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     4,
+     "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
+     "Chrome Mox"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     3,
+     "bdf80a55-b524-4d17-9be8-a0005403a0e7",
+     "Cunning Wish"
+    ],
+    [
+     3,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     4,
+     "ae92942b-919c-4ea9-b693-85fcef765d5a",
+     "Fire // Ice"
+    ],
+    [
+     2,
+     "3c9faba7-f2d3-4978-be94-020dc8003dc0",
+     "Intuition"
+    ],
+    [
+     4,
+     "ddd649f4-dbaf-48ec-8ff7-95581257772d",
+     "Isochron Scepter"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     1,
+     "59b02ca7-e7bd-4820-ac32-87ea1a8c64c0",
+     "Corpse Dance"
+    ],
+    [
+     1,
+     "058917c1-21ab-488a-9f9c-591c55f3c596",
+     "Diabolic Edict"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     3,
+     "dc8210b4-8e17-4156-994b-e95e215e3e34",
+     "Engineered Plague"
+    ],
+    [
+     1,
+     "26d3a818-7faf-443a-a6bd-9773edaedf17",
+     "Orim's Chant"
+    ],
+    [
+     2,
+     "e04552f4-41c1-40f3-996e-de796c9967e4",
+     "Rack and Ruin"
+    ],
+    [
+     1,
+     "77953b7a-813e-45f5-ad7f-ab72a79a0112",
+     "Shattering Pulse"
+    ],
+    [
+     1,
+     "b3b00911-ece7-4484-bc36-f211ce72b6cc",
+     "Stifle"
+    ],
+    [
+     1,
+     "4e0de4d9-7a30-4a2b-94ba-8239baad2a0a",
+     "Tsabo's Decree"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9172&d=252475&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Nicolas Labarre",
+   "placing": 8,
+   "archetype": "Mana Severance/Charbelcher",
+   "format": "Extended",
+   "title": "Pro Tour New Orleans 2003: Mana Severance/Charbelcher",
+   "main": [
+    [
+     4,
+     "23467047-6dba-4498-b783-1ebc4f74b8c2",
+     "Ancient Tomb"
+    ],
+    [
+     4,
+     "f161111d-9747-47b3-bb10-3c8bded32e21",
+     "City of Traitors"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     3,
+     "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
+     "Chrome Mox"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "c9b1557b-70b1-44f2-9fc2-7aa0b035b187",
+     "Goblin Charbelcher"
+    ],
+    [
+     4,
+     "229d6627-1292-4ae1-8849-b0f956fa6540",
+     "Grim Monolith"
+    ],
+    [
+     4,
+     "34c66f52-dcbf-4d0a-bf7f-cb294bd93e9c",
+     "Mana Severance"
+    ],
+    [
+     1,
+     "a806f4ee-f48a-46c3-8772-5aaabebe4c7e",
+     "Mindslaver"
+    ],
+    [
+     3,
+     "fb81f95c-70f8-4eb7-8d15-15d0ae23ec03",
+     "Mystical Tutor"
+    ],
+    [
+     1,
+     "6e2a695d-305a-4bbe-b302-11fdc5c2a451",
+     "Rushing River"
+    ],
+    [
+     4,
+     "4c0a0448-b9d6-43a0-8549-64066dac63f0",
+     "Talisman of Dominance"
+    ],
+    [
+     1,
+     "00e35322-1a9a-41e3-9ce1-359c8eaa3bc7",
+     "Talisman of Progress"
+    ],
+    [
+     1,
+     "a699c663-8131-4045-9265-a83e86609374",
+     "Thran Dynamo"
+    ],
+    [
+     4,
+     "254878f0-be90-4653-a395-0c41258fceaf",
+     "Tinker"
+    ],
+    [
+     4,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "70a93d0f-9a02-4e60-a2b8-827fd2410604",
+     "Chill"
+    ],
+    [
+     1,
+     "6225a704-430a-4f56-ad87-0e8d87f285f5",
+     "Cursed Totem"
+    ],
+    [
+     3,
+     "22ba474e-f6e6-450d-a4cf-0739f0b51079",
+     "Defense Grid"
+    ],
+    [
+     1,
+     "dc8210b4-8e17-4156-994b-e95e215e3e34",
+     "Engineered Plague"
+    ],
+    [
+     2,
+     "a7ebe748-c3de-402f-8a6e-236a6413c0f8",
+     "Lobotomy"
+    ],
+    [
+     1,
+     "b148578c-c0bf-4785-b97c-4b6f83028008",
+     "Platinum Angel"
+    ],
+    [
+     1,
+     "ea9709b6-4c37-4d5a-b04d-cd4c42e4f9dd",
+     "Propaganda"
+    ],
+    [
+     1,
+     "cd8ae9f2-edac-473a-8846-c08219e617c3",
+     "Steal Artifact"
+    ],
+    [
+     2,
+     "b3b00911-ece7-4484-bc36-f211ce72b6cc",
+     "Stifle"
+    ],
+    [
+     1,
+     "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
+     "Welding Jar"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9172&d=252477&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

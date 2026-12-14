@@ -1,0 +1,1150 @@
+{
+ "event_id": "2000-pt-chicago",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Kai Budde",
+   "archetype": "Green White Rebels",
+   "refs": [
+    {
+     "page": "2000 Pro Tour Chicago/Decks",
+     "anchor": "Kai Budde",
+     "label": "Green White Rebels"
+    }
+   ]
+  },
+  {
+   "place": 2,
+   "player": "Kamiel Cornelissen",
+   "archetype": "Counter-Rebels",
+   "refs": [
+    {
+     "page": "2000 Pro Tour Chicago/Decks",
+     "anchor": "Kamiel Cornelissen",
+     "label": "Counter-Rebels"
+    }
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Brian Kibler",
+   "archetype": "Red Green White Aggro",
+   "refs": [
+    {
+     "page": "2000 Pro Tour Chicago/Decks",
+     "anchor": "Brian Kibler",
+     "label": "Red Green White Aggro"
+    }
+   ]
+  },
+  {
+   "place": 4,
+   "player": "Rob Dougherty",
+   "archetype": "Red Green Fires",
+   "refs": [
+    {
+     "page": "2000 Pro Tour Chicago/Decks",
+     "anchor": "Rob Dougherty",
+     "label": "Red Green Fires"
+    }
+   ]
+  },
+  {
+   "place": 5,
+   "player": "Jon Finkel",
+   "archetype": "Red Green White Fires",
+   "refs": [
+    {
+     "page": "2000 Pro Tour Chicago/Decks",
+     "anchor": "Jon Finkel",
+     "label": "Red Green White Fires"
+    }
+   ]
+  },
+  {
+   "place": 6,
+   "player": "Michael Pustilnik",
+   "archetype": "Red Green White Fires",
+   "refs": [
+    {
+     "page": "2000 Pro Tour Chicago/Decks",
+     "anchor": "Michael Pustilnik",
+     "label": "Red Green White Fires"
+    }
+   ]
+  },
+  {
+   "place": 7,
+   "player": "Zvi Mowshowitz",
+   "archetype": "Red Green Fires",
+   "refs": [
+    {
+     "page": "2000 Pro Tour Chicago/Decks",
+     "anchor": "Zvi Mowshowitz",
+     "label": "Red Green Fires"
+    }
+   ]
+  },
+  {
+   "place": 8,
+   "player": "Jay Elarar",
+   "archetype": "Blue Skies",
+   "refs": [
+    {
+     "page": "2000 Pro Tour Chicago/Decks",
+     "anchor": "Jay Elarar",
+     "label": "Blue Skies"
+    }
+   ]
+  }
+ ],
+ "decks": [
+  {
+   "player": "Kai Budde",
+   "placing": 1,
+   "archetype": "Green White Rebels",
+   "format": "Decks",
+   "title": "Kai Budde's Rebel deck",
+   "main": [
+    [
+     2,
+     "dc206e6a-e447-48d4-a91a-7c746320e2b4",
+     "Defiant Falcon"
+    ],
+    [
+     2,
+     "680766e2-637b-40bc-a15f-0b4dc55bd619",
+     "Defiant Vanguard"
+    ],
+    [
+     4,
+     "6c3847b6-9bfb-49b5-8f1a-bdb40e6900f1",
+     "Lin Sivvi, Defiant Hero"
+    ],
+    [
+     3,
+     "51531db1-ba59-4ccc-9a91-54de2887fc8b",
+     "Longbow Archer"
+    ],
+    [
+     4,
+     "9b0a14b9-977d-4e25-a519-eaddb0f94b6a",
+     "Ramosian Sergeant"
+    ],
+    [
+     2,
+     "52fcc5b6-6ada-457f-be76-fa674c74b4fd",
+     "Ramosian Sky Marshal"
+    ],
+    [
+     1,
+     "85ef10fd-4a48-4a37-baad-f663fb5439e0",
+     "Rebel Informer"
+    ],
+    [
+     3,
+     "0c3b3c04-017d-4741-90c8-4b6c0bd46e49",
+     "Steadfast Guard"
+    ],
+    [
+     1,
+     "cbe5c74b-1006-4c63-8b46-e06b61e6fe02",
+     "Thermal Glider"
+    ],
+    [
+     4,
+     "4744b086-fea2-4992-bfef-68c58cdf9cf0",
+     "Wax // Wane"
+    ],
+    [
+     4,
+     "78b364b7-d180-484c-a1d9-9d7a4e8abb57",
+     "Chimeric Idol"
+    ],
+    [
+     4,
+     "0accfb04-bc8b-4cab-997a-2337ac42db8f",
+     "Parallax Wave"
+    ],
+    [
+     16,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "5eb8b497-ec9a-4a89-ad29-1ec3ca82da7c",
+     "Brushland"
+    ],
+    [
+     2,
+     "d3df7128-31dd-4d71-90be-87e2e9ff51b4",
+     "Dust Bowl"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "c9ed8b01-959a-47d6-891e-0abbdccf6e4f",
+     "Armageddon"
+    ],
+    [
+     1,
+     "680766e2-637b-40bc-a15f-0b4dc55bd619",
+     "Defiant Vanguard"
+    ],
+    [
+     1,
+     "8656d9c1-d890-4473-9da8-7ec339d7d546",
+     "Lightbringer"
+    ],
+    [
+     3,
+     "cd170b1c-879b-414e-9f0e-5e7fb099e7bb",
+     "Mageta the Lion"
+    ],
+    [
+     3,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ],
+    [
+     3,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_Pro_Tour_Chicago/Decks#Kai_Budde",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Kamiel Cornelissen",
+   "placing": 2,
+   "archetype": "Counter-Rebels",
+   "format": "Decks",
+   "title": "Kamiel Cornelissen's Counter-Rebel deck",
+   "main": [
+    [
+     2,
+     "dc206e6a-e447-48d4-a91a-7c746320e2b4",
+     "Defiant Falcon"
+    ],
+    [
+     2,
+     "680766e2-637b-40bc-a15f-0b4dc55bd619",
+     "Defiant Vanguard"
+    ],
+    [
+     1,
+     "e1a48505-acbe-4eb4-8e83-3c76cf7a8829",
+     "Jhovall Queen"
+    ],
+    [
+     2,
+     "6c3847b6-9bfb-49b5-8f1a-bdb40e6900f1",
+     "Lin Sivvi, Defiant Hero"
+    ],
+    [
+     4,
+     "9b0a14b9-977d-4e25-a519-eaddb0f94b6a",
+     "Ramosian Sergeant"
+    ],
+    [
+     1,
+     "52fcc5b6-6ada-457f-be76-fa674c74b4fd",
+     "Ramosian Sky Marshal"
+    ],
+    [
+     1,
+     "85ef10fd-4a48-4a37-baad-f663fb5439e0",
+     "Rebel Informer"
+    ],
+    [
+     4,
+     "132ca99a-a3c7-4ed6-b4d0-0edcd7140ca2",
+     "Absorb"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "300cba5a-adbb-4852-be06-ac00d9d6fd37",
+     "Dismantling Blow"
+    ],
+    [
+     1,
+     "77db8db4-9fe4-478e-b919-5348b0b87b0d",
+     "Dominate"
+    ],
+    [
+     2,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     1,
+     "d69aa624-23d1-406a-b7e0-9140a6f57929",
+     "Rout"
+    ],
+    [
+     2,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     8,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     10,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "d5ad26cc-2bdb-46b7-b8bf-dd099d5fa09b",
+     "Adarkar Wastes"
+    ],
+    [
+     4,
+     "f0367926-4380-4d22-8cb8-46c2076f102a",
+     "Coastal Tower"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "41b0f347-1398-4778-bf3f-4007d8a77162",
+     "Circle of Protection: Green"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "77db8db4-9fe4-478e-b919-5348b0b87b0d",
+     "Dominate"
+    ],
+    [
+     2,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     2,
+     "cd170b1c-879b-414e-9f0e-5e7fb099e7bb",
+     "Mageta the Lion"
+    ],
+    [
+     3,
+     "d95f1797-56f9-41be-a5fe-8398961f4b8b",
+     "Prohibit"
+    ],
+    [
+     1,
+     "d69aa624-23d1-406a-b7e0-9140a6f57929",
+     "Rout"
+    ],
+    [
+     1,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_Pro_Tour_Chicago/Decks#Kamiel_Cornelissen",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Brian Kibler",
+   "placing": 3,
+   "archetype": "Red Green White Aggro",
+   "format": "Decks",
+   "title": "The Dragonmaster's ''GRW Armageddon'' deck",
+   "main": [
+    [
+     4,
+     "8e1d3722-9bd1-4ab7-b4a5-9265fca3aba9",
+     "Ancient Hydra"
+    ],
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "d6ee8bd6-0207-46ee-9892-c1d1b23b934e",
+     "Blastoderm"
+    ],
+    [
+     3,
+     "495e08a8-e654-4a0b-a25f-1e344ae2a0fa",
+     "Jade Leech"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     2,
+     "97e5d788-2dd3-4c8e-9ab6-f4ea9c7a9a3d",
+     "Rith, the Awakener"
+    ],
+    [
+     4,
+     "86187aed-77ce-4b2d-aab0-0a8f807a9451",
+     "River Boa"
+    ],
+    [
+     3,
+     "4744b086-fea2-4992-bfef-68c58cdf9cf0",
+     "Wax // Wane"
+    ],
+    [
+     4,
+     "c9ed8b01-959a-47d6-891e-0abbdccf6e4f",
+     "Armageddon"
+    ],
+    [
+     4,
+     "78b364b7-d180-484c-a1d9-9d7a4e8abb57",
+     "Chimeric Idol"
+    ],
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "5eb8b497-ec9a-4a89-ad29-1ec3ca82da7c",
+     "Brushland"
+    ],
+    [
+     4,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     4,
+     "bd912666-f37f-4767-af6f-9e6d0fcccacf",
+     "Karplusan Forest"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "15397a59-70a8-441f-abf7-230405a1602b",
+     "Armadillo Cloak"
+    ],
+    [
+     2,
+     "c281f436-8c77-48f7-b31c-d40cd7f9ed6a",
+     "Flashfires"
+    ],
+    [
+     3,
+     "82c583ab-8158-4074-a3ff-b7a05ecc8ab1",
+     "Kavu Chameleon"
+    ],
+    [
+     1,
+     "47496941-8007-45a0-a981-76c683cbddc1",
+     "Obliterate"
+    ],
+    [
+     2,
+     "128e201a-f520-4917-a1a4-2f3836f1f92d",
+     "Simoon"
+    ],
+    [
+     3,
+     "4e0de4d9-7a30-4a2b-94ba-8239baad2a0a",
+     "Tsabo's Decree"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_Pro_Tour_Chicago/Decks#Brian_Kibler",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Rob Dougherty",
+   "placing": 4,
+   "archetype": "Red Green Fires",
+   "format": "Decks",
+   "title": "Rob Dougherty's Fires deck",
+   "main": [
+    [
+     1,
+     "8e1d3722-9bd1-4ab7-b4a5-9265fca3aba9",
+     "Ancient Hydra"
+    ],
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "d6ee8bd6-0207-46ee-9892-c1d1b23b934e",
+     "Blastoderm"
+    ],
+    [
+     2,
+     "495e08a8-e654-4a0b-a25f-1e344ae2a0fa",
+     "Jade Leech"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "86187aed-77ce-4b2d-aab0-0a8f807a9451",
+     "River Boa"
+    ],
+    [
+     4,
+     "f6d371e6-e25e-4820-8cf7-f692a4d9be11",
+     "Rhystic Lightning"
+    ],
+    [
+     2,
+     "9a40614b-50a3-422c-849e-53c8b7d3d204",
+     "Earthquake"
+    ],
+    [
+     4,
+     "78b364b7-d180-484c-a1d9-9d7a4e8abb57",
+     "Chimeric Idol"
+    ],
+    [
+     4,
+     "e23d6f3b-0e18-423b-943b-15db7837255b",
+     "Fires of Yavimaya"
+    ],
+    [
+     4,
+     "7b31ecf8-5266-4376-ace0-8b873706c4ea",
+     "Saproling Burst"
+    ],
+    [
+     5,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     11,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "bd912666-f37f-4767-af6f-9e6d0fcccacf",
+     "Karplusan Forest"
+    ],
+    [
+     3,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "c70ae479-0bd1-481c-885f-16bfa096cf58",
+     "Calming Verse"
+    ],
+    [
+     2,
+     "9a40614b-50a3-422c-849e-53c8b7d3d204",
+     "Earthquake"
+    ],
+    [
+     2,
+     "c281f436-8c77-48f7-b31c-d40cd7f9ed6a",
+     "Flashfires"
+    ],
+    [
+     2,
+     "9c021685-4017-49c7-9f58-2ae0243361a0",
+     "Hurricane"
+    ],
+    [
+     4,
+     "82c583ab-8158-4074-a3ff-b7a05ecc8ab1",
+     "Kavu Chameleon"
+    ],
+    [
+     3,
+     "f627e125-15af-4e53-b34e-82b60e4ec87b",
+     "Tangle"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_Pro_Tour_Chicago/Decks#Rob_Dougherty",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jon Finkel",
+   "placing": 5,
+   "archetype": "Red Green White Fires",
+   "format": "Decks",
+   "title": "Jon Finkel's Fires deck",
+   "main": [
+    [
+     2,
+     "8e1d3722-9bd1-4ab7-b4a5-9265fca3aba9",
+     "Ancient Hydra"
+    ],
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "d6ee8bd6-0207-46ee-9892-c1d1b23b934e",
+     "Blastoderm"
+    ],
+    [
+     2,
+     "82c583ab-8158-4074-a3ff-b7a05ecc8ab1",
+     "Kavu Chameleon"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     1,
+     "97e5d788-2dd3-4c8e-9ab6-f4ea9c7a9a3d",
+     "Rith, the Awakener"
+    ],
+    [
+     3,
+     "86187aed-77ce-4b2d-aab0-0a8f807a9451",
+     "River Boa"
+    ],
+    [
+     3,
+     "363f8c66-fe0c-44b9-987d-1d160e3f9c54",
+     "Urza's Rage"
+    ],
+    [
+     2,
+     "4744b086-fea2-4992-bfef-68c58cdf9cf0",
+     "Wax // Wane"
+    ],
+    [
+     4,
+     "78b364b7-d180-484c-a1d9-9d7a4e8abb57",
+     "Chimeric Idol"
+    ],
+    [
+     4,
+     "e23d6f3b-0e18-423b-943b-15db7837255b",
+     "Fires of Yavimaya"
+    ],
+    [
+     4,
+     "7b31ecf8-5266-4376-ace0-8b873706c4ea",
+     "Saproling Burst"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "5eb8b497-ec9a-4a89-ad29-1ec3ca82da7c",
+     "Brushland"
+    ],
+    [
+     2,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     4,
+     "bd912666-f37f-4767-af6f-9e6d0fcccacf",
+     "Karplusan Forest"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "19bb51dd-2b93-45f0-927d-bbafddadd0a3",
+     "Aura Mutation"
+    ],
+    [
+     3,
+     "9a40614b-50a3-422c-849e-53c8b7d3d204",
+     "Earthquake"
+    ],
+    [
+     2,
+     "c281f436-8c77-48f7-b31c-d40cd7f9ed6a",
+     "Flashfires"
+    ],
+    [
+     2,
+     "9c021685-4017-49c7-9f58-2ae0243361a0",
+     "Hurricane"
+    ],
+    [
+     1,
+     "82c583ab-8158-4074-a3ff-b7a05ecc8ab1",
+     "Kavu Chameleon"
+    ],
+    [
+     2,
+     "47496941-8007-45a0-a981-76c683cbddc1",
+     "Obliterate"
+    ],
+    [
+     1,
+     "97e5d788-2dd3-4c8e-9ab6-f4ea9c7a9a3d",
+     "Rith, the Awakener"
+    ],
+    [
+     2,
+     "f627e125-15af-4e53-b34e-82b60e4ec87b",
+     "Tangle"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_Pro_Tour_Chicago/Decks#Jon_Finkel",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Michael Pustilnik",
+   "placing": 6,
+   "archetype": "Red Green White Fires",
+   "format": "Decks",
+   "title": "Michael Pustilnik's Fires deck",
+   "main": [
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "d6ee8bd6-0207-46ee-9892-c1d1b23b934e",
+     "Blastoderm"
+    ],
+    [
+     3,
+     "df166d0e-f944-404d-83b9-8cf53e220774",
+     "Kavu Titan"
+    ],
+    [
+     3,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "86187aed-77ce-4b2d-aab0-0a8f807a9451",
+     "River Boa"
+    ],
+    [
+     3,
+     "9a40614b-50a3-422c-849e-53c8b7d3d204",
+     "Earthquake"
+    ],
+    [
+     3,
+     "c15ae9d8-b423-4628-ad88-3f44515e0c77",
+     "Ghitu Fire"
+    ],
+    [
+     4,
+     "78b364b7-d180-484c-a1d9-9d7a4e8abb57",
+     "Chimeric Idol"
+    ],
+    [
+     3,
+     "19bb51dd-2b93-45f0-927d-bbafddadd0a3",
+     "Aura Mutation"
+    ],
+    [
+     3,
+     "e23d6f3b-0e18-423b-943b-15db7837255b",
+     "Fires of Yavimaya"
+    ],
+    [
+     4,
+     "7b31ecf8-5266-4376-ace0-8b873706c4ea",
+     "Saproling Burst"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "5eb8b497-ec9a-4a89-ad29-1ec3ca82da7c",
+     "Brushland"
+    ],
+    [
+     1,
+     "cade8b94-2998-4d23-87bb-9fbdddd19dea",
+     "Elfhame Palace"
+    ],
+    [
+     4,
+     "bd912666-f37f-4767-af6f-9e6d0fcccacf",
+     "Karplusan Forest"
+    ],
+    [
+     2,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ],
+    [
+     1,
+     "9b64c0f4-b917-4a0d-b033-30ab71aab807",
+     "Shivan Oasis"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "877c34ca-6eff-42ce-b4d7-8a2071d0290a",
+     "Blood Oath"
+    ],
+    [
+     4,
+     "3a51485b-31b2-4fa5-824a-a919f9d28ca8",
+     "Boil"
+    ],
+    [
+     1,
+     "9a40614b-50a3-422c-849e-53c8b7d3d204",
+     "Earthquake"
+    ],
+    [
+     3,
+     "c281f436-8c77-48f7-b31c-d40cd7f9ed6a",
+     "Flashfires"
+    ],
+    [
+     1,
+     "fba1329d-d8bf-4c5e-9cf1-5410a42f732e",
+     "Lumbering Satyr"
+    ],
+    [
+     4,
+     "128e201a-f520-4917-a1a4-2f3836f1f92d",
+     "Simoon"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_Pro_Tour_Chicago/Decks#Michael_Pustilnik",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Zvi Mowshowitz",
+   "placing": 7,
+   "archetype": "Red Green Fires",
+   "format": "Decks",
+   "title": "Zvi Mowshowitz's Fires deck",
+   "main": [
+    [
+     4,
+     "d6ee8bd6-0207-46ee-9892-c1d1b23b934e",
+     "Blastoderm"
+    ],
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     3,
+     "495e08a8-e654-4a0b-a25f-1e344ae2a0fa",
+     "Jade Leech"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     3,
+     "a4fa3052-d1ec-4442-a832-15ba36c500ee",
+     "Two-Headed Dragon"
+    ],
+    [
+     4,
+     "fcdeb83f-531c-4087-9254-7f19eb065f00",
+     "Assault // Battery"
+    ],
+    [
+     1,
+     "9a40614b-50a3-422c-849e-53c8b7d3d204",
+     "Earthquake"
+    ],
+    [
+     4,
+     "78b364b7-d180-484c-a1d9-9d7a4e8abb57",
+     "Chimeric Idol"
+    ],
+    [
+     4,
+     "e23d6f3b-0e18-423b-943b-15db7837255b",
+     "Fires of Yavimaya"
+    ],
+    [
+     4,
+     "7b31ecf8-5266-4376-ace0-8b873706c4ea",
+     "Saproling Burst"
+    ],
+    [
+     5,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "d3df7128-31dd-4d71-90be-87e2e9ff51b4",
+     "Dust Bowl"
+    ],
+    [
+     4,
+     "bd912666-f37f-4767-af6f-9e6d0fcccacf",
+     "Karplusan Forest"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "9a40614b-50a3-422c-849e-53c8b7d3d204",
+     "Earthquake"
+    ],
+    [
+     3,
+     "c281f436-8c77-48f7-b31c-d40cd7f9ed6a",
+     "Flashfires"
+    ],
+    [
+     4,
+     "82c583ab-8158-4074-a3ff-b7a05ecc8ab1",
+     "Kavu Chameleon"
+    ],
+    [
+     1,
+     "47496941-8007-45a0-a981-76c683cbddc1",
+     "Obliterate"
+    ],
+    [
+     2,
+     "e670d1c9-5e28-4df8-aad9-d08d19dc74e9",
+     "Reverent Silence"
+    ],
+    [
+     2,
+     "f627e125-15af-4e53-b34e-82b60e4ec87b",
+     "Tangle"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_Pro_Tour_Chicago/Decks#Zvi_Mowshowitz",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jay Elarar",
+   "placing": 8,
+   "archetype": "Blue Skies",
+   "format": "Decks",
+   "title": "Jay Elarar's Skies deck",
+   "main": [
+    [
+     2,
+     "7744bae4-a8b7-44a5-9b4c-0048ad4cc448",
+     "Air Elemental"
+    ],
+    [
+     2,
+     "bd55bcc4-f0c5-4c09-8b3b-2e25e9fbd9ee",
+     "Drake Hatchling"
+    ],
+    [
+     4,
+     "3c4661da-db2e-4834-9bba-d9a5592465d2",
+     "Rishadan Airship"
+    ],
+    [
+     4,
+     "8109aeff-1ba7-46c2-89ab-450d6ff99c28",
+     "Spiketail Hatchling"
+    ],
+    [
+     4,
+     "601d9bc3-ca75-43de-beea-ab3f0a49f543",
+     "Troublesome Spirit"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     3,
+     "70486bee-6ee7-41ea-b834-8caf4699302b",
+     "Daze"
+    ],
+    [
+     4,
+     "7dde4eb6-e9d7-4259-abc2-3af738e0f00f",
+     "Foil"
+    ],
+    [
+     1,
+     "c39e5fb0-6de3-4105-ad3c-0ecb8951a1d5",
+     "Misdirection"
+    ],
+    [
+     4,
+     "615a149a-2869-4b18-bbbe-9ec1825049d7",
+     "Thwart"
+    ],
+    [
+     2,
+     "54748cb1-d92a-4212-ad76-417ee79b5ef1",
+     "Wash Out"
+    ],
+    [
+     3,
+     "d4cbf380-1a05-48ea-9187-de931b00866d",
+     "Rising Waters"
+    ],
+    [
+     20,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "70a93d0f-9a02-4e60-a2b8-827fd2410604",
+     "Chill"
+    ],
+    [
+     4,
+     "76347258-71d5-4874-adde-ff7aa932b808",
+     "Disrupt"
+    ],
+    [
+     4,
+     "99427ebe-c00d-4206-84ca-9764f6e952c6",
+     "Submerge"
+    ],
+    [
+     1,
+     "54748cb1-d92a-4212-ad76-417ee79b5ef1",
+     "Wash Out"
+    ],
+    [
+     3,
+     "626882c5-15a8-43ea-ab08-33a7e949c88c",
+     "Withdraw"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_Pro_Tour_Chicago/Decks#Jay_Elarar",
+   "n_main": 61,
+   "n_side": 15,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [
+  "David Jafari",
+  "Arto Hiltunen",
+  "Ken Ho",
+  "Bob Maher, Jr.",
+  "Michael Croft"
+ ],
+ "unresolved": [],
+ "fuzzy": {}
+}

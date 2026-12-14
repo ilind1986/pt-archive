@@ -1,0 +1,1122 @@
+{
+ "event_id": "2000-pt-new-york",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Sigurd Eskeland",
+   "archetype": "Rising Waters",
+   "refs": [
+    {
+     "page": "2000 Pro Tour New York/Decks",
+     "anchor": "Sigurd Eskeland",
+     "label": "Rising Waters"
+    }
+   ]
+  },
+  {
+   "place": 2,
+   "player": "Warren Marsh",
+   "archetype": "Monowhite Rebels",
+   "refs": [
+    {
+     "page": "2000 Pro Tour New York/Decks",
+     "anchor": "Warren Marsh",
+     "label": "Monowhite Rebels"
+    }
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Ben Rubin",
+   "archetype": "Green White Rebels",
+   "refs": [
+    {
+     "page": "2000 Pro Tour New York/Decks",
+     "anchor": "Ben Rubin",
+     "label": "Green White Rebels"
+    }
+   ]
+  },
+  {
+   "place": 4,
+   "player": "Mattias Kettil",
+   "archetype": "Monowhite Rebels",
+   "refs": [
+    {
+     "page": "2000 Pro Tour New York/Decks",
+     "anchor": "Mattias Kettil",
+     "label": "Monowhite Rebels"
+    }
+   ]
+  },
+  {
+   "place": 5,
+   "player": "John Larkin",
+   "archetype": "Monowhite Rebels",
+   "refs": [
+    {
+     "page": "2000 Pro Tour New York/Decks",
+     "anchor": "John Larkin",
+     "label": "Monowhite Rebels"
+    }
+   ]
+  },
+  {
+   "place": 6,
+   "player": "Mike Bregoli",
+   "archetype": "Rising Waters",
+   "refs": [
+    {
+     "page": "2000 Pro Tour New York/Decks",
+     "anchor": "Mike Bregoli",
+     "label": "Rising Waters"
+    }
+   ]
+  },
+  {
+   "place": 7,
+   "player": "Travis Turning",
+   "archetype": "Monowhite Rebels",
+   "refs": [
+    {
+     "page": "2000 Pro Tour New York/Decks",
+     "anchor": "Travis Turning",
+     "label": "Monowhite Rebels"
+    }
+   ]
+  },
+  {
+   "place": 8,
+   "player": "John Hunka",
+   "archetype": "Monowhite Rebels",
+   "refs": [
+    {
+     "page": "2000 Pro Tour New York/Decks",
+     "anchor": "John Hunka",
+     "label": "Monowhite Rebels"
+    }
+   ]
+  }
+ ],
+ "decks": [
+  {
+   "player": "Sigurd Eskeland",
+   "placing": 1,
+   "archetype": "Rising Waters",
+   "format": "Decks",
+   "title": "Sigurd Eskeland's Rising Waters deck",
+   "main": [
+    [
+     4,
+     "bd55bcc4-f0c5-4c09-8b3b-2e25e9fbd9ee",
+     "Drake Hatchling"
+    ],
+    [
+     4,
+     "b56f375f-35b3-4d96-9749-c059c2d29c8b",
+     "Stinging Barrier"
+    ],
+    [
+     4,
+     "b53a8cde-494c-43d0-8d08-7bdfe2e84064",
+     "Waterfront Bouncer"
+    ],
+    [
+     1,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     3,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     3,
+     "70486bee-6ee7-41ea-b834-8caf4699302b",
+     "Daze"
+    ],
+    [
+     4,
+     "16d8ee99-8ec8-429f-9ba7-818a74b6f910",
+     "Gush"
+    ],
+    [
+     4,
+     "615a149a-2869-4b18-bbbe-9ec1825049d7",
+     "Thwart"
+    ],
+    [
+     4,
+     "a1bdea9f-56d0-411a-9da8-601dd6dc6d32",
+     "Eye of Ramos"
+    ],
+    [
+     3,
+     "f0801029-bcf7-4bdb-84bf-e88dcaa9dc03",
+     "Seal of Removal"
+    ],
+    [
+     4,
+     "d4cbf380-1a05-48ea-9187-de931b00866d",
+     "Rising Waters"
+    ],
+    [
+     18,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "6d194882-ca37-49bb-ac9f-a751c53850a8",
+     "Bribery"
+    ],
+    [
+     1,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     1,
+     "a2fe10b8-857e-4881-85ef-24a0f96a3d79",
+     "Hoodwink"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "c39e5fb0-6de3-4105-ad3c-0ecb8951a1d5",
+     "Misdirection"
+    ],
+    [
+     1,
+     "e10e84a7-d564-487a-ac64-5a001a45ee90",
+     "Rath's Edge"
+    ],
+    [
+     1,
+     "f0801029-bcf7-4bdb-84bf-e88dcaa9dc03",
+     "Seal of Removal"
+    ],
+    [
+     4,
+     "dbd86a37-8ac1-4bdb-9ba1-7caee99ab5f7",
+     "Stronghold Zeppelin"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_Pro_Tour_New_York/Decks#Sigurd_Eskeland",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Warren Marsh",
+   "placing": 2,
+   "archetype": "Monowhite Rebels",
+   "format": "Decks",
+   "title": "Warren Marsh's deck",
+   "main": [
+    [
+     1,
+     "e1a48505-acbe-4eb4-8e83-3c76cf7a8829",
+     "Jhovall Queen"
+    ],
+    [
+     4,
+     "6c3847b6-9bfb-49b5-8f1a-bdb40e6900f1",
+     "Lin Sivvi, Defiant Hero"
+    ],
+    [
+     2,
+     "ddd2a87e-4020-4408-b4e6-a2120d485855",
+     "Ramosian Lieutenant"
+    ],
+    [
+     3,
+     "9b0a14b9-977d-4e25-a519-eaddb0f94b6a",
+     "Ramosian Sergeant"
+    ],
+    [
+     1,
+     "52fcc5b6-6ada-457f-be76-fa674c74b4fd",
+     "Ramosian Sky Marshal"
+    ],
+    [
+     4,
+     "0c3b3c04-017d-4741-90c8-4b6c0bd46e49",
+     "Steadfast Guard"
+    ],
+    [
+     3,
+     "33435856-ea24-4d10-84d5-6872b35b63a3",
+     "Voice of Truth"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     4,
+     "b4f7b1eb-6cd4-40f9-b259-3c39291edf27",
+     "Reverent Mantra"
+    ],
+    [
+     4,
+     "0accfb04-bc8b-4cab-997a-2337ac42db8f",
+     "Parallax Wave"
+    ],
+    [
+     2,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ],
+    [
+     4,
+     "7071aee8-b5ca-4be5-9ba0-2df7e3af303b",
+     "Story Circle"
+    ],
+    [
+     22,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "bb8a55a5-596e-427c-b745-4de8b0dfb095",
+     "Defender en-Vec"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "9c9579c5-7edf-41ca-8595-713ca9245576",
+     "Distorting Lens"
+    ],
+    [
+     1,
+     "8656d9c1-d890-4473-9da8-7ec339d7d546",
+     "Lightbringer"
+    ],
+    [
+     1,
+     "9a642db9-c337-481c-b260-11e01f64e68e",
+     "Nightwind Glider"
+    ],
+    [
+     1,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ],
+    [
+     4,
+     "75eb30cc-688d-400a-abe3-5319b79fcbae",
+     "Topple"
+    ],
+    [
+     1,
+     "33435856-ea24-4d10-84d5-6872b35b63a3",
+     "Voice of Truth"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_Pro_Tour_New_York/Decks#Warren_Marsh",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ben Rubin",
+   "placing": 3,
+   "archetype": "Green White Rebels",
+   "format": "Decks",
+   "title": "Ben Rubin's Green/White Rebels deck",
+   "main": [
+    [
+     4,
+     "d6ee8bd6-0207-46ee-9892-c1d1b23b934e",
+     "Blastoderm"
+    ],
+    [
+     4,
+     "bd0031c3-ff88-4bc5-82a0-2187c60a7d33",
+     "Fresh Volunteers"
+    ],
+    [
+     1,
+     "6c3847b6-9bfb-49b5-8f1a-bdb40e6900f1",
+     "Lin Sivvi, Defiant Hero"
+    ],
+    [
+     1,
+     "ddd2a87e-4020-4408-b4e6-a2120d485855",
+     "Ramosian Lieutenant"
+    ],
+    [
+     4,
+     "9b0a14b9-977d-4e25-a519-eaddb0f94b6a",
+     "Ramosian Sergeant"
+    ],
+    [
+     1,
+     "52fcc5b6-6ada-457f-be76-fa674c74b4fd",
+     "Ramosian Sky Marshal"
+    ],
+    [
+     4,
+     "33435856-ea24-4d10-84d5-6872b35b63a3",
+     "Voice of Truth"
+    ],
+    [
+     4,
+     "b4f7b1eb-6cd4-40f9-b259-3c39291edf27",
+     "Reverent Mantra"
+    ],
+    [
+     4,
+     "0accfb04-bc8b-4cab-997a-2337ac42db8f",
+     "Parallax Wave"
+    ],
+    [
+     4,
+     "7b31ecf8-5266-4376-ace0-8b873706c4ea",
+     "Saproling Burst"
+    ],
+    [
+     3,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ],
+    [
+     13,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     12,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "81728b98-8cf9-4734-a318-69184bb4d15c",
+     "Arrest"
+    ],
+    [
+     1,
+     "dc206e6a-e447-48d4-a91a-7c746320e2b4",
+     "Defiant Falcon"
+    ],
+    [
+     1,
+     "680766e2-637b-40bc-a15f-0b4dc55bd619",
+     "Defiant Vanguard"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     3,
+     "9264c198-76c7-4ac0-9334-37c691de1b54",
+     "Invigorate"
+    ],
+    [
+     3,
+     "e1a48505-acbe-4eb4-8e83-3c76cf7a8829",
+     "Jhovall Queen"
+    ],
+    [
+     3,
+     "6c3847b6-9bfb-49b5-8f1a-bdb40e6900f1",
+     "Lin Sivvi, Defiant Hero"
+    ],
+    [
+     1,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_Pro_Tour_New_York/Decks#Ben_Rubin",
+   "n_main": 60,
+   "n_side": 16,
+   "fidelity": "partial"
+  },
+  {
+   "player": "Mattias Kettil",
+   "placing": 4,
+   "archetype": "Monowhite Rebels",
+   "format": "Decks",
+   "title": "Mattias Kettil's deck",
+   "main": [
+    [
+     1,
+     "680766e2-637b-40bc-a15f-0b4dc55bd619",
+     "Defiant Vanguard"
+    ],
+    [
+     1,
+     "e1a48505-acbe-4eb4-8e83-3c76cf7a8829",
+     "Jhovall Queen"
+    ],
+    [
+     1,
+     "8656d9c1-d890-4473-9da8-7ec339d7d546",
+     "Lightbringer"
+    ],
+    [
+     4,
+     "6c3847b6-9bfb-49b5-8f1a-bdb40e6900f1",
+     "Lin Sivvi, Defiant Hero"
+    ],
+    [
+     4,
+     "ddd2a87e-4020-4408-b4e6-a2120d485855",
+     "Ramosian Lieutenant"
+    ],
+    [
+     4,
+     "9b0a14b9-977d-4e25-a519-eaddb0f94b6a",
+     "Ramosian Sergeant"
+    ],
+    [
+     1,
+     "52fcc5b6-6ada-457f-be76-fa674c74b4fd",
+     "Ramosian Sky Marshal"
+    ],
+    [
+     3,
+     "0c3b3c04-017d-4741-90c8-4b6c0bd46e49",
+     "Steadfast Guard"
+    ],
+    [
+     1,
+     "cbe5c74b-1006-4c63-8b46-e06b61e6fe02",
+     "Thermal Glider"
+    ],
+    [
+     4,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     4,
+     "2731c237-eda1-4b74-a294-502d574f4435",
+     "Ramosian Rally"
+    ],
+    [
+     4,
+     "b4f7b1eb-6cd4-40f9-b259-3c39291edf27",
+     "Reverent Mantra"
+    ],
+    [
+     4,
+     "0accfb04-bc8b-4cab-997a-2337ac42db8f",
+     "Parallax Wave"
+    ],
+    [
+     20,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "680766e2-637b-40bc-a15f-0b4dc55bd619",
+     "Defiant Vanguard"
+    ],
+    [
+     2,
+     "647c1339-9508-4bb9-8e77-ebc3dfdf4069",
+     "Predator, Flagship"
+    ],
+    [
+     3,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ],
+    [
+     3,
+     "75eb30cc-688d-400a-abe3-5319b79fcbae",
+     "Topple"
+    ],
+    [
+     4,
+     "33435856-ea24-4d10-84d5-6872b35b63a3",
+     "Voice of Truth"
+    ],
+    [
+     2,
+     "24f7143c-d43a-4120-baa0-0235b15d8186",
+     "Wave of Reckoning"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_Pro_Tour_New_York/Decks#Mattias_Kettil",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "John Larkin",
+   "placing": 5,
+   "archetype": "Monowhite Rebels",
+   "format": "Decks",
+   "title": "John Larkin's deck",
+   "main": [
+    [
+     1,
+     "e1a48505-acbe-4eb4-8e83-3c76cf7a8829",
+     "Jhovall Queen"
+    ],
+    [
+     4,
+     "6c3847b6-9bfb-49b5-8f1a-bdb40e6900f1",
+     "Lin Sivvi, Defiant Hero"
+    ],
+    [
+     2,
+     "ddd2a87e-4020-4408-b4e6-a2120d485855",
+     "Ramosian Lieutenant"
+    ],
+    [
+     4,
+     "9b0a14b9-977d-4e25-a519-eaddb0f94b6a",
+     "Ramosian Sergeant"
+    ],
+    [
+     1,
+     "52fcc5b6-6ada-457f-be76-fa674c74b4fd",
+     "Ramosian Sky Marshal"
+    ],
+    [
+     4,
+     "0c3b3c04-017d-4741-90c8-4b6c0bd46e49",
+     "Steadfast Guard"
+    ],
+    [
+     4,
+     "33435856-ea24-4d10-84d5-6872b35b63a3",
+     "Voice of Truth"
+    ],
+    [
+     3,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     4,
+     "2731c237-eda1-4b74-a294-502d574f4435",
+     "Ramosian Rally"
+    ],
+    [
+     4,
+     "b4f7b1eb-6cd4-40f9-b259-3c39291edf27",
+     "Reverent Mantra"
+    ],
+    [
+     4,
+     "0accfb04-bc8b-4cab-997a-2337ac42db8f",
+     "Parallax Wave"
+    ],
+    [
+     20,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "e10e84a7-d564-487a-ac64-5a001a45ee90",
+     "Rath's Edge"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "4c13e2b5-961a-4031-84b1-15bd19b94286",
+     "Afterlife"
+    ],
+    [
+     4,
+     "bb8a55a5-596e-427c-b745-4de8b0dfb095",
+     "Defender en-Vec"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ],
+    [
+     4,
+     "75eb30cc-688d-400a-abe3-5319b79fcbae",
+     "Topple"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_Pro_Tour_New_York/Decks#John_Larkin",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Mike Bregoli",
+   "placing": 6,
+   "archetype": "Rising Waters",
+   "format": "Decks",
+   "title": "Mike Bregoli's deck",
+   "main": [
+    [
+     4,
+     "bd55bcc4-f0c5-4c09-8b3b-2e25e9fbd9ee",
+     "Drake Hatchling"
+    ],
+    [
+     3,
+     "b56f375f-35b3-4d96-9749-c059c2d29c8b",
+     "Stinging Barrier"
+    ],
+    [
+     4,
+     "b53a8cde-494c-43d0-8d08-7bdfe2e84064",
+     "Waterfront Bouncer"
+    ],
+    [
+     4,
+     "1ca25379-d194-4670-a7bf-525ad11cf436",
+     "Accumulated Knowledge"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     4,
+     "16d8ee99-8ec8-429f-9ba7-818a74b6f910",
+     "Gush"
+    ],
+    [
+     4,
+     "615a149a-2869-4b18-bbbe-9ec1825049d7",
+     "Thwart"
+    ],
+    [
+     4,
+     "a1bdea9f-56d0-411a-9da8-601dd6dc6d32",
+     "Eye of Ramos"
+    ],
+    [
+     4,
+     "d4cbf380-1a05-48ea-9187-de931b00866d",
+     "Rising Waters"
+    ],
+    [
+     3,
+     "f0801029-bcf7-4bdb-84bf-e88dcaa9dc03",
+     "Seal of Removal"
+    ],
+    [
+     19,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "81f44bac-d28c-4dc1-922c-f4ebda817276",
+     "Flowstone Armor"
+    ],
+    [
+     3,
+     "c39e5fb0-6de3-4105-ad3c-0ecb8951a1d5",
+     "Misdirection"
+    ],
+    [
+     4,
+     "3c4661da-db2e-4834-9bba-d9a5592465d2",
+     "Rishadan Airship"
+    ],
+    [
+     2,
+     "d20b62fc-e248-4c84-87ac-7319b92531d4",
+     "Saprazzan Legate"
+    ],
+    [
+     1,
+     "f0801029-bcf7-4bdb-84bf-e88dcaa9dc03",
+     "Seal of Removal"
+    ],
+    [
+     1,
+     "b56f375f-35b3-4d96-9749-c059c2d29c8b",
+     "Stinging Barrier"
+    ],
+    [
+     1,
+     "dbd86a37-8ac1-4bdb-9ba1-7caee99ab5f7",
+     "Stronghold Zeppelin"
+    ],
+    [
+     1,
+     "120fa67e-e5e0-4c23-9a78-d6171d357aee",
+     "Trade Routes"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_Pro_Tour_New_York/Decks#Mike_Bregoli",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Travis Turning",
+   "placing": 7,
+   "archetype": "Monowhite Rebels",
+   "format": "Decks",
+   "title": "Travis Turning's Rebels deck",
+   "main": [
+    [
+     1,
+     "91af5e35-b3b8-43ce-b1ea-997ed74e4ad2",
+     "Cho-Manno, Revolutionary"
+    ],
+    [
+     1,
+     "dc206e6a-e447-48d4-a91a-7c746320e2b4",
+     "Defiant Falcon"
+    ],
+    [
+     3,
+     "bd0031c3-ff88-4bc5-82a0-2187c60a7d33",
+     "Fresh Volunteers"
+    ],
+    [
+     1,
+     "8656d9c1-d890-4473-9da8-7ec339d7d546",
+     "Lightbringer"
+    ],
+    [
+     4,
+     "6c3847b6-9bfb-49b5-8f1a-bdb40e6900f1",
+     "Lin Sivvi, Defiant Hero"
+    ],
+    [
+     2,
+     "9a642db9-c337-481c-b260-11e01f64e68e",
+     "Nightwind Glider"
+    ],
+    [
+     1,
+     "ddd2a87e-4020-4408-b4e6-a2120d485855",
+     "Ramosian Lieutenant"
+    ],
+    [
+     4,
+     "9b0a14b9-977d-4e25-a519-eaddb0f94b6a",
+     "Ramosian Sergeant"
+    ],
+    [
+     2,
+     "c71eb9b5-2017-4e6c-8140-f9c8af65893f",
+     "Rappelling Scouts"
+    ],
+    [
+     4,
+     "0c3b3c04-017d-4741-90c8-4b6c0bd46e49",
+     "Steadfast Guard"
+    ],
+    [
+     1,
+     "cbe5c74b-1006-4c63-8b46-e06b61e6fe02",
+     "Thermal Glider"
+    ],
+    [
+     3,
+     "e6fb4f0d-ce49-4913-a2ef-88365e4916cf",
+     "Last Breath"
+    ],
+    [
+     2,
+     "2731c237-eda1-4b74-a294-502d574f4435",
+     "Ramosian Rally"
+    ],
+    [
+     3,
+     "b4f7b1eb-6cd4-40f9-b259-3c39291edf27",
+     "Reverent Mantra"
+    ],
+    [
+     1,
+     "81728b98-8cf9-4734-a318-69184bb4d15c",
+     "Arrest"
+    ],
+    [
+     2,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ],
+    [
+     3,
+     "0accfb04-bc8b-4cab-997a-2337ac42db8f",
+     "Parallax Wave"
+    ],
+    [
+     17,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "276cece9-f9f2-46e6-ae76-daddaa2fb9ab",
+     "Kor Haven"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "cb479ce1-59e8-4531-9a21-f7c97d334817",
+     "Blinding Angel"
+    ],
+    [
+     1,
+     "83647f5b-2b0f-4f9d-83c5-75c52460f35b",
+     "Devout Witness"
+    ],
+    [
+     1,
+     "e6fb4f0d-ce49-4913-a2ef-88365e4916cf",
+     "Last Breath"
+    ],
+    [
+     1,
+     "15cc92c0-76ce-4b97-b1a2-a7d58bbfe857",
+     "Lawbringer"
+    ],
+    [
+     1,
+     "b4f7b1eb-6cd4-40f9-b259-3c39291edf27",
+     "Reverent Mantra"
+    ],
+    [
+     1,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ],
+    [
+     4,
+     "7071aee8-b5ca-4be5-9ba0-2df7e3af303b",
+     "Story Circle"
+    ],
+    [
+     1,
+     "cbe5c74b-1006-4c63-8b46-e06b61e6fe02",
+     "Thermal Glider"
+    ],
+    [
+     2,
+     "33435856-ea24-4d10-84d5-6872b35b63a3",
+     "Voice of Truth"
+    ],
+    [
+     1,
+     "f68b90af-9502-4d99-aadf-2bfcea8a655a",
+     "Wishmonger"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_Pro_Tour_New_York/Decks#Travis_Turning",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "John Hunka",
+   "placing": 8,
+   "archetype": "Monowhite Rebels",
+   "format": "Decks",
+   "title": "John Hunka's deck",
+   "main": [
+    [
+     1,
+     "dc206e6a-e447-48d4-a91a-7c746320e2b4",
+     "Defiant Falcon"
+    ],
+    [
+     1,
+     "680766e2-637b-40bc-a15f-0b4dc55bd619",
+     "Defiant Vanguard"
+    ],
+    [
+     2,
+     "bd0031c3-ff88-4bc5-82a0-2187c60a7d33",
+     "Fresh Volunteers"
+    ],
+    [
+     1,
+     "e1a48505-acbe-4eb4-8e83-3c76cf7a8829",
+     "Jhovall Queen"
+    ],
+    [
+     1,
+     "8656d9c1-d890-4473-9da8-7ec339d7d546",
+     "Lightbringer"
+    ],
+    [
+     4,
+     "6c3847b6-9bfb-49b5-8f1a-bdb40e6900f1",
+     "Lin Sivvi, Defiant Hero"
+    ],
+    [
+     1,
+     "ddd2a87e-4020-4408-b4e6-a2120d485855",
+     "Ramosian Lieutenant"
+    ],
+    [
+     4,
+     "9b0a14b9-977d-4e25-a519-eaddb0f94b6a",
+     "Ramosian Sergeant"
+    ],
+    [
+     1,
+     "52fcc5b6-6ada-457f-be76-fa674c74b4fd",
+     "Ramosian Sky Marshal"
+    ],
+    [
+     4,
+     "0c3b3c04-017d-4741-90c8-4b6c0bd46e49",
+     "Steadfast Guard"
+    ],
+    [
+     4,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     4,
+     "2731c237-eda1-4b74-a294-502d574f4435",
+     "Ramosian Rally"
+    ],
+    [
+     4,
+     "b4f7b1eb-6cd4-40f9-b259-3c39291edf27",
+     "Reverent Mantra"
+    ],
+    [
+     4,
+     "0accfb04-bc8b-4cab-997a-2337ac42db8f",
+     "Parallax Wave"
+    ],
+    [
+     20,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "dc206e6a-e447-48d4-a91a-7c746320e2b4",
+     "Defiant Falcon"
+    ],
+    [
+     2,
+     "bd0031c3-ff88-4bc5-82a0-2187c60a7d33",
+     "Fresh Volunteers"
+    ],
+    [
+     1,
+     "30255f36-2e26-4990-8b54-27f38130d45b",
+     "Ramosian Captain"
+    ],
+    [
+     4,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ],
+    [
+     3,
+     "7071aee8-b5ca-4be5-9ba0-2df7e3af303b",
+     "Story Circle"
+    ],
+    [
+     4,
+     "75eb30cc-688d-400a-abe3-5319b79fcbae",
+     "Topple"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_Pro_Tour_New_York/Decks#John_Hunka",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [
+  "Janosch Kühn",
+  "Mike Hron"
+ ],
+ "unresolved": [],
+ "fuzzy": {}
+}

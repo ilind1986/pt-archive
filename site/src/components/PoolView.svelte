@@ -141,7 +141,7 @@
   </div>
   {#if hits.length}
     <div class="hits">
-      {#each hits.toSorted((a, b) => b.played - a.played || b.main - a.main).slice(0, 12) as c (c.oid)}
+      {#each hits.toSorted((a, b) => b.played - a.played || b.main - a.main).slice(0, 12) as c (c.key)}
         <button class="chip" class:on={pinned === c} onclick={() => (pinned = c)}>
           <i class="tile" class:on={c.main} class:side={!c.main && c.side} style:--c={tileColor(c)}></i>{c.n}
         </button>
@@ -167,7 +167,7 @@
           </header>
           <div class="meter" aria-hidden="true"><span style:width="{pct(g.played, g.cards.length)}%"></span></div>
           <div class="tiles">
-            {#each g.cards as c, i (c.oid)}
+            {#each g.cards as c, i (c.key)}
               <i class="tile" class:on={c.main} class:side={!c.main && c.side} class:hit={hit(c)} class:pin={pinned === c}
                 data-g={gi} data-i={i} style:--c={tileColor(c)} style:--s={strength(c)}></i>
             {/each}
@@ -184,10 +184,10 @@
           <h3>{pinned.n}</h3>
           <p class="small muted">{pinned.t} · {setName[pinned.set] ?? pinned.set}</p>
           <p class="small">{usage(pinned)}</p>
-          {#if ix.cards[pinned.oid]}
-            <a class="small" href={href('card/' + pinned.oid)}>Every Top 8 appearance →</a>
+          {#if ix.oidByName[pinned.n]}
+            <a class="small" href={href('card/' + ix.oidByName[pinned.n])}>Every Top 8 appearance →</a>
           {:else}
-            <a class="small" href="https://scryfall.com/search?q=oracleid%3A{pinned.oid}" rel="noopener" target="_blank">View on Scryfall ↗</a>
+            <a class="small" href="https://scryfall.com/search?q=!%22{encodeURIComponent(pinned.n)}%22" rel="noopener" target="_blank">View on Scryfall ↗</a>
           {/if}
         </div>
       {:else}
@@ -204,9 +204,9 @@
         <table>
           <thead><tr><th>Card</th><th class="w">Top 8 main decks</th><th>Copies</th><th>Sideboard</th><th class="hide-sm">Set</th></tr></thead>
           <tbody>
-            {#each showAll ? ranked : ranked.slice(0, 25) as c (c.oid)}
+            {#each showAll ? ranked : ranked.slice(0, 25) as c (c.key)}
               <tr>
-                <td><CardName {ix} oid={ix.cards[c.oid] ? c.oid : null} name={c.n} /></td>
+                <td><CardName {ix} oid={ix.oidByName[c.n] ?? null} name={c.n} /></td>
                 <td class="w"><span class="pbar"><span style:width="{pct(c.main, part.n_decks)}%"></span></span>{c.main ? `${pct(c.main, part.n_decks)}%` : '—'}</td>
                 <td>{c.copies || '—'}</td>
                 <td>{c.side || '—'}</td>

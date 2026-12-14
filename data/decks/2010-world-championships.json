@@ -1,0 +1,2503 @@
+{
+ "event_id": "2010-world-championships",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Guillaume Matignon",
+   "archetype": "Standard: Blue Black Control; Extended: Cruel Control",
+   "refs": [
+    {
+     "page": "2010 World Championships/Standard decks",
+     "anchor": "Guillaume Matignon",
+     "label": "Blue Black Control"
+    },
+    {
+     "page": "2010 World Championships/Extended decks",
+     "anchor": "Guillaume Matignon and Guillaume Wafo-Tapa",
+     "label": "Cruel Control"
+    }
+   ]
+  },
+  {
+   "place": 2,
+   "player": "Guillaume Wafo-Tapa",
+   "archetype": "Standard: Blue Black Control; Extended: Cruel Control",
+   "refs": [
+    {
+     "page": "2010 World Championships/Standard decks",
+     "anchor": "Guillaume Wafo-Tapa",
+     "label": "Blue Black Control"
+    },
+    {
+     "page": "2010 World Championships/Extended decks",
+     "anchor": "Guillaume Matignon and Guillaume Wafo-Tapa",
+     "label": "Cruel Control"
+    }
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Paulo Vitor Damo da Rosa",
+   "archetype": "Standard: Blue Black Control; Extended: Cruel Control",
+   "refs": [
+    {
+     "page": "2010 World Championships/Standard decks",
+     "anchor": "Paulo Vitor Damo da Rosa",
+     "label": "Blue Black Control"
+    },
+    {
+     "page": "2010 World Championships/Extended decks",
+     "anchor": "Luis Scott-Vargas and Paulo Vitor Damo da Rosa",
+     "label": "Cruel Control"
+    }
+   ]
+  },
+  {
+   "place": 4,
+   "player": "Love Janse",
+   "archetype": "Standard: Monogreen Ramp; Extended: Elves",
+   "refs": [
+    {
+     "page": "2010 World Championships/Standard decks",
+     "anchor": "Love Janse",
+     "label": "Monogreen Ramp"
+    },
+    {
+     "page": "2010 World Championships/Extended decks",
+     "anchor": "Love Janse",
+     "label": "Elves"
+    }
+   ]
+  },
+  {
+   "place": 5,
+   "player": "Eric Froehlich",
+   "archetype": "Standard: Vampires; Extended: Necrotic Ooze",
+   "refs": [
+    {
+     "page": "2010 World Championships/Standard decks",
+     "anchor": "Eric Froehlich",
+     "label": "Vampires"
+    },
+    {
+     "page": "2010 World Championships/Extended decks",
+     "anchor": "Eric Froehlich",
+     "label": "Necrotic Ooze"
+    }
+   ]
+  },
+  {
+   "place": 6,
+   "player": "Lukas Jaklovsky",
+   "archetype": "Standard: Blue Black Control; Extended: Jund",
+   "refs": [
+    {
+     "page": "2010 World Championships/Standard decks",
+     "anchor": "Lukas Jaklovsky",
+     "label": "Blue Black Control"
+    }
+   ]
+  },
+  {
+   "place": 7,
+   "player": "Christopher Wolf",
+   "archetype": "Standard: Blue Black Control; Extended: Cruel Control",
+   "refs": [
+    {
+     "page": "2010 World Championships/Standard decks",
+     "anchor": "Christopher Wolf",
+     "label": "Blue Black Control"
+    },
+    {
+     "page": "2010 World Championships/Extended decks",
+     "anchor": "Christopher Wolf",
+     "label": "Cruel Control"
+    }
+   ]
+  },
+  {
+   "place": 8,
+   "player": "Jonathan Randle",
+   "archetype": "Standard: Blue White Control; Extended: Faeries",
+   "refs": [
+    {
+     "page": "2010 World Championships/Standard decks",
+     "anchor": "Jonathan Randle",
+     "label": "Blue White Control"
+    },
+    {
+     "page": "2010 World Championships/Extended decks",
+     "anchor": "Jonathan Randle",
+     "label": "Faeries"
+    }
+   ]
+  }
+ ],
+ "decks": [
+  {
+   "player": "Guillaume Matignon",
+   "placing": 1,
+   "archetype": "Blue Black Control",
+   "format": "Standard decks",
+   "title": "Guillaume Matignon's deck",
+   "main": [
+    [
+     2,
+     "cc2b6e58-2d6f-495e-95f3-9496105c4cba",
+     "Jace Beleren"
+    ],
+    [
+     4,
+     "7f77a84e-5a4b-4834-aefa-3cecc175ae8e",
+     "Jace, the Mind Sculptor"
+    ],
+    [
+     3,
+     "f3abd4d1-a975-4e85-8684-aa0fce029670",
+     "Grave Titan"
+    ],
+    [
+     2,
+     "b333c194-d285-4dfb-984c-57b7e88393af",
+     "Sea Gate Oracle"
+    ],
+    [
+     1,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     2,
+     "c2555c38-1bfc-48c1-85aa-7e40117db78b",
+     "Consume the Meek"
+    ],
+    [
+     2,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
+    ],
+    [
+     2,
+     "59e7f2ae-4535-4191-98be-3e65b6b2befa",
+     "Doom Blade"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     3,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     4,
+     "ac641490-ca14-48d7-8cc4-b69ce984befa",
+     "Preordain"
+    ],
+    [
+     4,
+     "af32757c-9d3c-4f6c-a6fa-d5729a440382",
+     "Spreading Seas"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "250cb58b-2924-4dff-92fe-ac0ebbbeb218",
+     "Creeping Tar Pit"
+    ],
+    [
+     4,
+     "a2b48695-f7d7-42ce-a8a0-2a723428542a",
+     "Darkslick Shores"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     1,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     4,
+     "4927150d-7ff6-4232-b20e-d2ea245ac710",
+     "Tectonic Edge"
+    ],
+    [
+     1,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "1065eceb-9150-4ea4-bd6d-acaabda14e00",
+     "Deprive"
+    ],
+    [
+     2,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
+    ],
+    [
+     1,
+     "59e7f2ae-4535-4191-98be-3e65b6b2befa",
+     "Doom Blade"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "eaf98e03-729b-4145-b2af-c910c415c15d",
+     "Flashfreeze"
+    ],
+    [
+     3,
+     "deeb942b-cf50-43f7-90a9-bdce4e42123a",
+     "Memoricide"
+    ],
+    [
+     3,
+     "255d752a-8251-4e4c-99d6-4a1648de1474",
+     "Ratchet Bomb"
+    ],
+    [
+     1,
+     "c151e8b7-4b28-4f03-8a81-9bf623f893d7",
+     "Sorin Markov"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2010_World_Championships/Standard_decks#Guillaume_Matignon",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Guillaume Matignon",
+   "placing": 1,
+   "archetype": "Cruel Control",
+   "format": "Extended decks",
+   "title": "Guillaume Matignon's Five-Color Control deck",
+   "main": [
+    [
+     4,
+     "7f77a84e-5a4b-4834-aefa-3cecc175ae8e",
+     "Jace, the Mind Sculptor"
+    ],
+    [
+     2,
+     "24d0f5e7-0d9e-4b76-900e-a7274e80312d",
+     "Mulldrifter"
+    ],
+    [
+     2,
+     "8b34d1df-4024-497d-bd28-a7caa8c3fa24",
+     "Sunblast Angel"
+    ],
+    [
+     4,
+     "5f601f48-d24b-4883-9fde-b3f620e7c9ea",
+     "Wall of Omens"
+    ],
+    [
+     4,
+     "a3e51a35-09df-4189-b131-08a21e6a557d",
+     "Cryptic Command"
+    ],
+    [
+     4,
+     "d40ea3d9-8c48-4846-b1f4-99018d4fd789",
+     "Esper Charm"
+    ],
+    [
+     3,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     1,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     3,
+     "bd6ce147-c991-40ac-b276-65b630fad8b6",
+     "Volcanic Fallout"
+    ],
+    [
+     2,
+     "01294ac9-1a06-4ee8-b3b1-db1f07c9d94e",
+     "Cruel Ultimatum"
+    ],
+    [
+     1,
+     "dcaaddee-00b1-495c-9161-40c91c900aac",
+     "Hallowed Burial"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "f1603384-4361-49c9-98aa-7785fc3504c4",
+     "Cascade Bluffs"
+    ],
+    [
+     1,
+     "250cb58b-2924-4dff-92fe-ac0ebbbeb218",
+     "Creeping Tar Pit"
+    ],
+    [
+     2,
+     "e9f5feb2-2c1a-46ce-885a-4f378d7d10af",
+     "Mystic Gate"
+    ],
+    [
+     4,
+     "67f43ac6-2a58-4b53-b5d7-0330e2a252e2",
+     "Reflecting Pool"
+    ],
+    [
+     3,
+     "e6415ffb-8b7a-41c3-bedf-0d4112b7b795",
+     "Sunken Ruins"
+    ],
+    [
+     2,
+     "d8e2efe0-33a4-4303-9e83-ac42ea5df8cb",
+     "Vivid Crag"
+    ],
+    [
+     4,
+     "2da7c49f-cc1e-45d9-9cbf-067e92b0daef",
+     "Vivid Creek"
+    ],
+    [
+     3,
+     "dee99df5-628f-4a4e-a203-4dfddc927373",
+     "Vivid Meadow"
+    ],
+    [
+     2,
+     "dee99df5-628f-4a4e-a203-4dfddc927373",
+     "Vivid Meadow"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "0e11792b-7fe5-4208-aa0b-e5d09b2b65fe",
+     "Baneslayer Angel"
+    ],
+    [
+     1,
+     "eab0d8b9-c66f-402f-b259-f46f15cefd78",
+     "Elspeth, Knight-Errant"
+    ],
+    [
+     4,
+     "d6dbb83d-3215-4446-8480-8f1bf8cf2938",
+     "Great Sable Stag"
+    ],
+    [
+     1,
+     "dcaaddee-00b1-495c-9161-40c91c900aac",
+     "Hallowed Burial"
+    ],
+    [
+     2,
+     "14cefb15-d833-4c70-80c9-f2d34b6c846b",
+     "Runed Halo"
+    ],
+    [
+     2,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     3,
+     "244d4807-0802-41bc-9460-55ac38a28a72",
+     "Vendilion Clique"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2010_World_Championships/Extended_decks#Guillaume_Matignon_and_Guillaume_Wafo-Tapa",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Guillaume Wafo-Tapa",
+   "placing": 2,
+   "archetype": "Blue Black Control",
+   "format": "Standard decks",
+   "title": "Guillaume Wafo-Tapa's UB Control deck",
+   "main": [
+    [
+     2,
+     "cc2b6e58-2d6f-495e-95f3-9496105c4cba",
+     "Jace Beleren"
+    ],
+    [
+     4,
+     "7f77a84e-5a4b-4834-aefa-3cecc175ae8e",
+     "Jace, the Mind Sculptor"
+    ],
+    [
+     3,
+     "f3abd4d1-a975-4e85-8684-aa0fce029670",
+     "Grave Titan"
+    ],
+    [
+     2,
+     "b333c194-d285-4dfb-984c-57b7e88393af",
+     "Sea Gate Oracle"
+    ],
+    [
+     2,
+     "c2555c38-1bfc-48c1-85aa-7e40117db78b",
+     "Consume the Meek"
+    ],
+    [
+     2,
+     "59e7f2ae-4535-4191-98be-3e65b6b2befa",
+     "Doom Blade"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     1,
+     "6dd5782d-2d1a-4d6b-8381-e15d0d5be24f",
+     "Stoic Rebuttal"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     4,
+     "ac641490-ca14-48d7-8cc4-b69ce984befa",
+     "Preordain"
+    ],
+    [
+     2,
+     "255d752a-8251-4e4c-99d6-4a1648de1474",
+     "Ratchet Bomb"
+    ],
+    [
+     4,
+     "af32757c-9d3c-4f6c-a6fa-d5729a440382",
+     "Spreading Seas"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "250cb58b-2924-4dff-92fe-ac0ebbbeb218",
+     "Creeping Tar Pit"
+    ],
+    [
+     4,
+     "a2b48695-f7d7-42ce-a8a0-2a723428542a",
+     "Darkslick Shores"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     1,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     4,
+     "4927150d-7ff6-4232-b20e-d2ea245ac710",
+     "Tectonic Edge"
+    ],
+    [
+     1,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
+    ],
+    [
+     1,
+     "59e7f2ae-4535-4191-98be-3e65b6b2befa",
+     "Doom Blade"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "eaf98e03-729b-4145-b2af-c910c415c15d",
+     "Flashfreeze"
+    ],
+    [
+     1,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     1,
+     "cc2b6e58-2d6f-495e-95f3-9496105c4cba",
+     "Jace Beleren"
+    ],
+    [
+     3,
+     "deeb942b-cf50-43f7-90a9-bdce4e42123a",
+     "Memoricide"
+    ],
+    [
+     1,
+     "255d752a-8251-4e4c-99d6-4a1648de1474",
+     "Ratchet Bomb"
+    ],
+    [
+     1,
+     "c151e8b7-4b28-4f03-8a81-9bf623f893d7",
+     "Sorin Markov"
+    ],
+    [
+     1,
+     "6dd5782d-2d1a-4d6b-8381-e15d0d5be24f",
+     "Stoic Rebuttal"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2010_World_Championships/Standard_decks#Guillaume_Wafo-Tapa",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Guillaume Wafo-Tapa",
+   "placing": 2,
+   "archetype": "Cruel Control",
+   "format": "Extended decks",
+   "title": "Guillaume Matignon's Five-Color Control deck",
+   "main": [
+    [
+     4,
+     "7f77a84e-5a4b-4834-aefa-3cecc175ae8e",
+     "Jace, the Mind Sculptor"
+    ],
+    [
+     2,
+     "24d0f5e7-0d9e-4b76-900e-a7274e80312d",
+     "Mulldrifter"
+    ],
+    [
+     2,
+     "8b34d1df-4024-497d-bd28-a7caa8c3fa24",
+     "Sunblast Angel"
+    ],
+    [
+     4,
+     "5f601f48-d24b-4883-9fde-b3f620e7c9ea",
+     "Wall of Omens"
+    ],
+    [
+     4,
+     "a3e51a35-09df-4189-b131-08a21e6a557d",
+     "Cryptic Command"
+    ],
+    [
+     4,
+     "d40ea3d9-8c48-4846-b1f4-99018d4fd789",
+     "Esper Charm"
+    ],
+    [
+     3,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     1,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     3,
+     "bd6ce147-c991-40ac-b276-65b630fad8b6",
+     "Volcanic Fallout"
+    ],
+    [
+     2,
+     "01294ac9-1a06-4ee8-b3b1-db1f07c9d94e",
+     "Cruel Ultimatum"
+    ],
+    [
+     1,
+     "dcaaddee-00b1-495c-9161-40c91c900aac",
+     "Hallowed Burial"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "f1603384-4361-49c9-98aa-7785fc3504c4",
+     "Cascade Bluffs"
+    ],
+    [
+     1,
+     "250cb58b-2924-4dff-92fe-ac0ebbbeb218",
+     "Creeping Tar Pit"
+    ],
+    [
+     2,
+     "e9f5feb2-2c1a-46ce-885a-4f378d7d10af",
+     "Mystic Gate"
+    ],
+    [
+     4,
+     "67f43ac6-2a58-4b53-b5d7-0330e2a252e2",
+     "Reflecting Pool"
+    ],
+    [
+     3,
+     "e6415ffb-8b7a-41c3-bedf-0d4112b7b795",
+     "Sunken Ruins"
+    ],
+    [
+     2,
+     "d8e2efe0-33a4-4303-9e83-ac42ea5df8cb",
+     "Vivid Crag"
+    ],
+    [
+     4,
+     "2da7c49f-cc1e-45d9-9cbf-067e92b0daef",
+     "Vivid Creek"
+    ],
+    [
+     3,
+     "dee99df5-628f-4a4e-a203-4dfddc927373",
+     "Vivid Meadow"
+    ],
+    [
+     2,
+     "dee99df5-628f-4a4e-a203-4dfddc927373",
+     "Vivid Meadow"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "0e11792b-7fe5-4208-aa0b-e5d09b2b65fe",
+     "Baneslayer Angel"
+    ],
+    [
+     1,
+     "eab0d8b9-c66f-402f-b259-f46f15cefd78",
+     "Elspeth, Knight-Errant"
+    ],
+    [
+     4,
+     "d6dbb83d-3215-4446-8480-8f1bf8cf2938",
+     "Great Sable Stag"
+    ],
+    [
+     1,
+     "dcaaddee-00b1-495c-9161-40c91c900aac",
+     "Hallowed Burial"
+    ],
+    [
+     2,
+     "14cefb15-d833-4c70-80c9-f2d34b6c846b",
+     "Runed Halo"
+    ],
+    [
+     2,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     3,
+     "244d4807-0802-41bc-9460-55ac38a28a72",
+     "Vendilion Clique"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2010_World_Championships/Extended_decks#Guillaume_Matignon_and_Guillaume_Wafo-Tapa",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Paulo Vitor Damo da Rosa",
+   "placing": 3,
+   "archetype": "Blue Black Control",
+   "format": "Standard decks",
+   "title": "Paulo Vitor Damo da Rosa's UB Control deck",
+   "main": [
+    [
+     1,
+     "cc2b6e58-2d6f-495e-95f3-9496105c4cba",
+     "Jace Beleren"
+    ],
+    [
+     4,
+     "7f77a84e-5a4b-4834-aefa-3cecc175ae8e",
+     "Jace, the Mind Sculptor"
+    ],
+    [
+     3,
+     "f3abd4d1-a975-4e85-8684-aa0fce029670",
+     "Grave Titan"
+    ],
+    [
+     3,
+     "b333c194-d285-4dfb-984c-57b7e88393af",
+     "Sea Gate Oracle"
+    ],
+    [
+     1,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     1,
+     "c2555c38-1bfc-48c1-85aa-7e40117db78b",
+     "Consume the Meek"
+    ],
+    [
+     2,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
+    ],
+    [
+     3,
+     "59e7f2ae-4535-4191-98be-3e65b6b2befa",
+     "Doom Blade"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     4,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     4,
+     "ac641490-ca14-48d7-8cc4-b69ce984befa",
+     "Preordain"
+    ],
+    [
+     4,
+     "af32757c-9d3c-4f6c-a6fa-d5729a440382",
+     "Spreading Seas"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "250cb58b-2924-4dff-92fe-ac0ebbbeb218",
+     "Creeping Tar Pit"
+    ],
+    [
+     4,
+     "a2b48695-f7d7-42ce-a8a0-2a723428542a",
+     "Darkslick Shores"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     1,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     1,
+     "58bd67a8-1833-4827-aa33-1c141568f481",
+     "Mystifying Maze"
+    ],
+    [
+     4,
+     "4927150d-7ff6-4232-b20e-d2ea245ac710",
+     "Tectonic Edge"
+    ],
+    [
+     1,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "1065eceb-9150-4ea4-bd6d-acaabda14e00",
+     "Deprive"
+    ],
+    [
+     2,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "eaf98e03-729b-4145-b2af-c910c415c15d",
+     "Flashfreeze"
+    ],
+    [
+     1,
+     "cc2b6e58-2d6f-495e-95f3-9496105c4cba",
+     "Jace Beleren"
+    ],
+    [
+     1,
+     "48712d36-5c13-4ded-87a4-68106da4a5cd",
+     "Mindbreak Trap"
+    ],
+    [
+     1,
+     "255d752a-8251-4e4c-99d6-4a1648de1474",
+     "Ratchet Bomb"
+    ],
+    [
+     2,
+     "c5c225a6-6a5e-4905-9412-dad15ba645b4",
+     "Skinrender"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "6dd5782d-2d1a-4d6b-8381-e15d0d5be24f",
+     "Stoic Rebuttal"
+    ],
+    [
+     3,
+     "feb244f8-bcb1-44cf-9940-2719221a7309",
+     "Vampire Nighthawk"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2010_World_Championships/Standard_decks#Paulo_Vitor_Damo_da_Rosa",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Paulo Vitor Damo da Rosa",
+   "placing": 3,
+   "archetype": "Cruel Control",
+   "format": "Extended decks",
+   "title": "Luis Scott-Vargas's Cruel Control deck",
+   "main": [
+    [
+     3,
+     "7f77a84e-5a4b-4834-aefa-3cecc175ae8e",
+     "Jace, the Mind Sculptor"
+    ],
+    [
+     3,
+     "5f601f48-d24b-4883-9fde-b3f620e7c9ea",
+     "Wall of Omens"
+    ],
+    [
+     2,
+     "d1a60f44-7696-49ee-91fb-cab5b3102962",
+     "Wurmcoil Engine"
+    ],
+    [
+     4,
+     "a3e51a35-09df-4189-b131-08a21e6a557d",
+     "Cryptic Command"
+    ],
+    [
+     4,
+     "d40ea3d9-8c48-4846-b1f4-99018d4fd789",
+     "Esper Charm"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     1,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     2,
+     "bd6ce147-c991-40ac-b276-65b630fad8b6",
+     "Volcanic Fallout"
+    ],
+    [
+     2,
+     "01294ac9-1a06-4ee8-b3b1-db1f07c9d94e",
+     "Cruel Ultimatum"
+    ],
+    [
+     1,
+     "d057289d-5e28-43d5-8ff3-4a1bc723477d",
+     "Day of Judgment"
+    ],
+    [
+     4,
+     "ac641490-ca14-48d7-8cc4-b69ce984befa",
+     "Preordain"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "f1603384-4361-49c9-98aa-7785fc3504c4",
+     "Cascade Bluffs"
+    ],
+    [
+     2,
+     "250cb58b-2924-4dff-92fe-ac0ebbbeb218",
+     "Creeping Tar Pit"
+    ],
+    [
+     2,
+     "e9f5feb2-2c1a-46ce-885a-4f378d7d10af",
+     "Mystic Gate"
+    ],
+    [
+     4,
+     "67f43ac6-2a58-4b53-b5d7-0330e2a252e2",
+     "Reflecting Pool"
+    ],
+    [
+     2,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ],
+    [
+     2,
+     "e6415ffb-8b7a-41c3-bedf-0d4112b7b795",
+     "Sunken Ruins"
+    ],
+    [
+     4,
+     "2da7c49f-cc1e-45d9-9cbf-067e92b0daef",
+     "Vivid Creek"
+    ],
+    [
+     2,
+     "20b32052-f66f-4eb8-b56e-00d531907f19",
+     "Vivid Marsh"
+    ],
+    [
+     3,
+     "dee99df5-628f-4a4e-a203-4dfddc927373",
+     "Vivid Meadow"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ec1f6188-2516-46ac-8a03-7b7285b23a62",
+     "Celestial Purge"
+    ],
+    [
+     2,
+     "377d31b5-0a48-4d5b-91bd-b5a62d4f7899",
+     "Condemn"
+    ],
+    [
+     1,
+     "d057289d-5e28-43d5-8ff3-4a1bc723477d",
+     "Day of Judgment"
+    ],
+    [
+     1,
+     "0abe0584-d876-4827-972b-589da53dbe96",
+     "Identity Crisis"
+    ],
+    [
+     1,
+     "cc2b6e58-2d6f-495e-95f3-9496105c4cba",
+     "Jace Beleren"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "14cefb15-d833-4c70-80c9-f2d34b6c846b",
+     "Runed Halo"
+    ],
+    [
+     3,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "244d4807-0802-41bc-9460-55ac38a28a72",
+     "Vendilion Clique"
+    ],
+    [
+     1,
+     "bd6ce147-c991-40ac-b276-65b630fad8b6",
+     "Volcanic Fallout"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2010_World_Championships/Extended_decks#Luis_Scott-Vargas_and_Paulo_Vitor_Damo_da_Rosa",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Love Janse",
+   "placing": 4,
+   "archetype": "Monogreen Ramp",
+   "format": "Standard decks",
+   "title": "Love Janse's Eldrazi Green deck",
+   "main": [
+    [
+     1,
+     "4ba5b3f6-503b-43e6-b66e-4f8c55cffed7",
+     "Avenger of Zendikar"
+    ],
+    [
+     1,
+     "900ca697-ad38-4b2b-bc74-2ff7eb6ea951",
+     "Emrakul, the Aeons Torn"
+    ],
+    [
+     4,
+     "a011aefe-5853-4435-b686-179e931ba897",
+     "Joraga Treespeaker"
+    ],
+    [
+     4,
+     "585f62dc-4461-42f1-a3a4-b19a1e550d2d",
+     "Overgrown Battlement"
+    ],
+    [
+     4,
+     "ae83ef2c-960f-4c5b-97cc-52465c687c18",
+     "Primeval Titan"
+    ],
+    [
+     1,
+     "17975a20-2c13-4325-be1e-0bcda5063a2d",
+     "Terastodon"
+    ],
+    [
+     2,
+     "b817bc56-9b4d-4c50-bafa-3c652b99578f",
+     "Ulamog, the Infinite Gyre"
+    ],
+    [
+     1,
+     "d1a60f44-7696-49ee-91fb-cab5b3102962",
+     "Wurmcoil Engine"
+    ],
+    [
+     4,
+     "2faa8dc1-0370-458c-9aef-44f81a9b5cd5",
+     "Summoning Trap"
+    ],
+    [
+     1,
+     "8b755881-a72d-4e21-a369-d2924eb4585a",
+     "Cultivate"
+    ],
+    [
+     4,
+     "b8f566ea-8283-4afa-9ac8-737e26419283",
+     "Explore"
+    ],
+    [
+     4,
+     "6c022656-2b97-46c5-8f7b-72a71996457a",
+     "Growth Spasm"
+    ],
+    [
+     3,
+     "0a79237e-0811-4a8a-bd4d-db3ca91bff22",
+     "Everflowing Chalice"
+    ],
+    [
+     12,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "7fab8d65-af51-47d3-8f10-2676bf6e8ba3",
+     "Eldrazi Temple"
+    ],
+    [
+     1,
+     "10d13ff6-c4d0-4753-8939-a8a90f0e92bb",
+     "Eye of Ugin"
+    ],
+    [
+     4,
+     "b2d5ba45-8674-4428-89db-c2bbbf0bf5c5",
+     "Khalni Garden"
+    ],
+    [
+     1,
+     "58bd67a8-1833-4827-aa33-1c141568f481",
+     "Mystifying Maze"
+    ],
+    [
+     4,
+     "4927150d-7ff6-4232-b20e-d2ea245ac710",
+     "Tectonic Edge"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "21f45043-5419-4019-8b6c-e5294bd5f549",
+     "Acidic Slime"
+    ],
+    [
+     1,
+     "10d13ff6-c4d0-4753-8939-a8a90f0e92bb",
+     "Eye of Ugin"
+    ],
+    [
+     3,
+     "ee2ab1ab-be1e-4e56-99f2-7784f7350b41",
+     "Obstinate Baloth"
+    ],
+    [
+     3,
+     "6c5b02eb-7829-436a-8555-fea200e4b67f",
+     "Oracle of Mul Daya"
+    ],
+    [
+     4,
+     "255d752a-8251-4e4c-99d6-4a1648de1474",
+     "Ratchet Bomb"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2010_World_Championships/Standard_decks#Love_Janse",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Love Janse",
+   "placing": 4,
+   "archetype": "Elves",
+   "format": "Extended decks",
+   "title": "Love Janse's Elves deck",
+   "main": [
+    [
+     2,
+     "cb814e16-acf7-41d5-a357-1323dcc369f3",
+     "Devoted Druid"
+    ],
+    [
+     4,
+     "6e2c2423-d854-4478-99e6-64f29851f026",
+     "Elvish Archdruid"
+    ],
+    [
+     4,
+     "35b8fa77-4e85-418b-b335-cd1af127075c",
+     "Fauna Shaman"
+    ],
+    [
+     4,
+     "0b7f9c71-6f3c-4056-9bed-04b9f2296f3b",
+     "Heritage Druid"
+    ],
+    [
+     4,
+     "a011aefe-5853-4435-b686-179e931ba897",
+     "Joraga Treespeaker"
+    ],
+    [
+     1,
+     "8959a147-75b1-4f4a-a699-cb354ff55e59",
+     "Joraga Warcaller"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "5c367b7d-3cb4-45db-b836-dad953efce15",
+     "Nettle Sentinel"
+    ],
+    [
+     3,
+     "b9c8b929-f3ee-457f-9cbc-9de18eb69dc5",
+     "Ranger of Eos"
+    ],
+    [
+     3,
+     "e264ffe3-0252-49d6-b990-dbb3654325a5",
+     "Regal Force"
+    ],
+    [
+     1,
+     "717bbb9d-0a5b-4979-a24b-9d54aac7657a",
+     "Shriekmaw"
+    ],
+    [
+     4,
+     "350f5c0a-563f-41c5-8f7b-10f409bb4d3b",
+     "Primal Command"
+    ],
+    [
+     3,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "85573a3d-2993-491a-8f8d-bbdb844fa84e",
+     "Gilt-Leaf Palace"
+    ],
+    [
+     4,
+     "94f6c407-e665-4032-be13-a01e40c1f306",
+     "Razorverge Thicket"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     3,
+     "61b85077-64aa-4bcc-890d-2d88da9543c0",
+     "Wooded Bastion"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "70bb275b-3458-4690-a50f-b231fbf0bccb",
+     "Burrenton Forge-Tender"
+    ],
+    [
+     4,
+     "7b8f1458-c638-4907-9363-f7cc22d04605",
+     "Chameleon Colossus"
+    ],
+    [
+     4,
+     "d4327e06-ee89-459c-a43a-dc064e198fef",
+     "Mark of Asylum"
+    ],
+    [
+     1,
+     "15fb3a7a-a6c3-4bef-9f72-1d04b623063e",
+     "Molten-Tail Masticore"
+    ],
+    [
+     4,
+     "2faa8dc1-0370-458c-9aef-44f81a9b5cd5",
+     "Summoning Trap"
+    ],
+    [
+     1,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2010_World_Championships/Extended_decks#Love_Janse",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Eric Froehlich",
+   "placing": 5,
+   "archetype": "Vampires",
+   "format": "Standard decks",
+   "title": "Eric Froehlich's Vampires deck",
+   "main": [
+    [
+     4,
+     "e97f9c2b-b41e-4f36-9245-77c0ac125647",
+     "Bloodghast"
+    ],
+    [
+     4,
+     "6781f8ae-2a86-4e3d-bc43-48809c9d6c26",
+     "Gatekeeper of Malakir"
+    ],
+    [
+     4,
+     "77e319da-d782-4258-bf0e-626755e5adc9",
+     "Kalastria Highborn"
+    ],
+    [
+     4,
+     "f916f689-a314-4952-8107-41c4c2f2e811",
+     "Pulse Tracker"
+    ],
+    [
+     2,
+     "fcb2a95b-cef0-4b29-8b2b-538f380aff2b",
+     "Vampire Hexmage"
+    ],
+    [
+     4,
+     "dc261758-0982-4b7d-9986-042c03cc8366",
+     "Vampire Lacerator"
+    ],
+    [
+     3,
+     "f82a4e85-526d-4456-b700-7760043a31be",
+     "Viscera Seer"
+    ],
+    [
+     2,
+     "ac2086fe-98ee-4280-9c7c-c5c2d6548a8b",
+     "Burst Lightning"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     3,
+     "f1c26b25-371e-4fbf-a43d-7fd59a364d3a",
+     "Arc Trail"
+    ],
+    [
+     3,
+     "0c6ce7c9-316b-4171-a8fa-ca26af1eecb7",
+     "Dark Tutelage"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "5ad94412-6f79-4c5d-bbd4-4ef5779a7b6d",
+     "Blackcleave Cliffs"
+    ],
+    [
+     4,
+     "63398c02-6fb1-481d-9d9f-81063532fbc0",
+     "Dragonskull Summit"
+    ],
+    [
+     3,
+     "340de307-982a-4b26-9dc0-99113dc766cd",
+     "Lavaclaw Reaches"
+    ],
+    [
+     4,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "be465805-1a37-4212-acf1-5dfec890b338",
+     "Demon of Death's Gate"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "fed05740-01b2-4c7a-8b97-55e64837c07f",
+     "Feast of Blood"
+    ],
+    [
+     1,
+     "e70a93e4-2fe7-46d3-8958-153ab2fcfd99",
+     "Sarkhan the Mad"
+    ],
+    [
+     4,
+     "c5c225a6-6a5e-4905-9412-dad15ba645b4",
+     "Skinrender"
+    ],
+    [
+     2,
+     "feb244f8-bcb1-44cf-9940-2719221a7309",
+     "Vampire Nighthawk"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2010_World_Championships/Standard_decks#Eric_Froehlich",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Eric Froehlich",
+   "placing": 5,
+   "archetype": "Necrotic Ooze",
+   "format": "Extended decks",
+   "title": "Eric Froehlich's Necrotic Ooze deck",
+   "main": [
+    [
+     4,
+     "21f45043-5419-4019-8b6c-e5294bd5f549",
+     "Acidic Slime"
+    ],
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "cb814e16-acf7-41d5-a357-1323dcc369f3",
+     "Devoted Druid"
+    ],
+    [
+     4,
+     "35b8fa77-4e85-418b-b335-cd1af127075c",
+     "Fauna Shaman"
+    ],
+    [
+     4,
+     "bd4c46a3-b723-4b35-9061-9a1dee7cc9d8",
+     "Fulminator Mage"
+    ],
+    [
+     1,
+     "43e0dbaf-3c81-47e2-b0c2-364f7ac7295f",
+     "Grim Poppet"
+    ],
+    [
+     1,
+     "15fb3a7a-a6c3-4bef-9f72-1d04b623063e",
+     "Molten-Tail Masticore"
+    ],
+    [
+     4,
+     "2fdeb920-2e48-4308-9517-743eec219c04",
+     "Necrotic Ooze"
+    ],
+    [
+     1,
+     "b8c748ed-7ba2-4f92-a9de-5080382c2fc2",
+     "Quillspike"
+    ],
+    [
+     1,
+     "1be13ede-98f8-497e-800c-03e5802932b3",
+     "Reveillark"
+    ],
+    [
+     1,
+     "717bbb9d-0a5b-4979-a24b-9d54aac7657a",
+     "Shriekmaw"
+    ],
+    [
+     1,
+     "55a59d01-b2cf-4c17-89c5-ce8312a85740",
+     "Thornling"
+    ],
+    [
+     2,
+     "d9dfdbbb-75b3-43d3-8ed6-371cb98a0124",
+     "Makeshift Mannequin"
+    ],
+    [
+     2,
+     "350f5c0a-563f-41c5-8f7b-10f409bb4d3b",
+     "Primal Command"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "85573a3d-2993-491a-8f8d-bbdb844fa84e",
+     "Gilt-Leaf Palace"
+    ],
+    [
+     1,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     1,
+     "42b9d383-3fe2-4fc8-ab86-f80a288d502b",
+     "Murmuring Bosk"
+    ],
+    [
+     2,
+     "4927150d-7ff6-4232-b20e-d2ea245ac710",
+     "Tectonic Edge"
+    ],
+    [
+     4,
+     "db623754-e078-4030-ba07-818803c348a8",
+     "Twilight Mire"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ab0e2aa0-1ddd-4a4c-b7cd-4063caaa8bcd",
+     "Cloudthresher"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "5470dcfa-4eff-43da-abf7-19922841f719",
+     "Kitchen Finks"
+    ],
+    [
+     2,
+     "95ce305f-34bc-4d6d-b7ba-ffd4b2a25336",
+     "Maelstrom Pulse"
+    ],
+    [
+     2,
+     "deeb942b-cf50-43f7-90a9-bdce4e42123a",
+     "Memoricide"
+    ],
+    [
+     1,
+     "ee2ab1ab-be1e-4e56-99f2-7784f7350b41",
+     "Obstinate Baloth"
+    ],
+    [
+     2,
+     "717bbb9d-0a5b-4979-a24b-9d54aac7657a",
+     "Shriekmaw"
+    ],
+    [
+     1,
+     "c5c225a6-6a5e-4905-9412-dad15ba645b4",
+     "Skinrender"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2010_World_Championships/Extended_decks#Eric_Froehlich",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Lukas Jaklovsky",
+   "placing": 6,
+   "archetype": "Blue Black Control",
+   "format": "Standard decks",
+   "title": "Lukas Jaklovsky's UB Control deck",
+   "main": [
+    [
+     2,
+     "cc2b6e58-2d6f-495e-95f3-9496105c4cba",
+     "Jace Beleren"
+    ],
+    [
+     4,
+     "7f77a84e-5a4b-4834-aefa-3cecc175ae8e",
+     "Jace, the Mind Sculptor"
+    ],
+    [
+     3,
+     "f3abd4d1-a975-4e85-8684-aa0fce029670",
+     "Grave Titan"
+    ],
+    [
+     3,
+     "b333c194-d285-4dfb-984c-57b7e88393af",
+     "Sea Gate Oracle"
+    ],
+    [
+     2,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
+    ],
+    [
+     3,
+     "59e7f2ae-4535-4191-98be-3e65b6b2befa",
+     "Doom Blade"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     4,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     4,
+     "ac641490-ca14-48d7-8cc4-b69ce984befa",
+     "Preordain"
+    ],
+    [
+     1,
+     "255d752a-8251-4e4c-99d6-4a1648de1474",
+     "Ratchet Bomb"
+    ],
+    [
+     4,
+     "af32757c-9d3c-4f6c-a6fa-d5729a440382",
+     "Spreading Seas"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "250cb58b-2924-4dff-92fe-ac0ebbbeb218",
+     "Creeping Tar Pit"
+    ],
+    [
+     4,
+     "a2b48695-f7d7-42ce-a8a0-2a723428542a",
+     "Darkslick Shores"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     1,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     4,
+     "4927150d-7ff6-4232-b20e-d2ea245ac710",
+     "Tectonic Edge"
+    ],
+    [
+     1,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     3,
+     "eaf98e03-729b-4145-b2af-c910c415c15d",
+     "Flashfreeze"
+    ],
+    [
+     2,
+     "deeb942b-cf50-43f7-90a9-bdce4e42123a",
+     "Memoricide"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "255d752a-8251-4e4c-99d6-4a1648de1474",
+     "Ratchet Bomb"
+    ],
+    [
+     1,
+     "6dd5782d-2d1a-4d6b-8381-e15d0d5be24f",
+     "Stoic Rebuttal"
+    ],
+    [
+     3,
+     "feb244f8-bcb1-44cf-9940-2719221a7309",
+     "Vampire Nighthawk"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2010_World_Championships/Standard_decks#Lukas_Jaklovsky",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Christopher Wolf",
+   "placing": 7,
+   "archetype": "Blue Black Control",
+   "format": "Standard decks",
+   "title": "Christopher Wolf's UB Control deck",
+   "main": [
+    [
+     3,
+     "cc2b6e58-2d6f-495e-95f3-9496105c4cba",
+     "Jace Beleren"
+    ],
+    [
+     4,
+     "7f77a84e-5a4b-4834-aefa-3cecc175ae8e",
+     "Jace, the Mind Sculptor"
+    ],
+    [
+     3,
+     "f3abd4d1-a975-4e85-8684-aa0fce029670",
+     "Grave Titan"
+    ],
+    [
+     3,
+     "b333c194-d285-4dfb-984c-57b7e88393af",
+     "Sea Gate Oracle"
+    ],
+    [
+     3,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
+    ],
+    [
+     3,
+     "59e7f2ae-4535-4191-98be-3e65b6b2befa",
+     "Doom Blade"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     2,
+     "6dd5782d-2d1a-4d6b-8381-e15d0d5be24f",
+     "Stoic Rebuttal"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "ac641490-ca14-48d7-8cc4-b69ce984befa",
+     "Preordain"
+    ],
+    [
+     3,
+     "255d752a-8251-4e4c-99d6-4a1648de1474",
+     "Ratchet Bomb"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "250cb58b-2924-4dff-92fe-ac0ebbbeb218",
+     "Creeping Tar Pit"
+    ],
+    [
+     4,
+     "a2b48695-f7d7-42ce-a8a0-2a723428542a",
+     "Darkslick Shores"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     2,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     4,
+     "4927150d-7ff6-4232-b20e-d2ea245ac710",
+     "Tectonic Edge"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "c2555c38-1bfc-48c1-85aa-7e40117db78b",
+     "Consume the Meek"
+    ],
+    [
+     1,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
+    ],
+    [
+     1,
+     "59e7f2ae-4535-4191-98be-3e65b6b2befa",
+     "Doom Blade"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     3,
+     "eaf98e03-729b-4145-b2af-c910c415c15d",
+     "Flashfreeze"
+    ],
+    [
+     2,
+     "48712d36-5c13-4ded-87a4-68106da4a5cd",
+     "Mindbreak Trap"
+    ],
+    [
+     3,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "255d752a-8251-4e4c-99d6-4a1648de1474",
+     "Ratchet Bomb"
+    ],
+    [
+     1,
+     "acdf9fb0-96eb-4520-bd4b-b6480c7c9b29",
+     "Smother"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2010_World_Championships/Standard_decks#Christopher_Wolf",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Christopher Wolf",
+   "placing": 7,
+   "archetype": "Cruel Control",
+   "format": "Extended decks",
+   "title": "Christopher Wolf's Cruel Control deck",
+   "main": [
+    [
+     2,
+     "f3abd4d1-a975-4e85-8684-aa0fce029670",
+     "Grave Titan"
+    ],
+    [
+     3,
+     "244d4807-0802-41bc-9460-55ac38a28a72",
+     "Vendilion Clique"
+    ],
+    [
+     4,
+     "5f601f48-d24b-4883-9fde-b3f620e7c9ea",
+     "Wall of Omens"
+    ],
+    [
+     4,
+     "a3e51a35-09df-4189-b131-08a21e6a557d",
+     "Cryptic Command"
+    ],
+    [
+     4,
+     "d40ea3d9-8c48-4846-b1f4-99018d4fd789",
+     "Esper Charm"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     3,
+     "bd6ce147-c991-40ac-b276-65b630fad8b6",
+     "Volcanic Fallout"
+    ],
+    [
+     3,
+     "01294ac9-1a06-4ee8-b3b1-db1f07c9d94e",
+     "Cruel Ultimatum"
+    ],
+    [
+     2,
+     "d057289d-5e28-43d5-8ff3-4a1bc723477d",
+     "Day of Judgment"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "f1603384-4361-49c9-98aa-7785fc3504c4",
+     "Cascade Bluffs"
+    ],
+    [
+     1,
+     "876ac6f6-74de-4666-84c6-83d81f054723",
+     "Celestial Colonnade"
+    ],
+    [
+     1,
+     "250cb58b-2924-4dff-92fe-ac0ebbbeb218",
+     "Creeping Tar Pit"
+    ],
+    [
+     2,
+     "e9f5feb2-2c1a-46ce-885a-4f378d7d10af",
+     "Mystic Gate"
+    ],
+    [
+     4,
+     "67f43ac6-2a58-4b53-b5d7-0330e2a252e2",
+     "Reflecting Pool"
+    ],
+    [
+     3,
+     "e6415ffb-8b7a-41c3-bedf-0d4112b7b795",
+     "Sunken Ruins"
+    ],
+    [
+     4,
+     "2da7c49f-cc1e-45d9-9cbf-067e92b0daef",
+     "Vivid Creek"
+    ],
+    [
+     3,
+     "20b32052-f66f-4eb8-b56e-00d531907f19",
+     "Vivid Marsh"
+    ],
+    [
+     3,
+     "dee99df5-628f-4a4e-a203-4dfddc927373",
+     "Vivid Meadow"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "d057289d-5e28-43d5-8ff3-4a1bc723477d",
+     "Day of Judgment"
+    ],
+    [
+     2,
+     "cc2b6e58-2d6f-495e-95f3-9496105c4cba",
+     "Jace Beleren"
+    ],
+    [
+     4,
+     "492e0e6c-8c27-4376-938b-f8a8b6205810",
+     "Leyline of Sanctity"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
+    ],
+    [
+     1,
+     "244d4807-0802-41bc-9460-55ac38a28a72",
+     "Vendilion Clique"
+    ],
+    [
+     1,
+     "bd6ce147-c991-40ac-b276-65b630fad8b6",
+     "Volcanic Fallout"
+    ],
+    [
+     2,
+     "a3bb8ce0-e61e-438d-8875-32473bb5b61c",
+     "Wispmare"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2010_World_Championships/Extended_decks#Christopher_Wolf",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jonathan Randle",
+   "placing": 8,
+   "archetype": "Blue White Control",
+   "format": "Standard decks",
+   "title": "Jonathan Randle's WU Control deck",
+   "main": [
+    [
+     2,
+     "5f815e69-fdd6-4186-9317-25f5c7e0b08e",
+     "Elspeth Tirel"
+    ],
+    [
+     2,
+     "7340dbcb-4b26-4038-be8c-a89e76294221",
+     "Gideon Jura"
+    ],
+    [
+     2,
+     "cc2b6e58-2d6f-495e-95f3-9496105c4cba",
+     "Jace Beleren"
+    ],
+    [
+     4,
+     "7f77a84e-5a4b-4834-aefa-3cecc175ae8e",
+     "Jace, the Mind Sculptor"
+    ],
+    [
+     3,
+     "0e11792b-7fe5-4208-aa0b-e5d09b2b65fe",
+     "Baneslayer Angel"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "6dd5782d-2d1a-4d6b-8381-e15d0d5be24f",
+     "Stoic Rebuttal"
+    ],
+    [
+     2,
+     "d057289d-5e28-43d5-8ff3-4a1bc723477d",
+     "Day of Judgment"
+    ],
+    [
+     4,
+     "efc12fda-054b-466a-a863-06cf54878172",
+     "Oust"
+    ],
+    [
+     4,
+     "ac641490-ca14-48d7-8cc4-b69ce984befa",
+     "Preordain"
+    ],
+    [
+     4,
+     "af32757c-9d3c-4f6c-a6fa-d5729a440382",
+     "Spreading Seas"
+    ],
+    [
+     3,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "876ac6f6-74de-4666-84c6-83d81f054723",
+     "Celestial Colonnade"
+    ],
+    [
+     4,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     2,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     4,
+     "9e7a240d-dc33-47ac-9f17-77fab4c1c340",
+     "Seachrome Coast"
+    ],
+    [
+     4,
+     "4927150d-7ff6-4232-b20e-d2ea245ac710",
+     "Tectonic Edge"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "0e11792b-7fe5-4208-aa0b-e5d09b2b65fe",
+     "Baneslayer Angel"
+    ],
+    [
+     3,
+     "eaf98e03-729b-4145-b2af-c910c415c15d",
+     "Flashfreeze"
+    ],
+    [
+     4,
+     "a33f6070-590c-4be8-9180-b1ac2608cbc4",
+     "Leonin Arbiter"
+    ],
+    [
+     1,
+     "48712d36-5c13-4ded-87a4-68106da4a5cd",
+     "Mindbreak Trap"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     3,
+     "255d752a-8251-4e4c-99d6-4a1648de1474",
+     "Ratchet Bomb"
+    ],
+    [
+     1,
+     "a8bf8ff8-d924-4fd2-b5ed-05b38f55325a",
+     "Venser, the Sojourner"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2010_World_Championships/Standard_decks#Jonathan_Randle",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jonathan Randle",
+   "placing": 8,
+   "archetype": "Faeries",
+   "format": "Extended decks",
+   "title": "Jonathan Randle's Faeires deck",
+   "main": [
+    [
+     2,
+     "7f77a84e-5a4b-4834-aefa-3cecc175ae8e",
+     "Jace, the Mind Sculptor"
+    ],
+    [
+     4,
+     "d1946f91-0653-4647-b3de-95d78b9597c4",
+     "Mistbind Clique"
+    ],
+    [
+     4,
+     "32e60fb4-e841-4f82-9c83-5e63766e8e6f",
+     "Spellstutter Sprite"
+    ],
+    [
+     3,
+     "244d4807-0802-41bc-9460-55ac38a28a72",
+     "Vendilion Clique"
+    ],
+    [
+     3,
+     "a3e51a35-09df-4189-b131-08a21e6a557d",
+     "Cryptic Command"
+    ],
+    [
+     3,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
+    ],
+    [
+     1,
+     "59e7f2ae-4535-4191-98be-3e65b6b2befa",
+     "Doom Blade"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     2,
+     "acdf9fb0-96eb-4520-bd4b-b6480c7c9b29",
+     "Smother"
+    ],
+    [
+     1,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "fb868840-09fa-49b1-85cb-b08ad065e972",
+     "Bitterblossom"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "250cb58b-2924-4dff-92fe-ac0ebbbeb218",
+     "Creeping Tar Pit"
+    ],
+    [
+     4,
+     "a2b48695-f7d7-42ce-a8a0-2a723428542a",
+     "Darkslick Shores"
+    ],
+    [
+     4,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     4,
+     "09f52275-99e6-45e0-b2db-cafe26d5fb91",
+     "Secluded Glen"
+    ],
+    [
+     3,
+     "e6415ffb-8b7a-41c3-bedf-0d4112b7b795",
+     "Sunken Ruins"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "4927150d-7ff6-4232-b20e-d2ea245ac710",
+     "Tectonic Edge"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
+    ],
+    [
+     2,
+     "5f3f68b5-8c6a-4181-bb8a-9c73967d198a",
+     "Glen Elendra Archmage"
+    ],
+    [
+     2,
+     "d6850616-7db5-4141-9ab0-ae8d1f08114f",
+     "Infest"
+    ],
+    [
+     2,
+     "cc2b6e58-2d6f-495e-95f3-9496105c4cba",
+     "Jace Beleren"
+    ],
+    [
+     2,
+     "255d752a-8251-4e4c-99d6-4a1648de1474",
+     "Ratchet Bomb"
+    ],
+    [
+     1,
+     "4927150d-7ff6-4232-b20e-d2ea245ac710",
+     "Tectonic Edge"
+    ],
+    [
+     3,
+     "423bebcc-8fa0-49c4-aa22-728bf51a535b",
+     "Wall of Tanglecord"
+    ],
+    [
+     2,
+     "d1a60f44-7696-49ee-91fb-cab5b3102962",
+     "Wurmcoil Engine"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2010_World_Championships/Extended_decks#Jonathan_Randle",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [
+  "Ian Chung",
+  "Mario Castillo",
+  "Brian Kibler",
+  "Patrik Surab and Ivan Floch",
+  "Cristian Zúñiga",
+  "Ian Wood",
+  "Pierre Canali",
+  "Peter Vieren",
+  "Ali Aintrazi",
+  "Ken Yukuhiro",
+  "Robert Jurkovic",
+  "Jeremy Neeman",
+  "Pascal Maynard",
+  "Mat Marr",
+  "Ivan Floch",
+  "Adam Witton"
+ ],
+ "unresolved": [],
+ "fuzzy": {}
+}

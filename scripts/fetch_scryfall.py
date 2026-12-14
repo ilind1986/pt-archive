@@ -1,7 +1,7 @@
 """Download Scryfall bulk data (default_cards) and the set list into cache/,
 then reduce them to compact indexes in build/:
 
-  build/sets.json   code -> {name, released, type, parent}
+  build/sets.json   code -> {name, released, type, parent, block, digital}
   build/cards.json  oracle_id -> {name, mana, cmc, type, pt, text, kw, colors, ci,
                                   img, printings: [[set, released], ...]}
 
@@ -12,7 +12,7 @@ import gzip, json, os, sys, time, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, "cache")
 BUILD = os.path.join(ROOT, "build")
-HDR = {"User-Agent": "PTArchive/0.1", "Accept": "application/json"}
+HDR = {"User-Agent": "SpikeWeaver/0.1", "Accept": "application/json"}
 
 
 def get(url):
@@ -61,7 +61,8 @@ def reduce():
     with open(os.path.join(CACHE, "sets.json")) as f:
         raw_sets = json.load(f)
     sets = {s["code"]: {"name": s["name"], "released": s.get("released_at"),
-                        "type": s["set_type"], "parent": s.get("parent_set_code")}
+                        "type": s["set_type"], "parent": s.get("parent_set_code"),
+                        "block": s.get("block_code"), "digital": s.get("digital", False)}
             for s in raw_sets}
     cards = {}
     with gzip.open(os.path.join(CACHE, "default_cards.jsonl.gz"), "rt") as f:

@@ -1,12 +1,15 @@
 <script>
   // A radio-dial tuning strip: one column per year, one tick per event.
-  // Drag/scroll sideways; arrow keys step a year; the needle marks the selected year.
+  // Arrow keys step a year; hovering (or focusing) a year shows each event's winner and the winning colours.
   import { go } from '../lib/router.svelte.js';
+  import { cost } from '../lib/colors.js';
+  import Mana from './Mana.svelte';
   let { ix, selected } = $props();
   const first = ix.years[0], last = Math.max(...ix.years);
   const years = Array.from({ length: last - first + 1 }, (_, i) => first + i);
   const byYear = Object.groupBy(ix.events, (e) => e.year);
   let strip;
+  let tip = $state(null); // { y, x, top }
 
   $effect(() => {
     const el = selected && strip?.querySelector(`[data-y="${selected}"]`);
@@ -17,16 +20,24 @@
     const cur = selected ?? first - 1;
     if (e.key === 'ArrowRight' && cur < last) { go('year/' + (cur + 1)); e.preventDefault(); }
     if (e.key === 'ArrowLeft' && cur > first) { go('year/' + (cur - 1)); e.preventDefault(); }
+    if (e.key === 'Escape') tip = null;
+  }
+  function show(y, el) {
+    if (matchMedia('(hover: none)').matches) return;
+    const r = el.getBoundingClientRect();
+    tip = { y, x: Math.min(Math.max(12, r.left + r.width / 2 - 140), innerWidth - 292), top: r.bottom + 6 };
   }
 </script>
 
 <div class="dial" role="toolbar" aria-label="Years" tabindex="0" onkeydown={key}>
-  <div class="strip" bind:this={strip}>
+  <div class="strip" bind:this={strip} onscroll={() => (tip = null)}>
     {#each years as y (y)}
       {@const evs = byYear[y] ?? []}
       {@const covered = evs.some((e) => e.covered)}
       <button data-y={y} class="year" class:on={y === selected} class:covered onclick={() => go('year/' + y)}
-        aria-current={y === selected ? 'true' : undefined} title="{evs.length} events{covered ? '' : ' · decklists not yet archived'}">
+        onmouseenter={(e) => show(y, e.currentTarget)} onmouseleave={() => (tip = null)}
+        onfocus={(e) => show(y, e.currentTarget)} onblur={() => (tip = null)}
+        aria-current={y === selected ? 'true' : undefined} aria-label="{y}: {evs.length} events">
         <span class="ticks">
           {#each evs as e (e.id)}<i class:worlds={e.kind === 'worlds'} class:has={e.covered}></i>{/each}
         </span>
@@ -35,6 +46,26 @@
     {/each}
   </div>
 </div>
+
+{#if tip}
+  {@const evs = (byYear[tip.y] ?? []).toSorted((a, b) => a.date.localeCompare(b.date))}
+  <div class="tip" style:left="{tip.x}px" style:top="{tip.top}px" role="tooltip">
+    <div class="head"><b>{tip.y}</b><span class="muted small">{evs.length} {evs.length === 1 ? 'event' : 'events'}</span></div>
+    {#each evs as e (e.id)}
+      <div class="ev">
+        <span class="name small">{e.name.replace(/^\d{4} /, '')}</span>
+        <span class="syms">
+          {#each e.win ?? [] as w, k (w.i)}
+            {#if k}<span class="muted small">/</span>{/if}
+            <Mana cost={cost(w.c || 'C')} size={15} />
+          {:else}
+            <span class="muted small" title="Winning list not archived yet">–</span>
+          {/each}
+        </span>
+      </div>
+    {/each}
+  </div>
+{/if}
 
 <style>
   .dial { background: var(--panel); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; }
@@ -49,7 +80,7 @@
     border-left: 1px solid var(--line);
   }
   .ticks { display: flex; gap: 3px; height: 26px; align-items: flex-end; }
-  .ticks i { width: 3px; height: 14px; background: var(--line); border-radius: 2px; }
+  .ticks i { width: 3px; height: 14px; background: var(--line); border-radius: 2px; transition: background .15s, height .15s; }
   .ticks i.has { background: var(--muted); height: 20px; }
   .ticks i.worlds { height: 26px; }
   .label { font-size: 13px; font-weight: 500; }
@@ -61,4 +92,13 @@
     content: ''; position: absolute; top: -12px; bottom: -10px; left: 50%; width: 2px;
     background: var(--accent); opacity: .35; transform: translateX(-50%);
   }
+  .tip {
+    position: fixed; z-index: 40; width: 280px; max-height: 70vh; overflow: auto; pointer-events: none;
+    background: var(--raise); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow);
+    padding: 10px 12px; animation: pop .12s ease-out;
+  }
+  @keyframes pop { from { opacity: 0; transform: translateY(-4px); } }
+  .head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 4px; }
+  .ev { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 6px 0; border-top: 1px solid var(--line); }
+  .syms { display: inline-flex; gap: 6px; align-items: center; flex: none; }
 </style>

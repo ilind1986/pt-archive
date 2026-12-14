@@ -1,0 +1,1195 @@
+{
+ "event_id": "2004-world-championships",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Julien Nuijten",
+   "archetype": "Standard: Astral Slide; Block: Affinity",
+   "refs": [
+    {
+     "page": "2004 World Championships/Standard decks",
+     "anchor": "Julien Nuijten",
+     "label": "Astral Slide"
+    }
+   ]
+  },
+  {
+   "place": 2,
+   "player": "Aeo Paquette",
+   "archetype": "Standard: Affinity; Block: Affinity",
+   "refs": [
+    {
+     "page": "2004 World Championships/Standard decks",
+     "anchor": "Aeo Paquette",
+     "label": "Affinity"
+    }
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Ryou Ogura",
+   "archetype": "Standard: Affinity; Block: Red Green Anti-Affinity",
+   "refs": [
+    {
+     "page": "2004 World Championships/Standard decks",
+     "anchor": "Ryou Ogura",
+     "label": "Affinity"
+    }
+   ]
+  },
+  {
+   "place": 4,
+   "player": "Manuel Bevand",
+   "archetype": "Standard: Krark-Clan Ironworks; Block: Cog Control",
+   "refs": [
+    {
+     "page": "2004 World Championships/Block decks",
+     "anchor": "Manuel Bevand",
+     "label": "Cog Control"
+    }
+   ]
+  },
+  {
+   "place": 5,
+   "player": "Kamiel Cornelissen",
+   "archetype": "Standard: Affinity; Block: Affinity",
+   "refs": [
+    {
+     "page": "2004 World Championships/Standard decks",
+     "anchor": "Kamiel Cornelissen",
+     "label": "Affinity"
+    }
+   ]
+  },
+  {
+   "place": 6,
+   "player": "Terry Soh",
+   "archetype": "Standard: Astral Slide; Block: Red Green Control",
+   "refs": [
+    {
+     "page": "2004 World Championships/Standard decks",
+     "anchor": "Terry Soh",
+     "label": "Astral Slide"
+    }
+   ]
+  },
+  {
+   "place": 7,
+   "player": "Gabriel Nassif",
+   "archetype": "Standard: Blue White Control; Block: Monogreen Anti-Affinity",
+   "refs": [
+    {
+     "page": "2004 World Championships/Standard decks",
+     "anchor": "Gabriel Nassif",
+     "label": "Blue White Control"
+    },
+    {
+     "page": "2004 World Championships/Block decks",
+     "anchor": "Gabriel Nassif",
+     "label": "Monogreen Anti-Affinity"
+    }
+   ]
+  },
+  {
+   "place": 8,
+   "player": "Murray Evans",
+   "archetype": "Standard: Affinity; Block: Affinity",
+   "refs": [
+    {
+     "page": "2004 World Championships/Standard decks",
+     "anchor": "Murray Evans",
+     "label": "Affinity"
+    }
+   ]
+  }
+ ],
+ "decks": [
+  {
+   "player": "Julien Nuijten",
+   "placing": 1,
+   "archetype": "Astral Slide",
+   "format": "Standard decks",
+   "title": "Julien Nuijten's Astral Slide deck",
+   "main": [
+    [
+     4,
+     "04d8615c-3883-4251-9790-1d8a4a40e142",
+     "Eternal Dragon"
+    ],
+    [
+     4,
+     "30b24e8e-3b0e-4d8e-90f3-f66eb7c1858c",
+     "Eternal Witness"
+    ],
+    [
+     4,
+     "5aa6d553-a144-4c5b-83fa-65e931903899",
+     "Viridian Shaman"
+    ],
+    [
+     4,
+     "aa4ecefa-808e-4706-af16-4ea5af9743fc",
+     "Renewed Faith"
+    ],
+    [
+     2,
+     "b302bce5-d7ad-46d8-9dbf-8159e8709b4f",
+     "Wing Shards"
+    ],
+    [
+     2,
+     "ae19dce5-c9fc-4fbe-99b5-dc6a12124a68",
+     "Akroma's Vengeance"
+    ],
+    [
+     2,
+     "67a98359-6f02-4556-ad47-c01b643686d6",
+     "Decree of Justice"
+    ],
+    [
+     1,
+     "23b36aef-961f-4a78-9652-8594ad73102e",
+     "Plow Under"
+    ],
+    [
+     4,
+     "8539f295-5d58-4436-a73a-b9277c4c7795",
+     "Rampant Growth"
+    ],
+    [
+     4,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     4,
+     "70f14b10-8129-4249-a267-8b4be5d9befa",
+     "Astral Slide"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "8dec6fcf-1254-4b1b-ba23-7a3e492a7241",
+     "Secluded Steppe"
+    ],
+    [
+     4,
+     "9f8fe514-77ed-41b4-a6f3-c6f095bb97be",
+     "Tranquil Thicket"
+    ],
+    [
+     4,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "df2738fe-9cd1-4347-8808-105fcfde1190",
+     "Circle of Protection: Red"
+    ],
+    [
+     4,
+     "0ff78353-a26e-4b5a-948d-1c3b41d2dd1f",
+     "Oxidize"
+    ],
+    [
+     3,
+     "23b36aef-961f-4a78-9652-8594ad73102e",
+     "Plow Under"
+    ],
+    [
+     2,
+     "685a7f67-6809-4386-990f-c52d1846a584",
+     "Rude Awakening"
+    ],
+    [
+     3,
+     "4538ec2c-867e-412b-b6e3-a57f8e29ba84",
+     "Scrabbling Claws"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2004_World_Championships/Standard_decks#Julien_Nuijten",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Aeo Paquette",
+   "placing": 2,
+   "archetype": "Affinity",
+   "format": "Standard decks",
+   "title": "Aeo Paquette's Affinity deck",
+   "main": [
+    [
+     4,
+     "62e7e7b1-9887-4d15-b0e5-a8ddc711bd88",
+     "Arcbound Ravager"
+    ],
+    [
+     4,
+     "6d9af084-cd5d-4242-b0f0-24a36d0a75d4",
+     "Arcbound Worker"
+    ],
+    [
+     4,
+     "c8625113-0ce4-4454-83a1-25c31b8bfb9a",
+     "Disciple of the Vault"
+    ],
+    [
+     4,
+     "a927fd33-f183-48d9-b582-55d379d70e13",
+     "Frogmite"
+    ],
+    [
+     4,
+     "a3a98bc9-caa0-49b7-951c-fe4e4f54e4ba",
+     "Ornithopter"
+    ],
+    [
+     2,
+     "3c88108e-d983-427a-9b85-b9cdd2d5083b",
+     "Somber Hoverguard"
+    ],
+    [
+     4,
+     "d3c623f3-c7c9-47c0-8096-6dee3267baff",
+     "Shrapnel Blast"
+    ],
+    [
+     4,
+     "cce9bbff-82dc-4b2f-addd-d6715588de20",
+     "Thoughtcast"
+    ],
+    [
+     4,
+     "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
+     "Chrome Mox"
+    ],
+    [
+     4,
+     "75564721-e4e9-463a-b49e-f0c7cd6f53a7",
+     "Cranial Plating"
+    ],
+    [
+     4,
+     "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
+     "Welding Jar"
+    ],
+    [
+     3,
+     "40d45c02-6416-4e19-8fe3-0ddadf5ba627",
+     "Blinkmoth Nexus"
+    ],
+    [
+     4,
+     "f4819061-b0b5-48ab-af7b-6525c3d2eab7",
+     "Great Furnace"
+    ],
+    [
+     3,
+     "b92e9854-4527-4133-8615-e282a213e7e3",
+     "Glimmervoid"
+    ],
+    [
+     4,
+     "39451b4d-cd7a-40da-b457-cb51b609173f",
+     "Seat of the Synod"
+    ],
+    [
+     4,
+     "09496421-74e4-466a-9546-56f2a0c8eef4",
+     "Vault of Whispers"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     4,
+     "13d92af9-a6e2-4847-b2e9-179fe0cc840e",
+     "Furnace Dragon"
+    ],
+    [
+     4,
+     "64bf8929-f5f2-4d50-8667-13b1d007bcfc",
+     "Seething Song"
+    ],
+    [
+     3,
+     "56956afd-db53-4542-816b-490c8b0bbcf7",
+     "Serum Visions"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2004_World_Championships/Standard_decks#Aeo_Paquette",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ryou Ogura",
+   "placing": 3,
+   "archetype": "Affinity",
+   "format": "Standard decks",
+   "title": "Ryou Ogura's Goblin deck",
+   "main": [
+    [
+     4,
+     "436f9a5d-ec26-4c88-9851-b88fe742fa67",
+     "Clickslither"
+    ],
+    [
+     2,
+     "467ea3e3-7767-405a-9d1a-8fa5de696376",
+     "Gempalm Incinerator"
+    ],
+    [
+     4,
+     "4d74d12b-1ffb-482f-8bac-635a8d4d32e9",
+     "Goblin Piledriver"
+    ],
+    [
+     4,
+     "d81285b7-a718-411a-8be3-ecc0cfe0bcb0",
+     "Goblin Sharpshooter"
+    ],
+    [
+     4,
+     "ae93292a-458a-441b-a7de-4b10f0d20cc0",
+     "Goblin Sledder"
+    ],
+    [
+     4,
+     "39882df0-c20f-469d-94ba-1617224e71a1",
+     "Goblin Warchief"
+    ],
+    [
+     3,
+     "ddc7f59a-bbb1-4ba1-82c8-6813fd191940",
+     "Siege-Gang Commander"
+    ],
+    [
+     4,
+     "c18013e4-0b99-44e3-a2b2-027ace68723a",
+     "Skirk Prospector"
+    ],
+    [
+     4,
+     "b27bc09a-ebea-498c-87f2-753852569a73",
+     "Sparksmith"
+    ],
+    [
+     4,
+     "6fc26faa-94a8-433f-8863-126c2d2e73b0",
+     "Electrostatic Bolt"
+    ],
+    [
+     19,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "40d45c02-6416-4e19-8fe3-0ddadf5ba627",
+     "Blinkmoth Nexus"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "a28fc506-a98c-4b4d-a0f4-7d971489ccbb",
+     "Arc-Slogger"
+    ],
+    [
+     2,
+     "467ea3e3-7767-405a-9d1a-8fa5de696376",
+     "Gempalm Incinerator"
+    ],
+    [
+     2,
+     "c9b1557b-70b1-44f2-9fc2-7aa0b035b187",
+     "Goblin Charbelcher"
+    ],
+    [
+     4,
+     "90cd8274-3f21-4b78-8910-dcaa5f8fe25d",
+     "Relic Barrier"
+    ],
+    [
+     3,
+     "7652f328-e142-494b-a869-772ced10c26a",
+     "Sulfuric Vortex"
+    ],
+    [
+     2,
+     "2ccdc60a-49a9-44b9-a7af-0ebf18b26785",
+     "Sword of Fire and Ice"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2004_World_Championships/Standard_decks#Ryou_Ogura",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Manuel Bevand",
+   "placing": 4,
+   "archetype": "Cog Control",
+   "format": "Block decks",
+   "title": "Manuel Bevand's ''Last Hope! Go!'' deck",
+   "main": [
+    [
+     4,
+     "db2f3a06-f75e-4689-b147-9820aebb30e2",
+     "Auriok Salvagers"
+    ],
+    [
+     2,
+     "275f70e9-a5b8-4eeb-935d-8f4cffc3293b",
+     "Pristine Angel"
+    ],
+    [
+     3,
+     "ffc95093-24a2-4616-a44a-24788e8df9c8",
+     "Trinket Mage"
+    ],
+    [
+     3,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     4,
+     "96cf3c10-733d-4110-9dab-43d0cd4e6629",
+     "Condescend"
+    ],
+    [
+     3,
+     "fc401c08-514d-43ea-9f57-6c3afe7c2652",
+     "Pulse of the Fields"
+    ],
+    [
+     4,
+     "939e6f71-185e-41f2-9d54-72cce06f1dce",
+     "Thirst for Knowledge"
+    ],
+    [
+     4,
+     "4b033a0a-c1ae-44d7-9662-72cbbfda024b",
+     "Aether Spellbomb"
+    ],
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     1,
+     "2c10cae2-951a-4f4f-94e4-8713b58d07dd",
+     "Pyrite Spellbomb"
+    ],
+    [
+     1,
+     "014c94d8-2c39-4d33-902b-fa2398406fd5",
+     "Sunbeam Spellbomb"
+    ],
+    [
+     4,
+     "31f15274-301b-47c5-ba19-0ced04520878",
+     "Wayfarer's Bauble"
+    ],
+    [
+     4,
+     "51092634-308e-4779-aa51-182715dbc734",
+     "March of the Machines"
+    ],
+    [
+     10,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     11,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     3,
+     "33d6a17a-0112-4d4f-a24a-0769360408a8",
+     "Last Word"
+    ],
+    [
+     1,
+     "275f70e9-a5b8-4eeb-935d-8f4cffc3293b",
+     "Pristine Angel"
+    ],
+    [
+     4,
+     "d06f0f7c-0270-44be-991a-a5ebbddb0900",
+     "Purge"
+    ],
+    [
+     4,
+     "90cd8274-3f21-4b78-8910-dcaa5f8fe25d",
+     "Relic Barrier"
+    ],
+    [
+     1,
+     "4538ec2c-867e-412b-b6e3-a57f8e29ba84",
+     "Scrabbling Claws"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2004_World_Championships/Block_decks#Manuel_Bevand",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Kamiel Cornelissen",
+   "placing": 5,
+   "archetype": "Affinity",
+   "format": "Standard decks",
+   "title": "Kamiel Cornelissen's Plating Affinity deck",
+   "main": [
+    [
+     4,
+     "62e7e7b1-9887-4d15-b0e5-a8ddc711bd88",
+     "Arcbound Ravager"
+    ],
+    [
+     4,
+     "6d9af084-cd5d-4242-b0f0-24a36d0a75d4",
+     "Arcbound Worker"
+    ],
+    [
+     3,
+     "3095f2cf-05c3-4381-929f-c526b6fc30a7",
+     "Atog"
+    ],
+    [
+     4,
+     "c8625113-0ce4-4454-83a1-25c31b8bfb9a",
+     "Disciple of the Vault"
+    ],
+    [
+     4,
+     "a927fd33-f183-48d9-b582-55d379d70e13",
+     "Frogmite"
+    ],
+    [
+     4,
+     "2d8e1054-654f-42e8-8c29-12c3cf13a3eb",
+     "Myr Enforcer"
+    ],
+    [
+     1,
+     "d07d3be3-f69d-4484-8467-cffd43871788",
+     "Myr Retriever"
+    ],
+    [
+     4,
+     "cce9bbff-82dc-4b2f-addd-d6715588de20",
+     "Thoughtcast"
+    ],
+    [
+     4,
+     "fc148e1e-dff0-448e-9f16-625341754356",
+     "Aether Vial"
+    ],
+    [
+     4,
+     "2e03e44a-9fff-4490-859f-b42e89e8563a",
+     "Chromatic Sphere"
+    ],
+    [
+     4,
+     "75564721-e4e9-463a-b49e-f0c7cd6f53a7",
+     "Cranial Plating"
+    ],
+    [
+     4,
+     "40d45c02-6416-4e19-8fe3-0ddadf5ba627",
+     "Blinkmoth Nexus"
+    ],
+    [
+     3,
+     "8dc067bf-f78f-4ac4-b6e7-b305c42cf0bc",
+     "Darksteel Citadel"
+    ],
+    [
+     1,
+     "b92e9854-4527-4133-8615-e282a213e7e3",
+     "Glimmervoid"
+    ],
+    [
+     4,
+     "f4819061-b0b5-48ab-af7b-6525c3d2eab7",
+     "Great Furnace"
+    ],
+    [
+     4,
+     "39451b4d-cd7a-40da-b457-cb51b609173f",
+     "Seat of the Synod"
+    ],
+    [
+     4,
+     "09496421-74e4-466a-9546-56f2a0c8eef4",
+     "Vault of Whispers"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "6fc26faa-94a8-433f-8863-126c2d2e73b0",
+     "Electrostatic Bolt"
+    ],
+    [
+     1,
+     "b92e9854-4527-4133-8615-e282a213e7e3",
+     "Glimmervoid"
+    ],
+    [
+     2,
+     "d07d3be3-f69d-4484-8467-cffd43871788",
+     "Myr Retriever"
+    ],
+    [
+     3,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     4,
+     "90cd8274-3f21-4b78-8910-dcaa5f8fe25d",
+     "Relic Barrier"
+    ],
+    [
+     1,
+     "3c88108e-d983-427a-9b85-b9cdd2d5083b",
+     "Somber Hoverguard"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2004_World_Championships/Standard_decks#Kamiel_Cornelissen",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Terry Soh",
+   "placing": 6,
+   "archetype": "Astral Slide",
+   "format": "Standard decks",
+   "title": "Terry Soh's ''Rift-Slide'' deck",
+   "main": [
+    [
+     4,
+     "04d8615c-3883-4251-9790-1d8a4a40e142",
+     "Eternal Dragon"
+    ],
+    [
+     4,
+     "30b24e8e-3b0e-4d8e-90f3-f66eb7c1858c",
+     "Eternal Witness"
+    ],
+    [
+     3,
+     "82406175-63b3-4972-be8b-db0e70c908cb",
+     "Krosan Tusker"
+    ],
+    [
+     4,
+     "00c0543c-2a1f-4425-8283-4062d74a1637",
+     "Solemn Simulacrum"
+    ],
+    [
+     2,
+     "5aa6d553-a144-4c5b-83fa-65e931903899",
+     "Viridian Shaman"
+    ],
+    [
+     4,
+     "aa4ecefa-808e-4706-af16-4ea5af9743fc",
+     "Renewed Faith"
+    ],
+    [
+     2,
+     "463fc961-d34e-4f40-b383-5b78a0fcb5c8",
+     "Slice and Dice"
+    ],
+    [
+     4,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     4,
+     "70f14b10-8129-4249-a267-8b4be5d9befa",
+     "Astral Slide"
+    ],
+    [
+     3,
+     "ac3fb7ef-709c-40be-a75b-1b438708388d",
+     "Lightning Rift"
+    ],
+    [
+     8,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "8dec6fcf-1254-4b1b-ba23-7a3e492a7241",
+     "Secluded Steppe"
+    ],
+    [
+     3,
+     "9b64c0f4-b917-4a0d-b033-30ab71aab807",
+     "Shivan Oasis"
+    ],
+    [
+     4,
+     "9f8fe514-77ed-41b4-a6f3-c6f095bb97be",
+     "Tranquil Thicket"
+    ],
+    [
+     1,
+     "6587a463-a108-4854-b6d1-944e89b8c8a4",
+     "Wooded Foothills"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "0ff78353-a26e-4b5a-948d-1c3b41d2dd1f",
+     "Oxidize"
+    ],
+    [
+     4,
+     "23b36aef-961f-4a78-9652-8594ad73102e",
+     "Plow Under"
+    ],
+    [
+     3,
+     "90cd8274-3f21-4b78-8910-dcaa5f8fe25d",
+     "Relic Barrier"
+    ],
+    [
+     3,
+     "aa7cd6e6-35a6-4c18-9d66-dc2a95206401",
+     "Silver Knight"
+    ],
+    [
+     2,
+     "d17d071d-dbee-4d65-8435-137f35cd89ca",
+     "Sundering Titan"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2004_World_Championships/Standard_decks#Terry_Soh",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Gabriel Nassif",
+   "placing": 7,
+   "archetype": "Blue White Control",
+   "format": "Standard decks",
+   "title": "Gabriel Nassif's White Blue Control deck",
+   "main": [
+    [
+     2,
+     "04d8615c-3883-4251-9790-1d8a4a40e142",
+     "Eternal Dragon"
+    ],
+    [
+     3,
+     "2f6e9ab8-6951-4c5f-bcde-0e96e0fe87f2",
+     "Exalted Angel"
+    ],
+    [
+     3,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     3,
+     "96cf3c10-733d-4110-9dab-43d0cd4e6629",
+     "Condescend"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     3,
+     "bb27bfdf-fe8d-45bd-ad62-8118dce06eda",
+     "Rewind"
+    ],
+    [
+     4,
+     "939e6f71-185e-41f2-9d54-72cce06f1dce",
+     "Thirst for Knowledge"
+    ],
+    [
+     2,
+     "ae19dce5-c9fc-4fbe-99b5-dc6a12124a68",
+     "Akroma's Vengeance"
+    ],
+    [
+     4,
+     "67a98359-6f02-4556-ad47-c01b643686d6",
+     "Decree of Justice"
+    ],
+    [
+     4,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     3,
+     "31f15274-301b-47c5-ba19-0ced04520878",
+     "Wayfarer's Bauble"
+    ],
+    [
+     7,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "f705c0eb-9c6c-4315-a860-208ed0c5d93e",
+     "Cloudpost"
+    ],
+    [
+     4,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
+    ],
+    [
+     3,
+     "cfdd5dc6-593e-495a-8cfe-3a56b3c4c7df",
+     "Temple of the False God"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "5f5e0b10-c8cf-450c-bfd3-bcb0528ec330",
+     "Pacifism"
+    ],
+    [
+     4,
+     "d06f0f7c-0270-44be-991a-a5ebbddb0900",
+     "Purge"
+    ],
+    [
+     2,
+     "90cd8274-3f21-4b78-8910-dcaa5f8fe25d",
+     "Relic Barrier"
+    ],
+    [
+     3,
+     "4538ec2c-867e-412b-b6e3-a57f8e29ba84",
+     "Scrabbling Claws"
+    ],
+    [
+     3,
+     "b3b00911-ece7-4484-bc36-f211ce72b6cc",
+     "Stifle"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2004_World_Championships/Standard_decks#Gabriel_Nassif",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Gabriel Nassif",
+   "placing": 7,
+   "archetype": "Monogreen Anti-Affinity",
+   "format": "Block decks",
+   "title": "Gabriel Nassif's ''BLOODBATH'' deck",
+   "main": [
+    [
+     4,
+     "30b24e8e-3b0e-4d8e-90f3-f66eb7c1858c",
+     "Eternal Witness"
+    ],
+    [
+     4,
+     "d7c8b636-b7ff-446d-aa51-516e2cfe2730",
+     "Molder Slug"
+    ],
+    [
+     4,
+     "de6854d1-bdb0-4b9a-b442-08d4d90a538d",
+     "Tel-Jilad Chosen"
+    ],
+    [
+     4,
+     "5aa6d553-a144-4c5b-83fa-65e931903899",
+     "Viridian Shaman"
+    ],
+    [
+     4,
+     "359db1e6-bed9-412f-9e7c-f827ff6f2229",
+     "Echoing Courage"
+    ],
+    [
+     4,
+     "0ff78353-a26e-4b5a-948d-1c3b41d2dd1f",
+     "Oxidize"
+    ],
+    [
+     4,
+     "6c853b95-3d98-44fd-b05a-02d05d5eb0b8",
+     "Tel-Jilad Justice"
+    ],
+    [
+     4,
+     "55f31c9c-a015-4965-a0c4-788b861dba21",
+     "Beacon of Creation"
+    ],
+    [
+     4,
+     "3a38d2d1-c4ff-4088-b1df-5feb9602ee2e",
+     "Blasting Station"
+    ],
+    [
+     24,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "ea86abfa-6cab-4ef0-8463-34136fc25b59",
+     "Duplicant"
+    ],
+    [
+     2,
+     "685a7f67-6809-4386-990f-c52d1846a584",
+     "Rude Awakening"
+    ],
+    [
+     3,
+     "2fd61c9f-44d2-48d7-a271-8e4208407cca",
+     "Oblivion Stone"
+    ],
+    [
+     4,
+     "efce3575-66ee-412f-af5b-961fd242bbde",
+     "Reap and Sow"
+    ],
+    [
+     3,
+     "0585ea6a-ef78-4386-a22c-6b8d8fc6c03c",
+     "Troll Ascetic"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2004_World_Championships/Block_decks#Gabriel_Nassif",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Murray Evans",
+   "placing": 8,
+   "archetype": "Affinity",
+   "format": "Standard decks",
+   "title": "Murray Evans's Affinity deck",
+   "main": [
+    [
+     4,
+     "62e7e7b1-9887-4d15-b0e5-a8ddc711bd88",
+     "Arcbound Ravager"
+    ],
+    [
+     4,
+     "6d9af084-cd5d-4242-b0f0-24a36d0a75d4",
+     "Arcbound Worker"
+    ],
+    [
+     4,
+     "c8625113-0ce4-4454-83a1-25c31b8bfb9a",
+     "Disciple of the Vault"
+    ],
+    [
+     4,
+     "a927fd33-f183-48d9-b582-55d379d70e13",
+     "Frogmite"
+    ],
+    [
+     4,
+     "3c88108e-d983-427a-9b85-b9cdd2d5083b",
+     "Somber Hoverguard"
+    ],
+    [
+     3,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     3,
+     "d3c623f3-c7c9-47c0-8096-6dee3267baff",
+     "Shrapnel Blast"
+    ],
+    [
+     3,
+     "7ffae8f8-3006-4969-a339-6d30678f87ea",
+     "Night's Whisper"
+    ],
+    [
+     4,
+     "cce9bbff-82dc-4b2f-addd-d6715588de20",
+     "Thoughtcast"
+    ],
+    [
+     3,
+     "2e03e44a-9fff-4490-859f-b42e89e8563a",
+     "Chromatic Sphere"
+    ],
+    [
+     3,
+     "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
+     "Chrome Mox"
+    ],
+    [
+     4,
+     "75564721-e4e9-463a-b49e-f0c7cd6f53a7",
+     "Cranial Plating"
+    ],
+    [
+     3,
+     "40d45c02-6416-4e19-8fe3-0ddadf5ba627",
+     "Blinkmoth Nexus"
+    ],
+    [
+     4,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     2,
+     "f4819061-b0b5-48ab-af7b-6525c3d2eab7",
+     "Great Furnace"
+    ],
+    [
+     4,
+     "39451b4d-cd7a-40da-b457-cb51b609173f",
+     "Seat of the Synod"
+    ],
+    [
+     4,
+     "09496421-74e4-466a-9546-56f2a0c8eef4",
+     "Vault of Whispers"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     2,
+     "6fc26faa-94a8-433f-8863-126c2d2e73b0",
+     "Electrostatic Bolt"
+    ],
+    [
+     4,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     3,
+     "1f2d6cf4-b8f4-440f-ac08-ca47ada868ac",
+     "Slobad, Goblin Tinkerer"
+    ],
+    [
+     2,
+     "b81f041d-98db-4408-9472-c483e4a502bc",
+     "Terror"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2004_World_Championships/Standard_decks#Murray_Evans",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [
+  "Andrei Häyrynen",
+  "Bruno Carvalho",
+  "Brock Parker and William Jensen",
+  "Saša Zorc",
+  "Jan Skampa",
+  "Manuel Bevand",
+  "Marco Blume",
+  "Raffaele Lo Moro",
+  "Antoine Ruel",
+  "Eugene Harvey",
+  "Murray Evans",
+  "Tsuyoshi Fujita",
+  "Grgur Petric Maretić",
+  "Nam Gyeong-geun",
+  "Antoine Ruel",
+  "Tooth and Nail",
+  "Ignacio Parot"
+ ],
+ "unresolved": [],
+ "fuzzy": {
+  "Tel-Jihad Justice": "Tel-Jilad Justice"
+ }
+}

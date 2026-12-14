@@ -1,4 +1,6 @@
-# Pro Tour Archive
+# Spike Weaver
+
+A searchable archive of Magic: The Gathering Pro Tour history: every Top 8, the exact decks, and the card pool legal on the day. Named for [Spike Weaver](https://scryfall.com/search?q=%21%22Spike+Weaver%22), which made the winning deck at the 1998 World Championships.
 
 A sourced, validated dataset of *Magic: The Gathering* Pro Tour history: every event, its Top 8 decklists, and the exact card pool that was legal on the day it was played. This repository is the **data layer** (Phase 1). The website comes next.
 
@@ -96,8 +98,21 @@ Every URL is shareable: `#/event/1998-pt-rome/deck/0`, `#/card/<oracle id>`, `#/
 
 `legality.py` answers "what could you play in format X on date D?":
 - **Standard** uses the set windows from mtg.wiki's *Standard/Timeline*, with cited corrections.
-- **Extended** uses its base sets, sets joining as they became Standard-legal, and the Oct 1999 rotation (dual lands kept).
-- **Block and Limited** use the sets listed per event in `event_formats.json`.
+- **Extended** uses its base sets, sets joining as they became Standard-legal, and every rotation from mtg.wiki's
+  *Extended* page (1999, 2002, 2005, 2008, 2009, 2010 twice, 2011). The 1999 dual-land exception ends in Oct 2002.
+- **Modern** (paper core and expansion sets since Eighth Edition, plus the Modern Horizons sets), **Pioneer** (since
+  Return to Ravnica) and **Legacy/Vintage** are rules over Scryfall set types and release dates.
+- **Block** uses the event's curated sets, or else the newest block at the time from Scryfall block codes, with that
+  block's own ban list.
+- **Limited** uses the curated sets, or else the set the event is named after ("Pro Tour March of the Machine"), or the
+  newest block or core set at the time.
+- **Arena-only formats** (Historic, Alchemy, Explorer, Timeless) are recorded but get no computed pool: Arena-only and
+  rebalanced cards are not modelled.
+
+Events from 2000 on get their format specs from `scripts/auto_formats.py`, which reads each event's format label (the
+† marks the format the Top 8 played). Auto specs are flagged `"auto": true` in `event_formats.json`; editing an entry by
+hand (removing the flag) makes it curated, and the generator leaves it alone. Validation problems in auto-specced
+events are reported for review in `build/validation.json` rather than failing the build.
 - **Bans and restrictions** come from replaying the *B&R timeline* up to the date. Ante cards are always banned.
 
 `build_pools.py` then checks every Top 8 deck against its pool. It checks legal sets, banned cards, restricted cards (at most 1 copy) and the 4-copy limit. It also cross-checks the computed ban list against the one printed on the event page.

@@ -1,0 +1,1341 @@
+{
+ "event_id": "2000-world-championships",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Jon Finkel",
+   "archetype": "Standard: Tinker; Block: Snuff-o-Derm",
+   "refs": [
+    {
+     "page": "2000 World Championships/Standard decks",
+     "anchor": "Jon Finkel and Bob Maher, Jr.",
+     "label": "Tinker"
+    }
+   ]
+  },
+  {
+   "place": 2,
+   "player": "Bob Maher, Jr.",
+   "archetype": "Standard: Tinker; Block: Snuff-o-Derm",
+   "refs": [
+    {
+     "page": "2000 World Championships/Standard decks",
+     "anchor": "Jon Finkel and Bob Maher, Jr.",
+     "label": "Tinker"
+    }
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Dominik Hothow",
+   "archetype": "Standard: Angry Non-Hermit; Block:",
+   "refs": [
+    {
+     "page": "2000 World Championships/Standard decks",
+     "anchor": "Dominik Hothow",
+     "label": "Angry Non-Hermit"
+    }
+   ]
+  },
+  {
+   "place": 4,
+   "player": "Benedikt Klauser",
+   "archetype": "Standard: Trinity Green; Block:",
+   "refs": [
+    {
+     "page": "2000 World Championships/Standard decks",
+     "anchor": "Benedikt Klauser",
+     "label": "Trinity Green"
+    }
+   ]
+  },
+  {
+   "place": 5,
+   "player": "Tom van de Logt",
+   "archetype": "Standard: Replenish; Block: Monowhite Rebels",
+   "refs": [
+    {
+     "page": "2000 World Championships/Standard decks",
+     "anchor": "Tom van de Logt",
+     "label": "Replenish"
+    }
+   ]
+  },
+  {
+   "place": 6,
+   "player": "Helmut Summersberger",
+   "archetype": "Standard: Magpie Blue; Block:",
+   "refs": [
+    {
+     "page": "2000 World Championships/Standard decks",
+     "anchor": "Helmut Summersberger",
+     "label": "Magpie Blue"
+    }
+   ]
+  },
+  {
+   "place": 7,
+   "player": "Janosch Kühn",
+   "archetype": "Standard: Angry Non-Hermit; Block:",
+   "refs": [
+    {
+     "page": "2000 World Championships/Standard decks",
+     "anchor": "Janosch Kühn",
+     "label": "Angry Non-Hermit"
+    }
+   ]
+  },
+  {
+   "place": 8,
+   "player": "Nicolas Labarre",
+   "archetype": "Standard: Fecundity Combo; Block: Blue Skies",
+   "refs": [
+    {
+     "page": "2000 World Championships/Standard decks",
+     "anchor": "Nicolas Labarre",
+     "label": "Fecundity Combo"
+    },
+    {
+     "page": "2000 World Championships/Block decks",
+     "anchor": "Nicolas Labarre",
+     "label": "Blue Skies"
+    }
+   ]
+  }
+ ],
+ "decks": [
+  {
+   "player": "Jon Finkel",
+   "placing": 1,
+   "archetype": "Tinker",
+   "format": "Standard decks",
+   "title": "Jon Finkel's Mono-Blue Tinker deck",
+   "main": [
+    [
+     4,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     4,
+     "9ed9accb-9f0c-40fa-aeea-2d1e1c9d1bd1",
+     "Metalworker"
+    ],
+    [
+     1,
+     "caab555c-7852-418a-bdc3-f908af7e0932",
+     "Phyrexian Colossus"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     4,
+     "254878f0-be90-4653-a395-0c41258fceaf",
+     "Tinker"
+    ],
+    [
+     1,
+     "f9269fda-e1e6-4e10-9a64-26e8c0f38b0c",
+     "Crumbling Sanctuary"
+    ],
+    [
+     4,
+     "229d6627-1292-4ae1-8849-b0f956fa6540",
+     "Grim Monolith"
+    ],
+    [
+     1,
+     "6b1552f2-df64-485a-8509-b1916edf19cf",
+     "Mishra's Helix"
+    ],
+    [
+     4,
+     "36c800cb-b1ca-4432-ad3c-4d8b90337f4c",
+     "Phyrexian Processor"
+    ],
+    [
+     4,
+     "c4ea0931-43e0-4214-9e0b-213eee3a7e69",
+     "Tangle Wire"
+    ],
+    [
+     4,
+     "a699c663-8131-4045-9265-a83e86609374",
+     "Thran Dynamo"
+    ],
+    [
+     4,
+     "09aeea91-b1dc-443f-a509-4758f052c0a7",
+     "Voltaic Key"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "616d6013-24f4-4999-9bf3-5b0764e52fa6",
+     "Crystal Vein"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ],
+    [
+     4,
+     "e4e6e796-39ce-4a63-8c61-c7c956d75d78",
+     "Saprazzan Skerry"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     4,
+     "70a93d0f-9a02-4e60-a2b8-827fd2410604",
+     "Chill"
+    ],
+    [
+     4,
+     "9078db26-3a54-4a11-9aae-e45c38da7226",
+     "Miscalculation"
+    ],
+    [
+     1,
+     "6b1552f2-df64-485a-8509-b1916edf19cf",
+     "Mishra's Helix"
+    ],
+    [
+     2,
+     "d4cbf380-1a05-48ea-9187-de931b00866d",
+     "Rising Waters"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_World_Championships/Standard_decks#Jon_Finkel_and_Bob_Maher,_Jr.",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Bob Maher, Jr.",
+   "placing": 2,
+   "archetype": "Tinker",
+   "format": "Standard decks",
+   "title": "Jon Finkel's Mono-Blue Tinker deck",
+   "main": [
+    [
+     4,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     4,
+     "9ed9accb-9f0c-40fa-aeea-2d1e1c9d1bd1",
+     "Metalworker"
+    ],
+    [
+     1,
+     "caab555c-7852-418a-bdc3-f908af7e0932",
+     "Phyrexian Colossus"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     4,
+     "254878f0-be90-4653-a395-0c41258fceaf",
+     "Tinker"
+    ],
+    [
+     1,
+     "f9269fda-e1e6-4e10-9a64-26e8c0f38b0c",
+     "Crumbling Sanctuary"
+    ],
+    [
+     4,
+     "229d6627-1292-4ae1-8849-b0f956fa6540",
+     "Grim Monolith"
+    ],
+    [
+     1,
+     "6b1552f2-df64-485a-8509-b1916edf19cf",
+     "Mishra's Helix"
+    ],
+    [
+     4,
+     "36c800cb-b1ca-4432-ad3c-4d8b90337f4c",
+     "Phyrexian Processor"
+    ],
+    [
+     4,
+     "c4ea0931-43e0-4214-9e0b-213eee3a7e69",
+     "Tangle Wire"
+    ],
+    [
+     4,
+     "a699c663-8131-4045-9265-a83e86609374",
+     "Thran Dynamo"
+    ],
+    [
+     4,
+     "09aeea91-b1dc-443f-a509-4758f052c0a7",
+     "Voltaic Key"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "616d6013-24f4-4999-9bf3-5b0764e52fa6",
+     "Crystal Vein"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ],
+    [
+     4,
+     "e4e6e796-39ce-4a63-8c61-c7c956d75d78",
+     "Saprazzan Skerry"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     4,
+     "70a93d0f-9a02-4e60-a2b8-827fd2410604",
+     "Chill"
+    ],
+    [
+     4,
+     "9078db26-3a54-4a11-9aae-e45c38da7226",
+     "Miscalculation"
+    ],
+    [
+     1,
+     "6b1552f2-df64-485a-8509-b1916edf19cf",
+     "Mishra's Helix"
+    ],
+    [
+     2,
+     "d4cbf380-1a05-48ea-9187-de931b00866d",
+     "Rising Waters"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_World_Championships/Standard_decks#Jon_Finkel_and_Bob_Maher,_Jr.",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Dominik Hothow",
+   "placing": 3,
+   "archetype": "Angry Non-Hermit",
+   "format": "Standard decks",
+   "title": "Dominik Hothow's''Ice Age.dec'' deck",
+   "main": [
+    [
+     4,
+     "c9048d35-aff7-45ae-ae97-db89397b3e74",
+     "Avalanche Riders"
+    ],
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "d6ee8bd6-0207-46ee-9892-c1d1b23b934e",
+     "Blastoderm"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     3,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     2,
+     "3015882b-4897-4d2c-8e33-6731c85a0d03",
+     "Rofellos, Llanowar Emissary"
+    ],
+    [
+     4,
+     "7fd4c452-07f2-492c-9c78-d1c6362d9eec",
+     "Yavimaya Elder"
+    ],
+    [
+     4,
+     "5acc8b39-3c3e-4012-8cfd-ac3c2c4ca982",
+     "Arc Lightning"
+    ],
+    [
+     3,
+     "9a40614b-50a3-422c-849e-53c8b7d3d204",
+     "Earthquake"
+    ],
+    [
+     4,
+     "23b36aef-961f-4a78-9652-8594ad73102e",
+     "Plow Under"
+    ],
+    [
+     11,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "d3df7128-31dd-4d71-90be-87e2e9ff51b4",
+     "Dust Bowl"
+    ],
+    [
+     4,
+     "bd912666-f37f-4767-af6f-9e6d0fcccacf",
+     "Karplusan Forest"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "3a51485b-31b2-4fa5-824a-a919f9d28ca8",
+     "Boil"
+    ],
+    [
+     1,
+     "9a40614b-50a3-422c-849e-53c8b7d3d204",
+     "Earthquake"
+    ],
+    [
+     2,
+     "e04552f4-41c1-40f3-996e-de796c9967e4",
+     "Rack and Ruin"
+    ],
+    [
+     2,
+     "e670d1c9-5e28-4df8-aad9-d08d19dc74e9",
+     "Reverent Silence"
+    ],
+    [
+     1,
+     "90f01e9f-68f1-4e41-97dc-8de990a91504",
+     "Splinter"
+    ],
+    [
+     3,
+     "4a3c6d0e-6d77-4434-95f4-737879de026f",
+     "Tectonic Break"
+    ],
+    [
+     3,
+     "6cc07a7e-e70c-45c5-83c5-a2704e57dbc5",
+     "Uktabi Orangutan"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_World_Championships/Standard_decks#Dominik_Hothow",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Benedikt Klauser",
+   "placing": 4,
+   "archetype": "Trinity Green",
+   "format": "Standard decks",
+   "title": "Benedikt Klauser's Trinity deck",
+   "main": [
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "b9cd714b-2ad8-4fdb-a8aa-82b17730e071",
+     "Deranged Hermit"
+    ],
+    [
+     1,
+     "e0de1c9b-f71f-4498-a968-d3c635cb4c5c",
+     "Elvish Lyrist"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     4,
+     "3a198a16-17b9-481e-b516-5bc945c7e247",
+     "Priest of Titania"
+    ],
+    [
+     3,
+     "3015882b-4897-4d2c-8e33-6731c85a0d03",
+     "Rofellos, Llanowar Emissary"
+    ],
+    [
+     4,
+     "4f5921c1-b932-4d6b-bb8e-01992578abdc",
+     "Skyshroud Poacher"
+    ],
+    [
+     4,
+     "23b36aef-961f-4a78-9652-8594ad73102e",
+     "Plow Under"
+    ],
+    [
+     1,
+     "36c800cb-b1ca-4432-ad3c-4d8b90337f4c",
+     "Phyrexian Processor"
+    ],
+    [
+     4,
+     "c4ea0931-43e0-4214-9e0b-213eee3a7e69",
+     "Tangle Wire"
+    ],
+    [
+     14,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "7c427c3d-ecd8-45ef-bebd-8f10f4a311db",
+     "Gaea's Cradle"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ],
+    [
+     2,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "fba1329d-d8bf-4c5e-9cf1-5410a42f732e",
+     "Lumbering Satyr"
+    ],
+    [
+     2,
+     "36c800cb-b1ca-4432-ad3c-4d8b90337f4c",
+     "Phyrexian Processor"
+    ],
+    [
+     2,
+     "e670d1c9-5e28-4df8-aad9-d08d19dc74e9",
+     "Reverent Silence"
+    ],
+    [
+     2,
+     "90f01e9f-68f1-4e41-97dc-8de990a91504",
+     "Splinter"
+    ],
+    [
+     4,
+     "88079144-8d8e-4f98-9bee-3762540c94ca",
+     "Thran Foundry"
+    ],
+    [
+     2,
+     "6cc07a7e-e70c-45c5-83c5-a2704e57dbc5",
+     "Uktabi Orangutan"
+    ],
+    [
+     1,
+     "e8863518-0bfa-49c3-8c6e-6c9116a81051",
+     "Worldly Tutor"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_World_Championships/Standard_decks#Benedikt_Klauser",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Tom van de Logt",
+   "placing": 5,
+   "archetype": "Replenish",
+   "format": "Standard decks",
+   "title": "Tom van de Logt's Replenish deck",
+   "main": [
+    [
+     3,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     3,
+     "c5229c17-b7be-4b05-b683-f2277edc4849",
+     "Enlightened Tutor"
+    ],
+    [
+     4,
+     "16e015b2-f8a3-4b1a-80be-58a8f5fb5e8c",
+     "Frantic Search"
+    ],
+    [
+     1,
+     "fb81f95c-70f8-4eb7-8d15-15d0ae23ec03",
+     "Mystical Tutor"
+    ],
+    [
+     4,
+     "523ae937-5535-490d-96ea-07f331b5e5ad",
+     "Replenish"
+    ],
+    [
+     1,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     1,
+     "2224b6e0-c5ff-45d0-84e3-83758c5fc99f",
+     "Sky Diamond"
+    ],
+    [
+     4,
+     "5ea46ccf-5e36-4889-bf64-00d4f327e9b2",
+     "Attunement"
+    ],
+    [
+     1,
+     "fbf7a7f4-9915-4a53-84b3-e55e9f487323",
+     "Energy Field"
+    ],
+    [
+     4,
+     "59489b46-9d02-4f3c-bcd0-884e7605e9a5",
+     "Opalescence"
+    ],
+    [
+     3,
+     "e36a92be-537d-4a63-858a-afaab064fbf7",
+     "Parallax Tide"
+    ],
+    [
+     4,
+     "0accfb04-bc8b-4cab-997a-2337ac42db8f",
+     "Parallax Wave"
+    ],
+    [
+     1,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ],
+    [
+     1,
+     "f0801029-bcf7-4bdb-84bf-e88dcaa9dc03",
+     "Seal of Removal"
+    ],
+    [
+     8,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "d5ad26cc-2bdb-46b7-b8bf-dd099d5fa09b",
+     "Adarkar Wastes"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "70a93d0f-9a02-4e60-a2b8-827fd2410604",
+     "Chill"
+    ],
+    [
+     1,
+     "7a5a8414-4da4-4dd0-93ae-210d50f4d6f6",
+     "Circle of Protection: Black"
+    ],
+    [
+     1,
+     "6225a704-430a-4f56-ad87-0e8d87f285f5",
+     "Cursed Totem"
+    ],
+    [
+     2,
+     "70486bee-6ee7-41ea-b834-8caf4699302b",
+     "Daze"
+    ],
+    [
+     3,
+     "c2ceb15c-5d02-4cf4-a7c9-c1a40b7ca667",
+     "Erase"
+    ],
+    [
+     2,
+     "f91a71b7-9bc0-4609-a312-ffede52dc0ad",
+     "Lilting Refrain"
+    ],
+    [
+     1,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ],
+    [
+     2,
+     "99427ebe-c00d-4206-84ca-9764f6e952c6",
+     "Submerge"
+    ],
+    [
+     2,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_World_Championships/Standard_decks#Tom_van_de_Logt",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Helmut Summersberger",
+   "placing": 6,
+   "archetype": "Magpie Blue",
+   "format": "Standard decks",
+   "title": "Helmut Summersberger's ''Magpie'' deck",
+   "main": [
+    [
+     2,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     2,
+     "19f233b2-8be6-4172-abf9-b132fc3393d9",
+     "Morphling"
+    ],
+    [
+     1,
+     "fd9b5462-6578-4bf6-8026-23eaf5af3eee",
+     "Temporal Adept"
+    ],
+    [
+     4,
+     "2f074636-6a36-46a3-b872-add79e19aa8b",
+     "Thieving Magpie"
+    ],
+    [
+     4,
+     "70486bee-6ee7-41ea-b834-8caf4699302b",
+     "Daze"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     3,
+     "7dde4eb6-e9d7-4259-abc2-3af738e0f00f",
+     "Foil"
+    ],
+    [
+     4,
+     "9078db26-3a54-4a11-9aae-e45c38da7226",
+     "Miscalculation"
+    ],
+    [
+     3,
+     "615a149a-2869-4b18-bbbe-9ec1825049d7",
+     "Thwart"
+    ],
+    [
+     4,
+     "ca1144c2-49a3-49b4-9085-3094141769ea",
+     "Powder Keg"
+    ],
+    [
+     2,
+     "8ed57194-7508-4aef-9373-64f7e80612d8",
+     "Treachery"
+    ],
+    [
+     19,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "d3df7128-31dd-4d71-90be-87e2e9ff51b4",
+     "Dust Bowl"
+    ],
+    [
+     2,
+     "0c25f6b1-8fb3-4406-9605-0282d2dbbcec",
+     "Faerie Conclave"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     2,
+     "70a93d0f-9a02-4e60-a2b8-827fd2410604",
+     "Chill"
+    ],
+    [
+     4,
+     "f0801029-bcf7-4bdb-84bf-e88dcaa9dc03",
+     "Seal of Removal"
+    ],
+    [
+     4,
+     "99427ebe-c00d-4206-84ca-9764f6e952c6",
+     "Submerge"
+    ],
+    [
+     1,
+     "fd9b5462-6578-4bf6-8026-23eaf5af3eee",
+     "Temporal Adept"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_World_Championships/Standard_decks#Helmut_Summersberger",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Janosch Kühn",
+   "placing": 7,
+   "archetype": "Angry Non-Hermit",
+   "format": "Standard decks",
+   "title": "Janosch Kühn's Angry Non-Hermit deck",
+   "main": [
+    [
+     4,
+     "c9048d35-aff7-45ae-ae97-db89397b3e74",
+     "Avalanche Riders"
+    ],
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "d6ee8bd6-0207-46ee-9892-c1d1b23b934e",
+     "Blastoderm"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     2,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     2,
+     "3a198a16-17b9-481e-b516-5bc945c7e247",
+     "Priest of Titania"
+    ],
+    [
+     4,
+     "5acc8b39-3c3e-4012-8cfd-ac3c2c4ca982",
+     "Arc Lightning"
+    ],
+    [
+     1,
+     "59180e94-ccdf-4d9f-9a4a-fe55497d0d63",
+     "Creeping Mold"
+    ],
+    [
+     4,
+     "23b36aef-961f-4a78-9652-8594ad73102e",
+     "Plow Under"
+    ],
+    [
+     4,
+     "6e880df6-fc00-43d2-a9c8-f575f40b78c6",
+     "Stone Rain"
+    ],
+    [
+     2,
+     "7b31ecf8-5266-4376-ace0-8b873706c4ea",
+     "Saproling Burst"
+    ],
+    [
+     1,
+     "36c800cb-b1ca-4432-ad3c-4d8b90337f4c",
+     "Phyrexian Processor"
+    ],
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "d3df7128-31dd-4d71-90be-87e2e9ff51b4",
+     "Dust Bowl"
+    ],
+    [
+     4,
+     "bd912666-f37f-4767-af6f-9e6d0fcccacf",
+     "Karplusan Forest"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "3a51485b-31b2-4fa5-824a-a919f9d28ca8",
+     "Boil"
+    ],
+    [
+     1,
+     "59180e94-ccdf-4d9f-9a4a-fe55497d0d63",
+     "Creeping Mold"
+    ],
+    [
+     2,
+     "26640648-6400-4b80-a78b-f519ab9cd09e",
+     "Flameshot"
+    ],
+    [
+     1,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     1,
+     "36c800cb-b1ca-4432-ad3c-4d8b90337f4c",
+     "Phyrexian Processor"
+    ],
+    [
+     2,
+     "e04552f4-41c1-40f3-996e-de796c9967e4",
+     "Rack and Ruin"
+    ],
+    [
+     1,
+     "90f01e9f-68f1-4e41-97dc-8de990a91504",
+     "Splinter"
+    ],
+    [
+     3,
+     "6cc07a7e-e70c-45c5-83c5-a2704e57dbc5",
+     "Uktabi Orangutan"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_World_Championships/Standard_decks#Janosch_Kühn",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Nicolas Labarre",
+   "placing": 8,
+   "archetype": "Fecundity Combo",
+   "format": "Standard decks",
+   "title": "Nicolas Labarre's ''Chimera'' deck",
+   "main": [
+    [
+     4,
+     "e3c85068-b4b6-40b9-a16c-5c3b2d059ec4",
+     "Academy Rector"
+    ],
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "3a198a16-17b9-481e-b516-5bc945c7e247",
+     "Priest of Titania"
+    ],
+    [
+     1,
+     "c363725f-15cf-4955-aaf1-536b1f8daaed",
+     "Serra Avatar"
+    ],
+    [
+     4,
+     "4d18bcba-a346-445e-a182-6cc30b7e066d",
+     "Ashnod's Altar"
+    ],
+    [
+     1,
+     "12236231-7c6e-4edc-87dc-737115843185",
+     "Snake Basket"
+    ],
+    [
+     1,
+     "940e461c-b205-4075-bd1f-a1534c33db6c",
+     "Whetstone"
+    ],
+    [
+     4,
+     "c5229c17-b7be-4b05-b683-f2277edc4849",
+     "Enlightened Tutor"
+    ],
+    [
+     1,
+     "d599a38c-7719-443e-bb59-55bd43a8fee6",
+     "Confiscate"
+    ],
+    [
+     4,
+     "ffa64ac6-fe55-48b8-b015-849982cd7ad8",
+     "Fecundity"
+    ],
+    [
+     1,
+     "4b8856f8-3cd1-450c-a71b-eb0026e8e179",
+     "Pattern of Rebirth"
+    ],
+    [
+     4,
+     "3b64051e-d320-4991-bc9e-6e1435a23c17",
+     "Saproling Cluster"
+    ],
+    [
+     1,
+     "f7f76f39-a0de-4bda-86b6-0f291892fcec",
+     "Yawgmoth's Bargain"
+    ],
+    [
+     1,
+     "322f0459-f394-44f0-977b-55fd0cbe0712",
+     "Yawgmoth's Will"
+    ],
+    [
+     4,
+     "5eb8b497-ec9a-4a89-ad29-1ec3ca82da7c",
+     "Brushland"
+    ],
+    [
+     3,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "86fb3749-37d6-48a6-8524-71e996850307",
+     "High Market"
+    ],
+    [
+     2,
+     "1861e642-21d5-4232-89f3-b5557f2946c1",
+     "Phyrexian Tower"
+    ],
+    [
+     2,
+     "57b4da3f-361a-4cbe-b77f-190ec33eefd8",
+     "Thran Quarry"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "f4aa8391-34d5-4ad2-a981-9aa08f8229db",
+     "Absolute Law"
+    ],
+    [
+     3,
+     "c9ed8b01-959a-47d6-891e-0abbdccf6e4f",
+     "Armageddon"
+    ],
+    [
+     1,
+     "3495d83a-b103-42be-8708-9ce971b352bd",
+     "Aura Fracture"
+    ],
+    [
+     1,
+     "0596920f-9946-42f4-a03b-24aab67f9f1b",
+     "Blaze"
+    ],
+    [
+     1,
+     "22ba474e-f6e6-450d-a4cf-0739f0b51079",
+     "Defense Grid"
+    ],
+    [
+     1,
+     "7a756cd1-29a8-4edf-bb74-fbb5b4020022",
+     "Energy Flux"
+    ],
+    [
+     1,
+     "4c774c6e-c5a0-4018-b494-d3c521d2cac3",
+     "Heart of Ramos"
+    ],
+    [
+     1,
+     "cd854e00-c9da-4593-8402-4bae637f5185",
+     "Light of Day"
+    ],
+    [
+     1,
+     "5ba73182-30a7-4bad-9cb6-c0feecc2db33",
+     "Meekstone"
+    ],
+    [
+     1,
+     "0accfb04-bc8b-4cab-997a-2337ac42db8f",
+     "Parallax Wave"
+    ],
+    [
+     1,
+     "36c800cb-b1ca-4432-ad3c-4d8b90337f4c",
+     "Phyrexian Processor"
+    ],
+    [
+     1,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ],
+    [
+     1,
+     "99f9a4c8-b59f-4a41-8577-6c1e4684b240",
+     "Worship"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_World_Championships/Standard_decks#Nicolas_Labarre",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Nicolas Labarre",
+   "placing": 8,
+   "archetype": "Blue Skies",
+   "format": "Block decks",
+   "title": "Pierre Malherbaud's ''Beefy Skies'' deck",
+   "main": [
+    [
+     4,
+     "bd55bcc4-f0c5-4c09-8b3b-2e25e9fbd9ee",
+     "Drake Hatchling"
+    ],
+    [
+     3,
+     "98b53af9-af1b-4d5d-ae5a-bd444c1339d2",
+     "Ribbon Snake"
+    ],
+    [
+     3,
+     "8109aeff-1ba7-46c2-89ab-450d6ff99c28",
+     "Spiketail Hatchling"
+    ],
+    [
+     4,
+     "dbd86a37-8ac1-4bdb-9ba1-7caee99ab5f7",
+     "Stronghold Zeppelin"
+    ],
+    [
+     4,
+     "601d9bc3-ca75-43de-beea-ab3f0a49f543",
+     "Troublesome Spirit"
+    ],
+    [
+     4,
+     "b53a8cde-494c-43d0-8d08-7bdfe2e84064",
+     "Waterfront Bouncer"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     3,
+     "7dde4eb6-e9d7-4259-abc2-3af738e0f00f",
+     "Foil"
+    ],
+    [
+     2,
+     "615a149a-2869-4b18-bbbe-9ec1825049d7",
+     "Thwart"
+    ],
+    [
+     4,
+     "626882c5-15a8-43ea-ab08-33a7e949c88c",
+     "Withdraw"
+    ],
+    [
+     3,
+     "8a05ec32-7b0c-4f23-a4f7-413301c2a70a",
+     "Coastal Piracy"
+    ],
+    [
+     19,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "e10e84a7-d564-487a-ac64-5a001a45ee90",
+     "Rath's Edge"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "99427ebe-c00d-4206-84ca-9764f6e952c6",
+     "Submerge"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     3,
+     "d62e9510-dc41-493f-8289-6e11303884fc",
+     "Rootwater Commando"
+    ],
+    [
+     3,
+     "d59cfff9-2bce-439a-9456-ae68eabbf67d",
+     "Rhystic Deluge"
+    ],
+    [
+     2,
+     "6d194882-ca37-49bb-ac9f-a751c53850a8",
+     "Bribery"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2000_World_Championships/Block_decks#Nicolas_Labarre",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [
+  "Aaron Forsythe",
+  "Frank Karsten",
+  "Thomas Preyer",
+  "Sam Lau",
+  "Gab Tsang",
+  "Chris Benafel",
+  "Niklaus Hugi",
+  "Scott Wills",
+  "Ed Fear",
+  "Ryan Fuller",
+  "Frank Hernandez",
+  "Murray \"The Mauler\" Evans",
+  "Eduardo Simao Teixeira",
+  "Satoshi Nakamura",
+  "Noah Boeken",
+  "Dominik Hothow",
+  "Gab Tsang",
+  "Brian Davis",
+  "Mike Pustilnik",
+  "Stephan Valkyser",
+  "Matej Brezavscek",
+  "Zvi Mowshowitz"
+ ],
+ "unresolved": [
+  "Llanowar Elf"
+ ],
+ "fuzzy": {
+  "Birds of Pardise": "Birds of Paradise",
+  "Cicle of Protection: Red": "Circle of Protection: Red",
+  "Hammer of Bogarden": "Hammer of Bogardan",
+  "Rapelling Scouts": "Rappelling Scouts",
+  "Skyshroud Poucher": "Skyshroud Poacher"
+ }
+}

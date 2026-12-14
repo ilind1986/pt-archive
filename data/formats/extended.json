@@ -1,16 +1,145 @@
 {
  "_comment": "Extended (Type 1.x) set windows. A card is legal if any printing is in a legal set. New sets join Extended when they become Standard-legal (data/formats/standard.json).",
  "start": "1997-07-01",
- "base_sets": ["3ed", "drk", "fem", "ice", "4ed", "chr", "hml", "all", "mir", "vis", "5ed", "wth"],
+ "base_sets": [
+  "3ed",
+  "drk",
+  "fem",
+  "ice",
+  "4ed",
+  "chr",
+  "hml",
+  "all",
+  "mir",
+  "vis",
+  "5ed",
+  "wth"
+ ],
  "add_with_standard": true,
  "rotations": [
-  {"effective": "1999-10-01", "remove": ["3ed", "drk", "fem", "4ed", "chr"],
-   "keep_cards": ["Badlands", "Bayou", "Plateau", "Savannah", "Scrubland", "Taiga", "Tropical Island", "Tundra", "Underground Sea", "Volcanic Island"],
-   "source": "https://mtg.wiki/page/Extended (Previous rotations) and https://mtg.wiki/page/1999_Pro_Tour_Chicago (Format)"}
+  {
+   "effective": "1999-10-01",
+   "remove": [
+    "3ed",
+    "drk",
+    "fem",
+    "4ed",
+    "chr"
+   ],
+   "keep_cards": [
+    "Badlands",
+    "Bayou",
+    "Plateau",
+    "Savannah",
+    "Scrubland",
+    "Taiga",
+    "Tropical Island",
+    "Tundra",
+    "Underground Sea",
+    "Volcanic Island"
+   ],
+   "source": "https://mtg.wiki/page/Extended (Previous rotations) and https://mtg.wiki/page/1999_Pro_Tour_Chicago (Format)"
+  },
+  {
+   "effective": "2002-10-20",
+   "remove": [
+    "ice",
+    "all",
+    "hml",
+    "mir",
+    "vis",
+    "wth",
+    "5ed"
+   ],
+   "drop_kept": true,
+   "source": "https://mtg.wiki/page/Extended (Previous rotations); dual lands rotate out with Revised"
+  },
+  {
+   "effective": "2005-10-20",
+   "remove": [
+    "tmp",
+    "sth",
+    "exo",
+    "usg",
+    "ulg",
+    "uds",
+    "mmq",
+    "nem",
+    "pcy",
+    "6ed"
+   ],
+   "source": "https://mtg.wiki/page/Extended (Previous rotations)"
+  },
+  {
+   "effective": "2008-10-03",
+   "remove": [
+    "inv",
+    "pls",
+    "apc",
+    "ody",
+    "tor",
+    "jud",
+    "7ed"
+   ],
+   "source": "https://mtg.wiki/page/Extended (Previous rotations); Extended becomes last seven years (Devin Low, 2008-03-07)"
+  },
+  {
+   "effective": "2009-10-02",
+   "remove": [
+    "ons",
+    "lgn",
+    "scg",
+    "8ed"
+   ],
+   "source": "https://mtg.wiki/page/Extended (Previous rotations)"
+  },
+  {
+   "effective": "2010-07-01",
+   "remove": [
+    "mrd",
+    "dst",
+    "5dn",
+    "chk",
+    "bok",
+    "sok",
+    "rav",
+    "gpt",
+    "dis",
+    "csp",
+    "9ed"
+   ],
+   "source": "https://mtg.wiki/page/Extended (Previous rotations); Extended becomes last four years (DCI announcement 2010-06-18)"
+  },
+  {
+   "effective": "2010-10-01",
+   "remove": [
+    "tsp",
+    "tsb",
+    "plc",
+    "fut",
+    "10e"
+   ],
+   "source": "https://mtg.wiki/page/Extended (Previous rotations)"
+  },
+  {
+   "effective": "2011-10-01",
+   "remove": [
+    "lrw",
+    "mor",
+    "shm",
+    "eve"
+   ],
+   "source": "https://mtg.wiki/page/Extended (Previous rotations)"
+  }
  ],
  "notes": [
   "The 1997 Pro Tour Chicago page omits Chronicles from its legal-set list; 1998 Pro Tour Rome and 1999 Worlds include it. Treated as legal throughout pending a primary source.",
   "The 1999 Pro Tour Chicago page omits Chronicles after the Oct 1999 rotation; treated as rotated out with the other pre-Ice Age sets."
  ],
- "sources": ["https://mtg.wiki/page/Extended", "https://mtg.wiki/page/1997_Pro_Tour_Chicago", "https://mtg.wiki/page/1998_Pro_Tour_Rome"]
+ "sources": [
+  "https://mtg.wiki/page/Extended",
+  "https://mtg.wiki/page/1997_Pro_Tour_Chicago",
+  "https://mtg.wiki/page/1998_Pro_Tour_Rome"
+ ],
+ "end": "2013-10-01"
 }

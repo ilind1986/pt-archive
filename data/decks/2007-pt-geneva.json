@@ -1,0 +1,1913 @@
+{
+ "event_id": "2007-pt-geneva",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Mike Hron"
+  },
+  {
+   "place": 2,
+   "player": "Takuya Osawa"
+  },
+  {
+   "place": 3,
+   "player": "Kenji Tsumura"
+  },
+  {
+   "place": 4,
+   "player": "Shingou Kurihara"
+  },
+  {
+   "place": 5,
+   "player": "Marijn Lybaert"
+  },
+  {
+   "place": 6,
+   "player": "Jim Herold"
+  },
+  {
+   "place": 7,
+   "player": "Willy Edel"
+  },
+  {
+   "place": 8,
+   "player": "Ervin Tormos"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Mike Hron",
+   "placing": 1,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Geneva 2007: Black / Green / Splash Red",
+   "main": [
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "e6d13c0d-23ed-41f5-a726-f18d4bb44c9a",
+     "Ashcoat Bear"
+    ],
+    [
+     1,
+     "a4555bd2-be42-442a-8ead-3398318e91c5",
+     "Citanul Woodreaders"
+    ],
+    [
+     1,
+     "b3a84b75-a6a2-4521-a9f1-92596796c703",
+     "Corpulent Corpse"
+    ],
+    [
+     2,
+     "88e5b905-fe52-4fd6-8cdf-b7ede5166ebc",
+     "Darkheart Sliver"
+    ],
+    [
+     1,
+     "b7efcb42-aa52-4d13-8c7c-b2db2dd51afd",
+     "Deadwood Treefolk"
+    ],
+    [
+     1,
+     "6ca2a89e-7032-4864-b4e9-66f3178f90ab",
+     "Essence Warden"
+    ],
+    [
+     1,
+     "5f4e45c1-2bd2-4741-bb97-b6a324c574ba",
+     "Giant Dustwasp"
+    ],
+    [
+     1,
+     "693d8203-4405-4488-9067-cc1cd8041cb4",
+     "Greenseeker"
+    ],
+    [
+     1,
+     "e9a3a466-df78-49a0-add3-975b94c5cd09",
+     "Mire Boa"
+    ],
+    [
+     1,
+     "cdda63d7-e3ea-455c-b7d4-c6cfdda2703c",
+     "Shadow Guildmage"
+    ],
+    [
+     1,
+     "271bfde0-6a6f-4bc8-ac0e-d2eff6784463",
+     "Spectral Force"
+    ],
+    [
+     1,
+     "5f7f553d-ec94-49e5-ba17-68126a94cdbd",
+     "Stonebrow, Krosan Hero"
+    ],
+    [
+     1,
+     "262bc269-3e70-46ae-b0a3-5f8030a6971a",
+     "Thallid Germinator"
+    ],
+    [
+     1,
+     "90980841-4994-453c-a076-6cdf8d85c809",
+     "Trespasser il-Vec"
+    ],
+    [
+     1,
+     "6d1a1ea3-6d83-4bee-a7fe-0ddd0f3019cf",
+     "Yavimaya Dryad"
+    ],
+    [
+     1,
+     "fedbd40b-e3a5-449c-a8a3-b42e9da191a9",
+     "Chromatic Star"
+    ],
+    [
+     1,
+     "1182591d-8660-4a2e-8d77-2fc544b02b66",
+     "Gauntlet of Power"
+    ],
+    [
+     1,
+     "ed228f67-3adf-46d4-ac45-e0278592850d",
+     "Midnight Charm"
+    ],
+    [
+     1,
+     "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
+     "Search for Tomorrow"
+    ],
+    [
+     1,
+     "6c9d3ad0-1ede-41de-a1b4-15de9c728216",
+     "Strangling Soot"
+    ],
+    [
+     1,
+     "5b5dece6-b1e0-4844-bbf9-3b44008ffa70",
+     "Tromp the Domains"
+    ],
+    [
+     1,
+     "8dd0f86d-6f9e-47e3-97dd-3a3fc075ea93",
+     "Wurmcalling"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "69658c2c-2c46-4d62-945e-1a5176869b05",
+     "Circle of Affliction"
+    ],
+    [
+     1,
+     "093112dd-ebfd-4983-9357-0a9b07e10bb1",
+     "Deadly Grub"
+    ],
+    [
+     1,
+     "9a0bb238-f832-4b37-97ae-520899798e7a",
+     "Firefright Mage"
+    ],
+    [
+     1,
+     "406b4b1d-756b-4062-897d-3693832086a0",
+     "Greater Gargadon"
+    ],
+    [
+     1,
+     "d8c49932-9b4f-4cb0-a7e9-4b7eb12203ee",
+     "Leviathan"
+    ],
+    [
+     1,
+     "713eba2e-d19d-4056-b224-f93857dbdafe",
+     "Mana Skimmer"
+    ],
+    [
+     1,
+     "248e0dfa-0bcb-402c-badf-ca59f02792f7",
+     "Phantasmagorian"
+    ],
+    [
+     1,
+     "e1c5bfae-07cb-4194-8a86-201503e17085",
+     "Pit Keeper"
+    ],
+    [
+     1,
+     "52be9dd0-72f4-408b-ae3b-17a0362c2681",
+     "Roiling Horror"
+    ],
+    [
+     1,
+     "309a57cb-cc08-4892-bc63-c424ca9c5b43",
+     "Savage Thallid"
+    ],
+    [
+     1,
+     "874b944a-8d08-4143-b477-685087396a88",
+     "Scarwood Treefolk"
+    ],
+    [
+     1,
+     "f14dbb39-c9f9-4f64-b22a-38dba28f5b1e",
+     "Seal of Primordium"
+    ],
+    [
+     1,
+     "46ddc2e1-386f-4aaf-b37b-37b1708e0d9c",
+     "Shadow Sliver"
+    ],
+    [
+     1,
+     "c6cd6934-b661-455a-8de5-ceb920664bbe",
+     "Skittering Monstrosity"
+    ],
+    [
+     1,
+     "11e4c731-4212-4aad-891f-fe066ed0436f",
+     "Skulking Knight"
+    ],
+    [
+     3,
+     "424c6f5e-b386-47e9-b3fe-25b263097d40",
+     "Sprout"
+    ],
+    [
+     1,
+     "e6af56bf-bd78-4801-8f6e-033cdd68de3d",
+     "Undead Warchief"
+    ],
+    [
+     1,
+     "622d783d-4201-4769-8a0f-442b358d8bf1",
+     "Undying Rage"
+    ],
+    [
+     1,
+     "7baff5c8-5919-4cbf-961e-962e740ebd8f",
+     "Unyaro Bees"
+    ],
+    [
+     1,
+     "3f4521b4-1efd-4592-a50d-5ee9918df177",
+     "Vampiric Link"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9223&d=252900&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Takuya Osawa",
+   "placing": 2,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Geneva 2007: Blue / Black",
+   "main": [
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     10,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "ed47dd31-f7cd-4ecb-960f-470cb8f4ed3c",
+     "Aquamorph Entity"
+    ],
+    [
+     2,
+     "11a163cc-ade3-4b55-b50e-3b3bf7e1962c",
+     "Coral Trickster"
+    ],
+    [
+     2,
+     "b3a84b75-a6a2-4521-a9f1-92596796c703",
+     "Corpulent Corpse"
+    ],
+    [
+     1,
+     "53501112-bcdb-4bb5-9fd3-674cdba91951",
+     "Crookclaw Transmuter"
+    ],
+    [
+     1,
+     "3edc147f-a385-413a-99b6-27d2cf8cf930",
+     "Drudge Reavers"
+    ],
+    [
+     2,
+     "c77b89ec-4514-4e62-a508-2012f38a3e15",
+     "Errant Ephemeron"
+    ],
+    [
+     1,
+     "e6c9a699-0468-42f8-aad5-b9d45a3c1d37",
+     "Gorgon Recluse"
+    ],
+    [
+     1,
+     "ef893585-246c-4028-bd2b-14ac51ce29be",
+     "Sage of Epityr"
+    ],
+    [
+     1,
+     "0f5da28f-b97c-45d5-87d4-b8ba8638ca8f",
+     "Shaper Parasite"
+    ],
+    [
+     1,
+     "aa1152cb-255f-43fa-81f5-430304ce4d98",
+     "Slipstream Serpent"
+    ],
+    [
+     1,
+     "9dea848b-d758-46d0-829d-b096061fd460",
+     "Viscerid Deepwalker"
+    ],
+    [
+     1,
+     "a86f9b53-ff44-4b08-a8e9-beef73595de1",
+     "Cradle to Grave"
+    ],
+    [
+     1,
+     "58cc7682-f8ce-47cf-a291-0301fea9ddfd",
+     "Melancholy"
+    ],
+    [
+     1,
+     "ed228f67-3adf-46d4-ac45-e0278592850d",
+     "Midnight Charm"
+    ],
+    [
+     3,
+     "530f088d-bfa1-4410-b1aa-ade8abdb2b7a",
+     "Phthisis"
+    ],
+    [
+     1,
+     "65afedc9-9446-4417-8576-807279061342",
+     "Phyrexian Totem"
+    ],
+    [
+     1,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     1,
+     "5297c493-59ec-43e9-9980-8ae03e3264d8",
+     "Veiling Oddity"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e6d13c0d-23ed-41f5-a726-f18d4bb44c9a",
+     "Ashcoat Bear"
+    ],
+    [
+     1,
+     "7cc945ed-d0aa-4b1a-a94d-656e03b6b5d3",
+     "Bewilder"
+    ],
+    [
+     1,
+     "abbbfc22-18cc-4799-b02c-190173936872",
+     "Bogardan Rager"
+    ],
+    [
+     1,
+     "d44a8f89-b9c0-4e8a-9179-baa0c448a3c9",
+     "Children of Korlis"
+    ],
+    [
+     1,
+     "6a4ace6b-ef3a-4d11-89d7-958f98dcc445",
+     "Dash Hopes"
+    ],
+    [
+     1,
+     "093112dd-ebfd-4983-9357-0a9b07e10bb1",
+     "Deadly Grub"
+    ],
+    [
+     1,
+     "a2fc892b-3840-45a0-bb1c-0d2cf7d14f2f",
+     "Divine Congregation"
+    ],
+    [
+     1,
+     "934808a1-31d9-4b82-9626-5f1286a52f1d",
+     "Dunerider Outlaw"
+    ],
+    [
+     1,
+     "3f9ab49b-81fc-487e-8613-e30afcae164d",
+     "Dust Corona"
+    ],
+    [
+     1,
+     "6f18ea44-3efa-4a45-abc6-86a0627e40f2",
+     "Fungal Reaches"
+    ],
+    [
+     1,
+     "30ec73ad-c7a1-4527-8dc6-44bdd65b9ba6",
+     "Imp's Mischief"
+    ],
+    [
+     1,
+     "3f6df152-a0b9-441a-a8aa-8bb77f70d491",
+     "Jedit's Dragoons"
+    ],
+    [
+     1,
+     "8d47b78b-11cc-4351-91d6-c891eb63dd98",
+     "Keen Sense"
+    ],
+    [
+     1,
+     "bfbfa8c1-5b03-40bb-8a4c-aedb768cb023",
+     "Locket of Yesterdays"
+    ],
+    [
+     1,
+     "713eba2e-d19d-4056-b224-f93857dbdafe",
+     "Mana Skimmer"
+    ],
+    [
+     1,
+     "98026d30-a29f-4590-968f-b1b36926a275",
+     "Ovinomancer"
+    ],
+    [
+     1,
+     "8a515f67-f868-494b-8bd7-de63fe14477b",
+     "Plunder"
+    ],
+    [
+     1,
+     "021e4165-2f02-4bd4-86ca-cb7bf4c9e23d",
+     "Saltcrusted Steppe"
+    ],
+    [
+     1,
+     "874b944a-8d08-4143-b477-685087396a88",
+     "Scarwood Treefolk"
+    ],
+    [
+     1,
+     "3f4521b4-1efd-4592-a50d-5ee9918df177",
+     "Vampiric Link"
+    ],
+    [
+     1,
+     "8940f80b-9c8d-48c0-97c0-c18d77797911",
+     "Vitaspore Thallid"
+    ],
+    [
+     1,
+     "a936b84c-c350-4a1f-b4a7-86316f11c67f",
+     "Wistful Thinking"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9223&d=252902&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Kenji Tsumura",
+   "placing": 3,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Geneva 2007: Red / Green / Splash White",
+   "main": [
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "a4555bd2-be42-442a-8ead-3398318e91c5",
+     "Citanul Woodreaders"
+    ],
+    [
+     1,
+     "1732cd31-1393-426f-a2fe-9b6b3f27136b",
+     "Durkwood Baloth"
+    ],
+    [
+     2,
+     "7ac09735-f05c-4e28-83d6-262cddc9eeb3",
+     "Firemaw Kavu"
+    ],
+    [
+     1,
+     "5f4e45c1-2bd2-4741-bb97-b6a324c574ba",
+     "Giant Dustwasp"
+    ],
+    [
+     1,
+     "89cf4d99-64e9-4e5c-9edc-ea077a193332",
+     "Herd Gnarr"
+    ],
+    [
+     1,
+     "a1472a2d-e6f7-4d65-8bb2-4ecfae2d2764",
+     "Keldon Halberdier"
+    ],
+    [
+     1,
+     "69266cb7-50eb-43d2-96d6-fc3c85be49f7",
+     "Magus of the Library"
+    ],
+    [
+     2,
+     "3871cad2-e793-4c41-ac79-f84cbc2634a5",
+     "Nantuko Shaman"
+    ],
+    [
+     1,
+     "61d94fe7-b559-4bd4-94a7-f4ed4c853b4b",
+     "Radha, Heir to Keld"
+    ],
+    [
+     1,
+     "874b944a-8d08-4143-b477-685087396a88",
+     "Scarwood Treefolk"
+    ],
+    [
+     1,
+     "f348b326-8a73-4df9-8faf-e271a36ce373",
+     "Suq'Ata Lancer"
+    ],
+    [
+     1,
+     "481e3a30-fbe9-4ed3-a982-8a73f0dca33b",
+     "Thallid Shell-Dweller"
+    ],
+    [
+     1,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     1,
+     "ebd2d760-5ad8-4027-b124-171822f3edfe",
+     "Grapeshot"
+    ],
+    [
+     1,
+     "7eff84f1-f772-497a-b350-bbc93d0230f7",
+     "Harmonize"
+    ],
+    [
+     1,
+     "af224f6f-cedd-498f-a08e-7be0db5a11b7",
+     "Orcish Cannonade"
+    ],
+    [
+     1,
+     "23195903-04e1-4461-a4ac-f0ce39f21c20",
+     "Strength in Numbers"
+    ],
+    [
+     1,
+     "7b1f0b78-806f-4a7d-809b-d2bc60cf1b01",
+     "Thrill of the Hunt"
+    ],
+    [
+     1,
+     "c82eda61-d195-49c9-8ff0-a78dfa650689",
+     "Tribal Flames"
+    ],
+    [
+     1,
+     "917652c7-ac12-4cd7-ab2d-f2260a620d02",
+     "Utopia Vow"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "6bb24767-687e-4ff6-b7ac-3bf969f4dfeb",
+     "Aetherflame Wall"
+    ],
+    [
+     1,
+     "4adf959b-2e09-47ff-a1b1-b889348735b8",
+     "Battering Sliver"
+    ],
+    [
+     1,
+     "93a9423c-2b1b-41ce-80f4-157140c684ad",
+     "Cautery Sliver"
+    ],
+    [
+     1,
+     "69658c2c-2c46-4d62-945e-1a5176869b05",
+     "Circle of Affliction"
+    ],
+    [
+     1,
+     "152b621e-4c18-438c-9999-77e2685fda79",
+     "Craw Giant"
+    ],
+    [
+     1,
+     "cafede0d-aa14-4266-b619-321ac756262d",
+     "Curse of the Cabal"
+    ],
+    [
+     1,
+     "ac2720d2-b010-4fa9-8c94-b13680b75aac",
+     "Dark Withering"
+    ],
+    [
+     2,
+     "8ba2f559-f9bd-48ef-9fef-6dffe768f4ed",
+     "Fa'adiyah Seer"
+    ],
+    [
+     1,
+     "4b8183e6-4ff2-4254-9ee0-0ebbf8cef4a3",
+     "Fallen Ideal"
+    ],
+    [
+     1,
+     "b86b1878-65a9-48df-9727-1e80683d7e86",
+     "Fury Charm"
+    ],
+    [
+     1,
+     "c1f7d451-ca70-403d-81bf-8822876d1a54",
+     "Ground Rift"
+    ],
+    [
+     1,
+     "5f186092-0f87-4a0f-ac45-fff5359c93ae",
+     "Ignite Memories"
+    ],
+    [
+     1,
+     "afe11d79-1edd-4175-9cdd-11e475240e7a",
+     "Jhoira's Timebug"
+    ],
+    [
+     1,
+     "bfbfa8c1-5b03-40bb-8a4c-aedb768cb023",
+     "Locket of Yesterdays"
+    ],
+    [
+     1,
+     "86b98c3e-f568-4bfc-977f-d1be270936e5",
+     "Molder"
+    ],
+    [
+     1,
+     "867379cb-a084-4c84-97ee-557fb60814cd",
+     "Pendelhaven Elder"
+    ],
+    [
+     1,
+     "78d47e49-42bf-404d-b47b-3fbea765ca9a",
+     "Premature Burial"
+    ],
+    [
+     1,
+     "1521f26b-9972-4e95-9e14-3ccbb078a1c8",
+     "Serra's Boon"
+    ],
+    [
+     1,
+     "424c6f5e-b386-47e9-b3fe-25b263097d40",
+     "Sprout"
+    ],
+    [
+     1,
+     "448037c0-20b5-4ca4-9d8f-2702b4697127",
+     "Vampiric Sliver"
+    ],
+    [
+     1,
+     "738d8d1c-4ceb-4115-89e1-1f2149fb4f5f",
+     "Viscid Lemures"
+    ],
+    [
+     1,
+     "4fdde84f-4103-4209-a296-60d1bf94af65",
+     "Wild Pair"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9223&d=252898&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 23,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Shingou Kurihara",
+   "placing": 4,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Geneva 2007: White / Blue",
+   "main": [
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     9,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "4c80112a-8ff5-4ca4-8737-b8d499d78982",
+     "Amrou Scout"
+    ],
+    [
+     1,
+     "396efb56-7a54-4d91-b2ce-7f3c62c3238b",
+     "Amrou Seekers"
+    ],
+    [
+     1,
+     "6f967951-99d3-4cce-bb26-b60b22bb99b0",
+     "Castle Raptors"
+    ],
+    [
+     1,
+     "4771f50c-0844-4d3a-90ea-406d65ebccfa",
+     "Cloudchaser Kestrel"
+    ],
+    [
+     1,
+     "82d4d70b-afb9-4ae7-8f30-16bc64dccf3e",
+     "Errant Doomsayers"
+    ],
+    [
+     1,
+     "668312dd-7b6e-46bf-9c6a-bfb03dd75b8f",
+     "Icatian Crier"
+    ],
+    [
+     1,
+     "38132f50-9e2d-433b-9f2f-9bd0a7925b68",
+     "Ivory Giant"
+    ],
+    [
+     1,
+     "c87e3b1d-2d24-4f1c-84e8-1c21a347cdc2",
+     "Looter il-Kor"
+    ],
+    [
+     1,
+     "c87e056a-6067-49e6-b3f7-bba8234777de",
+     "Saltfield Recluse"
+    ],
+    [
+     1,
+     "0f5da28f-b97c-45d5-87d4-b8ba8638ca8f",
+     "Shaper Parasite"
+    ],
+    [
+     2,
+     "ffff90c3-63c4-4dee-a21d-6b2b113f4f80",
+     "Sinew Sliver"
+    ],
+    [
+     1,
+     "b90e2fb8-9b09-4d95-a8a2-5287b5f18132",
+     "Synchronous Sliver"
+    ],
+    [
+     1,
+     "9dea848b-d758-46d0-829d-b096061fd460",
+     "Viscerid Deepwalker"
+    ],
+    [
+     2,
+     "9a538bd7-e665-4896-95df-bbab1e28f75e",
+     "Watcher Sliver"
+    ],
+    [
+     2,
+     "e8d6084b-9b72-438e-a30a-851b888f3e4d",
+     "Whitemane Lion"
+    ],
+    [
+     1,
+     "07c7e4d4-6452-437b-9f17-b0ec1fd9f702",
+     "Gaze of Justice"
+    ],
+    [
+     1,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     1,
+     "3a35e772-2547-41a3-a2a2-125b48c23aa5",
+     "Temporal Eddy"
+    ],
+    [
+     1,
+     "cb5ab978-d9b1-4f2f-bf3a-5e28e96b9e2e",
+     "Temporal Isolation"
+    ],
+    [
+     1,
+     "89560e1c-b7fb-46b7-955e-647e3ae9091b",
+     "Thunder Totem"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "07c7e4d4-6452-437b-9f17-b0ec1fd9f702",
+     "Gaze of Justice"
+    ],
+    [
+     1,
+     "ed47dd31-f7cd-4ecb-960f-470cb8f4ed3c",
+     "Aquamorph Entity"
+    ],
+    [
+     2,
+     "9a9877b5-9f75-4c83-b11b-f006aecb075b",
+     "Bog Serpent"
+    ],
+    [
+     1,
+     "a0f6834c-faa9-4d90-adad-847a8b337fe6",
+     "Bonesplitter Sliver"
+    ],
+    [
+     2,
+     "b46526af-6b88-42c4-b317-4b499f151ff0",
+     "Detainment Spell"
+    ],
+    [
+     1,
+     "47a080c4-ff04-4f52-aca0-2b8e4f4d931e",
+     "Enduring Renewal"
+    ],
+    [
+     1,
+     "b5a3c09d-e822-4e26-b569-7f5830a39e6a",
+     "Firewake Sliver"
+    ],
+    [
+     1,
+     "91818ad0-b22a-423c-bed6-a285f2f8c9d4",
+     "Flowstone Channeler"
+    ],
+    [
+     1,
+     "d719b761-a35d-4cec-b3fe-f0fc64278677",
+     "Fool's Demise"
+    ],
+    [
+     1,
+     "32452ccf-88c7-41d6-93e5-15d31f29726d",
+     "Frozen Aether"
+    ],
+    [
+     1,
+     "8d89aba8-20ce-44cd-9d82-3d16fdf6aac8",
+     "Ghost Tactician"
+    ],
+    [
+     1,
+     "2e818d7e-169c-4909-969e-42e9f5d5c08a",
+     "Gustcloak Cavalier"
+    ],
+    [
+     1,
+     "3f6df152-a0b9-441a-a8aa-8bb77f70d491",
+     "Jedit's Dragoons"
+    ],
+    [
+     1,
+     "d0d7250b-70d2-43f9-ae15-837227061ccb",
+     "Life and Limb"
+    ],
+    [
+     1,
+     "d547275a-bc31-4c05-9db3-27b5efe47bb1",
+     "Magus of the Jar"
+    ],
+    [
+     1,
+     "ed228f67-3adf-46d4-ac45-e0278592850d",
+     "Midnight Charm"
+    ],
+    [
+     1,
+     "0ac7bacd-944d-44f4-927b-28e8c0a4371d",
+     "Psychotic Episode"
+    ],
+    [
+     1,
+     "5e2bf834-7f92-4da5-beac-0dad817dc233",
+     "Rough // Tumble"
+    ],
+    [
+     1,
+     "46ddc2e1-386f-4aaf-b37b-37b1708e0d9c",
+     "Shadow Sliver"
+    ],
+    [
+     1,
+     "2145329d-49df-4f4a-b7d7-3cc2f64639d3",
+     "Volcanic Awakening"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9223&d=252901&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Marijn Lybaert",
+   "placing": 5,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Geneva 2007: Red / Black",
+   "main": [
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     1,
+     "83a38c8d-e2f6-404b-83be-9cfce037d6e2",
+     "Basalt Gargoyle"
+    ],
+    [
+     1,
+     "4adf959b-2e09-47ff-a1b1-b889348735b8",
+     "Battering Sliver"
+    ],
+    [
+     1,
+     "7f3f7fb0-da18-467b-bf57-2ded458fda4d",
+     "Coal Stoker"
+    ],
+    [
+     1,
+     "705a1985-ed39-4a4b-812e-a677170b596e",
+     "Dragon Whelp"
+    ],
+    [
+     1,
+     "713eba2e-d19d-4056-b224-f93857dbdafe",
+     "Mana Skimmer"
+    ],
+    [
+     1,
+     "370c5e5f-709b-415b-9b65-3f224d6ef1c7",
+     "Nightshade Assassin"
+    ],
+    [
+     1,
+     "c9159396-81d3-4f81-88b4-dda163ff4b74",
+     "Reckless Wurm"
+    ],
+    [
+     2,
+     "a0c3c26e-e9e8-424d-922e-a692bb479ebd",
+     "Ridged Kusite"
+    ],
+    [
+     1,
+     "027b0223-173f-4f8b-a38c-59bab391f472",
+     "Sedge Sliver"
+    ],
+    [
+     1,
+     "3e8d1051-1739-4a10-9cef-78f7333b4979",
+     "Stingscourger"
+    ],
+    [
+     1,
+     "90980841-4994-453c-a076-6cdf8d85c809",
+     "Trespasser il-Vec"
+    ],
+    [
+     1,
+     "d6608efe-b014-4b4d-a995-0be5047567c5",
+     "Urborg Syphon-Mage"
+    ],
+    [
+     2,
+     "ac2720d2-b010-4fa9-8c94-b13680b75aac",
+     "Dark Withering"
+    ],
+    [
+     1,
+     "3a59c882-8bb8-49ba-862f-125020dd5bec",
+     "Empty the Warrens"
+    ],
+    [
+     1,
+     "f07bd49d-8e71-4d56-be2a-638514011318",
+     "Fiery Temper"
+    ],
+    [
+     1,
+     "d053ea00-e727-4030-8c64-0d32ae57f169",
+     "Foriysian Totem"
+    ],
+    [
+     1,
+     "ebd2d760-5ad8-4027-b124-171822f3edfe",
+     "Grapeshot"
+    ],
+    [
+     2,
+     "530f088d-bfa1-4410-b1aa-ade8abdb2b7a",
+     "Phthisis"
+    ],
+    [
+     1,
+     "6cf5edd6-1ca2-46a5-83b4-7ddff590ef96",
+     "Shivan Meteor"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "9a9877b5-9f75-4c83-b11b-f006aecb075b",
+     "Bog Serpent"
+    ],
+    [
+     1,
+     "3b9369ae-8827-45d1-af85-c777cde8e1bc",
+     "Brain Gorgers"
+    ],
+    [
+     1,
+     "6a4ace6b-ef3a-4d11-89d7-958f98dcc445",
+     "Dash Hopes"
+    ],
+    [
+     1,
+     "3edc147f-a385-413a-99b6-27d2cf8cf930",
+     "Drudge Reavers"
+    ],
+    [
+     1,
+     "c1f7d451-ca70-403d-81bf-8822876d1a54",
+     "Ground Rift"
+    ],
+    [
+     1,
+     "9d546a53-5beb-40f5-b358-377810c8a75d",
+     "Ironclaw Buzzardiers"
+    ],
+    [
+     1,
+     "7a08b371-1353-476d-ae72-379594f801da",
+     "Mindlash Sliver"
+    ],
+    [
+     1,
+     "169429d8-aa98-46a8-8681-521c65dafbb4",
+     "Needlepeak Spider"
+    ],
+    [
+     1,
+     "e83b8830-fa97-4e60-b042-005e552a3ceb",
+     "Ophidian Eye"
+    ],
+    [
+     1,
+     "af224f6f-cedd-498f-a08e-7be0db5a11b7",
+     "Orcish Cannonade"
+    ],
+    [
+     1,
+     "e1c5bfae-07cb-4194-8a86-201503e17085",
+     "Pit Keeper"
+    ],
+    [
+     1,
+     "0ac7bacd-944d-44f4-927b-28e8c0a4371d",
+     "Psychotic Episode"
+    ],
+    [
+     1,
+     "384c61f2-17ed-4c7a-8722-e0a05e9dcaf9",
+     "Psychotrope Thallid"
+    ],
+    [
+     1,
+     "309a57cb-cc08-4892-bc63-c424ca9c5b43",
+     "Savage Thallid"
+    ],
+    [
+     1,
+     "f21bd7b6-a03f-402e-a2b1-899ccbd9f0cf",
+     "Shrouded Lore"
+    ],
+    [
+     1,
+     "78d5ce34-f160-4925-a4ce-25a3546d97c7",
+     "Skirk Shaman"
+    ],
+    [
+     1,
+     "640fc475-5708-4ee6-a1a9-8f0722e22b48",
+     "Spellshift"
+    ],
+    [
+     1,
+     "8415a482-3957-4c00-9015-99defc049877",
+     "Spitting Sliver"
+    ],
+    [
+     2,
+     "54d65915-3833-4e4d-a066-37ae9507846f",
+     "Venser's Sliver"
+    ],
+    [
+     1,
+     "cdb1f944-a5ac-4683-a4eb-eebb82feea8d",
+     "Voidmage Husher"
+    ],
+    [
+     1,
+     "2145329d-49df-4f4a-b7d7-3cc2f64639d3",
+     "Volcanic Awakening"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9223&d=252899&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jim Herold",
+   "placing": 6,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Geneva 2007: Blue / Red",
+   "main": [
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     9,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "6bb24767-687e-4ff6-b7ac-3bf969f4dfeb",
+     "Aetherflame Wall"
+    ],
+    [
+     1,
+     "ed47dd31-f7cd-4ecb-960f-470cb8f4ed3c",
+     "Aquamorph Entity"
+    ],
+    [
+     1,
+     "c9048d35-aff7-45ae-ae97-db89397b3e74",
+     "Avalanche Riders"
+    ],
+    [
+     1,
+     "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
+     "Bogardan Hellkite"
+    ],
+    [
+     1,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     1,
+     "ee042d57-dfca-4639-aa3f-7c7c9336ff57",
+     "Fathom Seer"
+    ],
+    [
+     1,
+     "d547275a-bc31-4c05-9db3-27b5efe47bb1",
+     "Magus of the Jar"
+    ],
+    [
+     1,
+     "7b8f4879-578e-40e4-863a-41d0c32c6bdd",
+     "Mogg War Marshal"
+    ],
+    [
+     1,
+     "169429d8-aa98-46a8-8681-521c65dafbb4",
+     "Needlepeak Spider"
+    ],
+    [
+     1,
+     "29b3cb3e-aeb1-43eb-8095-9f7881aa34bd",
+     "Prodigal Pyromancer"
+    ],
+    [
+     1,
+     "5e961d15-5972-4e4b-9385-1cd7cd7c6bbe",
+     "Prodigal Sorcerer"
+    ],
+    [
+     1,
+     "989e390d-f86c-4468-a9ad-5970a571dcc7",
+     "Spiketail Drakeling"
+    ],
+    [
+     1,
+     "3e8d1051-1739-4a10-9cef-78f7333b4979",
+     "Stingscourger"
+    ],
+    [
+     1,
+     "9dea848b-d758-46d0-829d-b096061fd460",
+     "Viscerid Deepwalker"
+    ],
+    [
+     1,
+     "9728dec9-d482-4c7a-8cdc-44d010dc878d",
+     "Ancestral Vision"
+    ],
+    [
+     1,
+     "9880ba09-d5b8-4675-bfb4-2161d86d2d41",
+     "Brute Force"
+    ],
+    [
+     1,
+     "0de0bc10-9699-47f9-bb98-b5bac2063756",
+     "Conflagrate"
+    ],
+    [
+     1,
+     "3a59c882-8bb8-49ba-862f-125020dd5bec",
+     "Empty the Warrens"
+    ],
+    [
+     1,
+     "04cf02dc-f053-414e-87d8-1537f25bcbf4",
+     "Lotus Bloom"
+    ],
+    [
+     1,
+     "5e2bf834-7f92-4da5-beac-0dad817dc233",
+     "Rough // Tumble"
+    ],
+    [
+     1,
+     "7b139231-dcd2-4b03-bcf2-fcb040617b69",
+     "Sudden Shock"
+    ],
+    [
+     1,
+     "f2b4f37b-270b-4746-83b3-51ff88ee3491",
+     "Sulfurous Blast"
+    ],
+    [
+     1,
+     "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
+     "Think Twice"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "6bb24767-687e-4ff6-b7ac-3bf969f4dfeb",
+     "Aetherflame Wall"
+    ],
+    [
+     1,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     1,
+     "a298b2aa-02e3-422a-8804-861fd6bb1068",
+     "Blazing Blade Askari"
+    ],
+    [
+     1,
+     "a0f6834c-faa9-4d90-adad-847a8b337fe6",
+     "Bonesplitter Sliver"
+    ],
+    [
+     1,
+     "d44a8f89-b9c0-4e8a-9179-baa0c448a3c9",
+     "Children of Korlis"
+    ],
+    [
+     2,
+     "24542d66-e67a-4403-91a8-bb4231ea1f50",
+     "Chronatog Totem"
+    ],
+    [
+     1,
+     "1feeb881-ebe6-4afb-ba31-3d116d8ab7a1",
+     "Dismal Failure"
+    ],
+    [
+     2,
+     "26e01261-2cf1-4746-b066-c2e65e7882d7",
+     "Erratic Mutation"
+    ],
+    [
+     1,
+     "3f79780a-accd-4782-94a8-a6e71fb3ada7",
+     "Evil Eye of Orms-by-Gore"
+    ],
+    [
+     1,
+     "8ba2f559-f9bd-48ef-9fef-6dffe768f4ed",
+     "Fa'adiyah Seer"
+    ],
+    [
+     1,
+     "ad3a649f-1a79-45c7-b761-9d7a26cdd0c1",
+     "Flamecore Elemental"
+    ],
+    [
+     1,
+     "8d89aba8-20ce-44cd-9d82-3d16fdf6aac8",
+     "Ghost Tactician"
+    ],
+    [
+     1,
+     "500663c1-390c-4598-b614-4168c4f7debe",
+     "Hedge Troll"
+    ],
+    [
+     1,
+     "e05b850f-24cd-42b9-bc4f-0f05f9aea679",
+     "Keldon Marauders"
+    ],
+    [
+     1,
+     "52d4dc8a-2799-4b4e-9c20-f14bb75c2279",
+     "Moonlace"
+    ],
+    [
+     1,
+     "644b7aba-a7b8-4861-9e83-73329cf85be2",
+     "Outrider en-Kor"
+    ],
+    [
+     1,
+     "e76a1371-76c8-46dd-ba43-87fb0ab940d4",
+     "Pallid Mycoderm"
+    ],
+    [
+     1,
+     "30b99bee-c16e-4936-b688-1a256dd0c196",
+     "Plated Pegasus"
+    ],
+    [
+     1,
+     "8a515f67-f868-494b-8bd7-de63fe14477b",
+     "Plunder"
+    ],
+    [
+     1,
+     "ead1bcc4-6bf7-4ace-b705-e3095e6a716c",
+     "Tectonic Fiend"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9223&d=252897&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Willy Edel",
+   "placing": 7,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Geneva 2007: Green / Blue / Splash White",
+   "main": [
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     1,
+     "11a163cc-ade3-4b55-b50e-3b3bf7e1962c",
+     "Coral Trickster"
+    ],
+    [
+     1,
+     "b7efcb42-aa52-4d13-8c7c-b2db2dd51afd",
+     "Deadwood Treefolk"
+    ],
+    [
+     2,
+     "1732cd31-1393-426f-a2fe-9b6b3f27136b",
+     "Durkwood Baloth"
+    ],
+    [
+     1,
+     "ee042d57-dfca-4639-aa3f-7c7c9336ff57",
+     "Fathom Seer"
+    ],
+    [
+     1,
+     "3871cad2-e793-4c41-ac79-f84cbc2634a5",
+     "Nantuko Shaman"
+    ],
+    [
+     1,
+     "a866fb67-6614-45e6-928e-b4b59d95335f",
+     "Phantom Wurm"
+    ],
+    [
+     1,
+     "540c5225-845e-4498-baae-0fbb836c1f38",
+     "Primal Plasma"
+    ],
+    [
+     1,
+     "d3e40d26-1687-4cb4-9ff8-4c4421f09e53",
+     "Riptide Pilferer"
+    ],
+    [
+     1,
+     "0f5da28f-b97c-45d5-87d4-b8ba8638ca8f",
+     "Shaper Parasite"
+    ],
+    [
+     1,
+     "aa1152cb-255f-43fa-81f5-430304ce4d98",
+     "Slipstream Serpent"
+    ],
+    [
+     1,
+     "989e390d-f86c-4468-a9ad-5970a571dcc7",
+     "Spiketail Drakeling"
+    ],
+    [
+     1,
+     "9dea848b-d758-46d0-829d-b096061fd460",
+     "Viscerid Deepwalker"
+    ],
+    [
+     2,
+     "e8d6084b-9b72-438e-a30a-851b888f3e4d",
+     "Whitemane Lion"
+    ],
+    [
+     1,
+     "6d1a1ea3-6d83-4bee-a7fe-0ddd0f3019cf",
+     "Yavimaya Dryad"
+    ],
+    [
+     1,
+     "b9bd1833-d4f9-46c0-bb94-331c456193fc",
+     "Eternity Snare"
+    ],
+    [
+     1,
+     "5f73fd4e-0d24-4daa-8d82-73c0cf7f801d",
+     "Evolution Charm"
+    ],
+    [
+     1,
+     "7f221ad6-7ec4-483d-a6b5-1456c95c1cad",
+     "Psionic Blast"
+    ],
+    [
+     1,
+     "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
+     "Search for Tomorrow"
+    ],
+    [
+     1,
+     "23195903-04e1-4461-a4ac-f0ce39f21c20",
+     "Strength in Numbers"
+    ],
+    [
+     1,
+     "917652c7-ac12-4cd7-ab2d-f2260a620d02",
+     "Utopia Vow"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3b9369ae-8827-45d1-af85-c777cde8e1bc",
+     "Brain Gorgers"
+    ],
+    [
+     1,
+     "a2fc892b-3840-45a0-bb1c-0d2cf7d14f2f",
+     "Divine Congregation"
+    ],
+    [
+     1,
+     "ad3a649f-1a79-45c7-b761-9d7a26cdd0c1",
+     "Flamecore Elemental"
+    ],
+    [
+     1,
+     "52989a30-773d-4daf-aea3-8dbee2a947fa",
+     "Foriysian Interceptor"
+    ],
+    [
+     1,
+     "2e818d7e-169c-4909-969e-42e9f5d5c08a",
+     "Gustcloak Cavalier"
+    ],
+    [
+     1,
+     "3f6df152-a0b9-441a-a8aa-8bb77f70d491",
+     "Jedit's Dragoons"
+    ],
+    [
+     1,
+     "713eba2e-d19d-4056-b224-f93857dbdafe",
+     "Mana Skimmer"
+    ],
+    [
+     1,
+     "1220e11f-aab0-459b-ae3f-b095aad37294",
+     "Merfolk Thaumaturgist"
+    ],
+    [
+     1,
+     "92f5f80c-de1a-44e8-93f1-e405241c1e82",
+     "Might Sliver"
+    ],
+    [
+     1,
+     "86b98c3e-f568-4bfc-977f-d1be270936e5",
+     "Molder"
+    ],
+    [
+     1,
+     "78d47e49-42bf-404d-b47b-3fbea765ca9a",
+     "Premature Burial"
+    ],
+    [
+     1,
+     "232c297d-71b6-429f-99df-39a11dbcea40",
+     "Reality Acid"
+    ],
+    [
+     1,
+     "80e4e857-3f7e-4344-bf41-64d3b32f328f",
+     "Reflex Sliver"
+    ],
+    [
+     1,
+     "ef893585-246c-4028-bd2b-14ac51ce29be",
+     "Sage of Epityr"
+    ],
+    [
+     1,
+     "874b944a-8d08-4143-b477-685087396a88",
+     "Scarwood Treefolk"
+    ],
+    [
+     1,
+     "f14dbb39-c9f9-4f64-b22a-38dba28f5b1e",
+     "Seal of Primordium"
+    ],
+    [
+     1,
+     "61834b70-1b3e-49e6-aaf4-ee7d72155e51",
+     "Shade of Trokair"
+    ],
+    [
+     1,
+     "ead1bcc4-6bf7-4ace-b705-e3095e6a716c",
+     "Tectonic Fiend"
+    ],
+    [
+     1,
+     "64296644-70f3-4698-923f-0794fe5d0d2b",
+     "Traitor's Clutch"
+    ],
+    [
+     1,
+     "9a538bd7-e665-4896-95df-bbab1e28f75e",
+     "Watcher Sliver"
+    ],
+    [
+     1,
+     "a936b84c-c350-4a1f-b4a7-86316f11c67f",
+     "Wistful Thinking"
+    ],
+    [
+     1,
+     "277bd0c7-2400-4c94-ba82-4c9472badb60",
+     "Wormwood Dryad"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9223&d=252903&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ervin Tormos",
+   "placing": 8,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Geneva 2007: White / Blue",
+   "main": [
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     12,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "4c80112a-8ff5-4ca4-8737-b8d499d78982",
+     "Amrou Scout"
+    ],
+    [
+     2,
+     "396efb56-7a54-4d91-b2ce-7f3c62c3238b",
+     "Amrou Seekers"
+    ],
+    [
+     1,
+     "a4d22abe-87c5-4f6b-ad14-4a7935883169",
+     "Aven Riftwatcher"
+    ],
+    [
+     1,
+     "0bf619f9-4b19-404c-995f-f23a4b859dd4",
+     "Benalish Cavalry"
+    ],
+    [
+     1,
+     "6f967951-99d3-4cce-bb26-b60b22bb99b0",
+     "Castle Raptors"
+    ],
+    [
+     1,
+     "53501112-bcdb-4bb5-9fd3-674cdba91951",
+     "Crookclaw Transmuter"
+    ],
+    [
+     1,
+     "0cbf6ad8-9bf1-455d-bd74-9c142e17acb0",
+     "Crovax, Ascendant Hero"
+    ],
+    [
+     1,
+     "82d4d70b-afb9-4ae7-8f30-16bc64dccf3e",
+     "Errant Doomsayers"
+    ],
+    [
+     1,
+     "ee679e57-4f0b-4ad4-9bfd-f331f4a5fba5",
+     "Flickering Spirit"
+    ],
+    [
+     1,
+     "5ed23ed2-be2f-4958-affe-429f58e9dca5",
+     "Gossamer Phantasm"
+    ],
+    [
+     1,
+     "0f5da28f-b97c-45d5-87d4-b8ba8638ca8f",
+     "Shaper Parasite"
+    ],
+    [
+     1,
+     "1053a778-da6a-4b8e-81fb-537a355d4bfe",
+     "Zhalfirin Commander"
+    ],
+    [
+     2,
+     "a8f5cfa7-4956-4182-8e44-acf3493239f0",
+     "Dawn Charm"
+    ],
+    [
+     1,
+     "26e01261-2cf1-4746-b066-c2e65e7882d7",
+     "Erratic Mutation"
+    ],
+    [
+     2,
+     "948217ac-289e-455f-8c7c-519aa75fa345",
+     "Mana Tithe"
+    ],
+    [
+     1,
+     "a6a9776b-87f4-4a08-8074-d49fbbe417ae",
+     "Saltblast"
+    ],
+    [
+     2,
+     "3c8cc7e2-7bff-46e0-bb5b-1e721a56a3ef",
+     "Sunlance"
+    ],
+    [
+     1,
+     "cb5ab978-d9b1-4f2f-bf3a-5e28e96b9e2e",
+     "Temporal Isolation"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "6bb24767-687e-4ff6-b7ac-3bf969f4dfeb",
+     "Aetherflame Wall"
+    ],
+    [
+     1,
+     "e6d13c0d-23ed-41f5-a726-f18d4bb44c9a",
+     "Ashcoat Bear"
+    ],
+    [
+     1,
+     "b46526af-6b88-42c4-b317-4b499f151ff0",
+     "Detainment Spell"
+    ],
+    [
+     1,
+     "6e67551b-1f6e-4ef4-9baf-520607b8cb61",
+     "Dream Stalker"
+    ],
+    [
+     1,
+     "b5a3c09d-e822-4e26-b569-7f5830a39e6a",
+     "Firewake Sliver"
+    ],
+    [
+     1,
+     "52989a30-773d-4daf-aea3-8dbee2a947fa",
+     "Foriysian Interceptor"
+    ],
+    [
+     1,
+     "07c7e4d4-6452-437b-9f17-b0ec1fd9f702",
+     "Gaze of Justice"
+    ],
+    [
+     1,
+     "c1f7d451-ca70-403d-81bf-8822876d1a54",
+     "Ground Rift"
+    ],
+    [
+     1,
+     "942407bf-862a-4a0b-b19d-b9f8ee833026",
+     "Jasmine Boreal"
+    ],
+    [
+     1,
+     "65c0d59b-3a94-49af-94cd-2ab4820a51f3",
+     "Mantle of Leadership"
+    ],
+    [
+     1,
+     "e83b8830-fa97-4e60-b042-005e552a3ceb",
+     "Ophidian Eye"
+    ],
+    [
+     1,
+     "beb39342-5272-41a4-a470-9f2bf0cd0f92",
+     "Quilled Sliver"
+    ],
+    [
+     1,
+     "11e4c731-4212-4aad-891f-fe066ed0436f",
+     "Skulking Knight"
+    ],
+    [
+     1,
+     "989e390d-f86c-4468-a9ad-5970a571dcc7",
+     "Spiketail Drakeling"
+    ],
+    [
+     2,
+     "481e3a30-fbe9-4ed3-a982-8a73f0dca33b",
+     "Thallid Shell-Dweller"
+    ],
+    [
+     2,
+     "7b1f0b78-806f-4a7d-809b-d2bc60cf1b01",
+     "Thrill of the Hunt"
+    ],
+    [
+     1,
+     "0c2abd2a-ca98-45d2-8dd1-984d2c0c266a",
+     "Trickbind"
+    ],
+    [
+     1,
+     "622d783d-4201-4769-8a0f-442b358d8bf1",
+     "Undying Rage"
+    ],
+    [
+     2,
+     "8940f80b-9c8d-48c0-97c0-c18d77797911",
+     "Vitaspore Thallid"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9223&d=252896&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

@@ -1,10 +1,12 @@
 <script>
   // "Has a card like X ever made a Pro Tour Top 8?" — every appearance of one card.
-  import { fmtDate } from '../lib/data.js';
+  import { fmtDate, loadCardText } from '../lib/data.js';
   import Mana from '../components/Mana.svelte';
   import DeckRows from '../components/DeckRows.svelte';
   let { ix, id } = $props();
   const c = $derived(ix.cards[id]);
+  let text = $state('');
+  $effect(() => { const k = id; text = ''; loadCardText().then((t) => { if (k === id) text = t[k] ?? ''; }); });
   const hits = $derived((ix.cardDecks[id] ?? []).toSorted((a, b) => a.d.y - b.d.y || a.d.pl - b.d.pl));
   const main = $derived(hits.filter((h) => !h.side));
   const years = $derived([...new Set(hits.map((h) => h.d.y))]);
@@ -18,7 +20,7 @@
     <div>
       <h1>{c.n} <Mana cost={c.m} /></h1>
       <p class="muted">{c.t}{c.pt ? ` · ${c.pt}` : ''}</p>
-      <p class="text">{c.x}</p>
+      <p class="text">{text}</p>
       <p class="small muted">First printed {c.first ? fmtDate(c.first) : 'unknown'}</p>
       <p class="big">
         In <b>{main.length}</b> Top 8 main {main.length === 1 ? 'deck' : 'decks'}{hits.length > main.length ? ` and ${hits.length - main.length} ${hits.length - main.length === 1 ? 'sideboard' : 'sideboards'}` : ''},

@@ -5,7 +5,7 @@ name: Deploy site
 on:
   push:
     branches: [main]
-    paths: ["site/**", ".github/workflows/deploy.yml"]
+    paths: ["site/**", "data/**", "scripts/**", ".github/workflows/deploy.yml"]
   workflow_dispatch:
 
 permissions:
@@ -24,15 +24,26 @@ jobs:
       run:
         working-directory: site
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: npm
           cache-dependency-path: site/package-lock.json
+      # Site data is generated here, not committed: card data comes fresh from Scryfall's bulk files,
+      # everything else from the curated data/ folder.
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Export site data
+        working-directory: .
+        run: |
+          python3 -I scripts/fetch_scryfall.py
+          python3 -I scripts/build_stats.py
+          python3 -I scripts/export_site.py
       - run: npm ci
       - run: npm run build
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site/dist
 
@@ -44,4 +55,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

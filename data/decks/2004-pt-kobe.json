@@ -1,0 +1,764 @@
+{
+ "event_id": "2004-pt-kobe",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Masashiro Kuroda"
+  },
+  {
+   "place": 2,
+   "player": "Gabriel Nassif"
+  },
+  {
+   "place": 3,
+   "player": "Alexandre Peset"
+  },
+  {
+   "place": 4,
+   "player": "Jelger Wiegersma"
+  },
+  {
+   "place": 5,
+   "player": "Luigi Sbrozzi"
+  },
+  {
+   "place": 6,
+   "player": "Raffaele Lo Moro"
+  },
+  {
+   "place": 7,
+   "player": "Ben Stark"
+  },
+  {
+   "place": 8,
+   "player": "Stefano Fiori"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Alexandre Peset",
+   "placing": 3,
+   "archetype": "Big Red",
+   "format": "Block",
+   "title": "Pro Tour Kobe 2004: Big Red",
+   "main": [
+    [
+     2,
+     "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c",
+     "Talisman of Indulgence"
+    ],
+    [
+     2,
+     "f2ccc9e8-8e92-4f8c-8728-8c748630e0dd",
+     "Talisman of Impulse"
+    ],
+    [
+     4,
+     "84d32e68-72b9-432d-a023-7bc6a26b8ad0",
+     "Shatter"
+    ],
+    [
+     4,
+     "64bf8929-f5f2-4d50-8667-13b1d007bcfc",
+     "Seething Song"
+    ],
+    [
+     4,
+     "2c10cae2-951a-4f4f-94e4-8713b58d07dd",
+     "Pyrite Spellbomb"
+    ],
+    [
+     3,
+     "f1c05ba3-7225-4d29-96aa-9d9c0b54de53",
+     "Pulse of the Forge"
+    ],
+    [
+     3,
+     "9e608ace-2844-419b-9204-9054127557b2",
+     "Flamebreak"
+    ],
+    [
+     3,
+     "6fc26faa-94a8-433f-8863-126c2d2e73b0",
+     "Electrostatic Bolt"
+    ],
+    [
+     4,
+     "00c0543c-2a1f-4425-8283-4062d74a1637",
+     "Solemn Simulacrum"
+    ],
+    [
+     4,
+     "13d92af9-a6e2-4847-b2e9-179fe0cc840e",
+     "Furnace Dragon"
+    ],
+    [
+     4,
+     "a28fc506-a98c-4b4d-a0f4-7d971489ccbb",
+     "Arc-Slogger"
+    ],
+    [
+     2,
+     "f3658894-3d3d-4cd4-b0ac-c53e1d08747c",
+     "Stalking Stones"
+    ],
+    [
+     15,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "f4819061-b0b5-48ab-af7b-6525c3d2eab7",
+     "Great Furnace"
+    ],
+    [
+     2,
+     "8dc067bf-f78f-4ac4-b6e7-b305c42cf0bc",
+     "Darksteel Citadel"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "e714bcfb-b451-4b7b-ab60-4cb845c75647",
+     "Shunt"
+    ],
+    [
+     3,
+     "d3c623f3-c7c9-47c0-8096-6dee3267baff",
+     "Shrapnel Blast"
+    ],
+    [
+     2,
+     "2fd61c9f-44d2-48d7-a271-8e4208407cca",
+     "Oblivion Stone"
+    ],
+    [
+     3,
+     "aa7714b0-2bfb-458a-8ebf-37ec2c53383e",
+     "Fireball"
+    ],
+    [
+     4,
+     "daa90a75-c600-41bd-9311-ec21cf51480b",
+     "Detonate"
+    ],
+    [
+     1,
+     "9e608ace-2844-419b-9204-9054127557b2",
+     "Flamebreak"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9211&d=252802&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jelger Wiegersma",
+   "placing": 4,
+   "archetype": "Affinity",
+   "format": "Block",
+   "title": "Pro Tour Kobe 2004: Affinity",
+   "main": [
+    [
+     4,
+     "cce9bbff-82dc-4b2f-addd-d6715588de20",
+     "Thoughtcast"
+    ],
+    [
+     1,
+     "4c0a0448-b9d6-43a0-8549-64066dac63f0",
+     "Talisman of Dominance"
+    ],
+    [
+     4,
+     "65986c1b-8e51-4604-b685-d82fa7d1263a",
+     "Skullclamp"
+    ],
+    [
+     2,
+     "2e03e44a-9fff-4490-859f-b42e89e8563a",
+     "Chromatic Sphere"
+    ],
+    [
+     4,
+     "fc148e1e-dff0-448e-9f16-625341754356",
+     "Aether Vial"
+    ],
+    [
+     3,
+     "a3a98bc9-caa0-49b7-951c-fe4e4f54e4ba",
+     "Ornithopter"
+    ],
+    [
+     3,
+     "d07d3be3-f69d-4484-8467-cffd43871788",
+     "Myr Retriever"
+    ],
+    [
+     4,
+     "2d8e1054-654f-42e8-8c29-12c3cf13a3eb",
+     "Myr Enforcer"
+    ],
+    [
+     4,
+     "a927fd33-f183-48d9-b582-55d379d70e13",
+     "Frogmite"
+    ],
+    [
+     4,
+     "c8625113-0ce4-4454-83a1-25c31b8bfb9a",
+     "Disciple of the Vault"
+    ],
+    [
+     4,
+     "6d9af084-cd5d-4242-b0f0-24a36d0a75d4",
+     "Arcbound Worker"
+    ],
+    [
+     4,
+     "62e7e7b1-9887-4d15-b0e5-a8ddc711bd88",
+     "Arcbound Ravager"
+    ],
+    [
+     4,
+     "09496421-74e4-466a-9546-56f2a0c8eef4",
+     "Vault of Whispers"
+    ],
+    [
+     4,
+     "39451b4d-cd7a-40da-b457-cb51b609173f",
+     "Seat of the Synod"
+    ],
+    [
+     2,
+     "f4819061-b0b5-48ab-af7b-6525c3d2eab7",
+     "Great Furnace"
+    ],
+    [
+     1,
+     "b92e9854-4527-4133-8615-e282a213e7e3",
+     "Glimmervoid"
+    ],
+    [
+     4,
+     "8dc067bf-f78f-4ac4-b6e7-b305c42cf0bc",
+     "Darksteel Citadel"
+    ],
+    [
+     4,
+     "40d45c02-6416-4e19-8fe3-0ddadf5ba627",
+     "Blinkmoth Nexus"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "b81f041d-98db-4408-9472-c483e4a502bc",
+     "Terror"
+    ],
+    [
+     3,
+     "150ab025-5cc3-4468-a724-bbba8838445d",
+     "Genesis Chamber"
+    ],
+    [
+     1,
+     "13d92af9-a6e2-4847-b2e9-179fe0cc840e",
+     "Furnace Dragon"
+    ],
+    [
+     4,
+     "6fc26faa-94a8-433f-8863-126c2d2e73b0",
+     "Electrostatic Bolt"
+    ],
+    [
+     1,
+     "d07d3be3-f69d-4484-8467-cffd43871788",
+     "Myr Retriever"
+    ],
+    [
+     1,
+     "f4819061-b0b5-48ab-af7b-6525c3d2eab7",
+     "Great Furnace"
+    ],
+    [
+     2,
+     "b92e9854-4527-4133-8615-e282a213e7e3",
+     "Glimmervoid"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9211&d=252801&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Luigi Sbrozzi",
+   "placing": 5,
+   "archetype": "Big Red",
+   "format": "Block",
+   "title": "Pro Tour Kobe 2004: Big Red",
+   "main": [
+    [
+     4,
+     "2c10cae2-951a-4f4f-94e4-8713b58d07dd",
+     "Pyrite Spellbomb"
+    ],
+    [
+     4,
+     "e9774695-b2f1-4014-8504-04b2339be568",
+     "Molten Rain"
+    ],
+    [
+     4,
+     "aa7714b0-2bfb-458a-8ebf-37ec2c53383e",
+     "Fireball"
+    ],
+    [
+     4,
+     "6fc26faa-94a8-433f-8863-126c2d2e73b0",
+     "Electrostatic Bolt"
+    ],
+    [
+     4,
+     "e04ca2dc-873e-4d80-b1d7-4873ffdb3af5",
+     "Echoing Ruin"
+    ],
+    [
+     4,
+     "daa90a75-c600-41bd-9311-ec21cf51480b",
+     "Detonate"
+    ],
+    [
+     4,
+     "00c0543c-2a1f-4425-8283-4062d74a1637",
+     "Solemn Simulacrum"
+    ],
+    [
+     4,
+     "ea1af948-686d-4b40-ad4e-cb48a0258269",
+     "Slith Firewalker"
+    ],
+    [
+     4,
+     "a28fc506-a98c-4b4d-a0f4-7d971489ccbb",
+     "Arc-Slogger"
+    ],
+    [
+     4,
+     "f3658894-3d3d-4cd4-b0ac-c53e1d08747c",
+     "Stalking Stones"
+    ],
+    [
+     20,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "84d32e68-72b9-432d-a023-7bc6a26b8ad0",
+     "Shatter"
+    ],
+    [
+     4,
+     "3ceda405-8175-416a-beda-9a95f5acc60c",
+     "Grab the Reins"
+    ],
+    [
+     3,
+     "9e608ace-2844-419b-9204-9054127557b2",
+     "Flamebreak"
+    ],
+    [
+     3,
+     "10403a8c-2534-421e-8809-5fc019623452",
+     "Damping Matrix"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9211&d=252805&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Raffaele Lo Moro",
+   "placing": 6,
+   "archetype": "Big Red",
+   "format": "Block",
+   "title": "Pro Tour Kobe 2004: Big Red",
+   "main": [
+    [
+     1,
+     "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c",
+     "Talisman of Indulgence"
+    ],
+    [
+     2,
+     "f2ccc9e8-8e92-4f8c-8728-8c748630e0dd",
+     "Talisman of Impulse"
+    ],
+    [
+     4,
+     "2c10cae2-951a-4f4f-94e4-8713b58d07dd",
+     "Pyrite Spellbomb"
+    ],
+    [
+     3,
+     "3ceda405-8175-416a-beda-9a95f5acc60c",
+     "Grab the Reins"
+    ],
+    [
+     4,
+     "aa7714b0-2bfb-458a-8ebf-37ec2c53383e",
+     "Fireball"
+    ],
+    [
+     4,
+     "6fc26faa-94a8-433f-8863-126c2d2e73b0",
+     "Electrostatic Bolt"
+    ],
+    [
+     4,
+     "e04ca2dc-873e-4d80-b1d7-4873ffdb3af5",
+     "Echoing Ruin"
+    ],
+    [
+     3,
+     "daa90a75-c600-41bd-9311-ec21cf51480b",
+     "Detonate"
+    ],
+    [
+     4,
+     "00c0543c-2a1f-4425-8283-4062d74a1637",
+     "Solemn Simulacrum"
+    ],
+    [
+     3,
+     "13d92af9-a6e2-4847-b2e9-179fe0cc840e",
+     "Furnace Dragon"
+    ],
+    [
+     4,
+     "a28fc506-a98c-4b4d-a0f4-7d971489ccbb",
+     "Arc-Slogger"
+    ],
+    [
+     3,
+     "f3658894-3d3d-4cd4-b0ac-c53e1d08747c",
+     "Stalking Stones"
+    ],
+    [
+     17,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "8dc067bf-f78f-4ac4-b6e7-b305c42cf0bc",
+     "Darksteel Citadel"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "84d32e68-72b9-432d-a023-7bc6a26b8ad0",
+     "Shatter"
+    ],
+    [
+     3,
+     "9e608ace-2844-419b-9204-9054127557b2",
+     "Flamebreak"
+    ],
+    [
+     2,
+     "ea86abfa-6cab-4ef0-8463-34136fc25b59",
+     "Duplicant"
+    ],
+    [
+     3,
+     "10403a8c-2534-421e-8809-5fc019623452",
+     "Damping Matrix"
+    ],
+    [
+     1,
+     "3ceda405-8175-416a-beda-9a95f5acc60c",
+     "Grab the Reins"
+    ],
+    [
+     1,
+     "daa90a75-c600-41bd-9311-ec21cf51480b",
+     "Detonate"
+    ],
+    [
+     1,
+     "f3658894-3d3d-4cd4-b0ac-c53e1d08747c",
+     "Stalking Stones"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9211&d=252806&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ben Stark",
+   "placing": 7,
+   "archetype": "Affinity",
+   "format": "Block",
+   "title": "Pro Tour Kobe 2004: Affinity",
+   "main": [
+    [
+     4,
+     "6d9af084-cd5d-4242-b0f0-24a36d0a75d4",
+     "Arcbound Worker"
+    ],
+    [
+     2,
+     "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
+     "Welding Jar"
+    ],
+    [
+     2,
+     "e5e7e7e4-a774-4d68-8767-8ba2bae38250",
+     "Tooth of Chiss-Goria"
+    ],
+    [
+     4,
+     "cce9bbff-82dc-4b2f-addd-d6715588de20",
+     "Thoughtcast"
+    ],
+    [
+     4,
+     "65986c1b-8e51-4604-b685-d82fa7d1263a",
+     "Skullclamp"
+    ],
+    [
+     3,
+     "1ab0a315-0d0d-4247-9bb9-107b35b353d6",
+     "Scale of Chiss-Goria"
+    ],
+    [
+     2,
+     "2e03e44a-9fff-4490-859f-b42e89e8563a",
+     "Chromatic Sphere"
+    ],
+    [
+     4,
+     "3c88108e-d983-427a-9b85-b9cdd2d5083b",
+     "Somber Hoverguard"
+    ],
+    [
+     4,
+     "a3a98bc9-caa0-49b7-951c-fe4e4f54e4ba",
+     "Ornithopter"
+    ],
+    [
+     3,
+     "2d8e1054-654f-42e8-8c29-12c3cf13a3eb",
+     "Myr Enforcer"
+    ],
+    [
+     4,
+     "a927fd33-f183-48d9-b582-55d379d70e13",
+     "Frogmite"
+    ],
+    [
+     4,
+     "c8625113-0ce4-4454-83a1-25c31b8bfb9a",
+     "Disciple of the Vault"
+    ],
+    [
+     4,
+     "62e7e7b1-9887-4d15-b0e5-a8ddc711bd88",
+     "Arcbound Ravager"
+    ],
+    [
+     4,
+     "09496421-74e4-466a-9546-56f2a0c8eef4",
+     "Vault of Whispers"
+    ],
+    [
+     1,
+     "8b4aa971-b919-4750-8388-33d4f42c9280",
+     "Tree of Tales"
+    ],
+    [
+     4,
+     "39451b4d-cd7a-40da-b457-cb51b609173f",
+     "Seat of the Synod"
+    ],
+    [
+     4,
+     "b92e9854-4527-4133-8615-e282a213e7e3",
+     "Glimmervoid"
+    ],
+    [
+     3,
+     "8dc067bf-f78f-4ac4-b6e7-b305c42cf0bc",
+     "Darksteel Citadel"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "939e6f71-185e-41f2-9d54-72cce06f1dce",
+     "Thirst for Knowledge"
+    ],
+    [
+     3,
+     "b81f041d-98db-4408-9472-c483e4a502bc",
+     "Terror"
+    ],
+    [
+     4,
+     "0ff78353-a26e-4b5a-948d-1c3b41d2dd1f",
+     "Oxidize"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "150ab025-5cc3-4468-a724-bbba8838445d",
+     "Genesis Chamber"
+    ],
+    [
+     2,
+     "428cc1cb-a491-4cc4-9436-28ee8acc37d6",
+     "Broodstar"
+    ],
+    [
+     1,
+     "8b4aa971-b919-4750-8388-33d4f42c9280",
+     "Tree of Tales"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9211&d=252803&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Stefano Fiori",
+   "placing": 8,
+   "archetype": "Big Red",
+   "format": "Block",
+   "title": "Pro Tour Kobe 2004: Big Red",
+   "main": [
+    [
+     4,
+     "2c10cae2-951a-4f4f-94e4-8713b58d07dd",
+     "Pyrite Spellbomb"
+    ],
+    [
+     4,
+     "e9774695-b2f1-4014-8504-04b2339be568",
+     "Molten Rain"
+    ],
+    [
+     4,
+     "aa7714b0-2bfb-458a-8ebf-37ec2c53383e",
+     "Fireball"
+    ],
+    [
+     4,
+     "6fc26faa-94a8-433f-8863-126c2d2e73b0",
+     "Electrostatic Bolt"
+    ],
+    [
+     4,
+     "e04ca2dc-873e-4d80-b1d7-4873ffdb3af5",
+     "Echoing Ruin"
+    ],
+    [
+     4,
+     "daa90a75-c600-41bd-9311-ec21cf51480b",
+     "Detonate"
+    ],
+    [
+     4,
+     "00c0543c-2a1f-4425-8283-4062d74a1637",
+     "Solemn Simulacrum"
+    ],
+    [
+     4,
+     "ea1af948-686d-4b40-ad4e-cb48a0258269",
+     "Slith Firewalker"
+    ],
+    [
+     4,
+     "a28fc506-a98c-4b4d-a0f4-7d971489ccbb",
+     "Arc-Slogger"
+    ],
+    [
+     3,
+     "f3658894-3d3d-4cd4-b0ac-c53e1d08747c",
+     "Stalking Stones"
+    ],
+    [
+     21,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "84d32e68-72b9-432d-a023-7bc6a26b8ad0",
+     "Shatter"
+    ],
+    [
+     4,
+     "3ceda405-8175-416a-beda-9a95f5acc60c",
+     "Grab the Reins"
+    ],
+    [
+     3,
+     "9e608ace-2844-419b-9204-9054127557b2",
+     "Flamebreak"
+    ],
+    [
+     3,
+     "10403a8c-2534-421e-8809-5fc019623452",
+     "Damping Matrix"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9211&d=252799&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

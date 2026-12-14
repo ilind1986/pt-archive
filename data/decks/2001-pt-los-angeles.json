@@ -1,0 +1,1408 @@
+{
+ "event_id": "2001-pt-los-angeles",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Michael Pustilnik"
+  },
+  {
+   "place": 2,
+   "player": "Kamiel Cornelissen"
+  },
+  {
+   "place": 3,
+   "player": "Benedikt Klauser"
+  },
+  {
+   "place": 4,
+   "player": "Jon Finkel"
+  },
+  {
+   "place": 5,
+   "player": "Kyle Rose"
+  },
+  {
+   "place": 6,
+   "player": "Michael Gurney"
+  },
+  {
+   "place": 7,
+   "player": "Erno Ekebom"
+  },
+  {
+   "place": 8,
+   "player": "Lawrence Creech"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Michael Pustilnik",
+   "placing": 1,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Los Angeles 2001: Blue/White/Black",
+   "main": [
+    [
+     1,
+     "132ca99a-a3c7-4ed6-b4d0-0edcd7140ca2",
+     "Absorb"
+    ],
+    [
+     1,
+     "9a484eb3-ae4a-465b-9dbc-f7a42a036e07",
+     "Galina's Knight"
+    ],
+    [
+     1,
+     "d82783d9-9bfe-4fcd-a7d2-6e2477f99edc",
+     "Sleeper's Robe"
+    ],
+    [
+     1,
+     "23875679-5c08-44ff-90b3-13a1a758e5f7",
+     "Slinking Serpent"
+    ],
+    [
+     1,
+     "58e4f299-bb32-4727-8498-a364166adc38",
+     "Vodalian Zombie"
+    ],
+    [
+     1,
+     "a56d301b-8f4c-4f12-8ee0-34c6b66faee0",
+     "Ardent Soldier"
+    ],
+    [
+     1,
+     "d45c6c3f-6079-40c1-9083-06f2f2431bcc",
+     "Benalish Trapper"
+    ],
+    [
+     2,
+     "05861ff2-ec85-43d1-b641-c5d2da819c03",
+     "Shackles"
+    ],
+    [
+     1,
+     "4e6e28f1-111b-4bac-b814-487f6c206485",
+     "Spirit Weaver"
+    ],
+    [
+     1,
+     "2fa1bbfd-92b5-482c-b32d-4cdc286474c4",
+     "Ravenous Rats"
+    ],
+    [
+     1,
+     "b829de81-04cd-498e-9f31-074f23e2a488",
+     "Spite // Malice"
+    ],
+    [
+     1,
+     "6343aa78-2df6-41f3-9366-4933f9e6a93e",
+     "Stand // Deliver"
+    ],
+    [
+     2,
+     "a8c9f91a-b1e7-451d-b6db-ae865e2b853c",
+     "Exclude"
+    ],
+    [
+     1,
+     "109f7a7d-dc08-4c8f-8065-93c620a9194e",
+     "Faerie Squadron"
+    ],
+    [
+     1,
+     "f8d227b6-1627-4ea1-b815-887094497abf",
+     "Probe"
+    ],
+    [
+     1,
+     "25933e8b-fa48-4152-9eae-388aef10ad37",
+     "Sky Weaver"
+    ],
+    [
+     2,
+     "cf2bacd3-b1ac-4863-b9c7-1e0a8d4854f3",
+     "Stormscape Apprentice"
+    ],
+    [
+     1,
+     "bfcd6c5d-7189-4d84-b0df-0a5ce5f43528",
+     "Stormscape Master"
+    ],
+    [
+     1,
+     "c39c1604-3bae-454d-9985-85101e51ec6e",
+     "Vodalian Serpent"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     5,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "c1df6359-edf4-48cf-b8d1-6240ac291cf7",
+     "Wings of Hope"
+    ],
+    [
+     1,
+     "b5adbd37-8d98-4c65-b42d-cd9db94e7222",
+     "Benalish Lancer"
+    ],
+    [
+     1,
+     "300cba5a-adbb-4852-be06-ac00d9d6fd37",
+     "Dismantling Blow"
+    ],
+    [
+     1,
+     "dd1e7e89-72d7-44d7-922c-f08f0b7d5166",
+     "Obsidian Acolyte"
+    ],
+    [
+     1,
+     "2037c4bf-bf0d-46ab-8b4b-61d9a50c431e",
+     "Protective Sphere"
+    ],
+    [
+     1,
+     "4ab1411e-b255-4a6e-b81a-5de7b2d4ea12",
+     "Sunscape Apprentice"
+    ],
+    [
+     1,
+     "fe371e3a-976f-41d8-ad58-4b3b61415d71",
+     "Crystal Spray"
+    ],
+    [
+     1,
+     "cb02daf6-9013-4ccc-bf1f-773b757ac468",
+     "Essence Leak"
+    ],
+    [
+     1,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     1,
+     "5241182d-e2ca-4b31-809f-fbff2822dbf6",
+     "Traveler's Cloak"
+    ],
+    [
+     1,
+     "689f8696-dd13-4e1e-bdbc-3794c524f423",
+     "Duskwalker"
+    ],
+    [
+     1,
+     "383f6020-c26d-43e8-bb07-566886626d74",
+     "Seashell Cameo"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9194&d=252675&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 12,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Kamiel Cornelissen",
+   "placing": 2,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Los Angeles 2001: Red/Green splash White",
+   "main": [
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "cf252d71-77e7-438f-b774-28e5ab2f09f6",
+     "Serpentine Kavu"
+    ],
+    [
+     2,
+     "70bb2690-653b-4787-bdd1-d1739a8ae545",
+     "Quirion Sentinel"
+    ],
+    [
+     2,
+     "fbe25c32-db20-464c-a0ed-d90e75b111a9",
+     "Pincer Spider"
+    ],
+    [
+     2,
+     "025bbfc8-bccd-4062-b758-7f9e1f8ad420",
+     "Nomadic Elf"
+    ],
+    [
+     2,
+     "91320afd-1d42-4cb5-ae40-4eed2fa91dfe",
+     "Kavu Climber"
+    ],
+    [
+     1,
+     "cf14d4e5-5965-45ad-97f7-26facf2884b5",
+     "Fertile Ground"
+    ],
+    [
+     1,
+     "96c65faf-859c-4436-a551-5538409a9792",
+     "Explosive Growth"
+    ],
+    [
+     1,
+     "43f5a93b-0f8d-48d2-ab9d-275d44cf88b5",
+     "Aggressive Urge"
+    ],
+    [
+     1,
+     "1423b8e6-9165-4a89-a6ed-18085f460bca",
+     "Power Armor"
+    ],
+    [
+     1,
+     "56115482-3fd4-45fb-b800-be68c5509cf2",
+     "Zap"
+    ],
+    [
+     1,
+     "c82eda61-d195-49c9-8ff0-a78dfa650689",
+     "Tribal Flames"
+    ],
+    [
+     1,
+     "e1db1798-17d1-4ef3-80d7-3f9115a01f7b",
+     "Thunderscape Master"
+    ],
+    [
+     1,
+     "2c90b7fa-d5bf-4c46-92d5-3014ea1bec50",
+     "Kavu Runner"
+    ],
+    [
+     1,
+     "598a7347-b772-4839-a02f-b930076c1354",
+     "Ancient Kavu"
+    ],
+    [
+     1,
+     "969626f0-19d9-47ae-8766-4d59269e389c",
+     "Crimson Acolyte"
+    ],
+    [
+     1,
+     "97e5d788-2dd3-4c8e-9ab6-f4ea9c7a9a3d",
+     "Rith, the Awakener"
+    ],
+    [
+     1,
+     "03f96c23-de0b-4b85-81f8-febc850aa621",
+     "Meteor Storm"
+    ],
+    [
+     1,
+     "15397a59-70a8-441f-abf7-230405a1602b",
+     "Armadillo Cloak"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "efd73b8a-1caa-4fc8-855a-cad33ea54097",
+     "Juntu Stakes"
+    ],
+    [
+     1,
+     "8b641cd3-bb08-4f2e-9dad-24f58a9c32e1",
+     "Restock"
+    ],
+    [
+     1,
+     "17df95b2-49ef-43ca-b3c8-66a270f457a7",
+     "Rogue Kavu"
+    ],
+    [
+     1,
+     "84c00644-d0e2-418b-b931-4e972ecb3366",
+     "Kavu Aggressor"
+    ],
+    [
+     1,
+     "00606d5e-a134-4363-9ee6-05e03d58f234",
+     "Strength of Unity"
+    ],
+    [
+     1,
+     "c7ecb785-2bfc-4953-b356-db7c27406dbb",
+     "Razorfoot Griffin"
+    ],
+    [
+     1,
+     "aaaaf370-6486-4e17-9a93-92e05ebcf29f",
+     "Rampant Elephant"
+    ],
+    [
+     1,
+     "2037c4bf-bf0d-46ab-8b4b-61d9a50c431e",
+     "Protective Sphere"
+    ],
+    [
+     1,
+     "4a7b89b2-5fe9-4d39-9d42-3ca78bcf6d40",
+     "Global Ruin"
+    ],
+    [
+     2,
+     "c6b915b3-b504-42fb-8059-62a3e8e224e1",
+     "Frenzied Tilling"
+    ],
+    [
+     1,
+     "e0c3c87b-83e3-4cff-b05f-78a192e2bba4",
+     "Irrigation Ditch"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9194&d=252674&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 12,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Benedikt Klauser",
+   "placing": 3,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Los Angeles 2001: Green/White splash Red",
+   "main": [
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "cade8b94-2998-4d23-87bb-9fbdddd19dea",
+     "Elfhame Palace"
+    ],
+    [
+     1,
+     "4744b086-fea2-4992-bfef-68c58cdf9cf0",
+     "Wax // Wane"
+    ],
+    [
+     1,
+     "ebb68e03-b2a5-4c5c-8e3b-968cd241d1f0",
+     "Thornscape Apprentice"
+    ],
+    [
+     1,
+     "cf252d71-77e7-438f-b774-28e5ab2f09f6",
+     "Serpentine Kavu"
+    ],
+    [
+     1,
+     "fbe25c32-db20-464c-a0ed-d90e75b111a9",
+     "Pincer Spider"
+    ],
+    [
+     1,
+     "025bbfc8-bccd-4062-b758-7f9e1f8ad420",
+     "Nomadic Elf"
+    ],
+    [
+     1,
+     "c2cfbc1a-ae73-409c-b73a-5c8625365905",
+     "Might Weaver"
+    ],
+    [
+     1,
+     "91320afd-1d42-4cb5-ae40-4eed2fa91dfe",
+     "Kavu Climber"
+    ],
+    [
+     1,
+     "82c583ab-8158-4074-a3ff-b7a05ecc8ab1",
+     "Kavu Chameleon"
+    ],
+    [
+     1,
+     "705509e9-a034-4a5a-9c65-66f58748b8a2",
+     "Harrow"
+    ],
+    [
+     1,
+     "96c65faf-859c-4436-a551-5538409a9792",
+     "Explosive Growth"
+    ],
+    [
+     1,
+     "c82eda61-d195-49c9-8ff0-a78dfa650689",
+     "Tribal Flames"
+    ],
+    [
+     1,
+     "7bc53740-86e7-4e9d-aab6-b5ae62a42133",
+     "Lightning Dart"
+    ],
+    [
+     1,
+     "16ad3b64-a87f-47e8-8e7b-b97bf084a3d2",
+     "Ruham Djinn"
+    ],
+    [
+     2,
+     "dd1e7e89-72d7-44d7-922c-f08f0b7d5166",
+     "Obsidian Acolyte"
+    ],
+    [
+     2,
+     "9629ab26-f231-481d-8392-e2450ca02b67",
+     "Glimmering Angel"
+    ],
+    [
+     1,
+     "b5adbd37-8d98-4c65-b42d-cd9db94e7222",
+     "Benalish Lancer"
+    ],
+    [
+     1,
+     "97e5d788-2dd3-4c8e-9ab6-f4ea9c7a9a3d",
+     "Rith, the Awakener"
+    ],
+    [
+     2,
+     "6b26951f-57be-4524-ae0e-a102e84e81ef",
+     "Llanowar Knight"
+    ],
+    [
+     2,
+     "15397a59-70a8-441f-abf7-230405a1602b",
+     "Armadillo Cloak"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "a26c4076-c488-4700-8e32-4ceeeac2c29a",
+     "Quirion Trailblazer"
+    ],
+    [
+     1,
+     "b829de81-04cd-498e-9f31-074f23e2a488",
+     "Spite // Malice"
+    ],
+    [
+     1,
+     "6f7ef1d1-c441-41ba-b7d6-6b7727ffcf04",
+     "Repulse"
+    ],
+    [
+     1,
+     "af0ad159-8264-4526-9a95-eddd32c0a13f",
+     "Tinder Farm"
+    ],
+    [
+     1,
+     "00606d5e-a134-4363-9ee6-05e03d58f234",
+     "Strength of Unity"
+    ],
+    [
+     1,
+     "8531b38a-8cc9-452b-8373-3febc733a95b",
+     "Prison Barricade"
+    ],
+    [
+     1,
+     "cc22c210-efd0-494c-8560-448b038b3c5f",
+     "Orim's Touch"
+    ],
+    [
+     2,
+     "98423a34-f044-4811-b288-56981d604b6e",
+     "Holy Day"
+    ],
+    [
+     1,
+     "c6b915b3-b504-42fb-8059-62a3e8e224e1",
+     "Frenzied Tilling"
+    ],
+    [
+     1,
+     "a5ef15b5-83d2-4b23-9403-a9a52be46154",
+     "Treefolk Healer"
+    ],
+    [
+     1,
+     "e939ef5e-ebe1-48cd-9e9f-eb3fd516165c",
+     "Wallop"
+    ],
+    [
+     1,
+     "d2be289e-e560-405d-9728-d8a4ee9cbf56",
+     "Tigereye Cameo"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9194&d=252671&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 13,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jon Finkel",
+   "placing": 4,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Los Angeles 2001: Red/Black Beatdown",
+   "main": [
+    [
+     2,
+     "f79f5cb7-d238-41ab-85f0-eb21cc6bf561",
+     "Plague Spores"
+    ],
+    [
+     1,
+     "accb82be-4f90-4d9a-bafd-f8de3622b3a3",
+     "Pyre Zombie"
+    ],
+    [
+     1,
+     "f268699f-c0a2-43f7-b933-7665599ab5ff",
+     "Smoldering Tar"
+    ],
+    [
+     1,
+     "236fbf12-f908-4918-babb-1558e767cbe3",
+     "Vicious Kavu"
+    ],
+    [
+     1,
+     "689f8696-dd13-4e1e-bdbc-3794c524f423",
+     "Duskwalker"
+    ],
+    [
+     2,
+     "b86c0c23-bb29-4af0-bbd4-50b3ae634375",
+     "Firescreamer"
+    ],
+    [
+     1,
+     "2a41f61b-a419-4b79-a25f-2506eaf05f55",
+     "Hate Weaver"
+    ],
+    [
+     1,
+     "245c3681-fc47-47fe-b6e5-34c96315c135",
+     "Phyrexian Reaper"
+    ],
+    [
+     1,
+     "da74cb57-f6de-4d05-a339-6412beb8df25",
+     "Phyrexian Slayer"
+    ],
+    [
+     1,
+     "2fa1bbfd-92b5-482c-b32d-4cdc286474c4",
+     "Ravenous Rats"
+    ],
+    [
+     1,
+     "a684df3a-5441-4daa-86d1-c47a91b35e6a",
+     "Reckless Spite"
+    ],
+    [
+     1,
+     "f4361602-63da-430b-adbb-36d74e987aa6",
+     "Recover"
+    ],
+    [
+     1,
+     "063b0f5d-af27-4681-87b9-b553f6887061",
+     "Soul Burn"
+    ],
+    [
+     1,
+     "52934f16-eb9b-4d0a-b372-155461660f6e",
+     "Hooded Kavu"
+    ],
+    [
+     1,
+     "84c00644-d0e2-418b-b931-4e972ecb3366",
+     "Kavu Aggressor"
+    ],
+    [
+     1,
+     "17df95b2-49ef-43ca-b3c8-66a270f457a7",
+     "Rogue Kavu"
+    ],
+    [
+     1,
+     "e42fb51e-254a-43ac-ad02-9f0fad0f4c8a",
+     "Scorching Lava"
+    ],
+    [
+     1,
+     "c82eda61-d195-49c9-8ff0-a78dfa650689",
+     "Tribal Flames"
+    ],
+    [
+     1,
+     "363f8c66-fe0c-44b9-987d-1d160e3f9c54",
+     "Urza's Rage"
+    ],
+    [
+     1,
+     "74c5bfb0-1375-46e9-9a6c-1b9fada2913b",
+     "Viashino Grappler"
+    ],
+    [
+     1,
+     "56115482-3fd4-45fb-b800-be68c5509cf2",
+     "Zap"
+    ],
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "0decd8ea-a3d6-436b-81e9-bdd836537a1c",
+     "Defiling Tears"
+    ],
+    [
+     2,
+     "58ed1294-ba7d-43a1-b988-8d78d9fa0e3e",
+     "Phyrexian Battleflies"
+    ],
+    [
+     1,
+     "712d7eb4-4044-4852-a5da-57635d3086b0",
+     "Urborg Skeleton"
+    ],
+    [
+     1,
+     "07159efc-c69f-4164-a8ca-9da641dbf702",
+     "Overload"
+    ],
+    [
+     1,
+     "e28e1921-797b-4e6e-8058-3929af46eeb5",
+     "Scarred Puma"
+    ],
+    [
+     1,
+     "8dc48180-1482-40c4-8c5f-1724018e9c5b",
+     "Turf Wound"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9194&d=252672&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 7,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Kyle Rose",
+   "placing": 5,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Los Angeles 2001: Red/Black Beatdown",
+   "main": [
+    [
+     1,
+     "3db9bf7b-da4e-428f-aa5d-a0cd1afeb16c",
+     "Backlash"
+    ],
+    [
+     1,
+     "f79f5cb7-d238-41ab-85f0-eb21cc6bf561",
+     "Plague Spores"
+    ],
+    [
+     1,
+     "fb3d438e-5e04-45a0-8d16-db63f0faff75",
+     "Shivan Zombie"
+    ],
+    [
+     1,
+     "689f8696-dd13-4e1e-bdbc-3794c524f423",
+     "Duskwalker"
+    ],
+    [
+     1,
+     "2a41f61b-a419-4b79-a25f-2506eaf05f55",
+     "Hate Weaver"
+    ],
+    [
+     1,
+     "20602d11-c0ae-47ce-a7fd-998b12480e18",
+     "Mourning"
+    ],
+    [
+     1,
+     "429de3c3-3f2e-4d55-a04a-f414912aff3a",
+     "Nightscape Apprentice"
+    ],
+    [
+     1,
+     "e5f9bd6b-0aa6-4f61-b101-ec194af6d632",
+     "Nightscape Master"
+    ],
+    [
+     1,
+     "a684df3a-5441-4daa-86d1-c47a91b35e6a",
+     "Reckless Spite"
+    ],
+    [
+     2,
+     "f4361602-63da-430b-adbb-36d74e987aa6",
+     "Recover"
+    ],
+    [
+     1,
+     "f8b5d2f4-58a8-408c-bb67-6b5f9ba5b678",
+     "Urborg Phantom"
+    ],
+    [
+     1,
+     "598a7347-b772-4839-a02f-b930076c1354",
+     "Ancient Kavu"
+    ],
+    [
+     1,
+     "52934f16-eb9b-4d0a-b372-155461660f6e",
+     "Hooded Kavu"
+    ],
+    [
+     1,
+     "b5dbb212-0399-475b-a831-921f7c76cdc4",
+     "Maniacal Rage"
+    ],
+    [
+     1,
+     "5f9a968d-cc23-46d3-b28f-3779dd89c531",
+     "Pouncing Kavu"
+    ],
+    [
+     1,
+     "17df95b2-49ef-43ca-b3c8-66a270f457a7",
+     "Rogue Kavu"
+    ],
+    [
+     1,
+     "e42fb51e-254a-43ac-ad02-9f0fad0f4c8a",
+     "Scorching Lava"
+    ],
+    [
+     1,
+     "1b885600-def1-4b2c-a6cb-02df34d58a1b",
+     "Shivan Emissary"
+    ],
+    [
+     1,
+     "34e325f0-b66f-44b9-a25c-da88357dbac4",
+     "Thunderscape Apprentice"
+    ],
+    [
+     2,
+     "74c5bfb0-1375-46e9-9a6c-1b9fada2913b",
+     "Viashino Grappler"
+    ],
+    [
+     1,
+     "c54879da-0f1d-4ad0-b082-95f0e4d35685",
+     "Sparring Golem"
+    ],
+    [
+     9,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e28e1921-797b-4e6e-8058-3929af46eeb5",
+     "Scarred Puma"
+    ],
+    [
+     1,
+     "07159efc-c69f-4164-a8ca-9da641dbf702",
+     "Overload"
+    ],
+    [
+     1,
+     "ff7d927f-0a01-4243-ad00-c65686ee86bb",
+     "Treva's Attendant"
+    ],
+    [
+     1,
+     "efd73b8a-1caa-4fc8-855a-cad33ea54097",
+     "Juntu Stakes"
+    ],
+    [
+     1,
+     "6223b1c0-bfe0-490c-b2d4-28537b05f571",
+     "Crosis's Attendant"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9194&d=252669&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 5,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Michael Gurney",
+   "placing": 6,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Los Angeles 2001: Red/Black Beatdown",
+   "main": [
+    [
+     1,
+     "9e120284-0fcc-432c-9471-9106eab71025",
+     "Cinder Shade"
+    ],
+    [
+     1,
+     "f79f5cb7-d238-41ab-85f0-eb21cc6bf561",
+     "Plague Spores"
+    ],
+    [
+     1,
+     "96e244ef-21b9-4795-a881-c3db23b60cc9",
+     "Cursed Flesh"
+    ],
+    [
+     1,
+     "344476b1-8710-4c7c-826d-efb7d13ceaa7",
+     "Exotic Curse"
+    ],
+    [
+     2,
+     "b86c0c23-bb29-4af0-bbd4-50b3ae634375",
+     "Firescreamer"
+    ],
+    [
+     1,
+     "2a41f61b-a419-4b79-a25f-2506eaf05f55",
+     "Hate Weaver"
+    ],
+    [
+     1,
+     "20602d11-c0ae-47ce-a7fd-998b12480e18",
+     "Mourning"
+    ],
+    [
+     1,
+     "58ed1294-ba7d-43a1-b988-8d78d9fa0e3e",
+     "Phyrexian Battleflies"
+    ],
+    [
+     1,
+     "2fa1bbfd-92b5-482c-b32d-4cdc286474c4",
+     "Ravenous Rats"
+    ],
+    [
+     1,
+     "f4361602-63da-430b-adbb-36d74e987aa6",
+     "Recover"
+    ],
+    [
+     1,
+     "063b0f5d-af27-4681-87b9-b553f6887061",
+     "Soul Burn"
+    ],
+    [
+     1,
+     "f8b5d2f4-58a8-408c-bb67-6b5f9ba5b678",
+     "Urborg Phantom"
+    ],
+    [
+     2,
+     "4ceb49f3-a997-468d-9653-8ca5ceb2bcfb",
+     "Firebrand Ranger"
+    ],
+    [
+     1,
+     "52934f16-eb9b-4d0a-b372-155461660f6e",
+     "Hooded Kavu"
+    ],
+    [
+     1,
+     "84c00644-d0e2-418b-b931-4e972ecb3366",
+     "Kavu Aggressor"
+    ],
+    [
+     1,
+     "ec6195a0-2701-40a4-882f-eb563668791a",
+     "Ruby Leech"
+    ],
+    [
+     1,
+     "e42fb51e-254a-43ac-ad02-9f0fad0f4c8a",
+     "Scorching Lava"
+    ],
+    [
+     1,
+     "55722e42-a729-4289-895f-be913398c434",
+     "Skittish Kavu"
+    ],
+    [
+     1,
+     "95625072-c457-4224-b509-5feaa35e9ca6",
+     "Slimy Kavu"
+    ],
+    [
+     1,
+     "c82eda61-d195-49c9-8ff0-a78dfa650689",
+     "Tribal Flames"
+    ],
+    [
+     1,
+     "56115482-3fd4-45fb-b800-be68c5509cf2",
+     "Zap"
+    ],
+    [
+     1,
+     "83f9d84a-a011-4fa9-a3a4-51eb39159c54",
+     "Geothermal Crevice"
+    ],
+    [
+     1,
+     "bc2906cd-9e0c-4aa8-b656-fb1045d810ac",
+     "Sulfur Vent"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "433fcba3-06b8-4f1a-a709-300838251439",
+     "Pain // Suffering"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9194&d=252668&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 1,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Erno Ekebom",
+   "placing": 7,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Los Angeles 2001: Black/Blue",
+   "main": [
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "ff7d927f-0a01-4243-ad00-c65686ee86bb",
+     "Treva's Attendant"
+    ],
+    [
+     1,
+     "c0ad16d7-2550-47e0-8581-0e22b27cb0d0",
+     "Darigaaz's Attendant"
+    ],
+    [
+     1,
+     "72177c93-ed1f-47bd-99a6-ad229a292d46",
+     "Yawgmoth's Agenda"
+    ],
+    [
+     1,
+     "20602d11-c0ae-47ce-a7fd-998b12480e18",
+     "Mourning"
+    ],
+    [
+     1,
+     "344476b1-8710-4c7c-826d-efb7d13ceaa7",
+     "Exotic Curse"
+    ],
+    [
+     1,
+     "689f8696-dd13-4e1e-bdbc-3794c524f423",
+     "Duskwalker"
+    ],
+    [
+     1,
+     "41681a1f-0777-4b96-8c7e-d6a5d1b1c8fc",
+     "Agonizing Demise"
+    ],
+    [
+     1,
+     "54748cb1-d92a-4212-ad76-417ee79b5ef1",
+     "Wash Out"
+    ],
+    [
+     2,
+     "4fee183e-973e-4be7-bb68-3e1c0c6bfb5b",
+     "Tower Drake"
+    ],
+    [
+     2,
+     "79dcc432-e8f5-4f2b-bff8-5ae964714666",
+     "Shoreline Raider"
+    ],
+    [
+     1,
+     "6f7ef1d1-c441-41ba-b7d6-6b7727ffcf04",
+     "Repulse"
+    ],
+    [
+     1,
+     "d95f1797-56f9-41be-a5fe-8398961f4b8b",
+     "Prohibit"
+    ],
+    [
+     2,
+     "f8d227b6-1627-4ea1-b815-887094497abf",
+     "Probe"
+    ],
+    [
+     3,
+     "c631887c-e157-4a95-8a59-08a44854d07f",
+     "Metathran Zombie"
+    ],
+    [
+     1,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     3,
+     "1579bf86-4400-4467-88e8-1c5ba1209804",
+     "Recoil"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3d62c8f8-7a1c-4771-891d-05fdaa56bf47",
+     "Vodalian Merchant"
+    ],
+    [
+     3,
+     "5241182d-e2ca-4b31-809f-fbff2822dbf6",
+     "Traveler's Cloak"
+    ],
+    [
+     1,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     1,
+     "541f13aa-a1ed-453a-b719-82daef1be607",
+     "Manipulate Fate"
+    ],
+    [
+     1,
+     "111f3f1c-4387-4e61-8bff-6ebe3b7b9d9f",
+     "Dream Thrush"
+    ],
+    [
+     1,
+     "277757c6-4c4c-4a4c-84f6-4a64fe3b3bfe",
+     "Hypnotic Cloud"
+    ],
+    [
+     1,
+     "da74cb57-f6de-4d05-a339-6412beb8df25",
+     "Phyrexian Slayer"
+    ],
+    [
+     1,
+     "063b0f5d-af27-4681-87b9-b553f6887061",
+     "Soul Burn"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9194&d=252670&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 10,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Lawrence Creech",
+   "placing": 8,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Los Angeles 2001: Blue/White/Green",
+   "main": [
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "e0c3c87b-83e3-4cff-b05f-78a192e2bba4",
+     "Irrigation Ditch"
+    ],
+    [
+     1,
+     "2e03e44a-9fff-4490-859f-b42e89e8563a",
+     "Chromatic Sphere"
+    ],
+    [
+     1,
+     "c39c1604-3bae-454d-9985-85101e51ec6e",
+     "Vodalian Serpent"
+    ],
+    [
+     2,
+     "8fc72080-8d4d-427d-ae30-065bc8ee9a28",
+     "Tidal Visionary"
+    ],
+    [
+     1,
+     "cf2bacd3-b1ac-4863-b9c7-1e0a8d4854f3",
+     "Stormscape Apprentice"
+    ],
+    [
+     1,
+     "25933e8b-fa48-4152-9eae-388aef10ad37",
+     "Sky Weaver"
+    ],
+    [
+     2,
+     "6f7ef1d1-c441-41ba-b7d6-6b7727ffcf04",
+     "Repulse"
+    ],
+    [
+     1,
+     "d95f1797-56f9-41be-a5fe-8398961f4b8b",
+     "Prohibit"
+    ],
+    [
+     1,
+     "109f7a7d-dc08-4c8f-8065-93c620a9194e",
+     "Faerie Squadron"
+    ],
+    [
+     1,
+     "8222321f-b74d-4f74-9ee7-79455433345a",
+     "Verdeloth the Ancient"
+    ],
+    [
+     1,
+     "fbe25c32-db20-464c-a0ed-d90e75b111a9",
+     "Pincer Spider"
+    ],
+    [
+     1,
+     "495e08a8-e654-4a0b-a25f-1e344ae2a0fa",
+     "Jade Leech"
+    ],
+    [
+     1,
+     "c7ecb785-2bfc-4953-b356-db7c27406dbb",
+     "Razorfoot Griffin"
+    ],
+    [
+     1,
+     "9629ab26-f231-481d-8392-e2450ca02b67",
+     "Glimmering Angel"
+    ],
+    [
+     1,
+     "d45c6c3f-6079-40c1-9083-06f2f2431bcc",
+     "Benalish Trapper"
+    ],
+    [
+     1,
+     "09ee1332-741f-4c55-abc3-8bcff9031cd9",
+     "Benalish Heralds"
+    ],
+    [
+     1,
+     "c1df6359-edf4-48cf-b8d1-6240ac291cf7",
+     "Wings of Hope"
+    ],
+    [
+     1,
+     "ce82aa79-bb50-47bc-84f5-eae30249c7a5",
+     "Sabertooth Nishoba"
+    ],
+    [
+     1,
+     "ee0a59ba-8d34-43d5-b9a5-42015588e3d5",
+     "Ordered Migration"
+    ],
+    [
+     1,
+     "9a484eb3-ae4a-465b-9dbc-f7a42a036e07",
+     "Galina's Knight"
+    ],
+    [
+     1,
+     "bbc1b96d-5a63-4091-a2c7-08bd289e0bf2",
+     "Charging Troll"
+    ],
+    [
+     1,
+     "05b020fd-21be-495d-ae45-7de3b1224e6d",
+     "Angelic Shield"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "79dcc432-e8f5-4f2b-bff8-5ae964714666",
+     "Shoreline Raider"
+    ],
+    [
+     1,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     1,
+     "5aa66cb0-86b9-4e85-9a17-df78416d682d",
+     "Restrain"
+    ],
+    [
+     1,
+     "aaaaf370-6486-4e17-9a93-92e05ebcf29f",
+     "Rampant Elephant"
+    ],
+    [
+     1,
+     "8531b38a-8cc9-452b-8373-3febc733a95b",
+     "Prison Barricade"
+    ],
+    [
+     1,
+     "98423a34-f044-4811-b288-56981d604b6e",
+     "Holy Day"
+    ],
+    [
+     1,
+     "969626f0-19d9-47ae-8766-4d59269e389c",
+     "Crimson Acolyte"
+    ],
+    [
+     1,
+     "99f2e195-5da5-4239-87e0-ed552643e7b5",
+     "Benalish Emissary"
+    ],
+    [
+     1,
+     "a56d301b-8f4c-4f12-8ee0-34c6b66faee0",
+     "Ardent Soldier"
+    ],
+    [
+     1,
+     "079b1f07-6910-491b-83ba-5ec41260f32d",
+     "Worldly Counsel"
+    ],
+    [
+     1,
+     "6343aa78-2df6-41f3-9366-4933f9e6a93e",
+     "Stand // Deliver"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9194&d=252673&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 12,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

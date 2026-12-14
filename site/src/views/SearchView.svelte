@@ -14,7 +14,7 @@
 
 <h1>“{q}”</h1>
 {#if !cards.length && !players.length && !events.length && !decks.length}
-  <p class="muted">Nothing in the archive matches. The archive covers 1996–1999 so far.</p>
+  <p class="muted">Nothing in the archive matches. </p>
 {/if}
 
 <div class="grid2">

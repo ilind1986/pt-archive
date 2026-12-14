@@ -1,0 +1,1295 @@
+{
+ "event_id": "2001-pt-new-orleans",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Kai Budde"
+  },
+  {
+   "place": 2,
+   "player": "Tomi Walamies"
+  },
+  {
+   "place": 3,
+   "player": "Jelger Wiegersma"
+  },
+  {
+   "place": 4,
+   "player": "David Humpherys"
+  },
+  {
+   "place": 5,
+   "player": "Anton Jonsson"
+  },
+  {
+   "place": 6,
+   "player": "Raphaël Gennari"
+  },
+  {
+   "place": 7,
+   "player": "Darwin Kastle"
+  },
+  {
+   "place": 8,
+   "player": "Benedikt Klauser"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Kai Budde",
+   "placing": 1,
+   "archetype": null,
+   "format": "Decks",
+   "title": "Kai Budde's Blue/Red Trix deck",
+   "main": [
+    [
+     4,
+     "1ca25379-d194-4670-a7bf-525ad11cf436",
+     "Accumulated Knowledge"
+    ],
+    [
+     2,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     1,
+     "77637eff-2963-4402-88f3-ca346f762fc8",
+     "Capsize"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     3,
+     "ae92942b-919c-4ea9-b693-85fcef765d5a",
+     "Fire // Ice"
+    ],
+    [
+     4,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     1,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     3,
+     "3c9faba7-f2d3-4978-be94-020dc8003dc0",
+     "Intuition"
+    ],
+    [
+     4,
+     "049d1fb2-cce7-40e7-a633-e84cf9782d89",
+     "Donate"
+    ],
+    [
+     4,
+     "86cebe2a-95e7-4f22-99cc-e805aeaf347e",
+     "Merchant Scroll"
+    ],
+    [
+     4,
+     "f1ef5698-14bd-42bf-aae5-2870699e4186",
+     "Sapphire Medallion"
+    ],
+    [
+     4,
+     "d7c81b3e-8082-4aaf-8979-2717d118234c",
+     "Illusions of Grandeur"
+    ],
+    [
+     14,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     4,
+     "c718911c-c955-4eb9-9e16-be4bd49a4e4e",
+     "Volcanic Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "633b541b-e37f-451a-be73-3398e61e0f75",
+     "Hibernation"
+    ],
+    [
+     2,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ],
+    [
+     3,
+     "19f233b2-8be6-4172-abf9-b132fc3393d9",
+     "Morphling"
+    ],
+    [
+     4,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     3,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     2,
+     "0cc6d683-366f-4ae4-be60-20ad9621fdaf",
+     "Stroke of Genius"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2001_Pro_Tour_New_Orleans/Decks#Kai_Budde_and_Benedikt_Klauser",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Tomi Walamies",
+   "placing": 2,
+   "archetype": null,
+   "format": "Decks",
+   "title": "Tomi Walamies's WUG Control deck",
+   "main": [
+    [
+     1,
+     "19f233b2-8be6-4172-abf9-b132fc3393d9",
+     "Morphling"
+    ],
+    [
+     3,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     4,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     1,
+     "6e26a525-2584-490d-b106-621c1a30e1fd",
+     "Forbid"
+    ],
+    [
+     4,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     4,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     1,
+     "3c9faba7-f2d3-4978-be94-020dc8003dc0",
+     "Intuition"
+    ],
+    [
+     3,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     3,
+     "318304f5-0929-4cd3-97e6-08ac1ac48aa6",
+     "Tithe"
+    ],
+    [
+     3,
+     "ee243f81-f51c-4d9a-a396-f7cef84b46c1",
+     "Call of the Herd"
+    ],
+    [
+     2,
+     "bd5478df-3854-404b-8634-9debcef69b99",
+     "Gaea's Blessing"
+    ],
+    [
+     3,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     3,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "d5ad26cc-2bdb-46b7-b8bf-dd099d5fa09b",
+     "Adarkar Wastes"
+    ],
+    [
+     3,
+     "9043d8d5-b38a-406f-a44c-49f579c644f0",
+     "Flood Plain"
+    ],
+    [
+     4,
+     "703243f0-8cb3-420f-958f-5fd4bde30293",
+     "Savannah"
+    ],
+    [
+     4,
+     "74b7fe23-5d3a-4092-8d78-7c0eba8f6f73",
+     "Tropical Island"
+    ],
+    [
+     4,
+     "02418479-9455-417f-a6a1-004356faff37",
+     "Tundra"
+    ],
+    [
+     2,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ee243f81-f51c-4d9a-a396-f7cef84b46c1",
+     "Call of the Herd"
+    ],
+    [
+     3,
+     "df2738fe-9cd1-4347-8808-105fcfde1190",
+     "Circle of Protection: Red"
+    ],
+    [
+     2,
+     "83647f5b-2b0f-4f9d-83c5-75c52460f35b",
+     "Devout Witness"
+    ],
+    [
+     2,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ],
+    [
+     1,
+     "3c9faba7-f2d3-4978-be94-020dc8003dc0",
+     "Intuition"
+    ],
+    [
+     2,
+     "ca1144c2-49a3-49b4-9085-3094141769ea",
+     "Powder Keg"
+    ],
+    [
+     2,
+     "68abaca6-a86a-46e3-b5b8-9860bb6425d2",
+     "Rootwater Thief"
+    ],
+    [
+     1,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ],
+    [
+     1,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2001_Pro_Tour_New_Orleans/Decks#Tomi_Walamies",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jelger Wiegersma",
+   "placing": 3,
+   "archetype": null,
+   "format": "Decks",
+   "title": "Jelger Wiegersma's Oath deck",
+   "main": [
+    [
+     1,
+     "19f233b2-8be6-4172-abf9-b132fc3393d9",
+     "Morphling"
+    ],
+    [
+     1,
+     "5b147eab-39dd-4c2a-8f59-d778037788aa",
+     "Spike Feeder"
+    ],
+    [
+     1,
+     "7776b2dd-5795-458d-81da-54fed22d5ee2",
+     "Spike Weaver"
+    ],
+    [
+     4,
+     "1ca25379-d194-4670-a7bf-525ad11cf436",
+     "Accumulated Knowledge"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     4,
+     "c5229c17-b7be-4b05-b683-f2277edc4849",
+     "Enlightened Tutor"
+    ],
+    [
+     4,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     3,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     2,
+     "bd5478df-3854-404b-8634-9debcef69b99",
+     "Gaea's Blessing"
+    ],
+    [
+     1,
+     "ca1144c2-49a3-49b4-9085-3094141769ea",
+     "Powder Keg"
+    ],
+    [
+     2,
+     "cf0dcb27-f02e-4065-81dc-75fbbb09ea3f",
+     "Oath of Druids"
+    ],
+    [
+     1,
+     "4d52c4a5-e5c8-4fb4-be50-78d5482dd1ae",
+     "Overgrown Estate"
+    ],
+    [
+     2,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ],
+    [
+     1,
+     "92eed395-62ca-4293-882b-8565c40daab5",
+     "Sylvan Library"
+    ],
+    [
+     1,
+     "d4721c7e-1a55-42cf-99c9-9118e386f48b",
+     "Wild Research"
+    ],
+    [
+     4,
+     "9043d8d5-b38a-406f-a44c-49f579c644f0",
+     "Flood Plain"
+    ],
+    [
+     2,
+     "703243f0-8cb3-420f-958f-5fd4bde30293",
+     "Savannah"
+    ],
+    [
+     3,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     4,
+     "74b7fe23-5d3a-4092-8d78-7c0eba8f6f73",
+     "Tropical Island"
+    ],
+    [
+     4,
+     "02418479-9455-417f-a6a1-004356faff37",
+     "Tundra"
+    ],
+    [
+     1,
+     "4b22be3a-8ce1-47d1-b82e-6c3ccfb0548b",
+     "Underground Sea"
+    ],
+    [
+     3,
+     "c718911c-c955-4eb9-9e16-be4bd49a4e4e",
+     "Volcanic Island"
+    ],
+    [
+     3,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "df2738fe-9cd1-4347-8808-105fcfde1190",
+     "Circle of Protection: Red"
+    ],
+    [
+     1,
+     "2d37c437-0d5c-400d-88ce-10d173b28eda",
+     "Crater Hellion"
+    ],
+    [
+     2,
+     "19f233b2-8be6-4172-abf9-b132fc3393d9",
+     "Morphling"
+    ],
+    [
+     1,
+     "62e44e0d-eda0-4275-8367-49dab9a087c3",
+     "Pernicious Deed"
+    ],
+    [
+     4,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     1,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ],
+    [
+     1,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     4,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2001_Pro_Tour_New_Orleans/Decks#Jelger_Wiegersma",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "David Humpherys",
+   "placing": 4,
+   "archetype": null,
+   "format": "Decks",
+   "title": "David Humpherys's ''Benzo'' deck",
+   "main": [
+    [
+     1,
+     "2da5aa33-3794-4f83-936c-9d8640833d86",
+     "Avatar of Woe"
+    ],
+    [
+     2,
+     "a4c15223-784f-43a7-8626-30f96ccfdcaf",
+     "Krovikan Horror"
+    ],
+    [
+     1,
+     "bce5b327-7da1-4136-b76f-069e2fef5d2a",
+     "Multani, Maro-Sorcerer"
+    ],
+    [
+     1,
+     "194e2563-c0bf-4151-bbb0-0d626130b055",
+     "Nether Spirit"
+    ],
+    [
+     1,
+     "0ef760f4-bbec-4735-8d60-fc24d973452a",
+     "Squee, Goblin Nabob"
+    ],
+    [
+     1,
+     "7a21ea22-3cd7-4c11-8895-5943c0d93a0d",
+     "Verdant Force"
+    ],
+    [
+     4,
+     "299fc083-0834-4064-8344-f895aff68867",
+     "Entomb"
+    ],
+    [
+     4,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ],
+    [
+     3,
+     "8203c621-a1a0-4865-8c9a-0d4064c86107",
+     "Buried Alive"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "fbe61f74-1b3c-4e12-8758-7029872c9ff1",
+     "Exhume"
+    ],
+    [
+     1,
+     "ce1866e9-28de-4bcc-9999-11958e6c13a6",
+     "Massacre"
+    ],
+    [
+     4,
+     "a044474a-cd72-4e9d-bd8d-a08f2de9cdc0",
+     "Reanimate"
+    ],
+    [
+     2,
+     "c0d8fef4-65f4-4769-982d-b397d2b7e977",
+     "Animate Dead"
+    ],
+    [
+     1,
+     "4013b4c2-c9ed-4d14-90f0-97214ec1fded",
+     "Contamination"
+    ],
+    [
+     4,
+     "bdce1af0-3643-4e77-88f9-320206a191d4",
+     "Zombie Infestation"
+    ],
+    [
+     19,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e32c0de7-132d-4a39-85fb-da0ed1132878",
+     "Ascendant Evincar"
+    ],
+    [
+     1,
+     "2da5aa33-3794-4f83-936c-9d8640833d86",
+     "Avatar of Woe"
+    ],
+    [
+     1,
+     "69aa1ac7-17da-4fc9-a3dc-df8a52841f4a",
+     "Bone Shredder"
+    ],
+    [
+     3,
+     "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
+     "Coffin Purge"
+    ],
+    [
+     2,
+     "4013b4c2-c9ed-4d14-90f0-97214ec1fded",
+     "Contamination"
+    ],
+    [
+     2,
+     "ce1866e9-28de-4bcc-9999-11958e6c13a6",
+     "Massacre"
+    ],
+    [
+     1,
+     "2f83ca86-e23d-40f7-8085-6928d8cfef9b",
+     "Null Rod"
+    ],
+    [
+     1,
+     "dd84d291-cb7a-4f44-81cd-9f1181bb5ae5",
+     "Perish"
+    ],
+    [
+     2,
+     "f22fcd17-bc24-41df-81ce-6d11208861b9",
+     "Phyrexian Negator"
+    ],
+    [
+     1,
+     "b81f041d-98db-4408-9472-c483e4a502bc",
+     "Terror"
+    ],
+    [
+     1,
+     "e32c0de7-132d-4a39-85fb-da0ed1132878",
+     "Ascendant Evincar"
+    ],
+    [
+     1,
+     "944a52d9-bb14-43c5-8d05-2afaf023dc9f",
+     "Ashes to Ashes"
+    ],
+    [
+     1,
+     "69aa1ac7-17da-4fc9-a3dc-df8a52841f4a",
+     "Bone Shredder"
+    ],
+    [
+     3,
+     "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
+     "Coffin Purge"
+    ],
+    [
+     2,
+     "4013b4c2-c9ed-4d14-90f0-97214ec1fded",
+     "Contamination"
+    ],
+    [
+     2,
+     "ce1866e9-28de-4bcc-9999-11958e6c13a6",
+     "Massacre"
+    ],
+    [
+     1,
+     "2f83ca86-e23d-40f7-8085-6928d8cfef9b",
+     "Null Rod"
+    ],
+    [
+     1,
+     "dd84d291-cb7a-4f44-81cd-9f1181bb5ae5",
+     "Perish"
+    ],
+    [
+     3,
+     "f22fcd17-bc24-41df-81ce-6d11208861b9",
+     "Phyrexian Negator"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2001_Pro_Tour_New_Orleans/Decks#David_Humpherys_and_Darwin_Kastle",
+   "n_main": 60,
+   "n_side": 30,
+   "fidelity": "partial"
+  },
+  {
+   "player": "Anton Jonsson",
+   "placing": 5,
+   "archetype": null,
+   "format": "Decks",
+   "title": "Anton Jonsson's Three-Deuce deck",
+   "main": [
+    [
+     2,
+     "e0de1c9b-f71f-4498-a968-d3c635cb4c5c",
+     "Elvish Lyrist"
+    ],
+    [
+     4,
+     "0230fdda-d916-457e-9dfd-61783fcf4652",
+     "Granger Guildmage"
+    ],
+    [
+     4,
+     "7efd5d62-6da2-428a-98e3-5b842f668656",
+     "Mogg Fanatic"
+    ],
+    [
+     4,
+     "86187aed-77ce-4b2d-aab0-0a8f807a9451",
+     "River Boa"
+    ],
+    [
+     2,
+     "bd9f2c84-0589-4ffe-9bff-ea74be4f77a4",
+     "Skyshroud Elite"
+    ],
+    [
+     4,
+     "b1544f21-7e98-461b-aed5-e748b0168c52",
+     "Swords to Plowshares"
+    ],
+    [
+     2,
+     "4744b086-fea2-4992-bfef-68c58cdf9cf0",
+     "Wax // Wane"
+    ],
+    [
+     4,
+     "ee243f81-f51c-4d9a-a396-f7cef84b46c1",
+     "Call of the Herd"
+    ],
+    [
+     4,
+     "e36f4649-934d-4e8a-bd5f-39f164ea6937",
+     "Land Grant"
+    ],
+    [
+     3,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     4,
+     "9d2d6479-531c-4ce1-b52b-00e36fa63b64",
+     "Rancor"
+    ],
+    [
+     4,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ],
+    [
+     4,
+     "c7a15ca4-085f-4d92-8387-c3711c04c8fa",
+     "Plateau"
+    ],
+    [
+     4,
+     "703243f0-8cb3-420f-958f-5fd4bde30293",
+     "Savannah"
+    ],
+    [
+     4,
+     "22e3cf1d-3559-4ce1-954c-8dc815342979",
+     "Taiga"
+    ],
+    [
+     3,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "0935377b-384f-4e4c-9fbb-8d2a7d5dc280",
+     "Dwarven Miner"
+    ],
+    [
+     3,
+     "ca1144c2-49a3-49b4-9085-3094141769ea",
+     "Powder Keg"
+    ],
+    [
+     4,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     4,
+     "2fc7740a-dfa4-4279-8822-3f7c93e6b685",
+     "Sanctimony"
+    ],
+    [
+     2,
+     "4744b086-fea2-4992-bfef-68c58cdf9cf0",
+     "Wax // Wane"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2001_Pro_Tour_New_Orleans/Decks#Anton_Jonsson",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Raphaël Gennari",
+   "placing": 6,
+   "archetype": null,
+   "format": "Decks",
+   "title": "Raphaël Gennari's Secret Force deck",
+   "main": [
+    [
+     2,
+     "b32a10ba-528c-4dc1-9828-b33f5d5a3091",
+     "Druid Lyrist"
+    ],
+    [
+     2,
+     "df317532-7d36-40fd-938f-e972749c8792",
+     "Fyndhorn Elves"
+    ],
+    [
+     3,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "86187aed-77ce-4b2d-aab0-0a8f807a9451",
+     "River Boa"
+    ],
+    [
+     2,
+     "5b147eab-39dd-4c2a-8f59-d778037788aa",
+     "Spike Feeder"
+    ],
+    [
+     2,
+     "3913c7f2-86b7-4dd4-84a6-9bd4c1c66781",
+     "Spiritmonger"
+    ],
+    [
+     1,
+     "7a21ea22-3cd7-4c11-8895-5943c0d93a0d",
+     "Verdant Force"
+    ],
+    [
+     4,
+     "ef4d5fb3-70a3-433d-a9d3-18b2beb8d79f",
+     "Wall of Blossoms"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "8c1fe337-375a-4add-93b6-0ac39ed72b4f",
+     "Natural Order"
+    ],
+    [
+     4,
+     "96230edf-568a-47dd-b877-9d92aa58fac8",
+     "Nevinyrral's Disk"
+    ],
+    [
+     4,
+     "62e44e0d-eda0-4275-8367-49dab9a087c3",
+     "Pernicious Deed"
+    ],
+    [
+     5,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "b76d1ae6-ad1d-4bac-b4c3-2e03e0e84d9b",
+     "Bayou"
+    ],
+    [
+     3,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     4,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "057fa60b-10b0-4612-be0d-157076c82241",
+     "Choke"
+    ],
+    [
+     4,
+     "904b3db5-70bc-4d49-9887-f504aff8666f",
+     "Emerald Charm"
+    ],
+    [
+     1,
+     "dc8210b4-8e17-4156-994b-e95e215e3e34",
+     "Engineered Plague"
+    ],
+    [
+     3,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     2,
+     "4aafb7e7-b9fc-44ae-9c54-da11fd9dcc17",
+     "Phyrexian Furnace"
+    ],
+    [
+     2,
+     "5b147eab-39dd-4c2a-8f59-d778037788aa",
+     "Spike Feeder"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2001_Pro_Tour_New_Orleans/Decks#Raphaël_Gennari",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Darwin Kastle",
+   "placing": 7,
+   "archetype": null,
+   "format": "Decks",
+   "title": "David Humpherys's ''Benzo'' deck",
+   "main": [
+    [
+     1,
+     "2da5aa33-3794-4f83-936c-9d8640833d86",
+     "Avatar of Woe"
+    ],
+    [
+     2,
+     "a4c15223-784f-43a7-8626-30f96ccfdcaf",
+     "Krovikan Horror"
+    ],
+    [
+     1,
+     "bce5b327-7da1-4136-b76f-069e2fef5d2a",
+     "Multani, Maro-Sorcerer"
+    ],
+    [
+     1,
+     "194e2563-c0bf-4151-bbb0-0d626130b055",
+     "Nether Spirit"
+    ],
+    [
+     1,
+     "0ef760f4-bbec-4735-8d60-fc24d973452a",
+     "Squee, Goblin Nabob"
+    ],
+    [
+     1,
+     "7a21ea22-3cd7-4c11-8895-5943c0d93a0d",
+     "Verdant Force"
+    ],
+    [
+     4,
+     "299fc083-0834-4064-8344-f895aff68867",
+     "Entomb"
+    ],
+    [
+     4,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ],
+    [
+     3,
+     "8203c621-a1a0-4865-8c9a-0d4064c86107",
+     "Buried Alive"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "fbe61f74-1b3c-4e12-8758-7029872c9ff1",
+     "Exhume"
+    ],
+    [
+     1,
+     "ce1866e9-28de-4bcc-9999-11958e6c13a6",
+     "Massacre"
+    ],
+    [
+     4,
+     "a044474a-cd72-4e9d-bd8d-a08f2de9cdc0",
+     "Reanimate"
+    ],
+    [
+     2,
+     "c0d8fef4-65f4-4769-982d-b397d2b7e977",
+     "Animate Dead"
+    ],
+    [
+     1,
+     "4013b4c2-c9ed-4d14-90f0-97214ec1fded",
+     "Contamination"
+    ],
+    [
+     4,
+     "bdce1af0-3643-4e77-88f9-320206a191d4",
+     "Zombie Infestation"
+    ],
+    [
+     19,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e32c0de7-132d-4a39-85fb-da0ed1132878",
+     "Ascendant Evincar"
+    ],
+    [
+     1,
+     "2da5aa33-3794-4f83-936c-9d8640833d86",
+     "Avatar of Woe"
+    ],
+    [
+     1,
+     "69aa1ac7-17da-4fc9-a3dc-df8a52841f4a",
+     "Bone Shredder"
+    ],
+    [
+     3,
+     "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
+     "Coffin Purge"
+    ],
+    [
+     2,
+     "4013b4c2-c9ed-4d14-90f0-97214ec1fded",
+     "Contamination"
+    ],
+    [
+     2,
+     "ce1866e9-28de-4bcc-9999-11958e6c13a6",
+     "Massacre"
+    ],
+    [
+     1,
+     "2f83ca86-e23d-40f7-8085-6928d8cfef9b",
+     "Null Rod"
+    ],
+    [
+     1,
+     "dd84d291-cb7a-4f44-81cd-9f1181bb5ae5",
+     "Perish"
+    ],
+    [
+     2,
+     "f22fcd17-bc24-41df-81ce-6d11208861b9",
+     "Phyrexian Negator"
+    ],
+    [
+     1,
+     "b81f041d-98db-4408-9472-c483e4a502bc",
+     "Terror"
+    ],
+    [
+     1,
+     "e32c0de7-132d-4a39-85fb-da0ed1132878",
+     "Ascendant Evincar"
+    ],
+    [
+     1,
+     "944a52d9-bb14-43c5-8d05-2afaf023dc9f",
+     "Ashes to Ashes"
+    ],
+    [
+     1,
+     "69aa1ac7-17da-4fc9-a3dc-df8a52841f4a",
+     "Bone Shredder"
+    ],
+    [
+     3,
+     "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
+     "Coffin Purge"
+    ],
+    [
+     2,
+     "4013b4c2-c9ed-4d14-90f0-97214ec1fded",
+     "Contamination"
+    ],
+    [
+     2,
+     "ce1866e9-28de-4bcc-9999-11958e6c13a6",
+     "Massacre"
+    ],
+    [
+     1,
+     "2f83ca86-e23d-40f7-8085-6928d8cfef9b",
+     "Null Rod"
+    ],
+    [
+     1,
+     "dd84d291-cb7a-4f44-81cd-9f1181bb5ae5",
+     "Perish"
+    ],
+    [
+     3,
+     "f22fcd17-bc24-41df-81ce-6d11208861b9",
+     "Phyrexian Negator"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2001_Pro_Tour_New_Orleans/Decks#David_Humpherys_and_Darwin_Kastle",
+   "n_main": 60,
+   "n_side": 30,
+   "fidelity": "partial"
+  },
+  {
+   "player": "Benedikt Klauser",
+   "placing": 8,
+   "archetype": null,
+   "format": "Decks",
+   "title": "Kai Budde's Blue/Red Trix deck",
+   "main": [
+    [
+     4,
+     "1ca25379-d194-4670-a7bf-525ad11cf436",
+     "Accumulated Knowledge"
+    ],
+    [
+     2,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     1,
+     "77637eff-2963-4402-88f3-ca346f762fc8",
+     "Capsize"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     3,
+     "ae92942b-919c-4ea9-b693-85fcef765d5a",
+     "Fire // Ice"
+    ],
+    [
+     4,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     1,
+     "f6bd2902-7f8b-419e-bbc7-bcab0c1b7e01",
+     "Impulse"
+    ],
+    [
+     3,
+     "3c9faba7-f2d3-4978-be94-020dc8003dc0",
+     "Intuition"
+    ],
+    [
+     4,
+     "049d1fb2-cce7-40e7-a633-e84cf9782d89",
+     "Donate"
+    ],
+    [
+     4,
+     "86cebe2a-95e7-4f22-99cc-e805aeaf347e",
+     "Merchant Scroll"
+    ],
+    [
+     4,
+     "f1ef5698-14bd-42bf-aae5-2870699e4186",
+     "Sapphire Medallion"
+    ],
+    [
+     4,
+     "d7c81b3e-8082-4aaf-8979-2717d118234c",
+     "Illusions of Grandeur"
+    ],
+    [
+     14,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     4,
+     "c718911c-c955-4eb9-9e16-be4bd49a4e4e",
+     "Volcanic Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "633b541b-e37f-451a-be73-3398e61e0f75",
+     "Hibernation"
+    ],
+    [
+     2,
+     "b94c0336-2ca8-4bb1-bb1f-e9babd1826ad",
+     "Hydroblast"
+    ],
+    [
+     3,
+     "19f233b2-8be6-4172-abf9-b132fc3393d9",
+     "Morphling"
+    ],
+    [
+     4,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     3,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     2,
+     "0cc6d683-366f-4ae4-be60-20ad9621fdaf",
+     "Stroke of Genius"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2001_Pro_Tour_New_Orleans/Decks#Kai_Budde_and_Benedikt_Klauser",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [
+  "Kamiel Cornelissen",
+  "Gerard Garcia",
+  "Gerard Fabiano",
+  "Sol Malka"
+ ],
+ "unresolved": [],
+ "fuzzy": {}
+}

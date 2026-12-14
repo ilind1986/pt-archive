@@ -1,0 +1,2231 @@
+{
+ "event_id": "2002-world-championships",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Carlos Romão",
+   "archetype": "Standard: Psychatog; Block: UG Threshold",
+   "refs": [
+    {
+     "page": "2002 World Championships/Standard decks",
+     "anchor": "Carlos Romão",
+     "label": "Psychatog"
+    },
+    {
+     "page": "2002 World Championships/Block decks",
+     "anchor": "Carlos Romão",
+     "label": "UG Threshold"
+    }
+   ]
+  },
+  {
+   "place": 2,
+   "player": "Mark Ziegner",
+   "archetype": "Standard: RUB Psychatog; Block: Grizzly Speculation",
+   "refs": [
+    {
+     "page": "2002 World Championships/Standard decks",
+     "anchor": "Mark Ziegner",
+     "label": "RUB Psychatog"
+    },
+    {
+     "page": "2002 World Championships/Block decks",
+     "anchor": "Mark Ziegner",
+     "label": "Grizzly Speculation"
+    }
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Diego Ostrovich",
+   "archetype": "Standard: Psychatog; Block: UG Quiet Speculation",
+   "refs": [
+    {
+     "page": "2002 World Championships/Standard decks",
+     "anchor": "Diego Ostrovich",
+     "label": "Psychatog"
+    },
+    {
+     "page": "2002 World Championships/Block decks",
+     "anchor": "Diego Ostrovich",
+     "label": "UG Quiet Speculation"
+    }
+   ]
+  },
+  {
+   "place": 4,
+   "player": "David Humpherys",
+   "archetype": "Standard: Psychatog; Block: UG Threshold",
+   "refs": [
+    {
+     "page": "2002 World Championships/Standard decks",
+     "anchor": "David Humpherys",
+     "label": "Psychatog"
+    },
+    {
+     "page": "2002 World Championships/Block decks",
+     "anchor": "David Humpherys",
+     "label": "UG Threshold"
+    }
+   ]
+  },
+  {
+   "place": 5,
+   "player": "Sim Han How",
+   "archetype": "Standard: Squirrel Opposition; Block: Mono Black Control",
+   "refs": [
+    {
+     "page": "2002 World Championships/Standard decks",
+     "anchor": "Sim Han How",
+     "label": "Squirrel Opposition"
+    },
+    {
+     "page": "2002 World Championships/Block decks",
+     "anchor": "Sim Han How",
+     "label": "Mono Black Control"
+    }
+   ]
+  },
+  {
+   "place": 6,
+   "player": "John Larkin",
+   "archetype": "Standard: Psychatog; Block: UB Braids",
+   "refs": [
+    {
+     "page": "2002 World Championships/Standard decks",
+     "anchor": "John Larkin",
+     "label": "Psychatog"
+    },
+    {
+     "page": "2002 World Championships/Block decks",
+     "anchor": "John Larkin",
+     "label": "UB Braids"
+    }
+   ]
+  },
+  {
+   "place": 7,
+   "player": "Tuomas Kotiranta",
+   "archetype": "Standard: RUB Psychatog; Block: WU Quiet Speculation",
+   "refs": [
+    {
+     "page": "2002 World Championships/Standard decks",
+     "anchor": "Tuomas Kotiranta",
+     "label": "RUB Psychatog"
+    },
+    {
+     "page": "2002 World Championships/Block decks",
+     "anchor": "Tuomas Kotiranta and Tomi Walamies",
+     "label": "WU Quiet Speculation"
+    }
+   ]
+  },
+  {
+   "place": 8,
+   "player": "Ken Krouner",
+   "archetype": "Standard: Squirrel Opposition; Block: Grizzly Speculation",
+   "refs": [
+    {
+     "page": "2002 World Championships/Standard decks",
+     "anchor": "Ken Krouner",
+     "label": "Squirrel Opposition"
+    },
+    {
+     "page": "2002 World Championships/Block decks",
+     "anchor": "Ken Krouner",
+     "label": "Grizzly Speculation"
+    }
+   ]
+  }
+ ],
+ "decks": [
+  {
+   "player": "Carlos Romão",
+   "placing": 1,
+   "archetype": "Psychatog",
+   "format": "Standard decks",
+   "title": "Carlos Romão's Psychatog deck",
+   "main": [
+    [
+     4,
+     "57296ea3-3c0d-49b7-bc08-0d0d8414e9ad",
+     "Nightscape Familiar"
+    ],
+    [
+     4,
+     "d7c4da85-d1a5-4a27-812d-65d8ee1494dd",
+     "Psychatog"
+    ],
+    [
+     3,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     3,
+     "bdf80a55-b524-4d17-9be8-a0005403a0e7",
+     "Cunning Wish"
+    ],
+    [
+     3,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     3,
+     "bbfb3e4a-b389-4391-8141-13b68c0ef2e0",
+     "Memory Lapse"
+    ],
+    [
+     4,
+     "6f7ef1d1-c441-41ba-b7d6-6b7727ffcf04",
+     "Repulse"
+    ],
+    [
+     3,
+     "7975cb9d-d37e-44f8-9614-86d2ad453c35",
+     "Chainer's Edict"
+    ],
+    [
+     3,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     2,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ],
+    [
+     10,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "c733873e-77db-471f-8061-139db24f7e7c",
+     "Cephalid Coliseum"
+    ],
+    [
+     1,
+     "4869a530-757f-4364-8d8e-4dc8001f433c",
+     "Darkwater Catacombs"
+    ],
+    [
+     4,
+     "6a40823f-130c-4416-a987-75e205d3e1dd",
+     "Salt Marsh"
+    ],
+    [
+     4,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
+     "Coffin Purge"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     1,
+     "5115eb6b-efae-4561-912a-f7909cc75775",
+     "Gainsay"
+    ],
+    [
+     3,
+     "e02e7239-304b-4755-b913-bb65bc693e86",
+     "Ghastly Demise"
+    ],
+    [
+     1,
+     "633b541b-e37f-451a-be73-3398e61e0f75",
+     "Hibernation"
+    ],
+    [
+     1,
+     "48207d1c-448a-4e1b-974a-642dfea75933",
+     "Mana Short"
+    ],
+    [
+     1,
+     "1579bf86-4400-4467-88e8-1c5ba1209804",
+     "Recoil"
+    ],
+    [
+     1,
+     "64418e1f-4fb1-4029-a31e-135b2d2c0ab9",
+     "Slay"
+    ],
+    [
+     1,
+     "b2faa8b6-e433-4171-9774-9170484530c4",
+     "Teferi's Response"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_World_Championships/Standard_decks#Carlos_Romão",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Carlos Romão",
+   "placing": 1,
+   "archetype": "UG Threshold",
+   "format": "Block decks",
+   "title": "Carlos Romão's UG Threshold deck",
+   "main": [
+    [
+     2,
+     "042a665d-2f63-4f7e-ac89-0d560da68085",
+     "Krosan Beast"
+    ],
+    [
+     4,
+     "1059f089-2693-4c89-92c5-39fe49beebb3",
+     "Nimble Mongoose"
+    ],
+    [
+     4,
+     "96cf3320-c730-4618-8768-28a179f4d9c0",
+     "Werebear"
+    ],
+    [
+     4,
+     "e9441ab3-7a17-4f9b-a873-e5e82f6e9690",
+     "Wild Mongrel"
+    ],
+    [
+     3,
+     "232284f7-c623-4895-9ab9-8b1a39926830",
+     "Wonder"
+    ],
+    [
+     4,
+     "1e33f39b-a61a-4a09-a541-16cc1bd53d02",
+     "Aether Burst"
+    ],
+    [
+     3,
+     "30062dd0-c049-4872-8011-8b4810a3fa26",
+     "Envelop"
+    ],
+    [
+     4,
+     "e8d5f31c-7abf-4fbb-977e-8353a97daf7a",
+     "Mental Note"
+    ],
+    [
+     1,
+     "c6b26c1f-121f-4b7c-921e-429b623ca934",
+     "Breakthrough"
+    ],
+    [
+     4,
+     "32e9aa23-fc0a-4b82-82f9-1659c304428c",
+     "Careful Study"
+    ],
+    [
+     3,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     2,
+     "7e481e22-4122-4259-8978-4727eb307195",
+     "Bearscape"
+    ],
+    [
+     11,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "5cf92fd4-7c0b-4d8e-92f1-53dc2e0476fc",
+     "Centaur Garden"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "30062dd0-c049-4872-8011-8b4810a3fa26",
+     "Envelop"
+    ],
+    [
+     3,
+     "b6d22228-a45e-4296-9ae2-1649e04b1c53",
+     "Moment's Peace"
+    ],
+    [
+     4,
+     "c40bd057-d1be-45e2-9ebf-4ab176195f17",
+     "Nantuko Blightcutter"
+    ],
+    [
+     4,
+     "9bb8c54b-1228-4b7c-8651-52cb5b0f6e72",
+     "Phantom Centaur"
+    ],
+    [
+     2,
+     "2d584333-b25e-4291-a2c9-80c6d9f8732a",
+     "Squirrel Nest"
+    ],
+    [
+     1,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_World_Championships/Block_decks#Carlos_Romão",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Mark Ziegner",
+   "placing": 2,
+   "archetype": "RUB Psychatog",
+   "format": "Standard decks",
+   "title": "Mark Ziegner's RUB Psychatog deck",
+   "main": [
+    [
+     4,
+     "b215196a-3716-451f-bdbd-d16c05ace5b4",
+     "Flametongue Kavu"
+    ],
+    [
+     2,
+     "67362406-b1ca-49e2-800d-9050bfe8742a",
+     "Merfolk Looter"
+    ],
+    [
+     4,
+     "57296ea3-3c0d-49b7-bc08-0d0d8414e9ad",
+     "Nightscape Familiar"
+    ],
+    [
+     3,
+     "d7c4da85-d1a5-4a27-812d-65d8ee1494dd",
+     "Psychatog"
+    ],
+    [
+     3,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     4,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     4,
+     "ae92942b-919c-4ea9-b693-85fcef765d5a",
+     "Fire // Ice"
+    ],
+    [
+     3,
+     "bbfb3e4a-b389-4391-8141-13b68c0ef2e0",
+     "Memory Lapse"
+    ],
+    [
+     3,
+     "6f7ef1d1-c441-41ba-b7d6-6b7727ffcf04",
+     "Repulse"
+    ],
+    [
+     3,
+     "13a884b5-8970-4d71-9082-a8b6c8db9a01",
+     "Burning Wish"
+    ],
+    [
+     3,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "4869a530-757f-4364-8d8e-4dc8001f433c",
+     "Darkwater Catacombs"
+    ],
+    [
+     2,
+     "6a40823f-130c-4416-a987-75e205d3e1dd",
+     "Salt Marsh"
+    ],
+    [
+     2,
+     "15687ee3-3cdb-4a8f-a726-46b73bceb792",
+     "Shadowblood Ridge"
+    ],
+    [
+     3,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     2,
+     "f5c38c01-4a40-469f-91a0-7479daf4e8e7",
+     "Sulfurous Springs"
+    ],
+    [
+     4,
+     "018129dd-f578-4fc9-b6f8-b13ed0c75a8d",
+     "Urborg Volcano"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "7975cb9d-d37e-44f8-9614-86d2ad453c35",
+     "Chainer's Edict"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "5115eb6b-efae-4561-912a-f7909cc75775",
+     "Gainsay"
+    ],
+    [
+     1,
+     "a7ebe748-c3de-402f-8a6e-236a6413c0f8",
+     "Lobotomy"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "2a6abd59-e448-46f1-9af8-bb9040645971",
+     "Seize the Day"
+    ],
+    [
+     1,
+     "6e880df6-fc00-43d2-a9c8-f575f40b78c6",
+     "Stone Rain"
+    ],
+    [
+     1,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_World_Championships/Standard_decks#Mark_Ziegner",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Mark Ziegner",
+   "placing": 2,
+   "archetype": "Grizzly Speculation",
+   "format": "Block decks",
+   "title": "Mark Ziegner's Grizzly Speculation deck",
+   "main": [
+    [
+     3,
+     "96cf3320-c730-4618-8768-28a179f4d9c0",
+     "Werebear"
+    ],
+    [
+     4,
+     "e9441ab3-7a17-4f9b-a873-e5e82f6e9690",
+     "Wild Mongrel"
+    ],
+    [
+     3,
+     "232284f7-c623-4895-9ab9-8b1a39926830",
+     "Wonder"
+    ],
+    [
+     3,
+     "30062dd0-c049-4872-8011-8b4810a3fa26",
+     "Envelop"
+    ],
+    [
+     4,
+     "e8d5f31c-7abf-4fbb-977e-8353a97daf7a",
+     "Mental Note"
+    ],
+    [
+     1,
+     "b6d22228-a45e-4296-9ae2-1649e04b1c53",
+     "Moment's Peace"
+    ],
+    [
+     3,
+     "32e9aa23-fc0a-4b82-82f9-1659c304428c",
+     "Careful Study"
+    ],
+    [
+     1,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     3,
+     "f3073e4f-ca7e-4fde-88a4-bd7b6ebfbc8c",
+     "Grizzly Fate"
+    ],
+    [
+     4,
+     "938f48a9-766e-41d3-a425-9c3a6adf675b",
+     "Quiet Speculation"
+    ],
+    [
+     4,
+     "b8b9e6fd-b3ed-4fbc-8753-74018fa33caa",
+     "Roar of the Wurm"
+    ],
+    [
+     1,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ],
+    [
+     3,
+     "d32f7af3-b371-4883-b619-5a569767ff89",
+     "Catalyst Stone"
+    ],
+    [
+     12,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     11,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "6aeba615-2d37-4eb8-a377-41a517e95aa3",
+     "Acorn Harvest"
+    ],
+    [
+     4,
+     "1e33f39b-a61a-4a09-a541-16cc1bd53d02",
+     "Aether Burst"
+    ],
+    [
+     1,
+     "054c00b4-c940-455a-ad88-b8aa35931ecf",
+     "Alter Reality"
+    ],
+    [
+     1,
+     "7e481e22-4122-4259-8978-4727eb307195",
+     "Bearscape"
+    ],
+    [
+     1,
+     "d32f7af3-b371-4883-b619-5a569767ff89",
+     "Catalyst Stone"
+    ],
+    [
+     1,
+     "30062dd0-c049-4872-8011-8b4810a3fa26",
+     "Envelop"
+    ],
+    [
+     1,
+     "f3073e4f-ca7e-4fde-88a4-bd7b6ebfbc8c",
+     "Grizzly Fate"
+    ],
+    [
+     1,
+     "e69252a6-8c27-4af9-8cbe-11eb416a6a46",
+     "Krosan Reclamation"
+    ],
+    [
+     2,
+     "b6d22228-a45e-4296-9ae2-1649e04b1c53",
+     "Moment's Peace"
+    ],
+    [
+     1,
+     "4620bfa8-7198-44ae-a162-51a19ca0f555",
+     "Ray of Revelation"
+    ],
+    [
+     1,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_World_Championships/Block_decks#Mark_Ziegner",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Diego Ostrovich",
+   "placing": 3,
+   "archetype": "Psychatog",
+   "format": "Standard decks",
+   "title": "Diego Ostrovich's Psychatog deck",
+   "main": [
+    [
+     4,
+     "57296ea3-3c0d-49b7-bc08-0d0d8414e9ad",
+     "Nightscape Familiar"
+    ],
+    [
+     4,
+     "d7c4da85-d1a5-4a27-812d-65d8ee1494dd",
+     "Psychatog"
+    ],
+    [
+     3,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     3,
+     "bdf80a55-b524-4d17-9be8-a0005403a0e7",
+     "Cunning Wish"
+    ],
+    [
+     3,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     4,
+     "896ea218-3019-47e4-b0a0-2487335872bb",
+     "Force Spike"
+    ],
+    [
+     3,
+     "6f7ef1d1-c441-41ba-b7d6-6b7727ffcf04",
+     "Repulse"
+    ],
+    [
+     4,
+     "7975cb9d-d37e-44f8-9614-86d2ad453c35",
+     "Chainer's Edict"
+    ],
+    [
+     2,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     2,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ],
+    [
+     10,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "c733873e-77db-471f-8061-139db24f7e7c",
+     "Cephalid Coliseum"
+    ],
+    [
+     2,
+     "4869a530-757f-4364-8d8e-4dc8001f433c",
+     "Darkwater Catacombs"
+    ],
+    [
+     4,
+     "6a40823f-130c-4416-a987-75e205d3e1dd",
+     "Salt Marsh"
+    ],
+    [
+     4,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     3,
+     "e02e7239-304b-4755-b913-bb65bc693e86",
+     "Ghastly Demise"
+    ],
+    [
+     1,
+     "633b541b-e37f-451a-be73-3398e61e0f75",
+     "Hibernation"
+    ],
+    [
+     1,
+     "48207d1c-448a-4e1b-974a-642dfea75933",
+     "Mana Short"
+    ],
+    [
+     1,
+     "1f544a9f-c238-4858-be19-d6cd7d023dcc",
+     "Opportunity"
+    ],
+    [
+     2,
+     "f8d227b6-1627-4ea1-b815-887094497abf",
+     "Probe"
+    ],
+    [
+     1,
+     "4b6aa5e2-b539-46cd-804b-cd9e996a9456",
+     "Psychotic Haze"
+    ],
+    [
+     1,
+     "64418e1f-4fb1-4029-a31e-135b2d2c0ab9",
+     "Slay"
+    ],
+    [
+     1,
+     "b2faa8b6-e433-4171-9774-9170484530c4",
+     "Teferi's Response"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_World_Championships/Standard_decks#Diego_Ostrovich",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Diego Ostrovich",
+   "placing": 3,
+   "archetype": "UG Quiet Speculation",
+   "format": "Block decks",
+   "title": "Diego Ostrovich's Quiet Speculation deck",
+   "main": [
+    [
+     4,
+     "55de434c-0fb9-4127-81b6-47c1c0b088fe",
+     "Aquamoeba"
+    ],
+    [
+     3,
+     "dc7f0c33-80ea-453e-a237-473f077f038e",
+     "Arrogant Wurm"
+    ],
+    [
+     4,
+     "b2ec080f-ad5d-4274-91e3-bc6ac89fc3e4",
+     "Basking Rootwalla"
+    ],
+    [
+     4,
+     "e9441ab3-7a17-4f9b-a873-e5e82f6e9690",
+     "Wild Mongrel"
+    ],
+    [
+     3,
+     "232284f7-c623-4895-9ab9-8b1a39926830",
+     "Wonder"
+    ],
+    [
+     4,
+     "1e33f39b-a61a-4a09-a541-16cc1bd53d02",
+     "Aether Burst"
+    ],
+    [
+     4,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     1,
+     "e69252a6-8c27-4af9-8cbe-11eb416a6a46",
+     "Krosan Reclamation"
+    ],
+    [
+     4,
+     "32e9aa23-fc0a-4b82-82f9-1659c304428c",
+     "Careful Study"
+    ],
+    [
+     2,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     2,
+     "938f48a9-766e-41d3-a425-9c3a6adf675b",
+     "Quiet Speculation"
+    ],
+    [
+     3,
+     "b8b9e6fd-b3ed-4fbc-8753-74018fa33caa",
+     "Roar of the Wurm"
+    ],
+    [
+     11,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "5cf92fd4-7c0b-4d8e-92f1-53dc2e0476fc",
+     "Centaur Garden"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "7e481e22-4122-4259-8978-4727eb307195",
+     "Bearscape"
+    ],
+    [
+     3,
+     "30062dd0-c049-4872-8011-8b4810a3fa26",
+     "Envelop"
+    ],
+    [
+     2,
+     "59cd56d2-42f3-44de-b1b8-a5f9105dcaa8",
+     "Narcissism"
+    ],
+    [
+     3,
+     "9bb8c54b-1228-4b7c-8651-52cb5b0f6e72",
+     "Phantom Centaur"
+    ],
+    [
+     2,
+     "4620bfa8-7198-44ae-a162-51a19ca0f555",
+     "Ray of Revelation"
+    ],
+    [
+     2,
+     "81de0cb1-6665-41eb-8dfc-bb30192e1359",
+     "Spellbane Centaur"
+    ],
+    [
+     1,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_World_Championships/Block_decks#Diego_Ostrovich",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "David Humpherys",
+   "placing": 4,
+   "archetype": "Standard: Psychatog; Block: UG Threshold",
+   "format": "Standard decks",
+   "title": "Dave Humpherys's Psychatog deck",
+   "main": [
+    [
+     4,
+     "57296ea3-3c0d-49b7-bc08-0d0d8414e9ad",
+     "Nightscape Familiar"
+    ],
+    [
+     4,
+     "d7c4da85-d1a5-4a27-812d-65d8ee1494dd",
+     "Psychatog"
+    ],
+    [
+     1,
+     "232284f7-c623-4895-9ab9-8b1a39926830",
+     "Wonder"
+    ],
+    [
+     1,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     4,
+     "bdf80a55-b524-4d17-9be8-a0005403a0e7",
+     "Cunning Wish"
+    ],
+    [
+     3,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     4,
+     "bbfb3e4a-b389-4391-8141-13b68c0ef2e0",
+     "Memory Lapse"
+    ],
+    [
+     4,
+     "7975cb9d-d37e-44f8-9614-86d2ad453c35",
+     "Chainer's Edict"
+    ],
+    [
+     4,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     2,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "c733873e-77db-471f-8061-139db24f7e7c",
+     "Cephalid Coliseum"
+    ],
+    [
+     4,
+     "4869a530-757f-4364-8d8e-4dc8001f433c",
+     "Darkwater Catacombs"
+    ],
+    [
+     4,
+     "6a40823f-130c-4416-a987-75e205d3e1dd",
+     "Salt Marsh"
+    ],
+    [
+     2,
+     "bc2906cd-9e0c-4aa8-b656-fb1045d810ac",
+     "Sulfur Vent"
+    ],
+    [
+     4,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
+     "Coffin Purge"
+    ],
+    [
+     1,
+     "76347258-71d5-4874-adde-ff7aa932b808",
+     "Disrupt"
+    ],
+    [
+     1,
+     "561aed01-322b-4699-b7b0-f4416075aa9b",
+     "Divert"
+    ],
+    [
+     4,
+     "dc8210b4-8e17-4156-994b-e95e215e3e34",
+     "Engineered Plague"
+    ],
+    [
+     1,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     1,
+     "e02e7239-304b-4755-b913-bb65bc693e86",
+     "Ghastly Demise"
+    ],
+    [
+     1,
+     "48207d1c-448a-4e1b-974a-642dfea75933",
+     "Mana Short"
+    ],
+    [
+     1,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     1,
+     "4b6aa5e2-b539-46cd-804b-cd9e996a9456",
+     "Psychotic Haze"
+    ],
+    [
+     1,
+     "1579bf86-4400-4467-88e8-1c5ba1209804",
+     "Recoil"
+    ],
+    [
+     1,
+     "6f7ef1d1-c441-41ba-b7d6-6b7727ffcf04",
+     "Repulse"
+    ],
+    [
+     1,
+     "64418e1f-4fb1-4029-a31e-135b2d2c0ab9",
+     "Slay"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_World_Championships/Standard_decks#Dave_Humpherys",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Sim Han How",
+   "placing": 5,
+   "archetype": "Squirrel Opposition",
+   "format": "Standard decks",
+   "title": "Sim Han How's Squirrel Opposition deck",
+   "main": [
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     3,
+     "b215196a-3716-451f-bdbd-d16c05ace5b4",
+     "Flametongue Kavu"
+    ],
+    [
+     3,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "67362406-b1ca-49e2-800d-9050bfe8742a",
+     "Merfolk Looter"
+    ],
+    [
+     3,
+     "9bb8c54b-1228-4b7c-8651-52cb5b0f6e72",
+     "Phantom Centaur"
+    ],
+    [
+     4,
+     "e9441ab3-7a17-4f9b-a873-e5e82f6e9690",
+     "Wild Mongrel"
+    ],
+    [
+     4,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     3,
+     "ae92942b-919c-4ea9-b693-85fcef765d5a",
+     "Fire // Ice"
+    ],
+    [
+     3,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     4,
+     "bf0b252d-1295-44e4-bac3-113b5732a2a9",
+     "Opposition"
+    ],
+    [
+     3,
+     "2d584333-b25e-4291-a2c9-80c6d9f8732a",
+     "Squirrel Nest"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "bd912666-f37f-4767-af6f-9e6d0fcccacf",
+     "Karplusan Forest"
+    ],
+    [
+     2,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b215196a-3716-451f-bdbd-d16c05ace5b4",
+     "Flametongue Kavu"
+    ],
+    [
+     3,
+     "5115eb6b-efae-4561-912a-f7909cc75775",
+     "Gainsay"
+    ],
+    [
+     3,
+     "938f48a9-766e-41d3-a425-9c3a6adf675b",
+     "Quiet Speculation"
+    ],
+    [
+     2,
+     "4620bfa8-7198-44ae-a162-51a19ca0f555",
+     "Ray of Revelation"
+    ],
+    [
+     4,
+     "b8b9e6fd-b3ed-4fbc-8753-74018fa33caa",
+     "Roar of the Wurm"
+    ],
+    [
+     2,
+     "128e201a-f520-4917-a1a4-2f3836f1f92d",
+     "Simoon"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_World_Championships/Standard_decks#Sim_Han_How",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Sim Han How",
+   "placing": 5,
+   "archetype": "Mono Black Control",
+   "format": "Block decks",
+   "title": "Sim Han How's Mono Black Control deck",
+   "main": [
+    [
+     2,
+     "693ddb18-00d2-4784-90a0-701a64195034",
+     "Laquatus's Champion"
+    ],
+    [
+     4,
+     "40d02b8c-fb0e-4607-855f-49fbcec2e209",
+     "Nantuko Shade"
+    ],
+    [
+     2,
+     "561c68d8-b727-48d8-a832-2e42d1345fac",
+     "Skeletal Scrying"
+    ],
+    [
+     4,
+     "7975cb9d-d37e-44f8-9614-86d2ad453c35",
+     "Chainer's Edict"
+    ],
+    [
+     4,
+     "14589b6b-1814-46f9-a364-83cc15dacac2",
+     "Diabolic Tutor"
+    ],
+    [
+     2,
+     "3abd345a-69a5-486e-ada9-dd1ca0decc28",
+     "Haunting Echoes"
+    ],
+    [
+     4,
+     "6791ec3c-c397-4087-8c8c-84d3797df415",
+     "Innocent Blood"
+    ],
+    [
+     3,
+     "86e64a29-6ed1-451b-a114-f74341322eeb",
+     "Mind Sludge"
+    ],
+    [
+     4,
+     "698e79ec-c2bc-4973-a095-f3c57b50e39c",
+     "Mutilate"
+    ],
+    [
+     4,
+     "c1972a20-5308-4ee4-b234-751b805d30e4",
+     "Rancid Earth"
+    ],
+    [
+     23,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "7358e164-5704-4e78-9b21-6a9bf2a968ce",
+     "Cabal Coffers"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9",
+     "Braids, Cabal Minion"
+    ],
+    [
+     3,
+     "018107d1-ebf7-4657-bc91-c8374af55cc5",
+     "Cabal Therapy"
+    ],
+    [
+     1,
+     "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
+     "Coffin Purge"
+    ],
+    [
+     3,
+     "5237a105-60c4-4597-b24e-84c12ce7b01f",
+     "Faceless Butcher"
+    ],
+    [
+     3,
+     "fb46b300-8a39-40d2-8bc7-31b90c822e22",
+     "Mesmeric Fiend"
+    ],
+    [
+     1,
+     "561c68d8-b727-48d8-a832-2e42d1345fac",
+     "Skeletal Scrying"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_World_Championships/Block_decks#Sim_Han_How",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "John Larkin",
+   "placing": 6,
+   "archetype": "Psychatog",
+   "format": "Standard decks",
+   "title": "John Larkin's Psychatog deck",
+   "main": [
+    [
+     4,
+     "57296ea3-3c0d-49b7-bc08-0d0d8414e9ad",
+     "Nightscape Familiar"
+    ],
+    [
+     4,
+     "d7c4da85-d1a5-4a27-812d-65d8ee1494dd",
+     "Psychatog"
+    ],
+    [
+     3,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     3,
+     "bdf80a55-b524-4d17-9be8-a0005403a0e7",
+     "Cunning Wish"
+    ],
+    [
+     4,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     3,
+     "896ea218-3019-47e4-b0a0-2487335872bb",
+     "Force Spike"
+    ],
+    [
+     2,
+     "bbfb3e4a-b389-4391-8141-13b68c0ef2e0",
+     "Memory Lapse"
+    ],
+    [
+     3,
+     "6f7ef1d1-c441-41ba-b7d6-6b7727ffcf04",
+     "Repulse"
+    ],
+    [
+     4,
+     "7975cb9d-d37e-44f8-9614-86d2ad453c35",
+     "Chainer's Edict"
+    ],
+    [
+     2,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ],
+    [
+     10,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "c733873e-77db-471f-8061-139db24f7e7c",
+     "Cephalid Coliseum"
+    ],
+    [
+     2,
+     "4869a530-757f-4364-8d8e-4dc8001f433c",
+     "Darkwater Catacombs"
+    ],
+    [
+     4,
+     "6a40823f-130c-4416-a987-75e205d3e1dd",
+     "Salt Marsh"
+    ],
+    [
+     4,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "054c00b4-c940-455a-ad88-b8aa35931ecf",
+     "Alter Reality"
+    ],
+    [
+     3,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     3,
+     "e02e7239-304b-4755-b913-bb65bc693e86",
+     "Ghastly Demise"
+    ],
+    [
+     1,
+     "633b541b-e37f-451a-be73-3398e61e0f75",
+     "Hibernation"
+    ],
+    [
+     1,
+     "48207d1c-448a-4e1b-974a-642dfea75933",
+     "Mana Short"
+    ],
+    [
+     1,
+     "1f544a9f-c238-4858-be19-d6cd7d023dcc",
+     "Opportunity"
+    ],
+    [
+     1,
+     "4b6aa5e2-b539-46cd-804b-cd9e996a9456",
+     "Psychotic Haze"
+    ],
+    [
+     1,
+     "1579bf86-4400-4467-88e8-1c5ba1209804",
+     "Recoil"
+    ],
+    [
+     1,
+     "b2faa8b6-e433-4171-9774-9170484530c4",
+     "Teferi's Response"
+    ],
+    [
+     1,
+     "6bcfe240-c165-49f2-a90a-be05c05498a1",
+     "Undermine"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_World_Championships/Standard_decks#John_Larkin",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "John Larkin",
+   "placing": 6,
+   "archetype": "UB Braids",
+   "format": "Block decks",
+   "title": "John Larkin's UB Braids deck",
+   "main": [
+    [
+     4,
+     "d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9",
+     "Braids, Cabal Minion"
+    ],
+    [
+     2,
+     "412294bf-a25f-47c2-8043-12eb3e142b9e",
+     "Cephalid Looter"
+    ],
+    [
+     4,
+     "5237a105-60c4-4597-b24e-84c12ce7b01f",
+     "Faceless Butcher"
+    ],
+    [
+     1,
+     "5261ba70-b641-461d-9d9f-fce17764ad67",
+     "Ichorid"
+    ],
+    [
+     4,
+     "fb46b300-8a39-40d2-8bc7-31b90c822e22",
+     "Mesmeric Fiend"
+    ],
+    [
+     4,
+     "40d02b8c-fb0e-4607-855f-49fbcec2e209",
+     "Nantuko Shade"
+    ],
+    [
+     4,
+     "3a6f886b-2043-47e9-9c0f-f7913a6fa67d",
+     "Shadowmage Infiltrator"
+    ],
+    [
+     4,
+     "1e33f39b-a61a-4a09-a541-16cc1bd53d02",
+     "Aether Burst"
+    ],
+    [
+     4,
+     "7975cb9d-d37e-44f8-9614-86d2ad453c35",
+     "Chainer's Edict"
+    ],
+    [
+     4,
+     "c1972a20-5308-4ee4-b234-751b805d30e4",
+     "Rancid Earth"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     14,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "4869a530-757f-4364-8d8e-4dc8001f433c",
+     "Darkwater Catacombs"
+    ],
+    [
+     4,
+     "0222414f-98b5-458a-a0fd-831a66cd8b07",
+     "Tainted Isle"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "018107d1-ebf7-4657-bc91-c8374af55cc5",
+     "Cabal Therapy"
+    ],
+    [
+     2,
+     "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
+     "Coffin Purge"
+    ],
+    [
+     2,
+     "5261ba70-b641-461d-9d9f-fce17764ad67",
+     "Ichorid"
+    ],
+    [
+     4,
+     "6791ec3c-c397-4087-8c8c-84d3797df415",
+     "Innocent Blood"
+    ],
+    [
+     2,
+     "a503d302-6b12-4d82-9ba6-73efbcb1b1a2",
+     "Persuasion"
+    ],
+    [
+     2,
+     "7807122e-917f-4a79-876e-d1c10f7a38ed",
+     "Shambling Swarm"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_World_Championships/Block_decks#John_Larkin",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Tuomas Kotiranta",
+   "placing": 7,
+   "archetype": "RUB Psychatog",
+   "format": "Standard decks",
+   "title": "Tuomas Kotiranta's RUB Psychatog deck",
+   "main": [
+    [
+     3,
+     "b215196a-3716-451f-bdbd-d16c05ace5b4",
+     "Flametongue Kavu"
+    ],
+    [
+     4,
+     "57296ea3-3c0d-49b7-bc08-0d0d8414e9ad",
+     "Nightscape Familiar"
+    ],
+    [
+     4,
+     "d7c4da85-d1a5-4a27-812d-65d8ee1494dd",
+     "Psychatog"
+    ],
+    [
+     4,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     4,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     3,
+     "ae92942b-919c-4ea9-b693-85fcef765d5a",
+     "Fire // Ice"
+    ],
+    [
+     2,
+     "6f7ef1d1-c441-41ba-b7d6-6b7727ffcf04",
+     "Repulse"
+    ],
+    [
+     4,
+     "13a884b5-8970-4d71-9082-a8b6c8db9a01",
+     "Burning Wish"
+    ],
+    [
+     2,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     2,
+     "dc8210b4-8e17-4156-994b-e95e215e3e34",
+     "Engineered Plague"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "4869a530-757f-4364-8d8e-4dc8001f433c",
+     "Darkwater Catacombs"
+    ],
+    [
+     4,
+     "6a40823f-130c-4416-a987-75e205d3e1dd",
+     "Salt Marsh"
+    ],
+    [
+     4,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     2,
+     "f5c38c01-4a40-469f-91a0-7479daf4e8e7",
+     "Sulfurous Springs"
+    ],
+    [
+     2,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     2,
+     "018129dd-f578-4fc9-b6f8-b13ed0c75a8d",
+     "Urborg Volcano"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "7975cb9d-d37e-44f8-9614-86d2ad453c35",
+     "Chainer's Edict"
+    ],
+    [
+     1,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "b215196a-3716-451f-bdbd-d16c05ace5b4",
+     "Flametongue Kavu"
+    ],
+    [
+     1,
+     "3abd345a-69a5-486e-ada9-dd1ca0decc28",
+     "Haunting Echoes"
+    ],
+    [
+     1,
+     "676c4cfa-f929-43aa-95cc-df81a596c2a2",
+     "Persecute"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "c1972a20-5308-4ee4-b234-751b805d30e4",
+     "Rancid Earth"
+    ],
+    [
+     1,
+     "6f7ef1d1-c441-41ba-b7d6-6b7727ffcf04",
+     "Repulse"
+    ],
+    [
+     1,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ],
+    [
+     1,
+     "fdb28fd3-70fb-43c3-b367-9cf0d2c46e06",
+     "Void"
+    ],
+    [
+     1,
+     "54748cb1-d92a-4212-ad76-417ee79b5ef1",
+     "Wash Out"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_World_Championships/Standard_decks#Tuomas_Kotiranta",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Tuomas Kotiranta",
+   "placing": 7,
+   "archetype": "WU Quiet Speculation",
+   "format": "Block decks",
+   "title": "Tuomas Kotiranta's WU Quiet Speculation deck",
+   "main": [
+    [
+     4,
+     "a07406b7-faa1-4ed3-ab84-314c40f3f7f1",
+     "Beloved Chaplain"
+    ],
+    [
+     3,
+     "3853ef6a-6771-4708-8ed5-d667f646de5a",
+     "Glory"
+    ],
+    [
+     3,
+     "115dabbd-1a09-4641-a428-92fcbfd82ae9",
+     "Patrol Hound"
+    ],
+    [
+     4,
+     "0477b923-9f32-4e7f-ac08-c715cca819a4",
+     "Spurnmage Advocate"
+    ],
+    [
+     2,
+     "a8d31e2f-7b2e-4135-8074-9e6ef778bd80",
+     "Suntail Hawk"
+    ],
+    [
+     4,
+     "5dfbcdb4-d2ad-477d-b37d-db4725410b27",
+     "Tireless Tribe"
+    ],
+    [
+     2,
+     "30062dd0-c049-4872-8011-8b4810a3fa26",
+     "Envelop"
+    ],
+    [
+     1,
+     "8e414ad6-ba19-44a1-a291-2e420734a6dd",
+     "Prismatic Strands"
+    ],
+    [
+     4,
+     "e73131cd-b454-405b-9539-9d777e232b9e",
+     "Battle Screech"
+    ],
+    [
+     1,
+     "c6b26c1f-121f-4b7c-921e-429b623ca934",
+     "Breakthrough"
+    ],
+    [
+     2,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     3,
+     "938f48a9-766e-41d3-a425-9c3a6adf675b",
+     "Quiet Speculation"
+    ],
+    [
+     4,
+     "92bd7fe2-bb70-40fb-984b-26e461347c56",
+     "Divine Sacrament"
+    ],
+    [
+     13,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "76f335d0-7f71-4b1a-b60d-73de954cbe2c",
+     "Skycloud Expanse"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     2,
+     "30062dd0-c049-4872-8011-8b4810a3fa26",
+     "Envelop"
+    ],
+    [
+     1,
+     "b4025136-3146-499a-8c17-ed9de548ab8d",
+     "Frantic Purification"
+    ],
+    [
+     3,
+     "8e414ad6-ba19-44a1-a291-2e420734a6dd",
+     "Prismatic Strands"
+    ],
+    [
+     1,
+     "1c838441-4713-49dd-97e6-4fb7155c36c8",
+     "Ray of Distortion"
+    ],
+    [
+     2,
+     "e6325604-cdce-4872-af03-e436631004de",
+     "Sphere of Truth"
+    ],
+    [
+     2,
+     "b4fbf91c-8eed-49d5-91fa-9ae1c03966b7",
+     "Stern Judge"
+    ],
+    [
+     1,
+     "55d01851-2669-4552-b580-088e445ac30c",
+     "Vengeful Dreams"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_World_Championships/Block_decks#Tuomas_Kotiranta_and_Tomi_Walamies",
+   "n_main": 60,
+   "n_side": 14,
+   "fidelity": "partial"
+  },
+  {
+   "player": "Ken Krouner",
+   "placing": 8,
+   "archetype": "Squirrel Opposition",
+   "format": "Standard decks",
+   "title": "Ken Krouner's deck",
+   "main": [
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     3,
+     "b215196a-3716-451f-bdbd-d16c05ace5b4",
+     "Flametongue Kavu"
+    ],
+    [
+     3,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "67362406-b1ca-49e2-800d-9050bfe8742a",
+     "Merfolk Looter"
+    ],
+    [
+     4,
+     "e9441ab3-7a17-4f9b-a873-e5e82f6e9690",
+     "Wild Mongrel"
+    ],
+    [
+     4,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     4,
+     "ae92942b-919c-4ea9-b693-85fcef765d5a",
+     "Fire // Ice"
+    ],
+    [
+     3,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     2,
+     "938f48a9-766e-41d3-a425-9c3a6adf675b",
+     "Quiet Speculation"
+    ],
+    [
+     2,
+     "b8b9e6fd-b3ed-4fbc-8753-74018fa33caa",
+     "Roar of the Wurm"
+    ],
+    [
+     4,
+     "bf0b252d-1295-44e4-bac3-113b5732a2a9",
+     "Opposition"
+    ],
+    [
+     2,
+     "2d584333-b25e-4291-a2c9-80c6d9f8732a",
+     "Squirrel Nest"
+    ]
+   ],
+   "side": [
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "bd912666-f37f-4767-af6f-9e6d0fcccacf",
+     "Karplusan Forest"
+    ],
+    [
+     2,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ],
+    [
+     1,
+     "b215196a-3716-451f-bdbd-d16c05ace5b4",
+     "Flametongue Kavu"
+    ],
+    [
+     3,
+     "5115eb6b-efae-4561-912a-f7909cc75775",
+     "Gainsay"
+    ],
+    [
+     2,
+     "e69252a6-8c27-4af9-8cbe-11eb416a6a46",
+     "Krosan Reclamation"
+    ],
+    [
+     2,
+     "9bb8c54b-1228-4b7c-8651-52cb5b0f6e72",
+     "Phantom Centaur"
+    ],
+    [
+     2,
+     "4620bfa8-7198-44ae-a162-51a19ca0f555",
+     "Ray of Revelation"
+    ],
+    [
+     1,
+     "128e201a-f520-4917-a1a4-2f3836f1f92d",
+     "Simoon"
+    ],
+    [
+     2,
+     "0004ebd0-dfd6-4276-b4a6-de0003e94237",
+     "Static Orb"
+    ],
+    [
+     2,
+     "0be10525-09dc-4970-b495-2db7d4d3c3e7",
+     "Unnatural Selection"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_World_Championships/Standard_decks#Ken_Krouner",
+   "n_main": 39,
+   "n_side": 36,
+   "fidelity": "partial"
+  },
+  {
+   "player": "Ken Krouner",
+   "placing": 8,
+   "archetype": "Grizzly Speculation",
+   "format": "Block decks",
+   "title": "Ken Krouner's Grizzly Speculation deck",
+   "main": [
+    [
+     4,
+     "96cf3320-c730-4618-8768-28a179f4d9c0",
+     "Werebear"
+    ],
+    [
+     4,
+     "e9441ab3-7a17-4f9b-a873-e5e82f6e9690",
+     "Wild Mongrel"
+    ],
+    [
+     3,
+     "232284f7-c623-4895-9ab9-8b1a39926830",
+     "Wonder"
+    ],
+    [
+     3,
+     "30062dd0-c049-4872-8011-8b4810a3fa26",
+     "Envelop"
+    ],
+    [
+     4,
+     "e8d5f31c-7abf-4fbb-977e-8353a97daf7a",
+     "Mental Note"
+    ],
+    [
+     4,
+     "32e9aa23-fc0a-4b82-82f9-1659c304428c",
+     "Careful Study"
+    ],
+    [
+     1,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     3,
+     "f3073e4f-ca7e-4fde-88a4-bd7b6ebfbc8c",
+     "Grizzly Fate"
+    ],
+    [
+     3,
+     "938f48a9-766e-41d3-a425-9c3a6adf675b",
+     "Quiet Speculation"
+    ],
+    [
+     4,
+     "b8b9e6fd-b3ed-4fbc-8753-74018fa33caa",
+     "Roar of the Wurm"
+    ],
+    [
+     1,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ],
+    [
+     3,
+     "d32f7af3-b371-4883-b619-5a569767ff89",
+     "Catalyst Stone"
+    ],
+    [
+     12,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     11,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "1e33f39b-a61a-4a09-a541-16cc1bd53d02",
+     "Aether Burst"
+    ],
+    [
+     2,
+     "7e481e22-4122-4259-8978-4727eb307195",
+     "Bearscape"
+    ],
+    [
+     2,
+     "e69252a6-8c27-4af9-8cbe-11eb416a6a46",
+     "Krosan Reclamation"
+    ],
+    [
+     2,
+     "b6d22228-a45e-4296-9ae2-1649e04b1c53",
+     "Moment's Peace"
+    ],
+    [
+     4,
+     "9bb8c54b-1228-4b7c-8651-52cb5b0f6e72",
+     "Phantom Centaur"
+    ],
+    [
+     1,
+     "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
+     "Upheaval"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2002_World_Championships/Block_decks#Ken_Krouner",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [
+  "Victor van den Broek",
+  "Amiel Tenenbaum",
+  "Raphael Levy",
+  "Edward Ross",
+  "Gary Campbell",
+  "Brian Kibler",
+  "Sylvain Lauriol",
+  "Li Cheuk Yin",
+  "Weng Chen-Yu",
+  "Dave Humpherys",
+  "Dario Minieri",
+  "Jeroen Remie",
+  "Amiel Tenenbaum",
+  "Leonardo Uzcategui",
+  "Gary Wise",
+  "Zhou Yujian",
+  "Arvi Limpadanai"
+ ],
+ "unresolved": [],
+ "fuzzy": {
+  "Setons Scout": "Seton's Scout"
+ }
+}

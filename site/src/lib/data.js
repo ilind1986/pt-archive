@@ -22,6 +22,8 @@ export function loadEvent(id) {
 
 // The legal card pool of one event: shared card table (loaded once) + the event's usage numbers.
 const IMG = 'https://cards.scryfall.io/normal/front/';
+// Scryfall image URL from a dashless card id: front/<c0>/<c1>/<uuid>.jpg
+const imgUrl = (h) => h ? `${IMG}${h[0]}/${h[1]}/${h.slice(0, 8)}-${h.slice(8, 12)}-${h.slice(12, 16)}-${h.slice(16, 20)}-${h.slice(20)}.jpg` : null;
 let poolCardsPromise;
 const poolCache = new Map();
 const json = (url) => fetch(url).then((r) => {
@@ -35,9 +37,9 @@ export function loadPool(id) {
     poolCache.set(id, Promise.all([poolCardsPromise, json(`./data/pools/${encodeURIComponent(id)}.json`)]).then(([pc, pf]) =>
       pf.parts.map((part) => ({
         ...part,
-        cards: part.cards.map(([i, s, main, side, copies]) => {
-          const [oid, n, m, cmc, t, col, img] = pc[i];
-          return { oid, n, m, cmc, t, col, img: img ? IMG + img : null, set: part.sets[s], main, side, copies, played: main + side > 0 };
+        cards: part.cards.map(([i, s, main = 0, side = 0, copies = 0]) => {
+          const [n, m, cmc, t, col, img] = pc[i];
+          return { key: i, n, m, cmc, t, col, img: imgUrl(img), set: part.sets[s], main, side, copies, played: main + side > 0 };
         }),
       }))
     ));
@@ -45,7 +47,23 @@ export function loadPool(id) {
   return poolCache.get(id);
 }
 
+let textPromise;
+export function loadCardText() {
+  textPromise ??= json('./data/cards-text.json');
+  return textPromise;
+}
+
 function prepare(ix) {
+  // cards arrive as rows; decks refer to cards by row position
+  const rows = ix.cards;
+  ix.cards = {};
+  for (const [oid, n, m, c, t, pt, col, img, first] of rows) {
+    ix.cards[oid] = { n, m, c, t, pt, col: col.split(''), img: img ? IMG + img : null, first };
+  }
+  for (const d of ix.decks) {
+    d.c = d.c.map((i) => rows[i][0]);
+    d.s = d.s.map((i) => rows[i][0]);
+  }
   ix.eventById = Object.fromEntries(ix.events.map((e) => [e.id, e]));
   ix.playerById = Object.fromEntries(ix.players.map((p) => [p.id, p]));
   ix.oidByName = Object.fromEntries(Object.entries(ix.cards).map(([k, c]) => [c.n, k]));
@@ -60,7 +78,7 @@ function prepare(ix) {
 }
 
 export const FAMILIES = ['aggro', 'tempo', 'midrange', 'control', 'combo', 'prison'];
-export const TYPES = { standard: 'Standard', extended: 'Extended', block: 'Block', limited: 'Limited', vintage: 'Vintage' };
+export const TYPES = { standard: 'Standard', extended: 'Extended', modern: 'Modern', pioneer: 'Pioneer', legacy: 'Legacy', vintage: 'Vintage', block: 'Block', limited: 'Limited', arena: 'Arena' };
 
 export const fmtDate = (iso) =>
   new Date(iso + 'T12:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });

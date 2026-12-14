@@ -4,11 +4,13 @@
 set -e
 cd "$(dirname "$0")"
 OFF=""; [ "$1" = "--offline" ] && OFF="--offline" && shift
-FROM=${1:-1996}; TO=${2:-2000}
+FROM=${1:-1996}; TO=${2:-2028}
 python3 -I scripts/fetch_scryfall.py $OFF
 python3 -I scripts/parse_events.py > /dev/null
 python3 -I scripts/parse_bans.py
+python3 -I scripts/auto_formats.py
 python3 -I scripts/parse_decks.py "$FROM" "$TO"
+python3 -I scripts/fetch_mtgtop8.py $OFF "$FROM" "$TO"
 python3 -I scripts/build_players.py
 python3 -I scripts/build_brackets.py "$FROM" "$TO"
 python3 -I scripts/build_pools.py "$FROM" "$TO"

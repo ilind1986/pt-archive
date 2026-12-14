@@ -1,0 +1,1888 @@
+{
+ "event_id": "2008-pt-kuala-lumpur",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Jon Finkel"
+  },
+  {
+   "place": 2,
+   "player": "Mario Pascoli"
+  },
+  {
+   "place": 3,
+   "player": "Marcio Carvalho"
+  },
+  {
+   "place": 4,
+   "player": "Ming Xu"
+  },
+  {
+   "place": 5,
+   "player": "Guillaume Wafo-Tapa"
+  },
+  {
+   "place": 6,
+   "player": "Mike Hron"
+  },
+  {
+   "place": 7,
+   "player": "Joel Calafell"
+  },
+  {
+   "place": 8,
+   "player": "Nicolai Herzog"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Jon Finkel",
+   "placing": 1,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Kuala Lumpur 2008: White / Blue",
+   "main": [
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     11,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "767c1f97-03de-474d-9112-e7521ba3b3f3",
+     "Avian Changeling"
+    ],
+    [
+     2,
+     "42adcc63-cfb0-4b62-b8e1-dda01189652a",
+     "Cenn's Heir"
+    ],
+    [
+     1,
+     "546f037b-aea8-4c7a-9b66-373f1be0bac6",
+     "Goldmeadow Harrier"
+    ],
+    [
+     1,
+     "1aff8653-12c5-4549-915f-ac2fd6dfd43b",
+     "Goldmeadow Stalwart"
+    ],
+    [
+     1,
+     "4ca5d2c7-621b-4d5e-9bf4-ff3ae271ba44",
+     "Kinsbaile Balloonist"
+    ],
+    [
+     4,
+     "6b142a4a-769b-4e1b-aae6-ba6e11f35836",
+     "Kinsbaile Skirmisher"
+    ],
+    [
+     2,
+     "6034e7c1-b3ec-4927-b517-f8e3ca87252e",
+     "Kithkin Greatheart"
+    ],
+    [
+     1,
+     "a3d68848-e8cc-497c-951b-e7111f6d5142",
+     "Kithkin Harbinger"
+    ],
+    [
+     1,
+     "f69e9629-a7f7-4241-bf0c-c8def7d19d66",
+     "Kithkin Zephyrnaut"
+    ],
+    [
+     1,
+     "6beaeec2-b4e9-4904-b817-c0118549d4a9",
+     "Mosquito Guard"
+    ],
+    [
+     1,
+     "24d0f5e7-0d9e-4b76-900e-a7274e80312d",
+     "Mulldrifter"
+    ],
+    [
+     1,
+     "83cf4235-eb4e-4c55-839a-f2740d41ed5e",
+     "Pestermite"
+    ],
+    [
+     1,
+     "b6801429-3995-4571-92f9-ef211675c5d5",
+     "Preeminent Captain"
+    ],
+    [
+     1,
+     "b5905ef3-6565-462f-a015-2bb5b5b09eff",
+     "Wizened Cenn"
+    ],
+    [
+     1,
+     "690acf56-8af4-4e96-a3a7-c8bbfe524d24",
+     "Coordinated Barrage"
+    ],
+    [
+     1,
+     "9d8fe3f8-5027-4f9e-999e-e277caa96478",
+     "Disperse"
+    ],
+    [
+     1,
+     "ac6c5852-71c7-4f19-8c87-ccb345052862",
+     "Distant Melody"
+    ],
+    [
+     1,
+     "76aea8c6-3bab-45e9-afb4-65e5597bb2fa",
+     "Surge of Thoughtweft"
+    ],
+    [
+     1,
+     "42989c6d-75d9-4ddd-bb9f-f18c0eb005fe",
+     "Weight of Conscience"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "a06c7c1a-8534-40fb-8bb8-59f8f2530567",
+     "Battle Mastery"
+    ],
+    [
+     1,
+     "8d038c81-b43f-4721-abda-5dacfc194ed3",
+     "Burrenton Shield-Bearers"
+    ],
+    [
+     1,
+     "ab3f4455-7329-4145-b9c4-93eef38bf327",
+     "Caterwauling Boggart"
+    ],
+    [
+     1,
+     "229b1e23-8e91-46e8-b0c3-1c5b2c9411da",
+     "Entangling Trap"
+    ],
+    [
+     2,
+     "8c07878f-348c-4fd9-955f-87e975ed61fa",
+     "Exiled Boggart"
+    ],
+    [
+     1,
+     "2445e58b-87ed-4ab2-8209-a5e1f566fba7",
+     "Giant Harbinger"
+    ],
+    [
+     1,
+     "76cef1af-ff7e-4eab-9be6-81ba6049d222",
+     "Graceful Reprieve"
+    ],
+    [
+     1,
+     "a56b3434-7478-4704-b04b-92f32a1bc462",
+     "Hillcomber Giant"
+    ],
+    [
+     1,
+     "a138ca33-6ea4-468e-9cfb-c908ee62c516",
+     "Ink Dissolver"
+    ],
+    [
+     1,
+     "7bc4a0a0-f06e-4074-95a8-67a5d8fdfef9",
+     "Latchkey Faerie"
+    ],
+    [
+     1,
+     "bdec1d22-2f89-424b-b48f-46c9158943af",
+     "Paperfin Rascal"
+    ],
+    [
+     2,
+     "02090581-61aa-4348-ad57-451be8ee91c2",
+     "Ponder"
+    ],
+    [
+     1,
+     "593b229b-579b-4052-8a00-dac787b149b1",
+     "Quill-Slinger Boggart"
+    ],
+    [
+     1,
+     "574abab1-a722-45f5-a210-c1d4442a278a",
+     "Seething Pathblazer"
+    ],
+    [
+     1,
+     "8b3c4a6c-44ac-4718-ac1e-9d503523e89d",
+     "Shinewend"
+    ],
+    [
+     1,
+     "e868028f-4c6f-43d1-9cc6-6f3ce2df2ec3",
+     "Stingmoggie"
+    ],
+    [
+     1,
+     "b8780f7b-3093-4509-9cb9-afa9c5f218fa",
+     "Stomping Slabs"
+    ],
+    [
+     1,
+     "00909d51-3da8-41eb-a535-0c325fedc59f",
+     "Summon the School"
+    ],
+    [
+     1,
+     "10cdb0af-a206-4eec-ba9b-634f6ec583d8",
+     "Wellgabber Apothecary"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9226&d=252920&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Mario Pascoli",
+   "placing": 2,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Kuala Lumpur 2008: Black / Red",
+   "main": [
+    [
+     1,
+     "245469ff-72b6-4846-8a82-a1d29f4d09bb",
+     "Auntie's Hovel"
+    ],
+    [
+     11,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     5,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "04120095-74a5-4284-bfba-aeb0b509dc84",
+     "Brighthearth Banneret"
+    ],
+    [
+     1,
+     "6a3dee57-9912-4c51-872e-2ec47acdaf52",
+     "Changeling Berserker"
+    ],
+    [
+     2,
+     "65c1cac7-87d1-4687-86ba-f7c63c4f8549",
+     "Fire-Belly Changeling"
+    ],
+    [
+     1,
+     "d6585e30-4ca0-4701-b274-b24f3508dd97",
+     "Flamekin Harbinger"
+    ],
+    [
+     1,
+     "6875839a-9815-4ed2-adcf-b4d097c9bafd",
+     "Goatnapper"
+    ],
+    [
+     1,
+     "699812af-4dba-49dc-987d-67e472a68971",
+     "Inner-Flame Acolyte"
+    ],
+    [
+     2,
+     "574abab1-a722-45f5-a210-c1d4442a278a",
+     "Seething Pathblazer"
+    ],
+    [
+     1,
+     "7ea8426a-3b66-4fd0-9863-2b68d379671f",
+     "Soulbright Flamekin"
+    ],
+    [
+     2,
+     "0391691f-6708-481a-93a5-6677e6fa2ff3",
+     "Sunflare Shaman"
+    ],
+    [
+     1,
+     "eb812ea7-3301-4774-86a2-64c4ed6766fc",
+     "Thundercloud Shaman"
+    ],
+    [
+     1,
+     "b6ddb093-1fff-4648-b7a1-141a3875599c",
+     "War-Spike Changeling"
+    ],
+    [
+     1,
+     "f4da7a43-e9d5-47ea-b2f0-3cf55a156f4a",
+     "Chandra Nalaar"
+    ],
+    [
+     1,
+     "9f3e1eef-31db-4e1a-b5a9-ac835f6a3eab",
+     "Eyeblight's Ending"
+    ],
+    [
+     1,
+     "398d57bb-4653-4652-aa42-7cea4317be0a",
+     "Lash Out"
+    ],
+    [
+     1,
+     "d9dfdbbb-75b3-43d3-8ed6-371cb98a0124",
+     "Makeshift Mannequin"
+    ],
+    [
+     1,
+     "071733a2-6dc6-4b6e-8ed6-a130d14657fd",
+     "Peppersmoke"
+    ],
+    [
+     1,
+     "b420e429-9dec-4993-a45f-3458795e5cbe",
+     "Release the Ants"
+    ],
+    [
+     1,
+     "3d19ab38-fb32-4f2b-b68c-28db4a6864c6",
+     "Shard Volley"
+    ],
+    [
+     1,
+     "f07b821c-bbc1-4def-b009-6c03689478d0",
+     "Tarfire"
+    ],
+    [
+     1,
+     "bf6ea336-6a4d-4653-acdd-f09af0b9f0e3",
+     "Violet Pall"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "c95e75fb-2bf2-431c-b7ca-d84236bffe5c",
+     "Adder-Staff Boggart"
+    ],
+    [
+     1,
+     "c5355c5e-d07d-48ca-90c5-98edcab1a3c7",
+     "Axegrinder Giant"
+    ],
+    [
+     1,
+     "37165859-87bc-4d44-95a2-39051ab20a14",
+     "Blind-Spot Giant"
+    ],
+    [
+     1,
+     "c48ce36d-46c3-4432-8711-1b10f12efc90",
+     "Bog Hoodlums"
+    ],
+    [
+     1,
+     "030e9e3e-ce78-4c3b-bd83-969c07c70459",
+     "Boggart Birth Rite"
+    ],
+    [
+     1,
+     "f5e2da6c-35fa-4f46-bfae-8ac8907c8300",
+     "Boggart Mob"
+    ],
+    [
+     1,
+     "997d2f38-5a50-451e-bd48-e36dcb24d967",
+     "Boggart Shenanigans"
+    ],
+    [
+     1,
+     "e52d8e5c-59cf-48bb-80f7-f7996c8a81bc",
+     "Boggart Sprite-Chaser"
+    ],
+    [
+     1,
+     "3a869ec0-c3ea-49a8-8586-d7e54e62a734",
+     "Daily Regimen"
+    ],
+    [
+     1,
+     "602b30a0-ecf3-4639-a512-ee020675e432",
+     "Facevaulter"
+    ],
+    [
+     1,
+     "0f7f841a-1913-4396-9c94-bbd49dfdb9d1",
+     "Festercreep"
+    ],
+    [
+     1,
+     "9e3dd85c-ba19-4d22-9f90-252676f3cffa",
+     "Flamekin Brawler"
+    ],
+    [
+     1,
+     "5c0c3f08-4f65-4b04-8bfc-1532160f3e28",
+     "Hornet Harasser"
+    ],
+    [
+     1,
+     "e7c3bd74-959c-4b07-b13d-30fe0f0ede2a",
+     "Hostile Realm"
+    ],
+    [
+     1,
+     "a21e773e-1f23-42af-a1bf-b92c84b7436e",
+     "Kithkin Mourncaller"
+    ],
+    [
+     1,
+     "61324e37-4b79-4325-bf46-621b4270afe2",
+     "Leaf Gilder"
+    ],
+    [
+     2,
+     "da404c9c-3fb0-418c-947f-f42d6aff6899",
+     "Nath's Buffoon"
+    ],
+    [
+     1,
+     "b72cedc2-73b3-4e7f-8b58-8db532a69f6e",
+     "Oona's Blackguard"
+    ],
+    [
+     1,
+     "02d69413-e040-46b1-8f58-69bde666329d",
+     "Walker of the Grove"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9226&d=252921&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 20,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Marcio Carvalho",
+   "placing": 3,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Kuala Lumpur 2008: Green / Black / Splash White",
+   "main": [
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "85573a3d-2993-491a-8f8d-bbdb844fa84e",
+     "Gilt-Leaf Palace"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     5,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "39d60cd8-bebc-407d-b361-8e49e70e339a",
+     "Black Poplar Shaman"
+    ],
+    [
+     1,
+     "e3d4dd61-d646-449c-84f4-0ff927ca6b0a",
+     "Bog-Strider Ash"
+    ],
+    [
+     1,
+     "b84dedfd-4020-444f-ac5a-54c65c0d0378",
+     "Bosk Banneret"
+    ],
+    [
+     1,
+     "be455184-c57d-4504-8c34-3be42bc3f04b",
+     "Bramblewood Paragon"
+    ],
+    [
+     1,
+     "fcc7dd32-2198-446c-9144-e50d56ef53ed",
+     "Briarhorn"
+    ],
+    [
+     1,
+     "63c52071-e3a7-4236-9dcb-e5ea68240dc2",
+     "Cloudcrown Oak"
+    ],
+    [
+     1,
+     "28ddc23c-5b0b-4747-9a33-6845acf27bec",
+     "Elvish Harbinger"
+    ],
+    [
+     1,
+     "cf319bc8-2aed-4c2c-8ae0-b669d2cf613e",
+     "Everbark Shaman"
+    ],
+    [
+     1,
+     "27d6b1fb-ce53-45d6-a601-9f5b9ee7ab2f",
+     "Guardian of Cloverdell"
+    ],
+    [
+     1,
+     "9416fd24-15a2-46d0-8b5f-55f5e7b65465",
+     "Leaf-Crowned Elder"
+    ],
+    [
+     1,
+     "135e6545-4ec5-4136-9019-3fda92052b7a",
+     "Lys Alana Bowmaster"
+    ],
+    [
+     1,
+     "7ff007cb-c994-4643-a6d4-c58e030514e1",
+     "Seedguide Ash"
+    ],
+    [
+     1,
+     "b9d388ca-1a63-4a11-bf33-9f7b87305a52",
+     "Skeletal Changeling"
+    ],
+    [
+     1,
+     "942eefa3-6775-428b-84aa-48c3bd78d3b8",
+     "Thorntooth Witch"
+    ],
+    [
+     1,
+     "98c387bd-c9ba-464a-8380-839a5604a37f",
+     "Treefolk Harbinger"
+    ],
+    [
+     2,
+     "40e8ade9-9cec-4983-ab11-d9e6278fb29f",
+     "Weed-Pruner Poplar"
+    ],
+    [
+     1,
+     "cf14d4e5-5965-45ad-97f7-26facf2884b5",
+     "Fertile Ground"
+    ],
+    [
+     1,
+     "81641cf1-2dcf-4cd3-ab92-7f5e8e20cb84",
+     "Fistful of Force"
+    ],
+    [
+     1,
+     "e5a06062-0513-48af-b92a-420ebbeb1695",
+     "Gilt-Leaf Ambush"
+    ],
+    [
+     1,
+     "d6911456-42cb-4b23-a560-dc98784530f5",
+     "Nameless Inversion"
+    ],
+    [
+     2,
+     "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
+     "Oblivion Ring"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "049d2e18-8fa9-44d9-8618-f675592cb624",
+     "Deglamer"
+    ],
+    [
+     1,
+     "6e9fe674-44c8-4ab4-a0ef-ae71d65bbcc0",
+     "Elvish Branchbender"
+    ],
+    [
+     1,
+     "21017dc0-9b79-48b8-8eae-561abfad31d5",
+     "Elvish Eulogist"
+    ],
+    [
+     2,
+     "299765d8-72b9-4ada-a607-efb36aa0f5db",
+     "Final-Sting Faerie"
+    ],
+    [
+     1,
+     "eab27405-f590-40b7-ad7c-0e6c52410c0a",
+     "Gilt-Leaf Seer"
+    ],
+    [
+     1,
+     "5c0c3f08-4f65-4b04-8bfc-1532160f3e28",
+     "Hornet Harasser"
+    ],
+    [
+     1,
+     "d4870995-f434-4985-a921-1dc9556cee41",
+     "Moonglove Winnower"
+    ],
+    [
+     2,
+     "2445fb97-a9c9-4078-8a8e-64b8c3951c4a",
+     "Nath's Elite"
+    ],
+    [
+     1,
+     "fd7b0b56-2f55-4933-bedc-e7711dbdd556",
+     "Nightshade Schemers"
+    ],
+    [
+     1,
+     "c637fedc-b7b9-4da8-bab4-0488e7c1fac1",
+     "Noggin Whack"
+    ],
+    [
+     1,
+     "819351c6-b0d6-42dc-9bd9-d1a3851aad7c",
+     "Oaken Brawler"
+    ],
+    [
+     1,
+     "5cafdf77-5500-4471-a848-89863eea2a35",
+     "Oakgnarl Warrior"
+    ],
+    [
+     1,
+     "9c966ba3-3408-4bdd-a4cf-97c9183e1115",
+     "Pulling Teeth"
+    ],
+    [
+     1,
+     "1c169307-71f5-4679-8b5a-d60c1109b9db",
+     "Runed Stalactite"
+    ],
+    [
+     1,
+     "bae49475-fe01-400b-8959-f0dde959577c",
+     "Shimmering Grotto"
+    ],
+    [
+     1,
+     "0d09049a-6786-4b69-b448-35efaa926a71",
+     "Soaring Hope"
+    ],
+    [
+     1,
+     "9b3b81cf-f020-4e1e-95c7-db44ca153dc1",
+     "Spring Cleaning"
+    ],
+    [
+     1,
+     "e868028f-4c6f-43d1-9cc6-6f3ce2df2ec3",
+     "Stingmoggie"
+    ],
+    [
+     1,
+     "41618227-a1c9-41e2-b567-7dfb493974c4",
+     "Winnower Patrol"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9226&d=252927&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ming Xu",
+   "placing": 4,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Kuala Lumpur 2008: White / Blue",
+   "main": [
+    [
+     11,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     5,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "3e0be003-4f42-4917-b85d-46baf2afd734",
+     "Aethersnipe"
+    ],
+    [
+     2,
+     "68865793-daeb-4c55-80cb-12853f9f96c4",
+     "Amoeboid Changeling"
+    ],
+    [
+     1,
+     "fc893d4a-debd-4df0-ae83-d3ebd2f0fefe",
+     "Changeling Hero"
+    ],
+    [
+     1,
+     "b301b371-e99e-43cc-af7f-dbd7b2abe5f8",
+     "Deeptread Merrow"
+    ],
+    [
+     2,
+     "a5ce3fb6-9c70-4433-a079-467c911bfd4d",
+     "Drowner of Secrets"
+    ],
+    [
+     1,
+     "3d3e6dc0-2aed-4afa-bfa9-59d04ade9bee",
+     "Ethereal Whiskergill"
+    ],
+    [
+     1,
+     "7bc4a0a0-f06e-4074-95a8-67a5d8fdfef9",
+     "Latchkey Faerie"
+    ],
+    [
+     2,
+     "bdec1d22-2f89-424b-b48f-46c9158943af",
+     "Paperfin Rascal"
+    ],
+    [
+     1,
+     "f53da056-97be-41ad-8cfc-0d92e17dcd7b",
+     "Sage of Fables"
+    ],
+    [
+     1,
+     "7ef67bae-4af3-47b9-95d2-08f3c5a0b39d",
+     "Stonybrook Schoolmaster"
+    ],
+    [
+     1,
+     "61251125-1379-43e9-8fb1-ce03ca399083",
+     "Streambed Aquitects"
+    ],
+    [
+     1,
+     "3eec0ca6-e461-4583-9989-e4f6b15a53f8",
+     "Tideshaper Mystic"
+    ],
+    [
+     1,
+     "dfb5f660-fd8b-4b7b-934c-6a71cd182f15",
+     "Ajani Goldmane"
+    ],
+    [
+     1,
+     "d02befcb-3e2c-4cfe-a913-9bb648e5bb2c",
+     "Aquitect's Will"
+    ],
+    [
+     1,
+     "4a3fba0c-50b1-4139-834e-c8fc8e1315bb",
+     "Broken Ambitions"
+    ],
+    [
+     1,
+     "73ca14bb-0586-4716-8d4c-738a93950ed5",
+     "Cloak and Dagger"
+    ],
+    [
+     1,
+     "690acf56-8af4-4e96-a3a7-c8bbfe524d24",
+     "Coordinated Barrage"
+    ],
+    [
+     1,
+     "9d8fe3f8-5027-4f9e-999e-e277caa96478",
+     "Disperse"
+    ],
+    [
+     1,
+     "61ad3299-474a-400f-a1c1-b86024aca3e8",
+     "Knowledge Exploitation"
+    ],
+    [
+     1,
+     "b8ad4276-759d-4d22-a47e-bd27edb34bff",
+     "Neck Snap"
+    ],
+    [
+     1,
+     "374f550a-a761-4994-a4aa-b05a2ec415de",
+     "Sage's Dousing"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "70bb275b-3458-4690-a50f-b231fbf0bccb",
+     "Burrenton Forge-Tender"
+    ],
+    [
+     1,
+     "a7a47969-b29a-4f99-9500-29c59af43c48",
+     "Ego Erasure"
+    ],
+    [
+     1,
+     "cf319bc8-2aed-4c2c-8ae0-b669d2cf613e",
+     "Everbark Shaman"
+    ],
+    [
+     1,
+     "5c5d1a62-3b83-4812-82bb-d95b39b990b4",
+     "Faerie Tauntings"
+    ],
+    [
+     1,
+     "eab27405-f590-40b7-ad7c-0e6c52410c0a",
+     "Gilt-Leaf Seer"
+    ],
+    [
+     1,
+     "6875839a-9815-4ed2-adcf-b4d097c9bafd",
+     "Goatnapper"
+    ],
+    [
+     1,
+     "cc65a99f-ac7f-4ded-bb00-a5daf51e4bcd",
+     "Heal the Scars"
+    ],
+    [
+     1,
+     "5c80d39e-f3af-4d24-bca0-19f0bd0f5082",
+     "Heat Shimmer"
+    ],
+    [
+     1,
+     "e7c3bd74-959c-4b07-b13d-30fe0f0ede2a",
+     "Hostile Realm"
+    ],
+    [
+     1,
+     "4d165c0f-3e40-45ad-92a1-53b13c07b34d",
+     "Knucklebone Witch"
+    ],
+    [
+     1,
+     "dac0dc4c-acf3-40de-b6b5-963ff4176d3a",
+     "Lairwatch Giant"
+    ],
+    [
+     1,
+     "1c2445b4-e8be-452c-950d-f42e549daf9a",
+     "Lunk Errant"
+    ],
+    [
+     1,
+     "79f8378a-fb50-4178-be53-b6926bc1cba5",
+     "Merrow Witsniper"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "fa110e05-6759-4eeb-96eb-9b7a8e4a94c3",
+     "Prickly Boggart"
+    ],
+    [
+     1,
+     "593b229b-579b-4052-8a00-dac787b149b1",
+     "Quill-Slinger Boggart"
+    ],
+    [
+     1,
+     "bbf9494c-c4bb-4d36-98fe-8387846b342e",
+     "Rings of Brighthearth"
+    ],
+    [
+     1,
+     "d6cd8c51-dd5b-4037-b6ae-1776e3743338",
+     "Rootgrapple"
+    ],
+    [
+     1,
+     "b9d388ca-1a63-4a11-bf33-9f7b87305a52",
+     "Skeletal Changeling"
+    ],
+    [
+     1,
+     "fd15a4b0-abd7-4bae-8331-81b85c94fce8",
+     "Wanderer's Twig"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9226&d=252922&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 20,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Guillaume Wafo-Tapa",
+   "placing": 5,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Kuala Lumpur 2008: White / Blue / Splash Black",
+   "main": [
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     7,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "3e0be003-4f42-4917-b85d-46baf2afd734",
+     "Aethersnipe"
+    ],
+    [
+     1,
+     "14bee98b-6dd8-48f3-8043-06f03cc93aa7",
+     "Dewdrop Spy"
+    ],
+    [
+     1,
+     "822eb600-cfaf-4ea1-a016-0c1f0cfa6436",
+     "Dreamspoiler Witches"
+    ],
+    [
+     1,
+     "a171a01c-43f7-488a-870d-b1a9bcc501d1",
+     "Faerie Harbinger"
+    ],
+    [
+     1,
+     "2856844d-f727-48aa-8387-cb6079afb40c",
+     "Harpoon Sniper"
+    ],
+    [
+     1,
+     "c3700173-d23a-4b73-b710-72aae82f0dfd",
+     "Inspired Sprite"
+    ],
+    [
+     1,
+     "b4eafd12-5f3e-43e6-aa0a-6bb5f4f5782b",
+     "Judge of Currents"
+    ],
+    [
+     1,
+     "035ee753-232f-4ba2-afbf-8d1eb162e6f8",
+     "Merrow Harbinger"
+    ],
+    [
+     1,
+     "c4a99095-38cc-4fd3-b3da-c72a6ccceb25",
+     "Plover Knights"
+    ],
+    [
+     1,
+     "b24f2917-b96c-4348-b033-4926df3bd4b0",
+     "Silvergill Douser"
+    ],
+    [
+     1,
+     "7ef67bae-4af3-47b9-95d2-08f3c5a0b39d",
+     "Stonybrook Schoolmaster"
+    ],
+    [
+     1,
+     "73f6da1e-b8ce-4b5a-9da0-84ca67adaf1c",
+     "Sygg, River Guide"
+    ],
+    [
+     1,
+     "4a3fba0c-50b1-4139-834e-c8fc8e1315bb",
+     "Broken Ambitions"
+    ],
+    [
+     1,
+     "ac6c5852-71c7-4f19-8c87-ccb345052862",
+     "Distant Melody"
+    ],
+    [
+     1,
+     "0a35df9d-80a0-4b6f-91d5-dad980af47e1",
+     "Footbottom Feast"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "3c5e269e-1baa-4b40-8e0f-1763ac85dc6b",
+     "Redeem the Lost"
+    ],
+    [
+     1,
+     "02f35851-c1be-4162-a6f8-7897325555a7",
+     "Research the Deep"
+    ],
+    [
+     1,
+     "7da64f81-64d0-4019-a208-9ee8b6782d85",
+     "Stream of Unconsciousness"
+    ],
+    [
+     1,
+     "42989c6d-75d9-4ddd-bb9f-f18c0eb005fe",
+     "Weight of Conscience"
+    ],
+    [
+     1,
+     "0bb2b3cc-d3e6-40e9-a5da-d589e8e8f0bd",
+     "Wings of Velis Vel"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "d02befcb-3e2c-4cfe-a913-9bb648e5bb2c",
+     "Aquitect's Will"
+    ],
+    [
+     1,
+     "70bb275b-3458-4690-a50f-b231fbf0bccb",
+     "Burrenton Forge-Tender"
+    ],
+    [
+     1,
+     "8d038c81-b43f-4721-abda-5dacfc194ed3",
+     "Burrenton Shield-Bearers"
+    ],
+    [
+     1,
+     "81686da0-85fc-4938-962b-24443de3ada1",
+     "Crush Underfoot"
+    ],
+    [
+     1,
+     "05ac6e5c-b773-45ed-9c74-3cd4b05bc287",
+     "Deathrender"
+    ],
+    [
+     1,
+     "3b6d773b-e2f7-4e74-9e77-f2e0d369a31e",
+     "Familiar's Ruse"
+    ],
+    [
+     2,
+     "299765d8-72b9-4ada-a607-efb36aa0f5db",
+     "Final-Sting Faerie"
+    ],
+    [
+     1,
+     "9e3dd85c-ba19-4d22-9f90-252676f3cffa",
+     "Flamekin Brawler"
+    ],
+    [
+     1,
+     "d6585e30-4ca0-4701-b274-b24f3508dd97",
+     "Flamekin Harbinger"
+    ],
+    [
+     1,
+     "73d175b3-f0dc-4599-8702-2967a8ead06a",
+     "Giant's Ire"
+    ],
+    [
+     1,
+     "4a8e1f8e-3740-4ff3-b7fa-390ea278fb95",
+     "Herbal Poultice"
+    ],
+    [
+     1,
+     "57c9ff89-dd30-467b-bb3e-499eeea8cb94",
+     "Idyllic Tutor"
+    ],
+    [
+     1,
+     "07beecfd-1720-42a1-93f8-f06604c3c228",
+     "Lace with Moonglove"
+    ],
+    [
+     1,
+     "6d0a2e5f-af10-4754-81d7-b7afa6282d7d",
+     "Nectar Faerie"
+    ],
+    [
+     1,
+     "1fba543c-bd22-4f7b-9ff4-0631af8ee814",
+     "Protective Bubble"
+    ],
+    [
+     2,
+     "8b3c4a6c-44ac-4718-ac1e-9d503523e89d",
+     "Shinewend"
+    ],
+    [
+     1,
+     "4c5b2be9-5d48-4e62-ae67-d61f3708bb4f",
+     "Thieving Sprite"
+    ],
+    [
+     1,
+     "3eec0ca6-e461-4583-9989-e4f6b15a53f8",
+     "Tideshaper Mystic"
+    ],
+    [
+     1,
+     "af64ce09-b7d9-4db9-905e-c4356f242ced",
+     "Weed Strangle"
+    ],
+    [
+     2,
+     "10cdb0af-a206-4eec-ba9b-634f6ec583d8",
+     "Wellgabber Apothecary"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9226&d=252923&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 23,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Mike Hron",
+   "placing": 6,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Kuala Lumpur 2008: Blue / Red / Splash White",
+   "main": [
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "d8e2efe0-33a4-4303-9e83-ac42ea5df8cb",
+     "Vivid Crag"
+    ],
+    [
+     1,
+     "04120095-74a5-4284-bfba-aeb0b509dc84",
+     "Brighthearth Banneret"
+    ],
+    [
+     1,
+     "b816b3cc-ae4b-4fb7-8b1a-e01ab83459a3",
+     "Brion Stoutarm"
+    ],
+    [
+     1,
+     "1636c4d2-f699-4af7-8508-dbce2f0b7b52",
+     "Countryside Crusher"
+    ],
+    [
+     2,
+     "65c1cac7-87d1-4687-86ba-f7c63c4f8549",
+     "Fire-Belly Changeling"
+    ],
+    [
+     1,
+     "b6f2bec3-cbff-40a5-a2ed-ec078f9fabf5",
+     "Flamekin Spitfire"
+    ],
+    [
+     1,
+     "699812af-4dba-49dc-987d-67e472a68971",
+     "Inner-Flame Acolyte"
+    ],
+    [
+     1,
+     "c14f973e-b2b0-4d22-87f6-c37f7eb92864",
+     "Lowland Oaf"
+    ],
+    [
+     1,
+     "095ec64c-390a-4d21-a29c-590e0147938e",
+     "Pyroclast Consul"
+    ],
+    [
+     1,
+     "669830ea-f55c-447a-aa3a-8965fa6d2a33",
+     "Rage Forger"
+    ],
+    [
+     1,
+     "f53da056-97be-41ad-8cfc-0d92e17dcd7b",
+     "Sage of Fables"
+    ],
+    [
+     1,
+     "574abab1-a722-45f5-a210-c1d4442a278a",
+     "Seething Pathblazer"
+    ],
+    [
+     1,
+     "4b6512aa-535e-4edf-8797-43df2b8463de",
+     "Slithermuse"
+    ],
+    [
+     1,
+     "e970f2df-90cb-45b8-8ae5-71b762908925",
+     "Smokebraider"
+    ],
+    [
+     1,
+     "d29d28c8-4ba9-4fcc-b0d7-5d7b3de89b82",
+     "Stonybrook Angler"
+    ],
+    [
+     1,
+     "a3e51a35-09df-4189-b131-08a21e6a557d",
+     "Cryptic Command"
+    ],
+    [
+     1,
+     "2149f9f2-adcf-47d3-9564-326b5c0ced32",
+     "Hurly-Burly"
+    ],
+    [
+     1,
+     "cc2b6e58-2d6f-495e-95f3-9496105c4cba",
+     "Jace Beleren"
+    ],
+    [
+     1,
+     "b420e429-9dec-4993-a45f-3458795e5cbe",
+     "Release the Ants"
+    ],
+    [
+     1,
+     "f07b821c-bbc1-4def-b009-6c03689478d0",
+     "Tarfire"
+    ],
+    [
+     1,
+     "fd15a4b0-abd7-4bae-8331-81b85c94fce8",
+     "Wanderer's Twig"
+    ],
+    [
+     1,
+     "7f527852-bf7d-43a3-be0b-784c73ed88aa",
+     "Whirlpool Whelm"
+    ],
+    [
+     1,
+     "0bb2b3cc-d3e6-40e9-a5da-d589e8e8f0bd",
+     "Wings of Velis Vel"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "9955885b-fad7-4ee6-bd62-48d8a7731044",
+     "Blades of Velis Vel"
+    ],
+    [
+     3,
+     "37165859-87bc-4d44-95a2-39051ab20a14",
+     "Blind-Spot Giant"
+    ],
+    [
+     1,
+     "cef9e0d3-5e28-4c5f-88fc-0d78af5a4db1",
+     "Boggart Forager"
+    ],
+    [
+     1,
+     "e52d8e5c-59cf-48bb-80f7-f7996c8a81bc",
+     "Boggart Sprite-Chaser"
+    ],
+    [
+     1,
+     "ab3f4455-7329-4145-b9c4-93eef38bf327",
+     "Caterwauling Boggart"
+    ],
+    [
+     1,
+     "049d2e18-8fa9-44d9-8618-f675592cb624",
+     "Deglamer"
+    ],
+    [
+     1,
+     "4a8e1f8e-3740-4ff3-b7fa-390ea278fb95",
+     "Herbal Poultice"
+    ],
+    [
+     1,
+     "e7c3bd74-959c-4b07-b13d-30fe0f0ede2a",
+     "Hostile Realm"
+    ],
+    [
+     1,
+     "07beecfd-1720-42a1-93f8-f06604c3c228",
+     "Lace with Moonglove"
+    ],
+    [
+     1,
+     "1c2445b4-e8be-452c-950d-f42e549daf9a",
+     "Lunk Errant"
+    ],
+    [
+     1,
+     "d4870995-f434-4985-a921-1dc9556cee41",
+     "Moonglove Winnower"
+    ],
+    [
+     1,
+     "b58878ce-dd5a-4c43-882c-639de4f4a111",
+     "Morsel Theft"
+    ],
+    [
+     1,
+     "b57e13ac-12fc-4b6a-9ca4-3ffb60c6b6ad",
+     "Mudbutton Clanger"
+    ],
+    [
+     1,
+     "c57edca9-b71e-4ec1-84d5-4b178969ccb7",
+     "Nightshade Stinger"
+    ],
+    [
+     1,
+     "4ade4e30-4008-4931-b88e-605776a96b58",
+     "Rivals' Duel"
+    ],
+    [
+     2,
+     "32e60fb4-e841-4f82-9c83-5e63766e8e6f",
+     "Spellstutter Sprite"
+    ],
+    [
+     1,
+     "25af5e13-ebe8-4bc4-b8fe-8b9aee59579c",
+     "Stinkdrinker Daredevil"
+    ],
+    [
+     1,
+     "7da64f81-64d0-4019-a208-9ee8b6782d85",
+     "Stream of Unconsciousness"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9226&d=252925&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Joel Calafell",
+   "placing": 7,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Kuala Lumpur 2008: Green / White / Splash Red",
+   "main": [
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     5,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "b7a68899-c0d3-49e0-854b-19268ae9b89d",
+     "Vivid Grove"
+    ],
+    [
+     1,
+     "0ad27d0e-b6c3-4c3f-a389-285d889b6a65",
+     "Ballyrush Banneret"
+    ],
+    [
+     1,
+     "98d3d1f1-ac72-4b1e-87da-b4c1e4f03d08",
+     "Battlewand Oak"
+    ],
+    [
+     2,
+     "63c52071-e3a7-4236-9dcb-e5ea68240dc2",
+     "Cloudcrown Oak"
+    ],
+    [
+     1,
+     "6e9fe674-44c8-4ab4-a0ef-ae71d65bbcc0",
+     "Elvish Branchbender"
+    ],
+    [
+     2,
+     "da587161-da7e-48ae-8af6-7f02ee71afd8",
+     "Elvish Warrior"
+    ],
+    [
+     2,
+     "4ca5d2c7-621b-4d5e-9bf4-ff3ae271ba44",
+     "Kinsbaile Balloonist"
+    ],
+    [
+     1,
+     "135e6545-4ec5-4136-9019-3fda92052b7a",
+     "Lys Alana Bowmaster"
+    ],
+    [
+     1,
+     "02abe85a-c603-4963-aba4-524cc80847ea",
+     "Order of the Golden Cricket"
+    ],
+    [
+     1,
+     "c4a99095-38cc-4fd3-b3da-c72a6ccceb25",
+     "Plover Knights"
+    ],
+    [
+     2,
+     "41618227-a1c9-41e2-b567-7dfb493974c4",
+     "Winnower Patrol"
+    ],
+    [
+     1,
+     "fe9cdd15-a390-4a1e-bae9-474ce8d355b8",
+     "Wren's Run Vanquisher"
+    ],
+    [
+     1,
+     "81641cf1-2dcf-4cd3-ab92-7f5e8e20cb84",
+     "Fistful of Force"
+    ],
+    [
+     1,
+     "63625b26-3a19-4c3c-b18a-91247bb2a40c",
+     "Lignify"
+    ],
+    [
+     1,
+     "ac2711b7-318d-478a-b69c-d44baff46f2d",
+     "Moonglove Extract"
+    ],
+    [
+     1,
+     "4ade4e30-4008-4931-b88e-605776a96b58",
+     "Rivals' Duel"
+    ],
+    [
+     1,
+     "1c169307-71f5-4679-8b5a-d60c1109b9db",
+     "Runed Stalactite"
+    ],
+    [
+     2,
+     "f07b821c-bbc1-4def-b009-6c03689478d0",
+     "Tarfire"
+    ],
+    [
+     1,
+     "42989c6d-75d9-4ddd-bb9f-f18c0eb005fe",
+     "Weight of Conscience"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "37165859-87bc-4d44-95a2-39051ab20a14",
+     "Blind-Spot Giant"
+    ],
+    [
+     1,
+     "a3e51a35-09df-4189-b131-08a21e6a557d",
+     "Cryptic Command"
+    ],
+    [
+     1,
+     "9ca9168f-54cb-4091-b80c-7c264773c1a2",
+     "Dawnfluke"
+    ],
+    [
+     1,
+     "4aa34391-d532-48e5-a125-2619d04f27ff",
+     "Faultgrinder"
+    ],
+    [
+     1,
+     "21f1c6d7-8289-44b2-b88f-c09e202be200",
+     "Fertilid"
+    ],
+    [
+     1,
+     "59f8f2c4-d30d-411c-9fac-a5a3219bb124",
+     "Forfend"
+    ],
+    [
+     1,
+     "e120f341-4445-4b96-9777-2290471832bf",
+     "Goldmeadow Dodger"
+    ],
+    [
+     1,
+     "0b7f9c71-6f3c-4056-9bed-04b9f2296f3b",
+     "Heritage Druid"
+    ],
+    [
+     1,
+     "6034e7c1-b3ec-4927-b517-f8e3ca87252e",
+     "Kithkin Greatheart"
+    ],
+    [
+     1,
+     "07beecfd-1720-42a1-93f8-f06604c3c228",
+     "Lace with Moonglove"
+    ],
+    [
+     1,
+     "b7ebd207-43e3-49eb-86ca-b5987ef9e22f",
+     "Lys Alana Scarblade"
+    ],
+    [
+     1,
+     "d4870995-f434-4985-a921-1dc9556cee41",
+     "Moonglove Winnower"
+    ],
+    [
+     1,
+     "b58878ce-dd5a-4c43-882c-639de4f4a111",
+     "Morsel Theft"
+    ],
+    [
+     1,
+     "071733a2-6dc6-4b6e-8ed6-a130d14657fd",
+     "Peppersmoke"
+    ],
+    [
+     1,
+     "fa110e05-6759-4eeb-96eb-9b7a8e4a94c3",
+     "Prickly Boggart"
+    ],
+    [
+     1,
+     "7ad6be4e-5c3c-4633-a641-beb06e4129b9",
+     "Shields of Velis Vel"
+    ],
+    [
+     1,
+     "b24f2917-b96c-4348-b033-4926df3bd4b0",
+     "Silvergill Douser"
+    ],
+    [
+     1,
+     "9b3b81cf-f020-4e1e-95c7-db44ca153dc1",
+     "Spring Cleaning"
+    ],
+    [
+     1,
+     "e868028f-4c6f-43d1-9cc6-6f3ce2df2ec3",
+     "Stingmoggie"
+    ],
+    [
+     1,
+     "87f8b403-765c-4a2a-8b21-edaaaa889234",
+     "Turtleshell Changeling"
+    ],
+    [
+     1,
+     "cd510cf2-df54-4024-919b-e4377cdb2be1",
+     "Zephyr Net"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9226&d=252924&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Nicolai Herzog",
+   "placing": 8,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Kuala Lumpur 2008: Green / Black",
+   "main": [
+    [
+     11,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "fcc7dd32-2198-446c-9144-e50d56ef53ed",
+     "Briarhorn"
+    ],
+    [
+     1,
+     "ab0e2aa0-1ddd-4a4c-b7cd-4063caaa8bcd",
+     "Cloudthresher"
+    ],
+    [
+     2,
+     "16fb84e1-0bc7-469c-bd73-40747be56d9e",
+     "Elvish Handservant"
+    ],
+    [
+     1,
+     "384611fb-aca2-4e2d-9125-44ea034de08b",
+     "Game-Trail Changeling"
+    ],
+    [
+     1,
+     "4e779540-e667-457e-9071-4cbbd777d9a9",
+     "Ghostly Changeling"
+    ],
+    [
+     1,
+     "3fa71348-fa4d-4f39-a451-cf1570591991",
+     "Imperious Perfect"
+    ],
+    [
+     2,
+     "f7139c70-dfcc-41ae-9d0d-b6e8c07a063d",
+     "Jagged-Scar Archers"
+    ],
+    [
+     1,
+     "135e6545-4ec5-4136-9019-3fda92052b7a",
+     "Lys Alana Bowmaster"
+    ],
+    [
+     2,
+     "b9d388ca-1a63-4a11-bf33-9f7b87305a52",
+     "Skeletal Changeling"
+    ],
+    [
+     1,
+     "41618227-a1c9-41e2-b567-7dfb493974c4",
+     "Winnower Patrol"
+    ],
+    [
+     1,
+     "338f0ab6-f744-4e5a-a358-05e71b93758d",
+     "Woodland Changeling"
+    ],
+    [
+     1,
+     "fe9cdd15-a390-4a1e-bae9-474ce8d355b8",
+     "Wren's Run Vanquisher"
+    ],
+    [
+     1,
+     "b61a87e3-dc98-4db9-abed-b47b677d81ab",
+     "Cream of the Crop"
+    ],
+    [
+     2,
+     "91edf44a-0f46-4936-909a-934e2c4fe176",
+     "Earthbrawn"
+    ],
+    [
+     1,
+     "978aef8e-6af8-4838-97ce-afb84baa9edc",
+     "Final Revels"
+    ],
+    [
+     1,
+     "e5a06062-0513-48af-b92a-420ebbeb1695",
+     "Gilt-Leaf Ambush"
+    ],
+    [
+     1,
+     "63625b26-3a19-4c3c-b18a-91247bb2a40c",
+     "Lignify"
+    ],
+    [
+     1,
+     "d6911456-42cb-4b23-a560-dc98784530f5",
+     "Nameless Inversion"
+    ],
+    [
+     1,
+     "bf6ea336-6a4d-4653-acdd-f09af0b9f0e3",
+     "Violet Pall"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "f8fac28d-adf4-47e9-bdd3-8402cbf0f228",
+     "Boggart Loggers"
+    ],
+    [
+     1,
+     "e3d4dd61-d646-449c-84f4-0ff927ca6b0a",
+     "Bog-Strider Ash"
+    ],
+    [
+     1,
+     "f2ad82e6-4669-4d87-bea3-f2ac6ebe5ba9",
+     "Favor of the Mighty"
+    ],
+    [
+     1,
+     "cf14d4e5-5965-45ad-97f7-26facf2884b5",
+     "Fertile Ground"
+    ],
+    [
+     1,
+     "0f7f841a-1913-4396-9c94-bbd49dfdb9d1",
+     "Festercreep"
+    ],
+    [
+     1,
+     "0bd5cce9-364f-4d0d-85cb-1a0e09b4f015",
+     "Gilt-Leaf Archdruid"
+    ],
+    [
+     1,
+     "e120f341-4445-4b96-9777-2290471832bf",
+     "Goldmeadow Dodger"
+    ],
+    [
+     1,
+     "cc65a99f-ac7f-4ded-bb00-a5daf51e4bcd",
+     "Heal the Scars"
+    ],
+    [
+     1,
+     "699812af-4dba-49dc-987d-67e472a68971",
+     "Inner-Flame Acolyte"
+    ],
+    [
+     1,
+     "398d57bb-4653-4652-aa42-7cea4317be0a",
+     "Lash Out"
+    ],
+    [
+     1,
+     "79f8378a-fb50-4178-be53-b6926bc1cba5",
+     "Merrow Witsniper"
+    ],
+    [
+     1,
+     "b58878ce-dd5a-4c43-882c-639de4f4a111",
+     "Morsel Theft"
+    ],
+    [
+     1,
+     "5cafdf77-5500-4471-a848-89863eea2a35",
+     "Oakgnarl Warrior"
+    ],
+    [
+     1,
+     "fa110e05-6759-4eeb-96eb-9b7a8e4a94c3",
+     "Prickly Boggart"
+    ],
+    [
+     1,
+     "9c966ba3-3408-4bdd-a4cf-97c9183e1115",
+     "Pulling Teeth"
+    ],
+    [
+     1,
+     "7ad6be4e-5c3c-4633-a641-beb06e4129b9",
+     "Shields of Velis Vel"
+    ],
+    [
+     1,
+     "dd0bbf91-1826-42c7-82af-6820646fa003",
+     "Spiderwig Boggart"
+    ],
+    [
+     1,
+     "9b3b81cf-f020-4e1e-95c7-db44ca153dc1",
+     "Spring Cleaning"
+    ],
+    [
+     1,
+     "e868028f-4c6f-43d1-9cc6-6f3ce2df2ec3",
+     "Stingmoggie"
+    ],
+    [
+     1,
+     "dadae60e-b91e-435f-85e0-518dfa419530",
+     "Stinkdrinker Bandit"
+    ],
+    [
+     1,
+     "64368768-77b9-4f78-adb7-951ca71dfb28",
+     "Warren-Scourge Elf"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9226&d=252926&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

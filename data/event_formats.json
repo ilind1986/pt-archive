@@ -1,48 +1,3174 @@
 {
  "_comment": "Format spec per event part. 'match' = words that identify a deck subpage (e.g. 'Standard decks') belonging to this part. type: standard | extended | block | limited | vintage | legacy. sets = Scryfall set codes. null sets = not yet curated (validation skipped).",
- "1996-pt-new-york": [{"label": "Standard (New York Style)", "type": "standard", "match": ["standard", "top 8", "decks"],
-   "note": "New York Style: each deck had to contain at least 5 cards from every set printed to date. https://mtg.wiki/page/New_York_Style"}],
- "1996-pt-los-angeles": [{"label": "Booster Draft", "type": "limited", "sets": ["4ed", "hml"], "match": ["top 8", "decks"]}],
- "1996-pt-columbus": [{"label": "Block Constructed (Ice Age / Alliances)", "type": "block", "sets": ["ice", "all"], "ban_format": "ice age block", "match": ["block", "decks"]}],
+ "1996-pt-new-york": [
+  {
+   "label": "Standard (New York Style)",
+   "type": "standard",
+   "match": [
+    "standard",
+    "top 8",
+    "decks"
+   ],
+   "note": "New York Style: each deck had to contain at least 5 cards from every set printed to date. https://mtg.wiki/page/New_York_Style"
+  }
+ ],
+ "1996-pt-los-angeles": [
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "4ed",
+    "hml"
+   ],
+   "match": [
+    "top 8",
+    "decks"
+   ]
+  }
+ ],
+ "1996-pt-columbus": [
+  {
+   "label": "Block Constructed (Ice Age / Alliances)",
+   "type": "block",
+   "sets": [
+    "ice",
+    "all"
+   ],
+   "ban_format": "ice age block",
+   "match": [
+    "block",
+    "decks"
+   ]
+  }
+ ],
  "1996-world-championships": [
-   {"label": "Standard", "type": "standard", "match": ["standard"]},
-   {"label": "Other (Draft, Type 1.5, Team Sealed)", "type": "limited", "sets": null, "match": ["other"]}],
+  {
+   "label": "Standard",
+   "type": "standard",
+   "match": [
+    "standard"
+   ]
+  },
+  {
+   "label": "Other (Draft, Type 1.5, Team Sealed)",
+   "type": "limited",
+   "sets": null,
+   "match": [
+    "other"
+   ]
+  }
+ ],
  "1996-pt-atlanta": [
-   {"label": "Sealed Deck (Mirage)", "type": "limited", "sets": ["mir"], "match": ["top 8", "day 1"]},
-   {"label": "Team Sealed (Ice Age block)", "type": "limited", "sets": ["ice", "all"], "match": ["team"]}],
+  {
+   "label": "Sealed Deck (Mirage)",
+   "type": "limited",
+   "sets": [
+    "mir"
+   ],
+   "match": [
+    "top 8",
+    "day 1"
+   ]
+  },
+  {
+   "label": "Team Sealed (Ice Age block)",
+   "type": "limited",
+   "sets": [
+    "ice",
+    "all"
+   ],
+   "match": [
+    "team"
+   ]
+  }
+ ],
  "1996-pt-dallas": [
-   {"label": "Standard", "type": "standard", "match": ["standard"]},
-   {"label": "Classic (Type I) side event", "type": "vintage", "sets": null, "match": ["classic"]}],
- "1997-pt-los-angeles": [{"label": "Rochester Draft (Mirage / Visions)", "type": "limited", "sets": ["mir", "vis"], "match": ["top 8", "decks"]}],
- "1997-pt-paris": [{"label": "Block Constructed (Mirage)", "type": "block", "sets": ["mir", "vis"], "ban_format": "mirage block", "match": ["block", "decks"]}],
- "1997-pt-new-york": [{"label": "Booster Draft (Fifth Edition / Visions)", "type": "limited", "sets": ["5ed", "vis"], "match": ["top 8", "decks"]}],
+  {
+   "label": "Standard",
+   "type": "standard",
+   "match": [
+    "standard"
+   ]
+  },
+  {
+   "label": "Classic (Type I) side event",
+   "type": "vintage",
+   "sets": null,
+   "match": [
+    "classic"
+   ]
+  }
+ ],
+ "1997-pt-los-angeles": [
+  {
+   "label": "Rochester Draft (Mirage / Visions)",
+   "type": "limited",
+   "sets": [
+    "mir",
+    "vis"
+   ],
+   "match": [
+    "top 8",
+    "decks"
+   ]
+  }
+ ],
+ "1997-pt-paris": [
+  {
+   "label": "Block Constructed (Mirage)",
+   "type": "block",
+   "sets": [
+    "mir",
+    "vis"
+   ],
+   "ban_format": "mirage block",
+   "match": [
+    "block",
+    "decks"
+   ]
+  }
+ ],
+ "1997-pt-new-york": [
+  {
+   "label": "Booster Draft (Fifth Edition / Visions)",
+   "type": "limited",
+   "sets": [
+    "5ed",
+    "vis"
+   ],
+   "match": [
+    "top 8",
+    "decks"
+   ]
+  }
+ ],
  "1997-world-championships": [
-   {"label": "Standard", "type": "standard", "match": ["standard"]},
-   {"label": "Extended", "type": "extended", "match": ["extended"]},
-   {"label": "Rochester Draft (Mirage block) / Team Sealed (5th + Weatherlight)", "type": "limited", "sets": ["mir", "vis", "wth", "5ed"], "match": ["limited"]}],
- "1997-pt-chicago": [{"label": "Extended", "type": "extended", "match": ["extended", "decks"],
-   "page_banned": ["Balance", "Black Vise", "Braingeyser", "Channel", "Demonic Tutor", "Fastbond", "Hypnotic Specter", "Ivory Tower", "Kird Ape", "Mana Crypt", "Maze of Ith", "Mind Twist", "Regrowth", "Serendib Efreet", "Sol Ring", "Strip Mine", "Wheel of Fortune", "Zuran Orb"]}],
- "1997-pt-mainz": [{"label": "Rochester Draft (Tempest)", "type": "limited", "sets": ["tmp"], "match": ["draft", "decks"]}],
- "1998-pt-los-angeles": [{"label": "Block Constructed (Tempest only)", "type": "block", "sets": ["tmp"], "ban_format": "tempest block", "match": ["block", "decks"]}],
- "1998-pt-new-york": [{"label": "Booster Draft (Tempest / Stronghold)", "type": "limited", "sets": ["tmp", "sth"], "match": ["top 8", "decks", "draft"]}],
+  {
+   "label": "Standard",
+   "type": "standard",
+   "match": [
+    "standard"
+   ]
+  },
+  {
+   "label": "Extended",
+   "type": "extended",
+   "match": [
+    "extended"
+   ]
+  },
+  {
+   "label": "Rochester Draft (Mirage block) / Team Sealed (5th + Weatherlight)",
+   "type": "limited",
+   "sets": [
+    "mir",
+    "vis",
+    "wth",
+    "5ed"
+   ],
+   "match": [
+    "limited"
+   ]
+  }
+ ],
+ "1997-pt-chicago": [
+  {
+   "label": "Extended",
+   "type": "extended",
+   "match": [
+    "extended",
+    "decks"
+   ],
+   "page_banned": [
+    "Balance",
+    "Black Vise",
+    "Braingeyser",
+    "Channel",
+    "Demonic Tutor",
+    "Fastbond",
+    "Hypnotic Specter",
+    "Ivory Tower",
+    "Kird Ape",
+    "Mana Crypt",
+    "Maze of Ith",
+    "Mind Twist",
+    "Regrowth",
+    "Serendib Efreet",
+    "Sol Ring",
+    "Strip Mine",
+    "Wheel of Fortune",
+    "Zuran Orb"
+   ]
+  }
+ ],
+ "1997-pt-mainz": [
+  {
+   "label": "Rochester Draft (Tempest)",
+   "type": "limited",
+   "sets": [
+    "tmp"
+   ],
+   "match": [
+    "draft",
+    "decks"
+   ]
+  }
+ ],
+ "1998-pt-los-angeles": [
+  {
+   "label": "Block Constructed (Tempest only)",
+   "type": "block",
+   "sets": [
+    "tmp"
+   ],
+   "ban_format": "tempest block",
+   "match": [
+    "block",
+    "decks"
+   ]
+  }
+ ],
+ "1998-pt-new-york": [
+  {
+   "label": "Booster Draft (Tempest / Stronghold)",
+   "type": "limited",
+   "sets": [
+    "tmp",
+    "sth"
+   ],
+   "match": [
+    "top 8",
+    "decks",
+    "draft"
+   ]
+  }
+ ],
  "1998-world-championships": [
-   {"label": "Standard", "type": "standard", "match": ["standard"]},
-   {"label": "Block Constructed (Rath Cycle)", "type": "block", "sets": ["tmp", "sth", "exo"], "ban_format": "tempest block", "match": ["block"]},
-   {"label": "Booster Draft (Rath Cycle) / Team Sealed (5th)", "type": "limited", "sets": ["tmp", "sth", "exo", "5ed"], "match": ["limited"]}],
- "1998-pt-chicago": [{"label": "Booster Draft (Rath Cycle)", "type": "limited", "sets": ["tmp", "sth", "exo"], "match": ["top 8", "decks", "draft"]}],
- "1998-pt-rome": [{"label": "Extended", "type": "extended", "match": ["decks", "extended"],
-   "page_banned": ["Balance", "Black Vise", "Braingeyser", "Channel", "Demonic Tutor", "Fastbond", "Hypnotic Specter", "Ivory Tower", "Kird Ape", "Land Tax", "Mana Crypt", "Maze of Ith", "Mind Twist", "Regrowth", "Serendib Efreet", "Sol Ring", "Strip Mine", "Wheel of Fortune", "Zuran Orb"]}],
- "1999-pt-los-angeles": [{"label": "Rochester Draft (Urza's Saga)", "type": "limited", "sets": ["usg"], "match": ["decks", "top 8"]}],
- "1999-pt-new-york": [{"label": "Block Constructed (Urza's Saga / Legacy)", "type": "block", "sets": ["usg", "ulg"], "ban_format": "urza's block", "match": ["decks", "block"],
-   "page_banned": ["Time Spiral", "Windfall"]}],
+  {
+   "label": "Standard",
+   "type": "standard",
+   "match": [
+    "standard"
+   ]
+  },
+  {
+   "label": "Block Constructed (Rath Cycle)",
+   "type": "block",
+   "sets": [
+    "tmp",
+    "sth",
+    "exo"
+   ],
+   "ban_format": "tempest block",
+   "match": [
+    "block"
+   ]
+  },
+  {
+   "label": "Booster Draft (Rath Cycle) / Team Sealed (5th)",
+   "type": "limited",
+   "sets": [
+    "tmp",
+    "sth",
+    "exo",
+    "5ed"
+   ],
+   "match": [
+    "limited"
+   ]
+  }
+ ],
+ "1998-pt-chicago": [
+  {
+   "label": "Booster Draft (Rath Cycle)",
+   "type": "limited",
+   "sets": [
+    "tmp",
+    "sth",
+    "exo"
+   ],
+   "match": [
+    "top 8",
+    "decks",
+    "draft"
+   ]
+  }
+ ],
+ "1998-pt-rome": [
+  {
+   "label": "Extended",
+   "type": "extended",
+   "match": [
+    "decks",
+    "extended"
+   ],
+   "page_banned": [
+    "Balance",
+    "Black Vise",
+    "Braingeyser",
+    "Channel",
+    "Demonic Tutor",
+    "Fastbond",
+    "Hypnotic Specter",
+    "Ivory Tower",
+    "Kird Ape",
+    "Land Tax",
+    "Mana Crypt",
+    "Maze of Ith",
+    "Mind Twist",
+    "Regrowth",
+    "Serendib Efreet",
+    "Sol Ring",
+    "Strip Mine",
+    "Wheel of Fortune",
+    "Zuran Orb"
+   ]
+  }
+ ],
+ "1999-pt-los-angeles": [
+  {
+   "label": "Rochester Draft (Urza's Saga)",
+   "type": "limited",
+   "sets": [
+    "usg"
+   ],
+   "match": [
+    "decks",
+    "top 8"
+   ]
+  }
+ ],
+ "1999-pt-new-york": [
+  {
+   "label": "Block Constructed (Urza's Saga / Legacy)",
+   "type": "block",
+   "sets": [
+    "usg",
+    "ulg"
+   ],
+   "ban_format": "urza's block",
+   "match": [
+    "decks",
+    "block"
+   ],
+   "page_banned": [
+    "Time Spiral",
+    "Windfall"
+   ]
+  }
+ ],
  "1999-world-championships": [
-   {"label": "Standard", "type": "standard", "match": ["standard"],
-    "page_banned": ["Dream Halls", "Earthcraft", "Fluctuator", "Lotus Petal", "Memory Jar", "Mind Over Matter", "Recurring Nightmare", "Time Spiral", "Tolarian Academy", "Windfall"]},
-   {"label": "Extended", "type": "extended", "match": ["extended"],
-    "page_banned": ["Balance", "Black Vise", "Braingeyser", "Channel", "Demonic Tutor", "Fastbond", "Hypnotic Specter", "Ivory Tower", "Kird Ape", "Land Tax", "Mana Crypt", "Maze of Ith", "Memory Jar", "Mind Twist", "Regrowth", "Serendib Efreet", "Sol Ring", "Strip Mine", "Tolarian Academy", "Wheel of Fortune", "Zuran Orb"]},
-   {"label": "Rochester Draft / Team Sealed (Urza block)", "type": "limited", "sets": ["usg", "ulg", "uds"], "match": ["limited"]}],
- "1999-pt-washington-d-c": [{"label": "Team Sealed / Team Rochester (Urza block)", "type": "limited", "sets": ["usg", "ulg", "uds"], "match": []}],
- "1999-pt-london": [{"label": "Booster Draft (Urza block)", "type": "limited", "sets": ["usg", "ulg", "uds"], "match": []}],
- "1999-pt-chicago": [{"label": "Extended", "type": "extended", "match": ["decks", "extended"],
-   "page_banned": ["Dream Halls", "Earthcraft", "Lotus Petal", "Mind Over Matter", "Yawgmoth's Will"]}]
+  {
+   "label": "Standard",
+   "type": "standard",
+   "match": [
+    "standard"
+   ],
+   "page_banned": [
+    "Dream Halls",
+    "Earthcraft",
+    "Fluctuator",
+    "Lotus Petal",
+    "Memory Jar",
+    "Mind Over Matter",
+    "Recurring Nightmare",
+    "Time Spiral",
+    "Tolarian Academy",
+    "Windfall"
+   ]
+  },
+  {
+   "label": "Extended",
+   "type": "extended",
+   "match": [
+    "extended"
+   ],
+   "page_banned": [
+    "Balance",
+    "Black Vise",
+    "Braingeyser",
+    "Channel",
+    "Demonic Tutor",
+    "Fastbond",
+    "Hypnotic Specter",
+    "Ivory Tower",
+    "Kird Ape",
+    "Land Tax",
+    "Mana Crypt",
+    "Maze of Ith",
+    "Memory Jar",
+    "Mind Twist",
+    "Regrowth",
+    "Serendib Efreet",
+    "Sol Ring",
+    "Strip Mine",
+    "Tolarian Academy",
+    "Wheel of Fortune",
+    "Zuran Orb"
+   ]
+  },
+  {
+   "label": "Rochester Draft / Team Sealed (Urza block)",
+   "type": "limited",
+   "sets": [
+    "usg",
+    "ulg",
+    "uds"
+   ],
+   "match": [
+    "limited"
+   ]
+  }
+ ],
+ "1999-pt-washington-d-c": [
+  {
+   "label": "Team Sealed / Team Rochester (Urza block)",
+   "type": "limited",
+   "sets": [
+    "usg",
+    "ulg",
+    "uds"
+   ],
+   "match": []
+  }
+ ],
+ "1999-pt-london": [
+  {
+   "label": "Booster Draft (Urza block)",
+   "type": "limited",
+   "sets": [
+    "usg",
+    "ulg",
+    "uds"
+   ],
+   "match": []
+  }
+ ],
+ "1999-pt-chicago": [
+  {
+   "label": "Extended",
+   "type": "extended",
+   "match": [
+    "decks",
+    "extended"
+   ],
+   "page_banned": [
+    "Dream Halls",
+    "Earthcraft",
+    "Lotus Petal",
+    "Mind Over Matter",
+    "Yawgmoth's Will"
+   ]
+  }
+ ],
+ "2000-los-angeles": [
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "mmq"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Mercadian Masques block); verify against coverage.",
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2000-pt-new-york": [
+  {
+   "label": "Block Constructed",
+   "type": "block",
+   "ban_format": "block",
+   "match": [
+    "block"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2000-world-championships": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "mmq",
+    "nem",
+    "pcy"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Prophecy block); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Block Constructed",
+   "type": "block",
+   "ban_format": "block",
+   "match": [
+    "block"
+   ],
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2000-pt-chicago": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2001-pt-los-angeles": [
+  {
+   "label": "Rochester Draft",
+   "type": "limited",
+   "sets": [
+    "inv"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Invasion block); verify against coverage.",
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2001-pt-tokyo": [
+  {
+   "label": "Block Constructed",
+   "type": "block",
+   "ban_format": "block",
+   "match": [
+    "block"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2001-pt-barcelona": [
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "inv",
+    "pls"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Planeshift block); verify against coverage.",
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2001-world-championships": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "inv",
+    "pls",
+    "apc"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Apocalypse block); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Extended",
+   "type": "extended",
+   "ban_format": "extended",
+   "match": [
+    "extended"
+   ],
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2001-pt-new-orleans": [
+  {
+   "label": "Extended",
+   "type": "extended",
+   "ban_format": "extended",
+   "match": [
+    "extended"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2002-pt-san-diego": [
+  {
+   "label": "Rochester Draft",
+   "type": "limited",
+   "sets": [
+    "ody"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Odyssey block); verify against coverage.",
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2002-pt-osaka": [
+  {
+   "label": "Block Constructed",
+   "type": "block",
+   "ban_format": "block",
+   "match": [
+    "block"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2002-pt-nice": [
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "ody",
+    "tor"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Torment block); verify against coverage.",
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2002-world-championships": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "ody",
+    "tor",
+    "jud"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Judgment block); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Block Constructed",
+   "type": "block",
+   "ban_format": "block",
+   "match": [
+    "block"
+   ],
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2002-pt-houston": [
+  {
+   "label": "Extended",
+   "type": "extended",
+   "ban_format": "extended",
+   "match": [
+    "extended"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2003-pt-chicago": [
+  {
+   "label": "Rochester Draft",
+   "type": "limited",
+   "sets": [
+    "ons"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Onslaught block); verify against coverage.",
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2003-pt-venice": [
+  {
+   "label": "Block Constructed",
+   "type": "block",
+   "ban_format": "block",
+   "match": [
+    "block"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2003-pt-yokohama": [
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "ons",
+    "lgn"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Legions block); verify against coverage.",
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2003-world-championships": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "ons",
+    "lgn",
+    "scg"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Scourge block); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Extended",
+   "type": "extended",
+   "ban_format": "extended",
+   "match": [
+    "extended"
+   ],
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2003-pt-new-orleans": [
+  {
+   "label": "Extended",
+   "type": "extended",
+   "ban_format": "extended",
+   "match": [
+    "extended"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2004-pt-amsterdam": [
+  {
+   "label": "Rochester Draft",
+   "type": "limited",
+   "sets": [
+    "mrd"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Mirrodin block); verify against coverage.",
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2004-pt-kobe": [
+  {
+   "label": "Block Constructed",
+   "type": "block",
+   "ban_format": "block",
+   "match": [
+    "block"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2004-pt-san-diego": [
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "mrd",
+    "dst"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Darksteel block); verify against coverage.",
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2004-world-championships": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "mrd",
+    "dst",
+    "5dn"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Fifth Dawn block); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Block Constructed",
+   "type": "block",
+   "ban_format": "block",
+   "match": [
+    "block"
+   ],
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2004-pt-columbus": [
+  {
+   "label": "Extended",
+   "type": "extended",
+   "ban_format": "extended",
+   "match": [
+    "extended"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2005-pt-nagoya": [
+  {
+   "label": "Rochester Draft",
+   "type": "limited",
+   "sets": [
+    "chk"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Champions of Kamigawa block); verify against coverage.",
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2005-pt-philadelphia": [
+  {
+   "label": "Block Constructed",
+   "type": "block",
+   "ban_format": "block",
+   "match": [
+    "block"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2005-pt-london": [
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "chk",
+    "bok",
+    "sok"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Saviors of Kamigawa block); verify against coverage.",
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2005-pt-los-angeles": [
+  {
+   "label": "Extended",
+   "type": "extended",
+   "ban_format": "extended",
+   "match": [
+    "extended"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2005-world-championships": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "rav"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Ravnica: City of Guilds block); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Extended",
+   "type": "extended",
+   "ban_format": "extended",
+   "match": [
+    "extended"
+   ],
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2006-pt-honolulu": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2006-pt-prague": [
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "rav",
+    "gpt",
+    "dis"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Dissension block); verify against coverage.",
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2006-pt-kobe": [
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "tsp",
+    "tsb"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Time Spiral block); verify against coverage.",
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2006-world-championships": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "tsp",
+    "tsb"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Time Spiral block); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Extended",
+   "type": "extended",
+   "ban_format": "extended",
+   "match": [
+    "extended"
+   ],
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2007-pt-geneva": [
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "tsp",
+    "tsb",
+    "plc"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Planar Chaos block); verify against coverage.",
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2007-pt-yokohama": [
+  {
+   "label": "Block Constructed",
+   "type": "block",
+   "ban_format": "block",
+   "match": [
+    "block"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2007-pt-san-diego": [
+  {
+   "label": "Two-Headed Giant Booster Draft",
+   "type": "limited",
+   "sets": [
+    "tsp",
+    "tsb",
+    "plc",
+    "fut"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Future Sight block); verify against coverage.",
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2007-pt-valencia": [
+  {
+   "label": "Extended",
+   "type": "extended",
+   "ban_format": "extended",
+   "match": [
+    "extended"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2007-world-championships": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "lrw"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Lorwyn block); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Legacy",
+   "type": "legacy",
+   "ban_format": "legacy",
+   "match": [
+    "legacy"
+   ],
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2008-pt-kuala-lumpur": [
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "lrw",
+    "mor"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Morningtide block); verify against coverage.",
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2008-pt-hollywood": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2008-pt-berlin": [
+  {
+   "label": "Extended",
+   "type": "extended",
+   "ban_format": "extended",
+   "match": [
+    "extended"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2008-world-championships": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "ala"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Shards of Alara block); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Extended",
+   "type": "extended",
+   "ban_format": "extended",
+   "match": [
+    "extended"
+   ],
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2009-pt-kyoto": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "ala",
+    "con"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Conflux block); verify against coverage.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2009-pt-honolulu": [
+  {
+   "label": "Block Constructed",
+   "type": "block",
+   "ban_format": "block",
+   "match": [
+    "block"
+   ],
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "ala",
+    "con",
+    "arb"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Alara Reborn block); verify against coverage.",
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2009-pt-austin": [
+  {
+   "label": "Extended",
+   "type": "extended",
+   "ban_format": "extended",
+   "match": [
+    "extended"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "zen"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Zendikar block); verify against coverage.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2009-world-championships": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "zen"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Zendikar block); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Extended",
+   "type": "extended",
+   "ban_format": "extended",
+   "match": [
+    "extended"
+   ],
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2010-pt-san-diego": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "zen",
+    "wwk"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Worldwake block); verify against coverage.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2010-pt-san-juan": [
+  {
+   "label": "Block Constructed",
+   "type": "block",
+   "ban_format": "block",
+   "match": [
+    "block"
+   ],
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "zen",
+    "wwk",
+    "roe"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Rise of the Eldrazi block); verify against coverage.",
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2010-pt-amsterdam": [
+  {
+   "label": "Extended",
+   "type": "extended",
+   "ban_format": "extended",
+   "match": [
+    "extended"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "zen",
+    "wwk",
+    "roe"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Rise of the Eldrazi block); verify against coverage.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2010-world-championships": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "som"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Scars of Mirrodin block); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Extended",
+   "type": "extended",
+   "ban_format": "extended",
+   "match": [
+    "extended"
+   ],
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2011-pt-paris": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "som",
+    "mbs"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Mirrodin Besieged block); verify against coverage.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2011-pt-nagoya": [
+  {
+   "label": "Block Constructed",
+   "type": "block",
+   "ban_format": "block",
+   "match": [
+    "block"
+   ],
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "som",
+    "mbs",
+    "nph"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (New Phyrexia block); verify against coverage.",
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2011-pt-philadelphia": [
+  {
+   "label": "Modern",
+   "type": "modern",
+   "ban_format": "modern",
+   "match": [
+    "modern"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "som",
+    "mbs",
+    "nph"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (New Phyrexia block); verify against coverage.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2011-world-championships": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "isd"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Innistrad block); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Modern",
+   "type": "modern",
+   "ban_format": "modern",
+   "match": [
+    "modern"
+   ],
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2012-pt-dark-ascension": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "dka"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Dark Ascension.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2012-pt-avacyn-restored": [
+  {
+   "label": "Block Constructed",
+   "type": "block",
+   "ban_format": "block",
+   "match": [
+    "block"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "avr"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Avacyn Restored.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2012-pt-return-to-ravnica": [
+  {
+   "label": "Modern",
+   "type": "modern",
+   "ban_format": "modern",
+   "match": [
+    "modern"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "rtr"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Return to Ravnica.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2013-pt-gatecrash": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "gtc"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Gatecrash.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2013-pt-dragon-s-maze": [
+  {
+   "label": "Block Constructed",
+   "type": "block",
+   "ban_format": "block",
+   "match": [
+    "block"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "dgm"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Dragon's Maze.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2013-pt-theros": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "ths"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Theros.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2014-pt-born-of-the-gods": [
+  {
+   "label": "Modern",
+   "type": "modern",
+   "ban_format": "modern",
+   "match": [
+    "modern"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "bng"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Born of the Gods.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2014-pt-journey-into-nyx": [
+  {
+   "label": "Block Constructed",
+   "type": "block",
+   "ban_format": "block",
+   "match": [
+    "block"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "jou"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Journey into Nyx.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2014-pt-magic-2015": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "m15"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Magic 2015.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2014-pt-khans-of-tarkir": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "ktk"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Khans of Tarkir.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2015-pt-fate-reforged": [
+  {
+   "label": "Modern",
+   "type": "modern",
+   "ban_format": "modern",
+   "match": [
+    "modern"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "frf"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Fate Reforged.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2015-pt-dragons-of-tarkir": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "dtk"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Dragons of Tarkir.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2015-pt-magic-origins": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "ori"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Magic Origins.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2015-pt-battle-for-zendikar": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "bfz"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Battle for Zendikar.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2016-pt-oath-of-the-gatewatch": [
+  {
+   "label": "Modern",
+   "type": "modern",
+   "ban_format": "modern",
+   "match": [
+    "modern"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "ogw"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Oath of the Gatewatch.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2016-pt-shadows-over-innistrad": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "soi"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Shadows over Innistrad.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2016-pt-eldritch-moon": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "emn"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Eldritch Moon.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2016-pt-kaladesh": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "kld"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Kaladesh.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2017-pt-aether-revolt": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "aer"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Aether Revolt.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2017-pt-amonkhet": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "akh"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Amonkhet.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2017-pt-hour-of-devastation": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "hou"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Hour of Devastation.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2017-pt-ixalan": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "xln"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Ixalan.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2018-pt-rivals-of-ixalan": [
+  {
+   "label": "Modern",
+   "type": "modern",
+   "ban_format": "modern",
+   "match": [
+    "modern"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "rix"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Rivals of Ixalan.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2018-pt-dominaria": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "dom"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Dominaria.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2018-pt-guilds-of-ravnica": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "grn"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Guilds of Ravnica.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2019-mythic-championship-i": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "grn",
+    "rna"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Ravnica Allegiance block); verify against coverage.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2019-mythic-championship-ii": [
+  {
+   "label": "Modern",
+   "type": "modern",
+   "ban_format": "modern",
+   "match": [
+    "modern"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "grn",
+    "rna"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Ravnica Allegiance block); verify against coverage.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2019-mythic-championship-iii": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2019-mythic-championship-iv": [
+  {
+   "label": "Modern",
+   "type": "modern",
+   "ban_format": "modern",
+   "match": [
+    "modern"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "grn",
+    "rna",
+    "war"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (War of the Spark block); verify against coverage.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2019-mythic-championship-v": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2019-mythic-championship-vi": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "eld"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest set at the time (Throne of Eldraine); verify against coverage.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2019-mythic-championship-vii": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2020-players-tour-europe-series-1": [
+  {
+   "label": "Pioneer",
+   "type": "pioneer",
+   "ban_format": "pioneer",
+   "match": [
+    "pioneer"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "thb"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest set at the time (Theros Beyond Death); verify against coverage.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2020-players-tour-asia-pacific-series-1": [
+  {
+   "label": "Pioneer",
+   "type": "pioneer",
+   "ban_format": "pioneer",
+   "match": [
+    "pioneer"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "thb"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest set at the time (Theros Beyond Death); verify against coverage.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2020-players-tour-americas-series-1": [
+  {
+   "label": "Pioneer",
+   "type": "pioneer",
+   "ban_format": "pioneer",
+   "match": [
+    "pioneer"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "thb"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest set at the time (Theros Beyond Death); verify against coverage.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2020-players-tour-online-1-series-2": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2020-players-tour-online-2-series-2": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2020-players-tour-online-3-series-2": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2020-players-tour-online-4-series-2": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2020-players-tour-finals-series-2": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2020-mythic-invitational-2020": [
+  {
+   "label": "Historic",
+   "type": "arena",
+   "match": [
+    "historic",
+    "alchemy",
+    "explorer",
+    "timeless"
+   ],
+   "note": "Played on MTG Arena: Arena-only cards and rebalanced versions are not modelled, so no card pool is computed.",
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2020-season-grand-finals": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Historic",
+   "type": "arena",
+   "match": [
+    "historic",
+    "alchemy",
+    "explorer",
+    "timeless"
+   ],
+   "note": "Played on MTG Arena: Arena-only cards and rebalanced versions are not modelled, so no card pool is computed.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2020-zendikar-rising-championship": [
+  {
+   "label": "Historic",
+   "type": "arena",
+   "match": [
+    "historic",
+    "alchemy",
+    "explorer",
+    "timeless"
+   ],
+   "note": "Played on MTG Arena: Arena-only cards and rebalanced versions are not modelled, so no card pool is computed.",
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2021-kaldheim-championship": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Historic",
+   "type": "arena",
+   "match": [
+    "historic",
+    "alchemy",
+    "explorer",
+    "timeless"
+   ],
+   "note": "Played on MTG Arena: Arena-only cards and rebalanced versions are not modelled, so no card pool is computed.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2021-strixhaven-championship": [
+  {
+   "label": "Historic",
+   "type": "arena",
+   "match": [
+    "historic",
+    "alchemy",
+    "explorer",
+    "timeless"
+   ],
+   "note": "Played on MTG Arena: Arena-only cards and rebalanced versions are not modelled, so no card pool is computed.",
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2021-innistrad-championship": [
+  {
+   "label": "Historic",
+   "type": "arena",
+   "match": [
+    "historic",
+    "alchemy",
+    "explorer",
+    "timeless"
+   ],
+   "note": "Played on MTG Arena: Arena-only cards and rebalanced versions are not modelled, so no card pool is computed.",
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2022-neon-dynasty-championship": [
+  {
+   "label": "Alchemy",
+   "type": "arena",
+   "match": [
+    "historic",
+    "alchemy",
+    "explorer",
+    "timeless"
+   ],
+   "note": "Played on MTG Arena: Arena-only cards and rebalanced versions are not modelled, so no card pool is computed.",
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Historic",
+   "type": "arena",
+   "match": [
+    "historic",
+    "alchemy",
+    "explorer",
+    "timeless"
+   ],
+   "note": "Played on MTG Arena: Arena-only cards and rebalanced versions are not modelled, so no card pool is computed.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2022-new-capenna-championship": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Historic",
+   "type": "arena",
+   "match": [
+    "historic",
+    "alchemy",
+    "explorer",
+    "timeless"
+   ],
+   "note": "Played on MTG Arena: Arena-only cards and rebalanced versions are not modelled, so no card pool is computed.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2023-pt-phyrexia": [
+  {
+   "label": "Pioneer",
+   "type": "pioneer",
+   "ban_format": "pioneer",
+   "match": [
+    "pioneer"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "one"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Phyrexia: All Will Be One.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2023-pt-march-of-the-machine": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "mom"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after March of the Machine.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2023-pt-the-lord-of-the-rings": [
+  {
+   "label": "Modern",
+   "type": "modern",
+   "ban_format": "modern",
+   "match": [
+    "modern"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "ltr"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after The Lord of the Rings: Tales of Middle-earth.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2024-pt-murders-at-karlov-manor": [
+  {
+   "label": "Pioneer",
+   "type": "pioneer",
+   "ban_format": "pioneer",
+   "match": [
+    "pioneer"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "mkm"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Murders at Karlov Manor.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2024-pt-outlaws-of-thunder-junction": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "otj"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Outlaws of Thunder Junction.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2024-pt-modern-horizons-3": [
+  {
+   "label": "Modern",
+   "type": "modern",
+   "ban_format": "modern",
+   "match": [
+    "modern"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "mh1"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Modern Horizons.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2025-pt-aetherdrift": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "dft"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Aetherdrift.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2025-pt-final-fantasy": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "fin"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Final Fantasy.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2025-pt-edge-of-eternities": [
+  {
+   "label": "Modern",
+   "type": "modern",
+   "ban_format": "modern",
+   "match": [
+    "modern"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "eoe"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Edge of Eternities.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2026-pt-lorwyn-eclipsed": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "ecl"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Lorwyn Eclipsed.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2026-pt-secrets-of-strixhaven": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "sos"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Secrets of Strixhaven.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2026-pt-marvel-super-heroes": [
+  {
+   "label": "Modern",
+   "type": "modern",
+   "ban_format": "modern",
+   "match": [
+    "modern"
+   ],
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "msh"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Marvel Super Heroes.",
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2027-pt-nauctis": [
+  {
+   "label": "Modern",
+   "type": "modern",
+   "ban_format": "modern",
+   "match": [
+    "modern"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "nau"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: named after Nauctis: The Sunken Realm.",
+   "default": false,
+   "auto": true
+  }
+ ]
 }

@@ -1,0 +1,1943 @@
+{
+ "event_id": "2001-pt-barcelona",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Kai Budde"
+  },
+  {
+   "place": 2,
+   "player": "Alan Comer"
+  },
+  {
+   "place": 3,
+   "player": "Daniel Clegg"
+  },
+  {
+   "place": 4,
+   "player": "Patrick Mello"
+  },
+  {
+   "place": 5,
+   "player": "Brad Swan"
+  },
+  {
+   "place": 6,
+   "player": "Albertus Law"
+  },
+  {
+   "place": 7,
+   "player": "Yuri Kolomeyko"
+  },
+  {
+   "place": 8,
+   "player": "Chad Ellis"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Kai Budde",
+   "placing": 1,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Barcelona 2001: White/Blue",
+   "main": [
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     9,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "7b2c7758-2b89-49ff-8838-8dc9880c7209",
+     "Treva's Ruins"
+    ],
+    [
+     1,
+     "ce82aa79-bb50-47bc-84f5-eae30249c7a5",
+     "Sabertooth Nishoba"
+    ],
+    [
+     2,
+     "b5adbd37-8d98-4c65-b42d-cd9db94e7222",
+     "Benalish Lancer"
+    ],
+    [
+     1,
+     "d45c6c3f-6079-40c1-9083-06f2f2431bcc",
+     "Benalish Trapper"
+    ],
+    [
+     1,
+     "dd1e7e89-72d7-44d7-922c-f08f0b7d5166",
+     "Obsidian Acolyte"
+    ],
+    [
+     1,
+     "c7ecb785-2bfc-4953-b356-db7c27406dbb",
+     "Razorfoot Griffin"
+    ],
+    [
+     1,
+     "111f3f1c-4387-4e61-8bff-6ebe3b7b9d9f",
+     "Dream Thrush"
+    ],
+    [
+     1,
+     "cf2bacd3-b1ac-4863-b9c7-1e0a8d4854f3",
+     "Stormscape Apprentice"
+    ],
+    [
+     1,
+     "4fee183e-973e-4be7-bb68-3e1c0c6bfb5b",
+     "Tower Drake"
+    ],
+    [
+     1,
+     "c0ad16d7-2550-47e0-8581-0e22b27cb0d0",
+     "Darigaaz's Attendant"
+    ],
+    [
+     1,
+     "4d74c735-8035-4c42-bfb1-1bc97e5bdd9a",
+     "Aurora Griffin"
+    ],
+    [
+     2,
+     "542c5eaf-8b03-4406-a794-30c56b61d637",
+     "Samite Pilgrim"
+    ],
+    [
+     2,
+     "b1631e9c-a993-4d44-b009-b2624d79560c",
+     "Voice of All"
+    ],
+    [
+     1,
+     "d5978943-52fc-4b57-9c1c-d802ade1b014",
+     "Hunting Drake"
+    ],
+    [
+     1,
+     "b917e472-2550-4381-b756-45487c2c187a",
+     "Sawtooth Loon"
+    ],
+    [
+     1,
+     "5aa66cb0-86b9-4e85-9a17-df78416d682d",
+     "Restrain"
+    ],
+    [
+     1,
+     "a8c9f91a-b1e7-451d-b6db-ae865e2b853c",
+     "Exclude"
+    ],
+    [
+     1,
+     "d95f1797-56f9-41be-a5fe-8398961f4b8b",
+     "Prohibit"
+    ],
+    [
+     1,
+     "6f7ef1d1-c441-41ba-b7d6-6b7727ffcf04",
+     "Repulse"
+    ],
+    [
+     1,
+     "ff52f955-98de-4f12-9ec7-f1d73e3edae9",
+     "Pollen Remedy"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "111f3f1c-4387-4e61-8bff-6ebe3b7b9d9f",
+     "Dream Thrush"
+    ],
+    [
+     1,
+     "3b008c71-e2a0-4f56-83d3-655c5dd58e0e",
+     "Hanna, Ship's Navigator"
+    ],
+    [
+     1,
+     "a552edbe-bd5d-4281-8d9f-d03f4b10815d",
+     "Horned Cheetah"
+    ],
+    [
+     1,
+     "300cba5a-adbb-4852-be06-ac00d9d6fd37",
+     "Dismantling Blow"
+    ],
+    [
+     1,
+     "1fa272bf-8759-4750-b40b-8e2f6972d570",
+     "Harsh Judgment"
+    ],
+    [
+     1,
+     "ad470afc-d1a5-4e64-8192-fb6308ed9bfe",
+     "Reviving Dose"
+    ],
+    [
+     1,
+     "4ab1411e-b255-4a6e-b81a-5de7b2d4ea12",
+     "Sunscape Apprentice"
+    ],
+    [
+     1,
+     "f455b731-6ff9-4acb-9447-f524faa49b27",
+     "Breaking Wave"
+    ],
+    [
+     1,
+     "7dcbce46-2973-4a9f-93df-95ac41ce668a",
+     "Phantasmal Terrain"
+    ],
+    [
+     1,
+     "2fa1bbfd-92b5-482c-b32d-4cdc286474c4",
+     "Ravenous Rats"
+    ],
+    [
+     1,
+     "b35b3ea6-ae9c-4128-a47f-069d88ee49c2",
+     "Tainted Well"
+    ],
+    [
+     1,
+     "52934f16-eb9b-4d0a-b372-155461660f6e",
+     "Hooded Kavu"
+    ],
+    [
+     1,
+     "82c583ab-8158-4074-a3ff-b7a05ecc8ab1",
+     "Kavu Chameleon"
+    ],
+    [
+     1,
+     "4dd0594d-5b11-4350-a926-294a67d9fc3b",
+     "Kavu Lair"
+    ],
+    [
+     1,
+     "69d22037-fbf7-44d2-81a7-7ce8e32f06ec",
+     "Saproling Symbiosis"
+    ],
+    [
+     1,
+     "e939ef5e-ebe1-48cd-9e9f-eb3fd516165c",
+     "Wallop"
+    ],
+    [
+     1,
+     "cd16634e-b894-4cff-9d5b-408932863c1f",
+     "Noxious Vapors"
+    ],
+    [
+     1,
+     "64418e1f-4fb1-4029-a31e-135b2d2c0ab9",
+     "Slay"
+    ],
+    [
+     1,
+     "22c49415-e8d2-4b4c-b021-57ee54670f86",
+     "Warped Devotion"
+    ],
+    [
+     1,
+     "f6209f18-9f40-44b4-9a8c-3445eda89928",
+     "Heroic Defiance"
+    ],
+    [
+     1,
+     "c56671e1-28a6-40c3-bad5-b5e617ddb7da",
+     "Arctic Merfolk"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "d8b57707-796d-4488-8f91-65bb75bc6281",
+     "Dromar's Cavern"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9196&d=252685&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 26,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Alan Comer",
+   "placing": 2,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Barcelona 2001: Green/Red/Black",
+   "main": [
+    [
+     1,
+     "b829de81-04cd-498e-9f31-074f23e2a488",
+     "Spite // Malice"
+    ],
+    [
+     1,
+     "43f5a93b-0f8d-48d2-ab9d-275d44cf88b5",
+     "Aggressive Urge"
+    ],
+    [
+     1,
+     "56115482-3fd4-45fb-b800-be68c5509cf2",
+     "Zap"
+    ],
+    [
+     1,
+     "128e201a-f520-4917-a1a4-2f3836f1f92d",
+     "Simoon"
+    ],
+    [
+     1,
+     "f79f5cb7-d238-41ab-85f0-eb21cc6bf561",
+     "Plague Spores"
+    ],
+    [
+     1,
+     "3f92c684-f2fd-4fe5-bfb5-e27061d2c45b",
+     "Thornscape Familiar"
+    ],
+    [
+     1,
+     "5ce58279-7f1e-4ef7-a352-ecbaee31b6ff",
+     "Nemata, Grove Guardian"
+    ],
+    [
+     1,
+     "fec51ab9-484f-46a8-b2b0-772a61d89e41",
+     "Mirrorwood Treefolk"
+    ],
+    [
+     1,
+     "b377595f-c6c2-4c54-b462-73ef4eba519b",
+     "Slingshot Goblin"
+    ],
+    [
+     1,
+     "0bc58096-7925-4870-bb95-58cce51ea8e7",
+     "Mire Kavu"
+    ],
+    [
+     1,
+     "8222321f-b74d-4f74-9ee7-79455433345a",
+     "Verdeloth the Ancient"
+    ],
+    [
+     1,
+     "cf252d71-77e7-438f-b774-28e5ab2f09f6",
+     "Serpentine Kavu"
+    ],
+    [
+     2,
+     "a26c4076-c488-4700-8e32-4ceeeac2c29a",
+     "Quirion Trailblazer"
+    ],
+    [
+     1,
+     "70bb2690-653b-4787-bdd1-d1739a8ae545",
+     "Quirion Sentinel"
+    ],
+    [
+     2,
+     "025bbfc8-bccd-4062-b758-7f9e1f8ad420",
+     "Nomadic Elf"
+    ],
+    [
+     1,
+     "b87a2d20-4e9f-4256-9d24-80c38515119e",
+     "Molimo, Maro-Sorcerer"
+    ],
+    [
+     1,
+     "c2cfbc1a-ae73-409c-b73a-5c8625365905",
+     "Might Weaver"
+    ],
+    [
+     1,
+     "91320afd-1d42-4cb5-ae40-4eed2fa91dfe",
+     "Kavu Climber"
+    ],
+    [
+     1,
+     "4d00c44b-8953-4b18-af73-2944321b6cd1",
+     "Tsabo's Assassin"
+    ],
+    [
+     2,
+     "04576b4d-2977-4cdf-b4a5-b0b47995e962",
+     "Yavimaya Barbarian"
+    ],
+    [
+     1,
+     "af0ad159-8264-4526-9a95-eddd32c0a13f",
+     "Tinder Farm"
+    ],
+    [
+     1,
+     "83f9d84a-a011-4fa9-a3a4-51eb39159c54",
+     "Geothermal Crevice"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "9dbccdc5-61f7-4a7d-bbbc-5cab393e24f7",
+     "Rith's Charm"
+    ],
+    [
+     1,
+     "10bc00f7-d501-46e3-9f23-af1ddc3f6c4c",
+     "Daring Leap"
+    ],
+    [
+     2,
+     "3cbdf37b-7fe3-4791-b33c-8591158b0ce5",
+     "Primal Growth"
+    ],
+    [
+     1,
+     "73b26f12-78eb-4d01-9dd6-ee643c7a80a8",
+     "Gaea's Might"
+    ],
+    [
+     1,
+     "4ea19457-97ef-4ac8-b67c-41be1109ca73",
+     "Falling Timber"
+    ],
+    [
+     1,
+     "d5978943-52fc-4b57-9c1c-d802ade1b014",
+     "Hunting Drake"
+    ],
+    [
+     1,
+     "e7fbdebf-2275-4bf6-b364-6a1849765f94",
+     "Singe"
+    ],
+    [
+     1,
+     "f6209f18-9f40-44b4-9a8c-3445eda89928",
+     "Heroic Defiance"
+    ],
+    [
+     1,
+     "ee5a4902-f993-4fe6-92da-38636962c558",
+     "Shriek of Dread"
+    ],
+    [
+     1,
+     "d2be289e-e560-405d-9728-d8a4ee9cbf56",
+     "Tigereye Cameo"
+    ],
+    [
+     2,
+     "1f592b83-7838-4466-8bcb-093ac7346c55",
+     "Wandering Stream"
+    ],
+    [
+     1,
+     "f671e3c3-cd59-4d06-a1af-5d04892cf74d",
+     "Tranquility"
+    ],
+    [
+     1,
+     "929c231a-12d9-4f1a-9849-64a8b5a65f20",
+     "Scouting Trek"
+    ],
+    [
+     1,
+     "dd1ef824-4e61-4dee-a8f0-9cf459008f2c",
+     "Pulse of Llanowar"
+    ],
+    [
+     1,
+     "74c5bfb0-1375-46e9-9a6c-1b9fada2913b",
+     "Viashino Grappler"
+    ],
+    [
+     1,
+     "e28e1921-797b-4e6e-8058-3929af46eeb5",
+     "Scarred Puma"
+    ],
+    [
+     1,
+     "96e244ef-21b9-4795-a881-c3db23b60cc9",
+     "Cursed Flesh"
+    ],
+    [
+     1,
+     "6b26951f-57be-4524-ae0e-a102e84e81ef",
+     "Llanowar Knight"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9196&d=252687&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Daniel Clegg",
+   "placing": 3,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Barcelona 2001: Blue/White",
+   "main": [
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     8,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "9a484eb3-ae4a-465b-9dbc-f7a42a036e07",
+     "Galina's Knight"
+    ],
+    [
+     1,
+     "a56d301b-8f4c-4f12-8ee0-34c6b66faee0",
+     "Ardent Soldier"
+    ],
+    [
+     2,
+     "9629ab26-f231-481d-8392-e2450ca02b67",
+     "Glimmering Angel"
+    ],
+    [
+     1,
+     "dd1e7e89-72d7-44d7-922c-f08f0b7d5166",
+     "Obsidian Acolyte"
+    ],
+    [
+     1,
+     "8531b38a-8cc9-452b-8373-3febc733a95b",
+     "Prison Barricade"
+    ],
+    [
+     1,
+     "c7ecb785-2bfc-4953-b356-db7c27406dbb",
+     "Razorfoot Griffin"
+    ],
+    [
+     1,
+     "4ab1411e-b255-4a6e-b81a-5de7b2d4ea12",
+     "Sunscape Apprentice"
+    ],
+    [
+     1,
+     "4fee183e-973e-4be7-bb68-3e1c0c6bfb5b",
+     "Tower Drake"
+    ],
+    [
+     1,
+     "778fb830-2d2b-4f81-a193-e6b652981695",
+     "Disciple of Kangee"
+    ],
+    [
+     1,
+     "16345f75-f33e-4a31-adb1-d3563358fcec",
+     "Honorable Scout"
+    ],
+    [
+     1,
+     "a8f5a11f-3291-4ee9-a96d-4fa38af14932",
+     "Stormscape Familiar"
+    ],
+    [
+     2,
+     "ec7eb7d8-92b2-4442-856e-a9790301c3b3",
+     "Silver Drake"
+    ],
+    [
+     1,
+     "c1df6359-edf4-48cf-b8d1-6240ac291cf7",
+     "Wings of Hope"
+    ],
+    [
+     1,
+     "d69aa624-23d1-406a-b7e0-9140a6f57929",
+     "Rout"
+    ],
+    [
+     2,
+     "6f7ef1d1-c441-41ba-b7d6-6b7727ffcf04",
+     "Repulse"
+    ],
+    [
+     1,
+     "9a7e2298-8855-43a7-8cb1-4b31e4058c3f",
+     "Sway of Illusion"
+    ],
+    [
+     1,
+     "079b1f07-6910-491b-83ba-5ec41260f32d",
+     "Worldly Counsel"
+    ],
+    [
+     3,
+     "c2398875-0912-4210-90bd-b2d568a580cf",
+     "Hobble"
+    ],
+    [
+     1,
+     "ca8a0e81-f885-47ee-82bb-fb25ec61bb1c",
+     "Confound"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ca8a0e81-f885-47ee-82bb-fb25ec61bb1c",
+     "Confound"
+    ],
+    [
+     1,
+     "20602d11-c0ae-47ce-a7fd-998b12480e18",
+     "Mourning"
+    ],
+    [
+     1,
+     "23f93411-f83c-4ed2-abed-99cf905f7d7f",
+     "Bog Initiate"
+    ],
+    [
+     1,
+     "4e3c3bdc-667d-42ec-b960-159a39c53cb3",
+     "Aura Blast"
+    ],
+    [
+     1,
+     "cb02daf6-9013-4ccc-bf1f-773b757ac468",
+     "Essence Leak"
+    ],
+    [
+     1,
+     "490af644-2e85-49c7-af63-d5f0a9babff8",
+     "Guard Dogs"
+    ],
+    [
+     1,
+     "c631887c-e157-4a95-8a59-08a44854d07f",
+     "Metathran Zombie"
+    ],
+    [
+     1,
+     "6a40823f-130c-4416-a987-75e205d3e1dd",
+     "Salt Marsh"
+    ],
+    [
+     1,
+     "98423a34-f044-4811-b288-56981d604b6e",
+     "Holy Day"
+    ],
+    [
+     1,
+     "ad470afc-d1a5-4e64-8192-fb6308ed9bfe",
+     "Reviving Dose"
+    ],
+    [
+     1,
+     "cf5cf174-d976-4cd8-9721-c30fe784fb70",
+     "Dark Suspicions"
+    ],
+    [
+     1,
+     "e0c3c87b-83e3-4cff-b05f-78a192e2bba4",
+     "Irrigation Ditch"
+    ],
+    [
+     1,
+     "5aa66cb0-86b9-4e85-9a17-df78416d682d",
+     "Restrain"
+    ],
+    [
+     1,
+     "e42fb51e-254a-43ac-ad02-9f0fad0f4c8a",
+     "Scorching Lava"
+    ],
+    [
+     1,
+     "61a1748c-e772-4338-9edd-720cd5d2fc12",
+     "Surprise Deployment"
+    ],
+    [
+     1,
+     "c6b915b3-b504-42fb-8059-62a3e8e224e1",
+     "Frenzied Tilling"
+    ],
+    [
+     1,
+     "383f6020-c26d-43e8-bb07-566886626d74",
+     "Seashell Cameo"
+    ],
+    [
+     1,
+     "1579bf86-4400-4467-88e8-1c5ba1209804",
+     "Recoil"
+    ],
+    [
+     1,
+     "c8fbcef0-2cbf-4a59-8322-374dd9153ebf",
+     "Sleeping Potion"
+    ],
+    [
+     1,
+     "52793400-bc83-402a-9609-928a4d3ac812",
+     "Capashen Unicorn"
+    ],
+    [
+     1,
+     "e9e25800-9ee7-40c9-b22d-611c7281c125",
+     "Coalition Victory"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9196&d=252689&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Patrick Mello",
+   "placing": 4,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Barcelona 2001: Red/Black",
+   "main": [
+    [
+     2,
+     "6257c2fd-005f-41e3-8a72-af76df1eb134",
+     "Terminate"
+    ],
+    [
+     1,
+     "e7fbdebf-2275-4bf6-b364-6a1849765f94",
+     "Singe"
+    ],
+    [
+     1,
+     "2e03e44a-9fff-4490-859f-b42e89e8563a",
+     "Chromatic Sphere"
+    ],
+    [
+     1,
+     "c82eda61-d195-49c9-8ff0-a78dfa650689",
+     "Tribal Flames"
+    ],
+    [
+     1,
+     "e42fb51e-254a-43ac-ad02-9f0fad0f4c8a",
+     "Scorching Lava"
+    ],
+    [
+     1,
+     "f4361602-63da-430b-adbb-36d74e987aa6",
+     "Recover"
+    ],
+    [
+     1,
+     "28f55673-7aa0-497e-8434-aa70df1b5e04",
+     "Annihilate"
+    ],
+    [
+     1,
+     "f268699f-c0a2-43f7-b933-7665599ab5ff",
+     "Smoldering Tar"
+    ],
+    [
+     1,
+     "3db9bf7b-da4e-428f-aa5d-a0cd1afeb16c",
+     "Backlash"
+    ],
+    [
+     1,
+     "9aa66e7d-d5e3-4c48-9c68-b61ff2af0b1a",
+     "Thunderscape Battlemage"
+    ],
+    [
+     2,
+     "7cdcfbdf-5ec7-451b-8c96-f19d75a4d76c",
+     "Caldera Kavu"
+    ],
+    [
+     1,
+     "1b885600-def1-4b2c-a6cb-02df34d58a1b",
+     "Shivan Emissary"
+    ],
+    [
+     1,
+     "17df95b2-49ef-43ca-b3c8-66a270f457a7",
+     "Rogue Kavu"
+    ],
+    [
+     1,
+     "9777a54b-1c60-4d6b-bb83-c57cb3a1d7e6",
+     "Rage Weaver"
+    ],
+    [
+     1,
+     "5f9a968d-cc23-46d3-b28f-3779dd89c531",
+     "Pouncing Kavu"
+    ],
+    [
+     2,
+     "84c00644-d0e2-418b-b931-4e972ecb3366",
+     "Kavu Aggressor"
+    ],
+    [
+     1,
+     "2fa1bbfd-92b5-482c-b32d-4cdc286474c4",
+     "Ravenous Rats"
+    ],
+    [
+     1,
+     "da74cb57-f6de-4d05-a339-6412beb8df25",
+     "Phyrexian Slayer"
+    ],
+    [
+     1,
+     "b86c0c23-bb29-4af0-bbd4-50b3ae634375",
+     "Firescreamer"
+    ],
+    [
+     1,
+     "689f8696-dd13-4e1e-bdbc-3794c524f423",
+     "Duskwalker"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     9,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e43b25be-fe67-4eaa-80df-85718f38f904",
+     "Root Greevil"
+    ],
+    [
+     1,
+     "1820b6e9-83fd-40b9-953e-ba1a8ae69614",
+     "Sunken Hope"
+    ],
+    [
+     1,
+     "40f6ea6f-71e1-46bd-8d9a-ccb5f437892c",
+     "Thunderscape Familiar"
+    ],
+    [
+     1,
+     "170cc0c4-0fba-4751-8613-e934b0438364",
+     "Keldon Mantle"
+    ],
+    [
+     1,
+     "26d3a818-7faf-443a-a6bd-9773edaedf17",
+     "Orim's Chant"
+    ],
+    [
+     1,
+     "deb499bd-71d4-4430-8a58-a31f5ab1b239",
+     "Sinister Strength"
+    ],
+    [
+     2,
+     "bc2906cd-9e0c-4aa8-b656-fb1045d810ac",
+     "Sulfur Vent"
+    ],
+    [
+     1,
+     "2160849a-184f-4a49-8931-fd021e16f7cb",
+     "Ancient Spring"
+    ],
+    [
+     1,
+     "9123086e-ae67-46c5-aed5-6366e2fe5a8c",
+     "Llanowar Vanguard"
+    ],
+    [
+     1,
+     "07159efc-c69f-4164-a8ca-9da641dbf702",
+     "Overload"
+    ],
+    [
+     1,
+     "b35b3ea6-ae9c-4128-a47f-069d88ee49c2",
+     "Tainted Well"
+    ],
+    [
+     1,
+     "efc9498a-b740-44de-aef3-01a1fa4ee49a",
+     "Dredge"
+    ],
+    [
+     1,
+     "0decd8ea-a3d6-436b-81e9-bdd836537a1c",
+     "Defiling Tears"
+    ],
+    [
+     1,
+     "23f93411-f83c-4ed2-abed-99cf905f7d7f",
+     "Bog Initiate"
+    ],
+    [
+     1,
+     "7dcbce46-2973-4a9f-93df-95ac41ce668a",
+     "Phantasmal Terrain"
+    ],
+    [
+     1,
+     "c631887c-e157-4a95-8a59-08a44854d07f",
+     "Metathran Zombie"
+    ],
+    [
+     1,
+     "c1df6359-edf4-48cf-b8d1-6240ac291cf7",
+     "Wings of Hope"
+    ],
+    [
+     1,
+     "bbc1b96d-5a63-4091-a2c7-08bd289e0bf2",
+     "Charging Troll"
+    ],
+    [
+     1,
+     "e7fbdebf-2275-4bf6-b364-6a1849765f94",
+     "Singe"
+    ],
+    [
+     1,
+     "ff48cf80-4950-4ae4-9f7c-8d826b2f26f7",
+     "Dralnu's Crusade"
+    ],
+    [
+     1,
+     "b917e472-2550-4381-b756-45487c2c187a",
+     "Sawtooth Loon"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9196&d=252686&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Brad Swan",
+   "placing": 5,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Barcelona 2001: Green/Red-Black",
+   "main": [
+    [
+     1,
+     "7ee01801-5e42-4916-a359-64e9975090a7",
+     "Darigaaz's Charm"
+    ],
+    [
+     1,
+     "cf14d4e5-5965-45ad-97f7-26facf2884b5",
+     "Fertile Ground"
+    ],
+    [
+     1,
+     "a151c45f-0b9e-41af-90b3-fafa12e3bbce",
+     "Canopy Surge"
+    ],
+    [
+     1,
+     "c82eda61-d195-49c9-8ff0-a78dfa650689",
+     "Tribal Flames"
+    ],
+    [
+     1,
+     "e42fb51e-254a-43ac-ad02-9f0fad0f4c8a",
+     "Scorching Lava"
+    ],
+    [
+     1,
+     "f79f5cb7-d238-41ab-85f0-eb21cc6bf561",
+     "Plague Spores"
+    ],
+    [
+     1,
+     "84c912e8-6a92-47f7-88b6-e777bd0bb424",
+     "Sparkcaster"
+    ],
+    [
+     1,
+     "2232c38e-49eb-4823-a325-2342a952db72",
+     "Lava Zombie"
+    ],
+    [
+     1,
+     "3f92c684-f2fd-4fe5-bfb5-e27061d2c45b",
+     "Thornscape Familiar"
+    ],
+    [
+     1,
+     "40f6ea6f-71e1-46bd-8d9a-ccb5f437892c",
+     "Thunderscape Familiar"
+    ],
+    [
+     1,
+     "0bc58096-7925-4870-bb95-58cce51ea8e7",
+     "Mire Kavu"
+    ],
+    [
+     1,
+     "f5af6d60-decd-4e04-8841-da2d3000a405",
+     "Magma Burst"
+    ],
+    [
+     1,
+     "b215196a-3716-451f-bdbd-d16c05ace5b4",
+     "Flametongue Kavu"
+    ],
+    [
+     1,
+     "01e311d2-8fe6-4e64-9575-3ef266985f0b",
+     "Sulam Djinn"
+    ],
+    [
+     2,
+     "cf252d71-77e7-438f-b774-28e5ab2f09f6",
+     "Serpentine Kavu"
+    ],
+    [
+     1,
+     "fbe25c32-db20-464c-a0ed-d90e75b111a9",
+     "Pincer Spider"
+    ],
+    [
+     1,
+     "17df95b2-49ef-43ca-b3c8-66a270f457a7",
+     "Rogue Kavu"
+    ],
+    [
+     1,
+     "5f9a968d-cc23-46d3-b28f-3779dd89c531",
+     "Pouncing Kavu"
+    ],
+    [
+     3,
+     "2bd91ce8-1797-4dd7-8150-0d4caa7dad61",
+     "Kavu Scout"
+    ],
+    [
+     1,
+     "2c90b7fa-d5bf-4c46-92d5-3014ea1bec50",
+     "Kavu Runner"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "927d0085-9bd9-4454-8ac5-0e374237ed35",
+     "Stand or Fall"
+    ],
+    [
+     1,
+     "e939ef5e-ebe1-48cd-9e9f-eb3fd516165c",
+     "Wallop"
+    ],
+    [
+     1,
+     "33a6d78a-a3c7-44f1-8ce9-d6632123fec1",
+     "Insolence"
+    ],
+    [
+     1,
+     "23f93411-f83c-4ed2-abed-99cf905f7d7f",
+     "Bog Initiate"
+    ],
+    [
+     1,
+     "f671e3c3-cd59-4d06-a1af-5d04892cf74d",
+     "Tranquility"
+    ],
+    [
+     1,
+     "15e0250e-a23b-499a-a8d2-24fc13084c28",
+     "Steel Leaf Paladin"
+    ],
+    [
+     1,
+     "07159efc-c69f-4164-a8ca-9da641dbf702",
+     "Overload"
+    ],
+    [
+     1,
+     "00606d5e-a134-4363-9ee6-05e03d58f234",
+     "Strength of Unity"
+    ],
+    [
+     1,
+     "f627e125-15af-4e53-b34e-82b60e4ec87b",
+     "Tangle"
+    ],
+    [
+     1,
+     "9480e142-289a-439d-b6a5-2666fb0e5be3",
+     "Exotic Disease"
+    ],
+    [
+     1,
+     "f14fb965-5ebc-427a-a5b8-149f54c64171",
+     "Crown of Flames"
+    ],
+    [
+     1,
+     "43f5a93b-0f8d-48d2-ab9d-275d44cf88b5",
+     "Aggressive Urge"
+    ],
+    [
+     1,
+     "65260087-48b5-4968-8584-7cc561bb312c",
+     "Escape Routes"
+    ],
+    [
+     2,
+     "c6b915b3-b504-42fb-8059-62a3e8e224e1",
+     "Frenzied Tilling"
+    ],
+    [
+     1,
+     "70bb2690-653b-4787-bdd1-d1739a8ae545",
+     "Quirion Sentinel"
+    ],
+    [
+     1,
+     "170cc0c4-0fba-4751-8613-e934b0438364",
+     "Keldon Mantle"
+    ],
+    [
+     1,
+     "2e482522-2eef-4f6c-887a-fcc51be61dc2",
+     "Planeswalker's Fury"
+    ],
+    [
+     1,
+     "3e6e70eb-6638-4aa6-997b-90f5810e12a0",
+     "Llanowar Cavalry"
+    ],
+    [
+     1,
+     "285c9f49-4aeb-468c-bb41-f5ccb5257e2b",
+     "Yavimaya Kavu"
+    ],
+    [
+     1,
+     "b5e9599f-9561-4e3f-9904-9a4dab98cabb",
+     "Star Compass"
+    ],
+    [
+     1,
+     "cc22c210-efd0-494c-8560-448b038b3c5f",
+     "Orim's Touch"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9196&d=252690&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Albertus Law",
+   "placing": 6,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Barcelona 2001: Blue/Black/Red",
+   "main": [
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "57d93683-8739-49ef-856a-5a70f92d8763",
+     "Urborg Drake"
+    ],
+    [
+     1,
+     "cf2bacd3-b1ac-4863-b9c7-1e0a8d4854f3",
+     "Stormscape Apprentice"
+    ],
+    [
+     2,
+     "8fc72080-8d4d-427d-ae30-065bc8ee9a28",
+     "Tidal Visionary"
+    ],
+    [
+     1,
+     "c39c1604-3bae-454d-9985-85101e51ec6e",
+     "Vodalian Serpent"
+    ],
+    [
+     1,
+     "689f8696-dd13-4e1e-bdbc-3794c524f423",
+     "Duskwalker"
+    ],
+    [
+     1,
+     "7947a210-32d0-4c99-82b4-4b5969447832",
+     "Urborg Shambler"
+    ],
+    [
+     1,
+     "f85aef9b-b6ad-4716-b48b-5e26b474a59d",
+     "Tek"
+    ],
+    [
+     1,
+     "c615540b-bf85-4e16-8ac2-9d541cba732f",
+     "Morgue Toad"
+    ],
+    [
+     1,
+     "dfeaec62-ca77-46dc-8eae-f627a5e1c02a",
+     "Phyrexian Bloodstock"
+    ],
+    [
+     1,
+     "d2b1b4dd-e860-40d8-8e07-1dee5be65bc4",
+     "Volcano Imp"
+    ],
+    [
+     1,
+     "f5af6d60-decd-4e04-8841-da2d3000a405",
+     "Magma Burst"
+    ],
+    [
+     1,
+     "c5b4131e-13aa-4a22-b8f5-e5f9d366cb4f",
+     "Tahngarth, Talruum Hero"
+    ],
+    [
+     1,
+     "a8f5a11f-3291-4ee9-a96d-4fa38af14932",
+     "Stormscape Familiar"
+    ],
+    [
+     2,
+     "81c40bd8-b989-41e8-9527-eae8fb87311d",
+     "Cavern Harpy"
+    ],
+    [
+     1,
+     "1579bf86-4400-4467-88e8-1c5ba1209804",
+     "Recoil"
+    ],
+    [
+     1,
+     "5241182d-e2ca-4b31-809f-fbff2822dbf6",
+     "Traveler's Cloak"
+    ],
+    [
+     1,
+     "51f561db-ca7f-4661-bc04-99b8af02b8c9",
+     "Collective Restraint"
+    ],
+    [
+     1,
+     "96e244ef-21b9-4795-a881-c3db23b60cc9",
+     "Cursed Flesh"
+    ],
+    [
+     1,
+     "20602d11-c0ae-47ce-a7fd-998b12480e18",
+     "Mourning"
+    ],
+    [
+     1,
+     "f4361602-63da-430b-adbb-36d74e987aa6",
+     "Recover"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "5241182d-e2ca-4b31-809f-fbff2822dbf6",
+     "Traveler's Cloak"
+    ],
+    [
+     1,
+     "00606d5e-a134-4363-9ee6-05e03d58f234",
+     "Strength of Unity"
+    ],
+    [
+     1,
+     "74c5bfb0-1375-46e9-9a6c-1b9fada2913b",
+     "Viashino Grappler"
+    ],
+    [
+     1,
+     "33a6d78a-a3c7-44f1-8ce9-d6632123fec1",
+     "Insolence"
+    ],
+    [
+     1,
+     "2d3010d5-5c21-4342-ad79-a737b6731230",
+     "Scavenged Weaponry"
+    ],
+    [
+     1,
+     "5f9a968d-cc23-46d3-b28f-3779dd89c531",
+     "Pouncing Kavu"
+    ],
+    [
+     1,
+     "c6b915b3-b504-42fb-8059-62a3e8e224e1",
+     "Frenzied Tilling"
+    ],
+    [
+     2,
+     "e4ad4b81-3685-4f95-84c0-755263b9d3b1",
+     "Maggot Carrier"
+    ],
+    [
+     1,
+     "82c583ab-8158-4074-a3ff-b7a05ecc8ab1",
+     "Kavu Chameleon"
+    ],
+    [
+     1,
+     "e0c3c87b-83e3-4cff-b05f-78a192e2bba4",
+     "Irrigation Ditch"
+    ],
+    [
+     1,
+     "cb02daf6-9013-4ccc-bf1f-773b757ac468",
+     "Essence Leak"
+    ],
+    [
+     1,
+     "064c5a14-c2f2-4b7a-8e0b-01b9995e8f89",
+     "Rewards of Diversity"
+    ],
+    [
+     1,
+     "16ad3b64-a87f-47e8-8e7b-b97bf084a3d2",
+     "Ruham Djinn"
+    ],
+    [
+     1,
+     "e2975a88-5a5a-462a-90b9-d8c00150b6d3",
+     "Quirion Elves"
+    ],
+    [
+     1,
+     "17407b73-0dbe-4a71-84ec-3aaca9651f5b",
+     "Pygmy Kavu"
+    ],
+    [
+     1,
+     "58eaaa8b-45c6-439b-bdd1-5f4e77a75a8c",
+     "Terminal Moraine"
+    ],
+    [
+     1,
+     "cf438848-da86-4db6-b3b8-4dd8570be3b8",
+     "Archaeological Dig"
+    ],
+    [
+     1,
+     "300cba5a-adbb-4852-be06-ac00d9d6fd37",
+     "Dismantling Blow"
+    ],
+    [
+     1,
+     "65260087-48b5-4968-8584-7cc561bb312c",
+     "Escape Routes"
+    ],
+    [
+     1,
+     "d44ff432-7485-448f-a08d-8417e18b8820",
+     "Kavu Recluse"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9196&d=252688&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Yuri Kolomeyko",
+   "placing": 7,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Barcelona 2001: White/Blue/Green",
+   "main": [
+    [
+     1,
+     "e9795590-0918-49f9-b37c-1278c8616ab1",
+     "Treva's Charm"
+    ],
+    [
+     1,
+     "c2398875-0912-4210-90bd-b2d568a580cf",
+     "Hobble"
+    ],
+    [
+     1,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     1,
+     "cf14d4e5-5965-45ad-97f7-26facf2884b5",
+     "Fertile Ground"
+    ],
+    [
+     1,
+     "43f5a93b-0f8d-48d2-ab9d-275d44cf88b5",
+     "Aggressive Urge"
+    ],
+    [
+     1,
+     "cc22c210-efd0-494c-8560-448b038b3c5f",
+     "Orim's Touch"
+    ],
+    [
+     1,
+     "ec7eb7d8-92b2-4442-856e-a9790301c3b3",
+     "Silver Drake"
+    ],
+    [
+     1,
+     "3f92c684-f2fd-4fe5-bfb5-e27061d2c45b",
+     "Thornscape Familiar"
+    ],
+    [
+     1,
+     "01565f61-a3c8-42ca-99f3-07cfc64034a2",
+     "Stone Kavu"
+    ],
+    [
+     2,
+     "542c5eaf-8b03-4406-a794-30c56b61d637",
+     "Samite Pilgrim"
+    ],
+    [
+     1,
+     "4d74c735-8035-4c42-bfb1-1bc97e5bdd9a",
+     "Aurora Griffin"
+    ],
+    [
+     1,
+     "ebb68e03-b2a5-4c5c-8e3b-968cd241d1f0",
+     "Thornscape Apprentice"
+    ],
+    [
+     1,
+     "cf252d71-77e7-438f-b774-28e5ab2f09f6",
+     "Serpentine Kavu"
+    ],
+    [
+     1,
+     "cf2bacd3-b1ac-4863-b9c7-1e0a8d4854f3",
+     "Stormscape Apprentice"
+    ],
+    [
+     1,
+     "4ab1411e-b255-4a6e-b81a-5de7b2d4ea12",
+     "Sunscape Apprentice"
+    ],
+    [
+     1,
+     "79bf98c8-1169-477d-838e-2ebc0fa396dc",
+     "Rainbow Crow"
+    ],
+    [
+     1,
+     "c7ecb785-2bfc-4953-b356-db7c27406dbb",
+     "Razorfoot Griffin"
+    ],
+    [
+     2,
+     "aaaaf370-6486-4e17-9a93-92e05ebcf29f",
+     "Rampant Elephant"
+    ],
+    [
+     1,
+     "dd1e7e89-72d7-44d7-922c-f08f0b7d5166",
+     "Obsidian Acolyte"
+    ],
+    [
+     1,
+     "d45c6c3f-6079-40c1-9083-06f2f2431bcc",
+     "Benalish Trapper"
+    ],
+    [
+     1,
+     "bfb799d2-b2fa-4efb-91d7-a457230b370f",
+     "Noble Panther"
+    ],
+    [
+     7,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "a26c4076-c488-4700-8e32-4ceeeac2c29a",
+     "Quirion Trailblazer"
+    ],
+    [
+     1,
+     "a5ef15b5-83d2-4b23-9403-a9a52be46154",
+     "Treefolk Healer"
+    ],
+    [
+     1,
+     "064c5a14-c2f2-4b7a-8e0b-01b9995e8f89",
+     "Rewards of Diversity"
+    ],
+    [
+     1,
+     "2fc42640-983a-49ca-9020-7756135077b4",
+     "Fight or Flight"
+    ],
+    [
+     2,
+     "e43b25be-fe67-4eaa-80df-85718f38f904",
+     "Root Greevil"
+    ],
+    [
+     1,
+     "ad470afc-d1a5-4e64-8192-fb6308ed9bfe",
+     "Reviving Dose"
+    ],
+    [
+     1,
+     "c39c1604-3bae-454d-9985-85101e51ec6e",
+     "Vodalian Serpent"
+    ],
+    [
+     1,
+     "300cba5a-adbb-4852-be06-ac00d9d6fd37",
+     "Dismantling Blow"
+    ],
+    [
+     1,
+     "15e0250e-a23b-499a-a8d2-24fc13084c28",
+     "Steel Leaf Paladin"
+    ],
+    [
+     1,
+     "9123086e-ae67-46c5-aed5-6366e2fe5a8c",
+     "Llanowar Vanguard"
+    ],
+    [
+     1,
+     "ce2c420b-e569-4715-b65b-4a097700799d",
+     "Whip Silk"
+    ],
+    [
+     1,
+     "615603bb-3899-4419-9444-e4b64c94a438",
+     "Sunscape Familiar"
+    ],
+    [
+     1,
+     "d44ff432-7485-448f-a08d-8417e18b8820",
+     "Kavu Recluse"
+    ],
+    [
+     1,
+     "8fc72080-8d4d-427d-ae30-065bc8ee9a28",
+     "Tidal Visionary"
+    ],
+    [
+     1,
+     "ee5a4902-f993-4fe6-92da-38636962c558",
+     "Shriek of Dread"
+    ],
+    [
+     1,
+     "a552edbe-bd5d-4281-8d9f-d03f4b10815d",
+     "Horned Cheetah"
+    ],
+    [
+     1,
+     "7dcbce46-2973-4a9f-93df-95ac41ce668a",
+     "Phantasmal Terrain"
+    ],
+    [
+     1,
+     "bd7ad427-11d9-40d1-b292-71f985711665",
+     "Barrin's Unmaking"
+    ],
+    [
+     1,
+     "f8d227b6-1627-4ea1-b815-887094497abf",
+     "Probe"
+    ],
+    [
+     1,
+     "aaaaf370-6486-4e17-9a93-92e05ebcf29f",
+     "Rampant Elephant"
+    ],
+    [
+     1,
+     "10bc00f7-d501-46e3-9f23-af1ddc3f6c4c",
+     "Daring Leap"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9196&d=252684&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Chad Ellis",
+   "placing": 8,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Barcelona 2001: Blue/Black/Red",
+   "main": [
+    [
+     1,
+     "deb499bd-71d4-4430-8a58-a31f5ab1b239",
+     "Sinister Strength"
+    ],
+    [
+     1,
+     "8574f57a-768d-42a0-ac8c-cc0a1de181e0",
+     "Bog Down"
+    ],
+    [
+     2,
+     "e42fb51e-254a-43ac-ad02-9f0fad0f4c8a",
+     "Scorching Lava"
+    ],
+    [
+     2,
+     "063b0f5d-af27-4681-87b9-b553f6887061",
+     "Soul Burn"
+    ],
+    [
+     1,
+     "20602d11-c0ae-47ce-a7fd-998b12480e18",
+     "Mourning"
+    ],
+    [
+     1,
+     "277757c6-4c4c-4a4c-84f6-4a64fe3b3bfe",
+     "Hypnotic Cloud"
+    ],
+    [
+     1,
+     "96e244ef-21b9-4795-a881-c3db23b60cc9",
+     "Cursed Flesh"
+    ],
+    [
+     1,
+     "f8d227b6-1627-4ea1-b815-887094497abf",
+     "Probe"
+    ],
+    [
+     1,
+     "f79f5cb7-d238-41ab-85f0-eb21cc6bf561",
+     "Plague Spores"
+    ],
+    [
+     1,
+     "38ee748d-adcd-41df-9b23-d2a34829784c",
+     "Stormscape Battlemage"
+    ],
+    [
+     2,
+     "7cdcfbdf-5ec7-451b-8c96-f19d75a4d76c",
+     "Caldera Kavu"
+    ],
+    [
+     1,
+     "d2b1b4dd-e860-40d8-8e07-1dee5be65bc4",
+     "Volcano Imp"
+    ],
+    [
+     1,
+     "dfeaec62-ca77-46dc-8eae-f627a5e1c02a",
+     "Phyrexian Bloodstock"
+    ],
+    [
+     1,
+     "598a7347-b772-4839-a02f-b930076c1354",
+     "Ancient Kavu"
+    ],
+    [
+     1,
+     "5feedfb0-30e6-400d-9e28-d541ea1aa14e",
+     "Plague Spitter"
+    ],
+    [
+     1,
+     "da74cb57-f6de-4d05-a339-6412beb8df25",
+     "Phyrexian Slayer"
+    ],
+    [
+     1,
+     "58ed1294-ba7d-43a1-b988-8d78d9fa0e3e",
+     "Phyrexian Battleflies"
+    ],
+    [
+     1,
+     "236fbf12-f908-4918-babb-1558e767cbe3",
+     "Vicious Kavu"
+    ],
+    [
+     1,
+     "fb3d438e-5e04-45a0-8d16-db63f0faff75",
+     "Shivan Zombie"
+    ],
+    [
+     1,
+     "018129dd-f578-4fc9-b6f8-b13ed0c75a8d",
+     "Urborg Volcano"
+    ],
+    [
+     1,
+     "bc2906cd-9e0c-4aa8-b656-fb1045d810ac",
+     "Sulfur Vent"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b35b3ea6-ae9c-4128-a47f-069d88ee49c2",
+     "Tainted Well"
+    ],
+    [
+     1,
+     "3745aea4-4455-4859-9772-bcfd14e4067b",
+     "Addle"
+    ],
+    [
+     1,
+     "52793400-bc83-402a-9609-928a4d3ac812",
+     "Capashen Unicorn"
+    ],
+    [
+     1,
+     "b0aeeeb6-490c-4638-a4ad-498e4d85413e",
+     "Urza's Guilt"
+    ],
+    [
+     1,
+     "cf14d4e5-5965-45ad-97f7-26facf2884b5",
+     "Fertile Ground"
+    ],
+    [
+     1,
+     "2d3010d5-5c21-4342-ad79-a737b6731230",
+     "Scavenged Weaponry"
+    ],
+    [
+     1,
+     "9e112393-962b-461e-a605-9f8d6a1ebaa4",
+     "Llanowar Elite"
+    ],
+    [
+     2,
+     "14c1adf8-950b-4f64-9c84-956a623448f4",
+     "Malicious Advice"
+    ],
+    [
+     1,
+     "a5ce2ccd-8c78-4749-8854-cb5fa5f4738e",
+     "Allied Strategies"
+    ],
+    [
+     1,
+     "b8ce3f84-2053-4d16-ab3d-e552bd8d0e8c",
+     "Vigorous Charge"
+    ],
+    [
+     1,
+     "93d0691f-17b8-458b-a624-e182fc481f49",
+     "Ertai's Trickery"
+    ],
+    [
+     1,
+     "6b26951f-57be-4524-ae0e-a102e84e81ef",
+     "Llanowar Knight"
+    ],
+    [
+     1,
+     "bd7ad427-11d9-40d1-b292-71f985711665",
+     "Barrin's Unmaking"
+    ],
+    [
+     1,
+     "079b1f07-6910-491b-83ba-5ec41260f32d",
+     "Worldly Counsel"
+    ],
+    [
+     2,
+     "de8ebe4b-d86d-478b-946e-f83e1409b63f",
+     "Gerrard's Command"
+    ],
+    [
+     1,
+     "7dcbce46-2973-4a9f-93df-95ac41ce668a",
+     "Phantasmal Terrain"
+    ],
+    [
+     1,
+     "2bd91ce8-1797-4dd7-8150-0d4caa7dad61",
+     "Kavu Scout"
+    ],
+    [
+     1,
+     "76347258-71d5-4874-adde-ff7aa932b808",
+     "Disrupt"
+    ],
+    [
+     1,
+     "598a7347-b772-4839-a02f-b930076c1354",
+     "Ancient Kavu"
+    ],
+    [
+     1,
+     "615603bb-3899-4419-9444-e4b64c94a438",
+     "Sunscape Familiar"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9196&d=252691&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

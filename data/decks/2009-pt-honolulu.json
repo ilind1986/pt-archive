@@ -1,0 +1,1868 @@
+{
+ "event_id": "2009-pt-honolulu",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Kazuya Mitamura"
+  },
+  {
+   "place": 2,
+   "player": "Michal Hebky"
+  },
+  {
+   "place": 3,
+   "player": "Paul Rietzl"
+  },
+  {
+   "place": 4,
+   "player": "Conley Woods"
+  },
+  {
+   "place": 5,
+   "player": "Christophe Gregoir"
+  },
+  {
+   "place": 6,
+   "player": "Zac Hill"
+  },
+  {
+   "place": 7,
+   "player": "Brian Kibler"
+  },
+  {
+   "place": 8,
+   "player": "Tom Ross"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Kazuya Mitamura",
+   "placing": 1,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Honolulu 2009: Red / Green / Splash Black",
+   "main": [
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "8ec6b0f1-8928-457c-adf0-c74a28edc86f",
+     "Blister Beetle"
+    ],
+    [
+     1,
+     "3f0c9466-5ab9-4205-a84f-b4b27b5a678e",
+     "Bloodbraid Elf"
+    ],
+    [
+     1,
+     "89599a64-19fc-47ad-a116-3ce0a10fa546",
+     "Carrion Thrash"
+    ],
+    [
+     1,
+     "3992369a-2158-4cf8-b7e5-be517b91c1f5",
+     "Deadshot Minotaur"
+    ],
+    [
+     1,
+     "3aab84f2-731c-4079-9623-0b0c433442c3",
+     "Drumhunter"
+    ],
+    [
+     2,
+     "c92221f7-76e8-483a-9d68-b19ff4d0baaf",
+     "Ember Weaver"
+    ],
+    [
+     1,
+     "3cc99034-6eaf-4e45-9bff-57b74847343e",
+     "Goblin Outlander"
+    ],
+    [
+     1,
+     "f2126eb9-892c-4788-95cc-6f3e59f0375d",
+     "Gorger Wurm"
+    ],
+    [
+     1,
+     "84a3ebc2-5c38-40ef-b5f4-62a92cbca493",
+     "Jund Sojourners"
+    ],
+    [
+     1,
+     "a585186c-d7c2-4f8b-acdc-c5f9ab950398",
+     "Jungle Weaver"
+    ],
+    [
+     1,
+     "2e29025e-6954-4fbd-933f-81c2309c704e",
+     "Monstrous Carabid"
+    ],
+    [
+     1,
+     "db4d2580-50f4-4986-8091-769b4d2f6d72",
+     "Naya Battlemage"
+    ],
+    [
+     1,
+     "c497c4f2-62c5-44fc-b485-f8d40868d8dc",
+     "Rhox Brute"
+    ],
+    [
+     2,
+     "1c329131-bef2-41c6-823a-136c110ff0ad",
+     "Vithian Stinger"
+    ],
+    [
+     1,
+     "f014b1a1-20ef-475c-bf83-f1a82e68ab97",
+     "Fiery Fall"
+    ],
+    [
+     1,
+     "0ff0a309-9b4a-4f9e-9ea6-c4d07906ebec",
+     "Quietus Spike"
+    ],
+    [
+     1,
+     "03220765-8a9d-4d4a-88d5-98df975ce13c",
+     "Sangrite Backlash"
+    ],
+    [
+     1,
+     "c20635d2-20e9-48f7-88f0-6de0f953bb08",
+     "Sylvan Bounty"
+    ],
+    [
+     1,
+     "530140f1-e992-4b5e-882c-c15bacc328fa",
+     "Trace of Abundance"
+    ],
+    [
+     1,
+     "522297b1-493a-4c62-a82a-3017c44183e8",
+     "Vengeful Rebirth"
+    ],
+    [
+     1,
+     "c0f69063-9079-4e7a-98dc-c29da8171d33",
+     "Violent Outburst"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "12134f7d-433a-416a-b668-c1a21984c94b",
+     "Aerie Mystics"
+    ],
+    [
+     1,
+     "518115c9-0f0f-4249-81ff-e79b27dda1be",
+     "Aven Trailblazer"
+    ],
+    [
+     1,
+     "c1cb870a-8c1f-435c-b678-e456c4d2d627",
+     "Banewasp Affliction"
+    ],
+    [
+     1,
+     "9e34ab18-5d39-49d9-9d3d-e1d4a3611b87",
+     "Constricting Tendrils"
+    ],
+    [
+     1,
+     "49199997-65cd-4cb9-bdd6-74c93c1f6b5a",
+     "Cumber Stone"
+    ],
+    [
+     1,
+     "b090f1e5-1f7e-4492-9928-c5911a8ef95b",
+     "Demonic Dread"
+    ],
+    [
+     1,
+     "cc519689-031c-48ba-9c79-3f5a435a0848",
+     "Drastic Revelation"
+    ],
+    [
+     1,
+     "343a258e-ea46-4acb-8543-9f869e43bc59",
+     "Fire-Field Ogre"
+    ],
+    [
+     1,
+     "4e4991b3-11c4-4408-a752-67e51f0fae44",
+     "Paragon of the Amesha"
+    ],
+    [
+     2,
+     "6a9c3401-570c-41cb-a605-75dfa57d6ab7",
+     "Relic of Progenitus"
+    ],
+    [
+     1,
+     "c51fc4f2-76a6-4337-ab8f-1b3e84f82019",
+     "Shard Convergence"
+    ],
+    [
+     1,
+     "6d9aaa70-b2cc-424c-8095-a0b2fa272db3",
+     "Shield of the Righteous"
+    ],
+    [
+     1,
+     "45bef776-121b-4489-9c46-f7b4fd4c3c0d",
+     "Skyward Eye Prophets"
+    ],
+    [
+     1,
+     "28ebe75a-cddd-469b-be8a-286776b83388",
+     "Stormcaller's Boon"
+    ],
+    [
+     1,
+     "e97870a3-855a-4701-8344-91a90095f70a",
+     "Vagrant Plowbeasts"
+    ],
+    [
+     1,
+     "8046981c-d68c-4fbb-a133-8037996c9d10",
+     "Wandering Goblins"
+    ],
+    [
+     1,
+     "113d6c3c-3492-47aa-81d1-359d852d8d0a",
+     "Waveskimmer Aven"
+    ],
+    [
+     1,
+     "07237694-b5d5-4c92-a429-55e343b8dd1c",
+     "Yoked Plowbeast"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9227&d=252934&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 19,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Michal Hebky",
+   "placing": 2,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Honolulu 2009: Green / Blue / White",
+   "main": [
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "2ae77795-6a80-498b-bf69-6fd612f601e4",
+     "Seaside Citadel"
+    ],
+    [
+     1,
+     "01518a87-6b16-4b7b-805d-b652404c6356",
+     "Aven Squire"
+    ],
+    [
+     1,
+     "518115c9-0f0f-4249-81ff-e79b27dda1be",
+     "Aven Trailblazer"
+    ],
+    [
+     1,
+     "b597e801-2648-48b9-8a21-02baa13e37af",
+     "Court Homunculus"
+    ],
+    [
+     1,
+     "19055292-1a79-413e-8056-7d4aec9839ed",
+     "Dawnray Archer"
+    ],
+    [
+     1,
+     "2b6aaa8b-b90d-459f-95d4-9e00ee134f8e",
+     "Deft Duelist"
+    ],
+    [
+     1,
+     "69191459-36ca-4e71-b4bb-0270c4cdaee9",
+     "Enlisted Wurm"
+    ],
+    [
+     2,
+     "aeb6cb00-e8bd-4610-aa39-29663d9c9160",
+     "Esper Cormorants"
+    ],
+    [
+     2,
+     "b34a7a9e-d740-4ddc-9b3c-8c49555ee2aa",
+     "Ethercaste Knight"
+    ],
+    [
+     1,
+     "7ef8df9f-3fab-44fd-b5a9-f57e54dbc38e",
+     "Guardians of Akrasa"
+    ],
+    [
+     1,
+     "fb51bafe-5a70-4910-a42e-ef75d9dd2f0a",
+     "Kathari Screecher"
+    ],
+    [
+     1,
+     "01fda82a-227d-4e3d-8481-a13c3812392a",
+     "Messenger Falcons"
+    ],
+    [
+     1,
+     "d1f986dc-e0f0-4cc6-9dc4-fe97608da332",
+     "Naya Hushblade"
+    ],
+    [
+     1,
+     "01d70534-7c26-4a54-9eca-d0ebbefc2159",
+     "Valeron Outlander"
+    ],
+    [
+     2,
+     "113d6c3c-3492-47aa-81d1-359d852d8d0a",
+     "Waveskimmer Aven"
+    ],
+    [
+     1,
+     "11369d8b-6443-43c3-a60f-dd920a4e8c08",
+     "Winged Coatl"
+    ],
+    [
+     1,
+     "324889d6-c857-41ed-bb60-408809fc9964",
+     "Bant Charm"
+    ],
+    [
+     1,
+     "4e694613-e2e1-4ae3-baa8-f372259e91cf",
+     "Courier's Capsule"
+    ],
+    [
+     1,
+     "3e50d4c9-343b-42e7-b777-9d479e97e776",
+     "Crystallization"
+    ],
+    [
+     1,
+     "a292ca5b-2472-4b02-a26b-d1b5b717a34b",
+     "Fieldmist Borderpost"
+    ],
+    [
+     1,
+     "75fcb9ce-ac01-4048-82b7-9100143e3b07",
+     "Obelisk of Alara"
+    ],
+    [
+     1,
+     "50fd4cf3-c347-4eb9-ab15-a9b0c5ea8b0f",
+     "Soul's Majesty"
+    ],
+    [
+     1,
+     "b8141489-00fa-4aba-85d0-4c883196fece",
+     "Wildfield Borderpost"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "16e555f2-5aa8-4100-a036-eed48db0e84a",
+     "Bone Saw"
+    ],
+    [
+     1,
+     "44d30168-8203-4a8e-a11f-b4a068231e55",
+     "Cathartic Adept"
+    ],
+    [
+     1,
+     "9e34ab18-5d39-49d9-9d3d-e1d4a3611b87",
+     "Constricting Tendrils"
+    ],
+    [
+     1,
+     "0c59db70-9cb4-4edf-ba6e-12ffa7c06b7b",
+     "Esper Sojourners"
+    ],
+    [
+     1,
+     "b0f6130c-58f7-4693-894c-598cd9a38ce7",
+     "Frontline Sage"
+    ],
+    [
+     1,
+     "945ac15c-780b-44a9-8a8e-011cf1c30876",
+     "Hindering Light"
+    ],
+    [
+     1,
+     "91d0a557-7a80-46d5-b823-392a84a6be44",
+     "Illusory Demon"
+    ],
+    [
+     1,
+     "bbf07946-33d0-48fe-85af-022e9b0b834c",
+     "Kathari Remnant"
+    ],
+    [
+     1,
+     "236f318e-9bd1-4eb0-8b19-af015b3a74ea",
+     "Marble Chalice"
+    ],
+    [
+     1,
+     "3f96dfd3-975a-4595-95c1-d2f04a86cb37",
+     "Obelisk of Bant"
+    ],
+    [
+     1,
+     "7e607fc7-ec22-4249-8936-70a026f9996d",
+     "Resounding Wave"
+    ],
+    [
+     1,
+     "c7dbd008-e941-497e-8305-80c53b1dffe2",
+     "Tukatongue Thallid"
+    ],
+    [
+     1,
+     "9b00b4c2-d5c4-4cf7-bdcf-cd96297c4350",
+     "Valiant Guard"
+    ],
+    [
+     1,
+     "1ed63322-f877-4f1c-90bd-e1adb3668d6d",
+     "Vectis Dominator"
+    ],
+    [
+     1,
+     "001c6369-df13-427d-89df-718d5c09f382",
+     "Vedalken Heretic"
+    ],
+    [
+     1,
+     "dafd4385-e64f-4a4a-93c4-b0ac6bd30d41",
+     "Wretched Banquet"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9227&d=252929&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 16,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Paul Rietzl",
+   "placing": 3,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Honolulu 2009: Green / Red / Black",
+   "main": [
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "7eadffcb-1e15-44c1-b1db-78c71b8ec1ce",
+     "Rupture Spire"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "89599a64-19fc-47ad-a116-3ce0a10fa546",
+     "Carrion Thrash"
+    ],
+    [
+     1,
+     "4a1b8db2-8814-45b3-ab8a-a1c8522d7fa1",
+     "Cavern Thoctar"
+    ],
+    [
+     1,
+     "8d7933c4-4c74-492f-a9cd-50b339a4b29e",
+     "Druid of the Anima"
+    ],
+    [
+     2,
+     "c6a3a882-a127-4590-93d7-679ef4313efe",
+     "Elvish Visionary"
+    ],
+    [
+     1,
+     "7c4fc524-4734-4fb8-a5ca-ac2617242c3f",
+     "Hissing Iguanar"
+    ],
+    [
+     1,
+     "2e29025e-6954-4fbd-933f-81c2309c704e",
+     "Monstrous Carabid"
+    ],
+    [
+     1,
+     "d7fd16ce-282d-49cd-b2b4-0d25935e7a72",
+     "Mycoloth"
+    ],
+    [
+     1,
+     "333555d6-3fcc-4021-ab60-afc36d723877",
+     "Nacatl Outlander"
+    ],
+    [
+     1,
+     "16b723bc-aab9-40f2-8e1b-b9c2bd2af3bc",
+     "Putrid Leech"
+    ],
+    [
+     1,
+     "c497c4f2-62c5-44fc-b485-f8d40868d8dc",
+     "Rhox Brute"
+    ],
+    [
+     1,
+     "3b9117a1-cd2d-4478-beda-1049e0b0f8eb",
+     "Sacellum Archers"
+    ],
+    [
+     1,
+     "1a185f90-69eb-496b-8e38-8dcf241a84a4",
+     "Scarland Thrinax"
+    ],
+    [
+     1,
+     "d0a3b261-3daf-4082-8bc5-e66326a6c382",
+     "Valley Rannet"
+    ],
+    [
+     1,
+     "d5277fe0-b707-41bb-9ff9-62f8be249dd2",
+     "Wild Leotau"
+    ],
+    [
+     1,
+     "a6496440-dc0c-4d9b-bf37-f537b6f0187b",
+     "Blightning"
+    ],
+    [
+     1,
+     "1d8e39c9-e04d-4328-af66-db6e1241ac06",
+     "Colossal Might"
+    ],
+    [
+     1,
+     "d0d2c45b-b6e3-4999-bdab-976e8f0d6617",
+     "Dragon Fodder"
+    ],
+    [
+     1,
+     "44570849-b2b0-47a8-9d77-f7c738896a0a",
+     "Might of Alara"
+    ],
+    [
+     1,
+     "03220765-8a9d-4d4a-88d5-98df975ce13c",
+     "Sangrite Backlash"
+    ],
+    [
+     1,
+     "2a4cde8f-38e0-439b-9928-95ab23317f70",
+     "Skeletonize"
+    ],
+    [
+     2,
+     "3f65d1f8-3e46-4e3d-b087-5496a4106e4e",
+     "Veinfire Borderpost"
+    ],
+    [
+     1,
+     "af08dae2-ba32-4a34-b8c1-b49d45ce0b6b",
+     "Yoke of the Damned"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "137b5708-50a9-4f4c-84e6-9043be9f1989",
+     "Anathemancer"
+    ],
+    [
+     1,
+     "79d290ea-c095-4135-9711-f3ce089dae43",
+     "Architects of Will"
+    ],
+    [
+     1,
+     "81e6ade9-a38f-4655-b09c-9ca41a11face",
+     "Breath of Malfegor"
+    ],
+    [
+     1,
+     "d94a6e12-0197-4125-9a8c-431e42edb1da",
+     "Gloryscale Viashino"
+    ],
+    [
+     1,
+     "21f507fd-6a26-455c-879a-f838e0aa2a43",
+     "Grixis Sojourners"
+    ],
+    [
+     1,
+     "5d045695-e4b3-4daa-bfab-d77640fedfd6",
+     "Knotvine Mystic"
+    ],
+    [
+     1,
+     "4a2a7eca-3477-4858-9dab-ba80d4d704cd",
+     "Lightning Talons"
+    ],
+    [
+     1,
+     "7c72df45-c3bd-4fb9-8365-5a5639566742",
+     "Molten Frame"
+    ],
+    [
+     1,
+     "eb0be178-55f9-4743-8128-34bc86f134ec",
+     "Obelisk of Jund"
+    ],
+    [
+     1,
+     "755ab107-0f65-4536-aa4b-8e9d35a9e524",
+     "Pestilent Kathari"
+    ],
+    [
+     1,
+     "34bd39ed-4058-4c65-ba5f-9ac5cf7c166a",
+     "Rhox Bodyguard"
+    ],
+    [
+     1,
+     "a38ef622-d793-4867-a818-5c27982608b7",
+     "Scattershot Archer"
+    ],
+    [
+     1,
+     "9e862e4a-254d-4d39-b2cf-4beed6db761f",
+     "Skill Borrower"
+    ],
+    [
+     1,
+     "87e148a0-4299-4771-b68a-6652a4c1c535",
+     "Toxic Iguanar"
+    ],
+    [
+     1,
+     "9b00b4c2-d5c4-4cf7-bdcf-cd96297c4350",
+     "Valiant Guard"
+    ],
+    [
+     1,
+     "c0f69063-9079-4e7a-98dc-c29da8171d33",
+     "Violent Outburst"
+    ],
+    [
+     1,
+     "113d6c3c-3492-47aa-81d1-359d852d8d0a",
+     "Waveskimmer Aven"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9227&d=252930&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 17,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Conley Woods",
+   "placing": 4,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Honolulu 2009: Red / Blue / Black / Multisplash",
+   "main": [
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "71e28800-c42c-48c0-95e5-0296be54a4e8",
+     "Naya Panorama"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "86a7dba7-aff9-4086-b149-03eee812249f",
+     "Caldera Hellion"
+    ],
+    [
+     1,
+     "0c7163e6-f5a1-45a5-88c2-19dd9ef0a587",
+     "Canyon Minotaur"
+    ],
+    [
+     1,
+     "fcbe14c4-1b0d-486f-bb9c-0fed452668cb",
+     "Faerie Mechanist"
+    ],
+    [
+     1,
+     "343a258e-ea46-4acb-8543-9f869e43bc59",
+     "Fire-Field Ogre"
+    ],
+    [
+     1,
+     "67b8b67d-fda3-4a62-9bfb-51a171638502",
+     "Fleshformer"
+    ],
+    [
+     1,
+     "9087928a-4732-4661-b3ed-d0b1ea06edf6",
+     "Grixis Slavedriver"
+    ],
+    [
+     2,
+     "488ca652-653b-4bb3-891c-874efdd418ff",
+     "Pale Recluse"
+    ],
+    [
+     1,
+     "4e4991b3-11c4-4408-a752-67e51f0fae44",
+     "Paragon of the Amesha"
+    ],
+    [
+     1,
+     "975b4e0f-1133-4ffa-a6b1-d319d248dcde",
+     "Parasitic Strix"
+    ],
+    [
+     2,
+     "562aaf81-e70a-401d-a638-bb7ce4f40626",
+     "Ridge Rannet"
+    ],
+    [
+     1,
+     "9cc092f9-e8f0-40ea-847d-813b70f889db",
+     "Wall of Denial"
+    ],
+    [
+     1,
+     "3963140c-da67-43e6-9514-fe9dc0a43c4d",
+     "Armillary Sphere"
+    ],
+    [
+     1,
+     "13f63b98-40b0-499b-bb5d-640b95a6ea1c",
+     "Branching Bolt"
+    ],
+    [
+     2,
+     "3e50d4c9-343b-42e7-b777-9d479e97e776",
+     "Crystallization"
+    ],
+    [
+     1,
+     "3a0ea41e-b4f5-4aa1-9f7a-158485313c64",
+     "Dark Temper"
+    ],
+    [
+     1,
+     "f014b1a1-20ef-475c-bf83-f1a82e68ab97",
+     "Fiery Fall"
+    ],
+    [
+     1,
+     "387ae7be-1cb5-4ae8-bb63-edf4941945a9",
+     "Grixis Charm"
+    ],
+    [
+     1,
+     "4475e9a7-4e94-4965-8e7e-211d40a98217",
+     "Lavalanche"
+    ],
+    [
+     2,
+     "1499af11-274f-4f8d-b0b6-20e1693ebab7",
+     "Mistvein Borderpost"
+    ],
+    [
+     1,
+     "37985fef-696e-4c6b-9a60-29c5051b5a25",
+     "Volcanic Submersion"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "67ceffa4-2fdb-499c-88cd-49fb5eb9be59",
+     "Bant Sojourners"
+    ],
+    [
+     1,
+     "937cb494-7dcb-4a40-b1e0-6e6b31f5c8a6",
+     "Captured Sunlight"
+    ],
+    [
+     1,
+     "d5142292-446a-413b-85a0-be8a59cec1f8",
+     "Goblin Deathraiders"
+    ],
+    [
+     1,
+     "e81da4a7-4b03-4107-b7d9-4b635faa615d",
+     "Lich's Mirror"
+    ],
+    [
+     1,
+     "ea8c4a7d-f7fb-4620-b3a4-ae8280dd60d9",
+     "Magefire Wings"
+    ],
+    [
+     1,
+     "7c72df45-c3bd-4fb9-8365-5a5639566742",
+     "Molten Frame"
+    ],
+    [
+     1,
+     "ccfe72b2-8a9a-4ad6-ab1d-676bb376b0ac",
+     "Outrider of Jhess"
+    ],
+    [
+     1,
+     "287d5a5d-e477-4d5b-815a-d83c73f4792d",
+     "Resounding Scream"
+    ],
+    [
+     1,
+     "1f361ae9-98a2-40ff-a579-fa5b9f510df4",
+     "Rotting Rats"
+    ],
+    [
+     1,
+     "92017087-18f4-46ee-8808-5959d31d0011",
+     "Sigil of the Nayan Gods"
+    ],
+    [
+     1,
+     "277ff122-2d6e-441e-9ec1-980cdb393982",
+     "Sigiled Behemoth"
+    ],
+    [
+     1,
+     "a3538a5e-3d08-4c61-bcb4-ef1f5e5b659d",
+     "Soul's Might"
+    ],
+    [
+     1,
+     "87e148a0-4299-4771-b68a-6652a4c1c535",
+     "Toxic Iguanar"
+    ],
+    [
+     1,
+     "530140f1-e992-4b5e-882c-c15bacc328fa",
+     "Trace of Abundance"
+    ],
+    [
+     1,
+     "dd7df06c-9434-46ce-893c-80081fbc2df7",
+     "Undead Leotau"
+    ],
+    [
+     1,
+     "8046981c-d68c-4fbb-a133-8037996c9d10",
+     "Wandering Goblins"
+    ],
+    [
+     1,
+     "af08dae2-ba32-4a34-b8c1-b49d45ce0b6b",
+     "Yoke of the Damned"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9227&d=252933&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 17,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Christophe Gregoir",
+   "placing": 5,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Honolulu 2009: Black / Red",
+   "main": [
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "3180ee4f-66d7-4b73-bc10-9ee0c790ec18",
+     "Flameblast Dragon"
+    ],
+    [
+     1,
+     "3cc99034-6eaf-4e45-9bff-57b74847343e",
+     "Goblin Outlander"
+    ],
+    [
+     1,
+     "d2567448-f8a5-4bf3-9804-f5aac3b645ce",
+     "Jund Battlemage"
+    ],
+    [
+     1,
+     "e0e2184e-d4e3-4620-89c4-8378ce3a59c3",
+     "Jund Hackblade"
+    ],
+    [
+     2,
+     "1ad39f85-799a-42ae-852c-9117d689fe65",
+     "Kathari Bomber"
+    ],
+    [
+     1,
+     "fc7b46af-6c07-455a-99c7-f1bccaa2a5f4",
+     "Kederekt Parasite"
+    ],
+    [
+     1,
+     "687abe1c-b2fc-49e0-bd36-3db3dc3a5039",
+     "Lightning Reaver"
+    ],
+    [
+     1,
+     "2e29025e-6954-4fbd-933f-81c2309c704e",
+     "Monstrous Carabid"
+    ],
+    [
+     1,
+     "994cf8bb-c900-448f-b055-ecc2ee6cf9e2",
+     "Sewn-Eye Drake"
+    ],
+    [
+     1,
+     "a0f26f84-9607-4411-bca5-681ba4e57756",
+     "Singe-Mind Ogre"
+    ],
+    [
+     1,
+     "83d9a5a2-09b0-44bf-b0b8-82a5fc53b00a",
+     "Thorn-Thrash Viashino"
+    ],
+    [
+     2,
+     "a6496440-dc0c-4d9b-bf37-f537b6f0187b",
+     "Blightning"
+    ],
+    [
+     1,
+     "0c936582-d4c0-4da8-bc7e-49da5a433939",
+     "Bone Splinters"
+    ],
+    [
+     1,
+     "81e6ade9-a38f-4655-b09c-9ca41a11face",
+     "Breath of Malfegor"
+    ],
+    [
+     1,
+     "b090f1e5-1f7e-4492-9928-c5911a8ef95b",
+     "Demonic Dread"
+    ],
+    [
+     1,
+     "d0d2c45b-b6e3-4999-bdab-976e8f0d6617",
+     "Dragon Fodder"
+    ],
+    [
+     1,
+     "d1255776-b88b-4f05-9b71-ff89a2eba453",
+     "Goblin Assault"
+    ],
+    [
+     1,
+     "4a2a7eca-3477-4858-9dab-ba80d4d704cd",
+     "Lightning Talons"
+    ],
+    [
+     1,
+     "fe16f1ab-58b4-4452-abe4-cbd9addd348f",
+     "Magma Spray"
+    ],
+    [
+     1,
+     "7b052ce1-ee82-4335-bc1d-9563bc59b948",
+     "Suicidal Charge"
+    ],
+    [
+     1,
+     "3f65d1f8-3e46-4e3d-b087-5496a4106e4e",
+     "Veinfire Borderpost"
+    ],
+    [
+     1,
+     "dafd4385-e64f-4a4a-93c4-b0ac6bd30d41",
+     "Wretched Banquet"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "dafd4385-e64f-4a4a-93c4-b0ac6bd30d41",
+     "Wretched Banquet"
+    ],
+    [
+     1,
+     "937cb494-7dcb-4a40-b1e0-6e6b31f5c8a6",
+     "Captured Sunlight"
+    ],
+    [
+     1,
+     "9e34ab18-5d39-49d9-9d3d-e1d4a3611b87",
+     "Constricting Tendrils"
+    ],
+    [
+     1,
+     "17b1094f-be67-465c-a91e-4010113bb352",
+     "Hellkite Hatchling"
+    ],
+    [
+     1,
+     "5d045695-e4b3-4daa-bfab-d77640fedfd6",
+     "Knotvine Mystic"
+    ],
+    [
+     1,
+     "47f20da0-cd31-4877-8eca-0c8389a66e89",
+     "Mana Cylix"
+    ],
+    [
+     1,
+     "92e287b1-7cb1-4536-8942-d1ad059bf9bc",
+     "Meglonoth"
+    ],
+    [
+     1,
+     "44570849-b2b0-47a8-9d77-f7c738896a0a",
+     "Might of Alara"
+    ],
+    [
+     1,
+     "aacec73f-9c60-4c3f-b323-6261eab342af",
+     "Morbid Bloom"
+    ],
+    [
+     1,
+     "488ca652-653b-4bb3-891c-874efdd418ff",
+     "Pale Recluse"
+    ],
+    [
+     1,
+     "627de3d8-ad5e-4f9b-b83c-476cc98fea9b",
+     "Paleoloth"
+    ],
+    [
+     1,
+     "d2eeb1eb-38c0-4b76-ad96-a53b6bdc00e1",
+     "Quenchable Fire"
+    ],
+    [
+     1,
+     "d8053319-b2a0-4df3-9787-3591d12cf1b9",
+     "Sangrite Surge"
+    ],
+    [
+     1,
+     "0e608f48-d3a6-422c-839d-f06bb8a32014",
+     "Savage Hunger"
+    ],
+    [
+     1,
+     "ca5d0a56-69c1-4bdb-95f0-af0dec3604a5",
+     "Steward of Valeron"
+    ],
+    [
+     1,
+     "708b13ef-f297-4176-9d09-e633c4d600da",
+     "Vedalken Ghoul"
+    ],
+    [
+     1,
+     "814a30dc-14e4-45cb-9320-b043e686b8ba",
+     "Vedalken Outlander"
+    ],
+    [
+     1,
+     "07237694-b5d5-4c92-a429-55e343b8dd1c",
+     "Yoked Plowbeast"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9227&d=252935&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 18,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Zac Hill",
+   "placing": 6,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Honolulu 2009: Blue / Black / Multisplash",
+   "main": [
+    [
+     1,
+     "7190debf-708b-4f41-9714-0d0a5bd5a74e",
+     "Crumbling Necropolis"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "99024aa8-5687-4d38-8a4b-feef42d6c1ff",
+     "Death Baron"
+    ],
+    [
+     1,
+     "be9d1346-4416-4ade-ae84-7a4121e0bd12",
+     "Dregscape Zombie"
+    ],
+    [
+     1,
+     "186b2fbd-8a59-4447-bd54-45a7c3ff5af2",
+     "Esper Stormblade"
+    ],
+    [
+     2,
+     "e1135564-ca93-4c5b-8686-cafdbaf0205e",
+     "Etherium Abomination"
+    ],
+    [
+     1,
+     "fcbe14c4-1b0d-486f-bb9c-0fed452668cb",
+     "Faerie Mechanist"
+    ],
+    [
+     2,
+     "0931206b-eed2-40d0-9496-5ecefc7f8f90",
+     "Infectious Horror"
+    ],
+    [
+     1,
+     "40cc8ac6-114f-439d-816d-f65cd52bbbd2",
+     "Jhessian Zombies"
+    ],
+    [
+     1,
+     "fb51bafe-5a70-4910-a42e-ef75d9dd2f0a",
+     "Kathari Screecher"
+    ],
+    [
+     1,
+     "6643fc8e-548e-48db-9f67-ffbca9e57016",
+     "Lich Lord of Unx"
+    ],
+    [
+     1,
+     "975b4e0f-1133-4ffa-a6b1-d319d248dcde",
+     "Parasitic Strix"
+    ],
+    [
+     1,
+     "56f3f1b4-c36a-41f3-95a1-45e9d7e74cf9",
+     "Sedraxis Alchemist"
+    ],
+    [
+     1,
+     "5bcb63b4-6236-45c5-884d-188f8f5e8f02",
+     "Skeletal Kathari"
+    ],
+    [
+     1,
+     "681ca1eb-2ef5-4d60-b834-58bd9b5a47b8",
+     "Tower Gargoyle"
+    ],
+    [
+     1,
+     "857524d5-9b5c-42ac-a6cf-2d9bfebd7015",
+     "Zombie Outlander"
+    ],
+    [
+     1,
+     "5eff8a06-e0d6-435a-a7c0-db9f9d98636a",
+     "Banefire"
+    ],
+    [
+     1,
+     "4e694613-e2e1-4ae3-baa8-f372259e91cf",
+     "Courier's Capsule"
+    ],
+    [
+     1,
+     "f9e31993-bfe1-46fb-8a32-418e97f9cfe1",
+     "Deny Reality"
+    ],
+    [
+     1,
+     "c9cd266c-7ecf-4beb-b9da-69b88f33abd3",
+     "Executioner's Capsule"
+    ],
+    [
+     2,
+     "a50c55a7-4e7e-40f6-b76c-1e32598dc9b6",
+     "Mask of Riddles"
+    ],
+    [
+     1,
+     "419c2ae1-fec7-4c27-a7a0-99f777abb4de",
+     "Soul Manipulation"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "16e555f2-5aa8-4100-a036-eed48db0e84a",
+     "Bone Saw"
+    ],
+    [
+     1,
+     "937cb494-7dcb-4a40-b1e0-6e6b31f5c8a6",
+     "Captured Sunlight"
+    ],
+    [
+     1,
+     "c062bd12-34cf-4177-92d4-8ce91206989d",
+     "Coma Veil"
+    ],
+    [
+     1,
+     "7d56d2e2-e83b-4505-af8e-1fd207e161af",
+     "Controlled Instincts"
+    ],
+    [
+     1,
+     "6df620b8-1e54-4f63-8556-12c75e5679af",
+     "Countersquall"
+    ],
+    [
+     1,
+     "a588f047-02b4-4c6b-bce2-6e4d564296ec",
+     "Demonspine Whip"
+    ],
+    [
+     1,
+     "89838d28-6026-417d-9ec3-0081911291fb",
+     "Grixis Battlemage"
+    ],
+    [
+     1,
+     "f39f33ac-074d-442d-ae4c-1d694ee315f3",
+     "Jund Panorama"
+    ],
+    [
+     1,
+     "22d57bc8-e473-47c5-8e48-c0fb98e66948",
+     "Protomatter Powder"
+    ],
+    [
+     1,
+     "196d6ef6-80d9-4bfd-a5ed-d9e8b00faad0",
+     "Salvage Slasher"
+    ],
+    [
+     1,
+     "28ebe75a-cddd-469b-be8a-286776b83388",
+     "Stormcaller's Boon"
+    ],
+    [
+     1,
+     "f5bdf226-7a83-469b-bc49-87af388d9020",
+     "Stun Sniper"
+    ],
+    [
+     1,
+     "518d0773-40fa-4b02-a89e-5711c19617cd",
+     "Talon Trooper"
+    ],
+    [
+     1,
+     "06ada754-da78-4eda-8be7-3ac4f06115c4",
+     "Thoughtcutter Agent"
+    ],
+    [
+     1,
+     "87e148a0-4299-4771-b68a-6652a4c1c535",
+     "Toxic Iguanar"
+    ],
+    [
+     1,
+     "fd9bb758-a763-46bf-9e56-4be26e271741",
+     "Vectis Agents"
+    ],
+    [
+     1,
+     "113d6c3c-3492-47aa-81d1-359d852d8d0a",
+     "Waveskimmer Aven"
+    ],
+    [
+     1,
+     "079b1f07-6910-491b-83ba-5ec41260f32d",
+     "Worldly Counsel"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9227&d=252932&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 18,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Brian Kibler",
+   "placing": 7,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Honolulu 2009: White / Blue / Splash Black",
+   "main": [
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     7,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "76bdc626-f51b-420a-ac5c-5ab33772fabe",
+     "Arsenal Thresher"
+    ],
+    [
+     1,
+     "518115c9-0f0f-4249-81ff-e79b27dda1be",
+     "Aven Trailblazer"
+    ],
+    [
+     1,
+     "610adb2b-9d52-4b70-92d1-0c7adeb93552",
+     "Bant Sureblade"
+    ],
+    [
+     1,
+     "2b6aaa8b-b90d-459f-95d4-9e00ee134f8e",
+     "Deft Duelist"
+    ],
+    [
+     1,
+     "c9a188f9-2e65-4a66-826f-0150f25730af",
+     "Esperzoa"
+    ],
+    [
+     1,
+     "d6e78c6a-7555-4818-8054-1cdc0fca92e6",
+     "Filigree Sages"
+    ],
+    [
+     1,
+     "ff3fae6e-d8a1-46b3-a6cc-fb4e8800ee68",
+     "Sanctum Plowbeast"
+    ],
+    [
+     1,
+     "f8834831-5571-466d-9227-bb91ca2dce3f",
+     "Scornful Aether-Lich"
+    ],
+    [
+     1,
+     "fe0d73b6-39eb-49cc-932b-f443d7638176",
+     "Sludge Strider"
+    ],
+    [
+     2,
+     "9cc092f9-e8f0-40ea-847d-813b70f889db",
+     "Wall of Denial"
+    ],
+    [
+     1,
+     "30e397e9-a705-4484-8387-04fb84010b2d",
+     "Drag Down"
+    ],
+    [
+     1,
+     "f1c87913-9374-41d7-ae70-444d427290b4",
+     "Etherwrought Page"
+    ],
+    [
+     1,
+     "c9cd266c-7ecf-4beb-b9da-69b88f33abd3",
+     "Executioner's Capsule"
+    ],
+    [
+     2,
+     "c4c0a391-4549-4041-bc6d-09f8b756868e",
+     "Gleam of Resistance"
+    ],
+    [
+     2,
+     "498ec48f-cb28-48d4-96f4-9d60bb4bb45c",
+     "Kaleidostone"
+    ],
+    [
+     1,
+     "779d3e58-de06-44be-98f8-f05f7711ecb2",
+     "Kiss of the Amesha"
+    ],
+    [
+     1,
+     "1499af11-274f-4f8d-b0b6-20e1693ebab7",
+     "Mistvein Borderpost"
+    ],
+    [
+     1,
+     "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
+     "Oblivion Ring"
+    ],
+    [
+     1,
+     "60bf80f9-78b1-4869-afd9-e769b1b0f5ea",
+     "Scepter of Dominance"
+    ],
+    [
+     1,
+     "419c2ae1-fec7-4c27-a7a0-99f777abb4de",
+     "Soul Manipulation"
+    ],
+    [
+     1,
+     "a30724f0-d174-408e-8baf-4bba3cbc45b5",
+     "Traumatic Visions"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "fe7bad80-f853-4af9-82e2-5ccf8038d93b",
+     "Angelsong"
+    ],
+    [
+     1,
+     "fef94125-aa8d-4147-a609-1e990961bde2",
+     "Brainbite"
+    ],
+    [
+     1,
+     "8ef3dd68-f6a1-43b9-8837-40b326019b1b",
+     "Call to Heel"
+    ],
+    [
+     1,
+     "91fc862d-fdde-45ea-a05d-30d38e7a735c",
+     "Dispeller's Capsule"
+    ],
+    [
+     1,
+     "be9d1346-4416-4ade-ae84-7a4121e0bd12",
+     "Dregscape Zombie"
+    ],
+    [
+     1,
+     "b0f6130c-58f7-4693-894c-598cd9a38ce7",
+     "Frontline Sage"
+    ],
+    [
+     1,
+     "0931206b-eed2-40d0-9496-5ecefc7f8f90",
+     "Infectious Horror"
+    ],
+    [
+     1,
+     "2be283da-6d5a-442b-bd07-d06c16cb1214",
+     "Jhessian Balmgiver"
+    ],
+    [
+     1,
+     "ea8c4a7d-f7fb-4620-b3a4-ae8280dd60d9",
+     "Magefire Wings"
+    ],
+    [
+     1,
+     "e193ae18-91a0-4870-b8a1-f8dedf744708",
+     "Obelisk of Grixis"
+    ],
+    [
+     1,
+     "24547885-2e2c-4118-9d5e-4058471f289b",
+     "Predatory Advantage"
+    ],
+    [
+     1,
+     "5bcb63b4-6236-45c5-884d-188f8f5e8f02",
+     "Skeletal Kathari"
+    ],
+    [
+     2,
+     "6410e2bb-5ae6-4190-8b4a-6b2d5c9dff8d",
+     "Steelclad Serpent"
+    ],
+    [
+     1,
+     "28ebe75a-cddd-469b-be8a-286776b83388",
+     "Stormcaller's Boon"
+    ],
+    [
+     1,
+     "f39fd4bd-3157-42da-9a39-94e094b5f681",
+     "Tainted Sigil"
+    ],
+    [
+     1,
+     "07237694-b5d5-4c92-a429-55e343b8dd1c",
+     "Yoked Plowbeast"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9227&d=252931&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 17,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Tom Ross",
+   "placing": 8,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Honolulu 2009: Green / White / Splash Red",
+   "main": [
+    [
+     1,
+     "0baabe39-72ae-47bd-a095-cbf7eb8a6361",
+     "Ancient Ziggurat"
+    ],
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "2b8ef83b-1a1d-4299-ab69-e9e296bb224d",
+     "Akrasan Squire"
+    ],
+    [
+     1,
+     "610adb2b-9d52-4b70-92d1-0c7adeb93552",
+     "Bant Sureblade"
+    ],
+    [
+     1,
+     "3f0c9466-5ab9-4205-a84f-b4b27b5a678e",
+     "Bloodbraid Elf"
+    ],
+    [
+     1,
+     "363f5ed8-a7a0-4cde-b09d-9baa26bad347",
+     "Bull Cerodon"
+    ],
+    [
+     1,
+     "c6a3a882-a127-4590-93d7-679ef4313efe",
+     "Elvish Visionary"
+    ],
+    [
+     1,
+     "59edd0e7-37c2-45f9-9f9d-8002be459662",
+     "Grizzled Leotau"
+    ],
+    [
+     2,
+     "170856f4-7c9d-494b-9bae-20e4d9eba0da",
+     "Knight of New Alara"
+    ],
+    [
+     1,
+     "a41b610e-125d-4921-81f9-6391f9214d12",
+     "Mosstodon"
+    ],
+    [
+     1,
+     "703215df-dee2-4b82-9f32-256e1410543c",
+     "Naya Sojourners"
+    ],
+    [
+     2,
+     "34bd39ed-4058-4c65-ba5f-9ac5cf7c166a",
+     "Rhox Bodyguard"
+    ],
+    [
+     1,
+     "832c6834-2cc7-41d5-b881-37c24c13ab8a",
+     "Rhox Meditant"
+    ],
+    [
+     1,
+     "7182e6f4-6caf-474a-8759-13c56f391bef",
+     "Sigil Captain"
+    ],
+    [
+     1,
+     "ca5d0a56-69c1-4bdb-95f0-af0dec3604a5",
+     "Steward of Valeron"
+    ],
+    [
+     1,
+     "78fa248d-7f45-4d43-b3e3-c726db938b0f",
+     "Vithian Renegades"
+    ],
+    [
+     1,
+     "d5277fe0-b707-41bb-9ff9-62f8be249dd2",
+     "Wild Leotau"
+    ],
+    [
+     1,
+     "35d3d96a-d303-4bf5-b972-f311331ec07a",
+     "Wild Nacatl"
+    ],
+    [
+     1,
+     "97e7ada6-dee1-4bb3-a42d-38a61d946bd4",
+     "Asha's Favor"
+    ],
+    [
+     1,
+     "1d8e39c9-e04d-4328-af66-db6e1241ac06",
+     "Colossal Might"
+    ],
+    [
+     1,
+     "e2376660-20f2-4474-b6fd-d270e0e6a31e",
+     "Filigree Fracture"
+    ],
+    [
+     1,
+     "312a5a75-9b68-4e4b-97fe-3ab644e3e493",
+     "Firewild Borderpost"
+    ],
+    [
+     1,
+     "1b721ad3-d0f6-4eec-9bf0-f57ea9dfa392",
+     "Lapse of Certainty"
+    ],
+    [
+     1,
+     "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
+     "Oblivion Ring"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "6b19377c-f178-49cb-95f8-fd3451acc7cf",
+     "Angelic Benediction"
+    ],
+    [
+     1,
+     "967c509f-dbde-44ee-93fa-a01376f34b99",
+     "Behemoth's Herald"
+    ],
+    [
+     1,
+     "9f4e4d6e-bb1d-41d6-9184-3cac45197285",
+     "Demon's Herald"
+    ],
+    [
+     1,
+     "96b87445-6362-4a17-91b2-cbf203fd03fd",
+     "Etherium Sculptor"
+    ],
+    [
+     1,
+     "a292ca5b-2472-4b02-a26b-d1b5b717a34b",
+     "Fieldmist Borderpost"
+    ],
+    [
+     1,
+     "7c72df45-c3bd-4fb9-8365-5a5639566742",
+     "Molten Frame"
+    ],
+    [
+     1,
+     "bdb3ca68-ec1f-4e16-81cc-d23f8f52c728",
+     "Naturalize"
+    ],
+    [
+     1,
+     "d2eeb1eb-38c0-4b76-ad96-a53b6bdc00e1",
+     "Quenchable Fire"
+    ],
+    [
+     1,
+     "6d92f14b-470b-40bc-b294-f725d46f307e",
+     "Rakka Mar"
+    ],
+    [
+     1,
+     "3bc82914-1524-4d57-8b38-9788867a4046",
+     "Rockcaster Platoon"
+    ],
+    [
+     1,
+     "196d6ef6-80d9-4bfd-a5ed-d9e8b00faad0",
+     "Salvage Slasher"
+    ],
+    [
+     1,
+     "3ee65210-547f-4375-8f9a-3484d963339f",
+     "Scourge Devil"
+    ],
+    [
+     1,
+     "fe0d73b6-39eb-49cc-932b-f443d7638176",
+     "Sludge Strider"
+    ],
+    [
+     1,
+     "27a9e0af-76f0-4910-9f93-2a3617b4e79a",
+     "Spore Burst"
+    ],
+    [
+     1,
+     "1ed63322-f877-4f1c-90bd-e1adb3668d6d",
+     "Vectis Dominator"
+    ],
+    [
+     1,
+     "26f39abe-ea0b-400d-b11c-03ee4cf50915",
+     "Wargate"
+    ],
+    [
+     1,
+     "ccf8d919-1399-4bef-94ac-04c67f122828",
+     "Zealous Persecution"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9227&d=252928&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 17,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

@@ -1,0 +1,1808 @@
+{
+ "event_id": "2006-pt-kobe",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Jan-Moritz Merkel"
+  },
+  {
+   "place": 2,
+   "player": "Willy Edel"
+  },
+  {
+   "place": 3,
+   "player": "Bastien Perez"
+  },
+  {
+   "place": 4,
+   "player": "Thomas Didierjean"
+  },
+  {
+   "place": 5,
+   "player": "Kenji Tsumura"
+  },
+  {
+   "place": 6,
+   "player": "Bram Snepvangers"
+  },
+  {
+   "place": 7,
+   "player": "Tomoharu Saito"
+  },
+  {
+   "place": 8,
+   "player": "Takahiro Suzuki"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Jan-Moritz Merkel",
+   "placing": 1,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Kobe 2006: Blue / Green",
+   "main": [
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "e6d13c0d-23ed-41f5-a726-f18d4bb44c9a",
+     "Ashcoat Bear"
+    ],
+    [
+     2,
+     "0e7b02fd-f2a3-493c-939b-ff9bca337774",
+     "Brine Elemental"
+    ],
+    [
+     1,
+     "6fd37ff3-e75d-459a-8717-8f6a9865fb32",
+     "Clockwork Hydra"
+    ],
+    [
+     2,
+     "11a163cc-ade3-4b55-b50e-3b3bf7e1962c",
+     "Coral Trickster"
+    ],
+    [
+     1,
+     "53501112-bcdb-4bb5-9fd3-674cdba91951",
+     "Crookclaw Transmuter"
+    ],
+    [
+     2,
+     "c77b89ec-4514-4e62-a508-2012f38a3e15",
+     "Errant Ephemeron"
+    ],
+    [
+     1,
+     "ee042d57-dfca-4639-aa3f-7c7c9336ff57",
+     "Fathom Seer"
+    ],
+    [
+     1,
+     "89cf4d99-64e9-4e5c-9edc-ea077a193332",
+     "Herd Gnarr"
+    ],
+    [
+     1,
+     "c87e3b1d-2d24-4f1c-84e8-1c21a347cdc2",
+     "Looter il-Kor"
+    ],
+    [
+     1,
+     "161b6d06-e6a7-488e-9f9c-d266c1402a3a",
+     "Mystic Snake"
+    ],
+    [
+     1,
+     "a866fb67-6614-45e6-928e-b4b59d95335f",
+     "Phantom Wurm"
+    ],
+    [
+     1,
+     "5e961d15-5972-4e4b-9385-1cd7cd7c6bbe",
+     "Prodigal Sorcerer"
+    ],
+    [
+     1,
+     "d1961110-575b-4a1b-9cee-db0e1f0fdbc1",
+     "Scryb Ranger"
+    ],
+    [
+     1,
+     "aa1152cb-255f-43fa-81f5-430304ce4d98",
+     "Slipstream Serpent"
+    ],
+    [
+     1,
+     "fbdec63e-0679-47e9-b82a-daa56df50481",
+     "Spinneret Sliver"
+    ],
+    [
+     1,
+     "8d4d6806-cb01-49e3-91cc-fb0e7f7a8684",
+     "Thornscape Battlemage"
+    ],
+    [
+     1,
+     "ee243f81-f51c-4d9a-a396-f7cef84b46c1",
+     "Call of the Herd"
+    ],
+    [
+     1,
+     "2e03e44a-9fff-4490-859f-b42e89e8563a",
+     "Chromatic Sphere"
+    ],
+    [
+     1,
+     "3a35e772-2547-41a3-a2a2-125b48c23aa5",
+     "Temporal Eddy"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "18e7ba0d-88a5-466b-9228-d3f5aae8f83e",
+     "Basal Sliver"
+    ],
+    [
+     1,
+     "0bf619f9-4b19-404c-995f-f23a4b859dd4",
+     "Benalish Cavalry"
+    ],
+    [
+     1,
+     "7f6ddfa2-31ba-4cb7-83e7-1f099e3e8dc3",
+     "Brass Gnat"
+    ],
+    [
+     1,
+     "b46526af-6b88-42c4-b317-4b499f151ff0",
+     "Detainment Spell"
+    ],
+    [
+     1,
+     "dbe8ad46-d862-4ff6-bf17-238fb8341075",
+     "Drifter il-Dal"
+    ],
+    [
+     1,
+     "b9bd1833-d4f9-46c0-bb94-331c456193fc",
+     "Eternity Snare"
+    ],
+    [
+     1,
+     "752b5a97-e2f7-43c0-b8c8-2c1efbbfbd2a",
+     "Evil Eye of Urborg"
+    ],
+    [
+     1,
+     "8d134a60-e1e5-4163-8bdc-36af91567185",
+     "Gaea's Liege"
+    ],
+    [
+     2,
+     "a4ddff34-d0ae-481f-870b-b911b249250f",
+     "Havenwood Wurm"
+    ],
+    [
+     1,
+     "668312dd-7b6e-46bf-9c6a-bfb03dd75b8f",
+     "Icatian Crier"
+    ],
+    [
+     1,
+     "7a08b371-1353-476d-ae72-379594f801da",
+     "Mindlash Sliver"
+    ],
+    [
+     2,
+     "53fb8118-f332-407b-add8-1b329e420226",
+     "Mwonvuli Acid-Moss"
+    ],
+    [
+     1,
+     "ca79d130-6387-47b0-bde8-f45dd93f9221",
+     "Restore Balance"
+    ],
+    [
+     1,
+     "84ba3e2c-ea96-470b-92c6-b937dc87549b",
+     "Saffi Eriksdotter"
+    ],
+    [
+     2,
+     "309a57cb-cc08-4892-bc63-c424ca9c5b43",
+     "Savage Thallid"
+    ],
+    [
+     1,
+     "874b944a-8d08-4143-b477-685087396a88",
+     "Scarwood Treefolk"
+    ],
+    [
+     1,
+     "481e3a30-fbe9-4ed3-a982-8a73f0dca33b",
+     "Thallid Shell-Dweller"
+    ],
+    [
+     1,
+     "be857d6e-5bf2-491b-ab46-963b4d45adee",
+     "Two-Headed Sliver"
+    ],
+    [
+     1,
+     "2145329d-49df-4f4a-b7d7-3cc2f64639d3",
+     "Volcanic Awakening"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9222&d=252894&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Willy Edel",
+   "placing": 2,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Kobe 2006: Red / Green / Multisplash",
+   "main": [
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "af354337-424c-4c7e-8ca5-6149261368d2",
+     "Cockatrice"
+    ],
+    [
+     1,
+     "1732cd31-1393-426f-a2fe-9b6b3f27136b",
+     "Durkwood Baloth"
+    ],
+    [
+     2,
+     "9d546a53-5beb-40f5-b358-377810c8a75d",
+     "Ironclaw Buzzardiers"
+    ],
+    [
+     1,
+     "3871cad2-e793-4c41-ac79-f84cbc2634a5",
+     "Nantuko Shaman"
+    ],
+    [
+     1,
+     "a4fa2afe-52fc-4ad0-a694-693cb9c88096",
+     "Pardic Dragon"
+    ],
+    [
+     1,
+     "47678f44-b595-492e-af00-4e73f941e24e",
+     "Penumbra Spider"
+    ],
+    [
+     2,
+     "dd840d84-bc4a-4420-b8ac-99093a5aa253",
+     "Sporesower Thallid"
+    ],
+    [
+     2,
+     "262bc269-3e70-46ae-b0a3-5f8030a6971a",
+     "Thallid Germinator"
+    ],
+    [
+     2,
+     "481e3a30-fbe9-4ed3-a982-8a73f0dca33b",
+     "Thallid Shell-Dweller"
+    ],
+    [
+     1,
+     "92d6af2f-728e-4e41-87cb-5c90878a2f2f",
+     "Disintegrate"
+    ],
+    [
+     2,
+     "ebd2d760-5ad8-4027-b124-171822f3edfe",
+     "Grapeshot"
+    ],
+    [
+     3,
+     "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
+     "Search for Tomorrow"
+    ],
+    [
+     1,
+     "6c9d3ad0-1ede-41de-a1b4-15de9c728216",
+     "Strangling Soot"
+    ],
+    [
+     2,
+     "7b1f0b78-806f-4a7d-809b-d2bc60cf1b01",
+     "Thrill of the Hunt"
+    ],
+    [
+     1,
+     "f0bbd988-50b7-476c-9183-dfabd4a95079",
+     "Verdant Embrace"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "6bb24767-687e-4ff6-b7ac-3bf969f4dfeb",
+     "Aetherflame Wall"
+    ],
+    [
+     1,
+     "6ac8ac31-02ce-48e0-98b9-1c5858e1f593",
+     "Chameleon Blur"
+    ],
+    [
+     1,
+     "d44a8f89-b9c0-4e8a-9179-baa0c448a3c9",
+     "Children of Korlis"
+    ],
+    [
+     1,
+     "a2fc892b-3840-45a0-bb1c-0d2cf7d14f2f",
+     "Divine Congregation"
+    ],
+    [
+     1,
+     "9216c2e5-4cfe-4945-b45f-20a1e0d308a0",
+     "Durkwood Tracker"
+    ],
+    [
+     1,
+     "b5a3c09d-e822-4e26-b569-7f5830a39e6a",
+     "Firewake Sliver"
+    ],
+    [
+     1,
+     "885c47cb-64fb-4c83-a9ca-4f2eecb7d3e5",
+     "Fungus Sliver"
+    ],
+    [
+     1,
+     "b9a0977a-6364-4358-bab1-112898a1b942",
+     "Haunting Hymn"
+    ],
+    [
+     1,
+     "3e39224c-72ce-4ecc-aa17-12c071ea1f3e",
+     "Krosan Grip"
+    ],
+    [
+     1,
+     "3939fbe0-3be4-41ef-828d-c93f2cb33b4f",
+     "Living End"
+    ],
+    [
+     1,
+     "7a08b371-1353-476d-ae72-379594f801da",
+     "Mindlash Sliver"
+    ],
+    [
+     1,
+     "53fb8118-f332-407b-add8-1b329e420226",
+     "Mwonvuli Acid-Moss"
+    ],
+    [
+     1,
+     "e26bf6a9-b31c-4bc0-b55b-c01f2f69be6b",
+     "Nicol Bolas"
+    ],
+    [
+     1,
+     "a871b03e-0218-4c15-8ad8-c8284b5be45f",
+     "Opaline Sliver"
+    ],
+    [
+     1,
+     "ef893585-246c-4028-bd2b-14ac51ce29be",
+     "Sage of Epityr"
+    ],
+    [
+     1,
+     "021e4165-2f02-4bd4-86ca-cb7bf4c9e23d",
+     "Saltcrusted Steppe"
+    ],
+    [
+     1,
+     "5d03e6a7-81ea-47d3-add7-8dfdbbfec6d3",
+     "Sangrophage"
+    ],
+    [
+     1,
+     "874b944a-8d08-4143-b477-685087396a88",
+     "Scarwood Treefolk"
+    ],
+    [
+     1,
+     "424c6f5e-b386-47e9-b3fe-25b263097d40",
+     "Sprout"
+    ],
+    [
+     1,
+     "4b508087-99da-4eb1-8b12-29162f2ec85d",
+     "Swarmyard"
+    ],
+    [
+     1,
+     "54d65915-3833-4e4d-a066-37ae9507846f",
+     "Venser's Sliver"
+    ],
+    [
+     1,
+     "277bd0c7-2400-4c94-ba82-4c9472badb60",
+     "Wormwood Dryad"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9222&d=252888&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Bastien Perez",
+   "placing": 3,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Kobe 2006: Red / Green / Multisplash",
+   "main": [
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "2c09ca09-8e62-4fe3-9b3d-61573dd2ffbc",
+     "Gemhide Sliver"
+    ],
+    [
+     2,
+     "34ee9883-ed7f-4c63-987f-96a5474c195d",
+     "Goblin Skycutter"
+    ],
+    [
+     2,
+     "a4ddff34-d0ae-481f-870b-b911b249250f",
+     "Havenwood Wurm"
+    ],
+    [
+     2,
+     "89cf4d99-64e9-4e5c-9edc-ea077a193332",
+     "Herd Gnarr"
+    ],
+    [
+     1,
+     "9d546a53-5beb-40f5-b358-377810c8a75d",
+     "Ironclaw Buzzardiers"
+    ],
+    [
+     1,
+     "47678f44-b595-492e-af00-4e73f941e24e",
+     "Penumbra Spider"
+    ],
+    [
+     1,
+     "a866fb67-6614-45e6-928e-b4b59d95335f",
+     "Phantom Wurm"
+    ],
+    [
+     1,
+     "5b147eab-39dd-4c2a-8f59-d778037788aa",
+     "Spike Feeder"
+    ],
+    [
+     1,
+     "262bc269-3e70-46ae-b0a3-5f8030a6971a",
+     "Thallid Germinator"
+    ],
+    [
+     1,
+     "277bd0c7-2400-4c94-ba82-4c9472badb60",
+     "Wormwood Dryad"
+    ],
+    [
+     1,
+     "3a59c882-8bb8-49ba-862f-125020dd5bec",
+     "Empty the Warrens"
+    ],
+    [
+     2,
+     "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
+     "Search for Tomorrow"
+    ],
+    [
+     1,
+     "424c6f5e-b386-47e9-b3fe-25b263097d40",
+     "Sprout"
+    ],
+    [
+     1,
+     "23195903-04e1-4461-a4ac-f0ce39f21c20",
+     "Strength in Numbers"
+    ],
+    [
+     1,
+     "7b139231-dcd2-4b03-bcf2-fcb040617b69",
+     "Sudden Shock"
+    ],
+    [
+     1,
+     "5b5dece6-b1e0-4844-bbf9-3b44008ffa70",
+     "Tromp the Domains"
+    ],
+    [
+     1,
+     "fdb28fd3-70fb-43c3-b367-9cf0d2c46e06",
+     "Void"
+    ],
+    [
+     1,
+     "5d19c68d-6eb8-4b34-9f31-c26931e59670",
+     "Weatherseed Totem"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     1,
+     "751321ac-af07-4b7e-976f-5bf4e4281470",
+     "Assembly-Worker"
+    ],
+    [
+     1,
+     "18e7ba0d-88a5-466b-9228-d3f5aae8f83e",
+     "Basal Sliver"
+    ],
+    [
+     1,
+     "a0f6834c-faa9-4d90-adad-847a8b337fe6",
+     "Bonesplitter Sliver"
+    ],
+    [
+     1,
+     "6e67551b-1f6e-4ef4-9baf-520607b8cb61",
+     "Dream Stalker"
+    ],
+    [
+     1,
+     "dbe8ad46-d862-4ff6-bf17-238fb8341075",
+     "Drifter il-Dal"
+    ],
+    [
+     1,
+     "ad3a649f-1a79-45c7-b761-9d7a26cdd0c1",
+     "Flamecore Elemental"
+    ],
+    [
+     1,
+     "6f18ea44-3efa-4a45-abc6-86a0627e40f2",
+     "Fungal Reaches"
+    ],
+    [
+     2,
+     "cb7d65f7-003f-46db-af71-7b575c713c6b",
+     "Ghostflame Sliver"
+    ],
+    [
+     1,
+     "5f186092-0f87-4a0f-ac45-fff5359c93ae",
+     "Ignite Memories"
+    ],
+    [
+     1,
+     "bfbfa8c1-5b03-40bb-8a4c-aedb768cb023",
+     "Locket of Yesterdays"
+    ],
+    [
+     1,
+     "cc7f290f-ca00-4285-9bdb-4b4402444f30",
+     "Lord of Atlantis"
+    ],
+    [
+     1,
+     "86b98c3e-f568-4bfc-977f-d1be270936e5",
+     "Molder"
+    ],
+    [
+     1,
+     "3029df1d-d02a-4fed-8ab4-000a2096f823",
+     "Return to Dust"
+    ],
+    [
+     1,
+     "46ddc2e1-386f-4aaf-b37b-37b1708e0d9c",
+     "Shadow Sliver"
+    ],
+    [
+     1,
+     "de8ccd32-f537-4a11-8dc4-e48836a0b139",
+     "Sidewinder Sliver"
+    ],
+    [
+     1,
+     "11e4c731-4212-4aad-891f-fe066ed0436f",
+     "Skulking Knight"
+    ],
+    [
+     1,
+     "d06be0a6-0d45-4e95-b132-88ce80dd7cb6",
+     "Subterranean Shambler"
+    ],
+    [
+     2,
+     "be857d6e-5bf2-491b-ab46-963b4d45adee",
+     "Two-Headed Sliver"
+    ],
+    [
+     1,
+     "43f89524-4b22-4707-9aba-6eb4c01d75dc",
+     "Whirling Dervish"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9222&d=252892&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Thomas Didierjean",
+   "placing": 4,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Kobe 2006: Blue / Black",
+   "main": [
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     10,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "18e7ba0d-88a5-466b-9228-d3f5aae8f83e",
+     "Basal Sliver"
+    ],
+    [
+     1,
+     "abbbfc22-18cc-4799-b02c-190173936872",
+     "Bogardan Rager"
+    ],
+    [
+     1,
+     "7f3f7fb0-da18-467b-bf57-2ded458fda4d",
+     "Coal Stoker"
+    ],
+    [
+     2,
+     "b3a84b75-a6a2-4521-a9f1-92596796c703",
+     "Corpulent Corpse"
+    ],
+    [
+     2,
+     "3a2a6904-219a-4d16-b11a-1e0e2826814e",
+     "Deathspore Thallid"
+    ],
+    [
+     1,
+     "be291913-dd50-4443-ad06-7cfd04a643eb",
+     "Faceless Devourer"
+    ],
+    [
+     2,
+     "91818ad0-b22a-423c-bed6-a285f2f8c9d4",
+     "Flowstone Channeler"
+    ],
+    [
+     1,
+     "44623693-51d6-49ad-8cd7-140505caf02f",
+     "Fury Sliver"
+    ],
+    [
+     1,
+     "c7b72d38-0aa0-4e17-9dd5-9276d7cb21ec",
+     "Kaervek the Merciless"
+    ],
+    [
+     1,
+     "713eba2e-d19d-4056-b224-f93857dbdafe",
+     "Mana Skimmer"
+    ],
+    [
+     1,
+     "e1c5bfae-07cb-4194-8a86-201503e17085",
+     "Pit Keeper"
+    ],
+    [
+     1,
+     "499dceab-1890-49c8-b35d-b059a1dc950f",
+     "Stuffy Doll"
+    ],
+    [
+     1,
+     "d6608efe-b014-4b4d-a995-0be5047567c5",
+     "Urborg Syphon-Mage"
+    ],
+    [
+     1,
+     "448037c0-20b5-4ca4-9d8f-2702b4697127",
+     "Vampiric Sliver"
+    ],
+    [
+     1,
+     "ce979f36-84f2-4419-b400-971263494cc6",
+     "Assassinate"
+    ],
+    [
+     1,
+     "a1a7757f-7e9b-4b5b-b9df-e98d8918caac",
+     "Feebleness"
+    ],
+    [
+     1,
+     "d053ea00-e727-4030-8c64-0d32ae57f169",
+     "Foriysian Totem"
+    ],
+    [
+     1,
+     "65afedc9-9446-4417-8576-807279061342",
+     "Phyrexian Totem"
+    ],
+    [
+     1,
+     "6c9d3ad0-1ede-41de-a1b4-15de9c728216",
+     "Strangling Soot"
+    ],
+    [
+     1,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "abbbfc22-18cc-4799-b02c-190173936872",
+     "Bogardan Rager"
+    ],
+    [
+     1,
+     "396efb56-7a54-4d91-b2ce-7f3c62c3238b",
+     "Amrou Seekers"
+    ],
+    [
+     1,
+     "352b64d2-2ae5-44ee-a64f-94932ef545d3",
+     "Dread Return"
+    ],
+    [
+     1,
+     "dbe8ad46-d862-4ff6-bf17-238fb8341075",
+     "Drifter il-Dal"
+    ],
+    [
+     1,
+     "ee042d57-dfca-4639-aa3f-7c7c9336ff57",
+     "Fathom Seer"
+    ],
+    [
+     1,
+     "52989a30-773d-4daf-aea3-8dbee2a947fa",
+     "Foriysian Interceptor"
+    ],
+    [
+     2,
+     "893cdd4f-0b22-4ddc-98a3-5d202564ffa5",
+     "Ghitu Firebreathing"
+    ],
+    [
+     1,
+     "668312dd-7b6e-46bf-9c6a-bfb03dd75b8f",
+     "Icatian Crier"
+    ],
+    [
+     1,
+     "9d546a53-5beb-40f5-b358-377810c8a75d",
+     "Ironclaw Buzzardiers"
+    ],
+    [
+     2,
+     "7a08b371-1353-476d-ae72-379594f801da",
+     "Mindlash Sliver"
+    ],
+    [
+     1,
+     "e83b8830-fa97-4e60-b042-005e552a3ceb",
+     "Ophidian Eye"
+    ],
+    [
+     1,
+     "8a515f67-f868-494b-8bd7-de63fe14477b",
+     "Plunder"
+    ],
+    [
+     1,
+     "ca79d130-6387-47b0-bde8-f45dd93f9221",
+     "Restore Balance"
+    ],
+    [
+     1,
+     "de8ccd32-f537-4a11-8dc4-e48836a0b139",
+     "Sidewinder Sliver"
+    ],
+    [
+     1,
+     "11e4c731-4212-4aad-891f-fe066ed0436f",
+     "Skulking Knight"
+    ],
+    [
+     1,
+     "7bd22c98-0782-447f-a5fa-4281585a3eab",
+     "Smallpox"
+    ],
+    [
+     1,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     2,
+     "738d8d1c-4ceb-4115-89e1-1f2149fb4f5f",
+     "Viscid Lemures"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9222&d=252891&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Kenji Tsumura",
+   "placing": 5,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Kobe 2006: White / Blue",
+   "main": [
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     11,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "4c80112a-8ff5-4ca4-8737-b8d499d78982",
+     "Amrou Scout"
+    ],
+    [
+     1,
+     "396efb56-7a54-4d91-b2ce-7f3c62c3238b",
+     "Amrou Seekers"
+    ],
+    [
+     2,
+     "0bf619f9-4b19-404c-995f-f23a4b859dd4",
+     "Benalish Cavalry"
+    ],
+    [
+     1,
+     "6f967951-99d3-4cce-bb26-b60b22bb99b0",
+     "Castle Raptors"
+    ],
+    [
+     2,
+     "af06a811-7a57-4f68-9d87-7903e043f36d",
+     "Celestial Crusader"
+    ],
+    [
+     2,
+     "4771f50c-0844-4d3a-90ea-406d65ebccfa",
+     "Cloudchaser Kestrel"
+    ],
+    [
+     1,
+     "91770dc7-3de3-458f-a240-6540455fe05f",
+     "D'Avenant Healer"
+    ],
+    [
+     1,
+     "2fdde5f7-a235-43a4-88a5-2faaf5900bd6",
+     "Duskrider Peregrine"
+    ],
+    [
+     1,
+     "c77b89ec-4514-4e62-a508-2012f38a3e15",
+     "Errant Ephemeron"
+    ],
+    [
+     1,
+     "668312dd-7b6e-46bf-9c6a-bfb03dd75b8f",
+     "Icatian Crier"
+    ],
+    [
+     1,
+     "4e92c705-19c2-42df-ad12-808d272c505e",
+     "Knight of the Holy Nimbus"
+    ],
+    [
+     1,
+     "a8f5a11f-3291-4ee9-a96d-4fa38af14932",
+     "Stormscape Familiar"
+    ],
+    [
+     1,
+     "9dea848b-d758-46d0-829d-b096061fd460",
+     "Viscerid Deepwalker"
+    ],
+    [
+     2,
+     "4107d0e3-608b-4024-b433-40c5d8b63549",
+     "Zealot il-Vec"
+    ],
+    [
+     1,
+     "b46526af-6b88-42c4-b317-4b499f151ff0",
+     "Detainment Spell"
+    ],
+    [
+     1,
+     "07c7e4d4-6452-437b-9f17-b0ec1fd9f702",
+     "Gaze of Justice"
+    ],
+    [
+     1,
+     "b7c2c174-668d-4094-9aef-8b60c504b9b4",
+     "Opal Guardian"
+    ],
+    [
+     1,
+     "e83b8830-fa97-4e60-b042-005e552a3ceb",
+     "Ophidian Eye"
+    ],
+    [
+     1,
+     "dafd319e-1d4a-4e08-9167-a82ad8670f6f",
+     "Teferi's Moat"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "fcdeb83f-531c-4087-9254-7f19eb065f00",
+     "Assault // Battery"
+    ],
+    [
+     1,
+     "ae5cf0da-bea8-4ba7-9fb3-0fcb076257ae",
+     "Barbed Shocker"
+    ],
+    [
+     2,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     1,
+     "3a2a6904-219a-4d16-b11a-1e0e2826814e",
+     "Deathspore Thallid"
+    ],
+    [
+     1,
+     "dbe8ad46-d862-4ff6-bf17-238fb8341075",
+     "Drifter il-Dal"
+    ],
+    [
+     1,
+     "3a59c882-8bb8-49ba-862f-125020dd5bec",
+     "Empty the Warrens"
+    ],
+    [
+     1,
+     "ad3a649f-1a79-45c7-b761-9d7a26cdd0c1",
+     "Flamecore Elemental"
+    ],
+    [
+     1,
+     "d719b761-a35d-4cec-b3fe-f0fc64278677",
+     "Fool's Demise"
+    ],
+    [
+     1,
+     "9d546a53-5beb-40f5-b358-377810c8a75d",
+     "Ironclaw Buzzardiers"
+    ],
+    [
+     1,
+     "d8c49932-9b4f-4cb0-a7e9-4b7eb12203ee",
+     "Leviathan"
+    ],
+    [
+     1,
+     "86b98c3e-f568-4bfc-977f-d1be270936e5",
+     "Molder"
+    ],
+    [
+     1,
+     "a871b03e-0218-4c15-8ad8-c8284b5be45f",
+     "Opaline Sliver"
+    ],
+    [
+     1,
+     "30b99bee-c16e-4936-b688-1a256dd0c196",
+     "Plated Pegasus"
+    ],
+    [
+     1,
+     "837417d8-8260-486d-a3ed-3b5711eaf34a",
+     "Resurrection"
+    ],
+    [
+     1,
+     "ef893585-246c-4028-bd2b-14ac51ce29be",
+     "Sage of Epityr"
+    ],
+    [
+     1,
+     "021e4165-2f02-4bd4-86ca-cb7bf4c9e23d",
+     "Saltcrusted Steppe"
+    ],
+    [
+     1,
+     "46ddc2e1-386f-4aaf-b37b-37b1708e0d9c",
+     "Shadow Sliver"
+    ],
+    [
+     1,
+     "141d9b88-5326-4e3d-8f16-5293246fab88",
+     "Spell Burst"
+    ],
+    [
+     1,
+     "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
+     "Think Twice"
+    ],
+    [
+     1,
+     "cdb1f944-a5ac-4683-a4eb-eebb82feea8d",
+     "Voidmage Husher"
+    ],
+    [
+     1,
+     "0ec36301-6282-49d4-85ea-6a46708e2f60",
+     "Walk the Aeons"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9222&d=252889&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Bram Snepvangers",
+   "placing": 6,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Kobe 2006: Red / White / Splash Blue",
+   "main": [
+    [
+     1,
+     "f73979bb-91a5-4388-b70b-0cd7a4e14291",
+     "Flagstones of Trokair"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     5,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     7,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "021e4165-2f02-4bd4-86ca-cb7bf4c9e23d",
+     "Saltcrusted Steppe"
+    ],
+    [
+     2,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     1,
+     "83a38c8d-e2f6-404b-83be-9cfce037d6e2",
+     "Basalt Gargoyle"
+    ],
+    [
+     1,
+     "4771f50c-0844-4d3a-90ea-406d65ebccfa",
+     "Cloudchaser Kestrel"
+    ],
+    [
+     1,
+     "11a163cc-ade3-4b55-b50e-3b3bf7e1962c",
+     "Coral Trickster"
+    ],
+    [
+     1,
+     "c23aaf6d-151e-481a-a345-ca00c14940d1",
+     "Desolation Giant"
+    ],
+    [
+     2,
+     "82d4d70b-afb9-4ae7-8f30-16bc64dccf3e",
+     "Errant Doomsayers"
+    ],
+    [
+     1,
+     "7ac09735-f05c-4e28-83d6-262cddc9eeb3",
+     "Firemaw Kavu"
+    ],
+    [
+     1,
+     "860add4f-8fe4-4441-b394-f3a48d610b90",
+     "Fortune Thief"
+    ],
+    [
+     2,
+     "38132f50-9e2d-433b-9f2f-9bd0a7925b68",
+     "Ivory Giant"
+    ],
+    [
+     1,
+     "4e92c705-19c2-42df-ad12-808d272c505e",
+     "Knight of the Holy Nimbus"
+    ],
+    [
+     2,
+     "beb39342-5272-41a4-a470-9f2bf0cd0f92",
+     "Quilled Sliver"
+    ],
+    [
+     1,
+     "54d65915-3833-4e4d-a066-37ae9507846f",
+     "Venser's Sliver"
+    ],
+    [
+     1,
+     "9a538bd7-e665-4896-95df-bbab1e28f75e",
+     "Watcher Sliver"
+    ],
+    [
+     1,
+     "1053a778-da6a-4b8e-81fb-537a355d4bfe",
+     "Zhalfirin Commander"
+    ],
+    [
+     1,
+     "2e03e44a-9fff-4490-859f-b42e89e8563a",
+     "Chromatic Sphere"
+    ],
+    [
+     1,
+     "23a60803-6b0f-48ee-aa3b-12a3c5fc62cf",
+     "Evangelize"
+    ],
+    [
+     1,
+     "9d4372f0-eedf-4897-9f03-f96fb14ac4a6",
+     "Fire Whip"
+    ],
+    [
+     2,
+     "a3ec6b5d-08ec-4ae0-b1db-c4b87a1849c7",
+     "Momentary Blink"
+    ],
+    [
+     1,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     1,
+     "cb5ab978-d9b1-4f2f-bf3a-5e28e96b9e2e",
+     "Temporal Isolation"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "7cc945ed-d0aa-4b1a-a94d-656e03b6b5d3",
+     "Bewilder"
+    ],
+    [
+     1,
+     "3e1b32a9-27a4-4550-a644-ebe254e1f512",
+     "Clockspinning"
+    ],
+    [
+     1,
+     "7f3f7fb0-da18-467b-bf57-2ded458fda4d",
+     "Coal Stoker"
+    ],
+    [
+     1,
+     "a2fc892b-3840-45a0-bb1c-0d2cf7d14f2f",
+     "Divine Congregation"
+    ],
+    [
+     1,
+     "352b64d2-2ae5-44ee-a64f-94932ef545d3",
+     "Dread Return"
+    ],
+    [
+     1,
+     "130a8cf5-1354-4d17-91c8-c073642eb3db",
+     "Dreadship Reef"
+    ],
+    [
+     1,
+     "b9bd1833-d4f9-46c0-bb94-331c456193fc",
+     "Eternity Snare"
+    ],
+    [
+     1,
+     "b5a3c09d-e822-4e26-b569-7f5830a39e6a",
+     "Firewake Sliver"
+    ],
+    [
+     1,
+     "38e9ad30-4bbf-4b58-8bb2-47520ce351a3",
+     "Goblin Snowman"
+    ],
+    [
+     1,
+     "2e818d7e-169c-4909-969e-42e9f5d5c08a",
+     "Gustcloak Cavalier"
+    ],
+    [
+     1,
+     "668312dd-7b6e-46bf-9c6a-bfb03dd75b8f",
+     "Icatian Crier"
+    ],
+    [
+     1,
+     "3e39224c-72ce-4ecc-aa17-12c071ea1f3e",
+     "Krosan Grip"
+    ],
+    [
+     1,
+     "3939fbe0-3be4-41ef-828d-c93f2cb33b4f",
+     "Living End"
+    ],
+    [
+     1,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     1,
+     "0ac7bacd-944d-44f4-927b-28e8c0a4371d",
+     "Psychotic Episode"
+    ],
+    [
+     1,
+     "88485575-e491-4ab7-a020-e52dd92ae085",
+     "Screeching Sliver"
+    ],
+    [
+     1,
+     "7bd22c98-0782-447f-a5fa-4281585a3eab",
+     "Smallpox"
+    ],
+    [
+     1,
+     "ead1bcc4-6bf7-4ace-b705-e3095e6a716c",
+     "Tectonic Fiend"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9222&d=252893&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 18,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Tomoharu Saito",
+   "placing": 7,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Kobe 2006: Mono Black",
+   "main": [
+    [
+     17,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "b3a84b75-a6a2-4521-a9f1-92596796c703",
+     "Corpulent Corpse"
+    ],
+    [
+     1,
+     "d02427fa-3ef0-484f-acad-63a1d5218727",
+     "Cyclopean Giant"
+    ],
+    [
+     1,
+     "3a2a6904-219a-4d16-b11a-1e0e2826814e",
+     "Deathspore Thallid"
+    ],
+    [
+     2,
+     "3edc147f-a385-413a-99b6-27d2cf8cf930",
+     "Drudge Reavers"
+    ],
+    [
+     1,
+     "be291913-dd50-4443-ad06-7cfd04a643eb",
+     "Faceless Devourer"
+    ],
+    [
+     1,
+     "f587676e-d45f-4b1d-be2c-b404d8f55fb3",
+     "Magus of the Mirror"
+    ],
+    [
+     1,
+     "713eba2e-d19d-4056-b224-f93857dbdafe",
+     "Mana Skimmer"
+    ],
+    [
+     1,
+     "e1c5bfae-07cb-4194-8a86-201503e17085",
+     "Pit Keeper"
+    ],
+    [
+     2,
+     "90980841-4994-453c-a076-6cdf8d85c809",
+     "Trespasser il-Vec"
+    ],
+    [
+     1,
+     "e958f7bf-3011-4175-b467-ca225a9b7ad2",
+     "Triskelavus"
+    ],
+    [
+     1,
+     "e6af56bf-bd78-4801-8f6e-033cdd68de3d",
+     "Undead Warchief"
+    ],
+    [
+     1,
+     "d6608efe-b014-4b4d-a995-0be5047567c5",
+     "Urborg Syphon-Mage"
+    ],
+    [
+     1,
+     "fc5d3341-cbce-49e5-93cc-8add92479dca",
+     "Bad Moon"
+    ],
+    [
+     1,
+     "a28ef7a5-4b47-4429-838b-a64a7c0701d0",
+     "Call to the Netherworld"
+    ],
+    [
+     1,
+     "ac2720d2-b010-4fa9-8c94-b13680b75aac",
+     "Dark Withering"
+    ],
+    [
+     1,
+     "a1a7757f-7e9b-4b5b-b9df-e98d8918caac",
+     "Feebleness"
+    ],
+    [
+     1,
+     "338c06ec-47b5-47e7-9fe1-39ff381b36a5",
+     "Mindstab"
+    ],
+    [
+     1,
+     "65afedc9-9446-4417-8576-807279061342",
+     "Phyrexian Totem"
+    ],
+    [
+     1,
+     "78d47e49-42bf-404d-b47b-3fbea765ca9a",
+     "Premature Burial"
+    ],
+    [
+     1,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3edc147f-a385-413a-99b6-27d2cf8cf930",
+     "Drudge Reavers"
+    ],
+    [
+     1,
+     "a28ef7a5-4b47-4429-838b-a64a7c0701d0",
+     "Call to the Netherworld"
+    ],
+    [
+     1,
+     "4c80112a-8ff5-4ca4-8737-b8d499d78982",
+     "Amrou Scout"
+    ],
+    [
+     1,
+     "a2fc892b-3840-45a0-bb1c-0d2cf7d14f2f",
+     "Divine Congregation"
+    ],
+    [
+     1,
+     "1732cd31-1393-426f-a2fe-9b6b3f27136b",
+     "Durkwood Baloth"
+    ],
+    [
+     1,
+     "ee679e57-4f0b-4ad4-9bfd-f331f4a5fba5",
+     "Flickering Spirit"
+    ],
+    [
+     1,
+     "c0adbddc-b070-4c5f-afe0-0474c72a9251",
+     "Gemstone Caverns"
+    ],
+    [
+     1,
+     "c1f7d451-ca70-403d-81bf-8822876d1a54",
+     "Ground Rift"
+    ],
+    [
+     1,
+     "668312dd-7b6e-46bf-9c6a-bfb03dd75b8f",
+     "Icatian Crier"
+    ],
+    [
+     1,
+     "26112ba7-2859-4af3-93c3-e62c31177216",
+     "Icatian Javelineers"
+    ],
+    [
+     1,
+     "38132f50-9e2d-433b-9f2f-9bd0a7925b68",
+     "Ivory Giant"
+    ],
+    [
+     1,
+     "afe11d79-1edd-4175-9cdd-11e475240e7a",
+     "Jhoira's Timebug"
+    ],
+    [
+     1,
+     "70d39ca3-1bbd-47ec-8723-2abe35b6dc51",
+     "Pentarch Ward"
+    ],
+    [
+     1,
+     "4b508087-99da-4eb1-8b12-29162f2ec85d",
+     "Swarmyard"
+    ],
+    [
+     1,
+     "5b5dece6-b1e0-4844-bbf9-3b44008ffa70",
+     "Tromp the Domains"
+    ],
+    [
+     1,
+     "738d8d1c-4ceb-4115-89e1-1f2149fb4f5f",
+     "Viscid Lemures"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9222&d=252895&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 16,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Takahiro Suzuki",
+   "placing": 8,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Kobe 2006: Blue / Red",
+   "main": [
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "79638767-fbc7-451a-b29f-d93f2ac6f102",
+     "Kher Keep"
+    ],
+    [
+     9,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "6bb24767-687e-4ff6-b7ac-3bf969f4dfeb",
+     "Aetherflame Wall"
+    ],
+    [
+     1,
+     "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
+     "Bogardan Hellkite"
+    ],
+    [
+     1,
+     "c77b89ec-4514-4e62-a508-2012f38a3e15",
+     "Errant Ephemeron"
+    ],
+    [
+     1,
+     "7ac09735-f05c-4e28-83d6-262cddc9eeb3",
+     "Firemaw Kavu"
+    ],
+    [
+     1,
+     "afe11d79-1edd-4175-9cdd-11e475240e7a",
+     "Jhoira's Timebug"
+    ],
+    [
+     2,
+     "a1472a2d-e6f7-4d65-8bb2-4ecfae2d2764",
+     "Keldon Halberdier"
+    ],
+    [
+     1,
+     "7b8f4879-578e-40e4-863a-41d0c32c6bdd",
+     "Mogg War Marshal"
+    ],
+    [
+     1,
+     "e0209690-71f1-41f3-860a-a0737edaf1f9",
+     "Stormcloud Djinn"
+    ],
+    [
+     1,
+     "d06be0a6-0d45-4e95-b132-88ce80dd7cb6",
+     "Subterranean Shambler"
+    ],
+    [
+     2,
+     "bef15918-c0e7-4f6d-a589-f91f3fa11ef1",
+     "Tolarian Sentinel"
+    ],
+    [
+     1,
+     "e23d88c4-8c9c-41cb-b4ff-ebb3f880ab63",
+     "Viashino Bladescout"
+    ],
+    [
+     2,
+     "9dea848b-d758-46d0-829d-b096061fd460",
+     "Viscerid Deepwalker"
+    ],
+    [
+     1,
+     "3a59c882-8bb8-49ba-862f-125020dd5bec",
+     "Empty the Warrens"
+    ],
+    [
+     1,
+     "d053ea00-e727-4030-8c64-0d32ae57f169",
+     "Foriysian Totem"
+    ],
+    [
+     1,
+     "ebd2d760-5ad8-4027-b124-171822f3edfe",
+     "Grapeshot"
+    ],
+    [
+     2,
+     "af224f6f-cedd-498f-a08e-7be0db5a11b7",
+     "Orcish Cannonade"
+    ],
+    [
+     1,
+     "7b139231-dcd2-4b03-bcf2-fcb040617b69",
+     "Sudden Shock"
+    ],
+    [
+     1,
+     "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
+     "Think Twice"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "bef15918-c0e7-4f6d-a589-f91f3fa11ef1",
+     "Tolarian Sentinel"
+    ],
+    [
+     1,
+     "e23d88c4-8c9c-41cb-b4ff-ebb3f880ab63",
+     "Viashino Bladescout"
+    ],
+    [
+     2,
+     "a298b2aa-02e3-422a-8804-861fd6bb1068",
+     "Blazing Blade Askari"
+    ],
+    [
+     1,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     1,
+     "3e1b32a9-27a4-4550-a644-ebe254e1f512",
+     "Clockspinning"
+    ],
+    [
+     1,
+     "cafede0d-aa14-4266-b619-321ac756262d",
+     "Curse of the Cabal"
+    ],
+    [
+     1,
+     "130a8cf5-1354-4d17-91c8-c073642eb3db",
+     "Dreadship Reef"
+    ],
+    [
+     1,
+     "2fdde5f7-a235-43a4-88a5-2faaf5900bd6",
+     "Duskrider Peregrine"
+    ],
+    [
+     1,
+     "07c7e4d4-6452-437b-9f17-b0ec1fd9f702",
+     "Gaze of Justice"
+    ],
+    [
+     2,
+     "c1f7d451-ca70-403d-81bf-8822876d1a54",
+     "Ground Rift"
+    ],
+    [
+     1,
+     "a4ddff34-d0ae-481f-870b-b911b249250f",
+     "Havenwood Wurm"
+    ],
+    [
+     1,
+     "bfbfa8c1-5b03-40bb-8a4c-aedb768cb023",
+     "Locket of Yesterdays"
+    ],
+    [
+     1,
+     "b50a6db0-16ce-4e98-afbd-ec37e1653e7c",
+     "Might of Old Krosa"
+    ],
+    [
+     1,
+     "a3ec6b5d-08ec-4ae0-b1db-c4b87a1849c7",
+     "Momentary Blink"
+    ],
+    [
+     1,
+     "3029df1d-d02a-4fed-8ab4-000a2096f823",
+     "Return to Dust"
+    ],
+    [
+     1,
+     "ef893585-246c-4028-bd2b-14ac51ce29be",
+     "Sage of Epityr"
+    ],
+    [
+     1,
+     "88485575-e491-4ab7-a020-e52dd92ae085",
+     "Screeching Sliver"
+    ],
+    [
+     1,
+     "b91b65b3-b35c-460e-a49b-333000a9a519",
+     "Serra Avenger"
+    ],
+    [
+     1,
+     "ead1bcc4-6bf7-4ace-b705-e3095e6a716c",
+     "Tectonic Fiend"
+    ],
+    [
+     1,
+     "3a35e772-2547-41a3-a2a2-125b48c23aa5",
+     "Temporal Eddy"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9222&d=252890&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

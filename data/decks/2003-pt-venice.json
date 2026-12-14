@@ -1,0 +1,978 @@
+{
+ "event_id": "2003-pt-venice",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Osyp Lebedowicz"
+  },
+  {
+   "place": 2,
+   "player": "Tomi Walamies"
+  },
+  {
+   "place": 3,
+   "player": "Jordan Berkowitz"
+  },
+  {
+   "place": 4,
+   "player": "William Jensen"
+  },
+  {
+   "place": 5,
+   "player": "Gabriel Nassif"
+  },
+  {
+   "place": 6,
+   "player": "Darwin Kastle"
+  },
+  {
+   "place": 7,
+   "player": "Akihiro Kashima"
+  },
+  {
+   "place": 8,
+   "player": "Mattias Jorstedt"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Osyp Lebedowicz",
+   "placing": 1,
+   "archetype": "Astral Slide",
+   "format": "Block",
+   "title": "Pro Tour Venice 2003: Astral Slide",
+   "main": [
+    [
+     3,
+     "aa4ecefa-808e-4706-af16-4ea5af9743fc",
+     "Renewed Faith"
+    ],
+    [
+     4,
+     "a3fc6888-0a4b-4e1d-b709-042b8b6b1a04",
+     "Akroma's Blessing"
+    ],
+    [
+     4,
+     "ae19dce5-c9fc-4fbe-99b5-dc6a12124a68",
+     "Akroma's Vengeance"
+    ],
+    [
+     4,
+     "70f14b10-8129-4249-a267-8b4be5d9befa",
+     "Astral Slide"
+    ],
+    [
+     4,
+     "ac3fb7ef-709c-40be-a75b-1b438708388d",
+     "Lightning Rift"
+    ],
+    [
+     4,
+     "34d112c3-cc2d-4428-bd7f-568bda61bd30",
+     "Starstorm"
+    ],
+    [
+     2,
+     "467ea3e3-7767-405a-9d1a-8fa5de696376",
+     "Gempalm Incinerator"
+    ],
+    [
+     2,
+     "7e81539e-b790-41eb-bd5e-d1de130b46a1",
+     "Daru Sanctifier"
+    ],
+    [
+     2,
+     "019aa6a6-7be8-4c3d-8f3e-4ccce2b9c3d3",
+     "Jareth, Leonine Titan"
+    ],
+    [
+     4,
+     "2f6e9ab8-6951-4c5f-bcde-0e96e0fe87f2",
+     "Exalted Angel"
+    ],
+    [
+     4,
+     "8dec6fcf-1254-4b1b-ba23-7a3e492a7241",
+     "Secluded Steppe"
+    ],
+    [
+     4,
+     "394c6de5-7957-4a0b-a6b9-ee0c707cd022",
+     "Forgotten Cave"
+    ],
+    [
+     9,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     10,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "860e744d-899c-43c7-84bb-d52c69d2f45a",
+     "Oblation"
+    ],
+    [
+     3,
+     "7f4ceca9-0f55-4fa6-8e64-befbc4303d4e",
+     "Disciple of Grace"
+    ],
+    [
+     3,
+     "fd591199-9f7a-4147-a150-13279dbb4498",
+     "Demystify"
+    ],
+    [
+     4,
+     "2e1deb7e-d40d-437e-b817-b66132d2d1d6",
+     "Avarax"
+    ],
+    [
+     2,
+     "107f204c-9fd3-490d-8887-be63d14fc6a4",
+     "Akroma, Angel of Wrath"
+    ],
+    [
+     2,
+     "467ea3e3-7767-405a-9d1a-8fa5de696376",
+     "Gempalm Incinerator"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9207&d=252771&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Tomi Walamies",
+   "placing": 2,
+   "archetype": "Goblins",
+   "format": "Block",
+   "title": "Pro Tour Venice 2003: Goblins",
+   "main": [
+    [
+     4,
+     "394c6de5-7957-4a0b-a6b9-ee0c707cd022",
+     "Forgotten Cave"
+    ],
+    [
+     4,
+     "ad65bb8e-57de-49f3-ba7c-be62cf3fe3df",
+     "Goblin Burrows"
+    ],
+    [
+     18,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "436f9a5d-ec26-4c88-9851-b88fe742fa67",
+     "Clickslither"
+    ],
+    [
+     4,
+     "467ea3e3-7767-405a-9d1a-8fa5de696376",
+     "Gempalm Incinerator"
+    ],
+    [
+     4,
+     "e91bcf01-113b-4532-9f78-2a155b17be4f",
+     "Goblin Goon"
+    ],
+    [
+     4,
+     "4d74d12b-1ffb-482f-8bac-635a8d4d32e9",
+     "Goblin Piledriver"
+    ],
+    [
+     4,
+     "ae93292a-458a-441b-a7de-4b10f0d20cc0",
+     "Goblin Sledder"
+    ],
+    [
+     2,
+     "8efcd591-c576-4d25-9670-578c5e3263a1",
+     "Menacing Ogre"
+    ],
+    [
+     4,
+     "c18013e4-0b99-44e3-a2b2-027ace68723a",
+     "Skirk Prospector"
+    ],
+    [
+     4,
+     "b27bc09a-ebea-498c-87f2-753852569a73",
+     "Sparksmith"
+    ],
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "8efcd591-c576-4d25-9670-578c5e3263a1",
+     "Menacing Ogre"
+    ],
+    [
+     2,
+     "48fe0f52-1676-49d5-acf6-5476081e8e1b",
+     "Rorix Bladewing"
+    ],
+    [
+     4,
+     "87105cdf-c28e-4fd9-83d0-0fef1704b174",
+     "Skirk Fire Marshal"
+    ],
+    [
+     4,
+     "34d112c3-cc2d-4428-bd7f-568bda61bd30",
+     "Starstorm"
+    ],
+    [
+     4,
+     "abedc360-e1dc-46ca-9ea6-5bb154ece547",
+     "Thoughtbound Primoc"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9207&d=252769&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jordan Berkowitz",
+   "placing": 3,
+   "archetype": "BEASTS",
+   "format": "Block",
+   "title": "Pro Tour Venice 2003: BEASTS",
+   "main": [
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     4,
+     "4aab6794-506f-413c-91e0-d886e0019dce",
+     "Wirewood Elf"
+    ],
+    [
+     4,
+     "abedc360-e1dc-46ca-9ea6-5bb154ece547",
+     "Thoughtbound Primoc"
+    ],
+    [
+     4,
+     "57d411c6-68d8-441d-885f-17412f6503c2",
+     "Tephraderm"
+    ],
+    [
+     4,
+     "ee771e66-72f8-480f-9920-92c68ab93c3b",
+     "Ravenous Baloth"
+    ],
+    [
+     4,
+     "82406175-63b3-4972-be8b-db0e70c908cb",
+     "Krosan Tusker"
+    ],
+    [
+     4,
+     "7fc60ae2-75fc-49e1-9d56-aa5a43844210",
+     "Canopy Crawler"
+    ],
+    [
+     2,
+     "84a18b1f-5f9f-4e2b-87cd-c437bdf4d278",
+     "Barkhide Mauler"
+    ],
+    [
+     4,
+     "2e1deb7e-d40d-437e-b817-b66132d2d1d6",
+     "Avarax"
+    ],
+    [
+     4,
+     "6587a463-a108-4854-b6d1-944e89b8c8a4",
+     "Wooded Foothills"
+    ],
+    [
+     4,
+     "9f8fe514-77ed-41b4-a6f3-c6f095bb97be",
+     "Tranquil Thicket"
+    ],
+    [
+     5,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "394c6de5-7957-4a0b-a6b9-ee0c707cd022",
+     "Forgotten Cave"
+    ],
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "b891a683-2ebc-4e9c-b402-5dd9c1b42b69",
+     "Contested Cliffs"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "45579312-499f-41de-b16e-a231d65a2053",
+     "Wirewood Savage"
+    ],
+    [
+     4,
+     "bdb3ca68-ec1f-4e16-81cc-d23f8f52c728",
+     "Naturalize"
+    ],
+    [
+     4,
+     "467ea3e3-7767-405a-9d1a-8fa5de696376",
+     "Gempalm Incinerator"
+    ],
+    [
+     4,
+     "b0a54050-3493-4ff6-8eca-e43b92c1f3d3",
+     "Broodhatch Nantuko"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9207&d=252773&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "William Jensen",
+   "placing": 4,
+   "archetype": "Green-White Vegetation",
+   "format": "Block",
+   "title": "Pro Tour Venice 2003: Green-White Vegetation",
+   "main": [
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     7,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "8dec6fcf-1254-4b1b-ba23-7a3e492a7241",
+     "Secluded Steppe"
+    ],
+    [
+     4,
+     "9f8fe514-77ed-41b4-a6f3-c6f095bb97be",
+     "Tranquil Thicket"
+    ],
+    [
+     4,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ],
+    [
+     2,
+     "107f204c-9fd3-490d-8887-be63d14fc6a4",
+     "Akroma, Angel of Wrath"
+    ],
+    [
+     2,
+     "7e81539e-b790-41eb-bd5e-d1de130b46a1",
+     "Daru Sanctifier"
+    ],
+    [
+     4,
+     "2f6e9ab8-6951-4c5f-bcde-0e96e0fe87f2",
+     "Exalted Angel"
+    ],
+    [
+     4,
+     "ee771e66-72f8-480f-9920-92c68ab93c3b",
+     "Ravenous Baloth"
+    ],
+    [
+     3,
+     "665b8bbf-c30b-4875-a5c2-fc3b9767ecac",
+     "Silvos, Rogue Elemental"
+    ],
+    [
+     4,
+     "afd2141f-1b0f-46b5-b1ac-aa28982d16c0",
+     "Wall of Mulch"
+    ],
+    [
+     3,
+     "75e09ac6-d789-4c4d-9aca-845d68f3899f",
+     "Windborn Muse"
+    ],
+    [
+     4,
+     "4aab6794-506f-413c-91e0-d886e0019dce",
+     "Wirewood Elf"
+    ],
+    [
+     4,
+     "ae19dce5-c9fc-4fbe-99b5-dc6a12124a68",
+     "Akroma's Vengeance"
+    ],
+    [
+     4,
+     "a0abd957-01a0-4aa9-8fc8-0e6840d21606",
+     "Explosive Vegetation"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "107f204c-9fd3-490d-8887-be63d14fc6a4",
+     "Akroma, Angel of Wrath"
+    ],
+    [
+     4,
+     "b0a54050-3493-4ff6-8eca-e43b92c1f3d3",
+     "Broodhatch Nantuko"
+    ],
+    [
+     3,
+     "fd591199-9f7a-4147-a150-13279dbb4498",
+     "Demystify"
+    ],
+    [
+     2,
+     "9be31785-2975-424f-aada-25ee2a0bf6d8",
+     "Gigapede"
+    ],
+    [
+     2,
+     "860e744d-899c-43c7-84bb-d52c69d2f45a",
+     "Oblation"
+    ],
+    [
+     3,
+     "5f5e0b10-c8cf-450c-bfd3-bcb0528ec330",
+     "Pacifism"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9207&d=252775&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Gabriel Nassif",
+   "placing": 5,
+   "archetype": "Goblins",
+   "format": "Block",
+   "title": "Pro Tour Venice 2003: Goblins",
+   "main": [
+    [
+     3,
+     "3dc8d15a-3ca7-4d1f-a819-c1b7f947a59e",
+     "Threaten"
+    ],
+    [
+     4,
+     "b27bc09a-ebea-498c-87f2-753852569a73",
+     "Sparksmith"
+    ],
+    [
+     2,
+     "48fe0f52-1676-49d5-acf6-5476081e8e1b",
+     "Rorix Bladewing"
+    ],
+    [
+     2,
+     "8efcd591-c576-4d25-9670-578c5e3263a1",
+     "Menacing Ogre"
+    ],
+    [
+     4,
+     "ae93292a-458a-441b-a7de-4b10f0d20cc0",
+     "Goblin Sledder"
+    ],
+    [
+     4,
+     "c18013e4-0b99-44e3-a2b2-027ace68723a",
+     "Skirk Prospector"
+    ],
+    [
+     4,
+     "4d74d12b-1ffb-482f-8bac-635a8d4d32e9",
+     "Goblin Piledriver"
+    ],
+    [
+     3,
+     "48c1c84c-f690-42ce-9c5a-dd09b1e4197c",
+     "Goblin Grappler"
+    ],
+    [
+     4,
+     "e91bcf01-113b-4532-9f78-2a155b17be4f",
+     "Goblin Goon"
+    ],
+    [
+     3,
+     "467ea3e3-7767-405a-9d1a-8fa5de696376",
+     "Gempalm Incinerator"
+    ],
+    [
+     3,
+     "436f9a5d-ec26-4c88-9851-b88fe742fa67",
+     "Clickslither"
+    ],
+    [
+     4,
+     "6587a463-a108-4854-b6d1-944e89b8c8a4",
+     "Wooded Foothills"
+    ],
+    [
+     18,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     1,
+     "28ea78dc-7ad6-4006-aaf8-4b25057ec019",
+     "Nantuko Vigilante"
+    ],
+    [
+     2,
+     "7c340a39-4ee0-4ba1-bb66-6674f8020fda",
+     "Gratuitous Violence"
+    ],
+    [
+     4,
+     "b0a54050-3493-4ff6-8eca-e43b92c1f3d3",
+     "Broodhatch Nantuko"
+    ],
+    [
+     1,
+     "b3595359-0d40-495e-85da-6a56fbce7357",
+     "Blistering Firecat"
+    ],
+    [
+     3,
+     "2e1deb7e-d40d-437e-b817-b66132d2d1d6",
+     "Avarax"
+    ],
+    [
+     1,
+     "467ea3e3-7767-405a-9d1a-8fa5de696376",
+     "Gempalm Incinerator"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9207&d=252768&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Darwin Kastle",
+   "placing": 6,
+   "archetype": "The Claw",
+   "format": "Block",
+   "title": "Pro Tour Venice 2003: The Claw",
+   "main": [
+    [
+     2,
+     "b891a683-2ebc-4e9c-b402-5dd9c1b42b69",
+     "Contested Cliffs"
+    ],
+    [
+     11,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "6587a463-a108-4854-b6d1-944e89b8c8a4",
+     "Wooded Foothills"
+    ],
+    [
+     4,
+     "08a01139-1b1e-4a32-bb00-3a9660cce1ef",
+     "Goblin Clearcutter"
+    ],
+    [
+     4,
+     "99642419-ab24-4770-9f1c-84d2806441b5",
+     "Imperial Hellkite"
+    ],
+    [
+     4,
+     "5cb73cd3-2cd2-45e2-a593-a498a73b2cf5",
+     "Kilnmouth Dragon"
+    ],
+    [
+     4,
+     "82406175-63b3-4972-be8b-db0e70c908cb",
+     "Krosan Tusker"
+    ],
+    [
+     4,
+     "ee771e66-72f8-480f-9920-92c68ab93c3b",
+     "Ravenous Baloth"
+    ],
+    [
+     3,
+     "48fe0f52-1676-49d5-acf6-5476081e8e1b",
+     "Rorix Bladewing"
+    ],
+    [
+     4,
+     "4aab6794-506f-413c-91e0-d886e0019dce",
+     "Wirewood Elf"
+    ],
+    [
+     4,
+     "a0abd957-01a0-4aa9-8fc8-0e6840d21606",
+     "Explosive Vegetation"
+    ],
+    [
+     4,
+     "34d112c3-cc2d-4428-bd7f-568bda61bd30",
+     "Starstorm"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "7f7c204f-be1a-47e4-91c6-ba6f906d9012",
+     "Insurrection"
+    ],
+    [
+     4,
+     "bdb3ca68-ec1f-4e16-81cc-d23f8f52c728",
+     "Naturalize"
+    ],
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     4,
+     "2d0c73da-ed8c-44fc-abd9-7c344b1f890d",
+     "Silklash Spider"
+    ],
+    [
+     1,
+     "463fc961-d34e-4f40-b383-5b78a0fcb5c8",
+     "Slice and Dice"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9207&d=252770&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Akihiro Kashima",
+   "placing": 7,
+   "archetype": "Three-Color Vegetation",
+   "format": "Block",
+   "title": "Pro Tour Venice 2003: Three-Color Vegetation",
+   "main": [
+    [
+     4,
+     "a0abd957-01a0-4aa9-8fc8-0e6840d21606",
+     "Explosive Vegetation"
+    ],
+    [
+     3,
+     "836d074a-8888-42a0-8dce-11ffce00d2f5",
+     "Cruel Revival"
+    ],
+    [
+     4,
+     "ae19dce5-c9fc-4fbe-99b5-dc6a12124a68",
+     "Akroma's Vengeance"
+    ],
+    [
+     3,
+     "29e13ec1-a239-4217-a2bd-24ff90745ec0",
+     "Withered Wretch"
+    ],
+    [
+     3,
+     "4da2425d-2118-4116-855d-2ef80693a7b7",
+     "Undead Gladiator"
+    ],
+    [
+     2,
+     "4d27a90b-dae4-48a0-9eb2-e199ff548867",
+     "Starlight Invoker"
+    ],
+    [
+     1,
+     "c4dee5fe-36f0-4155-9437-2c0504feba2c",
+     "Skinthinner"
+    ],
+    [
+     1,
+     "665b8bbf-c30b-4875-a5c2-fc3b9767ecac",
+     "Silvos, Rogue Elemental"
+    ],
+    [
+     4,
+     "82406175-63b3-4972-be8b-db0e70c908cb",
+     "Krosan Tusker"
+    ],
+    [
+     4,
+     "2f6e9ab8-6951-4c5f-bcde-0e96e0fe87f2",
+     "Exalted Angel"
+    ],
+    [
+     3,
+     "7e81539e-b790-41eb-bd5e-d1de130b46a1",
+     "Daru Sanctifier"
+    ],
+    [
+     2,
+     "107f204c-9fd3-490d-8887-be63d14fc6a4",
+     "Akroma, Angel of Wrath"
+    ],
+    [
+     4,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ],
+    [
+     3,
+     "9f8fe514-77ed-41b4-a6f3-c6f095bb97be",
+     "Tranquil Thicket"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "1cea9b82-d2e9-4758-8ec8-729fcf4bb7d7",
+     "Grand Coliseum"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "326ba371-124c-4949-a048-3a0c8962e567",
+     "Barren Moor"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "c28211c6-a5ee-40c3-bb6a-da3e7e73fd95",
+     "Unholy Grotto"
+    ],
+    [
+     4,
+     "acdf9fb0-96eb-4520-bd4b-b6480c7c9b29",
+     "Smother"
+    ],
+    [
+     3,
+     "ee771e66-72f8-480f-9920-92c68ab93c3b",
+     "Ravenous Baloth"
+    ],
+    [
+     2,
+     "d6850616-7db5-4141-9ab0-ae8d1f08114f",
+     "Infest"
+    ],
+    [
+     3,
+     "fd591199-9f7a-4147-a150-13279dbb4498",
+     "Demystify"
+    ],
+    [
+     1,
+     "29e13ec1-a239-4217-a2bd-24ff90745ec0",
+     "Withered Wretch"
+    ],
+    [
+     1,
+     "c4dee5fe-36f0-4155-9437-2c0504feba2c",
+     "Skinthinner"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9207&d=252772&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Mattias Jorstedt",
+   "placing": 8,
+   "archetype": "Goblins",
+   "format": "Block",
+   "title": "Pro Tour Venice 2003: Goblins",
+   "main": [
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     3,
+     "abedc360-e1dc-46ca-9ea6-5bb154ece547",
+     "Thoughtbound Primoc"
+    ],
+    [
+     4,
+     "b27bc09a-ebea-498c-87f2-753852569a73",
+     "Sparksmith"
+    ],
+    [
+     4,
+     "ae93292a-458a-441b-a7de-4b10f0d20cc0",
+     "Goblin Sledder"
+    ],
+    [
+     4,
+     "4d74d12b-1ffb-482f-8bac-635a8d4d32e9",
+     "Goblin Piledriver"
+    ],
+    [
+     4,
+     "48c1c84c-f690-42ce-9c5a-dd09b1e4197c",
+     "Goblin Grappler"
+    ],
+    [
+     4,
+     "e91bcf01-113b-4532-9f78-2a155b17be4f",
+     "Goblin Goon"
+    ],
+    [
+     4,
+     "467ea3e3-7767-405a-9d1a-8fa5de696376",
+     "Gempalm Incinerator"
+    ],
+    [
+     4,
+     "436f9a5d-ec26-4c88-9851-b88fe742fa67",
+     "Clickslither"
+    ],
+    [
+     18,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "ad65bb8e-57de-49f3-ba7c-be62cf3fe3df",
+     "Goblin Burrows"
+    ],
+    [
+     3,
+     "394c6de5-7957-4a0b-a6b9-ee0c707cd022",
+     "Forgotten Cave"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "34d112c3-cc2d-4428-bd7f-568bda61bd30",
+     "Starstorm"
+    ],
+    [
+     4,
+     "87105cdf-c28e-4fd9-83d0-0fef1704b174",
+     "Skirk Fire Marshal"
+    ],
+    [
+     2,
+     "48fe0f52-1676-49d5-acf6-5476081e8e1b",
+     "Rorix Bladewing"
+    ],
+    [
+     3,
+     "2e1deb7e-d40d-437e-b817-b66132d2d1d6",
+     "Avarax"
+    ],
+    [
+     1,
+     "abedc360-e1dc-46ca-9ea6-5bb154ece547",
+     "Thoughtbound Primoc"
+    ],
+    [
+     1,
+     "394c6de5-7957-4a0b-a6b9-ee0c707cd022",
+     "Forgotten Cave"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9207&d=252774&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

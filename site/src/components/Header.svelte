@@ -1,5 +1,6 @@
 <script>
   import { go, href, route } from '../lib/router.svelte.js';
+  import { SITE, KOFI, TAGLINE } from '../lib/site.js';
   let q = $state(route.query.get('q') || '');
   function submit(e) {
     e.preventDefault();
@@ -9,13 +10,17 @@
 
 <header>
   <div class="wrap row">
-    <a class="brand" href={href('')}>Pro Tour <b>Archive</b></a>
+    <a class="brand" href={href('')}>{SITE.first} <b>{SITE.second}</b><small>{TAGLINE}</small></a>
     <nav>
       <a href={href('decks')} class:on={route.parts[0] === 'decks'}>Decks</a>
     </nav>
     <form onsubmit={submit} role="search">
       <input type="search" bind:value={q} placeholder="Search a card, player, deck or event" aria-label="Search" />
     </form>
+    <a class="kofi" href={KOFI} target="_blank" rel="noopener" title="Support this project on Ko-fi">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4 6h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V6Zm13 1h1.5a3 3 0 0 1 0 6H17v-2h1.5a1 1 0 0 0 0-2H17V7ZM3 19h15v1.5H3V19Z"/><path fill="#ff5e5b" d="M10.5 9.2c-.8-.9-2.4-.4-2.4.9 0 1.2 1.6 2.2 2.4 2.8.8-.6 2.4-1.6 2.4-2.8 0-1.3-1.6-1.8-2.4-.9Z"/></svg>
+      <span>Buy me a coffee</span>
+    </a>
   </div>
 </header>
 
@@ -24,9 +29,17 @@
   .row { display: flex; align-items: center; gap: 20px; min-height: 64px; flex-wrap: wrap; padding-block: 10px; }
   .brand { text-decoration: none; font-size: 19px; letter-spacing: -0.01em; }
   .brand b { font-weight: 700; }
+  .brand small { display: block; font-size: 11px; color: var(--muted); letter-spacing: .02em; margin-top: 1px; }
   nav a { text-decoration: none; color: var(--muted); padding: 6px 2px; }
   nav a.on, nav a:hover { color: var(--ink); box-shadow: inset 0 -2px var(--accent); }
   form { margin-left: auto; flex: 1 1 260px; max-width: 420px; }
+  .kofi {
+    display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px; border-radius: 99px;
+    background: #72a4f2; color: #fff; text-decoration: none; font-weight: 600; font-size: 14px; white-space: nowrap;
+    box-shadow: 0 1px 2px rgb(0 0 0 / .15); transition: transform .15s, box-shadow .15s;
+  }
+  .kofi:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgb(114 164 242 / .45); }
+  @media (max-width: 600px) { .kofi span { display: none; } .kofi { width: 40px; padding: 0; justify-content: center; } }
   input {
     width: 100%; height: 44px; padding: 0 14px; border-radius: 99px; font-size: 16px;
     border: 1px solid var(--line); background: var(--raise);

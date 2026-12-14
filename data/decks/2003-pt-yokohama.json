@@ -1,0 +1,1810 @@
+{
+ "event_id": "2003-pt-yokohama",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Mattias Jorstedt"
+  },
+  {
+   "place": 2,
+   "player": "Masashi Oiso"
+  },
+  {
+   "place": 3,
+   "player": "Tsuyoshi Ikeda"
+  },
+  {
+   "place": 4,
+   "player": "Jon Finkel"
+  },
+  {
+   "place": 5,
+   "player": "Benjamin Caumes"
+  },
+  {
+   "place": 6,
+   "player": "José Barbero"
+  },
+  {
+   "place": 7,
+   "player": "Ben Seck"
+  },
+  {
+   "place": 8,
+   "player": "Rich Hoaen"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Mattias Jorstedt",
+   "placing": 1,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Yokohama 2003: Black / Red",
+   "main": [
+    [
+     9,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "e7dc3d8b-2c79-463d-b862-9f01ccea05fd",
+     "Anurid Murkdiver"
+    ],
+    [
+     1,
+     "110e5695-a9df-4201-9230-99f6abe9978f",
+     "Blade Sliver"
+    ],
+    [
+     1,
+     "597c390e-deeb-4452-aeda-7cf9312a8b01",
+     "Crested Craghorn"
+    ],
+    [
+     1,
+     "66fb4764-d309-4c30-a2a4-474f9030dc87",
+     "Festering Goblin"
+    ],
+    [
+     1,
+     "381fdb36-2467-421c-8b89-419d14955175",
+     "Goblin Dynamo"
+    ],
+    [
+     2,
+     "ae93292a-458a-441b-a7de-4b10f0d20cc0",
+     "Goblin Sledder"
+    ],
+    [
+     1,
+     "64fddd5e-06e4-4d54-9ea6-0c9b82f3b153",
+     "Goblin Taskmaster"
+    ],
+    [
+     3,
+     "7f46839f-175d-4292-8057-c3e0da206075",
+     "Haunted Cadaver"
+    ],
+    [
+     1,
+     "859502df-127f-4577-88c0-923119d37b9d",
+     "Shaleskin Plower"
+    ],
+    [
+     1,
+     "eb0d97a3-6494-4011-9f60-1b12b165a995",
+     "Skirk Drill Sergeant"
+    ],
+    [
+     1,
+     "b27bc09a-ebea-498c-87f2-753852569a73",
+     "Sparksmith"
+    ],
+    [
+     1,
+     "abedc360-e1dc-46ca-9ea6-5bb154ece547",
+     "Thoughtbound Primoc"
+    ],
+    [
+     2,
+     "123147b4-57d0-44cd-bdd5-a449ac86c1cb",
+     "Vile Deacon"
+    ],
+    [
+     1,
+     "f8beeb0a-750f-4afa-a244-10011342bbeb",
+     "Wretched Anurid"
+    ],
+    [
+     1,
+     "029d08cb-da4d-4f4e-b667-62712af63260",
+     "Chain of Plasma"
+    ],
+    [
+     1,
+     "2227bab2-36a0-47f1-a797-7b82323eca9d",
+     "Death Pulse"
+    ],
+    [
+     2,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     1,
+     "932a47fa-9b78-4c7b-8df8-65e0309d663c",
+     "Wave of Indifference"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e7dc3d8b-2c79-463d-b862-9f01ccea05fd",
+     "Anurid Murkdiver"
+    ],
+    [
+     1,
+     "859502df-127f-4577-88c0-923119d37b9d",
+     "Shaleskin Plower"
+    ],
+    [
+     1,
+     "a762e8cb-9d33-41fc-b2e8-0c5ad4d7268e",
+     "Berserk Murlodont"
+    ],
+    [
+     1,
+     "695ce90b-a5a2-4d8c-ac05-07f04010603e",
+     "Blood Celebrant"
+    ],
+    [
+     1,
+     "c4020178-71d9-4363-a0bd-b9a7eecd5d02",
+     "Crafty Pathmage"
+    ],
+    [
+     1,
+     "602d0d09-00c6-4073-80ec-2ad33aef1a97",
+     "Crown of Awe"
+    ],
+    [
+     1,
+     "8ce4a4c0-3350-43ef-95d9-2b2f76ca61d9",
+     "Crown of Fury"
+    ],
+    [
+     1,
+     "dc7929cb-50a9-4662-a106-c415fc03a1a9",
+     "Dark Supplicant"
+    ],
+    [
+     1,
+     "6faa29c4-582a-42d5-b80c-4dc0bd738493",
+     "Defiant Elf"
+    ],
+    [
+     1,
+     "d91c7e21-43af-40f9-b544-f39d1e77dee9",
+     "Foothill Guide"
+    ],
+    [
+     1,
+     "48c1c84c-f690-42ce-9c5a-dd09b1e4197c",
+     "Goblin Grappler"
+    ],
+    [
+     1,
+     "aca7c0a7-b365-421e-aeb0-49d3a9873e4f",
+     "Improvised Armor"
+    ],
+    [
+     1,
+     "8b6ef0a2-cd90-44c8-8f11-e1983f2b1dfd",
+     "Kamahl's Summons"
+    ],
+    [
+     1,
+     "9ba89c25-5302-414f-a2ec-436b8981999d",
+     "Overwhelming Instinct"
+    ],
+    [
+     1,
+     "89d9641c-84a4-41df-af1f-5b552305e895",
+     "Plated Sliver"
+    ],
+    [
+     1,
+     "6eb427e9-e679-4891-a29e-ea54b1935892",
+     "Profane Prayers"
+    ],
+    [
+     1,
+     "91d69d6a-3832-4d20-a02b-1e83c08ac723",
+     "Run Wild"
+    ],
+    [
+     1,
+     "13628636-7fc1-426e-abac-07fc35caf81b",
+     "Sandskin"
+    ],
+    [
+     1,
+     "4891923b-9c8c-4816-9623-d9362e4eb503",
+     "Spined Basher"
+    ],
+    [
+     1,
+     "d47e55a6-7a16-4ed9-a94b-f1575588ee9e",
+     "Syphon Soul"
+    ],
+    [
+     1,
+     "c28211c6-a5ee-40c3-bb6a-da3e7e73fd95",
+     "Unholy Grotto"
+    ],
+    [
+     1,
+     "7c259e83-1d85-4267-a2e6-1a0fbacae3fe",
+     "Ward Sliver"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9208&d=252776&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Masashi Oiso",
+   "placing": 2,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Yokohama 2003: Blue / Red",
+   "main": [
+    [
+     1,
+     "394c6de5-7957-4a0b-a6b9-ee0c707cd022",
+     "Forgotten Cave"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     9,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "867aa0b7-b814-4d33-a677-f6368c8e93c0",
+     "Aphetto Alchemist"
+    ],
+    [
+     1,
+     "67b4a4bc-0b02-4cef-b5c8-41c839eaf0cd",
+     "Ascending Aven"
+    ],
+    [
+     1,
+     "436f9a5d-ec26-4c88-9851-b88fe742fa67",
+     "Clickslither"
+    ],
+    [
+     1,
+     "c1f33eac-0f85-4f0f-8562-1737b5f6b23a",
+     "Covert Operative"
+    ],
+    [
+     1,
+     "597c390e-deeb-4452-aeda-7cf9312a8b01",
+     "Crested Craghorn"
+    ],
+    [
+     1,
+     "c7a60f81-f7cb-4fd7-b422-963290964069",
+     "Disruptive Pitmage"
+    ],
+    [
+     1,
+     "f6e75db5-b119-4401-942c-bbaeeb694761",
+     "Embermage Goblin"
+    ],
+    [
+     1,
+     "ee17706a-edc0-4301-8330-1da539679c7a",
+     "Flamewave Invoker"
+    ],
+    [
+     3,
+     "ae93292a-458a-441b-a7de-4b10f0d20cc0",
+     "Goblin Sledder"
+    ],
+    [
+     1,
+     "ee9104d5-3583-4549-8dd0-5b69274f4b4f",
+     "Master of the Veil"
+    ],
+    [
+     1,
+     "5c679c43-5990-4dcf-a36e-865c17bdea32",
+     "Mistform Dreamer"
+    ],
+    [
+     1,
+     "268f423e-b368-4561-ae24-db0f7ca775f4",
+     "Mistform Seaswift"
+    ],
+    [
+     1,
+     "6a291cf5-13cc-4e04-a565-f36650fbe5a1",
+     "Mistform Skyreaver"
+    ],
+    [
+     1,
+     "fe378f26-5c80-4548-8127-10724ac0c452",
+     "Riptide Biologist"
+    ],
+    [
+     1,
+     "3bd57758-00a6-4d49-b1fc-b14f8203da0b",
+     "Commando Raid"
+    ],
+    [
+     2,
+     "e7819a6d-a518-4400-8e30-2a528878fd8a",
+     "Lavamancer's Skill"
+    ],
+    [
+     1,
+     "f371cdaf-7ab8-4555-8c96-61dfbf8c0179",
+     "Mage's Guile"
+    ],
+    [
+     1,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     1,
+     "ece3e379-c586-48bd-8742-472b5deccc35",
+     "Solar Blast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "c7a60f81-f7cb-4fd7-b422-963290964069",
+     "Disruptive Pitmage"
+    ],
+    [
+     1,
+     "08e90e85-4103-4acb-a8a7-e1329b460aa7",
+     "Brightstone Ritual"
+    ],
+    [
+     1,
+     "c4020178-71d9-4363-a0bd-b9a7eecd5d02",
+     "Crafty Pathmage"
+    ],
+    [
+     2,
+     "7e81539e-b790-41eb-bd5e-d1de130b46a1",
+     "Daru Sanctifier"
+    ],
+    [
+     2,
+     "bf0c85d7-16a0-46a5-a3a6-5591849bef60",
+     "Dripping Dead"
+    ],
+    [
+     2,
+     "0bb860c5-41af-494e-9b0f-d05d6fa8255c",
+     "Elvish Pathcutter"
+    ],
+    [
+     1,
+     "d91c7e21-43af-40f9-b544-f39d1e77dee9",
+     "Foothill Guide"
+    ],
+    [
+     1,
+     "e9ed7322-53d4-419a-809f-78824aeaf99e",
+     "Glowering Rogon"
+    ],
+    [
+     1,
+     "ad65bb8e-57de-49f3-ba7c-be62cf3fe3df",
+     "Goblin Burrows"
+    ],
+    [
+     1,
+     "b4cff81a-0c60-417d-acf9-2170ebdbea14",
+     "Grassland Crusader"
+    ],
+    [
+     1,
+     "d29f59a4-b956-40e0-acd4-c2560e538baf",
+     "Mistform Sliver"
+    ],
+    [
+     1,
+     "bdb3ca68-ec1f-4e16-81cc-d23f8f52c728",
+     "Naturalize"
+    ],
+    [
+     1,
+     "6c8a8a7a-ee4f-4005-b6a2-fc418e396748",
+     "Reckless One"
+    ],
+    [
+     1,
+     "02b5ea0b-c0a3-4213-9064-e688190fca5e",
+     "Screaming Seahawk"
+    ],
+    [
+     1,
+     "859502df-127f-4577-88c0-923119d37b9d",
+     "Shaleskin Plower"
+    ],
+    [
+     1,
+     "bb97f7c6-6a75-4f4e-b74e-c57ce98a08fc",
+     "Trickery Charm"
+    ],
+    [
+     2,
+     "980939db-d867-4c16-a288-52f6528f2376",
+     "Voidmage Apprentice"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9208&d=252777&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Tsuyoshi Ikeda",
+   "placing": 3,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Yokohama 2003: White / Black",
+   "main": [
+    [
+     10,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "d264903b-d23e-48c8-95f1-cb1606a705a2",
+     "Akroma's Devoted"
+    ],
+    [
+     1,
+     "274ce6b0-af29-4afc-873b-b4126a67bd81",
+     "Ancestor's Prophet"
+    ],
+    [
+     1,
+     "a3bf5d18-77d5-4881-916c-cc125e621b6e",
+     "Aphetto Exterminator"
+    ],
+    [
+     1,
+     "a600af0b-ea04-4813-b700-f51820868c86",
+     "Battlefield Medic"
+    ],
+    [
+     1,
+     "c9823e5f-d0f8-4d28-8b3b-55f94ea9d76f",
+     "Crude Rampart"
+    ],
+    [
+     1,
+     "21edfe1a-2c53-44b3-b0d1-3dba8fb3346d",
+     "Daru Lancer"
+    ],
+    [
+     2,
+     "7f4ceca9-0f55-4fa6-8e64-befbc4303d4e",
+     "Disciple of Grace"
+    ],
+    [
+     1,
+     "9c121cc4-1ef4-4b8c-bcb1-d3f56f576d84",
+     "Dive Bomber"
+    ],
+    [
+     1,
+     "9c058107-b2a1-4300-8d97-c697c248df96",
+     "Glarecaster"
+    ],
+    [
+     1,
+     "7f34f6b4-18ef-40d7-a599-5c29ba468b89",
+     "Gustcloak Harrier"
+    ],
+    [
+     1,
+     "797aed94-c409-4441-88c1-baba7e212696",
+     "Hollow Specter"
+    ],
+    [
+     1,
+     "0dcefc00-9425-43e3-bd47-1e34fff8b0e2",
+     "Nantuko Husk"
+    ],
+    [
+     1,
+     "e554646f-27c0-49b3-a92c-2191e87d87b7",
+     "Sunstrike Legionnaire"
+    ],
+    [
+     1,
+     "4a4c187e-e10b-4fd2-b70b-6401bb0595c5",
+     "Whipcorder"
+    ],
+    [
+     1,
+     "098bbee7-df65-4167-9c65-ffa14fc0c6cc",
+     "Whipgrass Entangler"
+    ],
+    [
+     1,
+     "ddb021df-ae4a-4ac1-8353-d0b375761714",
+     "White Knight"
+    ],
+    [
+     1,
+     "6cb8c627-6b2f-48a7-b2d9-8772defea560",
+     "Aphetto Dredging"
+    ],
+    [
+     1,
+     "836d074a-8888-42a0-8dce-11ffce00d2f5",
+     "Cruel Revival"
+    ],
+    [
+     1,
+     "db982577-1c75-4bc9-ab15-1888ea0be16d",
+     "Endemic Plague"
+    ],
+    [
+     1,
+     "46aa8dca-2a7d-4bff-9323-5f6933ca95f2",
+     "Misery Charm"
+    ],
+    [
+     1,
+     "5f5e0b10-c8cf-450c-bfd3-bcb0528ec330",
+     "Pacifism"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "274ce6b0-af29-4afc-873b-b4126a67bd81",
+     "Ancestor's Prophet"
+    ],
+    [
+     1,
+     "73cd8461-7930-4e2d-9a14-4d10db91e93e",
+     "Aven Envoy"
+    ],
+    [
+     1,
+     "2dc6da5d-c4d1-4f2c-8f46-11a935bc0044",
+     "Blackmail"
+    ],
+    [
+     1,
+     "a9c2bf1b-2d5e-42c5-bc76-8429aaae161c",
+     "Bloodline Shaman"
+    ],
+    [
+     1,
+     "14ebedd1-7a2d-413b-9b76-8610511292a4",
+     "Circle of Solace"
+    ],
+    [
+     1,
+     "fe4af83a-3554-44cd-94ed-18b773cf6d60",
+     "Cloudreach Cavalry"
+    ],
+    [
+     1,
+     "5f4138e9-5471-467f-a15e-89e9e7929f0c",
+     "Elvish Pioneer"
+    ],
+    [
+     1,
+     "d14fa263-a6ae-4ab4-b391-2f1ff356fa54",
+     "Feeding Frenzy"
+    ],
+    [
+     1,
+     "48c1c84c-f690-42ce-9c5a-dd09b1e4197c",
+     "Goblin Grappler"
+    ],
+    [
+     1,
+     "e4ac0c25-cdfa-49a4-9b2c-b848f50c604d",
+     "Goblin Lookout"
+    ],
+    [
+     2,
+     "0f485ea1-af00-4f6c-8e70-103ba172aa18",
+     "Gustcloak Runner"
+    ],
+    [
+     1,
+     "ade82acb-80c0-4033-aa02-4fa3d69aad69",
+     "Hundroog"
+    ],
+    [
+     1,
+     "bd310727-1091-4474-8d9e-ce56f7dac7c1",
+     "Infernal Caretaker"
+    ],
+    [
+     1,
+     "52d10e81-c8ae-44bb-bb83-f4fe737f30d7",
+     "Information Dealer"
+    ],
+    [
+     1,
+     "765863c8-1be0-4bb1-9e9c-db7701cffde3",
+     "Lonely Sandbar"
+    ],
+    [
+     1,
+     "de06b33f-0793-419a-bf65-1961634af8e7",
+     "Lowland Tracker"
+    ],
+    [
+     1,
+     "530a5740-041c-42df-8fe0-fcea87258038",
+     "Quick Sliver"
+    ],
+    [
+     2,
+     "02b5ea0b-c0a3-4213-9064-e688190fca5e",
+     "Screaming Seahawk"
+    ],
+    [
+     1,
+     "81a5893a-764c-41ea-ba81-346b3c7558a4",
+     "Spy Network"
+    ],
+    [
+     1,
+     "4649991c-4f2c-49c8-9e18-d0ae36328553",
+     "Unified Strike"
+    ],
+    [
+     1,
+     "7c259e83-1d85-4267-a2e6-1a0fbacae3fe",
+     "Ward Sliver"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9208&d=252779&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 23,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jon Finkel",
+   "placing": 4,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Yokohama 2003: Red / Green",
+   "main": [
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "394c6de5-7957-4a0b-a6b9-ee0c707cd022",
+     "Forgotten Cave"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "e09b24a0-675b-4c64-ac44-74ddf109598a",
+     "Branchsnap Lorian"
+    ],
+    [
+     2,
+     "6e3301a5-a99b-4b17-aa40-34ccc5904977",
+     "Brontotherium"
+    ],
+    [
+     2,
+     "da587161-da7e-48ae-8af6-7f02ee71afd8",
+     "Elvish Warrior"
+    ],
+    [
+     1,
+     "e9ed7322-53d4-419a-809f-78824aeaf99e",
+     "Glowering Rogon"
+    ],
+    [
+     1,
+     "08a01139-1b1e-4a32-bb00-3a9660cce1ef",
+     "Goblin Clearcutter"
+    ],
+    [
+     2,
+     "8a04fd45-6526-4c73-8b38-5e40a2380451",
+     "Needleshot Gourna"
+    ],
+    [
+     1,
+     "82cfba28-283f-44f6-8478-fd39ea5a1a29",
+     "Rockshard Elemental"
+    ],
+    [
+     1,
+     "c92f1d40-0441-4ede-9363-78821ff15f88",
+     "Skirk Commando"
+    ],
+    [
+     2,
+     "b27bc09a-ebea-498c-87f2-753852569a73",
+     "Sparksmith"
+    ],
+    [
+     1,
+     "413e8f01-4ee0-48df-8647-c614db38681e",
+     "Spitting Gourna"
+    ],
+    [
+     1,
+     "75b2da25-e551-4add-a252-6d4789366b5f",
+     "Stag Beetle"
+    ],
+    [
+     1,
+     "9d277206-9156-4dc9-bdd2-9d9219787735",
+     "Stonewood Invoker"
+    ],
+    [
+     1,
+     "abedc360-e1dc-46ca-9ea6-5bb154ece547",
+     "Thoughtbound Primoc"
+    ],
+    [
+     1,
+     "50cee3ac-cba0-4abb-babf-de1928b1590e",
+     "Timberwatch Elf"
+    ],
+    [
+     1,
+     "4aab6794-506f-413c-91e0-d886e0019dce",
+     "Wirewood Elf"
+    ],
+    [
+     1,
+     "902e7d4b-7ab4-40b5-b3a5-c83ef604989a",
+     "Primal Boost"
+    ],
+    [
+     1,
+     "ece3e379-c586-48bd-8742-472b5deccc35",
+     "Solar Blast"
+    ],
+    [
+     1,
+     "932a47fa-9b78-4c7b-8df8-65e0309d663c",
+     "Wave of Indifference"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b1e6921e-e460-4e58-82b0-d98ee31c279d",
+     "Accursed Centaur"
+    ],
+    [
+     1,
+     "6cb8c627-6b2f-48a7-b2d9-8772defea560",
+     "Aphetto Dredging"
+    ],
+    [
+     1,
+     "f1ff7a67-1add-4de1-bc25-62f63626c43a",
+     "Catapult Squad"
+    ],
+    [
+     2,
+     "a60348fa-b182-4667-9e38-15bdf3511f82",
+     "Choking Tethers"
+    ],
+    [
+     1,
+     "c4020178-71d9-4363-a0bd-b9a7eecd5d02",
+     "Crafty Pathmage"
+    ],
+    [
+     2,
+     "c7a60f81-f7cb-4fd7-b422-963290964069",
+     "Disruptive Pitmage"
+    ],
+    [
+     2,
+     "bf0c85d7-16a0-46a5-a3a6-5591849bef60",
+     "Dripping Dead"
+    ],
+    [
+     1,
+     "b373e978-c58b-465a-b68a-9d4acec9dce0",
+     "Dwarven Blastminer"
+    ],
+    [
+     1,
+     "d0b08a7b-8c9c-4440-9331-5a24917423ca",
+     "Fever Charm"
+    ],
+    [
+     1,
+     "381fa2a9-69fc-4558-a0ac-fb99c6f8d77f",
+     "Fugitive Wizard"
+    ],
+    [
+     1,
+     "ee337677-d898-40a5-9453-405d07ec12b1",
+     "Goblin Firebug"
+    ],
+    [
+     1,
+     "e4ac0c25-cdfa-49a4-9b2c-b848f50c604d",
+     "Goblin Lookout"
+    ],
+    [
+     2,
+     "9e0ebf3b-9295-43a9-9b5c-4ffac6a6b630",
+     "Goblin Sky Raider"
+    ],
+    [
+     1,
+     "b4cff81a-0c60-417d-acf9-2170ebdbea14",
+     "Grassland Crusader"
+    ],
+    [
+     1,
+     "45c48bd8-9150-4699-a1eb-f4883165a4a0",
+     "Pearlspear Courier"
+    ],
+    [
+     1,
+     "ed11efb6-1423-4ce0-be1d-9e0320124758",
+     "Sea's Claim"
+    ],
+    [
+     1,
+     "4460962e-c9cd-4cfd-b227-4278ee636206",
+     "Supreme Inquisitor"
+    ],
+    [
+     1,
+     "aef07e62-ac7f-4a5b-9732-136052d88a06",
+     "Taunting Elf"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9208&d=252778&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Benjamin Caumes",
+   "placing": 5,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Yokohama 2003: Red / Green",
+   "main": [
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "da587161-da7e-48ae-8af6-7f02ee71afd8",
+     "Elvish Warrior"
+    ],
+    [
+     2,
+     "ddb95c3a-b383-4987-ba24-72e95f8e33bf",
+     "Krosan Vorine"
+    ],
+    [
+     1,
+     "40e52554-74e9-4d15-9a38-fc945f7d7ab8",
+     "Skirk Outrider"
+    ],
+    [
+     1,
+     "a932e265-604a-4aed-b8a9-6234a3db16a5",
+     "Snarling Undorak"
+    ],
+    [
+     2,
+     "413e8f01-4ee0-48df-8647-c614db38681e",
+     "Spitting Gourna"
+    ],
+    [
+     1,
+     "aef07e62-ac7f-4a5b-9732-136052d88a06",
+     "Taunting Elf"
+    ],
+    [
+     3,
+     "50cee3ac-cba0-4abb-babf-de1928b1590e",
+     "Timberwatch Elf"
+    ],
+    [
+     1,
+     "6f3ed8a1-ff5f-411b-9d87-0cce52f42344",
+     "Treespring Lorian"
+    ],
+    [
+     1,
+     "c3b1b7bd-cff8-4275-b6d3-868f4e4b2cc0",
+     "Wellwisher"
+    ],
+    [
+     2,
+     "7a838374-fc40-4fb6-9d38-a96f01e7038a",
+     "Wirewood Herald"
+    ],
+    [
+     1,
+     "8ce4a4c0-3350-43ef-95d9-2b2f76ca61d9",
+     "Crown of Fury"
+    ],
+    [
+     1,
+     "a0abd957-01a0-4aa9-8fc8-0e6840d21606",
+     "Explosive Vegetation"
+    ],
+    [
+     2,
+     "d619cce4-036a-4da2-ae64-f43fc095ebe9",
+     "Pinpoint Avalanche"
+    ],
+    [
+     1,
+     "ece3e379-c586-48bd-8742-472b5deccc35",
+     "Solar Blast"
+    ],
+    [
+     1,
+     null,
+     "Unknown Card"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "d9d7b7a9-5107-4720-9f92-b49e372372b8",
+     "Aphetto Grifter"
+    ],
+    [
+     1,
+     "41fa3954-119b-4ff2-ad56-9105482f6b7c",
+     "Bloodstoke Howler"
+    ],
+    [
+     1,
+     "c5c5f3f4-42e3-4d60-b6b1-8411ac51ce4e",
+     "Cephalid Pathmage"
+    ],
+    [
+     1,
+     "2167ac25-d042-4b48-b770-8b94acc1a965",
+     "Chain of Vapor"
+    ],
+    [
+     1,
+     "32ddb0a3-2848-4939-87ad-ebcc5547fd60",
+     "Crown of Ascension"
+    ],
+    [
+     1,
+     "0b5f94be-7e56-44ee-9af2-d664d9f91193",
+     "Crown of Vigor"
+    ],
+    [
+     1,
+     "696bff10-4e46-48a7-b2af-13387b9d9da0",
+     "Daru Stinger"
+    ],
+    [
+     1,
+     "6faa29c4-582a-42d5-b80c-4dc0bd738493",
+     "Defiant Elf"
+    ],
+    [
+     1,
+     "9a3e3a8f-7c19-4b52-a1b4-08eb09f6127a",
+     "Deftblade Elite"
+    ],
+    [
+     1,
+     "be7b16ef-32aa-40d5-b287-c5e79d52d6b9",
+     "Dirge of Dread"
+    ],
+    [
+     1,
+     "86b8fdad-0025-4b6f-8527-23686820a5cd",
+     "Earthblighter"
+    ],
+    [
+     1,
+     "8d6b94d5-bb53-4941-8c6b-7ebef764c1ce",
+     "Elvish Guidance"
+    ],
+    [
+     1,
+     "e9ed7322-53d4-419a-809f-78824aeaf99e",
+     "Glowering Rogon"
+    ],
+    [
+     1,
+     "174dfb7f-fe1e-4089-80c4-1788a9307263",
+     "Leery Fogbeast"
+    ],
+    [
+     1,
+     "de06b33f-0793-419a-bf65-1961634af8e7",
+     "Lowland Tracker"
+    ],
+    [
+     1,
+     "f6aebd42-0150-4741-84c2-4c85893640e9",
+     "Merchant of Secrets"
+    ],
+    [
+     1,
+     "bbb2ac2e-de5c-441a-9707-5ced64df43a6",
+     "Mistform Mask"
+    ],
+    [
+     1,
+     "7bca544e-08d8-4e83-aa30-c7201a649a66",
+     "Nosy Goblin"
+    ],
+    [
+     1,
+     "e1c6e606-c4e4-4067-8cb9-46753785dfeb",
+     "Riptide Chronologist"
+    ],
+    [
+     2,
+     "81a5893a-764c-41ea-ba81-346b3c7558a4",
+     "Spy Network"
+    ],
+    [
+     1,
+     "4b505a4c-ccc3-4461-bbc4-ad5d39f9b879",
+     "Thunder of Hooves"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9208&d=252782&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "partial"
+  },
+  {
+   "player": "José Barbero",
+   "placing": 6,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Yokohama 2003: Blue / Black",
+   "main": [
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "765863c8-1be0-4bb1-9e9c-db7701cffde3",
+     "Lonely Sandbar"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "aeba5c63-aa80-4f31-90fb-f404c9a3057d",
+     "Aphetto Vulture"
+    ],
+    [
+     1,
+     "8a7183cc-161c-444d-a889-a17519c8061b",
+     "Arcanis the Omnipotent"
+    ],
+    [
+     1,
+     "34b2f465-0b15-428a-a1c2-bcd41af07d01",
+     "Boneknitter"
+    ],
+    [
+     1,
+     "f02ad6fa-7a82-471a-979e-0bb9ba866ef6",
+     "Corpse Harvester"
+    ],
+    [
+     1,
+     "c1f33eac-0f85-4f0f-8562-1737b5f6b23a",
+     "Covert Operative"
+    ],
+    [
+     1,
+     "7330201a-41ff-44bf-a623-2ed062878c58",
+     "Fallen Cleric"
+    ],
+    [
+     1,
+     "297c2ddf-6d2d-4ed4-ab37-716514d5e3b6",
+     "Goblin Turncoat"
+    ],
+    [
+     1,
+     "bd8d0498-53f9-484c-a59a-78daca468859",
+     "Nameless One"
+    ],
+    [
+     1,
+     "92042cad-09f5-464f-85ad-baad27e6d1eb",
+     "Prowling Pangolin"
+    ],
+    [
+     1,
+     "fe378f26-5c80-4548-8127-10724ac0c452",
+     "Riptide Biologist"
+    ],
+    [
+     1,
+     "6a262f53-2eea-45d0-8189-9222d66f1b52",
+     "Shifting Sliver"
+    ],
+    [
+     1,
+     "c4dee5fe-36f0-4155-9437-2c0504feba2c",
+     "Skinthinner"
+    ],
+    [
+     3,
+     "a6df9679-1e4c-4791-855b-28bc2fa35b49",
+     "Smokespew Invoker"
+    ],
+    [
+     1,
+     "4891923b-9c8c-4816-9623-d9362e4eb503",
+     "Spined Basher"
+    ],
+    [
+     1,
+     "7e2cacae-2934-4ff5-81c6-dfce7a2820ef",
+     "Voidmage Prodigy"
+    ],
+    [
+     1,
+     "f8beeb0a-750f-4afa-a244-10011342bbeb",
+     "Wretched Anurid"
+    ],
+    [
+     1,
+     "2167ac25-d042-4b48-b770-8b94acc1a965",
+     "Chain of Vapor"
+    ],
+    [
+     2,
+     "a60348fa-b182-4667-9e38-15bdf3511f82",
+     "Choking Tethers"
+    ],
+    [
+     1,
+     "acdf9fb0-96eb-4520-bd4b-b6480c7c9b29",
+     "Smother"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "7f715f72-5444-4ab3-a6ca-3d5bfd0d4851",
+     "Airborne Aid"
+    ],
+    [
+     1,
+     "73cd8461-7930-4e2d-9a14-4d10db91e93e",
+     "Aven Envoy"
+    ],
+    [
+     1,
+     "e09b24a0-675b-4c64-ac44-74ddf109598a",
+     "Branchsnap Lorian"
+    ],
+    [
+     1,
+     "32ddb0a3-2848-4939-87ad-ebcc5547fd60",
+     "Crown of Ascension"
+    ],
+    [
+     2,
+     "8ce4a4c0-3350-43ef-95d9-2b2f76ca61d9",
+     "Crown of Fury"
+    ],
+    [
+     1,
+     "68d7f338-c6e7-4372-b41c-901e39e08bde",
+     "Dreamborn Muse"
+    ],
+    [
+     1,
+     "bf0c85d7-16a0-46a5-a3a6-5591849bef60",
+     "Dripping Dead"
+    ],
+    [
+     1,
+     "8d6b94d5-bb53-4941-8c6b-7ebef764c1ce",
+     "Elvish Guidance"
+    ],
+    [
+     1,
+     "a0abd957-01a0-4aa9-8fc8-0e6840d21606",
+     "Explosive Vegetation"
+    ],
+    [
+     1,
+     "d0b08a7b-8c9c-4440-9331-5a24917423ca",
+     "Fever Charm"
+    ],
+    [
+     1,
+     "381fa2a9-69fc-4558-a0ac-fb99c6f8d77f",
+     "Fugitive Wizard"
+    ],
+    [
+     1,
+     "e9ed7322-53d4-419a-809f-78824aeaf99e",
+     "Glowering Rogon"
+    ],
+    [
+     1,
+     "64fddd5e-06e4-4d54-9ea6-0c9b82f3b153",
+     "Goblin Taskmaster"
+    ],
+    [
+     1,
+     "f28b2ebe-49ef-4585-9bf2-7340abf3f0d3",
+     "Hunter Sliver"
+    ],
+    [
+     1,
+     "46aa8dca-2a7d-4bff-9323-5f6933ca95f2",
+     "Misery Charm"
+    ],
+    [
+     1,
+     "aa4ecefa-808e-4706-af16-4ea5af9743fc",
+     "Renewed Faith"
+    ],
+    [
+     1,
+     "444d50dd-a44a-42db-bbf6-d0978e3bd6a3",
+     "Riptide Laboratory"
+    ],
+    [
+     1,
+     "245b62a8-b606-4106-87c3-a60ce3e16906",
+     "Spurred Wolverine"
+    ],
+    [
+     1,
+     "81a5893a-764c-41ea-ba81-346b3c7558a4",
+     "Spy Network"
+    ],
+    [
+     1,
+     "d47e55a6-7a16-4ed9-a94b-f1575588ee9e",
+     "Syphon Soul"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9208&d=252781&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ben Seck",
+   "placing": 7,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Yokohama 2003: White / Black",
+   "main": [
+    [
+     1,
+     "7bb5c5af-6943-4958-a666-0c322d5b9f33",
+     "Swat"
+    ],
+    [
+     1,
+     "3d4ec57a-8541-42ed-9790-7933f96c8adf",
+     "Piety Charm"
+    ],
+    [
+     2,
+     "6eb427e9-e679-4891-a29e-ea54b1935892",
+     "Profane Prayers"
+    ],
+    [
+     1,
+     "618f29e1-0ea0-4457-91a6-7210f7619c9a",
+     "Daunting Defender"
+    ],
+    [
+     1,
+     "7e81539e-b790-41eb-bd5e-d1de130b46a1",
+     "Daru Sanctifier"
+    ],
+    [
+     1,
+     "21edfe1a-2c53-44b3-b0d1-3dba8fb3346d",
+     "Daru Lancer"
+    ],
+    [
+     1,
+     "7d80f016-5a4a-4843-9aec-0fe64f7f7ae8",
+     "Cabal Archon"
+    ],
+    [
+     2,
+     "faac29f5-10ad-4800-a9d3-2259c4800352",
+     "Aven Redeemer"
+    ],
+    [
+     1,
+     "d264903b-d23e-48c8-95f1-cb1606a705a2",
+     "Akroma's Devoted"
+    ],
+    [
+     1,
+     "d838969a-b219-4964-bc7e-df0348392bbe",
+     "Liege of the Axe"
+    ],
+    [
+     1,
+     "de06b33f-0793-419a-bf65-1961634af8e7",
+     "Lowland Tracker"
+    ],
+    [
+     1,
+     "857392fe-1ce6-4d53-b039-98339d292ebb",
+     "Wingbeat Warrior"
+    ],
+    [
+     1,
+     "75e09ac6-d789-4c4d-9aca-845d68f3899f",
+     "Windborn Muse"
+    ],
+    [
+     1,
+     "098bbee7-df65-4167-9c65-ffa14fc0c6cc",
+     "Whipgrass Entangler"
+    ],
+    [
+     1,
+     "4d27a90b-dae4-48a0-9eb2-e199ff548867",
+     "Starlight Invoker"
+    ],
+    [
+     2,
+     "e7ac8c1d-d298-4d57-8e0e-c60c7e61b247",
+     "Aven Soulgazer"
+    ],
+    [
+     3,
+     "630b1685-d0c9-4d94-97dc-70058fb52e5d",
+     "Daru Healer"
+    ],
+    [
+     1,
+     "1cea9b82-d2e9-4758-8ec8-729fcf4bb7d7",
+     "Grand Coliseum"
+    ],
+    [
+     1,
+     "326ba371-124c-4949-a048-3a0c8962e567",
+     "Barren Moor"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     9,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b0bc2d60-20d0-4ca2-be86-65b297226ac7",
+     "Crypt Sliver"
+    ],
+    [
+     1,
+     "6cb8c627-6b2f-48a7-b2d9-8772defea560",
+     "Aphetto Dredging"
+    ],
+    [
+     1,
+     "34b2f465-0b15-428a-a1c2-bcd41af07d01",
+     "Boneknitter"
+    ],
+    [
+     1,
+     "c5c5f3f4-42e3-4d60-b6b1-8411ac51ce4e",
+     "Cephalid Pathmage"
+    ],
+    [
+     1,
+     "a60348fa-b182-4667-9e38-15bdf3511f82",
+     "Choking Tethers"
+    ],
+    [
+     1,
+     "602d0d09-00c6-4073-80ec-2ad33aef1a97",
+     "Crown of Awe"
+    ],
+    [
+     2,
+     "812701c3-c9b7-4877-bf2e-c37e0f551c45",
+     "Defensive Maneuvers"
+    ],
+    [
+     1,
+     "c7a60f81-f7cb-4fd7-b422-963290964069",
+     "Disruptive Pitmage"
+    ],
+    [
+     1,
+     "b373e978-c58b-465a-b68a-9d4acec9dce0",
+     "Dwarven Blastminer"
+    ],
+    [
+     1,
+     "8e560a3a-c81b-43b3-b622-5c66ef655647",
+     "Erratic Explosion"
+    ],
+    [
+     2,
+     "89d9641c-84a4-41df-af1f-5b552305e895",
+     "Plated Sliver"
+    ],
+    [
+     1,
+     "96e41850-04a9-47bf-98a7-4238b25b1824",
+     "Withering Hex"
+    ],
+    [
+     1,
+     "4aab6794-506f-413c-91e0-d886e0019dce",
+     "Wirewood Elf"
+    ],
+    [
+     1,
+     "e43055c7-2245-4544-b0b4-ee30dc1ebf14",
+     "Wall of Hope"
+    ],
+    [
+     1,
+     "b27bc09a-ebea-498c-87f2-753852569a73",
+     "Sparksmith"
+    ],
+    [
+     1,
+     "c18013e4-0b99-44e3-a2b2-027ace68723a",
+     "Skirk Prospector"
+    ],
+    [
+     1,
+     "1a4c03ab-519a-4840-893a-769dfc5cf161",
+     "Risky Move"
+    ],
+    [
+     1,
+     "6c8a8a7a-ee4f-4005-b6a2-fc418e396748",
+     "Reckless One"
+    ],
+    [
+     1,
+     "3d4ec57a-8541-42ed-9790-7933f96c8adf",
+     "Piety Charm"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9208&d=252780&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 21,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Rich Hoaen",
+   "placing": 8,
+   "archetype": null,
+   "format": "Limited",
+   "title": "Pro Tour Yokohama 2003: White / Black",
+   "main": [
+    [
+     1,
+     "326ba371-124c-4949-a048-3a0c8962e567",
+     "Barren Moor"
+    ],
+    [
+     8,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "a3bf5d18-77d5-4881-916c-cc125e621b6e",
+     "Aphetto Exterminator"
+    ],
+    [
+     1,
+     "faac29f5-10ad-4800-a9d3-2259c4800352",
+     "Aven Redeemer"
+    ],
+    [
+     1,
+     "7d3e5d95-2658-4c1a-9ed3-df1f554d87ea",
+     "Aven Warhawk"
+    ],
+    [
+     1,
+     "a600af0b-ea04-4813-b700-f51820868c86",
+     "Battlefield Medic"
+    ],
+    [
+     1,
+     "b7817579-df4d-41db-bb90-2aabac58f299",
+     "Cabal Executioner"
+    ],
+    [
+     1,
+     "f1ff7a67-1add-4de1-bc25-62f63626c43a",
+     "Catapult Squad"
+    ],
+    [
+     1,
+     "630b1685-d0c9-4d94-97dc-70058fb52e5d",
+     "Daru Healer"
+    ],
+    [
+     1,
+     "7e81539e-b790-41eb-bd5e-d1de130b46a1",
+     "Daru Sanctifier"
+    ],
+    [
+     1,
+     "618f29e1-0ea0-4457-91a6-7210f7619c9a",
+     "Daunting Defender"
+    ],
+    [
+     1,
+     "a1ef35fe-46a7-4456-b194-24779b8fde68",
+     "Entrails Feaster"
+    ],
+    [
+     1,
+     "66fb4764-d309-4c30-a2a4-474f9030dc87",
+     "Festering Goblin"
+    ],
+    [
+     1,
+     "cb9e6860-591f-4758-aaa3-14efa0a775f5",
+     "Gempalm Avenger"
+    ],
+    [
+     1,
+     "7f34f6b4-18ef-40d7-a599-5c29ba468b89",
+     "Gustcloak Harrier"
+    ],
+    [
+     1,
+     "715b4a12-a392-411b-935b-7bd64a270421",
+     "Gustcloak Sentinel"
+    ],
+    [
+     1,
+     "de06b33f-0793-419a-bf65-1961634af8e7",
+     "Lowland Tracker"
+    ],
+    [
+     1,
+     "c4dee5fe-36f0-4155-9437-2c0504feba2c",
+     "Skinthinner"
+    ],
+    [
+     2,
+     "098bbee7-df65-4167-9c65-ffa14fc0c6cc",
+     "Whipgrass Entangler"
+    ],
+    [
+     1,
+     "2227bab2-36a0-47f1-a797-7b82323eca9d",
+     "Death Pulse"
+    ],
+    [
+     2,
+     "aa4ecefa-808e-4706-af16-4ea5af9743fc",
+     "Renewed Faith"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "20129459-a386-41eb-899d-1aede3427300",
+     "Aggravated Assault"
+    ],
+    [
+     1,
+     "7f715f72-5444-4ab3-a6ca-3d5bfd0d4851",
+     "Airborne Aid"
+    ],
+    [
+     1,
+     "84100106-1f97-4859-aadd-a35796ee000f",
+     "Aura Extraction"
+    ],
+    [
+     1,
+     "73cd8461-7930-4e2d-9a14-4d10db91e93e",
+     "Aven Envoy"
+    ],
+    [
+     1,
+     "84a18b1f-5f9f-4e2b-87cd-c437bdf4d278",
+     "Barkhide Mauler"
+    ],
+    [
+     1,
+     "6b1d178f-9713-4dcf-920b-ddf2c94cc427",
+     "Brood Sliver"
+    ],
+    [
+     1,
+     "ea14c26b-bf2f-48b4-b879-6e63069ded1f",
+     "Chain of Smog"
+    ],
+    [
+     1,
+     "963d4712-51b2-4102-9626-d810e4696b70",
+     "Dermoplasm"
+    ],
+    [
+     1,
+     "7f4ceca9-0f55-4fa6-8e64-befbc4303d4e",
+     "Disciple of Grace"
+    ],
+    [
+     1,
+     "42e95ad5-c10a-46fe-ab97-c7a734138586",
+     "Embalmed Brawler"
+    ],
+    [
+     1,
+     "0f485ea1-af00-4f6c-8e70-103ba172aa18",
+     "Gustcloak Runner"
+    ],
+    [
+     1,
+     "7f46839f-175d-4292-8057-c3e0da206075",
+     "Haunted Cadaver"
+    ],
+    [
+     1,
+     "f371cdaf-7ab8-4555-8c96-61dfbf8c0179",
+     "Mage's Guile"
+    ],
+    [
+     1,
+     "89d9641c-84a4-41df-af1f-5b552305e895",
+     "Plated Sliver"
+    ],
+    [
+     2,
+     "6eb427e9-e679-4891-a29e-ea54b1935892",
+     "Profane Prayers"
+    ],
+    [
+     1,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     2,
+     "245b62a8-b606-4106-87c3-a60ce3e16906",
+     "Spurred Wolverine"
+    ],
+    [
+     1,
+     "abc37d6c-6300-47b5-a679-9db5b83eb54f",
+     "Syphon Mind"
+    ],
+    [
+     1,
+     "bb97f7c6-6a75-4f4e-b74e-c57ce98a08fc",
+     "Trickery Charm"
+    ],
+    [
+     1,
+     "45579312-499f-41de-b16e-a231d65a2053",
+     "Wirewood Savage"
+    ]
+   ],
+   "limited": true,
+   "source_url": "https://mtgtop8.com/event?e=9208&d=252783&f=LI",
+   "source": "MTGTop8",
+   "n_main": 40,
+   "n_side": 22,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [
+  "Unknown Card"
+ ],
+ "fuzzy": {}
+}

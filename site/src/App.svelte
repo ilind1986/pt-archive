@@ -13,12 +13,15 @@
   import DecksView from './views/DecksView.svelte';
   import SearchView from './views/SearchView.svelte';
   import ReferencesView from './views/ReferencesView.svelte';
+  import AboutView from './views/AboutView.svelte';
 
   let ix = $state.raw(null);
   let error = $state(null);
   loadIndex().then((d) => (ix = d)).catch((e) => (error = e.message));
 
   const view = $derived(route.parts[0] || 'home');
+  // a hover preview must not outlive the page it was opened on
+  $effect(() => { route.parts; route.query; preview.img = null; preview.caption = null; });
   const year = $derived(
     view === 'year' ? +route.parts[1] :
     view === 'event' && ix ? ix.eventById[route.parts[1]]?.year : null
@@ -39,6 +42,7 @@
     {:else if view === 'card'}<CardView {ix} id={route.parts[1]} />
     {:else if view === 'decks'}<DecksView {ix} />
     {:else if view === 'references'}<ReferencesView />
+    {:else if view === 'about'}<AboutView />
     {:else if view === 'search'}<SearchView {ix} q={route.query.get('q') || ''} />
     {:else}<Home {ix} />{/if}
   </main>

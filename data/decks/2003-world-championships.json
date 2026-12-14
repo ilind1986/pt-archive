@@ -1,0 +1,1894 @@
+{
+ "event_id": "2003-world-championships",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Daniel Zink",
+   "archetype": "Standard: Wake; Extended: Reanimator",
+   "refs": [
+    {
+     "page": "2003 World Championships/Standard decks",
+     "anchor": "Daniel Zink",
+     "label": "Wake"
+    },
+    {
+     "page": "2003 World Championships/Extended decks",
+     "anchor": "Daniel Zink and Kai Budde",
+     "label": "Reanimator"
+    }
+   ]
+  },
+  {
+   "place": 2,
+   "player": "Jin Okamoto",
+   "archetype": "Standard: Wake; Extended: Goblins",
+   "refs": [
+    {
+     "page": "2003 World Championships/Standard decks",
+     "anchor": "Jin Okamoto",
+     "label": "Wake"
+    },
+    {
+     "page": "2003 World Championships/Extended decks",
+     "anchor": "Jin Okamoto",
+     "label": "Goblins"
+    }
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Tuomo Nieminen",
+   "archetype": "Standard: Wake; Extended: Goblins",
+   "refs": [
+    {
+     "page": "2003 World Championships/Extended decks",
+     "anchor": "Tuomo Nieminen",
+     "label": "Goblins"
+    }
+   ]
+  },
+  {
+   "place": 4,
+   "player": "David Humpherys",
+   "archetype": "Standard: UG Madness; Extended: Reanimator",
+   "refs": [
+    {
+     "page": "2003 World Championships/Extended decks",
+     "anchor": "David Humpherys, Gabe Walls and Alex Shvartsman",
+     "label": "Reanimator"
+    }
+   ]
+  },
+  {
+   "place": 5,
+   "player": "Jeroen Remie",
+   "archetype": "Standard: Wake; Extended: The Rock",
+   "refs": [
+    {
+     "page": "2003 World Championships/Standard decks",
+     "anchor": "Jeroen Remie",
+     "label": "Wake"
+    },
+    {
+     "page": "2003 World Championships/Extended decks",
+     "anchor": "Jeroen Remie",
+     "label": "The Rock"
+    }
+   ]
+  },
+  {
+   "place": 6,
+   "player": "Peer Kröger",
+   "archetype": "Standard: Reanimator; Extended: White Weenie",
+   "refs": [
+    {
+     "page": "2003 World Championships/Standard decks",
+     "anchor": "Peer Kröger",
+     "label": "Reanimator"
+    },
+    {
+     "page": "2003 World Championships/Extended decks",
+     "anchor": "Peer Kröger",
+     "label": "White Weenie"
+    }
+   ]
+  },
+  {
+   "place": 7,
+   "player": "Wolfgang Eder",
+   "archetype": "Standard: Goblin Bidding; Extended:",
+   "refs": []
+  },
+  {
+   "place": 8,
+   "player": "Gabe Walls",
+   "archetype": "Standard: Astral Slide; Extended: Reanimator",
+   "refs": [
+    {
+     "page": "2003 World Championships/Extended decks",
+     "anchor": "David Humpherys, Gabe Walls and Alex Shvartsman",
+     "label": "Reanimator"
+    }
+   ]
+  }
+ ],
+ "decks": [
+  {
+   "player": "Daniel Zink",
+   "placing": 1,
+   "archetype": "Wake",
+   "format": "Standard decks",
+   "title": "Daniel Zink's Wake deck",
+   "main": [
+    [
+     1,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     3,
+     "bdf80a55-b524-4d17-9be8-a0005403a0e7",
+     "Cunning Wish"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     3,
+     "b6d22228-a45e-4296-9ae2-1649e04b1c53",
+     "Moment's Peace"
+    ],
+    [
+     3,
+     "aa4ecefa-808e-4706-af16-4ea5af9743fc",
+     "Renewed Faith"
+    ],
+    [
+     2,
+     "55d01851-2669-4552-b580-088e445ac30c",
+     "Vengeful Dreams"
+    ],
+    [
+     2,
+     "67a98359-6f02-4556-ad47-c01b643686d6",
+     "Decree of Justice"
+    ],
+    [
+     4,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     4,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     1,
+     "8f6a2fce-719e-4745-80d3-aabce5c9bafa",
+     "Mirari"
+    ],
+    [
+     3,
+     "3fafb6b2-5cae-45b6-8550-3ff8daa02802",
+     "Compulsion"
+    ],
+    [
+     3,
+     "852657c0-18a4-4b28-b9ae-7728acdb5044",
+     "Mirari's Wake"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "cade8b94-2998-4d23-87bb-9fbdddd19dea",
+     "Elfhame Palace"
+    ],
+    [
+     2,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
+    ],
+    [
+     4,
+     "d9a10971-f32b-4978-952d-fed0a5bc9e36",
+     "Krosan Verge"
+    ],
+    [
+     4,
+     "76f335d0-7f71-4b1a-b60d-73de954cbe2c",
+     "Skycloud Expanse"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "bdecf59c-f8bd-4003-9058-685b70c08837",
+     "Anurid Brushhopper"
+    ],
+    [
+     1,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     2,
+     "2f6e9ab8-6951-4c5f-bcde-0e96e0fe87f2",
+     "Exalted Angel"
+    ],
+    [
+     1,
+     "d3e1848a-c236-4352-a7be-b0b4699af968",
+     "Hunting Pack"
+    ],
+    [
+     1,
+     "e69252a6-8c27-4af9-8cbe-11eb416a6a46",
+     "Krosan Reclamation"
+    ],
+    [
+     1,
+     "1c838441-4713-49dd-97e6-4fb7155c36c8",
+     "Ray of Distortion"
+    ],
+    [
+     3,
+     "4620bfa8-7198-44ae-a162-51a19ca0f555",
+     "Ray of Revelation"
+    ],
+    [
+     1,
+     "aa4ecefa-808e-4706-af16-4ea5af9743fc",
+     "Renewed Faith"
+    ],
+    [
+     1,
+     "55d01851-2669-4552-b580-088e445ac30c",
+     "Vengeful Dreams"
+    ],
+    [
+     1,
+     "b302bce5-d7ad-46d8-9dbf-8159e8709b4f",
+     "Wing Shards"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2003_World_Championships/Standard_decks#Daniel_Zink",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Daniel Zink",
+   "placing": 1,
+   "archetype": "Reanimator",
+   "format": "Extended decks",
+   "title": "Daniel Zink's UB Benzo deck",
+   "main": [
+    [
+     1,
+     "7f06c098-6482-4bf3-a9a1-110d6d5b5703",
+     "Gilded Drake"
+    ],
+    [
+     1,
+     "194e2563-c0bf-4151-bbb0-0d626130b055",
+     "Nether Spirit"
+    ],
+    [
+     1,
+     "99e3b8ee-29e3-41de-af31-a4e8800c4619",
+     "Symbiotic Wurm"
+    ],
+    [
+     1,
+     "ef220824-fab4-4d8e-9ba4-65ff5ba1db66",
+     "Thrashing Wumpus"
+    ],
+    [
+     1,
+     "7a21ea22-3cd7-4c11-8895-5943c0d93a0d",
+     "Verdant Force"
+    ],
+    [
+     1,
+     "79b999bc-2d4b-41e1-b64e-f0c080a9a2c5",
+     "Visara the Dreadful"
+    ],
+    [
+     1,
+     "232284f7-c623-4895-9ab9-8b1a39926830",
+     "Wonder"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     4,
+     "299fc083-0834-4064-8344-f895aff68867",
+     "Entomb"
+    ],
+    [
+     4,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ],
+    [
+     4,
+     "018107d1-ebf7-4657-bc91-c8374af55cc5",
+     "Cabal Therapy"
+    ],
+    [
+     4,
+     "32e9aa23-fc0a-4b82-82f9-1659c304428c",
+     "Careful Study"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "fbe61f74-1b3c-4e12-8758-7029872c9ff1",
+     "Exhume"
+    ],
+    [
+     4,
+     "a044474a-cd72-4e9d-bd8d-a08f2de9cdc0",
+     "Reanimate"
+    ],
+    [
+     1,
+     "4013b4c2-c9ed-4d14-90f0-97214ec1fded",
+     "Contamination"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     4,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
+     "Coffin Purge"
+    ],
+    [
+     2,
+     "4013b4c2-c9ed-4d14-90f0-97214ec1fded",
+     "Contamination"
+    ],
+    [
+     1,
+     "dc8210b4-8e17-4156-994b-e95e215e3e34",
+     "Engineered Plague"
+    ],
+    [
+     1,
+     "5237a105-60c4-4597-b24e-84c12ce7b01f",
+     "Faceless Butcher"
+    ],
+    [
+     1,
+     "5115eb6b-efae-4561-912a-f7909cc75775",
+     "Gainsay"
+    ],
+    [
+     1,
+     "55f9a9a2-2842-4555-8b54-03aebc8d6fb8",
+     "Llawan, Cephalid Empress"
+    ],
+    [
+     1,
+     "6e2a695d-305a-4bbe-b302-11fdc5c2a451",
+     "Rushing River"
+    ],
+    [
+     4,
+     "50a16634-ebf7-477f-ad6f-23332599f838",
+     "Vendetta"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2003_World_Championships/Extended_decks#Daniel_Zink_and_Kai_Budde",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jin Okamoto",
+   "placing": 2,
+   "archetype": "Wake",
+   "format": "Standard decks",
+   "title": "Jin Okamoto's Wake deck",
+   "main": [
+    [
+     2,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     3,
+     "bdf80a55-b524-4d17-9be8-a0005403a0e7",
+     "Cunning Wish"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     3,
+     "b6d22228-a45e-4296-9ae2-1649e04b1c53",
+     "Moment's Peace"
+    ],
+    [
+     4,
+     "aa4ecefa-808e-4706-af16-4ea5af9743fc",
+     "Renewed Faith"
+    ],
+    [
+     3,
+     "67a98359-6f02-4556-ad47-c01b643686d6",
+     "Decree of Justice"
+    ],
+    [
+     4,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     4,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     1,
+     "8f6a2fce-719e-4745-80d3-aabce5c9bafa",
+     "Mirari"
+    ],
+    [
+     3,
+     "3fafb6b2-5cae-45b6-8550-3ff8daa02802",
+     "Compulsion"
+    ],
+    [
+     3,
+     "852657c0-18a4-4b28-b9ae-7728acdb5044",
+     "Mirari's Wake"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "cade8b94-2998-4d23-87bb-9fbdddd19dea",
+     "Elfhame Palace"
+    ],
+    [
+     3,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
+    ],
+    [
+     4,
+     "d9a10971-f32b-4978-952d-fed0a5bc9e36",
+     "Krosan Verge"
+    ],
+    [
+     4,
+     "76f335d0-7f71-4b1a-b60d-73de954cbe2c",
+     "Skycloud Expanse"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "b7553f3f-5de1-409c-a184-e12e40f017ab",
+     "Chastise"
+    ],
+    [
+     2,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     1,
+     "9196c8dc-bca6-4c35-949e-8c14a699a41d",
+     "Flash of Insight"
+    ],
+    [
+     1,
+     "e69252a6-8c27-4af9-8cbe-11eb416a6a46",
+     "Krosan Reclamation"
+    ],
+    [
+     1,
+     "b6d22228-a45e-4296-9ae2-1649e04b1c53",
+     "Moment's Peace"
+    ],
+    [
+     1,
+     "1c838441-4713-49dd-97e6-4fb7155c36c8",
+     "Ray of Distortion"
+    ],
+    [
+     1,
+     "4620bfa8-7198-44ae-a162-51a19ca0f555",
+     "Ray of Revelation"
+    ],
+    [
+     3,
+     "b3b00911-ece7-4484-bc36-f211ce72b6cc",
+     "Stifle"
+    ],
+    [
+     2,
+     "f9279f8f-3d19-4f5b-b194-cb8c65313b7e",
+     "Transcendence"
+    ],
+    [
+     1,
+     "b302bce5-d7ad-46d8-9dbf-8159e8709b4f",
+     "Wing Shards"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2003_World_Championships/Standard_decks#Jin_Okamoto",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jin Okamoto",
+   "placing": 2,
+   "archetype": "Goblins",
+   "format": "Extended decks",
+   "title": "Team Fireball Pro's ''Gob-Vantage'' deck",
+   "main": [
+    [
+     4,
+     "213fbbdd-f1bc-4bba-9124-7b26e9a706c8",
+     "Goblin Lackey"
+    ],
+    [
+     4,
+     "7efd5d62-6da2-428a-98e3-5b842f668656",
+     "Mogg Fanatic"
+    ],
+    [
+     4,
+     "792e1072-00bf-4f63-b956-5f20cdf09f11",
+     "Goblin Recruiter"
+    ],
+    [
+     4,
+     "4d74d12b-1ffb-482f-8bac-635a8d4d32e9",
+     "Goblin Piledriver"
+    ],
+    [
+     3,
+     "467ea3e3-7767-405a-9d1a-8fa5de696376",
+     "Gempalm Incinerator"
+    ],
+    [
+     3,
+     "39882df0-c20f-469d-94ba-1617224e71a1",
+     "Goblin Warchief"
+    ],
+    [
+     3,
+     "4100e486-0d27-436c-8429-76bc2c1a26ab",
+     "Goblin Ringleader"
+    ],
+    [
+     3,
+     "145737a7-c597-4dec-b752-207c2d0501e3",
+     "Goblin Matron"
+    ],
+    [
+     3,
+     "c18013e4-0b99-44e3-a2b2-027ace68723a",
+     "Skirk Prospector"
+    ],
+    [
+     2,
+     "ddc7f59a-bbb1-4ba1-82c8-6813fd191940",
+     "Siege-Gang Commander"
+    ],
+    [
+     1,
+     "b27bc09a-ebea-498c-87f2-753852569a73",
+     "Sparksmith"
+    ],
+    [
+     3,
+     "77aa591d-efb5-48b5-98aa-5c8912ede11b",
+     "Rites of Initiation"
+    ],
+    [
+     20,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "23467047-6dba-4498-b783-1ebc4f74b8c2",
+     "Ancient Tomb"
+    ],
+    [
+     1,
+     "f161111d-9747-47b3-bb10-3c8bded32e21",
+     "City of Traitors"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "348a345e-4639-41ca-b015-a5d43459eb64",
+     "Seal of Fire"
+    ],
+    [
+     4,
+     "3b5b87da-5a00-449a-97ef-fa1e2c1c4b4b",
+     "Pyrostatic Pillar"
+    ],
+    [
+     4,
+     "0b137853-7cb9-424b-8285-12938991eafb",
+     "Pillage"
+    ],
+    [
+     1,
+     "d81285b7-a718-411a-8be3-ecc0cfe0bcb0",
+     "Goblin Sharpshooter"
+    ],
+    [
+     1,
+     "faf9bb36-e537-42a8-b9ee-bf2c50b0e5bd",
+     "Goblin Assassin"
+    ],
+    [
+     1,
+     null,
+     "Goblin Incinerator"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2003_World_Championships/Extended_decks#Jin_Okamoto",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "partial"
+  },
+  {
+   "player": "Tuomo Nieminen",
+   "placing": 3,
+   "archetype": "Goblins",
+   "format": "Extended decks",
+   "title": "Tuomo Nieminen's ''2-3-1'' deck",
+   "main": [
+    [
+     4,
+     "467ea3e3-7767-405a-9d1a-8fa5de696376",
+     "Gempalm Incinerator"
+    ],
+    [
+     4,
+     "213fbbdd-f1bc-4bba-9124-7b26e9a706c8",
+     "Goblin Lackey"
+    ],
+    [
+     4,
+     "4d74d12b-1ffb-482f-8bac-635a8d4d32e9",
+     "Goblin Piledriver"
+    ],
+    [
+     3,
+     "ae93292a-458a-441b-a7de-4b10f0d20cc0",
+     "Goblin Sledder"
+    ],
+    [
+     4,
+     "39882df0-c20f-469d-94ba-1617224e71a1",
+     "Goblin Warchief"
+    ],
+    [
+     4,
+     "993e41e6-0643-4a1f-8ada-b7a4aae486d9",
+     "Jackal Pup"
+    ],
+    [
+     4,
+     "7efd5d62-6da2-428a-98e3-5b842f668656",
+     "Mogg Fanatic"
+    ],
+    [
+     4,
+     "b92fc9c1-7264-4894-90b8-a193039489c5",
+     "Mogg Flunkies"
+    ],
+    [
+     1,
+     "240746f5-caab-46b9-914f-c2c7ecce6ca9",
+     "Mogg Raider"
+    ],
+    [
+     4,
+     "ddc7f59a-bbb1-4ba1-82c8-6813fd191940",
+     "Siege-Gang Commander"
+    ],
+    [
+     4,
+     "348a345e-4639-41ca-b015-a5d43459eb64",
+     "Seal of Fire"
+    ],
+    [
+     16,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     2,
+     "be007706-3da7-4dd3-84db-dbb5d8831bba",
+     "Fledgling Dragon"
+    ],
+    [
+     2,
+     "0923ad85-2ea4-4463-8f71-b7d0a162b486",
+     "Mogg Salvage"
+    ],
+    [
+     2,
+     "d403d1f3-5a92-4f4c-aff2-cff6a0b3b1ec",
+     "Pulverize"
+    ],
+    [
+     4,
+     "3b5b87da-5a00-449a-97ef-fa1e2c1c4b4b",
+     "Pyrostatic Pillar"
+    ],
+    [
+     2,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2003_World_Championships/Extended_decks#Tuomo_Nieminen",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "David Humpherys",
+   "placing": 4,
+   "archetype": "Reanimator",
+   "format": "Extended decks",
+   "title": "Alex Shvartsman's Benzo deck",
+   "main": [
+    [
+     1,
+     "107f204c-9fd3-490d-8887-be63d14fc6a4",
+     "Akroma, Angel of Wrath"
+    ],
+    [
+     1,
+     "f1ae1dcd-76cd-4714-9df2-1ab0ebd2ca41",
+     "Crosis, the Purger"
+    ],
+    [
+     1,
+     "194e2563-c0bf-4151-bbb0-0d626130b055",
+     "Nether Spirit"
+    ],
+    [
+     1,
+     "ef2e711f-7362-4eed-8f91-f3d653e7f434",
+     "Petradon"
+    ],
+    [
+     1,
+     "e43e06fb-52b7-4f38-8fac-f31973b043f7",
+     "Phantom Nishoba"
+    ],
+    [
+     1,
+     "99e3b8ee-29e3-41de-af31-a4e8800c4619",
+     "Symbiotic Wurm"
+    ],
+    [
+     1,
+     "7a21ea22-3cd7-4c11-8895-5943c0d93a0d",
+     "Verdant Force"
+    ],
+    [
+     1,
+     "79b999bc-2d4b-41e1-b64e-f0c080a9a2c5",
+     "Visara the Dreadful"
+    ],
+    [
+     4,
+     "299fc083-0834-4064-8344-f895aff68867",
+     "Entomb"
+    ],
+    [
+     4,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ],
+    [
+     4,
+     "018107d1-ebf7-4657-bc91-c8374af55cc5",
+     "Cabal Therapy"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "fbe61f74-1b3c-4e12-8758-7029872c9ff1",
+     "Exhume"
+    ],
+    [
+     4,
+     "3196e1f4-7f94-4eb6-ae2b-ed11ba392552",
+     "Last Rites"
+    ],
+    [
+     4,
+     "a044474a-cd72-4e9d-bd8d-a08f2de9cdc0",
+     "Reanimate"
+    ],
+    [
+     1,
+     "728d2e30-2f36-4054-81db-29b01e376a82",
+     "Sickening Dreams"
+    ],
+    [
+     1,
+     "4013b4c2-c9ed-4d14-90f0-97214ec1fded",
+     "Contamination"
+    ],
+    [
+     18,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "f161111d-9747-47b3-bb10-3c8bded32e21",
+     "City of Traitors"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
+     "Coffin Purge"
+    ],
+    [
+     3,
+     "058917c1-21ab-488a-9f9c-591c55f3c596",
+     "Diabolic Edict"
+    ],
+    [
+     1,
+     "dc8210b4-8e17-4156-994b-e95e215e3e34",
+     "Engineered Plague"
+    ],
+    [
+     2,
+     "5237a105-60c4-4597-b24e-84c12ce7b01f",
+     "Faceless Butcher"
+    ],
+    [
+     4,
+     "f22fcd17-bc24-41df-81ce-6d11208861b9",
+     "Phyrexian Negator"
+    ],
+    [
+     3,
+     "09c96077-3804-4f12-a613-5bebc5e0413f",
+     "Sphere of Resistance"
+    ],
+    [
+     1,
+     "d0653734-9eb7-48c6-9042-65ffdd50fd2a",
+     "Woodripper"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2003_World_Championships/Extended_decks#David_Humpherys,_Gabe_Walls_and_Alex_Shvartsman",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jeroen Remie",
+   "placing": 5,
+   "archetype": "Wake",
+   "format": "Standard decks",
+   "title": "Jeroen Remie's Wake deck",
+   "main": [
+    [
+     3,
+     "bdf80a55-b524-4d17-9be8-a0005403a0e7",
+     "Cunning Wish"
+    ],
+    [
+     3,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     3,
+     "b6d22228-a45e-4296-9ae2-1649e04b1c53",
+     "Moment's Peace"
+    ],
+    [
+     3,
+     "aa4ecefa-808e-4706-af16-4ea5af9743fc",
+     "Renewed Faith"
+    ],
+    [
+     2,
+     "bb27bfdf-fe8d-45bd-ad62-8118dce06eda",
+     "Rewind"
+    ],
+    [
+     1,
+     "b3b00911-ece7-4484-bc36-f211ce72b6cc",
+     "Stifle"
+    ],
+    [
+     4,
+     "67a98359-6f02-4556-ad47-c01b643686d6",
+     "Decree of Justice"
+    ],
+    [
+     3,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     4,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     4,
+     "3fafb6b2-5cae-45b6-8550-3ff8daa02802",
+     "Compulsion"
+    ],
+    [
+     3,
+     "852657c0-18a4-4b28-b9ae-7728acdb5044",
+     "Mirari's Wake"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "f0367926-4380-4d22-8cb8-46c2076f102a",
+     "Coastal Tower"
+    ],
+    [
+     1,
+     "cade8b94-2998-4d23-87bb-9fbdddd19dea",
+     "Elfhame Palace"
+    ],
+    [
+     4,
+     "d9a10971-f32b-4978-952d-fed0a5bc9e36",
+     "Krosan Verge"
+    ],
+    [
+     2,
+     "76f335d0-7f71-4b1a-b60d-73de954cbe2c",
+     "Skycloud Expanse"
+    ],
+    [
+     2,
+     "0a28dff0-2bd6-4105-b73a-b6c4735833fd",
+     "Sungrass Prairie"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "ee243f81-f51c-4d9a-a396-f7cef84b46c1",
+     "Call of the Herd"
+    ],
+    [
+     1,
+     "b7553f3f-5de1-409c-a184-e12e40f017ab",
+     "Chastise"
+    ],
+    [
+     1,
+     "9196c8dc-bca6-4c35-949e-8c14a699a41d",
+     "Flash of Insight"
+    ],
+    [
+     1,
+     "e69252a6-8c27-4af9-8cbe-11eb416a6a46",
+     "Krosan Reclamation"
+    ],
+    [
+     1,
+     "b6d22228-a45e-4296-9ae2-1649e04b1c53",
+     "Moment's Peace"
+    ],
+    [
+     3,
+     "4620bfa8-7198-44ae-a162-51a19ca0f555",
+     "Ray of Revelation"
+    ],
+    [
+     1,
+     "bb27bfdf-fe8d-45bd-ad62-8118dce06eda",
+     "Rewind"
+    ],
+    [
+     1,
+     "b3b00911-ece7-4484-bc36-f211ce72b6cc",
+     "Stifle"
+    ],
+    [
+     2,
+     "f9279f8f-3d19-4f5b-b194-cb8c65313b7e",
+     "Transcendence"
+    ],
+    [
+     1,
+     "b302bce5-d7ad-46d8-9dbf-8159e8709b4f",
+     "Wing Shards"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2003_World_Championships/Standard_decks#Jeroen_Remie",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jeroen Remie",
+   "placing": 5,
+   "archetype": "The Rock",
+   "format": "Extended decks",
+   "title": "Jeroen Remie's The Rock deck",
+   "main": [
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "ef4d5fb3-70a3-433d-a9d3-18b2beb8d79f",
+     "Wall of Blossoms"
+    ],
+    [
+     4,
+     "7fd4c452-07f2-492c-9c78-d1c6362d9eec",
+     "Yavimaya Elder"
+    ],
+    [
+     4,
+     "ee771e66-72f8-480f-9920-92c68ab93c3b",
+     "Ravenous Baloth"
+    ],
+    [
+     1,
+     "f22fcd17-bc24-41df-81ce-6d11208861b9",
+     "Phyrexian Negator"
+    ],
+    [
+     1,
+     "15afdd88-05fc-4335-8a55-c6ee702f3bef",
+     "Genesis"
+    ],
+    [
+     1,
+     "3913c7f2-86b7-4dd4-84a6-9bd4c1c66781",
+     "Spiritmonger"
+    ],
+    [
+     2,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ],
+    [
+     4,
+     "018107d1-ebf7-4657-bc91-c8374af55cc5",
+     "Cabal Therapy"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "62e44e0d-eda0-4275-8367-49dab9a087c3",
+     "Pernicious Deed"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     4,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
+     "Coffin Purge"
+    ],
+    [
+     2,
+     "058917c1-21ab-488a-9f9c-591c55f3c596",
+     "Diabolic Edict"
+    ],
+    [
+     1,
+     "5237a105-60c4-4597-b24e-84c12ce7b01f",
+     "Faceless Butcher"
+    ],
+    [
+     4,
+     "66fb4764-d309-4c30-a2a4-474f9030dc87",
+     "Festering Goblin"
+    ],
+    [
+     1,
+     "676c4cfa-f929-43aa-95cc-df81a596c2a2",
+     "Persecute"
+    ],
+    [
+     3,
+     "f22fcd17-bc24-41df-81ce-6d11208861b9",
+     "Phyrexian Negator"
+    ],
+    [
+     2,
+     "acdf9fb0-96eb-4520-bd4b-b6480c7c9b29",
+     "Smother"
+    ],
+    [
+     1,
+     "7a2b134d-9d7e-4d43-98fc-c776fc4bad45",
+     "Stronghold Taskmaster"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2003_World_Championships/Extended_decks#Jeroen_Remie",
+   "n_main": 61,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Peer Kröger",
+   "placing": 6,
+   "archetype": "Reanimator",
+   "format": "Standard decks",
+   "title": "Reanimator",
+   "main": [
+    [
+     1,
+     "eaabd151-2160-4bff-82c0-3fa88659be98",
+     "Anger"
+    ],
+    [
+     1,
+     "8a7183cc-161c-444d-a889-a17519c8061b",
+     "Arcanis the Omnipotent"
+    ],
+    [
+     4,
+     "155422a0-a0cd-4399-8ed9-fa68ac2c80a6",
+     "Doomed Necromancer"
+    ],
+    [
+     1,
+     "e43e06fb-52b7-4f38-8fac-f31973b043f7",
+     "Phantom Nishoba"
+    ],
+    [
+     1,
+     "99e3b8ee-29e3-41de-af31-a4e8800c4619",
+     "Symbiotic Wurm"
+    ],
+    [
+     1,
+     "4da2425d-2118-4116-855d-2ef80693a7b7",
+     "Undead Gladiator"
+    ],
+    [
+     1,
+     "79b999bc-2d4b-41e1-b64e-f0c080a9a2c5",
+     "Visara the Dreadful"
+    ],
+    [
+     3,
+     "299fc083-0834-4064-8344-f895aff68867",
+     "Entomb"
+    ],
+    [
+     2,
+     "acdf9fb0-96eb-4520-bd4b-b6480c7c9b29",
+     "Smother"
+    ],
+    [
+     3,
+     "8203c621-a1a0-4865-8c9a-0d4064c86107",
+     "Buried Alive"
+    ],
+    [
+     4,
+     "13a884b5-8970-4d71-9082-a8b6c8db9a01",
+     "Burning Wish"
+    ],
+    [
+     1,
+     "018107d1-ebf7-4657-bc91-c8374af55cc5",
+     "Cabal Therapy"
+    ],
+    [
+     1,
+     "7975cb9d-d37e-44f8-9614-86d2ad453c35",
+     "Chainer's Edict"
+    ],
+    [
+     3,
+     "6791ec3c-c397-4087-8c8c-84d3797df415",
+     "Innocent Blood"
+    ],
+    [
+     1,
+     "f80d151c-7489-4189-8c5b-6d2a730d238e",
+     "Recoup"
+    ],
+    [
+     3,
+     "bc3d5911-3580-4132-9daf-2826495b5739",
+     "Stitch Together"
+    ],
+    [
+     4,
+     "bb95db4d-5017-4121-bf79-d68476602d8c",
+     "Zombify"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "326ba371-124c-4949-a048-3a0c8962e567",
+     "Barren Moor"
+    ],
+    [
+     4,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     2,
+     "15687ee3-3cdb-4a8f-a726-46b73bceb792",
+     "Shadowblood Ridge"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "8203c621-a1a0-4865-8c9a-0d4064c86107",
+     "Buried Alive"
+    ],
+    [
+     3,
+     "018107d1-ebf7-4657-bc91-c8374af55cc5",
+     "Cabal Therapy"
+    ],
+    [
+     1,
+     "12c2b6bb-05f8-4291-b9a5-c4ddb7a69b9e",
+     "Decompose"
+    ],
+    [
+     1,
+     "08c6d2fd-d9ae-4f95-bb9d-7e16b1039814",
+     "Demolish"
+    ],
+    [
+     1,
+     "0285bd20-f49e-48f7-8c8c-960f9fbe4d34",
+     "Guiltfeeder"
+    ],
+    [
+     1,
+     "3abd345a-69a5-486e-ada9-dd1ca0decc28",
+     "Haunting Echoes"
+    ],
+    [
+     1,
+     "3196e1f4-7f94-4eb6-ae2b-ed11ba392552",
+     "Last Rites"
+    ],
+    [
+     1,
+     "25fc3bc2-d852-4f52-9adb-c7e35c06f3af",
+     "Patriarch's Bidding"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "f80d151c-7489-4189-8c5b-6d2a730d238e",
+     "Recoup"
+    ],
+    [
+     1,
+     "728d2e30-2f36-4054-81db-29b01e376a82",
+     "Sickening Dreams"
+    ],
+    [
+     1,
+     "8186fd80-015f-470c-9e1c-cbf45764a057",
+     "Soul Feast"
+    ],
+    [
+     1,
+     "bc3d5911-3580-4132-9daf-2826495b5739",
+     "Stitch Together"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2003_World_Championships/Standard_decks#Peer_Kröger",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Peer Kröger",
+   "placing": 6,
+   "archetype": "White Weenie",
+   "format": "Extended decks",
+   "title": "Peer Kröger's White Weenie deck",
+   "main": [
+    [
+     3,
+     "c8c38570-0b42-4bfc-896f-f57f9a11ba9d",
+     "Benevolent Bodyguard"
+    ],
+    [
+     4,
+     "a5d02339-9f6d-486e-87d8-5ec2274cf680",
+     "Meddling Mage"
+    ],
+    [
+     3,
+     "9b0a14b9-977d-4e25-a519-eaddb0f94b6a",
+     "Ramosian Sergeant"
+    ],
+    [
+     4,
+     "60ba93eb-39e6-4af2-9c66-cd38f72daff2",
+     "Savannah Lions"
+    ],
+    [
+     4,
+     "aa7cd6e6-35a6-4c18-9d66-dc2a95206401",
+     "Silver Knight"
+    ],
+    [
+     3,
+     "5a0cd4dd-2212-4408-819e-0cb7c150418b",
+     "True Believer"
+    ],
+    [
+     3,
+     "4a4c187e-e10b-4fd2-b70b-6401bb0595c5",
+     "Whipcorder"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     3,
+     "92bd7fe2-bb70-40fb-984b-26e461347c56",
+     "Divine Sacrament"
+    ],
+    [
+     4,
+     "0accfb04-bc8b-4cab-997a-2337ac42db8f",
+     "Parallax Wave"
+    ],
+    [
+     2,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ],
+    [
+     12,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "d5ad26cc-2bdb-46b7-b8bf-dd099d5fa09b",
+     "Adarkar Wastes"
+    ],
+    [
+     4,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "f4aa8391-34d5-4ad2-a981-9aa08f8229db",
+     "Absolute Law"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     3,
+     "f5e3c26c-c28c-455f-a682-2597e4b92d10",
+     "Arcane Laboratory"
+    ],
+    [
+     3,
+     "7f06c098-6482-4bf3-a9a1-110d6d5b5703",
+     "Gilded Drake"
+    ],
+    [
+     1,
+     "0cd5eef6-6830-4c6d-8578-2726900c39a5",
+     "Kill Switch"
+    ],
+    [
+     2,
+     "26d3a818-7faf-443a-a6bd-9773edaedf17",
+     "Orim's Chant"
+    ],
+    [
+     2,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2003_World_Championships/Extended_decks#Peer_Kröger",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Wolfgang Eder",
+   "placing": 7,
+   "archetype": "Standard: Goblin Bidding; Extended:",
+   "format": "Standard decks",
+   "title": "Wolfgang Eder's Goblin Bidding deck",
+   "main": [
+    [
+     3,
+     "467ea3e3-7767-405a-9d1a-8fa5de696376",
+     "Gempalm Incinerator"
+    ],
+    [
+     1,
+     "48c1c84c-f690-42ce-9c5a-dd09b1e4197c",
+     "Goblin Grappler"
+    ],
+    [
+     4,
+     "4d74d12b-1ffb-482f-8bac-635a8d4d32e9",
+     "Goblin Piledriver"
+    ],
+    [
+     2,
+     "d81285b7-a718-411a-8be3-ecc0cfe0bcb0",
+     "Goblin Sharpshooter"
+    ],
+    [
+     4,
+     "ae93292a-458a-441b-a7de-4b10f0d20cc0",
+     "Goblin Sledder"
+    ],
+    [
+     3,
+     "64fddd5e-06e4-4d54-9ea6-0c9b82f3b153",
+     "Goblin Taskmaster"
+    ],
+    [
+     4,
+     "39882df0-c20f-469d-94ba-1617224e71a1",
+     "Goblin Warchief"
+    ],
+    [
+     4,
+     "ddc7f59a-bbb1-4ba1-82c8-6813fd191940",
+     "Siege-Gang Commander"
+    ],
+    [
+     3,
+     "c18013e4-0b99-44e3-a2b2-027ace68723a",
+     "Skirk Prospector"
+    ],
+    [
+     4,
+     "b27bc09a-ebea-498c-87f2-753852569a73",
+     "Sparksmith"
+    ],
+    [
+     3,
+     "acdf9fb0-96eb-4520-bd4b-b6480c7c9b29",
+     "Smother"
+    ],
+    [
+     3,
+     "25fc3bc2-d852-4f52-9adb-c7e35c06f3af",
+     "Patriarch's Bidding"
+    ],
+    [
+     10,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     1,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     3,
+     "15687ee3-3cdb-4a8f-a726-46b73bceb792",
+     "Shadowblood Ridge"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "018107d1-ebf7-4657-bc91-c8374af55cc5",
+     "Cabal Therapy"
+    ],
+    [
+     2,
+     "0df450be-9bd2-45be-ae59-fa8d19f6a391",
+     "Dark Banishing"
+    ],
+    [
+     2,
+     "cad19ad2-3ea9-43f5-bb5a-b0793402fab0",
+     "Flaring Pain"
+    ],
+    [
+     1,
+     "acdf9fb0-96eb-4520-bd4b-b6480c7c9b29",
+     "Smother"
+    ],
+    [
+     4,
+     "34d112c3-cc2d-4428-bd7f-568bda61bd30",
+     "Starstorm"
+    ],
+    [
+     4,
+     "7652f328-e142-494b-a869-772ced10c26a",
+     "Sulfuric Vortex"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2003_World_Championships/Standard_decks#Wolfgang_Eder",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Gabe Walls",
+   "placing": 8,
+   "archetype": "Reanimator",
+   "format": "Extended decks",
+   "title": "Alex Shvartsman's Benzo deck",
+   "main": [
+    [
+     1,
+     "107f204c-9fd3-490d-8887-be63d14fc6a4",
+     "Akroma, Angel of Wrath"
+    ],
+    [
+     1,
+     "f1ae1dcd-76cd-4714-9df2-1ab0ebd2ca41",
+     "Crosis, the Purger"
+    ],
+    [
+     1,
+     "194e2563-c0bf-4151-bbb0-0d626130b055",
+     "Nether Spirit"
+    ],
+    [
+     1,
+     "ef2e711f-7362-4eed-8f91-f3d653e7f434",
+     "Petradon"
+    ],
+    [
+     1,
+     "e43e06fb-52b7-4f38-8fac-f31973b043f7",
+     "Phantom Nishoba"
+    ],
+    [
+     1,
+     "99e3b8ee-29e3-41de-af31-a4e8800c4619",
+     "Symbiotic Wurm"
+    ],
+    [
+     1,
+     "7a21ea22-3cd7-4c11-8895-5943c0d93a0d",
+     "Verdant Force"
+    ],
+    [
+     1,
+     "79b999bc-2d4b-41e1-b64e-f0c080a9a2c5",
+     "Visara the Dreadful"
+    ],
+    [
+     4,
+     "299fc083-0834-4064-8344-f895aff68867",
+     "Entomb"
+    ],
+    [
+     4,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ],
+    [
+     4,
+     "018107d1-ebf7-4657-bc91-c8374af55cc5",
+     "Cabal Therapy"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "fbe61f74-1b3c-4e12-8758-7029872c9ff1",
+     "Exhume"
+    ],
+    [
+     4,
+     "3196e1f4-7f94-4eb6-ae2b-ed11ba392552",
+     "Last Rites"
+    ],
+    [
+     4,
+     "a044474a-cd72-4e9d-bd8d-a08f2de9cdc0",
+     "Reanimate"
+    ],
+    [
+     1,
+     "728d2e30-2f36-4054-81db-29b01e376a82",
+     "Sickening Dreams"
+    ],
+    [
+     1,
+     "4013b4c2-c9ed-4d14-90f0-97214ec1fded",
+     "Contamination"
+    ],
+    [
+     18,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "f161111d-9747-47b3-bb10-3c8bded32e21",
+     "City of Traitors"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
+     "Coffin Purge"
+    ],
+    [
+     3,
+     "058917c1-21ab-488a-9f9c-591c55f3c596",
+     "Diabolic Edict"
+    ],
+    [
+     1,
+     "dc8210b4-8e17-4156-994b-e95e215e3e34",
+     "Engineered Plague"
+    ],
+    [
+     2,
+     "5237a105-60c4-4597-b24e-84c12ce7b01f",
+     "Faceless Butcher"
+    ],
+    [
+     4,
+     "f22fcd17-bc24-41df-81ce-6d11208861b9",
+     "Phyrexian Negator"
+    ],
+    [
+     3,
+     "09c96077-3804-4f12-a613-5bebc5e0413f",
+     "Sphere of Resistance"
+    ],
+    [
+     1,
+     "d0653734-9eb7-48c6-9042-65ffdd50fd2a",
+     "Woodripper"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtg.wiki/page/2003_World_Championships/Extended_decks#David_Humpherys,_Gabe_Walls_and_Alex_Shvartsman",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [
+  "Gabe Walls",
+  "Joe Soh",
+  "Dave Humpherys",
+  "Sylvain Lauriol",
+  "Matija Pilepic",
+  "Jordan Berkowitz",
+  "Allan Shuldiner",
+  "Tuomo Nieminen",
+  "Gabriel Nassif",
+  "Mongkol Tachasukjai",
+  "Chris Clapton",
+  "Jordan Berkowitz",
+  "Chih-Hsiang Chang",
+  "Kamiel Cornelissen",
+  "Daniele D'Aversa",
+  "Carlos Eduardo Romão",
+  "Saša Zorc",
+  "Gabriel Nassif",
+  "Florent Jeudon",
+  "Robert Jurkovic",
+  "Nicolas Labarre and Stephane Damizet"
+ ],
+ "unresolved": [
+  "Goblin Incinerator"
+ ],
+ "fuzzy": {
+  "Cloud of Fairies": "Cloud of Faeries",
+  "Fact of Fiction": "Fact or Fiction"
+ }
+}

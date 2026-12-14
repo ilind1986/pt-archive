@@ -1,0 +1,1273 @@
+{
+ "event_id": "2004-pt-columbus",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Pierre Canali"
+  },
+  {
+   "place": 2,
+   "player": "Shuhei Nakamura"
+  },
+  {
+   "place": 3,
+   "player": "Nicholas West"
+  },
+  {
+   "place": 4,
+   "player": "Olivier Ruel"
+  },
+  {
+   "place": 5,
+   "player": "Gadiel Szleifer"
+  },
+  {
+   "place": 6,
+   "player": "Masashi Oiso"
+  },
+  {
+   "place": 7,
+   "player": "Ryuichi Arita"
+  },
+  {
+   "place": 8,
+   "player": "Geoffrey Siron"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Pierre Canali",
+   "placing": 1,
+   "archetype": "Affinity",
+   "format": "Extended",
+   "title": "Pro Tour Columbus 2004: Affinity",
+   "main": [
+    [
+     2,
+     "02f16726-f2f6-4943-b71a-93f8e26251d3",
+     "Ancient Den"
+    ],
+    [
+     2,
+     "40d45c02-6416-4e19-8fe3-0ddadf5ba627",
+     "Blinkmoth Nexus"
+    ],
+    [
+     1,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     4,
+     "8dc067bf-f78f-4ac4-b6e7-b305c42cf0bc",
+     "Darksteel Citadel"
+    ],
+    [
+     2,
+     "b92e9854-4527-4133-8615-e282a213e7e3",
+     "Glimmervoid"
+    ],
+    [
+     4,
+     "39451b4d-cd7a-40da-b457-cb51b609173f",
+     "Seat of the Synod"
+    ],
+    [
+     4,
+     "09496421-74e4-466a-9546-56f2a0c8eef4",
+     "Vault of Whispers"
+    ],
+    [
+     4,
+     "62e7e7b1-9887-4d15-b0e5-a8ddc711bd88",
+     "Arcbound Ravager"
+    ],
+    [
+     4,
+     "6d9af084-cd5d-4242-b0f0-24a36d0a75d4",
+     "Arcbound Worker"
+    ],
+    [
+     4,
+     "c8625113-0ce4-4454-83a1-25c31b8bfb9a",
+     "Disciple of the Vault"
+    ],
+    [
+     4,
+     "a927fd33-f183-48d9-b582-55d379d70e13",
+     "Frogmite"
+    ],
+    [
+     4,
+     "a5d02339-9f6d-486e-87d8-5ec2274cf680",
+     "Meddling Mage"
+    ],
+    [
+     3,
+     "2d8e1054-654f-42e8-8c29-12c3cf13a3eb",
+     "Myr Enforcer"
+    ],
+    [
+     3,
+     "3c88108e-d983-427a-9b85-b9cdd2d5083b",
+     "Somber Hoverguard"
+    ],
+    [
+     4,
+     "fc148e1e-dff0-448e-9f16-625341754356",
+     "Aether Vial"
+    ],
+    [
+     4,
+     "2e03e44a-9fff-4490-859f-b42e89e8563a",
+     "Chromatic Sphere"
+    ],
+    [
+     3,
+     "75564721-e4e9-463a-b49e-f0c7cd6f53a7",
+     "Cranial Plating"
+    ],
+    [
+     4,
+     "cce9bbff-82dc-4b2f-addd-d6715588de20",
+     "Thoughtcast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     3,
+     "018107d1-ebf7-4657-bc91-c8374af55cc5",
+     "Cabal Therapy"
+    ],
+    [
+     3,
+     "70a93d0f-9a02-4e60-a2b8-827fd2410604",
+     "Chill"
+    ],
+    [
+     3,
+     "dc8210b4-8e17-4156-994b-e95e215e3e34",
+     "Engineered Plague"
+    ],
+    [
+     3,
+     "e937e0f5-ca35-4dce-9f05-8f2075731628",
+     "Kami of Ancient Law"
+    ],
+    [
+     2,
+     "f0801029-bcf7-4bdb-84bf-e88dcaa9dc03",
+     "Seal of Removal"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=8928&d=250938&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Shuhei Nakamura",
+   "placing": 2,
+   "archetype": "Red Deck Wins",
+   "format": "Extended",
+   "title": "Pro Tour Columbus 2004: Red Deck Wins",
+   "main": [
+    [
+     4,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ],
+    [
+     4,
+     "6587a463-a108-4854-b6d1-944e89b8c8a4",
+     "Wooded Foothills"
+    ],
+    [
+     4,
+     "b3595359-0d40-495e-85da-6a56fbce7357",
+     "Blistering Firecat"
+    ],
+    [
+     4,
+     "37445e06-88a1-4e2e-a432-383736c9b977",
+     "Grim Lavamancer"
+    ],
+    [
+     4,
+     "993e41e6-0643-4a1f-8ada-b7a4aae486d9",
+     "Jackal Pup"
+    ],
+    [
+     4,
+     "7efd5d62-6da2-428a-98e3-5b842f668656",
+     "Mogg Fanatic"
+    ],
+    [
+     4,
+     "514752ea-d453-41d4-97cf-b1dcdb4b4a08",
+     "Cursed Scroll"
+    ],
+    [
+     4,
+     "7aa31280-12c3-479d-a6dd-f1c669043083",
+     "Firebolt"
+    ],
+    [
+     4,
+     "2f292253-64d3-4cf2-881f-a3eea4fda388",
+     "Magma Jet"
+    ],
+    [
+     4,
+     "0b137853-7cb9-424b-8285-12938991eafb",
+     "Pillage"
+    ],
+    [
+     4,
+     "348a345e-4639-41ca-b015-a5d43459eb64",
+     "Seal of Fire"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "877c34ca-6eff-42ce-b4d7-8a2071d0290a",
+     "Blood Oath"
+    ],
+    [
+     4,
+     "dade5835-ccaf-45e3-b9a3-46017e0384b3",
+     "Ensnaring Bridge"
+    ],
+    [
+     3,
+     "b215196a-3716-451f-bdbd-d16c05ace5b4",
+     "Flametongue Kavu"
+    ],
+    [
+     3,
+     "be007706-3da7-4dd3-84db-dbb5d8831bba",
+     "Fledgling Dragon"
+    ],
+    [
+     1,
+     "a54f0869-94c8-42af-9080-166efb9486a4",
+     "Gamble"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=8928&d=250943&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Nicholas West",
+   "placing": 3,
+   "archetype": "Scepter Control",
+   "format": "Extended",
+   "title": "Pro Tour Columbus 2004: Scepter Control",
+   "main": [
+    [
+     4,
+     "d5ad26cc-2bdb-46b7-b8bf-dd099d5fa09b",
+     "Adarkar Wastes"
+    ],
+    [
+     4,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "76f335d0-7f71-4b1a-b60d-73de954cbe2c",
+     "Skycloud Expanse"
+    ],
+    [
+     2,
+     "2f6e9ab8-6951-4c5f-bcde-0e96e0fe87f2",
+     "Exalted Angel"
+    ],
+    [
+     4,
+     "a5d02339-9f6d-486e-87d8-5ec2274cf680",
+     "Meddling Mage"
+    ],
+    [
+     4,
+     "1ca25379-d194-4670-a7bf-525ad11cf436",
+     "Accumulated Knowledge"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     4,
+     "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
+     "Chrome Mox"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     3,
+     "bdf80a55-b524-4d17-9be8-a0005403a0e7",
+     "Cunning Wish"
+    ],
+    [
+     3,
+     "ae92942b-919c-4ea9-b693-85fcef765d5a",
+     "Fire // Ice"
+    ],
+    [
+     2,
+     "896ea218-3019-47e4-b0a0-2487335872bb",
+     "Force Spike"
+    ],
+    [
+     4,
+     "ddd649f4-dbaf-48ec-8ff7-95581257772d",
+     "Isochron Scepter"
+    ],
+    [
+     3,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     3,
+     "26d3a818-7faf-443a-a6bd-9773edaedf17",
+     "Orim's Chant"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ae92942b-919c-4ea9-b693-85fcef765d5a",
+     "Fire // Ice"
+    ],
+    [
+     1,
+     "26d3a818-7faf-443a-a6bd-9773edaedf17",
+     "Orim's Chant"
+    ],
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "dc4a4996-108a-4aac-850f-2d9f76403446",
+     "Boomerang"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "7a756cd1-29a8-4edf-bb74-fbb5b4020022",
+     "Energy Flux"
+    ],
+    [
+     1,
+     "c5229c17-b7be-4b05-b683-f2277edc4849",
+     "Enlightened Tutor"
+    ],
+    [
+     1,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     1,
+     "6e26a525-2584-490d-b106-621c1a30e1fd",
+     "Forbid"
+    ],
+    [
+     1,
+     "633b541b-e37f-451a-be73-3398e61e0f75",
+     "Hibernation"
+    ],
+    [
+     1,
+     "3c9faba7-f2d3-4978-be94-020dc8003dc0",
+     "Intuition"
+    ],
+    [
+     1,
+     "b3b00911-ece7-4484-bc36-f211ce72b6cc",
+     "Stifle"
+    ],
+    [
+     1,
+     "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
+     "Welding Jar"
+    ],
+    [
+     2,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=8928&d=250939&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Olivier Ruel",
+   "placing": 4,
+   "archetype": "Goblins",
+   "format": "Extended",
+   "title": "Pro Tour Columbus 2004: Goblins",
+   "main": [
+    [
+     4,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "f3e8dc56-2810-474e-a6a7-9c3555f94ae9",
+     "Rishadan Port"
+    ],
+    [
+     4,
+     "15687ee3-3cdb-4a8f-a726-46b73bceb792",
+     "Shadowblood Ridge"
+    ],
+    [
+     4,
+     "f5c38c01-4a40-469f-91a0-7479daf4e8e7",
+     "Sulfurous Springs"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "145737a7-c597-4dec-b752-207c2d0501e3",
+     "Goblin Matron"
+    ],
+    [
+     4,
+     "4d74d12b-1ffb-482f-8bac-635a8d4d32e9",
+     "Goblin Piledriver"
+    ],
+    [
+     4,
+     "4100e486-0d27-436c-8429-76bc2c1a26ab",
+     "Goblin Ringleader"
+    ],
+    [
+     1,
+     "d81285b7-a718-411a-8be3-ecc0cfe0bcb0",
+     "Goblin Sharpshooter"
+    ],
+    [
+     4,
+     "39882df0-c20f-469d-94ba-1617224e71a1",
+     "Goblin Warchief"
+    ],
+    [
+     3,
+     "7efd5d62-6da2-428a-98e3-5b842f668656",
+     "Mogg Fanatic"
+    ],
+    [
+     1,
+     "ddc7f59a-bbb1-4ba1-82c8-6813fd191940",
+     "Siege-Gang Commander"
+    ],
+    [
+     4,
+     "c18013e4-0b99-44e3-a2b2-027ace68723a",
+     "Skirk Prospector"
+    ],
+    [
+     1,
+     "b27bc09a-ebea-498c-87f2-753852569a73",
+     "Sparksmith"
+    ],
+    [
+     4,
+     "13a884b5-8970-4d71-9082-a8b6c8db9a01",
+     "Burning Wish"
+    ],
+    [
+     4,
+     "018107d1-ebf7-4657-bc91-c8374af55cc5",
+     "Cabal Therapy"
+    ],
+    [
+     2,
+     "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
+     "Chrome Mox"
+    ],
+    [
+     2,
+     "9e6a3df4-67a3-452e-a6ef-f04dbadb21ef",
+     "Living Death"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "7d937265-02f5-4f2c-9fef-c5930e13b3be",
+     "Cave-In"
+    ],
+    [
+     1,
+     "7975cb9d-d37e-44f8-9614-86d2ad453c35",
+     "Chainer's Edict"
+    ],
+    [
+     3,
+     "33528049-6ef7-4ace-89e1-b83993492193",
+     "Cranial Extraction"
+    ],
+    [
+     1,
+     "12c2b6bb-05f8-4291-b9a5-c4ddb7a69b9e",
+     "Decompose"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "8fd85a54-f0c7-4e9f-a4b4-b9b513b98d95",
+     "Meltdown"
+    ],
+    [
+     1,
+     "25fc3bc2-d852-4f52-9adb-c7e35c06f3af",
+     "Patriarch's Bidding"
+    ],
+    [
+     1,
+     "dd84d291-cb7a-4f44-81cd-9f1181bb5ae5",
+     "Perish"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "a044474a-cd72-4e9d-bd8d-a08f2de9cdc0",
+     "Reanimate"
+    ],
+    [
+     1,
+     "78db3190-59bc-4033-95bc-32d8ed872b6a",
+     "Tendrils of Agony"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=8928&d=250942&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Gadiel Szleifer",
+   "placing": 5,
+   "archetype": "Reanimator",
+   "format": "Extended",
+   "title": "Pro Tour Columbus 2004: Reanimator",
+   "main": [
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     4,
+     "107f204c-9fd3-490d-8887-be63d14fc6a4",
+     "Akroma, Angel of Wrath"
+    ],
+    [
+     4,
+     "7192ff07-9a84-49ad-a40c-ce255ce21544",
+     "Putrid Imp"
+    ],
+    [
+     3,
+     "48fe0f52-1676-49d5-acf6-5476081e8e1b",
+     "Rorix Bladewing"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     4,
+     "018107d1-ebf7-4657-bc91-c8374af55cc5",
+     "Cabal Therapy"
+    ],
+    [
+     4,
+     "32e9aa23-fc0a-4b82-82f9-1659c304428c",
+     "Careful Study"
+    ],
+    [
+     4,
+     "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
+     "Chrome Mox"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "fbe61f74-1b3c-4e12-8758-7029872c9ff1",
+     "Exhume"
+    ],
+    [
+     4,
+     "a044474a-cd72-4e9d-bd8d-a08f2de9cdc0",
+     "Reanimate"
+    ],
+    [
+     1,
+     "b83a3ba0-249e-4c39-bbf0-cb005413f7d2",
+     "Show and Tell"
+    ],
+    [
+     1,
+     "728d2e30-2f36-4054-81db-29b01e376a82",
+     "Sickening Dreams"
+    ],
+    [
+     4,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "b83a3ba0-249e-4c39-bbf0-cb005413f7d2",
+     "Show and Tell"
+    ],
+    [
+     1,
+     "33528049-6ef7-4ace-89e1-b83993492193",
+     "Cranial Extraction"
+    ],
+    [
+     1,
+     "ef100544-3e6d-4661-a1d1-8b02e58c059c",
+     "Echoing Truth"
+    ],
+    [
+     1,
+     "fbf7a7f4-9915-4a53-84b3-e55e9f487323",
+     "Energy Field"
+    ],
+    [
+     1,
+     "7a756cd1-29a8-4edf-bb74-fbb5b4020022",
+     "Energy Flux"
+    ],
+    [
+     2,
+     "7f06c098-6482-4bf3-a9a1-110d6d5b5703",
+     "Gilded Drake"
+    ],
+    [
+     3,
+     "f22fcd17-bc24-41df-81ce-6d11208861b9",
+     "Phyrexian Negator"
+    ],
+    [
+     4,
+     "acdf9fb0-96eb-4520-bd4b-b6480c7c9b29",
+     "Smother"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=8928&d=250940&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Masashi Oiso",
+   "placing": 6,
+   "archetype": "Black Desire",
+   "format": "Extended",
+   "title": "Pro Tour Columbus 2004: Black Desire",
+   "main": [
+    [
+     1,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     4,
+     "adc1f3b4-cce7-42c9-a208-dbab1d1924f5",
+     "Cloud of Faeries"
+    ],
+    [
+     2,
+     "57296ea3-3c0d-49b7-bc08-0d0d8414e9ad",
+     "Nightscape Familiar"
+    ],
+    [
+     4,
+     "1ca25379-d194-4670-a7bf-525ad11cf436",
+     "Accumulated Knowledge"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     4,
+     "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
+     "Chrome Mox"
+    ],
+    [
+     3,
+     "bdf80a55-b524-4d17-9be8-a0005403a0e7",
+     "Cunning Wish"
+    ],
+    [
+     2,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     3,
+     "3c9faba7-f2d3-4978-be94-020dc8003dc0",
+     "Intuition"
+    ],
+    [
+     2,
+     "86cebe2a-95e7-4f22-99cc-e805aeaf347e",
+     "Merchant Scroll"
+    ],
+    [
+     4,
+     "b3739b5a-5731-4c64-a244-815a363b0d5c",
+     "Mind's Desire"
+    ],
+    [
+     4,
+     "f1ef5698-14bd-42bf-aae5-2870699e4186",
+     "Sapphire Medallion"
+    ],
+    [
+     3,
+     "ac914d98-221e-426c-8a50-342896b15f9e",
+     "Snap"
+    ],
+    [
+     1,
+     "78db3190-59bc-4033-95bc-32d8ed872b6a",
+     "Tendrils of Agony"
+    ],
+    [
+     1,
+     "715d0777-4d36-463b-9102-6bb6bb00b7e9",
+     "Turnabout"
+    ],
+    [
+     2,
+     "ededbdae-d9dc-4206-9335-d7158f2d7700",
+     "Vampiric Tutor"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3c9faba7-f2d3-4978-be94-020dc8003dc0",
+     "Intuition"
+    ],
+    [
+     1,
+     "ac914d98-221e-426c-8a50-342896b15f9e",
+     "Snap"
+    ],
+    [
+     1,
+     "715d0777-4d36-463b-9102-6bb6bb00b7e9",
+     "Turnabout"
+    ],
+    [
+     1,
+     "464c0150-3dbc-403b-9ada-fef25ab1f29d",
+     "Brain Freeze"
+    ],
+    [
+     1,
+     "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
+     "Coffin Purge"
+    ],
+    [
+     1,
+     "96cf3c10-733d-4110-9dab-43d0cd4e6629",
+     "Condescend"
+    ],
+    [
+     2,
+     "ef100544-3e6d-4661-a1d1-8b02e58c059c",
+     "Echoing Truth"
+    ],
+    [
+     1,
+     "7a756cd1-29a8-4edf-bb74-fbb5b4020022",
+     "Energy Flux"
+    ],
+    [
+     1,
+     "30062dd0-c049-4872-8011-8b4810a3fa26",
+     "Envelop"
+    ],
+    [
+     1,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     2,
+     "d7c4da85-d1a5-4a27-812d-65d8ee1494dd",
+     "Psychatog"
+    ],
+    [
+     1,
+     "496999a7-a82a-45ea-9c4e-1b6aabc781cd",
+     "Rebuild"
+    ],
+    [
+     1,
+     "0cc6d683-366f-4ae4-be60-20ad9621fdaf",
+     "Stroke of Genius"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=8928&d=250941&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ryuichi Arita",
+   "placing": 7,
+   "archetype": "Life",
+   "format": "Extended",
+   "title": "Pro Tour Columbus 2004: Life",
+   "main": [
+    [
+     4,
+     "5eb8b497-ec9a-4a89-ad29-1ec3ca82da7c",
+     "Brushland"
+    ],
+    [
+     4,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "d16298ac-67bd-4f9d-9979-23c1b7e4b359",
+     "Starlit Sanctum"
+    ],
+    [
+     4,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ],
+    [
+     1,
+     "e3c85068-b4b6-40b9-a16c-5c3b2d059ec4",
+     "Academy Rector"
+    ],
+    [
+     3,
+     "e58a5631-dd00-4b1b-a2aa-2558bb0ff62f",
+     "Daru Spiritualist"
+    ],
+    [
+     1,
+     "30b24e8e-3b0e-4d8e-90f3-f66eb7c1858c",
+     "Eternal Witness"
+    ],
+    [
+     3,
+     "b8d395a3-0bfe-45c3-bb3a-820d4f235b88",
+     "Nomads en-Kor"
+    ],
+    [
+     4,
+     "4d9d5dbb-25ab-41a5-a277-3ee5f9ef579b",
+     "Shaman en-Kor"
+    ],
+    [
+     4,
+     "b80415cd-5887-4146-852e-73119fcd3ec6",
+     "Task Force"
+    ],
+    [
+     1,
+     "6fa9debf-c60e-432d-86c8-aed16556c532",
+     "Animal Boneyard"
+    ],
+    [
+     4,
+     "4acb6612-54e8-428d-acb6-c7259a5ad6a8",
+     "Eladamri's Call"
+    ],
+    [
+     3,
+     "c5229c17-b7be-4b05-b683-f2277edc4849",
+     "Enlightened Tutor"
+    ],
+    [
+     4,
+     "b9d186f5-1c92-4539-a5b5-e7fbd4b726fe",
+     "Living Wish"
+    ],
+    [
+     1,
+     "0accfb04-bc8b-4cab-997a-2337ac42db8f",
+     "Parallax Wave"
+    ],
+    [
+     1,
+     "53e88e64-6f82-4154-a66e-6aeb0154b368",
+     "Rule of Law"
+    ],
+    [
+     1,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ],
+    [
+     1,
+     "2c275a85-5a15-46cd-a6e7-add63f9b853d",
+     "Sterling Grove"
+    ],
+    [
+     1,
+     "ffdad8fb-69ee-40d3-b2eb-b0aee0a5becc",
+     "Test of Endurance"
+    ],
+    [
+     4,
+     "b24063f7-157f-47c0-919a-33856d53b902",
+     "Worthy Cause"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "d16298ac-67bd-4f9d-9979-23c1b7e4b359",
+     "Starlit Sanctum"
+    ],
+    [
+     1,
+     "e3c85068-b4b6-40b9-a16c-5c3b2d059ec4",
+     "Academy Rector"
+    ],
+    [
+     1,
+     "e58a5631-dd00-4b1b-a2aa-2558bb0ff62f",
+     "Daru Spiritualist"
+    ],
+    [
+     1,
+     "30b24e8e-3b0e-4d8e-90f3-f66eb7c1858c",
+     "Eternal Witness"
+    ],
+    [
+     1,
+     "b8d395a3-0bfe-45c3-bb3a-820d4f235b88",
+     "Nomads en-Kor"
+    ],
+    [
+     1,
+     "a75dbe70-7e3e-446f-9a76-9fbb414f2e7c",
+     "Seal of Cleansing"
+    ],
+    [
+     1,
+     "7a756cd1-29a8-4edf-bb74-fbb5b4020022",
+     "Energy Flux"
+    ],
+    [
+     1,
+     "dc8210b4-8e17-4156-994b-e95e215e3e34",
+     "Engineered Plague"
+    ],
+    [
+     1,
+     "dade5835-ccaf-45e3-b9a3-46017e0384b3",
+     "Ensnaring Bridge"
+    ],
+    [
+     1,
+     "15afdd88-05fc-4335-8a55-c6ee702f3bef",
+     "Genesis"
+    ],
+    [
+     1,
+     "ddd649f4-dbaf-48ec-8ff7-95581257772d",
+     "Isochron Scepter"
+    ],
+    [
+     4,
+     "26d3a818-7faf-443a-a6bd-9773edaedf17",
+     "Orim's Chant"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=8928&d=250944&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  },
+  {
+   "player": "Geoffrey Siron",
+   "placing": 8,
+   "archetype": "Blue-green Madness",
+   "format": "Extended",
+   "title": "Pro Tour Columbus 2004: Blue-green Madness",
+   "main": [
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ],
+    [
+     4,
+     "55de434c-0fb9-4127-81b6-47c1c0b088fe",
+     "Aquamoeba"
+    ],
+    [
+     4,
+     "dc7f0c33-80ea-453e-a237-473f077f038e",
+     "Arrogant Wurm"
+    ],
+    [
+     4,
+     "b2ec080f-ad5d-4274-91e3-bc6ac89fc3e4",
+     "Basking Rootwalla"
+    ],
+    [
+     1,
+     "67362406-b1ca-49e2-800d-9050bfe8742a",
+     "Merfolk Looter"
+    ],
+    [
+     1,
+     "06ea02f5-f296-4334-bb6f-9cb018e1e150",
+     "Thought Courier"
+    ],
+    [
+     4,
+     "e9441ab3-7a17-4f9b-a873-e5e82f6e9690",
+     "Wild Mongrel"
+    ],
+    [
+     2,
+     "232284f7-c623-4895-9ab9-8b1a39926830",
+     "Wonder"
+    ],
+    [
+     4,
+     "32e9aa23-fc0a-4b82-82f9-1659c304428c",
+     "Careful Study"
+    ],
+    [
+     2,
+     "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
+     "Chrome Mox"
+    ],
+    [
+     4,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     3,
+     "70486bee-6ee7-41ea-b834-8caf4699302b",
+     "Daze"
+    ],
+    [
+     3,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     2,
+     "3c9faba7-f2d3-4978-be94-020dc8003dc0",
+     "Intuition"
+    ],
+    [
+     2,
+     "b8b9e6fd-b3ed-4fbc-8753-74018fa33caa",
+     "Roar of the Wurm"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "70a93d0f-9a02-4e60-a2b8-827fd2410604",
+     "Chill"
+    ],
+    [
+     2,
+     "621476a4-44bf-4f55-adb1-880cdd213f38",
+     "Masticore"
+    ],
+    [
+     3,
+     "0ff78353-a26e-4b5a-948d-1c3b41d2dd1f",
+     "Oxidize"
+    ],
+    [
+     1,
+     "4620bfa8-7198-44ae-a162-51a19ca0f555",
+     "Ray of Revelation"
+    ],
+    [
+     3,
+     "99427ebe-c00d-4206-84ca-9764f6e952c6",
+     "Submerge"
+    ],
+    [
+     2,
+     "b53a8cde-494c-43d0-8d08-7bdfe2e84064",
+     "Waterfront Bouncer"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=8928&d=250945&f=EX",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

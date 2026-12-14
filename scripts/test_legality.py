@@ -47,5 +47,21 @@ check("Urza's Saga Standard-legal 1998-11-13", legal(STD, "1998-11-13", "Gaea's 
 # Ante cards are never legal in sanctioned constructed
 check("Contract from Below banned in Extended", not legal(EXT, "1998-11-13", "Contract from Below"))
 
+# ---- 2000 onward ----
+MOD, PIO, BLK = {"type": "modern"}, {"type": "pioneer"}, {"type": "block"}
+check("Dual lands left Extended at the Oct 2002 rotation", legal(EXT, "2002-09-01", "Underground Sea") and not legal(EXT, "2003-02-01", "Underground Sea"))
+check("Tempest block left Extended Oct 2005 (Wasteland gone)", legal(EXT, "2005-08-01", "Wasteland") and not legal(EXT, "2006-01-01", "Wasteland"))
+check("Psychatog legal in Extended 2004", legal(EXT, "2004-01-10", "Psychatog"))
+check("Modern: Ragavan (MH2) legal at PT Lord of the Rings 2023", legal(MOD, "2023-07-28", "Ragavan, Nimble Pilferer"))
+check("Modern: Lightning Bolt legal (M10 reprint) 2023", legal(MOD, "2023-07-28", "Lightning Bolt"))
+check("Modern: Counterspell not legal before MH2 (2020)", not legal(MOD, "2020-01-01", "Counterspell"))
+check("Modern: Mox Opal banned 2020", not legal(MOD, "2020-03-01", "Mox Opal"))
+check("Pioneer: Thoughtseize legal 2024", legal(PIO, "2024-02-02", "Thoughtseize"))
+check("Pioneer: Lightning Bolt not legal 2024", not legal(PIO, "2024-02-02", "Lightning Bolt"))
+check("Block at PT Kobe 2004 is Mirrodin + Darksteel", L.block_sets("2004-02-20") == {"mrd", "dst"})
+check("Skullclamp still legal in Mirrodin Block at Kobe (banned June 2004)", legal(BLK, "2004-02-20", "Skullclamp"))
+check("Skullclamp banned in Mirrodin Block by Aug 2004", not legal(BLK, "2004-08-01", "Skullclamp"))
+check("Standard: Oko banned Nov 2019", not legal(STD, "2020-01-01", "Oko, Thief of Crowns"))
+
 print(f"\n{fails} failure(s)")
 sys.exit(1 if fails else 0)
