@@ -12,7 +12,7 @@ data/deck_overrides.json (whole decks / standings), never in the output.
 
 Usage: python3 -I scripts/parse_decks.py [from_date] [to_date]
 """
-import json, os, re, sys, unicodedata
+import datetime, json, os, re, sys, unicodedata
 sys.path.insert(0, os.path.dirname(__file__))
 from wiki import raw, strip_links, page_url, ROOT
 from resolve import Resolver
@@ -198,14 +198,21 @@ def main():
     os.makedirs(os.path.join(ROOT, "data", "decks"), exist_ok=True)
     os.makedirs(os.path.join(ROOT, "data", "review"), exist_ok=True)
     all_fuzzy, report = {}, []
+    specs = json.load(open(os.path.join(ROOT, "data", "event_formats.json")))
+    released = {c: v.get("released") for c, v in json.load(open(os.path.join(ROOT, "build", "sets.json"))).items()}
     for e in events:
         resolve.fuzzy = {}
+        # Cards from an explicitly listed set are real even if the event ran before its official release
+        # (PT Atlanta 1996 was played with Mirage). Push the anachronism cutoff past the newest such set.
+        cutoff = max([e["date"]] + [released[c] for p in specs.get(e["id"], []) for c in (p.get("sets") or []) if released.get(c)])
+        if cutoff > e["date"]:
+            cutoff = (datetime.date.fromisoformat(cutoff) + datetime.timedelta(days=1)).isoformat()
         txt = raw(e["wiki"])
         subs = [s.strip() for s in re.findall(r"\|sub\d+\s*=\s*([^\n|]+)", txt[:400])] or ["Decks", "Top 8 decks"]
         subs = [s for s in subs if s not in ("Competitors", "Side events")]
         unresolved, decks = set(), []
         for s in subs:
-            decks += decks_in(f"{e['wiki']}/{s}", resolve, e["date"], unresolved)
+            decks += decks_in(f"{e['wiki']}/{s}", resolve, cutoff, unresolved)
         ov = overrides.get(e["id"], {})
         standings = ov.get("standings") or parse_standings(txt)
         used, out = set(), []

@@ -1,0 +1,88 @@
+<script>
+  // Explore every archived Top 8 deck with filters; state lives in the URL so views can be shared.
+  import { route, go } from '../lib/router.svelte.js';
+  import { FAMILIES, TYPES } from '../lib/data.js';
+  import DeckRows from '../components/DeckRows.svelte';
+  let { ix } = $props();
+  const q = $derived(route.query);
+  const years = ix.years.filter((y) => ix.decks.some((d) => d.y === y));
+  const from = $derived(+(q.get('from') || years[0]));
+  const to = $derived(+(q.get('to') || years.at(-1)));
+  const types = $derived((q.get('type') || '').split(',').filter(Boolean));
+  const fams = $derived((q.get('family') || '').split(',').filter(Boolean));
+  const card = $derived(q.get('card') || '');
+  const place = $derived(q.get('place') || '');
+
+  function set(k, v) {
+    const p = new URLSearchParams(route.query);
+    v === '' || v == null ? p.delete(k) : p.set(k, v);
+    go('decks' + (p.toString() ? '?' + p : ''));
+  }
+  const toggle = (k, list, v) => set(k, (list.includes(v) ? list.filter((x) => x !== v) : [...list, v]).join(','));
+
+  let cardText = $state(q.get('card') ? ix.cards[q.get('card')]?.n ?? '' : '');
+  const matches = $derived(cardText.length > 1 && !ix.oidByName[cardText]
+    ? Object.entries(ix.cards).filter(([, c]) => c.n.toLowerCase().includes(cardText.toLowerCase())).slice(0, 8) : []);
+
+  const rows = $derived(ix.decks.filter((d) =>
+    d.y >= from && d.y <= to &&
+    (!types.length || types.includes(d.t)) &&
+    (!fams.length || fams.includes(d.f ?? 'none')) &&
+    (!card || d.c.includes(card) || d.s.includes(card)) &&
+    (!place || (place === 'win' ? d.pl === 1 : d.pl <= +place))
+  ).sort((a, b) => a.y - b.y || a.e.localeCompare(b.e) || a.pl - b.pl));
+</script>
+
+<h1>Decks</h1>
+<p class="muted">{rows.length} of {ix.decks.length} archived Top 8 decks</p>
+
+<div class="layout">
+  <aside class="panel filters">
+    <label>Years
+      <span class="range">
+        <select value={from} onchange={(e) => set('from', e.target.value)}>{#each years as y (y)}<option>{y}</option>{/each}</select>
+        to
+        <select value={to} onchange={(e) => set('to', e.target.value)}>{#each years as y (y)}<option>{y}</option>{/each}</select>
+      </span>
+    </label>
+    <fieldset><legend>Format</legend>
+      {#each Object.entries(TYPES).filter(([k]) => k !== 'vintage') as [k, l] (k)}
+        <button class="chip" class:on={types.includes(k)} onclick={() => toggle('type', types, k)}>{l}</button>
+      {/each}
+    </fieldset>
+    <fieldset><legend>Strategy</legend>
+      {#each FAMILIES as f (f)}
+        <button class="chip" class:on={fams.includes(f)} onclick={() => toggle('family', fams, f)}><i class="dot fam-{f}"></i>{f}</button>
+      {/each}
+    </fieldset>
+    <fieldset><legend>Finish</legend>
+      {#each [['', 'Top 8'], ['4', 'Top 4'], ['2', 'Finals'], ['win', 'Winners']] as [v, l] (v)}
+        <button class="chip" class:on={place === v} onclick={() => set('place', v)}>{l}</button>
+      {/each}
+    </fieldset>
+    <label>Contains card
+      <input type="search" bind:value={cardText} placeholder="e.g. Necropotence"
+        oninput={() => { if (!cardText) set('card', ''); else if (ix.oidByName[cardText]) set('card', ix.oidByName[cardText]); }} />
+    </label>
+    {#if matches.length}
+      <ul class="sugg">{#each matches as [oid, c] (oid)}<li><button onclick={() => { cardText = c.n; set('card', oid); }}>{c.n}</button></li>{/each}</ul>
+    {/if}
+    {#if [...q.keys()].length}<button class="reset" onclick={() => { cardText = ''; go('decks'); }}>Clear filters</button>{/if}
+  </aside>
+  <div>{#if rows.length}<DeckRows {ix} {rows} />{:else}<p class="muted">No decks match these filters.</p>{/if}</div>
+</div>
+
+<style>
+  .layout { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 20px; align-items: start; margin-top: 16px; }
+  @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+  .filters { display: grid; gap: 18px; position: sticky; top: 90px; }
+  fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  legend, label { font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+  label { display: grid; gap: 6px; }
+  .range { display: flex; gap: 8px; align-items: center; color: var(--ink); }
+  select, input { height: 40px; border-radius: 8px; border: 1px solid var(--line); background: var(--raise); padding: 0 10px; font-size: 16px; color: var(--ink); }
+  .sugg { list-style: none; padding: 0; margin: -10px 0 0; border: 1px solid var(--line); border-radius: 8px; background: var(--raise); }
+  .sugg button { width: 100%; text-align: left; background: none; border: 0; padding: 8px 10px; min-height: 40px; }
+  .sugg button:hover { background: var(--panel); }
+  .reset { background: none; border: 0; color: var(--accent); text-align: left; padding: 0; min-height: 32px; }
+</style>

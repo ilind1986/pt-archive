@@ -1,15 +1,15 @@
-# Pro Tour Archive: data pipeline
+# Pro Tour Archive
 
 A sourced, validated dataset of *Magic: The Gathering* Pro Tour history: every event, its Top 8 decklists, and the exact card pool that was legal on the day it was played. This repository is the **data layer** (Phase 1). The website comes next.
 
-## Status: Phase 1 pilot, 1996–1999
+## Status: Phase 2, site skeleton over the 1996–1999 pilot data
 
 | | |
 |---|---|
 | Events in the master list (1996 to now) | 146 |
 | Pilot events (1996–1999, Worlds included) | 23 |
 | Top 8 slots with a decklist | 151 of 180 |
-| Decklists (Worlds players have several) | 164: 137 complete, 26 partial, 1 maindeck-only |
+| Decklists (Worlds players have several) | 164: 144 complete, 19 partial, 1 maindeck-only |
 | Top 8 brackets (QF/SF/F results) | 21 events, 147 matches |
 | Players | 113 |
 | Ban/restriction changes (all formats, all years) | 757 |
@@ -49,7 +49,25 @@ data/                         <- committed, the source of truth
 scripts/                      the pipeline (see run_pipeline.sh for order)
 build/                        generated: cards.json, sets.json, pools/<event>.json, validation.json,
                               stats/<event>.json (Top 8 metagame share, most-played cards, per-deck type/curve/colors)
+site/                         the website (Vite + Svelte 5, static, hash-routed)
+  public/data/                committed: exported by scripts/export_site.py, the only data the site loads
+  src/views/                  Home, Year, Event (+ deck drawer), Card ("ever seen?"), Player, Decks explorer, Search
+.github/workflows/deploy.yml  builds site/ and publishes to GitHub Pages on push to main
 ```
+
+## The site
+
+Run the pipeline first (it ends by exporting `site/public/data`), then:
+
+```
+cd site
+npm install
+npm run dev        # http://localhost:5173
+npm run build      # static output in site/dist, deployable anywhere
+```
+
+Card images are hotlinked from Scryfall's CDN; the site makes no API calls at runtime.
+Every URL is shareable: `#/event/1998-pt-rome/deck/0`, `#/card/<oracle id>`, `#/decks?family=control&type=standard`.
 
 ## How a deck gets in
 

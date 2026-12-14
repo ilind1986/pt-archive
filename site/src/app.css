@@ -1,0 +1,58 @@
+/* Less, but better: one warm grey ground, dark ink, one signal orange for "selected / now".
+   The only other colour in the interface is the five colours of Magic, on the cards themselves. */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#e7e5e0, #171716);
+  --panel: light-dark(#f3f2ee, #212120);
+  --raise: light-dark(#ffffff, #2a2a28);
+  --ink: light-dark(#1c1c1a, #ecebe6);
+  --muted: light-dark(#67645d, #9b988f);
+  --line: light-dark(#cfccc4, #38372f);
+  --accent: light-dark(#ec4e12, #ff6a2c);
+  --accent-ink: #fff;
+  --W: #e9dfbd; --U: #2f74b5; --B: #3b3632; --R: #cf4527; --G: #3c8550; --C: #a9a59b;
+  --shadow: 0 1px 2px rgb(0 0 0 / .08), 0 8px 28px rgb(0 0 0 / .14);
+  --radius: 10px;
+  --font: 'Inter Tight', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-padding-top: 140px; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 16px/1.5 var(--font); font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased; overflow-x: clip;
+}
+a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 3px; }
+a:hover { text-decoration-color: var(--accent); }
+h1, h2, h3 { line-height: 1.08; margin: 0; letter-spacing: -0.01em; }
+h1 { font-size: clamp(32px, 5vw, 48px); font-weight: 700; }
+h2 { font-size: 22px; font-weight: 600; }
+h3 { font-size: 15px; font-weight: 600; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+.muted { color: var(--muted); }
+.small { font-size: 13px; }
+.panel { background: var(--panel); border-radius: var(--radius); padding: 20px; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 16px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 99px;
+  border: 1px solid var(--line); font-size: 13px; background: var(--raise); white-space: nowrap;
+}
+.chip.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+button.chip { min-height: 34px; }
+.fid { font-size: 12px; padding: 1px 8px; border-radius: 99px; border: 1px solid var(--line); color: var(--muted); }
+.fid.complete { border-color: transparent; background: var(--ink); color: var(--bg); }
+.dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex: none; }
+.fam-aggro { background: #d0502c; } .fam-tempo { background: #3f8fb0; } .fam-midrange { background: #6d9a4b; }
+.fam-control { background: #2f4d8f; } .fam-combo { background: #9a4fa8; } .fam-prison { background: #7d7468; }
+.fam-null, .fam-unclassified { background: var(--line); }
+table { border-collapse: collapse; width: 100%; }
+td, th { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 500; color: var(--muted); font-size: 13px; }
+tr.link { cursor: pointer; } tr.link:hover td { background: var(--raise); }
+.scroll { overflow-x: auto; }
+.bar { height: 10px; border-radius: 99px; background: var(--line); overflow: hidden; display: flex; }
+.bar > span { display: block; height: 100%; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

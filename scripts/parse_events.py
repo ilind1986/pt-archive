@@ -37,7 +37,7 @@ def main():
             "kind": "worlds" if is_worlds else "pro-tour",
             "location": loc,
             "country": flag(country),
-            "format_label": strip_links(fmt),
+            "format_label": re.sub(r"\s*([,;])\s*;\s*", r"\1 ", strip_links(fmt)).strip(),
             "date": date,
             "winner": strip_links(winner),
             "players": int(re.sub(r"\D", "", strip_links(players)) or 0) or None,

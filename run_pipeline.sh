@@ -14,3 +14,4 @@ python3 -I scripts/build_brackets.py "$FROM" "$TO"
 python3 -I scripts/build_pools.py "$FROM" "$TO"
 python3 -I scripts/test_legality.py
 python3 -I scripts/build_stats.py
+python3 -I scripts/export_site.py
