@@ -1,9 +1,11 @@
+// Data URLs carry the build id, so a cached file from an earlier build is never mixed with this bundle.
+const v = (url) => `${url}?v=${__BUILD__}`;
 // Loads the exported archive data once and caches per-event files.
 let indexPromise;
 const eventCache = new Map();
 
 export function loadIndex() {
-  indexPromise ??= fetch('./data/index.json').then((r) => {
+  indexPromise ??= fetch(v('./data/index.json')).then((r) => {
     if (!r.ok) throw new Error(`index.json: ${r.status}`);
     return r.json();
   }).then(prepare);
@@ -12,7 +14,7 @@ export function loadIndex() {
 
 export function loadEvent(id) {
   if (!eventCache.has(id)) {
-    eventCache.set(id, fetch(`./data/events/${encodeURIComponent(id)}.json`).then((r) => {
+    eventCache.set(id, fetch(v(`./data/events/${encodeURIComponent(id)}.json`)).then((r) => {
       if (!r.ok) throw new Error(`event ${id}: ${r.status}`);
       return r.json();
     }));
@@ -26,7 +28,7 @@ const IMG = 'https://cards.scryfall.io/normal/front/';
 const imgUrl = (h) => h ? `${IMG}${h[0]}/${h[1]}/${h.slice(0, 8)}-${h.slice(8, 12)}-${h.slice(12, 16)}-${h.slice(16, 20)}-${h.slice(20)}.jpg` : null;
 let poolCardsPromise;
 const poolCache = new Map();
-const json = (url) => fetch(url).then((r) => {
+const json = (url) => fetch(v(url)).then((r) => {
   if (!r.ok) throw new Error(`${url}: ${r.status}`);
   return r.json();
 });
