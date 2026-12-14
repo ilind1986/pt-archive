@@ -15,6 +15,10 @@
   import ReferencesView from './views/ReferencesView.svelte';
   import AboutView from './views/AboutView.svelte';
 
+  // Review mode exists only on the dev server; the production build drops this import entirely.
+  let Feedback = $state(null);
+  if (import.meta.env.DEV) import('./components/FeedbackLayer.svelte').then((m) => (Feedback = m.default));
+
   let ix = $state.raw(null);
   let error = $state(null);
   loadIndex().then((d) => (ix = d)).catch((e) => (error = e.message));
@@ -48,6 +52,7 @@
   </main>
 {/if}
 <Footer />
+{#if Feedback}<Feedback />{/if}
 
 {#if preview.img}
   <figure class="preview" style:left="{preview.x}px" style:top="{preview.y}px">

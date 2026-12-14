@@ -126,3 +126,10 @@ events are reported for review in `build/validation.json` rather than failing th
 ## Sources and credits
 
 Event, deck and B&R data: [MTG Wiki](https://mtg.wiki), with the original coverage it cites. Check MTG Wiki's content license before republishing its text. Card data and images: [Scryfall](https://scryfall.com). *Magic: The Gathering* is © Wizards of the Coast. This is unofficial Fan Content, permitted under the Wizards of the Coast Fan Content Policy. It is not approved or endorsed by Wizards.
+
+## Review mode (local only)
+
+Running the dev server (`npm run dev` in `site/`) adds a **Review** button in the bottom-left corner. Turn it on,
+click any element, type a note and press Enter. Notes are saved to `feedback/notes.json` (git-ignored) with the page,
+the element and its text. `python3 -I scripts/feedback.py` lists open notes, and `feedback.py done <id> "<reply>"` marks
+one done, with the reply shown in the page's notes panel. None of this is in the production build.
