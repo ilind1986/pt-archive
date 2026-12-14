@@ -42,7 +42,1038 @@
    "archetype": "White-Blue Flash"
   }
  ],
- "decks": [],
+ "decks": [
+  {
+   "player": "Shōta Yasooka",
+   "placing": 1,
+   "archetype": "Grixis Control",
+   "format": "Standard",
+   "title": "Pro Tour Kaladesh (Honolulu): Grixis Control",
+   "main": [
+    [
+     3,
+     "a97da5a9-17fc-4367-81e1-17ff81601a63",
+     "Anticipate"
+    ],
+    [
+     1,
+     "14363df6-ac0f-476a-bbd8-ce351de0babf",
+     "Essence Extraction"
+    ],
+    [
+     1,
+     "9a9bc316-9652-46d9-9448-57b8902f5d6f",
+     "Transgress the Mind"
+    ],
+    [
+     1,
+     "6aa5aa3d-fb46-47e5-bcf1-51a28e0f9974",
+     "Ceremonious Rejection"
+    ],
+    [
+     1,
+     "ac29873e-28c3-4933-b427-61d34ff0afcd",
+     "Jace, Unraveler of Secrets"
+    ],
+    [
+     2,
+     "b9c58cfb-b7d5-4e86-a5d3-efb07192aa22",
+     "Glimmer of Genius"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "cfc8372f-13b6-4628-84c7-066881b287f5",
+     "Radiant Flames"
+    ],
+    [
+     2,
+     "eaa2ff39-c3cf-428b-a2f1-a6a99a2c806b",
+     "Unlicensed Disintegration"
+    ],
+    [
+     3,
+     "58a2d15f-1b4b-4303-b524-8cc0d1b3e7d2",
+     "Painful Truths"
+    ],
+    [
+     3,
+     "3d9f854e-1ee5-4aa1-a33b-d3ae08f15dd0",
+     "Void Shatter"
+    ],
+    [
+     3,
+     "d8dd7e7f-0053-44bb-bac0-1a08843d4c49",
+     "Harnessed Lightning"
+    ],
+    [
+     4,
+     "13d8347f-adb9-41b5-a7b0-a6153bcf2d6c",
+     "Galvanic Bombardment"
+    ],
+    [
+     2,
+     "a6395447-677d-4c39-8eda-2d57e527c94e",
+     "Torrential Gearhulk"
+    ],
+    [
+     4,
+     "f2c10591-4c0c-4286-af91-e8d8d10a4c9d",
+     "Thing in the Ice // Awoken Horror"
+    ],
+    [
+     2,
+     "741c51f1-cfbe-4c29-ac8f-ca6bcd2652f9",
+     "Wandering Fumarole"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "390f1b56-264e-4336-83be-dc1fe79bfdcf",
+     "Smoldering Marsh"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     4,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     4,
+     "cd2c90ac-2b04-461c-92f3-939871b6b6a3",
+     "Sunken Hollow"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "f69d65e0-4d8a-4e27-b4dd-dd8c50acb8eb",
+     "Summary Dismissal"
+    ],
+    [
+     3,
+     "28274c39-19e2-4b4c-bd53-d31d6063c2ba",
+     "Weaver of Lightning"
+    ],
+    [
+     2,
+     "c246cdb4-2fd8-487e-944e-3e52fbd1bbaa",
+     "Confiscation Coup"
+    ],
+    [
+     1,
+     "9a9bc316-9652-46d9-9448-57b8902f5d6f",
+     "Transgress the Mind"
+    ],
+    [
+     2,
+     "6aa5aa3d-fb46-47e5-bcf1-51a28e0f9974",
+     "Ceremonious Rejection"
+    ],
+    [
+     1,
+     "ac29873e-28c3-4933-b427-61d34ff0afcd",
+     "Jace, Unraveler of Secrets"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "cfc8372f-13b6-4628-84c7-066881b287f5",
+     "Radiant Flames"
+    ],
+    [
+     2,
+     "518cf9ce-14aa-4f51-81bf-f8c2692a4244",
+     "To the Slaughter"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=13720&d=280856&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "shota-yasooka"
+  },
+  {
+   "player": "Carlos Romão",
+   "placing": 2,
+   "archetype": "Jeskai Control",
+   "format": "Standard",
+   "title": "Pro Tour Kaladesh (Honolulu): Jeskai Control",
+   "main": [
+    [
+     2,
+     "5b33bfbf-e4e1-43de-9c96-ccdc2916510a",
+     "Dovin Baan"
+    ],
+    [
+     2,
+     "432b37a5-d32a-4b78-91ab-860aa026b7cc",
+     "Archangel Avacyn // Avacyn, the Purifier"
+    ],
+    [
+     3,
+     "a6395447-677d-4c39-8eda-2d57e527c94e",
+     "Torrential Gearhulk"
+    ],
+    [
+     2,
+     "b17ea905-0696-4e58-b564-557e87236e27",
+     "Fumigate"
+    ],
+    [
+     3,
+     "cfc8372f-13b6-4628-84c7-066881b287f5",
+     "Radiant Flames"
+    ],
+    [
+     2,
+     "f69d65e0-4d8a-4e27-b4dd-dd8c50acb8eb",
+     "Summary Dismissal"
+    ],
+    [
+     4,
+     "d8dd7e7f-0053-44bb-bac0-1a08843d4c49",
+     "Harnessed Lightning"
+    ],
+    [
+     4,
+     "b9c58cfb-b7d5-4e86-a5d3-efb07192aa22",
+     "Glimmer of Genius"
+    ],
+    [
+     3,
+     "046b6989-5b56-4b52-a655-109b1eb26a93",
+     "Immolating Glare"
+    ],
+    [
+     3,
+     "3d9f854e-1ee5-4aa1-a33b-d3ae08f15dd0",
+     "Void Shatter"
+    ],
+    [
+     1,
+     "48b67778-6616-4563-8456-62f302649768",
+     "Blessed Alliance"
+    ],
+    [
+     3,
+     "a97da5a9-17fc-4367-81e1-17ff81601a63",
+     "Anticipate"
+    ],
+    [
+     1,
+     "f8b07b1a-f9fb-427d-a5c8-b65a01f7b079",
+     "Quarantine Field"
+    ],
+    [
+     1,
+     "6a83768e-672e-4fec-8931-853f5e96d43d",
+     "Stasis Snare"
+    ],
+    [
+     4,
+     "458d2b12-f578-4392-98d3-c3bc83f316c4",
+     "Port Town"
+    ],
+    [
+     4,
+     "61c89b11-65c9-4fda-bbcd-d84de25df801",
+     "Aether Hub"
+    ],
+    [
+     3,
+     "3f17c60e-923a-4392-9da8-87d9ded009b7",
+     "Inspiring Vantage"
+    ],
+    [
+     1,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "741c51f1-cfbe-4c29-ac8f-ca6bcd2652f9",
+     "Wandering Fumarole"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b17ea905-0696-4e58-b564-557e87236e27",
+     "Fumigate"
+    ],
+    [
+     1,
+     "48b67778-6616-4563-8456-62f302649768",
+     "Blessed Alliance"
+    ],
+    [
+     3,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     3,
+     "135135f2-1643-40db-91f2-bb7b956d212c",
+     "Spell Queller"
+    ],
+    [
+     1,
+     "64f5689d-504d-40e9-bdb5-36dcefd257e2",
+     "Linvala, the Preserver"
+    ],
+    [
+     3,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     3,
+     "6aa5aa3d-fb46-47e5-bcf1-51a28e0f9974",
+     "Ceremonious Rejection"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=13720&d=280855&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "carlos-romao"
+  },
+  {
+   "player": "Makis Matsoukas",
+   "placing": 3,
+   "archetype": "Boros Tokens",
+   "format": "Standard",
+   "title": "Pro Tour Kaladesh (Honolulu): Boros Tokens",
+   "main": [
+    [
+     2,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     4,
+     "c51b0667-a24e-44c0-bc95-bf61b393f3cf",
+     "Toolcraft Exemplar"
+    ],
+    [
+     4,
+     "ed8d54fa-ec02-45d6-b70e-4c7e1c66efd6",
+     "Inventor's Apprentice"
+    ],
+    [
+     4,
+     "caa02547-66e3-4e27-a2d3-5e94f3e7a069",
+     "Thraben Inspector"
+    ],
+    [
+     4,
+     "4fb83127-00cf-4ce7-aedf-cb0b2740c66f",
+     "Reckless Bushwhacker"
+    ],
+    [
+     3,
+     "715336f5-a708-488b-9f30-5702a9013af0",
+     "Pia Nalaar"
+    ],
+    [
+     4,
+     "76a6ddc2-f894-4331-89a9-87ca16efd0c0",
+     "Servo Exhibition"
+    ],
+    [
+     4,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     4,
+     "b72efd67-a234-44af-8296-3e182292c7e6",
+     "Outnumber"
+    ],
+    [
+     1,
+     "d8dd7e7f-0053-44bb-bac0-1a08843d4c49",
+     "Harnessed Lightning"
+    ],
+    [
+     4,
+     "49136bdc-bc50-49a2-999a-1ef9c16ea130",
+     "Smuggler's Copter"
+    ],
+    [
+     4,
+     "3f17c60e-923a-4392-9da8-87d9ded009b7",
+     "Inspiring Vantage"
+    ],
+    [
+     3,
+     "e7bb8160-0a4b-4e46-b196-7a19fb388d8e",
+     "Needle Spires"
+    ],
+    [
+     2,
+     "61c89b11-65c9-4fda-bbcd-d84de25df801",
+     "Aether Hub"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     7,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     2,
+     "d8dd7e7f-0053-44bb-bac0-1a08843d4c49",
+     "Harnessed Lightning"
+    ],
+    [
+     1,
+     "e7bb8160-0a4b-4e46-b196-7a19fb388d8e",
+     "Needle Spires"
+    ],
+    [
+     2,
+     "531f78d5-5004-4b02-99c7-b390cb342fd9",
+     "Make a Stand"
+    ],
+    [
+     2,
+     "13be47e4-9da2-4f9e-baf0-db96f7777ccb",
+     "Thalia, Heretic Cathar"
+    ],
+    [
+     2,
+     "6a83768e-672e-4fec-8931-853f5e96d43d",
+     "Stasis Snare"
+    ],
+    [
+     2,
+     "f025c1da-734e-4cbb-99d8-9d700d6edbde",
+     "Fragmentize"
+    ],
+    [
+     2,
+     "803f2f95-533e-4b5a-8ede-d00fad779430",
+     "Lantern Scout"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=13720&d=280853&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "makis-matsoukas"
+  },
+  {
+   "player": "Ben Hull",
+   "placing": 4,
+   "archetype": "Boros Dwarves",
+   "format": "Standard",
+   "title": "Pro Tour Kaladesh (Honolulu): Boros Dwarves",
+   "main": [
+    [
+     1,
+     "50b14338-9318-4327-a1dd-c0ef38903cc4",
+     "Skysovereign, Consul Flagship"
+    ],
+    [
+     2,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     2,
+     "7b6b9c5a-d2ba-48b9-8efc-a3003c610130",
+     "Fleetwheel Cruiser"
+    ],
+    [
+     3,
+     "d8dd7e7f-0053-44bb-bac0-1a08843d4c49",
+     "Harnessed Lightning"
+    ],
+    [
+     4,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     4,
+     "49136bdc-bc50-49a2-999a-1ef9c16ea130",
+     "Smuggler's Copter"
+    ],
+    [
+     2,
+     "715336f5-a708-488b-9f30-5702a9013af0",
+     "Pia Nalaar"
+    ],
+    [
+     3,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     3,
+     "cc913f28-18ef-485e-8d2b-ae0115523020",
+     "Depala, Pilot Exemplar"
+    ],
+    [
+     4,
+     "c51b0667-a24e-44c0-bc95-bf61b393f3cf",
+     "Toolcraft Exemplar"
+    ],
+    [
+     4,
+     "caa02547-66e3-4e27-a2d3-5e94f3e7a069",
+     "Thraben Inspector"
+    ],
+    [
+     4,
+     "3e6f51ae-7239-4fcc-919f-aa2437e8ef15",
+     "Veteran Motorist"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "3f17c60e-923a-4392-9da8-87d9ded009b7",
+     "Inspiring Vantage"
+    ],
+    [
+     4,
+     "e7bb8160-0a4b-4e46-b196-7a19fb388d8e",
+     "Needle Spires"
+    ],
+    [
+     10,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "f025c1da-734e-4cbb-99d8-9d700d6edbde",
+     "Fragmentize"
+    ],
+    [
+     2,
+     "f3d4e48e-5f98-44a6-ad5c-a1c068aa01eb",
+     "Skywhaler's Shot"
+    ],
+    [
+     1,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     3,
+     "28274c39-19e2-4b4c-bd53-d31d6063c2ba",
+     "Weaver of Lightning"
+    ],
+    [
+     4,
+     "13d8347f-adb9-41b5-a7b0-a6153bcf2d6c",
+     "Galvanic Bombardment"
+    ],
+    [
+     2,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     1,
+     "d8dd7e7f-0053-44bb-bac0-1a08843d4c49",
+     "Harnessed Lightning"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=13720&d=280850&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "ben-hull"
+  },
+  {
+   "player": "Pierre Dagen",
+   "placing": 5,
+   "archetype": "UR Energy Control",
+   "format": "Standard",
+   "title": "Pro Tour Kaladesh (Honolulu): UR Energy Control",
+   "main": [
+    [
+     2,
+     "b9c58cfb-b7d5-4e86-a5d3-efb07192aa22",
+     "Glimmer of Genius"
+    ],
+    [
+     3,
+     "f307b5b4-e949-4f69-8dc7-856e33a45a16",
+     "Tormenting Voice"
+    ],
+    [
+     3,
+     "3d9f854e-1ee5-4aa1-a33b-d3ae08f15dd0",
+     "Void Shatter"
+    ],
+    [
+     3,
+     "13d8347f-adb9-41b5-a7b0-a6153bcf2d6c",
+     "Galvanic Bombardment"
+    ],
+    [
+     4,
+     "f07bd49d-8e71-4d56-be2a-638514011318",
+     "Fiery Temper"
+    ],
+    [
+     4,
+     "925b3d1b-98cd-44f5-8aa0-e2b17df2808a",
+     "Take Inventory"
+    ],
+    [
+     4,
+     "a97da5a9-17fc-4367-81e1-17ff81601a63",
+     "Anticipate"
+    ],
+    [
+     4,
+     "d8dd7e7f-0053-44bb-bac0-1a08843d4c49",
+     "Harnessed Lightning"
+    ],
+    [
+     4,
+     "81b90905-fbc0-426a-a084-c3300533abb4",
+     "Lightning Axe"
+    ],
+    [
+     4,
+     "59f56dd9-cc82-4f0d-a522-0d8ed274fa40",
+     "Dynavolt Tower"
+    ],
+    [
+     1,
+     "a6395447-677d-4c39-8eda-2d57e527c94e",
+     "Torrential Gearhulk"
+    ],
+    [
+     1,
+     "c643365a-4255-4d23-adb9-0f8b456f0838",
+     "Highland Lake"
+    ],
+    [
+     3,
+     "61c89b11-65c9-4fda-bbcd-d84de25df801",
+     "Aether Hub"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     4,
+     "741c51f1-cfbe-4c29-ac8f-ca6bcd2652f9",
+     "Wandering Fumarole"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "6aa5aa3d-fb46-47e5-bcf1-51a28e0f9974",
+     "Ceremonious Rejection"
+    ],
+    [
+     4,
+     "f2c10591-4c0c-4286-af91-e8d8d10a4c9d",
+     "Thing in the Ice // Awoken Horror"
+    ],
+    [
+     4,
+     "ed2f3339-5c3e-473f-b08e-58288c4ad9c2",
+     "Niblis of Frost"
+    ],
+    [
+     1,
+     "b9c58cfb-b7d5-4e86-a5d3-efb07192aa22",
+     "Glimmer of Genius"
+    ],
+    [
+     1,
+     "13d8347f-adb9-41b5-a7b0-a6153bcf2d6c",
+     "Galvanic Bombardment"
+    ],
+    [
+     1,
+     "a6395447-677d-4c39-8eda-2d57e527c94e",
+     "Torrential Gearhulk"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=13720&d=280849&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "pierre-dagen"
+  },
+  {
+   "player": "Matt Nass",
+   "placing": 6,
+   "archetype": "Marvelous Temur",
+   "format": "Standard",
+   "title": "Pro Tour Kaladesh (Honolulu): Marvelous Temur",
+   "main": [
+    [
+     4,
+     "1983478a-cedb-4053-adab-ac5f1a163296",
+     "Glint-Nest Crane"
+    ],
+    [
+     4,
+     "0bfa4512-e35a-4c93-b324-80ec659f5a97",
+     "Ulamog, the Ceaseless Hunger"
+    ],
+    [
+     4,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     4,
+     "b337c241-f2c4-48e3-a303-371b172fcd18",
+     "Attune with Aether"
+    ],
+    [
+     3,
+     "67bc4116-539e-4748-95e1-033df78173ec",
+     "Contingency Plan"
+    ],
+    [
+     3,
+     "6caafe5a-884d-49e8-a62a-7bf609f0ce53",
+     "Kozilek's Return"
+    ],
+    [
+     4,
+     "0fbe0610-8565-4910-bf35-2c10e38b633a",
+     "Glassblower's Puzzleknot"
+    ],
+    [
+     4,
+     "3334b218-01e3-47a3-8a28-5cc2decbedea",
+     "Woodweaver's Puzzleknot"
+    ],
+    [
+     4,
+     "470ec98e-120c-446d-ade6-7d80aa836b55",
+     "Aetherworks Marvel"
+    ],
+    [
+     2,
+     "e33dec01-c114-436a-befc-dab4e806c10b",
+     "Vessel of Nascency"
+    ],
+    [
+     2,
+     "433a2880-d989-4c40-99fa-0896de341b88",
+     "Aether Meltdown"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "61c89b11-65c9-4fda-bbcd-d84de25df801",
+     "Aether Hub"
+    ],
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     3,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "6caafe5a-884d-49e8-a62a-7bf609f0ce53",
+     "Kozilek's Return"
+    ],
+    [
+     1,
+     "433a2880-d989-4c40-99fa-0896de341b88",
+     "Aether Meltdown"
+    ],
+    [
+     4,
+     "6d7be242-a072-40ce-b540-95880506cccd",
+     "Dispel"
+    ],
+    [
+     4,
+     "6aa5aa3d-fb46-47e5-bcf1-51a28e0f9974",
+     "Ceremonious Rejection"
+    ],
+    [
+     4,
+     "b9c58cfb-b7d5-4e86-a5d3-efb07192aa22",
+     "Glimmer of Genius"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=13720&d=280854&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "matt-nass"
+  },
+  {
+   "player": "Joey Manner",
+   "placing": 8,
+   "archetype": "Azorius Flash",
+   "format": "Standard",
+   "title": "Pro Tour Kaladesh (Honolulu): Azorius Flash",
+   "main": [
+    [
+     4,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     4,
+     "caa02547-66e3-4e27-a2d3-5e94f3e7a069",
+     "Thraben Inspector"
+    ],
+    [
+     4,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     3,
+     "ee2ca311-7639-436d-8ecb-d2aad075f25f",
+     "Rattlechains"
+    ],
+    [
+     4,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     4,
+     "135135f2-1643-40db-91f2-bb7b956d212c",
+     "Spell Queller"
+    ],
+    [
+     4,
+     "432b37a5-d32a-4b78-91ab-860aa026b7cc",
+     "Archangel Avacyn // Avacyn, the Purifier"
+    ],
+    [
+     1,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     4,
+     "49136bdc-bc50-49a2-999a-1ef9c16ea130",
+     "Smuggler's Copter"
+    ],
+    [
+     3,
+     "6a83768e-672e-4fec-8931-853f5e96d43d",
+     "Stasis Snare"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     9,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "458d2b12-f578-4392-98d3-c3bc83f316c4",
+     "Port Town"
+    ],
+    [
+     4,
+     "5330e24a-8568-446e-840a-594cd08bd1bc",
+     "Prairie Stream"
+    ],
+    [
+     2,
+     "04eeb9ad-5c59-411b-8809-db8349838588",
+     "Westvale Abbey // Ormendahl, Profane Prince"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     2,
+     "f025c1da-734e-4cbb-99d8-9d700d6edbde",
+     "Fragmentize"
+    ],
+    [
+     1,
+     "64f5689d-504d-40e9-bdb5-36dcefd257e2",
+     "Linvala, the Preserver"
+    ],
+    [
+     2,
+     "48b67778-6616-4563-8456-62f302649768",
+     "Blessed Alliance"
+    ],
+    [
+     2,
+     "6aa5aa3d-fb46-47e5-bcf1-51a28e0f9974",
+     "Ceremonious Rejection"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "f69d65e0-4d8a-4e27-b4dd-dd8c50acb8eb",
+     "Summary Dismissal"
+    ],
+    [
+     2,
+     "ac29873e-28c3-4933-b427-61d34ff0afcd",
+     "Jace, Unraveler of Secrets"
+    ],
+    [
+     1,
+     "b17ea905-0696-4e58-b564-557e87236e27",
+     "Fumigate"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=13720&d=280852&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "joey-manner"
+  }
+ ],
  "unmatched_decks": [],
  "unresolved": [],
  "fuzzy": {}

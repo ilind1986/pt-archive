@@ -170,7 +170,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "pierre-canali"
   },
   {
    "player": "Shuhei Nakamura",
@@ -282,7 +285,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "shuhei-nakamura"
   },
   {
    "player": "Nicholas West",
@@ -454,7 +460,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "nicholas-west"
   },
   {
    "player": "Olivier Ruel",
@@ -621,7 +630,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "olivier-ruel"
   },
   {
    "player": "Gadiel Szleifer",
@@ -763,7 +775,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "gadiel-szleifer"
   },
   {
    "player": "Masashi Oiso",
@@ -945,7 +960,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "masashi-oiso"
   },
   {
    "player": "Ryuichi Arita",
@@ -1132,7 +1150,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "ryuichi-arita"
   },
   {
    "player": "Geoffrey Siron",
@@ -1264,7 +1285,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "geoffrey-siron"
   }
  ],
  "unmatched_decks": [],

@@ -25,7 +25,7 @@ export function loadEvent(id) {
 // The legal card pool of one event: shared card table (loaded once) + the event's usage numbers.
 const IMG = 'https://cards.scryfall.io/normal/front/';
 // Scryfall image URL from a dashless card id: front/<c0>/<c1>/<uuid>.jpg
-const imgUrl = (h) => h ? `${IMG}${h[0]}/${h[1]}/${h.slice(0, 8)}-${h.slice(8, 12)}-${h.slice(12, 16)}-${h.slice(16, 20)}-${h.slice(20)}.jpg` : null;
+export const imgUrl = (h) => h ? `${IMG}${h[0]}/${h[1]}/${h.slice(0, 8)}-${h.slice(8, 12)}-${h.slice(12, 16)}-${h.slice(16, 20)}-${h.slice(20)}.jpg` : null;
 let poolCardsPromise;
 const poolCache = new Map();
 const json = (url) => fetch(v(url)).then((r) => {

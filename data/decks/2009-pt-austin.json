@@ -195,7 +195,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "brian-kibler"
   },
   {
    "player": "Tsuyoshi Ikeda",
@@ -352,7 +355,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "tsuyoshi-ikeda"
   },
   {
    "player": "Naoki Shimizu",
@@ -519,7 +525,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "naoki-shimizu"
   },
   {
    "player": "Hunter Burton",
@@ -666,7 +675,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "hunter-burton"
   },
   {
    "player": "Evangelos Papatrarouchas",
@@ -818,7 +830,10 @@
    "source": "MTGTop8",
    "n_main": 61,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "evangelos-papatrarouchas"
   },
   {
    "player": "Yuuya Watanabe",
@@ -970,7 +985,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "yuuya-watanabe"
   },
   {
    "player": "Martin Jůza",
@@ -1137,7 +1155,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "martin-juza"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -1289,7 +1310,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "paulo-vitor-damo-da-rosa"
   }
  ],
  "unmatched_decks": [],

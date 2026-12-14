@@ -38,7 +38,7 @@
   {
    "player": "Jan-Moritz Merkel",
    "placing": 1,
-   "archetype": null,
+   "archetype": "Pro Tour Kobe 2006: Blue / Green",
    "format": "Limited",
    "title": "Pro Tour Kobe 2006: Blue / Green",
    "main": [
@@ -250,12 +250,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "jan-moritz-merkel"
   },
   {
    "player": "Willy Edel",
    "placing": 2,
-   "archetype": null,
+   "archetype": "Pro Tour Kobe 2006: Red / Green / Multisplash",
    "format": "Limited",
    "title": "Pro Tour Kobe 2006: Red / Green / Multisplash",
    "main": [
@@ -472,12 +475,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "willy-edel"
   },
   {
    "player": "Bastien Perez",
    "placing": 3,
-   "archetype": null,
+   "archetype": "Pro Tour Kobe 2006: Red / Green / Multisplash",
    "format": "Limited",
    "title": "Pro Tour Kobe 2006: Red / Green / Multisplash",
    "main": [
@@ -699,12 +705,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "bastien-perez"
   },
   {
    "player": "Thomas Didierjean",
    "placing": 4,
-   "archetype": null,
+   "archetype": "Pro Tour Kobe 2006: Blue / Black",
    "format": "Limited",
    "title": "Pro Tour Kobe 2006: Blue / Black",
    "main": [
@@ -916,12 +925,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "thomas-didierjean"
   },
   {
    "player": "Kenji Tsumura",
    "placing": 5,
-   "archetype": null,
+   "archetype": "Pro Tour Kobe 2006: White / Blue",
    "format": "Limited",
    "title": "Pro Tour Kobe 2006: White / Blue",
    "main": [
@@ -1143,12 +1155,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "kenji-tsumura"
   },
   {
    "player": "Bram Snepvangers",
    "placing": 6,
-   "archetype": null,
+   "archetype": "Pro Tour Kobe 2006: Red / White / Splash Blue",
    "format": "Limited",
    "title": "Pro Tour Kobe 2006: Red / White / Splash Blue",
    "main": [
@@ -1375,12 +1390,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 18,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "bram-snepvangers"
   },
   {
    "player": "Tomoharu Saito",
    "placing": 7,
-   "archetype": null,
+   "archetype": "Pro Tour Kobe 2006: Mono Black",
    "format": "Limited",
    "title": "Pro Tour Kobe 2006: Mono Black",
    "main": [
@@ -1577,12 +1595,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 16,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "tomoharu-saito"
   },
   {
    "player": "Takahiro Suzuki",
    "placing": 8,
-   "archetype": null,
+   "archetype": "Pro Tour Kobe 2006: Blue / Red",
    "format": "Limited",
    "title": "Pro Tour Kobe 2006: Blue / Red",
    "main": [
@@ -1799,7 +1820,10 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "takahiro-suzuki"
   }
  ],
  "unmatched_decks": [],

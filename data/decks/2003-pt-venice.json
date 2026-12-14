@@ -150,7 +150,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "osyp-lebedowicz"
   },
   {
    "player": "Tomi Walamies",
@@ -252,7 +255,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "tomi-walamies"
   },
   {
    "player": "Jordan Berkowitz",
@@ -364,7 +370,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "jordan-berkowitz"
   },
   {
    "player": "William Jensen",
@@ -486,7 +495,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "william-jensen"
   },
   {
    "player": "Gabriel Nassif",
@@ -608,7 +620,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "gabriel-nassif"
   },
   {
    "player": "Darwin Kastle",
@@ -715,7 +730,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "darwin-kastle"
   },
   {
    "player": "Akihiro Kashima",
@@ -862,7 +880,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "akihiro-kashima"
   },
   {
    "player": "Mattias Jorstedt",
@@ -969,7 +990,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "mattias-jorstedt"
   }
  ],
  "unmatched_decks": [],

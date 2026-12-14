@@ -18,7 +18,353 @@
    "player": "Daniel Barkon"
   }
  ],
- "decks": [],
+ "decks": [
+  {
+   "player": "Josh Utter-Leyton",
+   "placing": 1,
+   "archetype": "Death's Shadow",
+   "format": "Legacy",
+   "title": "Legacy - Pro Tour 25th (Minneapolis): Death's Shadow",
+   "main": [
+    [
+     4,
+     "e08722b3-0f79-4c82-b298-603e04a37857",
+     "Death's Shadow"
+    ],
+    [
+     4,
+     "bd7867f4-4f58-49c2-9c24-a124dfdb506d",
+     "Street Wraith"
+    ],
+    [
+     4,
+     "edd531b9-f615-4399-8c8c-1c5e18c4acbf",
+     "Delver of Secrets // Insectile Aberration"
+    ],
+    [
+     2,
+     "315772f2-abd2-4681-b8c8-1db4b0ccbbcd",
+     "Gurmag Angler"
+    ],
+    [
+     3,
+     "02090581-61aa-4348-ad57-451be8ee91c2",
+     "Ponder"
+    ],
+    [
+     1,
+     "ac641490-ca14-48d7-8cc4-b69ce984befa",
+     "Preordain"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "a044474a-cd72-4e9d-bd8d-a08f2de9cdc0",
+     "Reanimate"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     4,
+     "70486bee-6ee7-41ea-b834-8caf4699302b",
+     "Daze"
+    ],
+    [
+     4,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     2,
+     "324824cb-f938-401c-b9b5-d8908b431ef0",
+     "Snuff Out"
+    ],
+    [
+     2,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     2,
+     "3adc3af3-5086-4d61-b38c-c1dddeaeebe6",
+     "Stubborn Denial"
+    ],
+    [
+     3,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     2,
+     "4b22be3a-8ce1-47d1-b82e-6c3ccfb0548b",
+     "Underground Sea"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ],
+    [
+     1,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ],
+    [
+     2,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     2,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     1,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ],
+    [
+     1,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     1,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     1,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "992d9a72-d34d-47d7-96fb-37f0efb515ef",
+     "Hymn to Tourach"
+    ],
+    [
+     2,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     3,
+     "3bfa088c-9a47-4123-aee5-4de44e355bef",
+     "Surgical Extraction"
+    ],
+    [
+     1,
+     "b713e49f-1b13-42d1-91f2-cc7a579e7614",
+     "Nihil Spellbomb"
+    ],
+    [
+     1,
+     "058917c1-21ab-488a-9f9c-591c55f3c596",
+     "Diabolic Edict"
+    ],
+    [
+     2,
+     "5a5f39ab-21b4-415f-aa1f-d8fad420d372",
+     "Throne of Geth"
+    ],
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     3,
+     "b431a73b-cf4c-4154-810f-82b7c6099e66",
+     "Dread of Night"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=19775&d=327361&f=LE",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "josh-utter-leyton"
+  },
+  {
+   "player": "Jonathan Sukenik",
+   "placing": 3,
+   "archetype": "Grixis Delver",
+   "format": "Legacy",
+   "title": "Legacy - Pro Tour 25th (Minneapolis): Grixis Delver",
+   "main": [
+    [
+     3,
+     "315772f2-abd2-4681-b8c8-1db4b0ccbbcd",
+     "Gurmag Angler"
+    ],
+    [
+     4,
+     "edd531b9-f615-4399-8c8c-1c5e18c4acbf",
+     "Delver of Secrets // Insectile Aberration"
+    ],
+    [
+     3,
+     "112322ad-8f66-4cd4-98a1-f425d61a69ce",
+     "True-Name Nemesis"
+    ],
+    [
+     2,
+     "ac641490-ca14-48d7-8cc4-b69ce984befa",
+     "Preordain"
+    ],
+    [
+     1,
+     "e0548f0d-4aec-4c39-8c34-52bfa2bf7c60",
+     "Forked Bolt"
+    ],
+    [
+     4,
+     "02090581-61aa-4348-ad57-451be8ee91c2",
+     "Ponder"
+    ],
+    [
+     4,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     4,
+     "70486bee-6ee7-41ea-b834-8caf4699302b",
+     "Daze"
+    ],
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     4,
+     "36cd2364-d113-47d1-b2c4-b088d9eb88dd",
+     "Brainstorm"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "956381ba-6d37-4a8a-846c-bad79222dbee",
+     "Force of Will"
+    ],
+    [
+     2,
+     "fb868840-09fa-49b1-85cb-b08ad065e972",
+     "Bitterblossom"
+    ],
+    [
+     2,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     3,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     3,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ],
+    [
+     4,
+     "09a70ae8-3859-4a09-901d-dce063fa3b5f",
+     "Wasteland"
+    ],
+    [
+     4,
+     "4b22be3a-8ce1-47d1-b82e-6c3ccfb0548b",
+     "Underground Sea"
+    ],
+    [
+     3,
+     "c718911c-c955-4eb9-9e16-be4bd49a4e4e",
+     "Volcanic Island"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     1,
+     "2bb2eda7-3b38-4c56-870f-c3218a1056f5",
+     "Snapcaster Mage"
+    ],
+    [
+     1,
+     "d2bd182c-532f-4c77-adb8-754f2c2fcd82",
+     "Marsh Casualties"
+    ],
+    [
+     2,
+     "3bfa088c-9a47-4123-aee5-4de44e355bef",
+     "Surgical Extraction"
+    ],
+    [
+     2,
+     "058917c1-21ab-488a-9f9c-591c55f3c596",
+     "Diabolic Edict"
+    ],
+    [
+     2,
+     "ecc435e2-deb1-420a-a79f-01dd08747314",
+     "Pyroblast"
+    ],
+    [
+     1,
+     "99fd4b51-1698-4168-9366-a6ea2df22361",
+     "Electrickery"
+    ],
+    [
+     1,
+     "86bf58f2-7f25-4e10-b797-25e0e8e67769",
+     "Flusterstorm"
+    ],
+    [
+     1,
+     "bb329a5c-b9f9-4973-a53f-090024146325",
+     "Red Elemental Blast"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=19775&d=327457&f=LE",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "jonathan-sukenik"
+  }
+ ],
  "unmatched_decks": [],
  "unresolved": [],
  "fuzzy": {}

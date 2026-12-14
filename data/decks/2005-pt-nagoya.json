@@ -38,7 +38,7 @@
   {
    "player": "Shu Komuro",
    "placing": 1,
-   "archetype": null,
+   "archetype": "Pro Tour Nagoya 2005: Green / Blue / Splash Red",
    "format": "Limited",
    "title": "Pro Tour Nagoya 2005: Green / Blue / Splash Red",
    "main": [
@@ -235,12 +235,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 20,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "shu-komuro"
   },
   {
    "player": "Anton Jonsson",
    "placing": 2,
-   "archetype": null,
+   "archetype": "Pro Tour Nagoya 2005: Blue / Red",
    "format": "Limited",
    "title": "Pro Tour Nagoya 2005: Blue / Red",
    "main": [
@@ -442,12 +445,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 23,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "anton-jonsson"
   },
   {
    "player": "Terry Soh",
    "placing": 3,
-   "archetype": null,
+   "archetype": "Pro Tour Nagoya 2005: Red / Black",
    "format": "Limited",
    "title": "Pro Tour Nagoya 2005: Red / Black",
    "main": [
@@ -679,12 +685,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "terry-soh"
   },
   {
    "player": "Murray Evans",
    "placing": 4,
-   "archetype": null,
+   "archetype": "Pro Tour Nagoya 2005: Blue / Black",
    "format": "Limited",
    "title": "Pro Tour Nagoya 2005: Blue / Black",
    "main": [
@@ -901,12 +910,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "murray-evans"
   },
   {
    "player": "Masashiro Kuroda",
    "placing": 5,
-   "archetype": null,
+   "archetype": "Pro Tour Nagoya 2005: Red / White",
    "format": "Limited",
    "title": "Pro Tour Nagoya 2005: Red / White",
    "main": [
@@ -1073,12 +1085,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 20,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "masashiro-kuroda"
   },
   {
    "player": "Frank Karsten",
    "placing": 6,
-   "archetype": null,
+   "archetype": "Pro Tour Nagoya 2005: Green / White / Splash Blue",
    "format": "Limited",
    "title": "Pro Tour Nagoya 2005: Green / White / Splash Blue",
    "main": [
@@ -1275,12 +1290,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 20,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "frank-karsten"
   },
   {
    "player": "Jarno Harkonen",
    "placing": 7,
-   "archetype": null,
+   "archetype": "Pro Tour Nagoya 2005: Green / Black / Splash White",
    "format": "Limited",
    "title": "Pro Tour Nagoya 2005: Green / Black / Splash White",
    "main": [
@@ -1507,12 +1525,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "jarno-harkonen"
   },
   {
    "player": "Vasilis Fatouros",
    "placing": 8,
-   "archetype": null,
+   "archetype": "Pro Tour Nagoya 2005: Green / Black",
    "format": "Limited",
    "title": "Pro Tour Nagoya 2005: Green / Black",
    "main": [
@@ -1714,7 +1735,10 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 23,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "vasilis-fatouros"
   }
  ],
  "unmatched_decks": [],

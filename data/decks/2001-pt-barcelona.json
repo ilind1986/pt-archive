@@ -38,7 +38,7 @@
   {
    "player": "Kai Budde",
    "placing": 1,
-   "archetype": null,
+   "archetype": "Pro Tour Barcelona 2001: White/Blue",
    "format": "Limited",
    "title": "Pro Tour Barcelona 2001: White/Blue",
    "main": [
@@ -290,12 +290,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 26,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "kai-budde"
   },
   {
    "player": "Alan Comer",
    "placing": 2,
-   "archetype": null,
+   "archetype": "Pro Tour Barcelona 2001: Green/Red/Black",
    "format": "Limited",
    "title": "Pro Tour Barcelona 2001: Green/Red/Black",
    "main": [
@@ -527,12 +530,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "alan-comer"
   },
   {
    "player": "Daniel Clegg",
    "placing": 3,
-   "archetype": null,
+   "archetype": "Pro Tour Barcelona 2001: Blue/White",
    "format": "Limited",
    "title": "Pro Tour Barcelona 2001: Blue/White",
    "main": [
@@ -754,12 +760,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "daniel-clegg"
   },
   {
    "player": "Patrick Mello",
    "placing": 4,
-   "archetype": null,
+   "archetype": "Pro Tour Barcelona 2001: Red/Black",
    "format": "Limited",
    "title": "Pro Tour Barcelona 2001: Red/Black",
    "main": [
@@ -986,12 +995,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "patrick-mello"
   },
   {
    "player": "Brad Swan",
    "placing": 5,
-   "archetype": null,
+   "archetype": "Pro Tour Barcelona 2001: Green/Red-Black",
    "format": "Limited",
    "title": "Pro Tour Barcelona 2001: Green/Red-Black",
    "main": [
@@ -1223,12 +1235,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "brad-swan"
   },
   {
    "player": "Albertus Law",
    "placing": 6,
-   "archetype": null,
+   "archetype": "Pro Tour Barcelona 2001: Blue/Black/Red",
    "format": "Limited",
    "title": "Pro Tour Barcelona 2001: Blue/Black/Red",
    "main": [
@@ -1455,12 +1470,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "albertus-law"
   },
   {
    "player": "Yuri Kolomeyko",
    "placing": 7,
-   "archetype": null,
+   "archetype": "Pro Tour Barcelona 2001: White/Blue/Green",
    "format": "Limited",
    "title": "Pro Tour Barcelona 2001: White/Blue/Green",
    "main": [
@@ -1697,12 +1715,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "yuri-kolomeyko"
   },
   {
    "player": "Chad Ellis",
    "placing": 8,
-   "archetype": null,
+   "archetype": "Pro Tour Barcelona 2001: Blue/Black/Red",
    "format": "Limited",
    "title": "Pro Tour Barcelona 2001: Blue/Black/Red",
    "main": [
@@ -1934,7 +1955,10 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "chad-ellis"
   }
  ],
  "unmatched_decks": [],

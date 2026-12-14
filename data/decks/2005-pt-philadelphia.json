@@ -210,7 +210,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "gadiel-szleifer"
   },
   {
    "player": "Kenji Tsumura",
@@ -387,7 +390,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "kenji-tsumura"
   },
   {
    "player": "Steven Wolfman",
@@ -529,7 +535,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "steven-wolfman"
   },
   {
    "player": "Olivier Ruel",
@@ -696,7 +705,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "olivier-ruel"
   },
   {
    "player": "Ryan Cimera",
@@ -798,7 +810,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "ryan-cimera"
   },
   {
    "player": "Jeff Novekoff",
@@ -950,7 +965,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "jeff-novekoff"
   },
   {
    "player": "Mark Herberholz",
@@ -1137,7 +1155,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "mark-herberholz"
   },
   {
    "player": "André Müller",
@@ -1304,7 +1325,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "andre-muller"
   }
  ],
  "unmatched_decks": [],

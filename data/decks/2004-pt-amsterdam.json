@@ -38,7 +38,7 @@
   {
    "player": "Nicolai Herzog",
    "placing": 1,
-   "archetype": null,
+   "archetype": "Pro Tour Amsterdam 2004: Green / Red",
    "format": "Limited",
    "title": "Pro Tour Amsterdam 2004: Green / Red",
    "main": [
@@ -260,12 +260,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 20,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "nicolai-herzog"
   },
   {
    "player": "Osamu Fujita",
    "placing": 2,
-   "archetype": null,
+   "archetype": "Pro Tour Amsterdam 2004: Black / Blue",
    "format": "Limited",
    "title": "Pro Tour Amsterdam 2004: Black / Blue",
    "main": [
@@ -482,12 +485,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 18,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "osamu-fujita"
   },
   {
    "player": "Anton Jonsson",
    "placing": 3,
-   "archetype": null,
+   "archetype": "Pro Tour Amsterdam 2004: Blue / Red",
    "format": "Limited",
    "title": "Pro Tour Amsterdam 2004: Blue / Red",
    "main": [
@@ -694,12 +700,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 18,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "anton-jonsson"
   },
   {
    "player": "Olivier Ruel",
    "placing": 4,
-   "archetype": null,
+   "archetype": "Pro Tour Amsterdam 2004: Green / White / Splash Blue",
    "format": "Limited",
    "title": "Pro Tour Amsterdam 2004: Green / White / Splash Blue",
    "main": [
@@ -916,12 +925,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "olivier-ruel"
   },
   {
    "player": "Kamiel Cornelissen",
    "placing": 5,
-   "archetype": null,
+   "archetype": "Pro Tour Amsterdam 2004: Blue / Splash Red and Green",
    "format": "Limited",
    "title": "Pro Tour Amsterdam 2004: Blue / Splash Red and Green",
    "main": [
@@ -1148,12 +1160,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 20,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "kamiel-cornelissen"
   },
   {
    "player": "Aeo Paquette",
    "placing": 6,
-   "archetype": null,
+   "archetype": "Pro Tour Amsterdam 2004: Black / Red",
    "format": "Limited",
    "title": "Pro Tour Amsterdam 2004: Black / Red",
    "main": [
@@ -1365,12 +1380,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 17,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "aeo-paquette"
   },
   {
    "player": "Farid Meraghni",
    "placing": 7,
-   "archetype": null,
+   "archetype": "Pro Tour Amsterdam 2004: Green / White",
    "format": "Limited",
    "title": "Pro Tour Amsterdam 2004: Green / White",
    "main": [
@@ -1587,12 +1605,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "farid-meraghni"
   },
   {
    "player": "Mike Turian",
    "placing": 8,
-   "archetype": null,
+   "archetype": "Pro Tour Amsterdam 2004: Red / White",
    "format": "Limited",
    "title": "Pro Tour Amsterdam 2004: Red / White",
    "main": [
@@ -1799,7 +1820,10 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 18,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "mike-turian"
   }
  ],
  "unmatched_decks": [],

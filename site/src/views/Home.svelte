@@ -32,17 +32,17 @@
       <button class="cta" onclick={randomDeck}>Jump to a random deck</button>
       <a class="quiet" href={href('about')}>Why this exists →</a>
     </p>
+    <dl class="figures">
+      {#each figures as [n, label, sub] (label)}
+        <div><dt>{n.toLocaleString()}</dt><dd>{label}{#if sub}<span class="muted small">{sub}</span>{/if}</dd></div>
+      {/each}
+    </dl>
   </div>
   {#if weaver?.img}
     <a class="art" href={href('card/' + SPIKE_WEAVER)} title="Spike Weaver: the card this site is named after">
       <img src={weaver.img} alt="Spike Weaver, a Magic card from Exodus (1998)" width="488" height="680" />
     </a>
   {/if}
-  <dl class="figures">
-    {#each figures as [n, label, sub] (label)}
-      <div><dt>{n.toLocaleString()}</dt><dd>{label}{#if sub}<span class="muted small">{sub}</span>{/if}</dd></div>
-    {/each}
-  </dl>
 </section>
 
 <section class="grid2">
@@ -87,20 +87,18 @@
 
 <style>
   .hero {
-    display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(180px, 250px) minmax(0, 1fr);
-    gap: 40px; align-items: center; margin: 8px 0 44px;
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(200px, 290px);
+    gap: 48px; align-items: center; margin: 8px 0 44px;
   }
-  .hero h1 { margin: 0 0 24px; }
+  .hero h1 { margin: 0 0 24px; max-width: 18ch; }
+  .hero .figures { margin-top: 32px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .art { display: block; transition: transform .2s; }
   .art:hover { transform: rotate(-1.5deg) translateY(-3px); }
   .art img { width: 100%; height: auto; display: block; border-radius: 4.75% / 3.5%; box-shadow: 0 18px 40px rgb(0 0 0 / .22), 0 2px 6px rgb(0 0 0 / .15); }
-  @media (max-width: 1100px) {
-    .hero { grid-template-columns: minmax(160px, 220px) minmax(0, 1fr); }
-    .hero > div:first-child { grid-column: 1 / -1; }
-  }
-  @media (max-width: 560px) {
+  @media (max-width: 900px) { .hero .figures { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 640px) {
     .hero { grid-template-columns: 1fr; }
-    .art { max-width: 200px; margin: 0 auto; }
+    .art { max-width: 180px; margin: 0 auto; }
   }
   .lede { font-size: 18px; max-width: 60ch; color: var(--muted); }
   .actions { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }

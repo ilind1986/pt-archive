@@ -38,7 +38,7 @@
   {
    "player": "Michael Pustilnik",
    "placing": 1,
-   "archetype": null,
+   "archetype": "Pro Tour Los Angeles 2001: Blue/White/Black",
    "format": "Limited",
    "title": "Pro Tour Los Angeles 2001: Blue/White/Black",
    "main": [
@@ -220,12 +220,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 12,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "michael-pustilnik"
   },
   {
    "player": "Kamiel Cornelissen",
    "placing": 2,
-   "archetype": null,
+   "archetype": "Pro Tour Los Angeles 2001: Red/Green splash White",
    "format": "Limited",
    "title": "Pro Tour Los Angeles 2001: Red/Green splash White",
    "main": [
@@ -397,12 +400,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 12,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "kamiel-cornelissen"
   },
   {
    "player": "Benedikt Klauser",
    "placing": 3,
-   "archetype": null,
+   "archetype": "Pro Tour Los Angeles 2001: Green/White splash Red",
    "format": "Limited",
    "title": "Pro Tour Los Angeles 2001: Green/White splash Red",
    "main": [
@@ -589,12 +595,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 13,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "benedikt-klauser"
   },
   {
    "player": "Jon Finkel",
    "placing": 4,
-   "archetype": null,
+   "archetype": "Pro Tour Los Angeles 2001: Red/Black Beatdown",
    "format": "Limited",
    "title": "Pro Tour Los Angeles 2001: Red/Black Beatdown",
    "main": [
@@ -751,12 +760,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 7,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "jon-finkel"
   },
   {
    "player": "Kyle Rose",
    "placing": 5,
-   "archetype": null,
+   "archetype": "Pro Tour Los Angeles 2001: Red/Black Beatdown",
    "format": "Limited",
    "title": "Pro Tour Los Angeles 2001: Red/Black Beatdown",
    "main": [
@@ -908,12 +920,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 5,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "kyle-rose"
   },
   {
    "player": "Michael Gurney",
    "placing": 6,
-   "archetype": null,
+   "archetype": "Pro Tour Los Angeles 2001: Red/Black Beatdown",
    "format": "Limited",
    "title": "Pro Tour Los Angeles 2001: Red/Black Beatdown",
    "main": [
@@ -1055,12 +1070,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 1,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "michael-gurney"
   },
   {
    "player": "Erno Ekebom",
    "placing": 7,
-   "archetype": null,
+   "archetype": "Pro Tour Los Angeles 2001: Black/Blue",
    "format": "Limited",
    "title": "Pro Tour Los Angeles 2001: Black/Blue",
    "main": [
@@ -1202,12 +1220,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 10,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "erno-ekebom"
   },
   {
    "player": "Lawrence Creech",
    "placing": 8,
-   "archetype": null,
+   "archetype": "Pro Tour Los Angeles 2001: Blue/White/Green",
    "format": "Limited",
    "title": "Pro Tour Los Angeles 2001: Blue/White/Green",
    "main": [
@@ -1399,7 +1420,10 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 12,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "lawrence-creech"
   }
  ],
  "unmatched_decks": [],

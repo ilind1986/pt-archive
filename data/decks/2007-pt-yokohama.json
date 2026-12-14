@@ -210,7 +210,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "guillaume-wafo-tapa"
   },
   {
    "player": "Kazuya Mitamura",
@@ -357,7 +360,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "kazuya-mitamura"
   },
   {
    "player": "Mark Herberholz",
@@ -549,7 +555,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "mark-herberholz"
   },
   {
    "player": "Tomoharu Saito",
@@ -651,7 +660,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "tomoharu-saito"
   },
   {
    "player": "Paulo Carvalho",
@@ -773,7 +785,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "paulo-carvalho"
   },
   {
    "player": "Raphaël Lévy",
@@ -885,7 +900,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "raphael-levy"
   },
   {
    "player": "Masashi Oiso",
@@ -1007,7 +1025,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "masashi-oiso"
   },
   {
    "player": "Sebastian Thaler",
@@ -1154,7 +1175,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "sebastian-thaler"
   }
  ],
  "unmatched_decks": [],

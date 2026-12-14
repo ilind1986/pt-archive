@@ -34,7 +34,1463 @@
    "player": "Nathan Steuer"
   }
  ],
- "decks": [],
+ "decks": [
+  {
+   "player": "Jim Davis",
+   "placing": 1,
+   "archetype": "Rakdos Control",
+   "format": "Standard",
+   "title": "Pro Tour March of the Machine: Rakdos Control",
+   "main": [
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "ebbd5b9c-07ff-4b42-81c2-ba09539f3a42",
+     "Breach the Multiverse"
+    ],
+    [
+     2,
+     "53231b31-fb3c-4b30-bfe9-0ee8e754247b",
+     "Chandra, Hope's Beacon"
+    ],
+    [
+     3,
+     "f9ee4c80-20fb-4322-be02-1c78d37d7a99",
+     "Invoke Despair"
+    ],
+    [
+     3,
+     "a5cbd257-c836-493e-bb1a-76242619dea2",
+     "Big Score"
+    ],
+    [
+     3,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     3,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     1,
+     "7514e401-7aa1-405d-9f7a-312b4e630cc2",
+     "Etali, Primal Conqueror // Etali, Primal Sickness"
+    ],
+    [
+     2,
+     "0bbd6cad-9b6f-45a6-9f2e-d7b4853586ae",
+     "Graveyard Trespasser // Graveyard Glutton"
+    ],
+    [
+     2,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     4,
+     "419a8ab2-cff6-4811-a559-8791c9bb3d8e",
+     "Bloodtithe Harvester"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     1,
+     "f7e7b78c-c769-4720-8585-1874773eb342",
+     "Ziatora's Proving Ground"
+    ],
+    [
+     1,
+     "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
+     "Sokenzan, Crucible of Defiance"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "5ad94412-6f79-4c5d-bbd4-4ef5779a7b6d",
+     "Blackcleave Cliffs"
+    ],
+    [
+     4,
+     "f5c38c01-4a40-469f-91a0-7479daf4e8e7",
+     "Sulfurous Springs"
+    ],
+    [
+     4,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "57fe941c-a830-4570-afe2-18f93c7a7b84",
+     "Obliterating Bolt"
+    ],
+    [
+     2,
+     "5e414dc2-d0ff-43e5-9aa2-cd9d96de6d89",
+     "Lithomantic Barrage"
+    ],
+    [
+     1,
+     "1e46c709-5278-44f3-9f0e-f71bd9558339",
+     "Soul Transfer"
+    ],
+    [
+     2,
+     "580996d4-db9a-4b57-a0e1-a2dbb524121a",
+     "Razorlash Transmogrant"
+    ],
+    [
+     1,
+     "2b5c62af-af5f-4beb-9688-19604ca46918",
+     "The Cruelty of Gix"
+    ],
+    [
+     1,
+     "9270eb03-4600-40cc-83a5-ea987d5d4978",
+     "Gix's Command"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     1,
+     "7514e401-7aa1-405d-9f7a-312b4e630cc2",
+     "Etali, Primal Conqueror // Etali, Primal Sickness"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=44024&d=524774&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "jim-davis"
+  },
+  {
+   "player": "Pedro Perrini",
+   "placing": 2,
+   "archetype": "Esper Raffine",
+   "format": "Standard",
+   "title": "Pro Tour March of the Machine: Esper Raffine",
+   "main": [
+    [
+     4,
+     "9307f7e9-bcd9-41f9-88f8-0fb9700a6b12",
+     "Raffine, Scheming Seer"
+    ],
+    [
+     4,
+     "9b7f1d05-707c-4ed3-9f0e-8ced1232c2ee",
+     "Thalia, Guardian of Thraben"
+    ],
+    [
+     2,
+     "cf5bd3a4-3899-4c25-ad1f-f1778c1d9c60",
+     "Rona, Herald of Invasion // Rona, Tolarian Obliterator"
+    ],
+    [
+     3,
+     "38515f89-348b-4cf3-b7bd-1f6fe4ce2fba",
+     "Adeline, Resplendent Cathar"
+    ],
+    [
+     4,
+     "20053847-6623-493c-8cdb-a69cda3b1577",
+     "Skrelv, Defector Mite"
+    ],
+    [
+     1,
+     "697ac261-263b-4879-bf45-6d10d23312ae",
+     "Ao, the Dawn Sky"
+    ],
+    [
+     4,
+     "45802eb2-6848-416c-95e0-c1c1ea0620d0",
+     "Dennick, Pious Apprentice // Dennick, Pious Apparition"
+    ],
+    [
+     4,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     1,
+     "b3d81980-76f2-44e2-b1c9-01e30c726312",
+     "Loran of the Third Path"
+    ],
+    [
+     2,
+     "3d038f7c-95fa-4b71-8f74-b9b4dd45cde0",
+     "Ertai Resurrected"
+    ],
+    [
+     3,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "9e7a240d-dc33-47ac-9f17-77fab4c1c340",
+     "Seachrome Coast"
+    ],
+    [
+     3,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     3,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     3,
+     "c854ecb0-cc60-4c48-a9aa-7f2348a7a8c6",
+     "Shattered Sanctum"
+    ],
+    [
+     1,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     3,
+     "a2b48695-f7d7-42ce-a8a0-2a723428542a",
+     "Darkslick Shores"
+    ],
+    [
+     2,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "33de01e9-ce5a-42d4-afcb-343cd54a6d80",
+     "Caves of Koilos"
+    ],
+    [
+     4,
+     "9c58d241-4d9f-4b46-b8ee-f4587f9acfd6",
+     "Plaza of Heroes"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b3d81980-76f2-44e2-b1c9-01e30c726312",
+     "Loran of the Third Path"
+    ],
+    [
+     3,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     1,
+     "b75e667a-1ceb-445a-acf4-ae1fd2dae9e7",
+     "Destroy Evil"
+    ],
+    [
+     3,
+     "b9a62c6b-5848-44b1-932b-8d5de2560976",
+     "Surge of Salvation"
+    ],
+    [
+     1,
+     "9270eb03-4600-40cc-83a5-ea987d5d4978",
+     "Gix's Command"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "86c32a56-3272-4738-b0b3-a8aa49a17ce4",
+     "Invasion of Gobakhan // Lightshield Array"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=44024&d=524768&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "pedro-perrini"
+  },
+  {
+   "player": "Javier Domínguez",
+   "placing": 3,
+   "archetype": "Rakdos Control",
+   "format": "Standard",
+   "title": "Pro Tour March of the Machine: Rakdos Control",
+   "main": [
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "4669926b-93f9-4d80-aee3-492fbf8e0a0a",
+     "Light Up the Night"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "53231b31-fb3c-4b30-bfe9-0ee8e754247b",
+     "Chandra, Hope's Beacon"
+    ],
+    [
+     3,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     4,
+     "f9ee4c80-20fb-4322-be02-1c78d37d7a99",
+     "Invoke Despair"
+    ],
+    [
+     4,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     4,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     2,
+     "0bbd6cad-9b6f-45a6-9f2e-d7b4853586ae",
+     "Graveyard Trespasser // Graveyard Glutton"
+    ],
+    [
+     3,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     4,
+     "419a8ab2-cff6-4811-a559-8791c9bb3d8e",
+     "Bloodtithe Harvester"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
+     "Sokenzan, Crucible of Defiance"
+    ],
+    [
+     4,
+     "f5c38c01-4a40-469f-91a0-7479daf4e8e7",
+     "Sulfurous Springs"
+    ],
+    [
+     4,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     4,
+     "5ad94412-6f79-4c5d-bbd4-4ef5779a7b6d",
+     "Blackcleave Cliffs"
+    ],
+    [
+     10,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "706833f7-af50-45bf-8f1d-d3a5a31cf2c8",
+     "Glistening Deluge"
+    ],
+    [
+     2,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     1,
+     "1bde8eaa-9beb-4529-b540-5e0155c09713",
+     "Rotten Reunion"
+    ],
+    [
+     2,
+     "580996d4-db9a-4b57-a0e1-a2dbb524121a",
+     "Razorlash Transmogrant"
+    ],
+    [
+     1,
+     "1e46c709-5278-44f3-9f0e-f71bd9558339",
+     "Soul Transfer"
+    ],
+    [
+     2,
+     "5e414dc2-d0ff-43e5-9aa2-cd9d96de6d89",
+     "Lithomantic Barrage"
+    ],
+    [
+     1,
+     "57fe941c-a830-4570-afe2-18f93c7a7b84",
+     "Obliterating Bolt"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=44024&d=524759&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "javier-dominguez"
+  },
+  {
+   "player": "Charalampos Kikidis",
+   "placing": 4,
+   "archetype": "Grixis Control",
+   "format": "Standard",
+   "title": "Pro Tour March of the Machine: Grixis Control",
+   "main": [
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     2,
+     "5f12f665-f083-48ae-b61a-541051c996ec",
+     "Make Disappear"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     3,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     3,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     3,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     1,
+     "580996d4-db9a-4b57-a0e1-a2dbb524121a",
+     "Razorlash Transmogrant"
+    ],
+    [
+     1,
+     "3d038f7c-95fa-4b71-8f74-b9b4dd45cde0",
+     "Ertai Resurrected"
+    ],
+    [
+     1,
+     "e469bb22-57f1-4555-b3c0-9ea108e6cc12",
+     "Bladecoil Serpent"
+    ],
+    [
+     2,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     4,
+     "bd3cdd9b-aa67-4bf5-80c8-53574d2c221e",
+     "Corpse Appraiser"
+    ],
+    [
+     4,
+     "419a8ab2-cff6-4811-a559-8791c9bb3d8e",
+     "Bloodtithe Harvester"
+    ],
+    [
+     1,
+     "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
+     "Sokenzan, Crucible of Defiance"
+    ],
+    [
+     1,
+     "5f42b67f-87fd-4f98-a0e8-0c8313f4bbc8",
+     "Shipwreck Marsh"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     1,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     2,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     2,
+     "f5c38c01-4a40-469f-91a0-7479daf4e8e7",
+     "Sulfurous Springs"
+    ],
+    [
+     2,
+     "4722105b-0085-4bb8-bca1-9de0d3eb5600",
+     "Stormcarved Coast"
+    ],
+    [
+     4,
+     "a2b48695-f7d7-42ce-a8a0-2a723428542a",
+     "Darkslick Shores"
+    ],
+    [
+     4,
+     "5ad94412-6f79-4c5d-bbd4-4ef5779a7b6d",
+     "Blackcleave Cliffs"
+    ],
+    [
+     4,
+     "8291543f-d086-48aa-b2b7-5481ca8c9198",
+     "Xander's Lounge"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "c640654c-487e-4a2c-aced-126ed835b78f",
+     "Unlicensed Hearse"
+    ],
+    [
+     1,
+     "68cf7415-b434-4284-89b4-c7d44a003eb8",
+     "Saheeli, Filigree Master"
+    ],
+    [
+     2,
+     "706833f7-af50-45bf-8f1d-d3a5a31cf2c8",
+     "Glistening Deluge"
+    ],
+    [
+     2,
+     "5e414dc2-d0ff-43e5-9aa2-cd9d96de6d89",
+     "Lithomantic Barrage"
+    ],
+    [
+     1,
+     "fe7bf8ca-88ae-4c6d-8d71-ef170a87c0d0",
+     "Brotherhood's End"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     2,
+     "580996d4-db9a-4b57-a0e1-a2dbb524121a",
+     "Razorlash Transmogrant"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=44024&d=524760&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "charalampos-kikidis"
+  },
+  {
+   "player": "Simon Nielsen",
+   "placing": 5,
+   "archetype": "Rakdos Control",
+   "format": "Standard",
+   "title": "Pro Tour March of the Machine: Rakdos Control",
+   "main": [
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "53231b31-fb3c-4b30-bfe9-0ee8e754247b",
+     "Chandra, Hope's Beacon"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "4669926b-93f9-4d80-aee3-492fbf8e0a0a",
+     "Light Up the Night"
+    ],
+    [
+     3,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     3,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     3,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     4,
+     "f9ee4c80-20fb-4322-be02-1c78d37d7a99",
+     "Invoke Despair"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     3,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     3,
+     "0bbd6cad-9b6f-45a6-9f2e-d7b4853586ae",
+     "Graveyard Trespasser // Graveyard Glutton"
+    ],
+    [
+     4,
+     "419a8ab2-cff6-4811-a559-8791c9bb3d8e",
+     "Bloodtithe Harvester"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     2,
+     "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
+     "Sokenzan, Crucible of Defiance"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "f5c38c01-4a40-469f-91a0-7479daf4e8e7",
+     "Sulfurous Springs"
+    ],
+    [
+     4,
+     "5ad94412-6f79-4c5d-bbd4-4ef5779a7b6d",
+     "Blackcleave Cliffs"
+    ],
+    [
+     4,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "1e46c709-5278-44f3-9f0e-f71bd9558339",
+     "Soul Transfer"
+    ],
+    [
+     1,
+     "57fe941c-a830-4570-afe2-18f93c7a7b84",
+     "Obliterating Bolt"
+    ],
+    [
+     2,
+     "706833f7-af50-45bf-8f1d-d3a5a31cf2c8",
+     "Glistening Deluge"
+    ],
+    [
+     1,
+     "580996d4-db9a-4b57-a0e1-a2dbb524121a",
+     "Razorlash Transmogrant"
+    ],
+    [
+     1,
+     "1bde8eaa-9beb-4529-b540-5e0155c09713",
+     "Rotten Reunion"
+    ],
+    [
+     2,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     2,
+     "5e414dc2-d0ff-43e5-9aa2-cd9d96de6d89",
+     "Lithomantic Barrage"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     1,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=44024&d=524763&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "simon-nielsen"
+  },
+  {
+   "player": "Fabian Klein",
+   "placing": 6,
+   "archetype": "5cc",
+   "format": "Standard",
+   "title": "Pro Tour March of the Machine: 5cc",
+   "main": [
+    [
+     1,
+     "4eb813fd-2d5a-4b02-8193-662681ef4e7d",
+     "Farewell"
+    ],
+    [
+     1,
+     "53231b31-fb3c-4b30-bfe9-0ee8e754247b",
+     "Chandra, Hope's Beacon"
+    ],
+    [
+     2,
+     "00cd3bf9-0dd6-4ec0-a841-1839a71604ab",
+     "Courier's Briefcase"
+    ],
+    [
+     2,
+     "d305d2dd-578c-4964-a7c2-26490bb2ef2e",
+     "Unleash the Inferno"
+    ],
+    [
+     2,
+     "2b5c62af-af5f-4beb-9688-19604ca46918",
+     "The Cruelty of Gix"
+    ],
+    [
+     3,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     3,
+     "dfdc0eab-309b-4441-a94c-930c6dde4c48",
+     "Herd Migration"
+    ],
+    [
+     3,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     4,
+     "c4d7a200-7401-4c9a-a7cf-6c98fa8eb61a",
+     "Drag to the Bottom"
+    ],
+    [
+     4,
+     "b49642f6-20bd-468d-9dac-e578f9ac3091",
+     "Leyline Binding"
+    ],
+    [
+     3,
+     "abbcb153-0763-44c6-964f-b4ff0eb64257",
+     "Atraxa, Grand Unifier"
+    ],
+    [
+     3,
+     "1b6da140-0d91-4fae-a3ee-33e6808acf34",
+     "Contagious Vorrac"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "8291543f-d086-48aa-b2b7-5481ca8c9198",
+     "Xander's Lounge"
+    ],
+    [
+     1,
+     "6b75b94e-83b7-457e-ac41-7ca90b5a59aa",
+     "Battlefield Forge"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     2,
+     "c854ecb0-cc60-4c48-a9aa-7f2348a7a8c6",
+     "Shattered Sanctum"
+    ],
+    [
+     2,
+     "3123ec89-8e95-4761-ba17-747ec667509f",
+     "Spara's Headquarters"
+    ],
+    [
+     2,
+     "6e9ef5ef-6aed-4d3e-a59b-9e3dc8740b1b",
+     "Raffine's Tower"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "f5896356-5744-4f7e-a4e5-1cc36dde5958",
+     "Jetmir's Garden"
+    ],
+    [
+     3,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     4,
+     "f7e7b78c-c769-4720-8585-1874773eb342",
+     "Ziatora's Proving Ground"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3a82e724-28f6-430f-a474-ab4276197963",
+     "Vampires' Vengeance"
+    ],
+    [
+     3,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     1,
+     "c640654c-487e-4a2c-aced-126ed835b78f",
+     "Unlicensed Hearse"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "5e414dc2-d0ff-43e5-9aa2-cd9d96de6d89",
+     "Lithomantic Barrage"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     1,
+     "9260ae3d-59bf-4e46-a13e-930754c3f0d2",
+     "Kaya, Intangible Slayer"
+    ],
+    [
+     1,
+     "022e97af-2a3a-4e13-9b6b-d34fcc8cf168",
+     "Archangel of Wrath"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=44024&d=524833&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "fabian-klein"
+  },
+  {
+   "player": "Karl Sarap",
+   "placing": 7,
+   "archetype": "Rakdos Control",
+   "format": "Standard",
+   "title": "Pro Tour March of the Machine: Rakdos Control",
+   "main": [
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "4669926b-93f9-4d80-aee3-492fbf8e0a0a",
+     "Light Up the Night"
+    ],
+    [
+     1,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "53231b31-fb3c-4b30-bfe9-0ee8e754247b",
+     "Chandra, Hope's Beacon"
+    ],
+    [
+     3,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     3,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     4,
+     "f9ee4c80-20fb-4322-be02-1c78d37d7a99",
+     "Invoke Despair"
+    ],
+    [
+     4,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     1,
+     "580996d4-db9a-4b57-a0e1-a2dbb524121a",
+     "Razorlash Transmogrant"
+    ],
+    [
+     2,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     2,
+     "0bbd6cad-9b6f-45a6-9f2e-d7b4853586ae",
+     "Graveyard Trespasser // Graveyard Glutton"
+    ],
+    [
+     4,
+     "419a8ab2-cff6-4811-a559-8791c9bb3d8e",
+     "Bloodtithe Harvester"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
+     "Sokenzan, Crucible of Defiance"
+    ],
+    [
+     4,
+     "5ad94412-6f79-4c5d-bbd4-4ef5779a7b6d",
+     "Blackcleave Cliffs"
+    ],
+    [
+     4,
+     "f5c38c01-4a40-469f-91a0-7479daf4e8e7",
+     "Sulfurous Springs"
+    ],
+    [
+     4,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     10,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "1bde8eaa-9beb-4529-b540-5e0155c09713",
+     "Rotten Reunion"
+    ],
+    [
+     1,
+     "1e46c709-5278-44f3-9f0e-f71bd9558339",
+     "Soul Transfer"
+    ],
+    [
+     2,
+     "706833f7-af50-45bf-8f1d-d3a5a31cf2c8",
+     "Glistening Deluge"
+    ],
+    [
+     1,
+     "8c308ebf-df5e-4f47-9b97-5c31944fe91c",
+     "Dreams of Steel and Oil"
+    ],
+    [
+     2,
+     "5e414dc2-d0ff-43e5-9aa2-cd9d96de6d89",
+     "Lithomantic Barrage"
+    ],
+    [
+     1,
+     "57fe941c-a830-4570-afe2-18f93c7a7b84",
+     "Obliterating Bolt"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     1,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     1,
+     "580996d4-db9a-4b57-a0e1-a2dbb524121a",
+     "Razorlash Transmogrant"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=44024&d=524761&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "karl-sarap"
+  },
+  {
+   "player": "Nathan Steuer",
+   "placing": 8,
+   "archetype": "Rakdos Control",
+   "format": "Standard",
+   "title": "Pro Tour March of the Machine: Rakdos Control",
+   "main": [
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "4669926b-93f9-4d80-aee3-492fbf8e0a0a",
+     "Light Up the Night"
+    ],
+    [
+     2,
+     "53231b31-fb3c-4b30-bfe9-0ee8e754247b",
+     "Chandra, Hope's Beacon"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     3,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     4,
+     "f9ee4c80-20fb-4322-be02-1c78d37d7a99",
+     "Invoke Despair"
+    ],
+    [
+     4,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     4,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     2,
+     "0bbd6cad-9b6f-45a6-9f2e-d7b4853586ae",
+     "Graveyard Trespasser // Graveyard Glutton"
+    ],
+    [
+     3,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     4,
+     "419a8ab2-cff6-4811-a559-8791c9bb3d8e",
+     "Bloodtithe Harvester"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     2,
+     "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
+     "Sokenzan, Crucible of Defiance"
+    ],
+    [
+     4,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     4,
+     "5ad94412-6f79-4c5d-bbd4-4ef5779a7b6d",
+     "Blackcleave Cliffs"
+    ],
+    [
+     4,
+     "f5c38c01-4a40-469f-91a0-7479daf4e8e7",
+     "Sulfurous Springs"
+    ],
+    [
+     10,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "1e46c709-5278-44f3-9f0e-f71bd9558339",
+     "Soul Transfer"
+    ],
+    [
+     1,
+     "57fe941c-a830-4570-afe2-18f93c7a7b84",
+     "Obliterating Bolt"
+    ],
+    [
+     2,
+     "706833f7-af50-45bf-8f1d-d3a5a31cf2c8",
+     "Glistening Deluge"
+    ],
+    [
+     2,
+     "580996d4-db9a-4b57-a0e1-a2dbb524121a",
+     "Razorlash Transmogrant"
+    ],
+    [
+     2,
+     "5e414dc2-d0ff-43e5-9aa2-cd9d96de6d89",
+     "Lithomantic Barrage"
+    ],
+    [
+     1,
+     "1bde8eaa-9beb-4529-b540-5e0155c09713",
+     "Rotten Reunion"
+    ],
+    [
+     2,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=44024&d=524758&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "nathan-steuer"
+  }
+ ],
  "unmatched_decks": [],
  "unresolved": [],
  "fuzzy": {}

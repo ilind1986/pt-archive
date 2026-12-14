@@ -38,7 +38,7 @@
   {
    "player": "Mike Hron",
    "placing": 1,
-   "archetype": null,
+   "archetype": "Pro Tour Geneva 2007: Black / Green / Splash Red",
    "format": "Limited",
    "title": "Pro Tour Geneva 2007: Black / Green / Splash Red",
    "main": [
@@ -275,12 +275,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "mike-hron"
   },
   {
    "player": "Takuya Osawa",
    "placing": 2,
-   "archetype": null,
+   "archetype": "Pro Tour Geneva 2007: Blue / Black",
    "format": "Limited",
    "title": "Pro Tour Geneva 2007: Blue / Black",
    "main": [
@@ -502,12 +505,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "takuya-osawa"
   },
   {
    "player": "Kenji Tsumura",
    "placing": 3,
-   "archetype": null,
+   "archetype": "Pro Tour Geneva 2007: Red / Green / Splash White",
    "format": "Limited",
    "title": "Pro Tour Geneva 2007: Red / Green / Splash White",
    "main": [
@@ -744,12 +750,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 23,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "kenji-tsumura"
   },
   {
    "player": "Shingou Kurihara",
    "placing": 4,
-   "archetype": null,
+   "archetype": "Pro Tour Geneva 2007: White / Blue",
    "format": "Limited",
    "title": "Pro Tour Geneva 2007: White / Blue",
    "main": [
@@ -971,12 +980,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "shingou-kurihara"
   },
   {
    "player": "Marijn Lybaert",
    "placing": 5,
-   "archetype": null,
+   "archetype": "Pro Tour Geneva 2007: Red / Black",
    "format": "Limited",
    "title": "Pro Tour Geneva 2007: Red / Black",
    "main": [
@@ -1203,12 +1215,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "marijn-lybaert"
   },
   {
    "player": "Jim Herold",
    "placing": 6,
-   "archetype": null,
+   "archetype": "Pro Tour Geneva 2007: Blue / Red",
    "format": "Limited",
    "title": "Pro Tour Geneva 2007: Blue / Red",
    "main": [
@@ -1445,12 +1460,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "jim-herold"
   },
   {
    "player": "Willy Edel",
    "placing": 7,
-   "archetype": null,
+   "archetype": "Pro Tour Geneva 2007: Green / Blue / Splash White",
    "format": "Limited",
    "title": "Pro Tour Geneva 2007: Green / Blue / Splash White",
    "main": [
@@ -1692,12 +1710,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "willy-edel"
   },
   {
    "player": "Ervin Tormos",
    "placing": 8,
-   "archetype": null,
+   "archetype": "Pro Tour Geneva 2007: White / Blue",
    "format": "Limited",
    "title": "Pro Tour Geneva 2007: White / Blue",
    "main": [
@@ -1904,7 +1925,10 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "ervin-tormos"
   }
  ],
  "unmatched_decks": [],

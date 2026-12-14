@@ -38,7 +38,7 @@
   {
    "player": "Takuya Osawa",
    "placing": 1,
-   "archetype": null,
+   "archetype": "Pro Tour Prague 2006: Red / Green / Splash Black",
    "format": "Limited",
    "title": "Pro Tour Prague 2006: Red / Green / Splash Black",
    "main": [
@@ -235,12 +235,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 18,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "takuya-osawa"
   },
   {
    "player": "Aaron Brackmann",
    "placing": 2,
-   "archetype": null,
+   "archetype": "Pro Tour Prague 2006: Green / Blue / Splash Black",
    "format": "Limited",
    "title": "Pro Tour Prague 2006: Green / Blue / Splash Black",
    "main": [
@@ -477,12 +480,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 17,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "aaron-brackmann"
   },
   {
    "player": "Shuhei Nakamura",
    "placing": 3,
-   "archetype": null,
+   "archetype": "Pro Tour Prague 2006: Red / White / Splash Black",
    "format": "Limited",
    "title": "Pro Tour Prague 2006: Red / White / Splash Black",
    "main": [
@@ -709,12 +715,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 18,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "shuhei-nakamura"
   },
   {
    "player": "Christian Hüttenberger",
    "placing": 4,
-   "archetype": null,
+   "archetype": "Pro Tour Prague 2006: White / Black / Multisplash",
    "format": "Limited",
    "title": "Pro Tour Prague 2006: White / Black / Multisplash",
    "main": [
@@ -941,12 +950,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 14,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "christian-huttenberger"
   },
   {
    "player": "Rasmus Sibast",
    "placing": 5,
-   "archetype": null,
+   "archetype": "Pro Tour Prague 2006: Green / Multisplash",
    "format": "Limited",
    "title": "Pro Tour Prague 2006: Green / Multisplash",
    "main": [
@@ -1188,12 +1200,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 17,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "rasmus-sibast"
   },
   {
    "player": "Antonino De Rosa",
    "placing": 6,
-   "archetype": null,
+   "archetype": "Pro Tour Prague 2006: White / Blue / Splash Red",
    "format": "Limited",
    "title": "Pro Tour Prague 2006: White / Blue / Splash Red",
    "main": [
@@ -1405,12 +1420,15 @@
    "source": "MTGTop8",
    "n_main": 41,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "antonino-de-rosa"
   },
   {
    "player": "Joe Crosby",
    "placing": 7,
-   "archetype": null,
+   "archetype": "Pro Tour Prague 2006: White / Blue / Splash Black",
    "format": "Limited",
    "title": "Pro Tour Prague 2006: White / Blue / Splash Black",
    "main": [
@@ -1612,12 +1630,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "joe-crosby"
   },
   {
    "player": "Quentin Martin",
    "placing": 8,
-   "archetype": null,
+   "archetype": "Pro Tour Prague 2006: Red / Black / Splash White",
    "format": "Limited",
    "title": "Pro Tour Prague 2006: Red / Black / Splash White",
    "main": [
@@ -1844,7 +1865,10 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 17,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "quentin-martin"
   }
  ],
  "unmatched_decks": [],

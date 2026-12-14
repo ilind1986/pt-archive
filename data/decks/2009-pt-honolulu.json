@@ -38,7 +38,7 @@
   {
    "player": "Kazuya Mitamura",
    "placing": 1,
-   "archetype": null,
+   "archetype": "Pro Tour Honolulu 2009: Red / Green / Splash Black",
    "format": "Limited",
    "title": "Pro Tour Honolulu 2009: Red / Green / Splash Black",
    "main": [
@@ -260,12 +260,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 19,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "kazuya-mitamura"
   },
   {
    "player": "Michal Hebky",
    "placing": 2,
-   "archetype": null,
+   "archetype": "Pro Tour Honolulu 2009: Green / Blue / White",
    "format": "Limited",
    "title": "Pro Tour Honolulu 2009: Green / Blue / White",
    "main": [
@@ -487,12 +490,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 16,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "michal-hebky"
   },
   {
    "player": "Paul Rietzl",
    "placing": 3,
-   "archetype": null,
+   "archetype": "Pro Tour Honolulu 2009: Green / Red / Black",
    "format": "Limited",
    "title": "Pro Tour Honolulu 2009: Green / Red / Black",
    "main": [
@@ -719,12 +725,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 17,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "paul-rietzl"
   },
   {
    "player": "Conley Woods",
    "placing": 4,
-   "archetype": null,
+   "archetype": "Pro Tour Honolulu 2009: Red / Blue / Black / Multisplash",
    "format": "Limited",
    "title": "Pro Tour Honolulu 2009: Red / Blue / Black / Multisplash",
    "main": [
@@ -951,12 +960,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 17,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "conley-woods"
   },
   {
    "player": "Christophe Gregoir",
    "placing": 5,
-   "archetype": null,
+   "archetype": "Pro Tour Honolulu 2009: Black / Red",
    "format": "Limited",
    "title": "Pro Tour Honolulu 2009: Black / Red",
    "main": [
@@ -1178,12 +1190,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 18,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "christophe-gregoir"
   },
   {
    "player": "Zac Hill",
    "placing": 6,
-   "archetype": null,
+   "archetype": "Pro Tour Honolulu 2009: Blue / Black / Multisplash",
    "format": "Limited",
    "title": "Pro Tour Honolulu 2009: Blue / Black / Multisplash",
    "main": [
@@ -1410,12 +1425,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 18,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "zac-hill"
   },
   {
    "player": "Brian Kibler",
    "placing": 7,
-   "archetype": null,
+   "archetype": "Pro Tour Honolulu 2009: White / Blue / Splash Black",
    "format": "Limited",
    "title": "Pro Tour Honolulu 2009: White / Blue / Splash Black",
    "main": [
@@ -1627,12 +1645,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 17,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "brian-kibler"
   },
   {
    "player": "Tom Ross",
    "placing": 8,
-   "archetype": null,
+   "archetype": "Pro Tour Honolulu 2009: Green / White / Splash Red",
    "format": "Limited",
    "title": "Pro Tour Honolulu 2009: Green / White / Splash Red",
    "main": [
@@ -1859,7 +1880,10 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 17,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "tom-ross"
   }
  ],
  "unmatched_decks": [],

@@ -198,7 +198,10 @@
    "source_url": "https://mtg.wiki/page/2001_Pro_Tour_Tokyo/Decks#Zvi_Mowshowitz_and_Brian_Selden",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "zvi-mowshowitz"
   },
   {
    "player": "Tsuyoshi Fujita",
@@ -319,7 +322,10 @@
    "source_url": "https://mtg.wiki/page/2001_Pro_Tour_Tokyo/Decks#Tsuyoshi_Fujita",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "tsuyoshi-fujita"
   },
   {
    "player": "Lucas Hager",
@@ -435,7 +441,10 @@
    "source_url": "https://mtg.wiki/page/2001_Pro_Tour_Tokyo/Decks#Lucas_Hager",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "lucas-hager"
   },
   {
    "player": "Chris Benafel",
@@ -601,7 +610,10 @@
    "source_url": "https://mtg.wiki/page/2001_Pro_Tour_Tokyo/Decks#Philip_Freneau,_Chris_Benafel,_Gabriel_Wilson,_and_Justin_Rider",
    "n_main": 60,
    "n_side": 45,
-   "fidelity": "partial"
+   "fidelity": "partial",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "chris-benafel"
   },
   {
    "player": "Ryan Fuller",
@@ -717,7 +729,10 @@
    "source_url": "https://mtg.wiki/page/2001_Pro_Tour_Tokyo/Decks#Ryan_Fuller,_Kamiel_Cornelissen_and_Joost_Vollebregt",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "ryan-fuller"
   },
   {
    "player": "Philip Freneau",
@@ -883,7 +898,10 @@
    "source_url": "https://mtg.wiki/page/2001_Pro_Tour_Tokyo/Decks#Philip_Freneau,_Chris_Benafel,_Gabriel_Wilson,_and_Justin_Rider",
    "n_main": 60,
    "n_side": 45,
-   "fidelity": "partial"
+   "fidelity": "partial",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "philip-freneau"
   },
   {
    "player": "David Williams",
@@ -1009,7 +1027,10 @@
    "source_url": "https://mtg.wiki/page/2001_Pro_Tour_Tokyo/Decks#David_Williams",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "david-williams"
   },
   {
    "player": "Frederico Bastos",
@@ -1145,7 +1166,10 @@
    "source_url": "https://mtg.wiki/page/2001_Pro_Tour_Tokyo/Decks#Frederico_Bastos",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "frederico-bastos"
   }
  ],
  "unmatched_decks": [

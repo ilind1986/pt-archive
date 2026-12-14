@@ -34,7 +34,668 @@
    "player": "Christian Hauck"
   }
  ],
- "decks": [],
+ "decks": [
+  {
+   "player": "Arnaud Hocquemiller",
+   "placing": 1,
+   "archetype": "UW Control",
+   "format": "Modern",
+   "title": "Mythic Championship IV Barcelona: UW Control",
+   "main": [
+    [
+     3,
+     "7f77a84e-5a4b-4834-aefa-3cecc175ae8e",
+     "Jace, the Mind Sculptor"
+    ],
+    [
+     3,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     2,
+     "f2f165b6-ef0a-42ad-9352-ba68be8248b0",
+     "Teferi, Hero of Dominaria"
+    ],
+    [
+     1,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     3,
+     "2bb2eda7-3b38-4c56-870f-c3218a1056f5",
+     "Snapcaster Mage"
+    ],
+    [
+     1,
+     "efc12fda-054b-466a-a863-06cf54878172",
+     "Oust"
+    ],
+    [
+     1,
+     "64f4f0ed-e924-459e-86a4-8202fae6ef3e",
+     "Timely Reinforcements"
+    ],
+    [
+     1,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     1,
+     "56956afd-db53-4542-816b-490c8b0bbcf7",
+     "Serum Visions"
+    ],
+    [
+     2,
+     "0230de18-8d15-4cfa-9d42-7ccddd9f9570",
+     "Supreme Verdict"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     2,
+     "a3e51a35-09df-4189-b131-08a21e6a557d",
+     "Cryptic Command"
+    ],
+    [
+     3,
+     "ac2173f9-f223-440a-9231-fd98762bdc6f",
+     "Force of Negation"
+    ],
+    [
+     2,
+     "b2da7acb-d80c-414c-9f7d-753a5d6ccad9",
+     "Logic Knot"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     1,
+     "38877c68-b69b-4ee1-8e8f-5137a184a8f7",
+     "Spell Snare"
+    ],
+    [
+     1,
+     "0a0b376d-7824-4ba5-8bc9-bc0be12800c5",
+     "Detention Sphere"
+    ],
+    [
+     3,
+     "876ac6f6-74de-4666-84c6-83d81f054723",
+     "Celestial Colonnade"
+    ],
+    [
+     4,
+     "f825c98f-a327-440b-8c0d-ebe02e23bfb7",
+     "Field of Ruin"
+    ],
+    [
+     4,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
+    ],
+    [
+     2,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     2,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "64f4f0ed-e924-459e-86a4-8202fae6ef3e",
+     "Timely Reinforcements"
+    ],
+    [
+     1,
+     "ac2173f9-f223-440a-9231-fd98762bdc6f",
+     "Force of Negation"
+    ],
+    [
+     2,
+     "ec1f6188-2516-46ac-8a03-7b7285b23a62",
+     "Celestial Purge"
+    ],
+    [
+     1,
+     "6aa5aa3d-fb46-47e5-bcf1-51a28e0f9974",
+     "Ceremonious Rejection"
+    ],
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     3,
+     "3979067a-9c68-443d-a85f-d9f07be880b9",
+     "Monastery Mentor"
+    ],
+    [
+     4,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     1,
+     "244d4807-0802-41bc-9460-55ac38a28a72",
+     "Vendilion Clique"
+    ],
+    [
+     1,
+     "499a4715-6776-461b-bee4-22ed172d455e",
+     "Winds of Abandon"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=22610&d=354143&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "arnaud-hocquemiller"
+  },
+  {
+   "player": "Bernardo Santos",
+   "placing": 2,
+   "archetype": "Dredge",
+   "format": "Modern",
+   "title": "Mythic Championship IV Barcelona: Dredge",
+   "main": [
+    [
+     4,
+     "e97f9c2b-b41e-4f36-9245-77c0ac125647",
+     "Bloodghast"
+    ],
+    [
+     4,
+     "a1cc5e37-b09a-4b7f-afd5-77c1c35aa425",
+     "Carrion Feeder"
+    ],
+    [
+     4,
+     "09ff28b1-b6c9-48e6-b12e-2f0e644f709f",
+     "Gravecrawler"
+    ],
+    [
+     4,
+     "7fd61a18-6e4f-40c5-aa00-3d101ec1ec82",
+     "Stitcher's Supplier"
+    ],
+    [
+     3,
+     "a9a1d92d-150b-48e1-b41b-dd746b7c1626",
+     "Insolent Neonate"
+    ],
+    [
+     4,
+     "ead4c01a-e2ae-49c9-95d9-651d81005907",
+     "Satyr Wayfinder"
+    ],
+    [
+     4,
+     "7ed52301-81ea-4e7f-b985-cfab0593cae4",
+     "Vengevine"
+    ],
+    [
+     4,
+     "97acd977-164d-49d5-b3a1-72e0d75c9016",
+     "Hogaak, Arisen Necropolis"
+    ],
+    [
+     4,
+     "3d6fa57a-aa53-4b5c-b8af-a7612c823117",
+     "Faithless Looting"
+    ],
+    [
+     2,
+     "81b90905-fbc0-426a-a084-c3300533abb4",
+     "Lightning Axe"
+    ],
+    [
+     2,
+     "ac10d218-f9a6-4058-9cda-a15ca1b0b7b5",
+     "Assassin's Trophy"
+    ],
+    [
+     2,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     3,
+     "5ad94412-6f79-4c5d-bbd4-4ef5779a7b6d",
+     "Blackcleave Cliffs"
+    ],
+    [
+     2,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     4,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     2,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     1,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "ac10d218-f9a6-4058-9cda-a15ca1b0b7b5",
+     "Assassin's Trophy"
+    ],
+    [
+     2,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     2,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     2,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     1,
+     "5f627e45-deee-4a4f-8128-57b0d8ebc553",
+     "Force of Vigor"
+    ],
+    [
+     3,
+     "acdbaa99-18c9-4aa1-8797-69837ca7d8f5",
+     "Rotting Regisaur"
+    ],
+    [
+     3,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=22610&d=354152&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "bernardo-santos"
+  },
+  {
+   "player": "Thoralf Severin",
+   "placing": 6,
+   "archetype": "UrzaTron",
+   "format": "Modern",
+   "title": "Mythic Championship IV Barcelona: UrzaTron",
+   "main": [
+    [
+     1,
+     "14693689-d087-43b6-9c3f-63ab0648fc20",
+     "All Is Dust"
+    ],
+    [
+     2,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     3,
+     "2fd61c9f-44d2-48d7-a271-8e4208407cca",
+     "Oblivion Stone"
+    ],
+    [
+     3,
+     "6a9c3401-570c-41cb-a605-75dfa57d6ab7",
+     "Relic of Progenitus"
+    ],
+    [
+     3,
+     "2e03e44a-9fff-4490-859f-b42e89e8563a",
+     "Chromatic Sphere"
+    ],
+    [
+     4,
+     "8fcf50cd-e6d0-4516-850f-d42ee75dcc3a",
+     "Expedition Map"
+    ],
+    [
+     4,
+     "fedbd40b-e3a5-449c-a8a3-b42e9da191a9",
+     "Chromatic Star"
+    ],
+    [
+     4,
+     "0ca233f4-1b7f-4807-ab6e-2b1f5439b3db",
+     "Karn Liberated"
+    ],
+    [
+     4,
+     "ee24bf27-484d-4e1c-998e-6a74e3d3f6c4",
+     "Sylvan Scrying"
+    ],
+    [
+     4,
+     "82f18e7d-5c42-47c4-8e74-3fccc9b7b1f0",
+     "Ancient Stirrings"
+    ],
+    [
+     2,
+     "0bfa4512-e35a-4c93-b324-80ec659f5a97",
+     "Ulamog, the Ceaseless Hunger"
+    ],
+    [
+     3,
+     "4b515bb0-f275-4400-8032-3173b799ab40",
+     "Walking Ballista"
+    ],
+    [
+     4,
+     "d1a60f44-7696-49ee-91fb-cab5b3102962",
+     "Wurmcoil Engine"
+    ],
+    [
+     1,
+     "72cb5dcd-9b24-435c-921a-3766108374c4",
+     "Sanctum of Ugin"
+    ],
+    [
+     1,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     4,
+     "32fbb638-ab14-4e8b-a07a-d4c44e3496f2",
+     "Urza's Tower"
+    ],
+    [
+     4,
+     "e11966cd-2ee3-4df4-b099-abf42dcdf0db",
+     "Urza's Power Plant"
+    ],
+    [
+     4,
+     "33e85a8a-86df-4cdc-a9cc-8cbabe92c3c0",
+     "Urza's Mine"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "c8b9fa02-0a0c-4a87-9a00-3c1c7e2f4bfd",
+     "Warping Wail"
+    ],
+    [
+     1,
+     "002965be-a36f-4a09-9ce0-c6535bca1703",
+     "Veil of Summer"
+    ],
+    [
+     3,
+     "0dd0e91a-d16b-4718-8d11-1a3fcf8e0753",
+     "Thragtusk"
+    ],
+    [
+     1,
+     "7346337e-ac12-4dd2-826d-77ec0013e74f",
+     "Spatial Contortion"
+    ],
+    [
+     2,
+     "6d4e558e-9109-4918-a082-fdcbaffd516b",
+     "Nature's Claim"
+    ],
+    [
+     4,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     1,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     2,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=22610&d=354136&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "thoralf-severin"
+  },
+  {
+   "player": "Christian Hauck",
+   "placing": 8,
+   "archetype": "UrzaTron",
+   "format": "Modern",
+   "title": "Mythic Championship IV Barcelona: UrzaTron",
+   "main": [
+    [
+     4,
+     "0ca233f4-1b7f-4807-ab6e-2b1f5439b3db",
+     "Karn Liberated"
+    ],
+    [
+     2,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     2,
+     "0bfa4512-e35a-4c93-b324-80ec659f5a97",
+     "Ulamog, the Ceaseless Hunger"
+    ],
+    [
+     3,
+     "4b515bb0-f275-4400-8032-3173b799ab40",
+     "Walking Ballista"
+    ],
+    [
+     4,
+     "d1a60f44-7696-49ee-91fb-cab5b3102962",
+     "Wurmcoil Engine"
+    ],
+    [
+     4,
+     "82f18e7d-5c42-47c4-8e74-3fccc9b7b1f0",
+     "Ancient Stirrings"
+    ],
+    [
+     4,
+     "ee24bf27-484d-4e1c-998e-6a74e3d3f6c4",
+     "Sylvan Scrying"
+    ],
+    [
+     4,
+     "2e03e44a-9fff-4490-859f-b42e89e8563a",
+     "Chromatic Sphere"
+    ],
+    [
+     4,
+     "fedbd40b-e3a5-449c-a8a3-b42e9da191a9",
+     "Chromatic Star"
+    ],
+    [
+     4,
+     "8fcf50cd-e6d0-4516-850f-d42ee75dcc3a",
+     "Expedition Map"
+    ],
+    [
+     3,
+     "2fd61c9f-44d2-48d7-a271-8e4208407cca",
+     "Oblivion Stone"
+    ],
+    [
+     3,
+     "6a9c3401-570c-41cb-a605-75dfa57d6ab7",
+     "Relic of Progenitus"
+    ],
+    [
+     1,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "2ec4288e-34c6-4831-a2c0-ba1ca1d9d1dc",
+     "Ghost Quarter"
+    ],
+    [
+     1,
+     "72cb5dcd-9b24-435c-921a-3766108374c4",
+     "Sanctum of Ugin"
+    ],
+    [
+     4,
+     "33e85a8a-86df-4cdc-a9cc-8cbabe92c3c0",
+     "Urza's Mine"
+    ],
+    [
+     4,
+     "e11966cd-2ee3-4df4-b099-abf42dcdf0db",
+     "Urza's Power Plant"
+    ],
+    [
+     4,
+     "32fbb638-ab14-4e8b-a07a-d4c44e3496f2",
+     "Urza's Tower"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     1,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     4,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     2,
+     "6d4e558e-9109-4918-a082-fdcbaffd516b",
+     "Nature's Claim"
+    ],
+    [
+     2,
+     "7346337e-ac12-4dd2-826d-77ec0013e74f",
+     "Spatial Contortion"
+    ],
+    [
+     3,
+     "0dd0e91a-d16b-4718-8d11-1a3fcf8e0753",
+     "Thragtusk"
+    ],
+    [
+     1,
+     "002965be-a36f-4a09-9ce0-c6535bca1703",
+     "Veil of Summer"
+    ],
+    [
+     1,
+     "c8b9fa02-0a0c-4a87-9a00-3c1c7e2f4bfd",
+     "Warping Wail"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=22610&d=354142&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "christian-hauck"
+  }
+ ],
  "unmatched_decks": [],
  "unresolved": [],
  "fuzzy": {}

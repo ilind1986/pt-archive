@@ -34,7 +34,498 @@
    "player": "Guillaume Matignon"
   }
  ],
- "decks": [],
+ "decks": [
+  {
+   "player": "Piotr Glogowski",
+   "placing": 1,
+   "archetype": "4c Energy",
+   "format": "Standard",
+   "title": "Pro Tour Ixalan (Albuquerque): 4c Energy",
+   "main": [
+    [
+     4,
+     "df1a8846-b4da-4e9b-8cf3-ee687e4c606b",
+     "Servant of the Conduit"
+    ],
+    [
+     4,
+     "d2e78392-096a-4bd0-be19-9c54dfb8451f",
+     "Longtusk Cub"
+    ],
+    [
+     4,
+     "f82da236-e567-4221-a0bc-439a0c7e2b03",
+     "Whirler Virtuoso"
+    ],
+    [
+     4,
+     "b2f09e41-0a91-4fb6-8804-874b3a5166b0",
+     "Rogue Refiner"
+    ],
+    [
+     3,
+     "b3b23c58-0b7a-4fe4-a8e8-5320a7605724",
+     "Bristling Hydra"
+    ],
+    [
+     2,
+     "c75e55f2-fd6c-4816-9d96-21eeb8369aff",
+     "The Scarab God"
+    ],
+    [
+     4,
+     "b337c241-f2c4-48e3-a303-371b172fcd18",
+     "Attune with Aether"
+    ],
+    [
+     1,
+     "5a851367-1c4a-4cc9-a9c3-3d2775986b4c",
+     "Blossoming Defense"
+    ],
+    [
+     3,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     4,
+     "d8dd7e7f-0053-44bb-bac0-1a08843d4c49",
+     "Harnessed Lightning"
+    ],
+    [
+     1,
+     "75325029-e6f1-44af-88b2-53cc2b7233c0",
+     "Supreme Will"
+    ],
+    [
+     2,
+     "50b14338-9318-4327-a1dd-c0ef38903cc4",
+     "Skysovereign, Consul Flagship"
+    ],
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     3,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     4,
+     "61c89b11-65c9-4fda-bbcd-d84de25df801",
+     "Aether Hub"
+    ],
+    [
+     1,
+     "66fa2326-1b5d-41fb-b919-83bf9f383577",
+     "Blooming Marsh"
+    ],
+    [
+     2,
+     "9516c4c1-d72d-434f-97e1-6a862434a169",
+     "Rootbound Crag"
+    ],
+    [
+     1,
+     "db8d8643-3d0b-4f20-bf53-f4cd26a0e8df",
+     "Sheltered Thicket"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "3c037103-5af0-40a8-bbbe-7f3f5958b6e9",
+     "Vraska, Relic Seeker"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "a57ad23b-cff3-45e5-98b3-1b20224aaa19",
+     "Chandra's Defeat"
+    ],
+    [
+     1,
+     "8ed8e27b-2137-4e19-99bb-5e0d6d32e3af",
+     "Jace's Defeat"
+    ],
+    [
+     1,
+     "f041b37e-25af-4aff-b7e3-f07a4d5c6f9a",
+     "Appetite for the Unnatural"
+    ],
+    [
+     1,
+     "c246cdb4-2fd8-487e-944e-3e52fbd1bbaa",
+     "Confiscation Coup"
+    ],
+    [
+     3,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "17da3654-7517-473b-89e7-0303f6f030cb",
+     "Deathgorge Scavenger"
+    ],
+    [
+     2,
+     "fdb96b5c-ecac-4db3-8b9a-24f824149f91",
+     "Nissa, Steward of Elements"
+    ],
+    [
+     2,
+     "c52cfb41-18f3-4e73-b5e7-d75baf74e578",
+     "River's Rebuke"
+    ],
+    [
+     2,
+     "33fe5484-7cc7-45c7-a349-b15c0454ab08",
+     "Cartouche of Ambition"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=17385&d=307657&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "piotr-glogowski"
+  },
+  {
+   "player": "Samuel Ihlenfeldt",
+   "placing": 5,
+   "archetype": "Mardu Vehicles",
+   "format": "Standard",
+   "title": "Pro Tour Ixalan (Albuquerque): Mardu Vehicles",
+   "main": [
+    [
+     2,
+     "a88f3881-4f43-4473-965f-f5c24ae5752f",
+     "Bomat Courier"
+    ],
+    [
+     4,
+     "ed8d54fa-ec02-45d6-b70e-4c7e1c66efd6",
+     "Inventor's Apprentice"
+    ],
+    [
+     4,
+     "c51b0667-a24e-44c0-bc95-bf61b393f3cf",
+     "Toolcraft Exemplar"
+    ],
+    [
+     4,
+     "d309e1e9-26e6-4a10-a3f4-352c7ba3f2ff",
+     "Scrapheap Scrounger"
+    ],
+    [
+     3,
+     "3e6f51ae-7239-4fcc-919f-aa2437e8ef15",
+     "Veteran Motorist"
+    ],
+    [
+     2,
+     "715336f5-a708-488b-9f30-5702a9013af0",
+     "Pia Nalaar"
+    ],
+    [
+     3,
+     "2c6934b6-67c4-457a-ae8f-59914fd8f256",
+     "Hazoret the Fervent"
+    ],
+    [
+     2,
+     "4b515bb0-f275-4400-8032-3173b799ab40",
+     "Walking Ballista"
+    ],
+    [
+     3,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "eaa2ff39-c3cf-428b-a2f1-a6a99a2c806b",
+     "Unlicensed Disintegration"
+    ],
+    [
+     4,
+     "e2ee410f-2467-4f1f-84a0-8a79faedc0b3",
+     "Heart of Kiran"
+    ],
+    [
+     2,
+     "7b3e74ad-0179-480b-871c-9e3bc30a43ff",
+     "Aethersphere Harvester"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "61c89b11-65c9-4fda-bbcd-d84de25df801",
+     "Aether Hub"
+    ],
+    [
+     1,
+     "d0d35864-1edc-4af1-9b89-3d7e94908011",
+     "Ramunap Ruins"
+    ],
+    [
+     4,
+     "55a519b4-61cb-448a-875b-4d6dbe00580f",
+     "Spire of Industry"
+    ],
+    [
+     4,
+     "2d899466-b1eb-4901-b626-1f2fb09b786d",
+     "Concealed Courtyard"
+    ],
+    [
+     4,
+     "3f17c60e-923a-4392-9da8-87d9ded009b7",
+     "Inspiring Vantage"
+    ],
+    [
+     2,
+     "2031b17c-0536-446f-a9aa-b46fe79b7ea7",
+     "Canyon Slough"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "715336f5-a708-488b-9f30-5702a9013af0",
+     "Pia Nalaar"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     2,
+     "fe16f1ab-58b4-4452-abe4-cbd9addd348f",
+     "Magma Spray"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     3,
+     "7bc3f92f-68a2-4934-afc4-89f6d0e8cf98",
+     "Dusk // Dawn"
+    ],
+    [
+     3,
+     "3e5ca524-8dd1-4f7f-a467-5210d768b8a1",
+     "Rampaging Ferocidon"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=17385&d=307659&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "samuel-ihlenfeldt"
+  },
+  {
+   "player": "Guillaume Matignon",
+   "placing": 8,
+   "archetype": "Jeskai Approach",
+   "format": "Standard",
+   "title": "Pro Tour Ixalan (Albuquerque): Jeskai Approach",
+   "main": [
+    [
+     2,
+     "a6395447-677d-4c39-8eda-2d57e527c94e",
+     "Torrential Gearhulk"
+    ],
+    [
+     2,
+     "e4125377-34c0-4b54-bdf8-4e88f5d24565",
+     "Approach of the Second Sun"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "3a42558c-7432-4c05-9599-95343eb09be1",
+     "Censor"
+    ],
+    [
+     4,
+     "d8dd7e7f-0053-44bb-bac0-1a08843d4c49",
+     "Harnessed Lightning"
+    ],
+    [
+     1,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     4,
+     "88b51e15-6630-4e14-a6b8-db0aa12e34ef",
+     "Disallow"
+    ],
+    [
+     2,
+     "56fd8895-3be2-4591-86fa-87567d9cdc14",
+     "Commit // Memory"
+    ],
+    [
+     4,
+     "b9c58cfb-b7d5-4e86-a5d3-efb07192aa22",
+     "Glimmer of Genius"
+    ],
+    [
+     4,
+     "2a2ea189-b663-4f4a-bb23-ff7a4af25f71",
+     "Settle the Wreckage"
+    ],
+    [
+     1,
+     "b1a23235-3076-475c-a68a-db29cf2a9dba",
+     "Pull from Tomorrow"
+    ],
+    [
+     2,
+     "f74c4d96-bc4a-4d32-9519-a753d192144e",
+     "Search for Azcanta // Azcanta, the Sunken Ruin"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     4,
+     "3f17c60e-923a-4392-9da8-87d9ded009b7",
+     "Inspiring Vantage"
+    ],
+    [
+     4,
+     "61c89b11-65c9-4fda-bbcd-d84de25df801",
+     "Aether Hub"
+    ],
+    [
+     4,
+     "406eabe2-df62-49e2-bb39-c0227509d875",
+     "Irrigated Farmland"
+    ],
+    [
+     4,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "a6395447-677d-4c39-8eda-2d57e527c94e",
+     "Torrential Gearhulk"
+    ],
+    [
+     1,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     1,
+     "b1a23235-3076-475c-a68a-db29cf2a9dba",
+     "Pull from Tomorrow"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "8ed8e27b-2137-4e19-99bb-5e0d6d32e3af",
+     "Jace's Defeat"
+    ],
+    [
+     3,
+     "baf80db7-2ca8-4bfc-b5b6-25ed51878dd7",
+     "Baral, Chief of Compliance"
+    ],
+    [
+     3,
+     "7e108b31-2ea3-4129-b324-a2d31c78bbe6",
+     "Fiery Cannonade"
+    ],
+    [
+     1,
+     "e025a714-02da-4b0c-8021-cf3e8dc9b19e",
+     "The Locust God"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=17385&d=307656&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "guillaume-matignon"
+  }
+ ],
  "unmatched_decks": [],
  "unresolved": [],
  "fuzzy": {}

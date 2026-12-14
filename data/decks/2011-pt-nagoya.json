@@ -34,7 +34,968 @@
    "player": "Patrick Cox"
   }
  ],
- "decks": [],
+ "decks": [
+  {
+   "player": "David Sharfman",
+   "placing": 1,
+   "archetype": "Paladin WW",
+   "format": "Block",
+   "title": "Pro Tour Nagoya 2011: Paladin WW",
+   "main": [
+    [
+     4,
+     "5d24525f-dbac-434b-bda7-ff8af55245ff",
+     "Glint Hawk"
+    ],
+    [
+     4,
+     "454a8902-8120-4373-96ee-bbf352b04e8d",
+     "Hero of Bladehold"
+    ],
+    [
+     2,
+     "8e720216-a980-4a34-8aef-62ac3ef15a6e",
+     "Leonin Relic-Warder"
+    ],
+    [
+     4,
+     "7663ac7c-1de3-4250-b96a-fae9dbd66a27",
+     "Memnite"
+    ],
+    [
+     4,
+     "74a62c7b-4753-4af2-b7a1-9a4ae8988801",
+     "Puresteel Paladin"
+    ],
+    [
+     4,
+     "64cf5d59-7bcd-4b0b-a160-c8468d4c0f60",
+     "Vault Skirge"
+    ],
+    [
+     2,
+     "133c99c0-3652-410f-8100-68015a47af9f",
+     "Dispatch"
+    ],
+    [
+     4,
+     "5cfdfcac-57fb-4507-a97a-cccbac2d1327",
+     "Flayer Husk"
+    ],
+    [
+     4,
+     "77248a76-373c-48fc-939f-aa378ab57f7c",
+     "Mortarpod"
+    ],
+    [
+     1,
+     "de2440de-e948-4811-903c-0bbe376ff64d",
+     "Mox Opal"
+    ],
+    [
+     4,
+     "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
+     "Sword of War and Peace"
+    ],
+    [
+     4,
+     "675281ff-b81f-4e5e-9f85-9f8cd202b50b",
+     "Inkmoth Nexus"
+    ],
+    [
+     19,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "8e720216-a980-4a34-8aef-62ac3ef15a6e",
+     "Leonin Relic-Warder"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "499d5801-0c56-40f2-9a46-77025ed6cb87",
+     "Kemba, Kha Regent"
+    ],
+    [
+     3,
+     "fe69d9bd-2a60-4b33-a0d8-1ca18c2b6705",
+     "Mirran Crusader"
+    ],
+    [
+     2,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     2,
+     "ea4a9299-c2b3-4092-89dd-28142b203d60",
+     "White Sun's Zenith"
+    ],
+    [
+     2,
+     "289e1a7c-b301-4395-baf8-e9a1c6d38aab",
+     "Revoke Existence"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=1687&d=212657&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "david-sharfman"
+  },
+  {
+   "player": "Toshiyuki Kadooka",
+   "placing": 2,
+   "archetype": "Red Deck Wins",
+   "format": "Block",
+   "title": "Pro Tour Nagoya 2011: Red Deck Wins",
+   "main": [
+    [
+     4,
+     "10849bbb-50ca-4194-a7cb-fa872272b29b",
+     "Goblin Wardriver"
+    ],
+    [
+     4,
+     "f18799c4-ec54-4435-be51-03ea25809289",
+     "Hero of Oxid Ridge"
+    ],
+    [
+     1,
+     "884260cf-b3f3-43a4-82b6-4f6a0b19cc75",
+     "Kuldotha Phoenix"
+    ],
+    [
+     4,
+     "f1e8f746-1837-4ea8-9a07-e57946883353",
+     "Perilous Myr"
+    ],
+    [
+     4,
+     "d14a8d90-13c0-4eb0-ab7b-86edb2c7fb96",
+     "Artillerize"
+    ],
+    [
+     4,
+     "d211c03a-03cd-40c5-b7c8-ada352fd01a6",
+     "Galvanic Blast"
+    ],
+    [
+     4,
+     "f3e28778-0149-4dbd-badb-ba5aeacacd76",
+     "Kuldotha Rebirth"
+    ],
+    [
+     4,
+     "5b5ef43b-13fd-4461-8d2d-18be65e9a790",
+     "Ichor Wellspring"
+    ],
+    [
+     1,
+     "9ec43ec6-b625-4be8-8f79-3679e6657dbc",
+     "Mycosynth Wellspring"
+    ],
+    [
+     4,
+     "4429a30e-17f1-4bcc-92f0-55ab1315adff",
+     "Panic Spellbomb"
+    ],
+    [
+     4,
+     "675281ff-b81f-4e5e-9f85-9f8cd202b50b",
+     "Inkmoth Nexus"
+    ],
+    [
+     19,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "589186e0-3ebe-46a3-a9e7-798b1712fa93",
+     "Koth of the Hammer"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "884260cf-b3f3-43a4-82b6-4f6a0b19cc75",
+     "Kuldotha Phoenix"
+    ],
+    [
+     1,
+     "9ec43ec6-b625-4be8-8f79-3679e6657dbc",
+     "Mycosynth Wellspring"
+    ],
+    [
+     1,
+     "589186e0-3ebe-46a3-a9e7-798b1712fa93",
+     "Koth of the Hammer"
+    ],
+    [
+     3,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     3,
+     "ad08ad3a-bc58-43da-b7f3-4a478132da8a",
+     "Into the Core"
+    ],
+    [
+     2,
+     "84d32e68-72b9-432d-a023-7bc6a26b8ad0",
+     "Shatter"
+    ],
+    [
+     3,
+     "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
+     "Slagstorm"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=1687&d=212658&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "toshiyuki-kadooka"
+  },
+  {
+   "player": "Elie Pichon",
+   "placing": 3,
+   "archetype": "Tempered Steel",
+   "format": "Block",
+   "title": "Pro Tour Nagoya 2011: Tempered Steel",
+   "main": [
+    [
+     4,
+     "5d24525f-dbac-434b-bda7-ff8af55245ff",
+     "Glint Hawk"
+    ],
+    [
+     2,
+     "454a8902-8120-4373-96ee-bbf352b04e8d",
+     "Hero of Bladehold"
+    ],
+    [
+     3,
+     "8e720216-a980-4a34-8aef-62ac3ef15a6e",
+     "Leonin Relic-Warder"
+    ],
+    [
+     4,
+     "7663ac7c-1de3-4250-b96a-fae9dbd66a27",
+     "Memnite"
+    ],
+    [
+     4,
+     "724f3d2f-0513-4efd-961f-56a7ea7b5731",
+     "Signal Pest"
+    ],
+    [
+     4,
+     "45f2af87-0235-49f8-a63d-370faff3a097",
+     "Spined Thopter"
+    ],
+    [
+     4,
+     "64cf5d59-7bcd-4b0b-a160-c8468d4c0f60",
+     "Vault Skirge"
+    ],
+    [
+     3,
+     "133c99c0-3652-410f-8100-68015a47af9f",
+     "Dispatch"
+    ],
+    [
+     2,
+     "98066238-28f8-41e3-903a-d367927f23ca",
+     "Chimeric Mass"
+    ],
+    [
+     4,
+     "575f032a-6ae8-4f4f-ab0b-983e7c76ad7f",
+     "Glint Hawk Idol"
+    ],
+    [
+     2,
+     "de2440de-e948-4811-903c-0bbe376ff64d",
+     "Mox Opal"
+    ],
+    [
+     4,
+     "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
+     "Tempered Steel"
+    ],
+    [
+     4,
+     "675281ff-b81f-4e5e-9f85-9f8cd202b50b",
+     "Inkmoth Nexus"
+    ],
+    [
+     16,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "454a8902-8120-4373-96ee-bbf352b04e8d",
+     "Hero of Bladehold"
+    ],
+    [
+     1,
+     "8e720216-a980-4a34-8aef-62ac3ef15a6e",
+     "Leonin Relic-Warder"
+    ],
+    [
+     4,
+     "fe69d9bd-2a60-4b33-a0d8-1ca18c2b6705",
+     "Mirran Crusader"
+    ],
+    [
+     2,
+     "231f8edb-4ea1-44be-8794-b76a31462dfc",
+     "Divine Offering"
+    ],
+    [
+     3,
+     "289e1a7c-b301-4395-baf8-e9a1c6d38aab",
+     "Revoke Existence"
+    ],
+    [
+     4,
+     "9696ad3d-2e17-4ab7-88ee-3c56a632b7a8",
+     "Shrine of Loyal Legions"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=1687&d=212659&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "elie-pichon"
+  },
+  {
+   "player": "Fabian Thiele",
+   "placing": 4,
+   "archetype": "Koth Control",
+   "format": "Block",
+   "title": "Pro Tour Nagoya 2011: Koth Control",
+   "main": [
+    [
+     4,
+     "884260cf-b3f3-43a4-82b6-4f6a0b19cc75",
+     "Kuldotha Phoenix"
+    ],
+    [
+     3,
+     "cef64ec6-cdfb-42a4-9a4a-3ef5448e93fc",
+     "Oxidda Scrapmelter"
+    ],
+    [
+     4,
+     "d211c03a-03cd-40c5-b7c8-ada352fd01a6",
+     "Galvanic Blast"
+    ],
+    [
+     4,
+     "c57907d1-c5a1-45c7-80a8-38fedf86dd19",
+     "Volt Charge"
+    ],
+    [
+     4,
+     "82e61db8-4625-488f-8a5f-66ace9bbf34a",
+     "Red Sun's Zenith"
+    ],
+    [
+     4,
+     "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
+     "Slagstorm"
+    ],
+    [
+     4,
+     "e2535383-79f5-4900-8dce-227b0b3650c4",
+     "Shrine of Burning Rage"
+    ],
+    [
+     4,
+     "7c709413-dacf-48af-8ac9-8f61b2699bf1",
+     "Sphere of the Suns"
+    ],
+    [
+     4,
+     "675281ff-b81f-4e5e-9f85-9f8cd202b50b",
+     "Inkmoth Nexus"
+    ],
+    [
+     21,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "589186e0-3ebe-46a3-a9e7-798b1712fa93",
+     "Koth of the Hammer"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "7220769a-9d63-4211-9365-9feaf4d9a518",
+     "Vulshok Refugee"
+    ],
+    [
+     4,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     3,
+     "ad08ad3a-bc58-43da-b7f3-4a478132da8a",
+     "Into the Core"
+    ],
+    [
+     2,
+     "b33d2b77-f068-4fdc-a1a8-0353a35e3973",
+     "Tezzeret's Gambit"
+    ],
+    [
+     3,
+     "255d752a-8251-4e4c-99d6-4a1648de1474",
+     "Ratchet Bomb"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=1687&d=212660&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "fabian-thiele"
+  },
+  {
+   "player": "Tsuyoshi Fujita",
+   "placing": 5,
+   "archetype": "4C Control",
+   "format": "Block",
+   "title": "Pro Tour Nagoya 2011: 4C Control",
+   "main": [
+    [
+     3,
+     "311a449d-dc74-46e6-9a47-6a597931f736",
+     "Consecrated Sphinx"
+    ],
+    [
+     1,
+     "c180f21b-f553-4839-80c7-a3ce2fae9b5a",
+     "Hex Parasite"
+    ],
+    [
+     4,
+     "cef64ec6-cdfb-42a4-9a4a-3ef5448e93fc",
+     "Oxidda Scrapmelter"
+    ],
+    [
+     3,
+     "ffc95093-24a2-4616-a44a-24788e8df9c8",
+     "Trinket Mage"
+    ],
+    [
+     2,
+     "7735eeba-693b-47e2-bd51-414379cf1016",
+     "Beast Within"
+    ],
+    [
+     3,
+     "d211c03a-03cd-40c5-b7c8-ada352fd01a6",
+     "Galvanic Blast"
+    ],
+    [
+     2,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     3,
+     "038c0165-32b6-4e81-8180-604b49905207",
+     "Black Sun's Zenith"
+    ],
+    [
+     2,
+     "33510024-b1ff-428a-8ccd-2ca2a332d53c",
+     "Gremlin Mine"
+    ],
+    [
+     1,
+     "12080ea9-0800-4601-b553-6711dd9f9806",
+     "Horizon Spellbomb"
+    ],
+    [
+     4,
+     "9ec43ec6-b625-4be8-8f79-3679e6657dbc",
+     "Mycosynth Wellspring"
+    ],
+    [
+     3,
+     "255d752a-8251-4e4c-99d6-4a1648de1474",
+     "Ratchet Bomb"
+    ],
+    [
+     3,
+     "7c709413-dacf-48af-8ac9-8f61b2699bf1",
+     "Sphere of the Suns"
+    ],
+    [
+     4,
+     "5ad94412-6f79-4c5d-bbd4-4ef5779a7b6d",
+     "Blackcleave Cliffs"
+    ],
+    [
+     4,
+     "a05f641c-15c9-43dc-ae0d-1ea372fd33d5",
+     "Copperline Gorge"
+    ],
+    [
+     4,
+     "a2b48695-f7d7-42ce-a8a0-2a723428542a",
+     "Darkslick Shores"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "8ab7358e-a0f5-4220-8769-25177237bcdf",
+     "Tezzeret, Agent of Bolas"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "c180f21b-f553-4839-80c7-a3ce2fae9b5a",
+     "Hex Parasite"
+    ],
+    [
+     1,
+     "7735eeba-693b-47e2-bd51-414379cf1016",
+     "Beast Within"
+    ],
+    [
+     1,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     1,
+     "33510024-b1ff-428a-8ccd-2ca2a332d53c",
+     "Gremlin Mine"
+    ],
+    [
+     3,
+     "e820296a-81b0-401f-959c-7aed8abefce1",
+     "Entomber Exarch"
+    ],
+    [
+     2,
+     "1149e5ac-554a-41b1-84ae-bac42579c1aa",
+     "Thrun, the Last Troll"
+    ],
+    [
+     2,
+     "84d32e68-72b9-432d-a023-7bc6a26b8ad0",
+     "Shatter"
+    ],
+    [
+     2,
+     "6dd5782d-2d1a-4d6b-8381-e15d0d5be24f",
+     "Stoic Rebuttal"
+    ],
+    [
+     1,
+     "b13b40f1-1b1f-40e8-989b-ef24dc05007a",
+     "Despise"
+    ],
+    [
+     1,
+     "0ca233f4-1b7f-4807-ab6e-2b1f5439b3db",
+     "Karn Liberated"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=1687&d=212662&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "tsuyoshi-fujita"
+  },
+  {
+   "player": "Gaudenis Vidugiris",
+   "placing": 6,
+   "archetype": "Mono Black Infect",
+   "format": "Block",
+   "title": "Pro Tour Nagoya 2011: Mono Black Infect",
+   "main": [
+    [
+     4,
+     "8462a2fa-944b-4fff-a161-10345690b56f",
+     "Ichorclaw Myr"
+    ],
+    [
+     4,
+     "91760bdf-a82a-4f3d-b925-3bc81ffbd41f",
+     "Phyrexian Crusader"
+    ],
+    [
+     4,
+     "047e761e-7bbe-403b-86d7-cb9fb0b20b21",
+     "Plague Stinger"
+    ],
+    [
+     4,
+     "18d270bf-d0d3-4fac-a8d2-5f920e789bb5",
+     "Whispering Specter"
+    ],
+    [
+     4,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     4,
+     "c17b9e5b-58b6-4ccf-8283-945ba77429e7",
+     "Mutagenic Growth"
+    ],
+    [
+     4,
+     "6a555c10-4dc2-455d-87b4-c7fdbf3d29a6",
+     "Virulent Wound"
+    ],
+    [
+     3,
+     "b13b40f1-1b1f-40e8-989b-ef24dc05007a",
+     "Despise"
+    ],
+    [
+     2,
+     "1d67f5ff-1fce-45e5-b6a1-416c569351e2",
+     "Gitaxian Probe"
+    ],
+    [
+     4,
+     "ba5d8c0d-3e4e-4652-86d2-80ce2f48dc0f",
+     "Piston Sledge"
+    ],
+    [
+     4,
+     "675281ff-b81f-4e5e-9f85-9f8cd202b50b",
+     "Inkmoth Nexus"
+    ],
+    [
+     19,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "e9162478-0b10-422a-a11c-7b39b00f026e",
+     "Phyrexian Vatmother"
+    ],
+    [
+     2,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     4,
+     "494c819d-7d73-432b-8c96-4cb9dcd31094",
+     "Grasp of Darkness"
+    ],
+    [
+     3,
+     "be2ae8dc-afae-4bcf-8a97-08a2764d1148",
+     "Marrow Shards"
+    ],
+    [
+     2,
+     "77248a76-373c-48fc-939f-aa378ab57f7c",
+     "Mortarpod"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=1687&d=212664&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "gaudenis-vidugiris"
+  },
+  {
+   "player": "Luis Scott-Vargas",
+   "placing": 7,
+   "archetype": "Tempered Steel",
+   "format": "Block",
+   "title": "Pro Tour Nagoya 2011: Tempered Steel",
+   "main": [
+    [
+     3,
+     "194166ad-0179-42a3-86b9-ba7f322ec576",
+     "Blade Splicer"
+    ],
+    [
+     4,
+     "454a8902-8120-4373-96ee-bbf352b04e8d",
+     "Hero of Bladehold"
+    ],
+    [
+     4,
+     "8e720216-a980-4a34-8aef-62ac3ef15a6e",
+     "Leonin Relic-Warder"
+    ],
+    [
+     4,
+     "7663ac7c-1de3-4250-b96a-fae9dbd66a27",
+     "Memnite"
+    ],
+    [
+     4,
+     "724f3d2f-0513-4efd-961f-56a7ea7b5731",
+     "Signal Pest"
+    ],
+    [
+     1,
+     "64cf5d59-7bcd-4b0b-a160-c8468d4c0f60",
+     "Vault Skirge"
+    ],
+    [
+     4,
+     "133c99c0-3652-410f-8100-68015a47af9f",
+     "Dispatch"
+    ],
+    [
+     4,
+     "575f032a-6ae8-4f4f-ab0b-983e7c76ad7f",
+     "Glint Hawk Idol"
+    ],
+    [
+     2,
+     "de2440de-e948-4811-903c-0bbe376ff64d",
+     "Mox Opal"
+    ],
+    [
+     4,
+     "3de0e14f-c917-4c00-8341-1170ac9b3cbc",
+     "Origin Spellbomb"
+    ],
+    [
+     4,
+     "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
+     "Tempered Steel"
+    ],
+    [
+     4,
+     "675281ff-b81f-4e5e-9f85-9f8cd202b50b",
+     "Inkmoth Nexus"
+    ],
+    [
+     18,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "0f9269eb-6a6c-4b32-8b3d-73724c12ca6b",
+     "Indomitable Archangel"
+    ],
+    [
+     1,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     2,
+     "be2ae8dc-afae-4bcf-8a97-08a2764d1148",
+     "Marrow Shards"
+    ],
+    [
+     4,
+     "c17b9e5b-58b6-4ccf-8283-945ba77429e7",
+     "Mutagenic Growth"
+    ],
+    [
+     2,
+     "289e1a7c-b301-4395-baf8-e9a1c6d38aab",
+     "Revoke Existence"
+    ],
+    [
+     2,
+     "ed73de2b-d7f4-48d9-9be2-aa9d111b7aa7",
+     "Contested War Zone"
+    ],
+    [
+     2,
+     "5f815e69-fdd6-4186-9317-25f5c7e0b08e",
+     "Elspeth Tirel"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=1687&d=212663&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "luis-scott-vargas"
+  },
+  {
+   "player": "Patrick Cox",
+   "placing": 8,
+   "archetype": "Paladin WW",
+   "format": "Block",
+   "title": "Pro Tour Nagoya 2011: Paladin WW",
+   "main": [
+    [
+     4,
+     "884260cf-b3f3-43a4-82b6-4f6a0b19cc75",
+     "Kuldotha Phoenix"
+    ],
+    [
+     3,
+     "cef64ec6-cdfb-42a4-9a4a-3ef5448e93fc",
+     "Oxidda Scrapmelter"
+    ],
+    [
+     4,
+     "d211c03a-03cd-40c5-b7c8-ada352fd01a6",
+     "Galvanic Blast"
+    ],
+    [
+     4,
+     "c57907d1-c5a1-45c7-80a8-38fedf86dd19",
+     "Volt Charge"
+    ],
+    [
+     4,
+     "82e61db8-4625-488f-8a5f-66ace9bbf34a",
+     "Red Sun's Zenith"
+    ],
+    [
+     4,
+     "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
+     "Slagstorm"
+    ],
+    [
+     4,
+     "e2535383-79f5-4900-8dce-227b0b3650c4",
+     "Shrine of Burning Rage"
+    ],
+    [
+     4,
+     "7c709413-dacf-48af-8ac9-8f61b2699bf1",
+     "Sphere of the Suns"
+    ],
+    [
+     4,
+     "675281ff-b81f-4e5e-9f85-9f8cd202b50b",
+     "Inkmoth Nexus"
+    ],
+    [
+     21,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "589186e0-3ebe-46a3-a9e7-798b1712fa93",
+     "Koth of the Hammer"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "7220769a-9d63-4211-9365-9feaf4d9a518",
+     "Vulshok Refugee"
+    ],
+    [
+     4,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     3,
+     "ad08ad3a-bc58-43da-b7f3-4a478132da8a",
+     "Into the Core"
+    ],
+    [
+     2,
+     "b33d2b77-f068-4fdc-a1a8-0353a35e3973",
+     "Tezzeret's Gambit"
+    ],
+    [
+     3,
+     "255d752a-8251-4e4c-99d6-4a1648de1474",
+     "Ratchet Bomb"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=1687&d=212661&f=BL",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "patrick-cox"
+  }
+ ],
  "unmatched_decks": [],
  "unresolved": [],
  "fuzzy": {}

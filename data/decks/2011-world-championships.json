@@ -283,7 +283,10 @@
    "source_url": "https://mtg.wiki/page/2011_World_Championships/Standard_decks#Jun'ya_Iyanaga",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "jun-ya-iyanaga"
   },
   {
    "player": "Jun'ya Iyanaga",
@@ -479,7 +482,10 @@
    "source_url": "https://mtg.wiki/page/2011_World_Championships/Modern_decks#Jun'ya_Iyanaga",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "jun-ya-iyanaga"
   },
   {
    "player": "Richard Bland",
@@ -615,7 +621,10 @@
    "source_url": "https://mtg.wiki/page/2011_World_Championships/Standard_decks#Richard_Bland_and_Kristoffer_Jonassen",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "richard-bland"
   },
   {
    "player": "Richard Bland",
@@ -786,7 +795,10 @@
    "source_url": "https://mtg.wiki/page/2011_World_Championships/Modern_decks#Richard_Bland",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "richard-bland"
   },
   {
    "player": "Conley Woods",
@@ -912,7 +924,10 @@
    "source_url": "https://mtg.wiki/page/2011_World_Championships/Standard_decks#Team_Channel_Fireball",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "conley-woods"
   },
   {
    "player": "Conley Woods",
@@ -1108,7 +1123,10 @@
    "source_url": "https://mtg.wiki/page/2011_World_Championships/Modern_decks#Conley_Woods",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "conley-woods"
   },
   {
    "player": "David Caplan",
@@ -1219,7 +1237,10 @@
    "source_url": "https://mtg.wiki/page/2011_World_Championships/Standard_decks#David_Caplan",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "david-caplan"
   },
   {
    "player": "David Caplan",
@@ -1395,7 +1416,10 @@
    "source_url": "https://mtg.wiki/page/2011_World_Championships/Modern_decks#David_Caplan",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "david-caplan"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -1576,7 +1600,270 @@
    "source_url": "https://mtg.wiki/page/2011_World_Championships/Modern_decks#Team_Channel_Fireball",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "paulo-vitor-damo-da-rosa"
+  },
+  {
+   "player": "Luis Scott-Vargas",
+   "placing": 6,
+   "archetype": "Tempered Steel",
+   "format": "Standard",
+   "title": "Worlds 2011 - Top 8: Tempered Steel",
+   "main": [
+    [
+     4,
+     "675281ff-b81f-4e5e-9f85-9f8cd202b50b",
+     "Inkmoth Nexus"
+    ],
+    [
+     2,
+     "5324192b-6687-41e4-8e56-326b21a5dbf3",
+     "Moorland Haunt"
+    ],
+    [
+     9,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "9e7a240d-dc33-47ac-9f17-77fab4c1c340",
+     "Seachrome Coast"
+    ],
+    [
+     4,
+     "7cd7102d-6413-4f46-9434-9130aefa2f88",
+     "Etched Champion"
+    ],
+    [
+     4,
+     "5d24525f-dbac-434b-bda7-ff8af55245ff",
+     "Glint Hawk"
+    ],
+    [
+     4,
+     "7663ac7c-1de3-4250-b96a-fae9dbd66a27",
+     "Memnite"
+    ],
+    [
+     1,
+     "82f3faa8-39fa-450b-843f-d60a4c36d8f7",
+     "Mikaeus, the Lunarch"
+    ],
+    [
+     4,
+     "724f3d2f-0513-4efd-961f-56a7ea7b5731",
+     "Signal Pest"
+    ],
+    [
+     4,
+     "64cf5d59-7bcd-4b0b-a160-c8468d4c0f60",
+     "Vault Skirge"
+    ],
+    [
+     4,
+     "133c99c0-3652-410f-8100-68015a47af9f",
+     "Dispatch"
+    ],
+    [
+     4,
+     "575f032a-6ae8-4f4f-ab0b-983e7c76ad7f",
+     "Glint Hawk Idol"
+    ],
+    [
+     4,
+     "de2440de-e948-4811-903c-0bbe376ff64d",
+     "Mox Opal"
+    ],
+    [
+     4,
+     "3de0e14f-c917-4c00-8341-1170ac9b3cbc",
+     "Origin Spellbomb"
+    ],
+    [
+     4,
+     "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
+     "Tempered Steel"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     1,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     3,
+     "454a8902-8120-4373-96ee-bbf352b04e8d",
+     "Hero of Bladehold"
+    ],
+    [
+     1,
+     "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
+     "Oblivion Ring"
+    ],
+    [
+     4,
+     "9696ad3d-2e17-4ab7-88ee-3c56a632b7a8",
+     "Shrine of Loyal Legions"
+    ],
+    [
+     3,
+     "e0aa6ce0-ca31-433b-ac6c-32b8675cdb71",
+     "Spellskite"
+    ],
+    [
+     1,
+     "64f4f0ed-e924-459e-86a4-8202fae6ef3e",
+     "Timely Reinforcements"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=2245&d=215257&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "luis-scott-vargas"
+  },
+  {
+   "player": "Josh Utter-Leyton",
+   "placing": 7,
+   "archetype": "Tempered Steel",
+   "format": "Standard",
+   "title": "Worlds 2011 - Top 8: Tempered Steel",
+   "main": [
+    [
+     4,
+     "675281ff-b81f-4e5e-9f85-9f8cd202b50b",
+     "Inkmoth Nexus"
+    ],
+    [
+     2,
+     "5324192b-6687-41e4-8e56-326b21a5dbf3",
+     "Moorland Haunt"
+    ],
+    [
+     9,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "9e7a240d-dc33-47ac-9f17-77fab4c1c340",
+     "Seachrome Coast"
+    ],
+    [
+     4,
+     "7cd7102d-6413-4f46-9434-9130aefa2f88",
+     "Etched Champion"
+    ],
+    [
+     4,
+     "5d24525f-dbac-434b-bda7-ff8af55245ff",
+     "Glint Hawk"
+    ],
+    [
+     4,
+     "7663ac7c-1de3-4250-b96a-fae9dbd66a27",
+     "Memnite"
+    ],
+    [
+     1,
+     "82f3faa8-39fa-450b-843f-d60a4c36d8f7",
+     "Mikaeus, the Lunarch"
+    ],
+    [
+     4,
+     "724f3d2f-0513-4efd-961f-56a7ea7b5731",
+     "Signal Pest"
+    ],
+    [
+     4,
+     "64cf5d59-7bcd-4b0b-a160-c8468d4c0f60",
+     "Vault Skirge"
+    ],
+    [
+     4,
+     "133c99c0-3652-410f-8100-68015a47af9f",
+     "Dispatch"
+    ],
+    [
+     4,
+     "575f032a-6ae8-4f4f-ab0b-983e7c76ad7f",
+     "Glint Hawk Idol"
+    ],
+    [
+     4,
+     "de2440de-e948-4811-903c-0bbe376ff64d",
+     "Mox Opal"
+    ],
+    [
+     4,
+     "3de0e14f-c917-4c00-8341-1170ac9b3cbc",
+     "Origin Spellbomb"
+    ],
+    [
+     4,
+     "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
+     "Tempered Steel"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     1,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     3,
+     "454a8902-8120-4373-96ee-bbf352b04e8d",
+     "Hero of Bladehold"
+    ],
+    [
+     1,
+     "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
+     "Oblivion Ring"
+    ],
+    [
+     4,
+     "9696ad3d-2e17-4ab7-88ee-3c56a632b7a8",
+     "Shrine of Loyal Legions"
+    ],
+    [
+     3,
+     "e0aa6ce0-ca31-433b-ac6c-32b8675cdb71",
+     "Spellskite"
+    ],
+    [
+     1,
+     "64f4f0ed-e924-459e-86a4-8202fae6ef3e",
+     "Timely Reinforcements"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=2245&d=215258&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "josh-utter-leyton"
   },
   {
    "player": "Craig Wescoe",
@@ -1727,7 +2014,10 @@
    "source_url": "https://mtg.wiki/page/2011_World_Championships/Standard_decks#Craig_Wescoe",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "craig-wescoe"
   },
   {
    "player": "Craig Wescoe",
@@ -1893,7 +2183,10 @@
    "source_url": "https://mtg.wiki/page/2011_World_Championships/Modern_decks#Craig_Wescoe",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "craig-wescoe"
   }
  ],
  "unmatched_decks": [

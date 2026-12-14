@@ -88,10 +88,6 @@
   .year:hover .ticks i { background: var(--ink); }
   .year.on .label { color: var(--accent); font-weight: 700; }
   .year.on .ticks i { background: var(--accent); }
-  .year.on::after {
-    content: ''; position: absolute; top: -12px; bottom: -10px; left: 50%; width: 2px;
-    background: var(--accent); opacity: .35; transform: translateX(-50%);
-  }
   .tip {
     position: fixed; z-index: 40; width: 280px; max-height: 70vh; overflow: auto; pointer-events: none;
     background: var(--raise); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow);

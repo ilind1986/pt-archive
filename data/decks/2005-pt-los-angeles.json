@@ -205,7 +205,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "antoine-ruel"
   },
   {
    "player": "Billy Moreno",
@@ -367,7 +370,10 @@
    "source": "MTGTop8",
    "n_main": 61,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "billy-moreno"
   },
   {
    "player": "Kenji Tsumura",
@@ -584,7 +590,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "kenji-tsumura"
   },
   {
    "player": "Chris McDaniel",
@@ -731,7 +740,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "combo",
+   "family_source": "keyword",
+   "player_id": "chris-mcdaniel"
   },
   {
    "player": "Tsuyoshi Fujita",
@@ -868,7 +880,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "tsuyoshi-fujita"
   },
   {
    "player": "Chih-Hsiang Chang",
@@ -995,7 +1010,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "chih-hsiang-chang"
   },
   {
    "player": "Ervin Tormos",
@@ -1117,7 +1135,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "ervin-tormos"
   },
   {
    "player": "Ryuichi Arita",
@@ -1274,7 +1295,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "ryuichi-arita"
   }
  ],
  "unmatched_decks": [],

@@ -38,7 +38,7 @@
   {
    "player": "Jon Finkel",
    "placing": 1,
-   "archetype": null,
+   "archetype": "Pro Tour Kuala Lumpur 2008: White / Blue",
    "format": "Limited",
    "title": "Pro Tour Kuala Lumpur 2008: White / Blue",
    "main": [
@@ -250,12 +250,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "jon-finkel"
   },
   {
    "player": "Mario Pascoli",
    "placing": 2,
-   "archetype": null,
+   "archetype": "Pro Tour Kuala Lumpur 2008: Black / Red",
    "format": "Limited",
    "title": "Pro Tour Kuala Lumpur 2008: Black / Red",
    "main": [
@@ -477,12 +480,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 20,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "mario-pascoli"
   },
   {
    "player": "Marcio Carvalho",
    "placing": 3,
-   "archetype": null,
+   "archetype": "Pro Tour Kuala Lumpur 2008: Green / Black / Splash White",
    "format": "Limited",
    "title": "Pro Tour Kuala Lumpur 2008: Green / Black / Splash White",
    "main": [
@@ -714,12 +720,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "marcio-carvalho"
   },
   {
    "player": "Ming Xu",
    "placing": 4,
-   "archetype": null,
+   "archetype": "Pro Tour Kuala Lumpur 2008: White / Blue",
    "format": "Limited",
    "title": "Pro Tour Kuala Lumpur 2008: White / Blue",
    "main": [
@@ -946,12 +955,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 20,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "ming-xu"
   },
   {
    "player": "Guillaume Wafo-Tapa",
    "placing": 5,
-   "archetype": null,
+   "archetype": "Pro Tour Kuala Lumpur 2008: White / Blue / Splash Black",
    "format": "Limited",
    "title": "Pro Tour Kuala Lumpur 2008: White / Blue / Splash Black",
    "main": [
@@ -1183,12 +1195,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 23,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "guillaume-wafo-tapa"
   },
   {
    "player": "Mike Hron",
    "placing": 6,
-   "archetype": null,
+   "archetype": "Pro Tour Kuala Lumpur 2008: Blue / Red / Splash White",
    "format": "Limited",
    "title": "Pro Tour Kuala Lumpur 2008: Blue / Red / Splash White",
    "main": [
@@ -1420,12 +1435,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "mike-hron"
   },
   {
    "player": "Joel Calafell",
    "placing": 7,
-   "archetype": null,
+   "archetype": "Pro Tour Kuala Lumpur 2008: Green / White / Splash Red",
    "format": "Limited",
    "title": "Pro Tour Kuala Lumpur 2008: Green / White / Splash Red",
    "main": [
@@ -1652,12 +1670,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "joel-calafell"
   },
   {
    "player": "Nicolai Herzog",
    "placing": 8,
-   "archetype": null,
+   "archetype": "Pro Tour Kuala Lumpur 2008: Green / Black",
    "format": "Limited",
    "title": "Pro Tour Kuala Lumpur 2008: Green / Black",
    "main": [
@@ -1879,7 +1900,10 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "nicolai-herzog"
   }
  ],
  "unmatched_decks": [],

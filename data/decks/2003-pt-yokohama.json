@@ -38,7 +38,7 @@
   {
    "player": "Mattias Jorstedt",
    "placing": 1,
-   "archetype": null,
+   "archetype": "Pro Tour Yokohama 2003: Black / Red",
    "format": "Limited",
    "title": "Pro Tour Yokohama 2003: Black / Red",
    "main": [
@@ -260,12 +260,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "mattias-jorstedt"
   },
   {
    "player": "Masashi Oiso",
    "placing": 2,
-   "archetype": null,
+   "archetype": "Pro Tour Yokohama 2003: Blue / Red",
    "format": "Limited",
    "title": "Pro Tour Yokohama 2003: Blue / Red",
    "main": [
@@ -472,12 +475,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "masashi-oiso"
   },
   {
    "player": "Tsuyoshi Ikeda",
    "placing": 3,
-   "archetype": null,
+   "archetype": "Pro Tour Yokohama 2003: White / Black",
    "format": "Limited",
    "title": "Pro Tour Yokohama 2003: White / Black",
    "main": [
@@ -709,12 +715,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 23,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "tsuyoshi-ikeda"
   },
   {
    "player": "Jon Finkel",
    "placing": 4,
-   "archetype": null,
+   "archetype": "Pro Tour Yokohama 2003: Red / Green",
    "format": "Limited",
    "title": "Pro Tour Yokohama 2003: Red / Green",
    "main": [
@@ -921,12 +930,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "jon-finkel"
   },
   {
    "player": "Benjamin Caumes",
    "placing": 5,
-   "archetype": null,
+   "archetype": "Pro Tour Yokohama 2003: Red / Green",
    "format": "Limited",
    "title": "Pro Tour Yokohama 2003: Red / Green",
    "main": [
@@ -1128,12 +1140,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "partial"
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "benjamin-caumes"
   },
   {
    "player": "José Barbero",
    "placing": 6,
-   "archetype": null,
+   "archetype": "Pro Tour Yokohama 2003: Blue / Black",
    "format": "Limited",
    "title": "Pro Tour Yokohama 2003: Blue / Black",
    "main": [
@@ -1355,12 +1370,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "jose-barbero"
   },
   {
    "player": "Ben Seck",
    "placing": 7,
-   "archetype": null,
+   "archetype": "Pro Tour Yokohama 2003: White / Black",
    "format": "Limited",
    "title": "Pro Tour Yokohama 2003: White / Black",
    "main": [
@@ -1572,12 +1590,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "ben-seck"
   },
   {
    "player": "Rich Hoaen",
    "placing": 8,
-   "archetype": null,
+   "archetype": "Pro Tour Yokohama 2003: White / Black",
    "format": "Limited",
    "title": "Pro Tour Yokohama 2003: White / Black",
    "main": [
@@ -1799,7 +1820,10 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "rich-hoaen"
   }
  ],
  "unmatched_decks": [],

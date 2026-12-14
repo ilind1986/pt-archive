@@ -82,11 +82,11 @@
           {:else}<p class="small muted">Card pool not yet curated.</p>{/if}
           {#if f.banned.length}
             <h3 class="mt">Banned</h3>
-            <p class="list">{#each f.banned as n, i (n)}{i ? ', ' : ''}{#if ix.oidByName[n]}<CardName {ix} oid={ix.oidByName[n]} name={n} />{:else}{n}{/if}{/each}</p>
+            <p class="list">{#each f.banned as n, i (n)}{i ? ', ' : ''}<CardName {ix} oid={ix.oidByName[n]} name={n} img={f.imgs?.[n]} />{/each}</p>
           {/if}
           {#if f.restricted.length}
             <h3 class="mt">Restricted (1 copy)</h3>
-            <p class="list">{#each f.restricted as n, i (n)}{i ? ', ' : ''}{#if ix.oidByName[n]}<CardName {ix} oid={ix.oidByName[n]} name={n} />{:else}{n}{/if}{/each}</p>
+            <p class="list">{#each f.restricted as n, i (n)}{i ? ', ' : ''}<CardName {ix} oid={ix.oidByName[n]} name={n} img={f.imgs?.[n]} />{/each}</p>
           {/if}
         </div>
       {/each}

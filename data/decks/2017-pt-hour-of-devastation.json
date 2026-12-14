@@ -42,7 +42,943 @@
    "archetype": "Ramunap Red"
   }
  ],
- "decks": [],
+ "decks": [
+  {
+   "player": "Paulo Vitor Damo da Rosa",
+   "placing": 1,
+   "archetype": "Comeback Red",
+   "format": "Standard",
+   "title": "Pro Tour Hour of Devastation (Kyoto): Comeback Red",
+   "main": [
+    [
+     4,
+     "256b8c23-589e-429d-9e6e-433d55079eb4",
+     "Sunscorched Desert"
+    ],
+    [
+     14,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "d0d35864-1edc-4af1-9b89-3d7e94908011",
+     "Ramunap Ruins"
+    ],
+    [
+     2,
+     "5ece7d03-9ee7-4953-a06e-9d8e41874903",
+     "Scavenger Grounds"
+    ],
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     4,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     4,
+     "df660a8e-39c2-455d-8860-522e2998a95e",
+     "Earthshaker Khenra"
+    ],
+    [
+     4,
+     "26aba6fa-830f-4a7f-8618-488d8e00215a",
+     "Falkenrath Gorger"
+    ],
+    [
+     4,
+     "a88f3881-4f43-4473-965f-f5c24ae5752f",
+     "Bomat Courier"
+    ],
+    [
+     4,
+     "f6634a84-a9ce-4bbd-bc2c-3f9179b7f16a",
+     "Village Messenger // Moonrise Intruder"
+    ],
+    [
+     3,
+     "786baa29-afd4-40f0-95c8-920a972b9175",
+     "Kari Zev, Skyship Raider"
+    ],
+    [
+     3,
+     "2c6934b6-67c4-457a-ae8f-59914fd8f256",
+     "Hazoret the Fervent"
+    ],
+    [
+     4,
+     "5b3ef91a-5804-43cc-a947-f25f33b7b88c",
+     "Ahn-Crop Crasher"
+    ],
+    [
+     2,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "53a0923f-7da8-4e31-a231-9b275916e2a2",
+     "Oath of Chandra"
+    ],
+    [
+     2,
+     "7b3e74ad-0179-480b-871c-9e3bc30a43ff",
+     "Aethersphere Harvester"
+    ],
+    [
+     2,
+     "b75c3902-633e-4d24-acde-d7a9cc8f466e",
+     "Glorybringer"
+    ],
+    [
+     2,
+     "a57ad23b-cff3-45e5-98b3-1b20224aaa19",
+     "Chandra's Defeat"
+    ],
+    [
+     2,
+     "57da1d3f-7469-4efa-9b82-b2d915177d89",
+     "Savage Alliance"
+    ],
+    [
+     2,
+     "715336f5-a708-488b-9f30-5702a9013af0",
+     "Pia Nalaar"
+    ],
+    [
+     2,
+     "c429716b-bd3a-4060-b8a3-82e3d6aecd88",
+     "Sand Strangler"
+    ],
+    [
+     2,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=16353&d=301013&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "paulo-vitor-damo-da-rosa"
+  },
+  {
+   "player": "Sam Pardee",
+   "placing": 2,
+   "archetype": "Golgari Constrictor",
+   "format": "Standard",
+   "title": "Pro Tour Hour of Devastation (Kyoto): Golgari Constrictor",
+   "main": [
+    [
+     2,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     3,
+     "b0f36bf7-bdde-4576-9eca-ec02d41326ab",
+     "Nissa, Voice of Zendikar"
+    ],
+    [
+     4,
+     "21254bdb-7b1f-4ac6-8fdd-f0ac2c35f47d",
+     "Grim Flayer"
+    ],
+    [
+     4,
+     "4b515bb0-f275-4400-8032-3173b799ab40",
+     "Walking Ballista"
+    ],
+    [
+     2,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     4,
+     "c9404d7d-a026-4082-9fcb-1ab571a136b5",
+     "Winding Constrictor"
+    ],
+    [
+     3,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     2,
+     "3765e8bb-e70d-4503-b8dc-1e684e434c18",
+     "Verdurous Gearhulk"
+    ],
+    [
+     1,
+     "761021ce-4559-464e-aa03-85c2fe78e267",
+     "Rishkar, Peema Renegade"
+    ],
+    [
+     4,
+     "c9dd2bf5-32e0-47f7-9a49-501c262d745b",
+     "Traverse the Ulvenwald"
+    ],
+    [
+     2,
+     "1b73639b-2b07-4e82-b990-ca7721074e43",
+     "Dissenter's Deliverance"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     2,
+     "494c819d-7d73-432b-8c96-4cb9dcd31094",
+     "Grasp of Darkness"
+    ],
+    [
+     3,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     1,
+     "eab70fff-6a9f-4f9f-89a2-b6910c199e46",
+     "Hashep Oasis"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "66fa2326-1b5d-41fb-b919-83bf9f383577",
+     "Blooming Marsh"
+    ],
+    [
+     4,
+     "7fff5224-c002-4a32-86fe-9a4b18d78b50",
+     "Hissing Quagmire"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "494c819d-7d73-432b-8c96-4cb9dcd31094",
+     "Grasp of Darkness"
+    ],
+    [
+     1,
+     "ba2c2a65-256a-46db-bf2b-b02b7d114a42",
+     "Doomfall"
+    ],
+    [
+     2,
+     "bf276236-18a6-4a48-b47d-5227832d26e6",
+     "Never // Return"
+    ],
+    [
+     2,
+     "d5be0ff6-39d9-4f9f-a028-e62dc38463f2",
+     "Gonti, Lord of Luxury"
+    ],
+    [
+     3,
+     "9c2bbab4-97a9-4aad-96ea-31d7ef9e28fe",
+     "Dispossess"
+    ],
+    [
+     1,
+     "65481ae1-54b2-44d2-91e1-20cd486386da",
+     "Ob Nixilis Reignited"
+    ],
+    [
+     3,
+     "9a9bc316-9652-46d9-9448-57b8902f5d6f",
+     "Transgress the Mind"
+    ],
+    [
+     1,
+     "6f4861f4-1b3b-4dbc-b55b-196075d0a693",
+     "Ishkanah, Grafwidow"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=16353&d=301041&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "sam-pardee"
+  },
+  {
+   "player": "Sam Black",
+   "placing": 3,
+   "archetype": "Ramunap Red",
+   "format": "Standard",
+   "title": "Pro Tour Hour of Devastation (Kyoto): Ramunap Red",
+   "main": [
+    [
+     3,
+     "786baa29-afd4-40f0-95c8-920a972b9175",
+     "Kari Zev, Skyship Raider"
+    ],
+    [
+     4,
+     "f6634a84-a9ce-4bbd-bc2c-3f9179b7f16a",
+     "Village Messenger // Moonrise Intruder"
+    ],
+    [
+     3,
+     "2c6934b6-67c4-457a-ae8f-59914fd8f256",
+     "Hazoret the Fervent"
+    ],
+    [
+     4,
+     "26aba6fa-830f-4a7f-8618-488d8e00215a",
+     "Falkenrath Gorger"
+    ],
+    [
+     4,
+     "df660a8e-39c2-455d-8860-522e2998a95e",
+     "Earthshaker Khenra"
+    ],
+    [
+     4,
+     "a88f3881-4f43-4473-965f-f5c24ae5752f",
+     "Bomat Courier"
+    ],
+    [
+     4,
+     "5b3ef91a-5804-43cc-a947-f25f33b7b88c",
+     "Ahn-Crop Crasher"
+    ],
+    [
+     2,
+     "43ddc3e8-936b-4be0-9e64-484bbbd69016",
+     "Collective Defiance"
+    ],
+    [
+     4,
+     "91b2ffe8-155d-4b9f-82dd-868cc895856b",
+     "Incendiary Flow"
+    ],
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     3,
+     "4fa23be3-a192-45ab-bdf6-646d4be305e1",
+     "Cartouche of Zeal"
+    ],
+    [
+     14,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "d0d35864-1edc-4af1-9b89-3d7e94908011",
+     "Ramunap Ruins"
+    ],
+    [
+     3,
+     "256b8c23-589e-429d-9e6e-433d55079eb4",
+     "Sunscorched Desert"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "256b8c23-589e-429d-9e6e-433d55079eb4",
+     "Sunscorched Desert"
+    ],
+    [
+     4,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "b75c3902-633e-4d24-acde-d7a9cc8f466e",
+     "Glorybringer"
+    ],
+    [
+     2,
+     "7cb29569-48e1-4782-9906-fad155ebfafe",
+     "Hanweir Garrison"
+    ],
+    [
+     3,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     2,
+     "a57ad23b-cff3-45e5-98b3-1b20224aaa19",
+     "Chandra's Defeat"
+    ],
+    [
+     1,
+     "0e735ba6-7fd1-4d12-b20c-21525dc1e2b5",
+     "Hanweir Battlements"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=16353&d=301011&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "sam-black"
+  },
+  {
+   "player": "Shintaro Kurata",
+   "placing": 5,
+   "archetype": "Rakdos Aggro",
+   "format": "Standard",
+   "title": "Pro Tour Hour of Devastation (Kyoto): Rakdos Aggro",
+   "main": [
+    [
+     2,
+     "009240f3-b7f8-4cbe-a3e9-974da66fb62c",
+     "Soul-Scar Mage"
+    ],
+    [
+     4,
+     "a88f3881-4f43-4473-965f-f5c24ae5752f",
+     "Bomat Courier"
+    ],
+    [
+     4,
+     "26aba6fa-830f-4a7f-8618-488d8e00215a",
+     "Falkenrath Gorger"
+    ],
+    [
+     4,
+     "df660a8e-39c2-455d-8860-522e2998a95e",
+     "Earthshaker Khenra"
+    ],
+    [
+     2,
+     "786baa29-afd4-40f0-95c8-920a972b9175",
+     "Kari Zev, Skyship Raider"
+    ],
+    [
+     4,
+     "c2f6ddc2-86bc-43da-9bdd-0c2af79c62fd",
+     "Ammit Eternal"
+    ],
+    [
+     3,
+     "2c6934b6-67c4-457a-ae8f-59914fd8f256",
+     "Hazoret the Fervent"
+    ],
+    [
+     2,
+     "d09402cb-cf64-493e-a82d-244b31700710",
+     "Eldrazi Obligator"
+    ],
+    [
+     3,
+     "98a5bf1a-1088-4339-9a9b-6ee5e4956cf1",
+     "Cut // Ribbons"
+    ],
+    [
+     2,
+     "91b2ffe8-155d-4b9f-82dd-868cc895856b",
+     "Incendiary Flow"
+    ],
+    [
+     3,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "d0d35864-1edc-4af1-9b89-3d7e94908011",
+     "Ramunap Ruins"
+    ],
+    [
+     4,
+     "390f1b56-264e-4336-83be-dc1fe79bfdcf",
+     "Smoldering Marsh"
+    ],
+    [
+     4,
+     "5c87e2fa-77f1-4978-b25f-f14d227301d1",
+     "Foreboding Ruins"
+    ],
+    [
+     2,
+     "af698bd5-5f56-4d2a-9f02-8c3e781210cd",
+     "Ifnir Deadlands"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "2c6934b6-67c4-457a-ae8f-59914fd8f256",
+     "Hazoret the Fervent"
+    ],
+    [
+     1,
+     "d09402cb-cf64-493e-a82d-244b31700710",
+     "Eldrazi Obligator"
+    ],
+    [
+     3,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     2,
+     "10ab3102-43a3-4c60-8641-2c5a7c1e29c2",
+     "Akoum Firebird"
+    ],
+    [
+     2,
+     "3656338d-ca08-465b-b09a-d8d8d1196eec",
+     "Blazing Volley"
+    ],
+    [
+     2,
+     "5ece7d03-9ee7-4953-a06e-9d8e41874903",
+     "Scavenger Grounds"
+    ],
+    [
+     2,
+     "b75c3902-633e-4d24-acde-d7a9cc8f466e",
+     "Glorybringer"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=16353&d=301014&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "shintaro-kurata"
+  },
+  {
+   "player": "Felix Leong",
+   "placing": 6,
+   "archetype": "Ramunap Red",
+   "format": "Standard",
+   "title": "Pro Tour Hour of Devastation (Kyoto): Ramunap Red",
+   "main": [
+    [
+     3,
+     "2c6934b6-67c4-457a-ae8f-59914fd8f256",
+     "Hazoret the Fervent"
+    ],
+    [
+     4,
+     "5b3ef91a-5804-43cc-a947-f25f33b7b88c",
+     "Ahn-Crop Crasher"
+    ],
+    [
+     4,
+     "df660a8e-39c2-455d-8860-522e2998a95e",
+     "Earthshaker Khenra"
+    ],
+    [
+     3,
+     "786baa29-afd4-40f0-95c8-920a972b9175",
+     "Kari Zev, Skyship Raider"
+    ],
+    [
+     4,
+     "f6634a84-a9ce-4bbd-bc2c-3f9179b7f16a",
+     "Village Messenger // Moonrise Intruder"
+    ],
+    [
+     4,
+     "a88f3881-4f43-4473-965f-f5c24ae5752f",
+     "Bomat Courier"
+    ],
+    [
+     4,
+     "26aba6fa-830f-4a7f-8618-488d8e00215a",
+     "Falkenrath Gorger"
+    ],
+    [
+     3,
+     "43ddc3e8-936b-4be0-9e64-484bbbd69016",
+     "Collective Defiance"
+    ],
+    [
+     4,
+     "91b2ffe8-155d-4b9f-82dd-868cc895856b",
+     "Incendiary Flow"
+    ],
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     15,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "256b8c23-589e-429d-9e6e-433d55079eb4",
+     "Sunscorched Desert"
+    ],
+    [
+     4,
+     "d0d35864-1edc-4af1-9b89-3d7e94908011",
+     "Ramunap Ruins"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "e0de0121-6185-45c5-9d88-a415b07347e0",
+     "Kari Zev's Expertise"
+    ],
+    [
+     3,
+     "168336e2-d795-4b75-bf21-ce128b0dd7b0",
+     "Harsh Mentor"
+    ],
+    [
+     3,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     3,
+     "fe16f1ab-58b4-4452-abe4-cbd9addd348f",
+     "Magma Spray"
+    ],
+    [
+     2,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=16353&d=301015&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "felix-leong"
+  },
+  {
+   "player": "Yusuke Sasabe",
+   "placing": 7,
+   "archetype": "Mono Black Zombies",
+   "format": "Standard",
+   "title": "Pro Tour Hour of Devastation (Kyoto): Mono Black Zombies",
+   "main": [
+    [
+     4,
+     "16f75a65-d067-4f79-81b9-833c373cf4d2",
+     "Cryptbreaker"
+    ],
+    [
+     4,
+     "88154d64-221f-4742-bccb-b1b61a2e8bf0",
+     "Dread Wanderer"
+    ],
+    [
+     4,
+     "7404c078-228b-4296-bf1f-62f57bf832d9",
+     "Relentless Dead"
+    ],
+    [
+     4,
+     "fd62ad01-601f-4250-bc2a-8ef3982e45c4",
+     "Diregraf Colossus"
+    ],
+    [
+     4,
+     "3f372107-6c52-4f1f-8bf0-7b3fa21b2cae",
+     "Lord of the Accursed"
+    ],
+    [
+     3,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     4,
+     "f5c2b700-da52-4436-b234-e32ba7759e17",
+     "Dark Salvation"
+    ],
+    [
+     3,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "494c819d-7d73-432b-8c96-4cb9dcd31094",
+     "Grasp of Darkness"
+    ],
+    [
+     2,
+     "bd104c7e-311e-4b03-98d3-5f20f3a99d26",
+     "Liliana's Mastery"
+    ],
+    [
+     19,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "af698bd5-5f56-4d2a-9f02-8c3e781210cd",
+     "Ifnir Deadlands"
+    ],
+    [
+     2,
+     "04eeb9ad-5c59-411b-8809-db8349838588",
+     "Westvale Abbey // Ormendahl, Profane Prince"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "d309e1e9-26e6-4a10-a3f4-352c7ba3f2ff",
+     "Scrapheap Scrounger"
+    ],
+    [
+     3,
+     "9a9bc316-9652-46d9-9448-57b8902f5d6f",
+     "Transgress the Mind"
+    ],
+    [
+     4,
+     "9c2bbab4-97a9-4aad-96ea-31d7ef9e28fe",
+     "Dispossess"
+    ],
+    [
+     2,
+     "bf276236-18a6-4a48-b47d-5227832d26e6",
+     "Never // Return"
+    ],
+    [
+     1,
+     "50b14338-9318-4327-a1dd-c0ef38903cc4",
+     "Skysovereign, Consul Flagship"
+    ],
+    [
+     2,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=16353&d=301018&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "yusuke-sasabe"
+  },
+  {
+   "player": "Seth Manfield",
+   "placing": 8,
+   "archetype": "Ramunap Red",
+   "format": "Standard",
+   "title": "Pro Tour Hour of Devastation (Kyoto): Ramunap Red",
+   "main": [
+    [
+     2,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     4,
+     "26aba6fa-830f-4a7f-8618-488d8e00215a",
+     "Falkenrath Gorger"
+    ],
+    [
+     4,
+     "a88f3881-4f43-4473-965f-f5c24ae5752f",
+     "Bomat Courier"
+    ],
+    [
+     4,
+     "df660a8e-39c2-455d-8860-522e2998a95e",
+     "Earthshaker Khenra"
+    ],
+    [
+     3,
+     "2c6934b6-67c4-457a-ae8f-59914fd8f256",
+     "Hazoret the Fervent"
+    ],
+    [
+     2,
+     "009240f3-b7f8-4cbe-a3e9-974da66fb62c",
+     "Soul-Scar Mage"
+    ],
+    [
+     2,
+     "786baa29-afd4-40f0-95c8-920a972b9175",
+     "Kari Zev, Skyship Raider"
+    ],
+    [
+     4,
+     "5b3ef91a-5804-43cc-a947-f25f33b7b88c",
+     "Ahn-Crop Crasher"
+    ],
+    [
+     4,
+     "91b2ffe8-155d-4b9f-82dd-868cc895856b",
+     "Incendiary Flow"
+    ],
+    [
+     2,
+     "43ddc3e8-936b-4be0-9e64-484bbbd69016",
+     "Collective Defiance"
+    ],
+    [
+     2,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     4,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     14,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "256b8c23-589e-429d-9e6e-433d55079eb4",
+     "Sunscorched Desert"
+    ],
+    [
+     4,
+     "d0d35864-1edc-4af1-9b89-3d7e94908011",
+     "Ramunap Ruins"
+    ],
+    [
+     1,
+     "91f34686-cb96-49c0-b4a7-49dd1fd076e2",
+     "Sea Gate Wreckage"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     1,
+     "2c6934b6-67c4-457a-ae8f-59914fd8f256",
+     "Hazoret the Fervent"
+    ],
+    [
+     1,
+     "91f34686-cb96-49c0-b4a7-49dd1fd076e2",
+     "Sea Gate Wreckage"
+    ],
+    [
+     4,
+     "fe16f1ab-58b4-4452-abe4-cbd9addd348f",
+     "Magma Spray"
+    ],
+    [
+     1,
+     "3b583358-d0d5-4f53-b06c-c6439156e684",
+     "Release the Gremlins"
+    ],
+    [
+     2,
+     "b75c3902-633e-4d24-acde-d7a9cc8f466e",
+     "Glorybringer"
+    ],
+    [
+     3,
+     "a57ad23b-cff3-45e5-98b3-1b20224aaa19",
+     "Chandra's Defeat"
+    ],
+    [
+     1,
+     "17c651c7-da4e-45e9-9a64-fad3e873123d",
+     "Reality Smasher"
+    ],
+    [
+     1,
+     "5ece7d03-9ee7-4953-a06e-9d8e41874903",
+     "Scavenger Grounds"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=16353&d=301016&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "seth-manfield"
+  }
+ ],
  "unmatched_decks": [],
  "unresolved": [],
  "fuzzy": {}

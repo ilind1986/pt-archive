@@ -175,7 +175,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "charles-gindy"
   },
   {
    "player": "Jan Ruess",
@@ -312,7 +315,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "jan-ruess"
   },
   {
    "player": "Shuhei Nakamura",
@@ -444,7 +450,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "shuhei-nakamura"
   },
   {
    "player": "Yong Han Choo",
@@ -611,7 +620,10 @@
    "source": "MTGTop8",
    "n_main": 61,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "yong-han-choo"
   },
   {
    "player": "Nico Bohny",
@@ -768,7 +780,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "nico-bohny"
   },
   {
    "player": "Makihito Mihara",
@@ -930,7 +945,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "makihito-mihara"
   },
   {
    "player": "Marijn Lybaert",
@@ -1062,7 +1080,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "marijn-lybaert"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -1189,7 +1210,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "tempo",
+   "family_source": "keyword",
+   "player_id": "paulo-vitor-damo-da-rosa"
   }
  ],
  "unmatched_decks": [],

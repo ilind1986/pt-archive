@@ -200,7 +200,10 @@
    "source": "MTGTop8",
    "n_main": 61,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "gabriel-nassif"
   },
   {
    "player": "Luis Scott-Vargas",
@@ -342,7 +345,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "luis-scott-vargas"
   },
   {
    "player": "Akimasa Yamamoto",
@@ -484,7 +490,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "akimasa-yamamoto"
   },
   {
    "player": "Brian Robinson",
@@ -646,7 +655,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "brian-robinson"
   },
   {
    "player": "Matteo Orsini-Jones",
@@ -788,7 +800,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "matteo-orsini-jones"
   },
   {
    "player": "Cedric Phillips",
@@ -905,7 +920,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "cedric-phillips"
   },
   {
    "player": "Jan Ruess",
@@ -1037,7 +1055,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "jan-ruess"
   },
   {
    "player": "Masayu Tanahashi",
@@ -1179,7 +1200,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "tempo",
+   "family_source": "keyword",
+   "player_id": "masayu-tanahashi"
   }
  ],
  "unmatched_decks": [],

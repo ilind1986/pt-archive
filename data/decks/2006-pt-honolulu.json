@@ -155,7 +155,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "mark-herberholz"
   },
   {
    "player": "Craig Jones",
@@ -302,7 +305,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "craig-jones"
   },
   {
    "player": "Tiago Chan",
@@ -419,7 +425,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "tiago-chan"
   },
   {
    "player": "Olivier Ruel",
@@ -571,7 +580,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "olivier-ruel"
   },
   {
    "player": "Osyp Lebedowicz",
@@ -718,7 +730,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "osyp-lebedowicz"
   },
   {
    "player": "Maximilian Bracht",
@@ -860,7 +875,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "maximilian-bracht"
   },
   {
    "player": "Ruud Warmenhoven",
@@ -1002,7 +1020,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "ruud-warmenhoven"
   },
   {
    "player": "Antoine Ruel",
@@ -1129,7 +1150,10 @@
    "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "antoine-ruel"
   }
  ],
  "unmatched_decks": [],

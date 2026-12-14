@@ -38,7 +38,7 @@
   {
    "player": "Farid Meraghni",
    "placing": 1,
-   "archetype": null,
+   "archetype": "Pro Tour San Diego 2002: G/R/U",
    "format": "Limited",
    "title": "Pro Tour San Diego 2002: G/R/U",
    "main": [
@@ -275,12 +275,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 18,
-   "fidelity": "partial"
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "farid-meraghni"
   },
   {
    "player": "Jens Thorén",
    "placing": 2,
-   "archetype": null,
+   "archetype": "Pro Tour San Diego 2002: W/G/B",
    "format": "Limited",
    "title": "Pro Tour San Diego 2002: W/G/B",
    "main": [
@@ -492,12 +495,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 20,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "jens-thoren"
   },
   {
    "player": "Donald Gallitz",
    "placing": 3,
-   "archetype": null,
+   "archetype": "Pro Tour San Diego 2002: W/U/B",
    "format": "Limited",
    "title": "Pro Tour San Diego 2002: W/U/B",
    "main": [
@@ -729,12 +735,15 @@
    "source": "MTGTop8",
    "n_main": 41,
    "n_side": 18,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "donald-gallitz"
   },
   {
    "player": "Andrew Wolf",
    "placing": 4,
-   "archetype": null,
+   "archetype": "Pro Tour San Diego 2002: G/R",
    "format": "Limited",
    "title": "Pro Tour San Diego 2002: G/R",
    "main": [
@@ -946,12 +955,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "andrew-wolf"
   },
   {
    "player": "Jeff Cunningham",
    "placing": 5,
-   "archetype": null,
+   "archetype": "Pro Tour San Diego 2002: B/U",
    "format": "Limited",
    "title": "Pro Tour San Diego 2002: B/U",
    "main": [
@@ -1168,12 +1180,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "jeff-cunningham"
   },
   {
    "player": "Frederico Bastos",
    "placing": 6,
-   "archetype": null,
+   "archetype": "Pro Tour San Diego 2002: G/R",
    "format": "Limited",
    "title": "Pro Tour San Diego 2002: G/R",
    "main": [
@@ -1420,12 +1435,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "frederico-bastos"
   },
   {
    "player": "Neil Reeves",
    "placing": 7,
-   "archetype": null,
+   "archetype": "Pro Tour San Diego 2002: B/U",
    "format": "Limited",
    "title": "Pro Tour San Diego 2002: B/U",
    "main": [
@@ -1637,12 +1655,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "neil-reeves"
   },
   {
    "player": "Eric Froehlich",
    "placing": 8,
-   "archetype": null,
+   "archetype": "Pro Tour San Diego 2002: W/U/B",
    "format": "Limited",
    "title": "Pro Tour San Diego 2002: W/U/B",
    "main": [
@@ -1859,7 +1880,10 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "eric-froehlich"
   }
  ],
  "unmatched_decks": [],

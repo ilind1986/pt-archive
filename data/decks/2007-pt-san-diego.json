@@ -22,7 +22,7 @@
   {
    "player": "Yuuta Takahashi",
    "placing": 2,
-   "archetype": null,
+   "archetype": "Pro Tour San Diego 2007 (Two-Headed Giant): Red / Green / Splash White",
    "format": "Limited",
    "title": "Pro Tour San Diego 2007 (Two-Headed Giant): Red / Green / Splash White",
    "main": [
@@ -163,7 +163,10 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 0,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "yuuta-takahashi"
   }
  ],
  "unmatched_decks": [],

@@ -38,7 +38,7 @@
   {
    "player": "Eivind Nitter",
    "placing": 1,
-   "archetype": null,
+   "archetype": "Pro Tour Nice 2002: Green / Red",
    "format": "Limited",
    "title": "Pro Tour Nice 2002: Green / Red",
    "main": [
@@ -245,12 +245,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "eivind-nitter"
   },
   {
    "player": "Bram Snepvangers",
    "placing": 2,
-   "archetype": null,
+   "archetype": "Pro Tour Nice 2002: White / Blue / Black",
    "format": "Limited",
    "title": "Pro Tour Nice 2002: White / Blue / Black",
    "main": [
@@ -482,12 +485,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "bram-snepvangers"
   },
   {
    "player": "Svend Geertsen",
    "placing": 3,
-   "archetype": null,
+   "archetype": "Pro Tour Nice 2002: Blue / Black",
    "format": "Limited",
    "title": "Pro Tour Nice 2002: Blue / Black",
    "main": [
@@ -709,12 +715,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "svend-geertsen"
   },
   {
    "player": "Brian Davis",
    "placing": 4,
-   "archetype": null,
+   "archetype": "Pro Tour Nice 2002: White / Red",
    "format": "Limited",
    "title": "Pro Tour Nice 2002: White / Red",
    "main": [
@@ -956,12 +965,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "brian-davis"
   },
   {
    "player": "Kai Budde",
    "placing": 5,
-   "archetype": null,
+   "archetype": "Pro Tour Nice 2002: White / Blue / Splash black",
    "format": "Limited",
    "title": "Pro Tour Nice 2002: White / Blue / Splash black",
    "main": [
@@ -1193,12 +1205,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "kai-budde"
   },
   {
    "player": "Anton Jonsson",
    "placing": 6,
-   "archetype": null,
+   "archetype": "Pro Tour Nice 2002: Black / Red",
    "format": "Limited",
    "title": "Pro Tour Nice 2002: Black / Red",
    "main": [
@@ -1425,12 +1440,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "anton-jonsson"
   },
   {
    "player": "Gary Talim",
    "placing": 7,
-   "archetype": null,
+   "archetype": "Pro Tour Nice 2002: Green / Red",
    "format": "Limited",
    "title": "Pro Tour Nice 2002: Green / Red",
    "main": [
@@ -1642,12 +1660,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "gary-talim"
   },
   {
    "player": "Benjamin Niedrig",
    "placing": 8,
-   "archetype": null,
+   "archetype": "Pro Tour Nice 2002: Blue / Black",
    "format": "Limited",
    "title": "Pro Tour Nice 2002: Blue / Black",
    "main": [
@@ -1894,7 +1915,10 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "benjamin-niedrig"
   }
  ],
  "unmatched_decks": [],

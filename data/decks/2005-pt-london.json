@@ -38,7 +38,7 @@
   {
    "player": "Geoffrey Siron",
    "placing": 1,
-   "archetype": null,
+   "archetype": "Pro Tour London 2005: Red / Splash White",
    "format": "Limited",
    "title": "Pro Tour London 2005: Red / Splash White",
    "main": [
@@ -250,12 +250,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "geoffrey-siron"
   },
   {
    "player": "Tsuyoshi Fujita",
    "placing": 2,
-   "archetype": null,
+   "archetype": "Pro Tour London 2005: Green / Blue",
    "format": "Limited",
    "title": "Pro Tour London 2005: Green / Blue",
    "main": [
@@ -492,12 +495,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "tsuyoshi-fujita"
   },
   {
    "player": "Johan Sadeghpour",
    "placing": 3,
-   "archetype": null,
+   "archetype": "Pro Tour London 2005: White / Black",
    "format": "Limited",
    "title": "Pro Tour London 2005: White / Black",
    "main": [
@@ -734,12 +740,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "johan-sadeghpour"
   },
   {
    "player": "Antti Malin",
    "placing": 4,
-   "archetype": null,
+   "archetype": "Pro Tour London 2005: White / Black",
    "format": "Limited",
    "title": "Pro Tour London 2005: White / Black",
    "main": [
@@ -976,12 +985,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 23,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "antti-malin"
   },
   {
    "player": "Masashi Oiso",
    "placing": 5,
-   "archetype": null,
+   "archetype": "Pro Tour London 2005: Green / Black / Splash Red",
    "format": "Limited",
    "title": "Pro Tour London 2005: Green / Black / Splash Red",
    "main": [
@@ -1213,12 +1225,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "masashi-oiso"
   },
   {
    "player": "Tomi Walamies",
    "placing": 6,
-   "archetype": null,
+   "archetype": "Pro Tour London 2005: Green / Blue",
    "format": "Limited",
    "title": "Pro Tour London 2005: Green / Blue",
    "main": [
@@ -1455,12 +1470,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "partial"
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "tomi-walamies"
   },
   {
    "player": "Arnost Zidek",
    "placing": 7,
-   "archetype": null,
+   "archetype": "Pro Tour London 2005: Blue / Black",
    "format": "Limited",
    "title": "Pro Tour London 2005: Blue / Black",
    "main": [
@@ -1677,12 +1695,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "arnost-zidek"
   },
   {
    "player": "David Larsson",
    "placing": 8,
-   "archetype": null,
+   "archetype": "Pro Tour London 2005: Green / White",
    "format": "Limited",
    "title": "Pro Tour London 2005: Green / White",
    "main": [
@@ -1919,7 +1940,10 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 23,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "david-larsson"
   }
  ],
  "unmatched_decks": [],

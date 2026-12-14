@@ -34,7 +34,463 @@
    "player": "Sam Sherman"
   }
  ],
- "decks": [],
+ "decks": [
+  {
+   "player": "Eli Kassis",
+   "placing": 1,
+   "archetype": "Golgari Aggro",
+   "format": "Standard",
+   "title": "Mythic Championship VI Richmond: Golgari Aggro",
+   "main": [
+    [
+     4,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     2,
+     "d00ade82-caab-43c6-9756-6e9e6edfc519",
+     "Once Upon a Time"
+    ],
+    [
+     3,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     2,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     2,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     2,
+     "5e958212-6a5b-4288-8d31-f1572619d7dc",
+     "Liliana, Dreadhorde General"
+    ],
+    [
+     3,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     3,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     4,
+     "e3d7cea4-0d4c-4320-966d-17ef69b5e433",
+     "Edgewall Innkeeper"
+    ],
+    [
+     3,
+     "b8619990-9dc2-4fcc-bc7e-457b77cd2a8e",
+     "Rankle, Master of Pranks"
+    ],
+    [
+     2,
+     "2db17cfc-0947-407f-bd53-d64a48eec314",
+     "Order of Midnight // Alter Fate"
+    ],
+    [
+     4,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     2,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     4,
+     "10c0f814-e302-49ff-aded-1b8d8424fd60",
+     "Foulmire Knight // Profane Insight"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "002965be-a36f-4a09-9ce0-c6535bca1703",
+     "Veil of Summer"
+    ],
+    [
+     2,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     2,
+     "b2187f45-80ae-4ac4-9f83-5eb7a00978e2",
+     "Sorcerous Spyglass"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "27c2b8ce-17b9-4f6c-8444-3bdc636dd413",
+     "Cavalier of Night"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=23628&d=363792&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "eli-kassis"
+  },
+  {
+   "player": "Austin Bursavich",
+   "placing": 5,
+   "archetype": "Sultai Control",
+   "format": "Standard",
+   "title": "Mythic Championship VI Richmond: Sultai Control",
+   "main": [
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     1,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "d00ade82-caab-43c6-9756-6e9e6edfc519",
+     "Once Upon a Time"
+    ],
+    [
+     4,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     1,
+     "5e958212-6a5b-4288-8d31-f1572619d7dc",
+     "Liliana, Dreadhorde General"
+    ],
+    [
+     2,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     4,
+     "60c60923-ff1b-43f7-8768-731499fcffc9",
+     "Oko, Thief of Crowns"
+    ],
+    [
+     4,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ],
+    [
+     4,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     4,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     3,
+     "002965be-a36f-4a09-9ce0-c6535bca1703",
+     "Veil of Summer"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=23628&d=363796&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "austin-bursavich"
+  },
+  {
+   "player": "Sam Sherman",
+   "placing": 8,
+   "archetype": "Sultai Sacrifice",
+   "format": "Standard",
+   "title": "Mythic Championship VI Richmond: Sultai Sacrifice",
+   "main": [
+    [
+     4,
+     "60c60923-ff1b-43f7-8768-731499fcffc9",
+     "Oko, Thief of Crowns"
+    ],
+    [
+     2,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     3,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     3,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     2,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ],
+    [
+     2,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     4,
+     "d00ade82-caab-43c6-9756-6e9e6edfc519",
+     "Once Upon a Time"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     4,
+     "acdbaa99-18c9-4aa1-8797-69837ca7d8f5",
+     "Rotting Regisaur"
+    ],
+    [
+     1,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     2,
+     "002965be-a36f-4a09-9ce0-c6535bca1703",
+     "Veil of Summer"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=23628&d=363851&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "sam-sherman"
+  }
+ ],
  "unmatched_decks": [],
  "unresolved": [],
  "fuzzy": {}

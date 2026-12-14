@@ -34,7 +34,1328 @@
    "player": "Martin Juza"
   }
  ],
- "decks": [],
+ "decks": [
+  {
+   "player": "Chris Kvartek",
+   "placing": 1,
+   "archetype": "Simic Aggro",
+   "format": "Standard",
+   "title": "Mythic Championship V: Simic Aggro",
+   "main": [
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     11,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "3e83dec6-e1a0-4137-aaab-308dfd3122e1",
+     "Vivien, Arkbow Ranger"
+    ],
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     4,
+     "b685757b-521e-4353-a233-97052359723d",
+     "Questing Beast"
+    ],
+    [
+     4,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "013e4281-4e3e-47c2-ac9a-f570668bcb16",
+     "Maraleaf Pixie"
+    ],
+    [
+     4,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     4,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ],
+    [
+     1,
+     "ff8f5a4b-112a-425e-b489-7ee26d1d9fb3",
+     "Voracious Hydra"
+    ],
+    [
+     4,
+     "60c60923-ff1b-43f7-8768-731499fcffc9",
+     "Oko, Thief of Crowns"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "724bc69c-cd09-4ff8-91e7-70500b9474e1",
+     "Frilled Mystic"
+    ],
+    [
+     1,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     4,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     3,
+     "93723b12-db34-4047-885e-8606415b1553",
+     "Ashiok, Dream Render"
+    ],
+    [
+     3,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     3,
+     "ff8f5a4b-112a-425e-b489-7ee26d1d9fb3",
+     "Voracious Hydra"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=23371&d=361218&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "chris-kvartek"
+  },
+  {
+   "player": "Jean-Emmanuel Depraz",
+   "placing": 2,
+   "archetype": "Bant Golos",
+   "format": "Standard",
+   "title": "Mythic Championship V: Bant Golos",
+   "main": [
+    [
+     1,
+     "ad1712d8-809f-410c-8b91-ffe6fb8a69a1",
+     "Azorius Guildgate"
+    ],
+    [
+     1,
+     "73c423b7-cab8-4e69-8070-9edbf96a6c2c",
+     "Boros Guildgate"
+    ],
+    [
+     1,
+     "ec96cde2-f1e6-495c-94e2-3e8ae79e556c",
+     "Thornwood Falls"
+    ],
+    [
+     1,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     2,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     1,
+     "5ff1d6d8-8cea-4a25-90d9-b575f4c99bc8",
+     "Plaza of Harmony"
+    ],
+    [
+     1,
+     "45429b2c-be3b-4b2e-9bab-a059ccbda8cd",
+     "Blossoming Sands"
+    ],
+    [
+     2,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "e8705df9-6439-4930-91b6-229f818559af",
+     "Simic Guildgate"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "aa959340-c869-4caa-92c7-572bd8d23eef",
+     "Field of the Dead"
+    ],
+    [
+     1,
+     "5d641bf6-0f93-4189-8dc1-ec7ea446dade",
+     "Tranquil Cove"
+    ],
+    [
+     1,
+     "75b235d3-595a-4859-be45-9559d8445db5",
+     "Selesnya Guildgate"
+    ],
+    [
+     1,
+     "57b37df5-fee4-4720-931f-f0cb0a8b338c",
+     "Orzhov Guildgate"
+    ],
+    [
+     1,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     3,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     3,
+     "36c78a5f-0148-4596-a346-f8e35037b694",
+     "Time Wipe"
+    ],
+    [
+     4,
+     "30afacd9-4680-4aac-8c22-584f9418822d",
+     "Circuitous Route"
+    ],
+    [
+     1,
+     "a1d17244-9c92-4094-9843-d7ee31c85ea4",
+     "Realm-Cloaked Giant // Cast Off"
+    ],
+    [
+     3,
+     "d00ade82-caab-43c6-9756-6e9e6edfc519",
+     "Once Upon a Time"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     1,
+     "22c75ad5-237c-4dbd-bbc4-3058a3db408f",
+     "Beanstalk Giant // Fertile Footsteps"
+    ],
+    [
+     3,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     2,
+     "4cd82c7a-86df-4d29-b578-c009208c0d4b",
+     "Agent of Treachery"
+    ],
+    [
+     3,
+     "d18a0815-59d3-4667-b52b-9acda741215e",
+     "Arboreal Grazer"
+    ],
+    [
+     4,
+     "efe9c3e0-7315-408e-9903-9d25a681039b",
+     "Golos, Tireless Pilgrim"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "d9167046-7908-4d16-8cc1-3eb02d1ba547",
+     "Glass Casket"
+    ],
+    [
+     2,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     3,
+     "002965be-a36f-4a09-9ce0-c6535bca1703",
+     "Veil of Summer"
+    ],
+    [
+     1,
+     "a1d17244-9c92-4094-9843-d7ee31c85ea4",
+     "Realm-Cloaked Giant // Cast Off"
+    ],
+    [
+     1,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     1,
+     "4cd82c7a-86df-4d29-b578-c009208c0d4b",
+     "Agent of Treachery"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=23371&d=361234&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "jean-emmanuel-depraz"
+  },
+  {
+   "player": "Matt Nass",
+   "placing": 3,
+   "archetype": "Bant Golos",
+   "format": "Standard",
+   "title": "Mythic Championship V: Bant Golos",
+   "main": [
+    [
+     3,
+     "d18a0815-59d3-4667-b52b-9acda741215e",
+     "Arboreal Grazer"
+    ],
+    [
+     4,
+     "efe9c3e0-7315-408e-9903-9d25a681039b",
+     "Golos, Tireless Pilgrim"
+    ],
+    [
+     3,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     2,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     2,
+     "4cd82c7a-86df-4d29-b578-c009208c0d4b",
+     "Agent of Treachery"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "d00ade82-caab-43c6-9756-6e9e6edfc519",
+     "Once Upon a Time"
+    ],
+    [
+     2,
+     "a1d17244-9c92-4094-9843-d7ee31c85ea4",
+     "Realm-Cloaked Giant // Cast Off"
+    ],
+    [
+     4,
+     "30afacd9-4680-4aac-8c22-584f9418822d",
+     "Circuitous Route"
+    ],
+    [
+     1,
+     "36c78a5f-0148-4596-a346-f8e35037b694",
+     "Time Wipe"
+    ],
+    [
+     3,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     4,
+     "aa959340-c869-4caa-92c7-572bd8d23eef",
+     "Field of the Dead"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "45429b2c-be3b-4b2e-9bab-a059ccbda8cd",
+     "Blossoming Sands"
+    ],
+    [
+     2,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     1,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     2,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     1,
+     "5ff1d6d8-8cea-4a25-90d9-b575f4c99bc8",
+     "Plaza of Harmony"
+    ],
+    [
+     1,
+     "57b37df5-fee4-4720-931f-f0cb0a8b338c",
+     "Orzhov Guildgate"
+    ],
+    [
+     1,
+     "73c423b7-cab8-4e69-8070-9edbf96a6c2c",
+     "Boros Guildgate"
+    ],
+    [
+     1,
+     "75b235d3-595a-4859-be45-9559d8445db5",
+     "Selesnya Guildgate"
+    ],
+    [
+     1,
+     "bf75a3d1-f184-4b48-a913-21caee1db084",
+     "Izzet Guildgate"
+    ],
+    [
+     1,
+     "ad1712d8-809f-410c-8b91-ffe6fb8a69a1",
+     "Azorius Guildgate"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "4cd82c7a-86df-4d29-b578-c009208c0d4b",
+     "Agent of Treachery"
+    ],
+    [
+     1,
+     "a98c2d81-4add-4292-bbdd-e1b69ff936d4",
+     "Planar Cleansing"
+    ],
+    [
+     3,
+     "002965be-a36f-4a09-9ce0-c6535bca1703",
+     "Veil of Summer"
+    ],
+    [
+     2,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ],
+    [
+     4,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     2,
+     "0e4150db-ac43-48b4-9791-0d874906acf5",
+     "Deputy of Detention"
+    ],
+    [
+     1,
+     "5917216f-5b42-41fa-8976-401bdbeb782e",
+     "Divine Visitation"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=23371&d=361258&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "matt-nass"
+  },
+  {
+   "player": "Ondrej Strasky",
+   "placing": 4,
+   "archetype": "Bant PW",
+   "format": "Standard",
+   "title": "Mythic Championship V: Bant PW",
+   "main": [
+    [
+     3,
+     "0e4150db-ac43-48b4-9791-0d874906acf5",
+     "Deputy of Detention"
+    ],
+    [
+     4,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     4,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "4cd82c7a-86df-4d29-b578-c009208c0d4b",
+     "Agent of Treachery"
+    ],
+    [
+     2,
+     "d18a0815-59d3-4667-b52b-9acda741215e",
+     "Arboreal Grazer"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     4,
+     "60c60923-ff1b-43f7-8768-731499fcffc9",
+     "Oko, Thief of Crowns"
+    ],
+    [
+     4,
+     "d00ade82-caab-43c6-9756-6e9e6edfc519",
+     "Once Upon a Time"
+    ],
+    [
+     2,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "002965be-a36f-4a09-9ce0-c6535bca1703",
+     "Veil of Summer"
+    ],
+    [
+     2,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     2,
+     "93723b12-db34-4047-885e-8606415b1553",
+     "Ashiok, Dream Render"
+    ],
+    [
+     2,
+     "3cef501b-5ce1-4699-89a5-3949f7e65bf1",
+     "Tolsimir, Friend to Wolves"
+    ],
+    [
+     3,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     3,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ],
+    [
+     1,
+     "68e87559-7cae-4dcf-b7cd-a61f19bcd840",
+     "Mass Manipulation"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=23371&d=361253&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "ondrej-strasky"
+  },
+  {
+   "player": "Stanislav Cifka",
+   "placing": 5,
+   "archetype": "Bant PW",
+   "format": "Standard",
+   "title": "Mythic Championship V: Bant PW",
+   "main": [
+    [
+     2,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     2,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "d00ade82-caab-43c6-9756-6e9e6edfc519",
+     "Once Upon a Time"
+    ],
+    [
+     4,
+     "60c60923-ff1b-43f7-8768-731499fcffc9",
+     "Oko, Thief of Crowns"
+    ],
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     1,
+     "4cd82c7a-86df-4d29-b578-c009208c0d4b",
+     "Agent of Treachery"
+    ],
+    [
+     2,
+     "d18a0815-59d3-4667-b52b-9acda741215e",
+     "Arboreal Grazer"
+    ],
+    [
+     3,
+     "0e4150db-ac43-48b4-9791-0d874906acf5",
+     "Deputy of Detention"
+    ],
+    [
+     4,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     4,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "3cef501b-5ce1-4699-89a5-3949f7e65bf1",
+     "Tolsimir, Friend to Wolves"
+    ],
+    [
+     2,
+     "93723b12-db34-4047-885e-8606415b1553",
+     "Ashiok, Dream Render"
+    ],
+    [
+     2,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     2,
+     "002965be-a36f-4a09-9ce0-c6535bca1703",
+     "Veil of Summer"
+    ],
+    [
+     1,
+     "68e87559-7cae-4dcf-b7cd-a61f19bcd840",
+     "Mass Manipulation"
+    ],
+    [
+     3,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=23371&d=361229&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "stanislav-cifka"
+  },
+  {
+   "player": "Alexander Hayne",
+   "placing": 6,
+   "archetype": "Bant Golos",
+   "format": "Standard",
+   "title": "Mythic Championship V: Bant Golos",
+   "main": [
+    [
+     1,
+     "36c78a5f-0148-4596-a346-f8e35037b694",
+     "Time Wipe"
+    ],
+    [
+     2,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "d00ade82-caab-43c6-9756-6e9e6edfc519",
+     "Once Upon a Time"
+    ],
+    [
+     4,
+     "30afacd9-4680-4aac-8c22-584f9418822d",
+     "Circuitous Route"
+    ],
+    [
+     1,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     2,
+     "4cd82c7a-86df-4d29-b578-c009208c0d4b",
+     "Agent of Treachery"
+    ],
+    [
+     2,
+     "a1d17244-9c92-4094-9843-d7ee31c85ea4",
+     "Realm-Cloaked Giant // Cast Off"
+    ],
+    [
+     2,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     2,
+     "22c75ad5-237c-4dbd-bbc4-3058a3db408f",
+     "Beanstalk Giant // Fertile Footsteps"
+    ],
+    [
+     3,
+     "d18a0815-59d3-4667-b52b-9acda741215e",
+     "Arboreal Grazer"
+    ],
+    [
+     4,
+     "efe9c3e0-7315-408e-9903-9d25a681039b",
+     "Golos, Tireless Pilgrim"
+    ],
+    [
+     1,
+     "e8705df9-6439-4930-91b6-229f818559af",
+     "Simic Guildgate"
+    ],
+    [
+     1,
+     "45429b2c-be3b-4b2e-9bab-a059ccbda8cd",
+     "Blossoming Sands"
+    ],
+    [
+     1,
+     "bf75a3d1-f184-4b48-a913-21caee1db084",
+     "Izzet Guildgate"
+    ],
+    [
+     1,
+     "75b235d3-595a-4859-be45-9559d8445db5",
+     "Selesnya Guildgate"
+    ],
+    [
+     1,
+     "ad1712d8-809f-410c-8b91-ffe6fb8a69a1",
+     "Azorius Guildgate"
+    ],
+    [
+     1,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     1,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     1,
+     "5d641bf6-0f93-4189-8dc1-ec7ea446dade",
+     "Tranquil Cove"
+    ],
+    [
+     1,
+     "ec96cde2-f1e6-495c-94e2-3e8ae79e556c",
+     "Thornwood Falls"
+    ],
+    [
+     1,
+     "fa2da325-6859-45bb-b185-35526b01bcc1",
+     "Golgari Guildgate"
+    ],
+    [
+     1,
+     "73c423b7-cab8-4e69-8070-9edbf96a6c2c",
+     "Boros Guildgate"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "aa959340-c869-4caa-92c7-572bd8d23eef",
+     "Field of the Dead"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     3,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ],
+    [
+     2,
+     "3cef501b-5ce1-4699-89a5-3949f7e65bf1",
+     "Tolsimir, Friend to Wolves"
+    ],
+    [
+     2,
+     "93723b12-db34-4047-885e-8606415b1553",
+     "Ashiok, Dream Render"
+    ],
+    [
+     2,
+     "002965be-a36f-4a09-9ce0-c6535bca1703",
+     "Veil of Summer"
+    ],
+    [
+     2,
+     "60c60923-ff1b-43f7-8768-731499fcffc9",
+     "Oko, Thief of Crowns"
+    ],
+    [
+     1,
+     "36c78a5f-0148-4596-a346-f8e35037b694",
+     "Time Wipe"
+    ],
+    [
+     1,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     1,
+     "4cd82c7a-86df-4d29-b578-c009208c0d4b",
+     "Agent of Treachery"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=23371&d=361223&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "alexander-hayne"
+  },
+  {
+   "player": "William Jensen",
+   "placing": 7,
+   "archetype": "Simic Aggro",
+   "format": "Standard",
+   "title": "Mythic Championship V: Simic Aggro",
+   "main": [
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     4,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     4,
+     "b685757b-521e-4353-a233-97052359723d",
+     "Questing Beast"
+    ],
+    [
+     4,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ],
+    [
+     4,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     4,
+     "d00ade82-caab-43c6-9756-6e9e6edfc519",
+     "Once Upon a Time"
+    ],
+    [
+     4,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     4,
+     "60c60923-ff1b-43f7-8768-731499fcffc9",
+     "Oko, Thief of Crowns"
+    ],
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     11,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     3,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     1,
+     "de75e5dd-8a52-406c-b55c-96d686885500",
+     "Castle Garenbrig"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     3,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     2,
+     "002965be-a36f-4a09-9ce0-c6535bca1703",
+     "Veil of Summer"
+    ],
+    [
+     1,
+     "93723b12-db34-4047-885e-8606415b1553",
+     "Ashiok, Dream Render"
+    ],
+    [
+     4,
+     "ff8f5a4b-112a-425e-b489-7ee26d1d9fb3",
+     "Voracious Hydra"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=23371&d=361221&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "william-jensen"
+  },
+  {
+   "player": "Martin Juza",
+   "placing": 8,
+   "archetype": "Bant PW",
+   "format": "Standard",
+   "title": "Mythic Championship V: Bant PW",
+   "main": [
+    [
+     2,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     2,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     4,
+     "60c60923-ff1b-43f7-8768-731499fcffc9",
+     "Oko, Thief of Crowns"
+    ],
+    [
+     4,
+     "d00ade82-caab-43c6-9756-6e9e6edfc519",
+     "Once Upon a Time"
+    ],
+    [
+     2,
+     "d18a0815-59d3-4667-b52b-9acda741215e",
+     "Arboreal Grazer"
+    ],
+    [
+     2,
+     "0e4150db-ac43-48b4-9791-0d874906acf5",
+     "Deputy of Detention"
+    ],
+    [
+     2,
+     "4cd82c7a-86df-4d29-b578-c009208c0d4b",
+     "Agent of Treachery"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     4,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     4,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "002965be-a36f-4a09-9ce0-c6535bca1703",
+     "Veil of Summer"
+    ],
+    [
+     2,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     2,
+     "93723b12-db34-4047-885e-8606415b1553",
+     "Ashiok, Dream Render"
+    ],
+    [
+     2,
+     "3cef501b-5ce1-4699-89a5-3949f7e65bf1",
+     "Tolsimir, Friend to Wolves"
+    ],
+    [
+     4,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     3,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=23371&d=361220&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "martin-juza"
+  }
+ ],
  "unmatched_decks": [],
  "unresolved": [],
  "fuzzy": {}

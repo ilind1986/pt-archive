@@ -38,7 +38,7 @@
   {
    "player": "Kai Budde",
    "placing": 1,
-   "archetype": null,
+   "archetype": "Blue/Red Trix",
    "format": "Decks",
    "title": "Kai Budde's Blue/Red Trix deck",
    "main": [
@@ -154,12 +154,15 @@
    "source_url": "https://mtg.wiki/page/2001_Pro_Tour_New_Orleans/Decks#Kai_Budde_and_Benedikt_Klauser",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "combo",
+   "family_source": "keyword",
+   "player_id": "kai-budde"
   },
   {
    "player": "Tomi Walamies",
    "placing": 2,
-   "archetype": null,
+   "archetype": "WUG Control",
    "format": "Decks",
    "title": "Tomi Walamies's WUG Control deck",
    "main": [
@@ -320,12 +323,15 @@
    "source_url": "https://mtg.wiki/page/2001_Pro_Tour_New_Orleans/Decks#Tomi_Walamies",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "tomi-walamies"
   },
   {
    "player": "Jelger Wiegersma",
    "placing": 3,
-   "archetype": null,
+   "archetype": "Oath",
    "format": "Decks",
    "title": "Jelger Wiegersma's Oath deck",
    "main": [
@@ -496,12 +502,15 @@
    "source_url": "https://mtg.wiki/page/2001_Pro_Tour_New_Orleans/Decks#Jelger_Wiegersma",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "combo",
+   "family_source": "keyword",
+   "player_id": "jelger-wiegersma"
   },
   {
    "player": "David Humpherys",
    "placing": 4,
-   "archetype": null,
+   "archetype": "Benzo",
    "format": "Decks",
    "title": "David Humpherys's ''Benzo'' deck",
    "main": [
@@ -697,12 +706,15 @@
    "source_url": "https://mtg.wiki/page/2001_Pro_Tour_New_Orleans/Decks#David_Humpherys_and_Darwin_Kastle",
    "n_main": 60,
    "n_side": 30,
-   "fidelity": "partial"
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "dave-humpherys"
   },
   {
    "player": "Anton Jonsson",
    "placing": 5,
-   "archetype": null,
+   "archetype": "Three-Deuce",
    "format": "Decks",
    "title": "Anton Jonsson's Three-Deuce deck",
    "main": [
@@ -823,12 +835,15 @@
    "source_url": "https://mtg.wiki/page/2001_Pro_Tour_New_Orleans/Decks#Anton_Jonsson",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "anton-jonsson"
   },
   {
    "player": "Raphaël Gennari",
    "placing": 6,
-   "archetype": null,
+   "archetype": "Secret Force",
    "format": "Decks",
    "title": "Raphaël Gennari's Secret Force deck",
    "main": [
@@ -959,12 +974,15 @@
    "source_url": "https://mtg.wiki/page/2001_Pro_Tour_New_Orleans/Decks#Raphaël_Gennari",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "raphael-gennari"
   },
   {
    "player": "Darwin Kastle",
    "placing": 7,
-   "archetype": null,
+   "archetype": "Benzo",
    "format": "Decks",
    "title": "David Humpherys's ''Benzo'' deck",
    "main": [
@@ -1160,12 +1178,15 @@
    "source_url": "https://mtg.wiki/page/2001_Pro_Tour_New_Orleans/Decks#David_Humpherys_and_Darwin_Kastle",
    "n_main": 60,
    "n_side": 30,
-   "fidelity": "partial"
+   "fidelity": "partial",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "darwin-kastle"
   },
   {
    "player": "Benedikt Klauser",
    "placing": 8,
-   "archetype": null,
+   "archetype": "Blue/Red Trix",
    "format": "Decks",
    "title": "Kai Budde's Blue/Red Trix deck",
    "main": [
@@ -1281,7 +1302,10 @@
    "source_url": "https://mtg.wiki/page/2001_Pro_Tour_New_Orleans/Decks#Kai_Budde_and_Benedikt_Klauser",
    "n_main": 60,
    "n_side": 15,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": "combo",
+   "family_source": "keyword",
+   "player_id": "benedikt-klauser"
   }
  ],
  "unmatched_decks": [

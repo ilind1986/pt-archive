@@ -123,7 +123,10 @@ def main():
                 r = {n for n in r if L.r(n) in pool["legal"]}
             parts.append({"label": p["label"], "type": p["type"], "note": p.get("note"),
                           "sets": [{"code": c, "name": sets.get(c, {}).get("name", c.upper())} for c in s],
-                          "banned": sorted(b), "restricted": sorted(r), "pool_size": len(pool["legal"]) if pool else None})
+                          "banned": sorted(b), "restricted": sorted(r), "pool_size": len(pool["legal"]) if pool else None,
+                          # image keys for every listed card, so a banned card that was never played still previews
+                          "imgs": {n: img_key(cards[o]["img"]) for n in b | r
+                                   if (o := L.r(n)) and o in cards and cards[o].get("img")}})
         decks = []
         for i, d in enumerate(dk["decks"]):
             for q, oid, _ in d["main"] + d["side"]:

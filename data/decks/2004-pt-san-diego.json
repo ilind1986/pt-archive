@@ -38,7 +38,7 @@
   {
    "player": "Nicolai Herzog",
    "placing": 1,
-   "archetype": null,
+   "archetype": "Pro Tour San Diego 2004: Black / Red",
    "format": "Limited",
    "title": "Pro Tour San Diego 2004: Black / Red",
    "main": [
@@ -275,12 +275,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 22,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "nicolai-herzog"
   },
   {
    "player": "Antoine Ruel",
    "placing": 2,
-   "archetype": null,
+   "archetype": "Pro Tour San Diego 2004: White / Red",
    "format": "Limited",
    "title": "Pro Tour San Diego 2004: White / Red",
    "main": [
@@ -502,12 +505,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "antoine-ruel"
   },
   {
    "player": "Mike Turian",
    "placing": 3,
-   "archetype": null,
+   "archetype": "Pro Tour San Diego 2004: Red / White",
    "format": "Limited",
    "title": "Pro Tour San Diego 2004: Red / White",
    "main": [
@@ -749,12 +755,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 20,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "mike-turian"
   },
   {
    "player": "Anton Jonsson",
    "placing": 4,
-   "archetype": null,
+   "archetype": "Pro Tour San Diego 2004: Blue / Black",
    "format": "Limited",
    "title": "Pro Tour San Diego 2004: Blue / Black",
    "main": [
@@ -986,12 +995,15 @@
    "source": "MTGTop8",
    "n_main": 42,
    "n_side": 16,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "anton-jonsson"
   },
   {
    "player": "Mark Herberholz",
    "placing": 5,
-   "archetype": null,
+   "archetype": "Pro Tour San Diego 2004: Red / Blue",
    "format": "Limited",
    "title": "Pro Tour San Diego 2004: Red / Blue",
    "main": [
@@ -1223,12 +1235,15 @@
    "source": "MTGTop8",
    "n_main": 41,
    "n_side": 17,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "mark-herberholz"
   },
   {
    "player": "Ben Stark",
    "placing": 6,
-   "archetype": null,
+   "archetype": "Pro Tour San Diego 2004: Green / Red / Splash Black",
    "format": "Limited",
    "title": "Pro Tour San Diego 2004: Green / Red / Splash Black",
    "main": [
@@ -1470,12 +1485,15 @@
    "source": "MTGTop8",
    "n_main": 42,
    "n_side": 18,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "ben-stark"
   },
   {
    "player": "Angel Perez del Pozo",
    "placing": 7,
-   "archetype": null,
+   "archetype": "Pro Tour San Diego 2004: Red / Black",
    "format": "Limited",
    "title": "Pro Tour San Diego 2004: Red / Black",
    "main": [
@@ -1707,12 +1725,15 @@
    "source": "MTGTop8",
    "n_main": 40,
    "n_side": 21,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "angel-perez-del-pozo"
   },
   {
    "player": "Masashi Oiso",
    "placing": 8,
-   "archetype": null,
+   "archetype": "Pro Tour San Diego 2004: Green / White",
    "format": "Limited",
    "title": "Pro Tour San Diego 2004: Green / White",
    "main": [
@@ -1944,7 +1965,10 @@
    "source": "MTGTop8",
    "n_main": 41,
    "n_side": 20,
-   "fidelity": "complete"
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "limited",
+   "player_id": "masashi-oiso"
   }
  ],
  "unmatched_decks": [],
