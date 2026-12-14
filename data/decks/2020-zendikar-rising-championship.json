@@ -1,7 +1,1453 @@
 {
  "event_id": "2020-zendikar-rising-championship",
- "standings": [],
- "decks": [],
+ "standings": [
+  {
+   "place": 1,
+   "player": "Brad Barclay",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/zendikar-rising-championship-final-standings"
+   ]
+  },
+  {
+   "place": 2,
+   "player": "Autumn Burchett",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/zendikar-rising-championship-final-standings"
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Andrea Mengucci",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/zendikar-rising-championship-final-standings"
+   ]
+  },
+  {
+   "place": 4,
+   "player": "Tomas Pokorny",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/zendikar-rising-championship-final-standings"
+   ]
+  },
+  {
+   "place": 5,
+   "player": "Luca Magni",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/zendikar-rising-championship-final-standings"
+   ]
+  },
+  {
+   "place": 6,
+   "player": "Brad Nelson",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/zendikar-rising-championship-final-standings"
+   ]
+  },
+  {
+   "place": 7,
+   "player": "Jan-Moritz Merkel",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/zendikar-rising-championship-final-standings"
+   ]
+  },
+  {
+   "place": 8,
+   "player": "Gabriel Nassif",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/zendikar-rising-championship-final-standings"
+   ]
+  }
+ ],
+ "decks": [
+  {
+   "player": "Brad Barclay",
+   "placing": 1,
+   "archetype": "Azorius Control",
+   "format": "Historic",
+   "title": "Zendikar Rising Championship: Azorius Control",
+   "main": [
+    [
+     2,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     4,
+     "132ca99a-a3c7-4ed6-b4d0-0edcd7140ca2",
+     "Absorb"
+    ],
+    [
+     4,
+     "3a42558c-7432-4c05-9599-95343eb09be1",
+     "Censor"
+    ],
+    [
+     4,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     4,
+     "f90b00f6-36e0-4988-9409-57297483a952",
+     "Cast Out"
+    ],
+    [
+     3,
+     "03c35670-84ac-4825-b395-cefb76ceb89a",
+     "Baffling End"
+    ],
+    [
+     1,
+     "f74c4d96-bc4a-4d32-9519-a753d192144e",
+     "Search for Azcanta // Azcanta, the Sunken Ruin"
+    ],
+    [
+     3,
+     "f8f4fc60-725d-46d8-8e8f-e68e00d20589",
+     "Castle Ardenvale"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     4,
+     "406eabe2-df62-49e2-bb39-c0227509d875",
+     "Irrigated Farmland"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "f2f165b6-ef0a-42ad-9352-ba68be8248b0",
+     "Teferi, Hero of Dominaria"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     2,
+     "64f4f0ed-e924-459e-86a4-8202fae6ef3e",
+     "Timely Reinforcements"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "03c35670-84ac-4825-b395-cefb76ceb89a",
+     "Baffling End"
+    ],
+    [
+     1,
+     "2ffc7509-c7ce-44c4-a8cf-90ed161b5d10",
+     "Shatter the Sky"
+    ],
+    [
+     1,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     3,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     1,
+     "c8909015-ea49-47cb-8d37-653904f965bb",
+     "Seal Away"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/zendikar-rising-championship",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "brad-barclay"
+  },
+  {
+   "player": "Autumn Burchett",
+   "placing": 2,
+   "archetype": "Goblins",
+   "format": "Historic",
+   "title": "Zendikar Rising Championship: Goblins",
+   "main": [
+    [
+     3,
+     "39882df0-c20f-469d-94ba-1617224e71a1",
+     "Goblin Warchief"
+    ],
+    [
+     3,
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
+    ],
+    [
+     4,
+     "368b4052-174e-4458-a6e6-eaf8093aa0fe",
+     "Goblin Chieftain"
+    ],
+    [
+     16,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "68418069-f615-40ef-ae0d-764192acae00",
+     "Krenko, Mob Boss"
+    ],
+    [
+     4,
+     "145737a7-c597-4dec-b752-207c2d0501e3",
+     "Goblin Matron"
+    ],
+    [
+     4,
+     "f5d1bd3c-0e65-4999-a810-881b2389b40e",
+     "Conspicuous Snoop"
+    ],
+    [
+     4,
+     "07c82cde-f00d-4454-9df4-9286e344c9bb",
+     "Muxus, Goblin Grandee"
+    ],
+    [
+     4,
+     "91fbb25b-8521-483f-88b0-77778d25f7fd",
+     "Castle Embereth"
+    ],
+    [
+     2,
+     "1861e642-21d5-4232-89f3-b5557f2946c1",
+     "Phyrexian Tower"
+    ],
+    [
+     2,
+     "c97361b5-af16-4a7b-af85-a429dbaf4ad2",
+     "Mind Stone"
+    ],
+    [
+     4,
+     "d27ffb4c-3a34-41aa-b464-6b897132c4ea",
+     "Wily Goblin"
+    ],
+    [
+     2,
+     "c02c5547-b9c9-4b2d-9d12-e87bfba8f2d2",
+     "Herald's Horn"
+    ],
+    [
+     4,
+     "c18013e4-0b99-44e3-a2b2-027ace68723a",
+     "Skirk Prospector"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "4100e486-0d27-436c-8429-76bc2c1a26ab",
+     "Goblin Ringleader"
+    ],
+    [
+     1,
+     "0283bf5e-ddf2-4a4a-a7cf-d3e27eed7e7d",
+     "Goblin Trashmaster"
+    ],
+    [
+     2,
+     "2d550e17-7340-4b11-8b25-1d4f1a58f82f",
+     "Irencrag Feat"
+    ],
+    [
+     1,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     4,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "467ea3e3-7767-405a-9d1a-8fa5de696376",
+     "Gempalm Incinerator"
+    ],
+    [
+     1,
+     "1962d9b3-f057-4d2c-9c5b-386d9a66148a",
+     "Goblin Cratermaker"
+    ],
+    [
+     2,
+     "c02c5547-b9c9-4b2d-9d12-e87bfba8f2d2",
+     "Herald's Horn"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/zendikar-rising-championship",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "autumn-burchett"
+  },
+  {
+   "player": "Andrea Mengucci",
+   "placing": 3,
+   "archetype": "Four-color Midrange",
+   "format": "Historic",
+   "title": "Zendikar Rising Championship: Four-color Midrange",
+   "main": [
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     4,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     3,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     2,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     1,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "6dc23410-4d8f-4c8a-92b4-a8b3fae1af4e",
+     "Yasharn, Implacable Earth"
+    ],
+    [
+     3,
+     "0a11a3a8-ee5f-4caf-bf84-c8248e07c825",
+     "Extinction Event"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     2,
+     "cf307f81-488c-4df5-8b08-ba46e3e7f3d9",
+     "Eliminate"
+    ],
+    [
+     2,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     2,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     4,
+     "ec2b3779-55f7-4169-aa66-6312fb52721f",
+     "Indatha Triome"
+    ],
+    [
+     4,
+     "fdd46004-eaba-4024-8687-39b23dc6a58c",
+     "Zagoth Triome"
+    ],
+    [
+     1,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     1,
+     "402ec768-76fb-474e-ae74-babc90d833c4",
+     "Sunpetal Grove"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     1,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     3,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     2,
+     "6dc23410-4d8f-4c8a-92b4-a8b3fae1af4e",
+     "Yasharn, Implacable Earth"
+    ],
+    [
+     1,
+     "4a01db2e-cd43-4b1a-a480-169018f82501",
+     "Doom Whisperer"
+    ],
+    [
+     1,
+     "cf307f81-488c-4df5-8b08-ba46e3e7f3d9",
+     "Eliminate"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/zendikar-rising-championship",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "midrange",
+   "family_source": "keyword",
+   "player_id": "andrea-mengucci"
+  },
+  {
+   "player": "Tomas Pokorny",
+   "placing": 4,
+   "archetype": "Four-color Midrange",
+   "format": "Historic",
+   "title": "Zendikar Rising Championship: Four-color Midrange",
+   "main": [
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     1,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     4,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     3,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     3,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     1,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     3,
+     "0a11a3a8-ee5f-4caf-bf84-c8248e07c825",
+     "Extinction Event"
+    ],
+    [
+     2,
+     "16da72a3-d980-4dd8-99f2-8191cce00978",
+     "Mythos of Nethroi"
+    ],
+    [
+     4,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     2,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     4,
+     "fdd46004-eaba-4024-8687-39b23dc6a58c",
+     "Zagoth Triome"
+    ],
+    [
+     2,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     4,
+     "ec2b3779-55f7-4169-aa66-6312fb52721f",
+     "Indatha Triome"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     2,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     3,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     3,
+     "6dc23410-4d8f-4c8a-92b4-a8b3fae1af4e",
+     "Yasharn, Implacable Earth"
+    ],
+    [
+     3,
+     "ac946047-4933-4b55-a4eb-85abde1839bb",
+     "Tocatli Honor Guard"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/zendikar-rising-championship",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "midrange",
+   "family_source": "keyword",
+   "player_id": "tomas-pokorny"
+  },
+  {
+   "player": "Luca Magni",
+   "placing": 5,
+   "archetype": "Four-color Midrange",
+   "format": "Historic",
+   "title": "Zendikar Rising Championship: Four-color Midrange",
+   "main": [
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     2,
+     "692babfa-9b74-415e-a560-abae4ccb006b",
+     "Yahenni's Expertise"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     3,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     1,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     1,
+     "16da72a3-d980-4dd8-99f2-8191cce00978",
+     "Mythos of Nethroi"
+    ],
+    [
+     3,
+     "ec2b3779-55f7-4169-aa66-6312fb52721f",
+     "Indatha Triome"
+    ],
+    [
+     4,
+     "fdd46004-eaba-4024-8687-39b23dc6a58c",
+     "Zagoth Triome"
+    ],
+    [
+     1,
+     "cf307f81-488c-4df5-8b08-ba46e3e7f3d9",
+     "Eliminate"
+    ],
+    [
+     1,
+     "0a11a3a8-ee5f-4caf-bf84-c8248e07c825",
+     "Extinction Event"
+    ],
+    [
+     3,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     2,
+     "6dc23410-4d8f-4c8a-92b4-a8b3fae1af4e",
+     "Yasharn, Implacable Earth"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     2,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     2,
+     "397b9dcf-690a-4a58-8637-bb9baab7cc2f",
+     "Elder Gargaroth"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "cf307f81-488c-4df5-8b08-ba46e3e7f3d9",
+     "Eliminate"
+    ],
+    [
+     1,
+     "16da72a3-d980-4dd8-99f2-8191cce00978",
+     "Mythos of Nethroi"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/zendikar-rising-championship",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "midrange",
+   "family_source": "keyword",
+   "player_id": "luca-magni"
+  },
+  {
+   "player": "Brad Nelson",
+   "placing": 6,
+   "archetype": "Four-color Midrange",
+   "format": "Historic",
+   "title": "Zendikar Rising Championship: Four-color Midrange",
+   "main": [
+    [
+     2,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     1,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     1,
+     "402ec768-76fb-474e-ae74-babc90d833c4",
+     "Sunpetal Grove"
+    ],
+    [
+     2,
+     "cf307f81-488c-4df5-8b08-ba46e3e7f3d9",
+     "Eliminate"
+    ],
+    [
+     1,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     2,
+     "6dc23410-4d8f-4c8a-92b4-a8b3fae1af4e",
+     "Yasharn, Implacable Earth"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     4,
+     "ec2b3779-55f7-4169-aa66-6312fb52721f",
+     "Indatha Triome"
+    ],
+    [
+     2,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     3,
+     "0a11a3a8-ee5f-4caf-bf84-c8248e07c825",
+     "Extinction Event"
+    ],
+    [
+     1,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "fdd46004-eaba-4024-8687-39b23dc6a58c",
+     "Zagoth Triome"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     3,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     2,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     1,
+     "4a01db2e-cd43-4b1a-a480-169018f82501",
+     "Doom Whisperer"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     2,
+     "6dc23410-4d8f-4c8a-92b4-a8b3fae1af4e",
+     "Yasharn, Implacable Earth"
+    ],
+    [
+     1,
+     "cf307f81-488c-4df5-8b08-ba46e3e7f3d9",
+     "Eliminate"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/zendikar-rising-championship",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "midrange",
+   "family_source": "keyword",
+   "player_id": "brad-nelson"
+  },
+  {
+   "player": "Jan-Moritz Merkel",
+   "placing": 7,
+   "archetype": "Sultai Midrange",
+   "format": "Historic",
+   "title": "Zendikar Rising Championship: Sultai Midrange",
+   "main": [
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "32b03b48-06da-4a74-a7ac-e5ae39a4f428",
+     "Fetid Pools"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "95ce305f-34bc-4d6d-b7ba-ffd4b2a25336",
+     "Maelstrom Pulse"
+    ],
+    [
+     1,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     3,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     1,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     3,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     2,
+     "0a11a3a8-ee5f-4caf-bf84-c8248e07c825",
+     "Extinction Event"
+    ],
+    [
+     1,
+     "8ebb6fe0-3ed1-4cc9-bcb1-5317de199efc",
+     "Tale's End"
+    ],
+    [
+     1,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     4,
+     "fdd46004-eaba-4024-8687-39b23dc6a58c",
+     "Zagoth Triome"
+    ],
+    [
+     1,
+     "ef1a83f2-6707-41a2-b5ed-861c8e45ae07",
+     "Languish"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     1,
+     "7b0d9139-b3ad-4065-9b55-aeeda8950bee",
+     "Witch's Vengeance"
+    ],
+    [
+     2,
+     "032ec6e2-6cc3-4a97-9cc7-3233f5e11904",
+     "Reclamation Sage"
+    ],
+    [
+     2,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     1,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
+    ],
+    [
+     1,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     1,
+     "b685757b-521e-4353-a233-97052359723d",
+     "Questing Beast"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/zendikar-rising-championship",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "midrange",
+   "family_source": "keyword",
+   "player_id": "jan-moritz-merkel"
+  },
+  {
+   "player": "Gabriel Nassif",
+   "placing": 8,
+   "archetype": "Sultai Midrange",
+   "format": "Historic",
+   "title": "Zendikar Rising Championship: Sultai Midrange",
+   "main": [
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     3,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     3,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     2,
+     "95ce305f-34bc-4d6d-b7ba-ffd4b2a25336",
+     "Maelstrom Pulse"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     3,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "32b03b48-06da-4a74-a7ac-e5ae39a4f428",
+     "Fetid Pools"
+    ],
+    [
+     3,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     2,
+     "0a11a3a8-ee5f-4caf-bf84-c8248e07c825",
+     "Extinction Event"
+    ],
+    [
+     2,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     4,
+     "fdd46004-eaba-4024-8687-39b23dc6a58c",
+     "Zagoth Triome"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     3,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     3,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     1,
+     "397b9dcf-690a-4a58-8637-bb9baab7cc2f",
+     "Elder Gargaroth"
+    ],
+    [
+     1,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     1,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     1,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "cf307f81-488c-4df5-8b08-ba46e3e7f3d9",
+     "Eliminate"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/zendikar-rising-championship",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "midrange",
+   "family_source": "keyword",
+   "player_id": "gabriel-nassif"
+  }
+ ],
  "unmatched_decks": [],
  "unresolved": [],
  "fuzzy": {}

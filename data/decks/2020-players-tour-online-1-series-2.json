@@ -1,7 +1,1243 @@
 {
  "event_id": "2020-players-tour-online-1-series-2",
- "standings": [],
- "decks": [],
+ "standings": [
+  {
+   "place": 1,
+   "player": "Elias Watsfeldt",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/players-tour-online-1-final-standings"
+   ]
+  },
+  {
+   "place": 2,
+   "player": "Dominik Goertzen",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/players-tour-online-1-final-standings"
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Joonas Eloranta",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/players-tour-online-1-final-standings"
+   ]
+  },
+  {
+   "place": 4,
+   "player": "Louis Samuel Deltour",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/players-tour-online-1-final-standings"
+   ]
+  },
+  {
+   "place": 5,
+   "player": "Simon Goertzen",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/players-tour-online-1-final-standings"
+   ]
+  },
+  {
+   "place": 6,
+   "player": "Shinsuke Hayashi",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/players-tour-online-1-final-standings"
+   ]
+  },
+  {
+   "place": 7,
+   "player": "Cho JeongWoo",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/players-tour-online-1-final-standings"
+   ]
+  },
+  {
+   "place": 8,
+   "player": "Kazuhiro Noine",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/players-tour-online-1-final-standings"
+   ]
+  }
+ ],
+ "decks": [
+  {
+   "player": "Elias Watsfeldt",
+   "placing": 1,
+   "archetype": "Temur Reclamation",
+   "format": "Standard",
+   "title": "Players Tour Online 1: Temur Reclamation",
+   "main": [
+    [
+     3,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     4,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     4,
+     "af6f771f-5154-4fb3-8ed4-768d71eea568",
+     "Expansion // Explosion"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     3,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     1,
+     "f7c89d03-606e-4284-90dd-64b1fbebfb4d",
+     "Thassa's Intervention"
+    ],
+    [
+     4,
+     "6f856f99-4cb4-479d-958d-964220965ed6",
+     "Wilderness Reclamation"
+    ],
+    [
+     2,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     3,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     2,
+     "a2cb30d7-c0a9-4f79-bc19-fc88c4986725",
+     "Chemister's Insight"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "fedb1947-9fa5-4655-8d02-b370fa63dd16",
+     "Commence the Endgame"
+    ],
+    [
+     3,
+     "4d67357c-5939-45c8-a656-aaf76728a5a6",
+     "Nightpack Ambusher"
+    ],
+    [
+     2,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     1,
+     "13cf3ef7-d88e-4cc7-a4d8-cedc671f356a",
+     "Ashiok's Erasure"
+    ],
+    [
+     3,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/players-tour-online-1",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "elias-watsfeldt"
+  },
+  {
+   "player": "Dominik Goertzen",
+   "placing": 2,
+   "archetype": "Temur Reclamation",
+   "format": "Standard",
+   "title": "Players Tour Online 1: Temur Reclamation",
+   "main": [
+    [
+     3,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     4,
+     "af6f771f-5154-4fb3-8ed4-768d71eea568",
+     "Expansion // Explosion"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "c2c60973-b4d5-43fa-a0c4-b5688b28df05",
+     "Neutralize"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     3,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     4,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     4,
+     "6f856f99-4cb4-479d-958d-964220965ed6",
+     "Wilderness Reclamation"
+    ],
+    [
+     2,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     3,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     1,
+     "f7c89d03-606e-4284-90dd-64b1fbebfb4d",
+     "Thassa's Intervention"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     2,
+     "fedb1947-9fa5-4655-8d02-b370fa63dd16",
+     "Commence the Endgame"
+    ],
+    [
+     3,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     4,
+     "4d67357c-5939-45c8-a656-aaf76728a5a6",
+     "Nightpack Ambusher"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/players-tour-online-1",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "dominik-goertzen"
+  },
+  {
+   "player": "Joonas Eloranta",
+   "placing": 3,
+   "archetype": "Temur Reclamation",
+   "format": "Standard",
+   "title": "Players Tour Online 1: Temur Reclamation",
+   "main": [
+    [
+     4,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     2,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "af6f771f-5154-4fb3-8ed4-768d71eea568",
+     "Expansion // Explosion"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     3,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "c2c60973-b4d5-43fa-a0c4-b5688b28df05",
+     "Neutralize"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     1,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     3,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     3,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "6f856f99-4cb4-479d-958d-964220965ed6",
+     "Wilderness Reclamation"
+    ],
+    [
+     4,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     2,
+     "77b6c3bb-bd05-4547-8f3e-9c50879973f1",
+     "Wilt"
+    ],
+    [
+     1,
+     "a8fdbcdf-479d-4582-9ad5-9fbd4c740c29",
+     "Spectral Sailor"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "fedb1947-9fa5-4655-8d02-b370fa63dd16",
+     "Commence the Endgame"
+    ],
+    [
+     2,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     2,
+     "4d67357c-5939-45c8-a656-aaf76728a5a6",
+     "Nightpack Ambusher"
+    ],
+    [
+     1,
+     "a2cb30d7-c0a9-4f79-bc19-fc88c4986725",
+     "Chemister's Insight"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/players-tour-online-1",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "joonas-eloranta"
+  },
+  {
+   "player": "Louis Samuel Deltour",
+   "placing": 4,
+   "archetype": "Bant Ramp",
+   "format": "Standard",
+   "title": "Players Tour Online 1: Bant Ramp",
+   "main": [
+    [
+     1,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     3,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     3,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     2,
+     "77b6c3bb-bd05-4547-8f3e-9c50879973f1",
+     "Wilt"
+    ],
+    [
+     1,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ],
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     3,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     3,
+     "40c88392-2aa7-4e12-86a4-8d680219e670",
+     "Elspeth Conquers Death"
+    ],
+    [
+     1,
+     "75d56a0a-2f64-4e80-b83e-85942d3e6dd7",
+     "Tamiyo, Collector of Tales"
+    ],
+    [
+     3,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     3,
+     "2ffc7509-c7ce-44c4-a8cf-90ed161b5d10",
+     "Shatter the Sky"
+    ],
+    [
+     2,
+     "e521322b-0e83-458c-8936-7021a80ee279",
+     "Temple of Plenty"
+    ],
+    [
+     2,
+     "89f43e27-790b-4ca1-8ba7-0882b31e0783",
+     "Temple of Enlightenment"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     3,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     4,
+     "d9167046-7908-4d16-8cc1-3eb02d1ba547",
+     "Glass Casket"
+    ],
+    [
+     2,
+     "e7564d66-767c-4cd9-a5f0-0f2488a4a74b",
+     "Heliod's Intervention"
+    ],
+    [
+     1,
+     "661b2159-4040-4a44-b182-46085416ebd9",
+     "Dream Trawler"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/players-tour-online-1",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "louis-samuel-deltour"
+  },
+  {
+   "player": "Simon Goertzen",
+   "placing": 5,
+   "archetype": "Temur Reclamation",
+   "format": "Standard",
+   "title": "Players Tour Online 1: Temur Reclamation",
+   "main": [
+    [
+     1,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     3,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     4,
+     "af6f771f-5154-4fb3-8ed4-768d71eea568",
+     "Expansion // Explosion"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "c2c60973-b4d5-43fa-a0c4-b5688b28df05",
+     "Neutralize"
+    ],
+    [
+     3,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     3,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     4,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     1,
+     "f7c89d03-606e-4284-90dd-64b1fbebfb4d",
+     "Thassa's Intervention"
+    ],
+    [
+     4,
+     "6f856f99-4cb4-479d-958d-964220965ed6",
+     "Wilderness Reclamation"
+    ],
+    [
+     2,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     3,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     2,
+     "fedb1947-9fa5-4655-8d02-b370fa63dd16",
+     "Commence the Endgame"
+    ],
+    [
+     3,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     4,
+     "4d67357c-5939-45c8-a656-aaf76728a5a6",
+     "Nightpack Ambusher"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/players-tour-online-1",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "simon-goertzen"
+  },
+  {
+   "player": "Shinsuke Hayashi",
+   "placing": 6,
+   "archetype": "Bant Ramp",
+   "format": "Standard",
+   "title": "Players Tour Online 1: Bant Ramp",
+   "main": [
+    [
+     2,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     3,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     3,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     2,
+     "75d56a0a-2f64-4e80-b83e-85942d3e6dd7",
+     "Tamiyo, Collector of Tales"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     3,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     3,
+     "40c88392-2aa7-4e12-86a4-8d680219e670",
+     "Elspeth Conquers Death"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     2,
+     "2ffc7509-c7ce-44c4-a8cf-90ed161b5d10",
+     "Shatter the Sky"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     2,
+     "89f43e27-790b-4ca1-8ba7-0882b31e0783",
+     "Temple of Enlightenment"
+    ],
+    [
+     2,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     2,
+     "e521322b-0e83-458c-8936-7021a80ee279",
+     "Temple of Plenty"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     1,
+     "a98c2d81-4add-4292-bbdd-e1b69ff936d4",
+     "Planar Cleansing"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "d9167046-7908-4d16-8cc1-3eb02d1ba547",
+     "Glass Casket"
+    ],
+    [
+     3,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     1,
+     "e7564d66-767c-4cd9-a5f0-0f2488a4a74b",
+     "Heliod's Intervention"
+    ],
+    [
+     3,
+     "4d67357c-5939-45c8-a656-aaf76728a5a6",
+     "Nightpack Ambusher"
+    ],
+    [
+     2,
+     "2ffc7509-c7ce-44c4-a8cf-90ed161b5d10",
+     "Shatter the Sky"
+    ],
+    [
+     1,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "a98c2d81-4add-4292-bbdd-e1b69ff936d4",
+     "Planar Cleansing"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/players-tour-online-1",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "shinsuke-hayashi"
+  },
+  {
+   "player": "Kazuhiro Noine",
+   "placing": 8,
+   "archetype": "Temur Reclamation",
+   "format": "Standard",
+   "title": "Players Tour Online 1: Temur Reclamation",
+   "main": [
+    [
+     2,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     3,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     4,
+     "af6f771f-5154-4fb3-8ed4-768d71eea568",
+     "Expansion // Explosion"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     3,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     4,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     4,
+     "6f856f99-4cb4-479d-958d-964220965ed6",
+     "Wilderness Reclamation"
+    ],
+    [
+     1,
+     "77b6c3bb-bd05-4547-8f3e-9c50879973f1",
+     "Wilt"
+    ],
+    [
+     2,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     3,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "eeb6f5eb-0e16-468e-9dfe-6ec8d8172f86",
+     "Storm's Wrath"
+    ],
+    [
+     2,
+     "01da67a5-e3dc-44f4-8a93-513bfa4d8fbc",
+     "Ionize"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "a2cb30d7-c0a9-4f79-bc19-fc88c4986725",
+     "Chemister's Insight"
+    ],
+    [
+     3,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     4,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "4d67357c-5939-45c8-a656-aaf76728a5a6",
+     "Nightpack Ambusher"
+    ],
+    [
+     1,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     1,
+     "a8fdbcdf-479d-4582-9ad5-9fbd4c740c29",
+     "Spectral Sailor"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/players-tour-online-1",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "kazuhiro-noine"
+  }
+ ],
  "unmatched_decks": [],
  "unresolved": [],
  "fuzzy": {}

@@ -1,0 +1,239 @@
+#!/usr/bin/env python3
+"""Fill Top 8 decklists (and, where missing, Top 8 standings) for 2019+ events from magic.gg.
+
+How magic.gg publishes them:
+  - each event page (magic.gg/events/<slug>) names its Top 8 decklists by id ("===decklistId:_<id>===") and links
+    its final standings article;
+  - each decklist is a JSON file on Wizards' CDN (the page loads it the same way): player, archetype, format,
+    main deck and sideboard;
+  - the final standings article is a plain HTML table, ranks 1-8 being the Top 8 after the playoffs.
+
+Never replaces a deck that is already there. Every deck links to its magic.gg event page.
+
+Politeness: magic.gg's robots.txt allows all agents; the CDN has none. Requests are spaced 5 s apart, sent with a
+generic user agent, and cached in cache/magicgg/ so re-runs (and --offline) make no requests.
+
+  python3 -I scripts/fetch_magicgg.py [--offline]
+"""
+import datetime, hashlib, html, json, os, re, sys, time, urllib.parse, urllib.request
+
+sys.path.insert(0, os.path.dirname(__file__))
+from resolve import Resolver, ROOT
+from parse_decks import fidelity
+from fetch_mtgtop8 import same_player
+from parse_decks import fold
+
+SITE = "https://magic.gg/"
+CDN = "https://d3ke0m2z3n6in9.cloudfront.net/"
+UA = "SpikeWeaver/0.1 (fan-made Pro Tour history archive)"
+CACHE = os.path.join(ROOT, "cache", "magicgg")
+DELAY = 5.0
+OFFLINE = "--offline" in sys.argv
+
+# archive event id -> magic.gg event slugs to try, in order
+SLUGS = {
+    "2019-mythic-championship-ii": ["mythic-championship-ii"],
+    "2019-mythic-championship-iii": ["mythic-championship-iii"],
+    "2019-mythic-championship-vii": ["mythic-championship-vii"],
+    "2020-players-tour-europe-series-1": ["players-tour-europe", "players-tour-europe-2020", "players-tour-series-1-europe"],
+    "2020-players-tour-asia-pacific-series-1": ["players-tour-asia-pacific", "players-tour-asia-pacific-2020", "players-tour-series-1-asia-pacific"],
+    "2020-players-tour-americas-series-1": ["players-tour-americas", "players-tour-americas-2020", "players-tour-series-1-americas"],
+    "2020-players-tour-online-1-series-2": ["players-tour-online-1", "players-tour-online-series-2-event-1"],
+    "2020-players-tour-online-2-series-2": ["players-tour-online-2", "players-tour-online-series-2-event-2"],
+    "2020-players-tour-online-3-series-2": ["players-tour-online-3", "players-tour-online-series-2-event-3"],
+    "2020-players-tour-online-4-series-2": ["players-tour-online-4", "players-tour-online-series-2-event-4"],
+    "2020-players-tour-finals-series-2": ["players-tour-finals", "players-tour-series-2-finals"],
+    "2020-mythic-invitational-2020": ["mythic-invitational-2020"],
+    "2020-zendikar-rising-championship": ["zendikar-rising-championship"],
+    "2021-kaldheim-championship": ["kaldheim-championship"],
+    "2021-strixhaven-championship": ["strixhaven-championship"],
+    "2021-innistrad-championship": ["innistrad-championship"],
+    "2022-neon-dynasty-championship": ["neon-dynasty-championship"],
+    "2022-new-capenna-championship": ["streets-of-new-capenna-championship", "new-capenna-championship"],
+}
+
+_last = [0.0]
+
+
+def get(url):
+    """Body of url, or None for a missing page. Cached; network requests spaced DELAY seconds apart."""
+    path = os.path.join(CACHE, hashlib.sha1(url.encode()).hexdigest())
+    if os.path.exists(path):
+        body = open(path, encoding="utf-8").read()
+        return None if body == "\0missing" else body
+    if OFFLINE:
+        return None
+    time.sleep(max(0.0, _last[0] + DELAY - time.time()))
+    _last[0] = time.time()
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    try:
+        body = urllib.request.urlopen(req, timeout=60).read().decode("utf-8")
+    except urllib.error.HTTPError as e:
+        if e.code not in (403, 404):
+            raise
+        body = "\0missing"
+    os.makedirs(CACHE, exist_ok=True)
+    open(path, "w", encoding="utf-8").write(body)
+    return None if body == "\0missing" else body
+
+
+def unjs(s):
+    return s.encode().decode("unicode_escape") if "\\u" in s else s
+
+
+DECK_ID = r"decklistId:([^\"=\\]*?[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})"
+
+
+def links(page, pattern):
+    return sorted(set(m.replace("\\u002F", "/") for m in re.findall(pattern, page)))
+
+
+def event_page(slugs):
+    """(slug, decklist ids, final standings url). Newer events list their Top 8 lists on the event page; others
+    link decklist articles, which link magic.gg decklist pages holding every player's list."""
+    for slug in slugs:
+        page = get(SITE + "events/" + slug)
+        if not page:
+            continue
+        m = re.search(r'finalStandingsLink:"([^"]+)"', page)
+        standings = unjs(m.group(1)) if m else None
+        if not standings:
+            found = links(page, r"news(?:\\u002F|/)[a-z0-9-]*final-standings")
+            standings = SITE + found[0] if found else None
+        ids = re.findall(DECK_ID, page)
+        if not ids:
+            for art in links(page, r"news(?:\\u002F|/)[a-z0-9-]*decklists[a-z0-9-]*"):
+                body = get(SITE + art) or ""
+                for dl in links(body, r"magic\.gg/decklists/[a-z0-9-]+"):
+                    ids += re.findall(DECK_ID, get("https://" + dl) or "")
+        if ids or standings:
+            return slug, list(dict.fromkeys(ids)), standings
+    return None, [], None
+
+
+def clean_name(n):
+    n = re.sub(r"\s*\[[^\]]*\]\s*", " ", html.unescape(re.sub(r"<[^>]+>", "", n))).replace("*", "").strip()
+    if "," in n:  # "Barclay, Brad"
+        last, first = [x.strip() for x in n.split(",", 1)]
+        n = f"{first} {last}"
+    return re.sub(r"\s+", " ", n)
+
+
+def top8_standings(url):
+    """Ranks 1-8 of the final standings table, reading its header to find the rank and name columns."""
+    page = get(url) if url else None
+    if not page:
+        return []
+    rows = [re.findall(r"<t[hd][^>]*>(.*?)</t[hd]>", r, re.S) for r in re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S)]
+    rows = [[re.sub(r"<[^>]+>", "", c).strip() for c in r] for r in rows if r]
+    if not rows:
+        return []
+    head = [h.lower() for h in rows[0]]
+    col = lambda *names: next((i for i, h in enumerate(head) if any(n == h or n in h.split() for n in names)), None)
+    rank = col("rank", "place", "#")
+    first, last, name = col("first"), col("last"), col("name", "player")
+    if rank is None:
+        return []
+    out = []
+    for r in rows[1:]:
+        if len(r) <= rank or not r[rank].strip().isdigit():
+            continue
+        if first is not None and last is not None and max(first, last) < len(r):
+            n = f"{r[first]} {r[last]}"
+        elif name is not None and name < len(r):
+            n = r[name]
+        else:
+            continue
+        n, place = clean_name(n), int(r[rank])
+        if 1 <= place <= 8 and n:
+            out.append({"place": place, "player": n, "archetype": None, "refs": [url]})
+    return sorted(out, key=lambda s: s["place"])[:8]
+
+
+def id_has_player(did, player):
+    """Decklist ids carry the player's name: "_First Last_Event_..." (2021+) or "Arch_Type_First_Last_Event_..." (2019-20)."""
+    if did.startswith("_") and same_player(player, did.split("_")[1]):
+        return True
+    # fold accents, and treat German oe/ae/ue spellings as the umlaut they stand for (Goertzen = Görtzen)
+    flat = lambda x: re.sub(r"(?<=[aou])e", "", re.sub(r"[^a-z0-9]+", " ", fold(x.replace("ł", "l").replace("Ł", "L")).lower())).strip()
+    p, d = flat(player), flat(did)
+    if f" {p} " in f" {d} ":
+        return True
+    # "Thomas White" in the standings, "Tom_White" in the id: same surname, same first initial just before it
+    pt, dt = p.split(), d.split()
+    return len(pt) >= 2 and any(dt[i] == pt[-1] and dt[i - 1][:1] == pt[0][:1] for i in range(1, len(dt)))
+
+
+def main():
+    resolve = Resolver()
+    events = {e["id"]: e for e in json.load(open(os.path.join(ROOT, "data", "events.json")))}
+    total = 0
+    for eid, slugs in SLUGS.items():
+        e = events.get(eid)
+        p = os.path.join(ROOT, "data", "decks", eid + ".json")
+        if not e or not os.path.exists(p):
+            print(f"{eid:42} skipped: no event or deck file")
+            continue
+        rec = json.load(open(p))
+        # re-runs replace this script's own earlier output
+        rec["decks"] = [d for d in rec["decks"] if d.get("source") != "magic.gg"]
+        if any("magic.gg" in (r or "") for s_ in rec["standings"] for r in s_.get("refs") or []) or \
+                any(not s_["player"].strip() for s_ in rec["standings"]):
+            rec["standings"] = []
+        slug, ids, standings_url = event_page(slugs)
+        if not slug:
+            json.dump(rec, open(p, "w"), indent=1, ensure_ascii=False)  # keep the reset of earlier output
+            print(f"{eid:42} no magic.gg event page (tried {', '.join(slugs)})")
+            continue
+        page_url = SITE + "events/" + slug
+        if not rec["standings"]:
+            rec["standings"] = top8_standings(standings_url)
+        have = {(d["placing"], (d.get("format") or "").lower()) for d in rec["decks"]}
+        placed = {d["placing"] for d in rec["decks"]}
+        # only the Top 8 players' lists: the id carries the player's name
+        ids = [i for i in ids if any(id_has_player(i, s_["player"]) for s_ in rec["standings"])]
+        cutoff = (datetime.date.fromisoformat(e["date"]) + datetime.timedelta(days=3)).isoformat()
+        added, unresolved, unmatched = 0, set(), []
+        for did in ids:
+            raw = get(CDN + urllib.parse.quote(did) + ".json")
+            if not raw:
+                continue
+            d = json.loads(raw)
+            st = next((s for s in rec["standings"] if same_player(s["player"], d["playerName"])), None)
+            if not st:
+                unmatched.append(d["playerName"])
+                continue
+            fmt = d.get("format") or ""
+            if (st["place"], fmt.lower()) in have or (st["place"] in placed and not fmt):
+                continue
+            main_, side_ = [], []
+            for src, dst in ((d.get("mainDeckList") or [], main_), (d.get("sideBoard") or [], side_)):
+                for c in src:
+                    oid = resolve(c["name"], cutoff)
+                    if oid is None:
+                        unresolved.add(c["name"])
+                    dst.append([int(c["quantity"]), oid, resolve.name(oid) if oid else c["name"]])
+            lim = fmt.lower() in ("limited", "draft", "booster draft", "sealed")
+            deck = {"player": st["player"], "placing": st["place"],
+                    "archetype": None if lim else d.get("deckArchetype"), "format": fmt,
+                    "title": f'{d.get("event") or e["name"]}: {d.get("deckArchetype") or d["playerName"]}',
+                    "main": main_, "side": side_, "limited": lim,
+                    "source_url": page_url, "source": "magic.gg"}
+            deck["fidelity"] = fidelity(deck)
+            rec["decks"].append(deck)
+            have.add((st["place"], fmt.lower()))
+            added += 1
+        rec["decks"].sort(key=lambda x: x["placing"])
+        rec["unresolved"] = sorted(set(rec.get("unresolved", [])) | unresolved)
+        rec["fuzzy"] = {**rec.get("fuzzy", {}), **resolve.fuzzy}
+        resolve.fuzzy = {}
+        with open(p, "w") as f:
+            json.dump(rec, f, indent=1, ensure_ascii=False)
+        total += added
+        print(f"{eid:42} slug={slug} lists={len(ids)} standings={len(rec['standings'])} added={added} "
+              f"unresolved={sorted(unresolved)[:4]} unmatched={unmatched}", flush=True)
+    print(f"added {total} decks from magic.gg")
+
+
+if __name__ == "__main__":
+    main()

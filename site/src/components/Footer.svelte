@@ -19,7 +19,7 @@
       </nav>
       <p>
         Decklists and standings from <a href="https://mtg.wiki" rel="noopener">MTG Wiki</a>,
-        <a href="https://mtgtop8.com" rel="noopener">MTGTop8</a> and the coverage they cite, linked from every deck.
+        <a href="https://mtgtop8.com" rel="noopener">MTGTop8</a>, <a href="https://magic.gg" rel="noopener">magic.gg</a> and the coverage they cite, linked from every deck.
         Card data and images from <a href="https://scryfall.com" rel="noopener">Scryfall</a>.
       </p>
       <p>

@@ -1,7 +1,1568 @@
 {
  "event_id": "2022-new-capenna-championship",
- "standings": [],
- "decks": [],
+ "standings": [
+  {
+   "place": 1,
+   "player": "Jan Merkel",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/new-capenna-championship-final-standings"
+   ]
+  },
+  {
+   "place": 2,
+   "player": "Simon Nielsen",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/new-capenna-championship-final-standings"
+   ]
+  },
+  {
+   "place": 3,
+   "player": "Hisamichi Yoshigoe",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/new-capenna-championship-final-standings"
+   ]
+  },
+  {
+   "place": 4,
+   "player": "Mike Sigrist",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/new-capenna-championship-final-standings"
+   ]
+  },
+  {
+   "place": 5,
+   "player": "David Inglis",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/new-capenna-championship-final-standings"
+   ]
+  },
+  {
+   "place": 6,
+   "player": "Karl Sarap",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/new-capenna-championship-final-standings"
+   ]
+  },
+  {
+   "place": 7,
+   "player": "Zachary Kiihne",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/new-capenna-championship-final-standings"
+   ]
+  },
+  {
+   "place": 8,
+   "player": "Shota Yasooka",
+   "archetype": null,
+   "refs": [
+    "https://magic.gg/news/new-capenna-championship-final-standings"
+   ]
+  }
+ ],
+ "decks": [
+  {
+   "player": "Jan Merkel",
+   "placing": 1,
+   "archetype": "Jeskai Hinata",
+   "format": "Standard",
+   "title": "New Capenna Championship: Jeskai Hinata",
+   "main": [
+    [
+     1,
+     "1779af8e-38fc-4043-b5fa-ee16a7ea840c",
+     "Voltage Surge"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "aee473c7-c659-421c-96b5-05f57ca2ed97",
+     "Hinata, Dawn-Crowned"
+    ],
+    [
+     4,
+     "985f9dd7-e693-48ff-9dd6-a1a3cbaa236b",
+     "Magma Opus"
+    ],
+    [
+     3,
+     "6a521eed-0965-4fce-8a11-190dc2863da8",
+     "Flame-Blessed Bolt"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     1,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     4,
+     "c7aecca5-2f67-4245-ab2d-e723d8b23a67",
+     "Expressive Iteration"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     3,
+     "debc69ea-372a-4720-838a-16856cd50b07",
+     "March of Swirling Mist"
+    ],
+    [
+     2,
+     "5f12f665-f083-48ae-b61a-541051c996ec",
+     "Make Disappear"
+    ],
+    [
+     4,
+     "716b3ea2-45b7-4a8f-af72-de7f4e510eff",
+     "Goldspan Dragon"
+    ],
+    [
+     4,
+     "4722105b-0085-4bb8-bca1-9de0d3eb5600",
+     "Stormcarved Coast"
+    ],
+    [
+     1,
+     "7237d607-2613-4786-96d6-55792c2e02b9",
+     "Dragon's Fire"
+    ],
+    [
+     3,
+     "5ad0b405-cca4-475e-985c-4d7e3599d87e",
+     "Sundown Pass"
+    ],
+    [
+     4,
+     "941a4b14-ea2a-4bd0-8cc2-d609f80df32c",
+     "Jwari Disruption // Jwari Ruins"
+    ],
+    [
+     3,
+     "a9b8d020-4d72-4934-8942-df29ef19fc1d",
+     "Needleverge Pathway // Pillarverge Pathway"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     1,
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
+    ],
+    [
+     1,
+     "087c8c0e-a91c-4e3c-8387-9312db01f343",
+     "Hall of Storm Giants"
+    ],
+    [
+     3,
+     "461b3f2f-fcee-4160-abfa-061f8b6a784f",
+     "Hengegate Pathway // Mistgate Pathway"
+    ],
+    [
+     2,
+     "f0ec8681-da50-466b-8cdd-1dc710deccd9",
+     "Deserted Beach"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "da412474-1da8-409b-bd7b-87cbfc239fb0",
+     "Suspicious Stowaway // Seafaring Werewolf"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "1779af8e-38fc-4043-b5fa-ee16a7ea840c",
+     "Voltage Surge"
+    ],
+    [
+     1,
+     "6a521eed-0965-4fce-8a11-190dc2863da8",
+     "Flame-Blessed Bolt"
+    ],
+    [
+     1,
+     "d7d2f701-77df-4169-bf98-0d51d6886e9b",
+     "Behold the Multiverse"
+    ],
+    [
+     2,
+     "7237d607-2613-4786-96d6-55792c2e02b9",
+     "Dragon's Fire"
+    ],
+    [
+     1,
+     "d4a84e78-d9b9-4c67-8a4b-4329e65f0f15",
+     "Hullbreaker Horror"
+    ],
+    [
+     2,
+     "1f938353-9081-4dc1-b8e7-d18ece038bd4",
+     "Valorous Stance"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     1,
+     "6a56e2ef-75dd-47d5-b61c-11faaba8cd9a",
+     "Seismic Wave"
+    ],
+    [
+     1,
+     "e6fd55f2-7e26-469c-a44a-ea2eb90e19a9",
+     "Memory Deluge"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/new-capenna-championship",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "jan-merkel"
+  },
+  {
+   "player": "Simon Nielsen",
+   "placing": 2,
+   "archetype": "Esper Midrange",
+   "format": "Standard",
+   "title": "New Capenna Championship: Esper Midrange",
+   "main": [
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     4,
+     "9307f7e9-bcd9-41f9-88f8-0fb9700a6b12",
+     "Raffine, Scheming Seer"
+    ],
+    [
+     4,
+     "5b8f0cdf-572d-4025-b930-79291f7c35be",
+     "Vanishing Verse"
+    ],
+    [
+     3,
+     "461b3f2f-fcee-4160-abfa-061f8b6a784f",
+     "Hengegate Pathway // Mistgate Pathway"
+    ],
+    [
+     4,
+     "1c633e02-95ef-445e-b4e0-fbfbc5ed9cc9",
+     "Brightclimb Pathway // Grimclimb Pathway"
+    ],
+    [
+     2,
+     "c854ecb0-cc60-4c48-a9aa-7f2348a7a8c6",
+     "Shattered Sanctum"
+    ],
+    [
+     4,
+     "cb9994b9-924b-4e10-9075-9cfbec88f2bf",
+     "Luminarch Aspirant"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     4,
+     "6e9ef5ef-6aed-4d3e-a59b-9e3dc8740b1b",
+     "Raffine's Tower"
+    ],
+    [
+     3,
+     "f0ec8681-da50-466b-8cdd-1dc710deccd9",
+     "Deserted Beach"
+    ],
+    [
+     1,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     1,
+     "6ec2a242-9068-4ee2-8ac8-8341cc570f56",
+     "Emeria's Call // Emeria, Shattered Skyclave"
+    ],
+    [
+     1,
+     "ba48e067-f4d9-45b2-ade1-71cf8cda418c",
+     "Kaito Shizuki"
+    ],
+    [
+     4,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     4,
+     "598e3ed2-659f-4400-b41d-3aee8068fba6",
+     "Tenacious Underdog"
+    ],
+    [
+     1,
+     "7a8edf45-206e-4d0e-bd69-06f1ca70d17c",
+     "Lolth, Spider Queen"
+    ],
+    [
+     2,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     4,
+     "144119bc-7fd1-45c5-9e29-f742e7c255ac",
+     "Clearwater Pathway // Murkwater Pathway"
+    ],
+    [
+     3,
+     "94f0a572-e91c-4b56-a5d1-6cbbeabd210d",
+     "Infernal Grasp"
+    ],
+    [
+     2,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ],
+    [
+     2,
+     "5f42b67f-87fd-4f98-a0e8-0c8313f4bbc8",
+     "Shipwreck Marsh"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "efcaadbe-24e3-4dfc-b08c-a910f003d427",
+     "Liesa, Forgotten Archangel"
+    ],
+    [
+     3,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ],
+    [
+     1,
+     "7a8edf45-206e-4d0e-bd69-06f1ca70d17c",
+     "Lolth, Spider Queen"
+    ],
+    [
+     3,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     3,
+     "647e5639-6339-48af-af96-e48729e1cad3",
+     "Ray of Enfeeblement"
+    ],
+    [
+     1,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/new-capenna-championship",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "midrange",
+   "family_source": "keyword",
+   "player_id": "simon-nielsen"
+  },
+  {
+   "player": "Hisamichi Yoshigoe",
+   "placing": 3,
+   "archetype": "Naya Midrange",
+   "format": "Standard",
+   "title": "New Capenna Championship: Naya Midrange",
+   "main": [
+    [
+     4,
+     "6ec2a242-9068-4ee2-8ac8-8341cc570f56",
+     "Emeria's Call // Emeria, Shattered Skyclave"
+    ],
+    [
+     2,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     4,
+     "727ca426-f4cc-4218-8ae5-8c427af2e816",
+     "Cragcrown Pathway // Timbercrown Pathway"
+    ],
+    [
+     4,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ],
+    [
+     1,
+     "1f938353-9081-4dc1-b8e7-d18ece038bd4",
+     "Valorous Stance"
+    ],
+    [
+     4,
+     "cb9994b9-924b-4e10-9075-9cfbec88f2bf",
+     "Luminarch Aspirant"
+    ],
+    [
+     4,
+     "1779af8e-38fc-4043-b5fa-ee16a7ea840c",
+     "Voltage Surge"
+    ],
+    [
+     3,
+     "a9b8d020-4d72-4934-8942-df29ef19fc1d",
+     "Needleverge Pathway // Pillarverge Pathway"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "f5896356-5744-4f7e-a4e5-1cc36dde5958",
+     "Jetmir's Garden"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "0695af85-7405-4512-bb97-42517a532ada",
+     "Workshop Warchief"
+    ],
+    [
+     1,
+     "843c9962-dee1-449d-8106-6383df32bcf6",
+     "Legion Angel"
+    ],
+    [
+     1,
+     "f451b8f0-1ff5-4e8d-9f30-9352d83ed687",
+     "Den of the Bugbear"
+    ],
+    [
+     4,
+     "8e7b079d-9ede-421c-bd2b-f9a5126a8e6f",
+     "Esika's Chariot"
+    ],
+    [
+     3,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     1,
+     "713bcfb6-e5ea-411e-b4b3-52e5eed5cdf1",
+     "Sanctuary Warden"
+    ],
+    [
+     3,
+     "709d2f10-1585-48c3-9058-ddd5f62f0452",
+     "Overgrown Farmland"
+    ],
+    [
+     1,
+     "185c70c1-8403-4ae5-b45d-3679d4ee092a",
+     "Rockfall Vale"
+    ],
+    [
+     4,
+     "cce081eb-8820-415a-a7b2-3c5b9d4a2601",
+     "Gala Greeters"
+    ],
+    [
+     4,
+     "7c304547-a4b1-46c9-baed-16d2bfbe16eb",
+     "Branchloft Pathway // Boulderloft Pathway"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     2,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ],
+    [
+     1,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     3,
+     "843c9962-dee1-449d-8106-6383df32bcf6",
+     "Legion Angel"
+    ],
+    [
+     4,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     2,
+     "bb2b324c-970a-4920-884e-c92ba49669f0",
+     "Tamiyo's Safekeeping"
+    ],
+    [
+     2,
+     "5e316864-d55c-496f-8f46-773567896864",
+     "Broken Wings"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/new-capenna-championship",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "midrange",
+   "family_source": "keyword",
+   "player_id": "hisamichi-yoshigoe"
+  },
+  {
+   "player": "Mike Sigrist",
+   "placing": 4,
+   "archetype": "Grixis Vampires",
+   "format": "Standard",
+   "title": "New Capenna Championship: Grixis Vampires",
+   "main": [
+    [
+     2,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "419a8ab2-cff6-4811-a559-8791c9bb3d8e",
+     "Bloodtithe Harvester"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     3,
+     "ba48e067-f4d9-45b2-ade1-71cf8cda418c",
+     "Kaito Shizuki"
+    ],
+    [
+     4,
+     "bd3cdd9b-aa67-4bf5-80c8-53574d2c221e",
+     "Corpse Appraiser"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     4,
+     "1779af8e-38fc-4043-b5fa-ee16a7ea840c",
+     "Voltage Surge"
+    ],
+    [
+     3,
+     "144119bc-7fd1-45c5-9e29-f742e7c255ac",
+     "Clearwater Pathway // Murkwater Pathway"
+    ],
+    [
+     4,
+     "e580a229-e800-4746-9d37-c32fcef8de28",
+     "Blightstep Pathway // Searstep Pathway"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "4722105b-0085-4bb8-bca1-9de0d3eb5600",
+     "Stormcarved Coast"
+    ],
+    [
+     2,
+     "598e3ed2-659f-4400-b41d-3aee8068fba6",
+     "Tenacious Underdog"
+    ],
+    [
+     2,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "94f0a572-e91c-4b56-a5d1-6cbbeabd210d",
+     "Infernal Grasp"
+    ],
+    [
+     2,
+     "4ab6f615-1f04-4ed2-88b2-49faa8356dd0",
+     "Evelyn, the Covetous"
+    ],
+    [
+     1,
+     "1e46c709-5278-44f3-9f0e-f71bd9558339",
+     "Soul Transfer"
+    ],
+    [
+     1,
+     "647e5639-6339-48af-af96-e48729e1cad3",
+     "Ray of Enfeeblement"
+    ],
+    [
+     1,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     2,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "3b943c3e-1f18-4997-b6d0-28ef75aed88e",
+     "Bloodthirsty Adversary"
+    ],
+    [
+     1,
+     "5f42b67f-87fd-4f98-a0e8-0c8313f4bbc8",
+     "Shipwreck Marsh"
+    ],
+    [
+     4,
+     "8291543f-d086-48aa-b2b7-5481ca8c9198",
+     "Xander's Lounge"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "1e46c709-5278-44f3-9f0e-f71bd9558339",
+     "Soul Transfer"
+    ],
+    [
+     1,
+     "60186579-285b-4034-a782-431f79df5b07",
+     "Go Blank"
+    ],
+    [
+     3,
+     "647e5639-6339-48af-af96-e48729e1cad3",
+     "Ray of Enfeeblement"
+    ],
+    [
+     1,
+     "8dd473c7-afd9-40f1-bb8e-0a00f4687318",
+     "Mind Flayer"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "4ab6f615-1f04-4ed2-88b2-49faa8356dd0",
+     "Evelyn, the Covetous"
+    ],
+    [
+     1,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     3,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/new-capenna-championship",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "mike-sigrist"
+  },
+  {
+   "player": "David Inglis",
+   "placing": 5,
+   "archetype": "Jeskai Storm",
+   "format": "Standard",
+   "title": "New Capenna Championship: Jeskai Storm",
+   "main": [
+    [
+     2,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     4,
+     "a5cbd257-c836-493e-bb1a-76242619dea2",
+     "Big Score"
+    ],
+    [
+     1,
+     "debc69ea-372a-4720-838a-16856cd50b07",
+     "March of Swirling Mist"
+    ],
+    [
+     3,
+     "1779af8e-38fc-4043-b5fa-ee16a7ea840c",
+     "Voltage Surge"
+    ],
+    [
+     5,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "087c8c0e-a91c-4e3c-8387-9312db01f343",
+     "Hall of Storm Giants"
+    ],
+    [
+     4,
+     "4722105b-0085-4bb8-bca1-9de0d3eb5600",
+     "Stormcarved Coast"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     2,
+     "498c10c9-253d-4b15-b48c-1509381b17e8",
+     "Unexpected Windfall"
+    ],
+    [
+     1,
+     "d54e4e37-042b-44a5-918d-757308545d4d",
+     "Sejiri Shelter // Sejiri Glacier"
+    ],
+    [
+     4,
+     "716b3ea2-45b7-4a8f-af72-de7f4e510eff",
+     "Goldspan Dragon"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "f224db3d-cdd2-43f2-b625-4b861efa6449",
+     "Lier, Disciple of the Drowned"
+    ],
+    [
+     1,
+     "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
+     "Sokenzan, Crucible of Defiance"
+    ],
+    [
+     3,
+     "c51ed6e3-813b-49c4-b1de-7f92a77f8f6e",
+     "Galvanic Iteration"
+    ],
+    [
+     2,
+     "64883ef2-c536-42e2-b52f-cfd1984fcdfd",
+     "Fading Hope"
+    ],
+    [
+     4,
+     "c7aecca5-2f67-4245-ab2d-e723d8b23a67",
+     "Expressive Iteration"
+    ],
+    [
+     3,
+     "941a4b14-ea2a-4bd0-8cc2-d609f80df32c",
+     "Jwari Disruption // Jwari Ruins"
+    ],
+    [
+     4,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     2,
+     "6f7c29ff-955c-496b-9300-2efb9e99ba2d",
+     "Show of Confidence"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "7237d607-2613-4786-96d6-55792c2e02b9",
+     "Dragon's Fire"
+    ],
+    [
+     1,
+     "d7b49bee-2cb0-48e1-91c1-1e150a0da6ed",
+     "Cinderclasm"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "64883ef2-c536-42e2-b52f-cfd1984fcdfd",
+     "Fading Hope"
+    ],
+    [
+     2,
+     "d7d2f701-77df-4169-bf98-0d51d6886e9b",
+     "Behold the Multiverse"
+    ],
+    [
+     1,
+     "0ec54683-a65c-461d-862e-585b6499d6a5",
+     "Burn Down the House"
+    ],
+    [
+     1,
+     "d4a84e78-d9b9-4c67-8a4b-4329e65f0f15",
+     "Hullbreaker Horror"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "f15460d9-0133-436c-b0fe-1661989124f0",
+     "All-Seeing Arbiter"
+    ],
+    [
+     1,
+     "debc69ea-372a-4720-838a-16856cd50b07",
+     "March of Swirling Mist"
+    ],
+    [
+     1,
+     "d808262d-43ca-46f8-ab8b-b584773f9c58",
+     "Test of Talents"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/new-capenna-championship",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "david-inglis"
+  },
+  {
+   "player": "Karl Sarap",
+   "placing": 6,
+   "archetype": "Jund Midrange",
+   "format": "Standard",
+   "title": "New Capenna Championship: Jund Midrange",
+   "main": [
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     3,
+     "54e1b7f3-096a-4eb0-bcce-cce036d6cbe5",
+     "Riveteers Charm"
+    ],
+    [
+     1,
+     "7a8edf45-206e-4d0e-bd69-06f1ca70d17c",
+     "Lolth, Spider Queen"
+    ],
+    [
+     1,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     1,
+     "185c70c1-8403-4ae5-b45d-3679d4ee092a",
+     "Rockfall Vale"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ],
+    [
+     1,
+     "598e3ed2-659f-4400-b41d-3aee8068fba6",
+     "Tenacious Underdog"
+    ],
+    [
+     4,
+     "8fe6e954-f19b-4d11-83d3-74c634d51bad",
+     "Briarbridge Tracker"
+    ],
+    [
+     2,
+     "94f0a572-e91c-4b56-a5d1-6cbbeabd210d",
+     "Infernal Grasp"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     4,
+     "868e6e68-4367-4073-a864-235d5961ae56",
+     "Darkbore Pathway // Slitherbore Pathway"
+    ],
+    [
+     3,
+     "727ca426-f4cc-4218-8ae5-8c427af2e816",
+     "Cragcrown Pathway // Timbercrown Pathway"
+    ],
+    [
+     1,
+     "907ae517-22d5-4ac7-bc3a-3f4d5eaeeb57",
+     "Valki, God of Lies // Tibalt, Cosmic Impostor"
+    ],
+    [
+     1,
+     "63a509ea-cedc-40e9-b4e8-0ff4fc356485",
+     "Wrenn and Seven"
+    ],
+    [
+     1,
+     "f451b8f0-1ff5-4e8d-9f30-9352d83ed687",
+     "Den of the Bugbear"
+    ],
+    [
+     1,
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "d305d2dd-578c-4964-a7c2-26490bb2ef2e",
+     "Unleash the Inferno"
+    ],
+    [
+     4,
+     "f7e7b78c-c769-4720-8585-1874773eb342",
+     "Ziatora's Proving Ground"
+    ],
+    [
+     4,
+     "1779af8e-38fc-4043-b5fa-ee16a7ea840c",
+     "Voltage Surge"
+    ],
+    [
+     4,
+     "e580a229-e800-4746-9d37-c32fcef8de28",
+     "Blightstep Pathway // Searstep Pathway"
+    ],
+    [
+     2,
+     "f6d24565-5b32-4eff-b2e0-6e2c25516ff0",
+     "Deathcap Glade"
+    ],
+    [
+     4,
+     "8e7b079d-9ede-421c-bd2b-f9a5126a8e6f",
+     "Esika's Chariot"
+    ],
+    [
+     2,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     4,
+     "419a8ab2-cff6-4811-a559-8791c9bb3d8e",
+     "Bloodtithe Harvester"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ],
+    [
+     3,
+     "647e5639-6339-48af-af96-e48729e1cad3",
+     "Ray of Enfeeblement"
+    ],
+    [
+     1,
+     "54e1b7f3-096a-4eb0-bcce-cce036d6cbe5",
+     "Riveteers Charm"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "7a8edf45-206e-4d0e-bd69-06f1ca70d17c",
+     "Lolth, Spider Queen"
+    ],
+    [
+     2,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     1,
+     "d305d2dd-578c-4964-a7c2-26490bb2ef2e",
+     "Unleash the Inferno"
+    ],
+    [
+     1,
+     "63a509ea-cedc-40e9-b4e8-0ff4fc356485",
+     "Wrenn and Seven"
+    ],
+    [
+     1,
+     "41b2ea88-b3b9-44f0-8886-7b2f37b22ebf",
+     "Check for Traps"
+    ],
+    [
+     2,
+     "c640654c-487e-4a2c-aced-126ed835b78f",
+     "Unlicensed Hearse"
+    ],
+    [
+     1,
+     "789964f5-79c5-4329-b68f-b15b0d54b0b2",
+     "Sarulf, Realm Eater"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/new-capenna-championship",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "midrange",
+   "family_source": "keyword",
+   "player_id": "karl-sarap"
+  },
+  {
+   "player": "Zachary Kiihne",
+   "placing": 7,
+   "archetype": "Esper Midrange",
+   "format": "Standard",
+   "title": "New Capenna Championship: Esper Midrange",
+   "main": [
+    [
+     1,
+     "6ec2a242-9068-4ee2-8ac8-8341cc570f56",
+     "Emeria's Call // Emeria, Shattered Skyclave"
+    ],
+    [
+     4,
+     "598e3ed2-659f-4400-b41d-3aee8068fba6",
+     "Tenacious Underdog"
+    ],
+    [
+     2,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ],
+    [
+     3,
+     "5f42b67f-87fd-4f98-a0e8-0c8313f4bbc8",
+     "Shipwreck Marsh"
+    ],
+    [
+     1,
+     "ba48e067-f4d9-45b2-ade1-71cf8cda418c",
+     "Kaito Shizuki"
+    ],
+    [
+     3,
+     "94f0a572-e91c-4b56-a5d1-6cbbeabd210d",
+     "Infernal Grasp"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     4,
+     "cb9994b9-924b-4e10-9075-9cfbec88f2bf",
+     "Luminarch Aspirant"
+    ],
+    [
+     1,
+     "1e4146d2-cfa0-4f5e-9761-3c83519b90c3",
+     "Cave of the Frost Dragon"
+    ],
+    [
+     4,
+     "9307f7e9-bcd9-41f9-88f8-0fb9700a6b12",
+     "Raffine, Scheming Seer"
+    ],
+    [
+     4,
+     "144119bc-7fd1-45c5-9e29-f742e7c255ac",
+     "Clearwater Pathway // Murkwater Pathway"
+    ],
+    [
+     2,
+     "f0ec8681-da50-466b-8cdd-1dc710deccd9",
+     "Deserted Beach"
+    ],
+    [
+     4,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ],
+    [
+     4,
+     "6e9ef5ef-6aed-4d3e-a59b-9e3dc8740b1b",
+     "Raffine's Tower"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     1,
+     "7a8edf45-206e-4d0e-bd69-06f1ca70d17c",
+     "Lolth, Spider Queen"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     4,
+     "5b8f0cdf-572d-4025-b930-79291f7c35be",
+     "Vanishing Verse"
+    ],
+    [
+     4,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     4,
+     "1c633e02-95ef-445e-b4e0-fbfbc5ed9cc9",
+     "Brightclimb Pathway // Grimclimb Pathway"
+    ],
+    [
+     1,
+     "c854ecb0-cc60-4c48-a9aa-7f2348a7a8c6",
+     "Shattered Sanctum"
+    ],
+    [
+     4,
+     "461b3f2f-fcee-4160-abfa-061f8b6a784f",
+     "Hengegate Pathway // Mistgate Pathway"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "647e5639-6339-48af-af96-e48729e1cad3",
+     "Ray of Enfeeblement"
+    ],
+    [
+     1,
+     "efcaadbe-24e3-4dfc-b08c-a910f003d427",
+     "Liesa, Forgotten Archangel"
+    ],
+    [
+     3,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     2,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     3,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/new-capenna-championship",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "midrange",
+   "family_source": "keyword",
+   "player_id": "zachary-kiihne"
+  },
+  {
+   "player": "Shota Yasooka",
+   "placing": 8,
+   "archetype": "Jund Midrange",
+   "format": "Standard",
+   "title": "New Capenna Championship: Jund Midrange",
+   "main": [
+    [
+     2,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
+    ],
+    [
+     3,
+     "1779af8e-38fc-4043-b5fa-ee16a7ea840c",
+     "Voltage Surge"
+    ],
+    [
+     4,
+     "e580a229-e800-4746-9d37-c32fcef8de28",
+     "Blightstep Pathway // Searstep Pathway"
+    ],
+    [
+     1,
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
+    ],
+    [
+     4,
+     "8e7b079d-9ede-421c-bd2b-f9a5126a8e6f",
+     "Esika's Chariot"
+    ],
+    [
+     2,
+     "598e3ed2-659f-4400-b41d-3aee8068fba6",
+     "Tenacious Underdog"
+    ],
+    [
+     1,
+     "0695af85-7405-4512-bb97-42517a532ada",
+     "Workshop Warchief"
+    ],
+    [
+     3,
+     "185c70c1-8403-4ae5-b45d-3679d4ee092a",
+     "Rockfall Vale"
+    ],
+    [
+     3,
+     "61fbaaf2-4286-4e9a-b9cb-aa31262b596a",
+     "Jinnie Fay, Jetmir's Second // Jinnie Fay, Jetmir's Second"
+    ],
+    [
+     1,
+     "94f0a572-e91c-4b56-a5d1-6cbbeabd210d",
+     "Infernal Grasp"
+    ],
+    [
+     4,
+     "464968a8-865e-4ac8-927e-7c931e3dabb3",
+     "Black Market Tycoon"
+    ],
+    [
+     4,
+     "f7e7b78c-c769-4720-8585-1874773eb342",
+     "Ziatora's Proving Ground"
+    ],
+    [
+     2,
+     "54e1b7f3-096a-4eb0-bcce-cce036d6cbe5",
+     "Riveteers Charm"
+    ],
+    [
+     2,
+     "cce081eb-8820-415a-a7b2-3c5b9d4a2601",
+     "Gala Greeters"
+    ],
+    [
+     3,
+     "f451b8f0-1ff5-4e8d-9f30-9352d83ed687",
+     "Den of the Bugbear"
+    ],
+    [
+     1,
+     "b347be2d-9aa1-42a9-b652-8fb032832f09",
+     "Halana and Alena, Partners"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     1,
+     "647e5639-6339-48af-af96-e48729e1cad3",
+     "Ray of Enfeeblement"
+    ],
+    [
+     2,
+     "d46c3fb6-f1c7-4a96-ae42-5bce17fc7c1d",
+     "Ziatora, the Incinerator"
+    ],
+    [
+     4,
+     "868e6e68-4367-4073-a864-235d5961ae56",
+     "Darkbore Pathway // Slitherbore Pathway"
+    ],
+    [
+     2,
+     "727ca426-f4cc-4218-8ae5-8c427af2e816",
+     "Cragcrown Pathway // Timbercrown Pathway"
+    ],
+    [
+     2,
+     "907ae517-22d5-4ac7-bc3a-3f4d5eaeeb57",
+     "Valki, God of Lies // Tibalt, Cosmic Impostor"
+    ],
+    [
+     2,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "d305d2dd-578c-4964-a7c2-26490bb2ef2e",
+     "Unleash the Inferno"
+    ],
+    [
+     3,
+     "0695af85-7405-4512-bb97-42517a532ada",
+     "Workshop Warchief"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "c640654c-487e-4a2c-aced-126ed835b78f",
+     "Unlicensed Hearse"
+    ],
+    [
+     2,
+     "4050e5b3-07c2-461c-9852-a2c081c0198d",
+     "Binding the Old Gods"
+    ],
+    [
+     3,
+     "647e5639-6339-48af-af96-e48729e1cad3",
+     "Ray of Enfeeblement"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/new-capenna-championship",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "midrange",
+   "family_source": "keyword",
+   "player_id": "shota-yasooka"
+  }
+ ],
  "unmatched_decks": [],
  "unresolved": [],
  "fuzzy": {}

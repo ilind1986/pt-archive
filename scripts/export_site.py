@@ -103,6 +103,8 @@ def main():
         rec = {k: e.get(k) for k in ("id", "name", "date", "kind", "location", "country", "format_label",
                                      "winner", "players", "source_url")}
         rec["year"] = int(e["date"][:4])
+        if rec.get("location"):  # wiki link markup: [[MTG Arena|Online]] -> Online
+            rec["location"] = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", rec["location"])
         dk_path = D("data", "decks", e["id"] + ".json")
         if not os.path.exists(dk_path):
             rec["covered"] = False
