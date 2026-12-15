@@ -34,8 +34,8 @@ OFFLINE = "--offline" in sys.argv
 SLUGS = {
     # World Championships: the event page, then the Top 8 / standings articles mtg.wiki cites
     "2019-world-championship": ["magic-world-championship-xxvi", "news/magic-world-championship-xxvi-decklists"],
-    "2021-world-championship": ["magic-world-championship-xxvii", "news/magic-world-championship-xxvii-metagame-breakdown"],
-    "2022-world-championship": ["magic-world-championship-xxviii", "news/magic-world-championship-xxviii-final-standings"],
+    "2021-world-championship": ["magic-world-championship-xxvii", "news/magic-world-championship-xxvii-metagame-breakdown", "decklists/magic-world-championship-xxvii-draft-decklists"],
+    "2022-world-championship": ["magic-world-championship-xxviii", "news/magic-world-championship-xxviii-final-standings", "decklists/magic-world-championship-xxviii-draft-decklists"],
     "2023-world-championship": ["magic-world-championship-xxix", "news/magic-world-championship-xxix-top-8-players-and-decklists"],
     "2024-world-championship": ["magic-world-championship-30", "news/magic-world-championship-30-top-8-highlights"],
     "2025-world-championship": ["magic-world-championship-31", "news/magic-world-championship-31-top-8-players-and-decks"],
@@ -280,11 +280,12 @@ def main():
             main_, side_ = [], []
             for src, dst in ((d.get("mainDeckList") or [], main_), (d.get("sideBoard") or [], side_)):
                 for c in src:
+                    c = {**c, "name": re.sub(r"<[^>]+>", "", c["name"]).strip()}  # "Elas <i>il</i>-Kor"
                     oid = resolve(c["name"], cutoff)
                     if oid is None:
                         unresolved.add(c["name"])
                     dst.append([int(c["quantity"]), oid, resolve.name(oid) if oid else c["name"]])
-            lim = fmt.lower() in ("limited", "draft", "booster draft", "sealed")
+            lim = fmt.lower() == "limited" or any(w in fmt.lower() for w in ("draft", "sealed"))  # "Dominaria United Draft"
             deck = {"player": st["player"], "placing": st["place"],
                     "archetype": None if lim else d.get("deckArchetype"), "format": fmt,
                     "title": f'{d.get("event") or e["name"]}: {d.get("deckArchetype") or d["playerName"]}',

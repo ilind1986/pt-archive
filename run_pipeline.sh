@@ -13,6 +13,7 @@ python3 -I scripts/parse_decks.py "$FROM" "$TO"
 python3 -I scripts/fetch_mtgtop8.py $OFF "$FROM" "$TO"
 python3 -I scripts/fetch_magicgg.py $OFF
 python3 -I scripts/fetch_wizards.py $OFF
+python3 -I scripts/add_transcribed.py
 python3 -I scripts/build_players.py
 python3 -I scripts/build_brackets.py "$FROM" "$TO"
 python3 -I scripts/build_pools.py "$FROM" "$TO"
