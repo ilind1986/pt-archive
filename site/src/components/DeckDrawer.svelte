@@ -27,7 +27,6 @@
   const nMain = $derived(d.main.reduce((n, c) => n + c[0], 0));
   const nSide = $derived(d.side.reduce((n, c) => n + c[0], 0));
   const curveMax = $derived(Math.max(1, ...Object.values(d.curve ?? {})));
-  const colorTotal = $derived(Object.values(d.colors ?? {}).reduce((a, b) => a + b, 0));
   let mode = $state('visual');
 
   const close = () => go('event/' + ev.id);
@@ -92,9 +91,6 @@
       <div>
         <h3 class="small muted">Mix</h3>
         <p class="mix">{d.creatures} creatures<br />{d.spells} other spells<br />{d.lands} lands</p>
-        {#if colorTotal}
-          <div class="bar">{#each Object.entries(d.colors) as [c, n] (c)}<span style:width="{(n / colorTotal) * 100}%" style:background="var(--{c})"></span>{/each}</div>
-        {/if}
       </div>
     </div>
   {/if}
