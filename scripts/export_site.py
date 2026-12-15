@@ -32,6 +32,26 @@ def deck_colors(d, cards):
     return "".join(c for c in "WUBRG" if n[c] >= 2)
 
 
+GENERIC = {"", "decks", "deck", "top 8", "day 1", "limited", "draft"}
+
+
+def format_name(d, part, e):
+    """A readable format for one deck: the source's heading ("Standard decks", "Top 8 Decks") cleaned up,
+    falling back to the event format it belongs to when the heading names no format."""
+    name = re.sub(r"\s*\bdecks?$", "", d["format"] or "", flags=re.I).strip()
+    if name.lower() in GENERIC:
+        label = re.sub(r"\s*\(.*?\)", "", (part or {}).get("label", "")).strip()
+        if label and not label.lower().startswith("other"):
+            name = label
+        else:
+            ev_label = (e.get("format_label") or "").replace("†", "").strip()
+            if ev_label and "," not in ev_label and ev_label.lower() != "mixed":
+                name = ev_label
+    if name.lower() == "block":
+        name = "Block Constructed"
+    return name[:1].upper() + name[1:].replace("constructed", "Constructed")
+
+
 def limited_label(d, cards):
     """A limited deck's archetype is its colours; the source's section titles ("final draft") are not archetypes."""
     if d.get("archetype") and COLOR_LABEL.match(d["archetype"]):
@@ -145,6 +165,8 @@ def main():
                           "lands": st.get("lands"), "creatures": st.get("creatures"), "spells": st.get("spells")})
             part = part_for(d, specs.get(e["id"], [])) or {}
             decks[-1]["type"] = part.get("type")
+            decks[-1]["format"] = format_name(d, part, e)
+            decks[-1]["c"] = deck_colors(d, cards)
             # mixed-format events: the playoff (†) part's decks are the Top 8 decks; the rest were played in the Swiss
             ev_parts = specs.get(e["id"], [])
             known = len(ev_parts) > 1 and any(sp.get("default") for sp in ev_parts)  # the playoff part is known

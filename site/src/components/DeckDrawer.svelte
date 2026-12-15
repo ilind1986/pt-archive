@@ -3,6 +3,7 @@
   import { ordinal, small, TYPES } from '../lib/data.js';
   import CardName from './CardName.svelte';
   import Mana from './Mana.svelte';
+  import { cost, colorName } from '../lib/colors.js';
   let { ix, ev, d } = $props();
 
   const ORDER = ['Creature', 'Planeswalker', 'Instant', 'Sorcery', 'Artifact', 'Enchantment', 'Land', 'Unknown'];
@@ -37,8 +38,9 @@
 <div class="drawer" role="dialog" aria-modal="true" aria-label="{d.player}'s deck" tabindex="-1" bind:this={panel}>
   <header>
     <div>
-      <span class="small muted">{ordinal(d.placing)} · {ev.name} · {d.stage === 'swiss' ? 'Swiss rounds' : `Top ${ev.cut || 8}`} · {d.type === 'limited' ? 'Draft' : TYPES[d.type] ?? d.format}</span>
-      <h2>{d.archetype ?? 'Decklist'}</h2>
+      <span class="small muted">{ordinal(d.placing)} · {ev.name} · {d.stage === 'swiss' ? 'Played in the Swiss rounds' : `Played in the Top ${ev.cut || 8}`}</span>
+      <h2><Mana cost={cost(d.c || 'C')} size={22} /> {d.archetype ?? `${colorName(d.c)} ${d.limited ? 'draft deck' : 'deck'}`}</h2>
+      <p class="fmtline"><span class="fmt">{d.format}</span></p>
       <a href={href('player/' + d.player_id)}>{d.player}</a>
     </div>
     <button class="x" onclick={close} aria-label="Close">×</button>
@@ -125,7 +127,9 @@
   @keyframes slide { from { transform: translateX(40px); opacity: 0; } }
   @keyframes fade { from { opacity: 0; } }
   header { display: flex; justify-content: space-between; gap: 12px; }
-  header h2 { font-size: 28px; margin: 4px 0; }
+  header h2 { font-size: 28px; margin: 4px 0; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .fmtline { margin: 2px 0 6px; }
+  .fmt { display: inline-block; font-size: 13px; font-weight: 600; padding: 2px 10px; border-radius: 99px; background: var(--bg); border: 1px solid var(--line); }
   header a { text-decoration: none; font-weight: 500; }
   .x { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: var(--raise); font-size: 24px; line-height: 1; flex: none; }
   .meta { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin: 14px 0; }

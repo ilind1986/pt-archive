@@ -7,6 +7,8 @@
   import CardName from '../components/CardName.svelte';
   import DeckDrawer from '../components/DeckDrawer.svelte';
   import PoolView from '../components/PoolView.svelte';
+  import Mana from '../components/Mana.svelte';
+  import { cost, colorName } from '../lib/colors.js';
   let { ix, id, deck = null, tab: page = 'top8' } = $props();
 
   let ev = $state.raw(null), err = $state(null);
@@ -17,6 +19,12 @@
 
   // playoff decks first, then what the player ran in the Swiss rounds
   const decksByPlace = $derived(ev ? Object.groupBy([...ev.decks].sort((a, b) => (a.stage === 'swiss') - (b.stage === 'swiss')), (d) => d.placing) : {});
+  // the Top 8 table names formats only when the event's decks span more than one
+  const multiFmt = $derived(ev ? new Set(ev.decks.map((d) => d.format)).size > 1 : false);
+  const d0name = (d) => (d.limited ? null : d.archetype);  // a lone constructed deck keeps its archetype beside the symbols
+  const deckName = (d) => d.archetype ?? `${colorName(d.c)} ${d.limited ? 'draft deck' : 'deck'}`;
+  // one status per row: the shared status when every list agrees, otherwise "partial"
+  const rowFidelity = (ds) => (ds.every((d) => d.fidelity === ds[0].fidelity) ? ds[0].fidelity : 'partial');
   const stageLabel = (d) => `${d.stage === 'swiss' ? 'Swiss' : 'Top ' + (ev.cut || 8)} · ${d.type === 'limited' ? 'Draft' : TYPES[d.type] ?? d.format}`;
   const mixed = $derived(ev ? ev.decks.some((d) => d.stage === 'swiss') : false);
   const deckOf = (pid) => ix.decks.find((d) => d.e === id && d.pid === pid);
@@ -100,14 +108,22 @@
                 <tr class:link={ds.length > 0} onclick={() => ds.length && go(`event/${id}/deck/${ds[0].i}`)}>
                   <td>{ordinal(s.place)}</td>
                   <td><a href={href('player/' + (ds[0]?.player_id ?? ''))} onclick={(e) => e.stopPropagation()}>{s.player}</a></td>
-                  <td>
-                    {#each ds as d (d.i)}
-                      <a class="deck" href={href(`event/${id}/deck/${d.i}`)} onclick={(e) => e.stopPropagation()}>
-                        <i class="dot fam-{d.family}"></i><span>{d.archetype ?? (d.type === 'limited' ? 'Draft deck' : 'Decklist')}{#if mixed || ds.length > 1}<span class="muted small"> · {stageLabel(d)}</span>{/if}</span>
-                      </a>
+                  <td class="decks">
+                    {#each Object.entries(Object.groupBy(ds, (d) => d.format)) as [f, gs], gi (f)}
+                      {#if gi}<span class="sep muted">/</span>{/if}
+                      <span class="grp">
+                        {#each gs as d (d.i)}
+                          <a class="sym" href={href(`event/${id}/deck/${d.i}`)} onclick={(e) => e.stopPropagation()}
+                            title="{deckName(d)} · {d.player} · {stageLabel(d)}" aria-label="{d.player}'s {deckName(d)}, {d.format}">
+                            <Mana cost={cost(d.c || 'C')} size={16} />
+                          </a>
+                        {/each}
+                        {#if ds.length === 1 && d0name(ds[0])}<a class="name" href={href(`event/${id}/deck/${ds[0].i}`)} onclick={(e) => e.stopPropagation()}>{d0name(ds[0])}</a>{/if}
+                        {#if multiFmt}<span class="muted small fmt">{f}</span>{/if}
+                      </span>
                     {:else}<span class="muted">{s.archetype && !s.archetype.startsWith('|') ? s.archetype : '—'}</span>{/each}
                   </td>
-                  <td class="hide-sm">{#each ds as d (d.i)}<span class="fid {d.fidelity}">{d.fidelity}</span> {:else}<span class="small muted">not found</span>{/each}</td>
+                  <td class="hide-sm">{#if ds.length}<span class="fid {rowFidelity(ds)}" title={ds.length > 1 ? ds.map((d) => `${d.player}: ${d.fidelity}`).join('\n') : undefined}>{rowFidelity(ds)}</span>{:else}<span class="small muted">not found</span>{/if}</td>
                 </tr>
               {/each}
             </tbody>
@@ -195,9 +211,14 @@
   .col { display: grid; gap: 16px; }
   .bracket { margin-top: 16px; }
   .fam { margin: 12px 0 8px; }
-  .deck { display: flex; align-items: baseline; gap: 8px; text-decoration: none; padding: 1px 0; }
-  .deck .dot { transform: translateY(-1px); }
-  .deck:hover { text-decoration: underline; text-decoration-color: var(--accent); }
+  .decks { line-height: 1.9; }
+  .grp { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .sep { margin: 0 8px; }
+  .sym { display: inline-flex; padding: 2px 3px; border-radius: 6px; text-decoration: none; }
+  .sym:hover, .sym:focus-visible { background: var(--bg); box-shadow: inset 0 0 0 1px var(--line); }
+  .name { text-decoration: none; margin-left: 2px; }
+  .name:hover { text-decoration: underline; text-decoration-color: var(--accent); }
+  .fmt { margin-left: 2px; }
   .mt { margin-top: 14px; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
   .list { margin: 6px 0 0; }
