@@ -21,6 +21,44 @@
   const mixed = $derived(ev ? ev.decks.some((d) => d.stage === 'swiss') : false);
   const deckOf = (pid) => ix.decks.find((d) => d.e === id && d.pid === pid);
   let tab = $state('all');
+
+  // Most-played cards per format: one picker entry per format the archived decks cover (Constructed vs Limited
+  // when there's a single Constructed format), counted from the event's decks so Swiss decks are included.
+  let fmt = $state(null);
+  // the format spec's type, else the deck's own format name ("Legacy", "Modern decks") for events without specs
+  const fmtOf = (d) => d.limited || d.type === 'limited' ? 'limited'
+    : d.type || Object.keys(TYPES).find((k) => (d.format || '').toLowerCase().startsWith(k)) || 'other';
+  const formats = $derived.by(() => {
+    if (!ev) return [];
+    // the playoff format first (it's the default), then the Swiss formats in the order they appear
+    const playoff = (k) => ev.decks.some((d) => fmtOf(d) === k && d.stage !== 'swiss');
+    const order = Object.keys(TYPES);  // standard, extended, modern, pioneer, legacy, vintage, block, limited
+    const keys = [...new Set(ev.decks.map(fmtOf))].sort((a, b) => playoff(b) - playoff(a) || order.indexOf(a) - order.indexOf(b));
+    const constructed = keys.filter((k) => k !== 'limited');
+    return keys.map((k) => [k, k === 'limited' ? 'Limited' : constructed.length === 1 ? 'Constructed' : TYPES[k] ?? k]);
+  });
+  const activeFmt = $derived(formats.some(([k]) => k === fmt) ? fmt : formats[0]?.[0]);
+  const BASIC = /^Basic/;
+  const topCards = $derived.by(() => {
+    if (!ev || !activeFmt) return null;
+    const ds = ev.decks.filter((d) => fmtOf(d) === activeFmt);
+    const rows = new Map();
+    for (const d of ds) for (const [q, oid, name] of d.main) {
+      if (!oid) continue;
+      const r = rows.get(oid) ?? rows.set(oid, { oid, name, copies: 0, decks: new Set() }).get(oid);
+      r.copies += q; r.decks.add(d.i);
+    }
+    const list = [...rows.values()].map((r) => ({ ...r, share: r.decks.size / ds.length, t: ix.cards[r.oid]?.t ?? '' }))
+      .sort((a, b) => b.decks.size - a.decks.size || b.copies - a.copies || a.name.localeCompare(b.name));
+    const front = (r) => r.t.split(' // ')[0];
+    return {
+      n: ds.length,
+      all: list.filter((r) => !BASIC.test(r.t)),
+      creatures: list.filter((r) => front(r).includes('Creature')),
+      spells: list.filter((r) => !front(r).includes('Creature') && !front(r).includes('Land')),
+      lands: list.filter((r) => front(r).includes('Land') && !BASIC.test(r.t)),
+    };
+  });
 </script>
 
 {#if err}<p>Couldn't load this event ({err}).</p>
@@ -100,9 +138,18 @@
         </div>
       {/each}
 
-      {#if ev.top_cards}
+      {#if topCards}
         <div class="panel">
-          <h2>Most-played cards</h2>
+          <div class="ph">
+            <h2>Most-played cards</h2>
+            {#if formats.length > 1}
+              <div class="seg" role="tablist" aria-label="Format">
+                {#each formats as [k, l] (k)}
+                  <button role="tab" aria-selected={activeFmt === k} class:on={activeFmt === k} onclick={() => (fmt = k)}>{l}</button>
+                {/each}
+              </div>
+            {/if}
+          </div>
           <div class="tabs">
             {#each [['all', 'All'], ['creatures', 'Creatures'], ['spells', 'Spells'], ['lands', 'Lands']] as [k, l] (k)}
               <button class="chip" class:on={tab === k} onclick={() => (tab = k)}>{l}</button>
@@ -111,12 +158,12 @@
           <table class="small">
             <thead><tr><th>Card</th><th>Copies</th><th>Decks</th></tr></thead>
             <tbody>
-              {#each ev.top_cards[tab].slice(0, 12) as c (c.oid)}
+              {#each topCards[tab].slice(0, 12) as c (c.oid)}
                 <tr><td><CardName {ix} oid={c.oid} name={c.name} /></td><td>{c.copies}</td><td>{Math.round(c.share * 100)}%</td></tr>
               {/each}
             </tbody>
           </table>
-          <p class="small muted">Main decks of the constructed Top 8 lists in this archive.</p>
+          <p class="small muted">Main decks of the {topCards.n} {activeFmt === 'limited' ? 'draft' : formats.length > 1 && formats.find(([k]) => k === activeFmt)?.[1] !== 'Constructed' ? TYPES[activeFmt] ?? '' : 'Constructed'} {topCards.n === 1 ? 'list' : 'lists'} played by this event's Top {ev.cut || 8}.</p>
         </div>
       {/if}
     </aside>
@@ -134,6 +181,8 @@
 
 <style>
   .note { margin: 10px 0 4px; }
+  .ph { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+  .ph h2 { margin: 0; }
   p.note:not(.muted) { border-left: 3px solid var(--accent); padding-left: 10px; }
   .head { margin-bottom: 20px; display: grid; gap: 6px; }
   .pages { display: flex; gap: 24px; border-bottom: 1px solid var(--line); margin-bottom: 20px; }

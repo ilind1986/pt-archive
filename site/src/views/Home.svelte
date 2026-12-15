@@ -116,9 +116,6 @@
   .rank li::before { content: counter(r); color: var(--muted); width: 1.6em; }
   .rank li a, .rank .nm { flex: 1; text-decoration: none; }
   .ph { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
-  .seg { display: inline-flex; background: var(--bg); border-radius: 99px; padding: 3px; }
-  .seg button { border: 0; background: none; padding: 5px 12px; border-radius: 99px; font-size: 13px; color: var(--muted); min-height: 32px; }
-  .seg button.on { background: var(--raise); color: var(--ink); box-shadow: 0 1px 2px rgb(0 0 0 / .12); font-weight: 600; }
   .rank li span { color: var(--muted); }
   .eras { margin-top: 40px; }
   .era { display: grid; grid-template-columns: 64px 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
