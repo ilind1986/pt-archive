@@ -29,7 +29,8 @@
   // the playoff placings, then any lower finishers whose decks were published (e.g. 5th-8th teams at Charleston 2006)
   const shown = $derived(ev ? ev.standings.filter((s) => s.place <= (ev.cut || 8) || decksByPlace[s.place]) : []);
   const mixed = $derived(ev ? ev.decks.some((d) => d.stage === 'swiss') : false);
-  const deckOf = (pid) => ix.decks.find((d) => d.e === id && d.pid === pid);
+  // the bracket shows the deck each player ran in the playoff, never one from the Swiss rounds
+  const deckOf = (pid) => ix.decks.find((d) => d.e === id && d.pid === pid && !d.sw);
   let tab = $state('all');
 
   // Most-played cards per format: one picker entry per format the archived decks cover (Constructed vs Limited

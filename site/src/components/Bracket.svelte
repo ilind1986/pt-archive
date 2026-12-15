@@ -2,6 +2,8 @@
   // Single-elimination Top 8 drawn on one grid: each later match sits centred across the rows of the
   // matches that fed it, found by who advanced (source tables don't always list matches in bracket order).
   import { href } from '../lib/router.svelte.js';
+  import Mana from './Mana.svelte';
+  import { cost, colorName } from '../lib/colors.js';
   let { matches = [], deckOf } = $props();
   const ROUNDS = ['QF', 'SF', 'F'];
   const names = { QF: 'Quarterfinals', SF: 'Semifinals', F: 'Final' };
@@ -48,7 +50,8 @@
             href={d ? href(`event/${d.e}/deck/${d.i}`) : undefined} title={d ? `Open ${name}'s deck` : undefined}>
             <span class="who">
               <span class="name">{name}</span>
-              {#if d?.a}<span class="small muted arch">{d.a}</span>{/if}
+              {#if d?.lim}<span class="small muted arch"><Mana cost={cost(d.k || 'C')} size={14} /> {colorName(d.k)}</span>
+              {:else if d?.a}<span class="small muted arch">{d.a}</span>{/if}
             </span>
             <span class="score">{score ?? ''}</span>
           </svelte:element>
@@ -79,5 +82,5 @@
   a.side:hover { background: var(--panel); }
   a.side:hover .name { text-decoration: underline; text-underline-offset: 3px; }
   a.side:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
-  .arch { font-weight: 400; }
+  .arch { font-weight: 400; display: inline-flex; align-items: center; gap: 6px; }
 </style>

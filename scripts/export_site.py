@@ -21,8 +21,21 @@ def dump(obj, *path):
 COLOR_LABEL = re.compile(r"^[WUBRG]{1,5}$")
 
 
+BASICS = {"Plains": "W", "Island": "U", "Swamp": "B", "Mountain": "R", "Forest": "G"}
+
+
 def deck_colors(d, cards):
-    """Colour identity at a glance: colours with at least two non-land cards in the main deck, in WUBRG order."""
+    """Colour identity at a glance, in WUBRG order. Draft and sealed decks: the colours with three or more basic
+    lands, since a splash runs one or two (falls back to the card count when the deck plays few basics).
+    Otherwise: colours with at least two non-land cards in the main deck."""
+    if d.get("limited"):
+        b = {c: 0 for c in "WUBRG"}
+        for q, _, name in d["main"]:
+            col = BASICS.get(name.replace("Snow-Covered ", ""))
+            if col:
+                b[col] += q
+        if sum(b.values()) >= 8:
+            return "".join(c for c in "WUBRG" if b[c] >= 3)
     n = {c: 0 for c in "WUBRG"}
     for q, oid, _ in d["main"]:
         c = cards.get(oid) if oid else None
@@ -59,6 +72,9 @@ def format_name(d, part, e):
                 name = ev_label
     if name.lower() == "block":
         name = "Block Constructed"
+    # team Limited events: the playoff was Team Rochester Draft, however the source headed the decks
+    if d["limited"] and "team rochester" in (e.get("format_label") or "").lower() and "rochester" in name.lower():
+        name = "Team Rochester Draft"
     return name[:1].upper() + name[1:].replace("constructed", "Constructed")
 
 
@@ -66,13 +82,7 @@ def limited_label(d, cards):
     """A limited deck's archetype is its colours; the source's section titles ("final draft") are not archetypes."""
     if d.get("archetype") and COLOR_LABEL.match(d["archetype"]):
         return d["archetype"] + (" sealed" if "sealed" in d["format"].lower() else " draft")
-    n = {c: 0 for c in "WUBRG"}
-    for q, oid, _ in d["main"]:
-        c = cards.get(oid) if oid else None
-        if c and "Land" not in c["type"]:
-            for col in c["colors"]:
-                n[col] += q
-    cols = "".join(c for c in "WUBRG" if n[c] >= 2) or "Colorless"
+    cols = deck_colors({**d, "limited": True}, cards) or "Colorless"
     kind = "sealed" if "sealed" in (d["format"] + " " + (d.get("archetype") or "")).lower() else "draft"
     return f"{cols} {kind}"
 
@@ -182,7 +192,7 @@ def main():
             known = len(ev_parts) > 1 and any(sp.get("default") for sp in ev_parts)  # the playoff part is known
             decks[-1]["stage"] = "swiss" if known and part and not part.get("default") else "top8"
             decks[-1]["_part"] = next((k for k, sp in enumerate(specs.get(e["id"], [])) if sp is part), None)
-            deck_index.append({"e": e["id"], "y": int(e["date"][:4]), "t": part.get("type"), "i": i, "p": d["player"], "pid": d.get("player_id"), "pl": d["placing"],
+            deck_index.append({"e": e["id"], "y": int(e["date"][:4]), "t": part.get("type"), "i": i, "p": d["player"], "pid": d.get("player_id"), "pl": d["placing"], "k": deck_colors(d, cards),
                                "a": d.get("archetype"), "f": d.get("family"), "lim": d["limited"], "sw": int(decks[-1]["stage"] == "swiss"),
                                "c": sorted({oid for _, oid, _ in d["main"] if oid}),
                                "s": sorted({oid for _, oid, _ in d["side"] if oid})})

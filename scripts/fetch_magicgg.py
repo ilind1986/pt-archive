@@ -61,6 +61,8 @@ SLUGS = {
     # later Pro Tours: MTGTop8 has most of their Top 8; these fill the lists it lacks
     "2024-pt-outlaws-of-thunder-junction": ["pro-tour-thunder-junction"],
     "2026-pt-lorwyn-eclipsed": ["pro-tour-lorwyn-eclipsed", "news/top-8-players-and-decks-of-pro-tour-lorwyn-eclipsed"],
+    # draft Top 8s: the playoff draft decks, published on their own decklist page
+    "2026-pt-marvel-super-heroes": ["decklists/pro-tour-marvel-super-heroes-top-8-draft-decks"],
 }
 
 _last = [0.0]
@@ -135,8 +137,10 @@ def inline_decks(slugs):
         page = get(SITE + (slug if "/" in slug else "events/" + slug)) or ""
         for attrs, body in re.findall(r"<deck-list([^>]*)>(.*?)</deck-list>", page, re.S):
             a = dict(re.findall(r'([\w-]+)="([^"]*)"', attrs))
-            part = lambda tag: [{"quantity": int(q), "name": html.unescape(n.strip())} for q, n in
-                                re.findall(r"^\s*(\d+)\s+(.+?)\s*$", (re.search(rf"<{tag}>(.*?)</{tag}>", body, re.S) or [None, ""])[1], re.M)]
+            # one card per line, either bare ("4 Card") or wrapped in <p> tags ("<p>4 Card</p>")
+            # card names can carry a trailing link id: "Dauthi Voidwalker [2omOZighidRHh7NA0kXzxW]"
+            part = lambda tag: [{"quantity": int(q), "name": re.sub(r"\s*\[[A-Za-z0-9]{12,}\]$", "", html.unescape(n.strip()))} for q, n in
+                                re.findall(r"^\s*(\d+)\s+(.+?)\s*$", re.sub(r"</?p>", "\n", (re.search(rf"<{tag}>(.*?)</{tag}>", body, re.S) or [None, ""])[1]), re.M)]
             player = html.unescape(a.get("deck-title", ""))
             out.append(("_" + player + "_inline", {"playerName": player, "deckArchetype": html.unescape(a.get("subtitle", "")) or None,
                                                    "format": a.get("format", ""), "event": a.get("event-name"),

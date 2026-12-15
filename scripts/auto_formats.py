@@ -50,7 +50,36 @@ def named_set(L, event_name, date):
     return best
 
 
+NOT_IN_BOOSTERS = {"med"}  # Mythic Edition: sold on its own, never opened in draft boosters
+
+
+def bonus_sheets(L, sets, date):
+    """Masterpiece-style bonus sheets opened in these sets' boosters (Kaladesh Inventions, Breaking News, Marvel
+    Universe): masterpiece cards printed within three weeks of one of the sets' release. Some sheets run across
+    several sets (Marvel Universe), so the window is applied to each card's printing date, not the sheet's.
+    Returns [[sheet, from, to]]."""
+    import datetime as dt
+    out = []
+    for s in sets:
+        rel = L.setinfo.get(s, {}).get("released")
+        if not rel:
+            continue
+        d = dt.date.fromisoformat(rel)
+        lo, hi = (d - dt.timedelta(days=21)).isoformat(), min(date, (d + dt.timedelta(days=21)).isoformat())
+        for c, v in L.setinfo.items():
+            if v["type"] == "masterpiece" and c not in NOT_IN_BOOSTERS and c not in sets and \
+                    any(lo <= (r or "") <= hi for _, r in L.by_set.get(c, [])):
+                out.append([c, lo, hi])
+    return out
+
+
 def limited_sets(L, e):
+    sets, why = _limited_sets(L, e)
+    bonus = bonus_sheets(L, sets, e["date"])
+    return sets, why + (f", with the {', '.join(L.setinfo[c]['name'] for c, _, _ in bonus)} bonus sheet" if bonus else ""), bonus
+
+
+def _limited_sets(L, e):
     code = named_set(L, e["name"], e["date"])
     if code:
         return [code], f"named after {L.setinfo[code]['name']}"
@@ -75,8 +104,8 @@ def parts_for(L, e):
         if low.startswith("team"):
             continue  # team portions: decks aren't individual Top 8 lists
         if any(w in low for w in LIMITED):
-            sets, why = limited_sets(L, e)
-            parts.append({"label": chunk.replace("†", "").strip(), "type": "limited", "sets": sets,
+            sets, why, bonus = limited_sets(L, e)
+            parts.append({"label": chunk.replace("†", "").strip(), "type": "limited", "sets": sets, "bonus": bonus,
                           "match": ["draft", "sealed", "limited"], "note": f"Auto: {why}.", "default": top8})
             continue
         for words, t, match in CONSTRUCTED:

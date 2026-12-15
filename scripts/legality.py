@@ -158,6 +158,8 @@ class Legality:
         for s in sets:
             # sets are explicit, so no release-date filter: early events used prerelease product
             legal.update(oid for oid, _ in self.by_set.get(s, []))
+        for s, lo, hi in spec.get("bonus") or []:  # bonus-sheet cards opened in draft boosters, by printing date
+            legal.update(oid for oid, rel in self.by_set.get(s, []) if lo <= (rel or "") <= hi)
         if spec["type"] == "extended":
             kept = set()
             for rot in sorted(self.ext.get("rotations", []), key=lambda r: r["effective"]):
@@ -171,4 +173,5 @@ class Legality:
             bn, rn = self.bans_at(fmt, date)
             banned, restricted = self._oids(bn), self._oids(rn)
             banned |= {oid for oid in legal if ANTE.search(self.cards[oid]["text"] or "")}
-        return {"legal": legal, "banned": banned & legal | banned, "restricted": restricted, "sets": sorted(sets)}
+        return {"legal": legal, "banned": banned & legal | banned, "restricted": restricted,
+                "sets": sorted(sets | {s for s, _, _ in spec.get("bonus") or []})}
