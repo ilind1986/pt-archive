@@ -87,16 +87,18 @@ def reduce():
                     "kw": c.get("keywords", []),
                     "colors": c.get("colors", faces[0].get("colors", [])),
                     "ci": c.get("color_identity", []),
-                    "img": None, "img_date": None,
+                    "img": None, "img_rank": None,
                     "printings": [],
                 }
             rel = c.get("released_at")
             e["printings"].append([c["set"], rel])
-            # keep the image of the OLDEST paper printing: period-correct art
-            if not c.get("digital") and face_img(c) and (e["img_date"] is None or rel < e["img_date"]):
-                e["img"], e["img_date"] = face_img(c), rel
+            # keep the image of the OLDEST English paper printing: period-correct art that readers can read
+            # (a non-English image only when no English printing has one)
+            rank = (c.get("lang") != "en", rel or "9999")
+            if not c.get("digital") and face_img(c) and (e["img_rank"] is None or rank < e["img_rank"]):
+                e["img"], e["img_rank"] = face_img(c), rank
     for e in cards.values():
-        e.pop("img_date")
+        e.pop("img_rank")
         e["printings"] = sorted({tuple(p) for p in e["printings"]}, key=lambda p: (p[1] or "", p[0]))
     with open(os.path.join(BUILD, "sets.json"), "w") as f:
         json.dump(sets, f, separators=(",", ":"))

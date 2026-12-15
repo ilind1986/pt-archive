@@ -16,6 +16,9 @@
     if (t.includes('Land')) return 'Land';
     return ORDER.find((k) => t.includes(k)) ?? 'Unknown';
   }
+  // card images: spells in the source's order, lands at the end (as in the List view)
+  const isLand = (oid) => /\bLand\b/.test((ix.cards[oid]?.t ?? '').split(' // ')[0]);
+  const landsLast = (list) => [...list.filter(([, oid]) => !isLand(oid)), ...list.filter(([, oid]) => isLand(oid))];
   const groups = $derived(
     ORDER.map((k) => [k, d.main.filter(([, oid]) => kind(oid) === k)])
       .filter(([, cs]) => cs.length)
@@ -98,7 +101,7 @@
       {/if}
     </div>
   {:else}
-    {#each [['Main deck', d.main], ['Sideboard', d.side]] as [label, list] (label)}
+    {#each [['Main deck', landsLast(d.main)], ['Sideboard', d.side]] as [label, list] (label)}
       {#if list.length}
         <h3 class="vis-h">{label}</h3>
         <div class="visual">
