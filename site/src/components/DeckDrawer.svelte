@@ -34,6 +34,16 @@
   function onkey(e) { if (e.key === 'Escape') close(); }
   let panel;
   $effect(() => { panel?.focus(); });
+  // every deck on this deck's Top 8 row (a player's other formats, a team's other seats), playoff decks first
+  const row = $derived(ev.decks.filter((x) => x.placing === d.placing)
+    .toSorted((a, b) => (a.stage === 'swiss') - (b.stage === 'swiss')));
+  const teamRow = $derived(new Set(row.map((x) => x.player)).size > 1);
+  function tabLabel(x) {
+    const same = row.filter((y) => y.format === x.format);
+    if (same.length === 1) return x.format;
+    if (teamRow) return `${x.format} · ${x.player.split(' ')[0]}`;
+    return `${x.format} · ${x.stage === 'swiss' ? 'Swiss' : `Top ${ev.cut || 8}`}`;
+  }
   // why this deck is in its family: its name, or (when inferred) the named decks its card mix is closest to
   const famWhy = $derived(d.family_source === 'inferred'
     ? `Inferred from what the deck plays: its mix of creatures, answers, card draw and mana is closest to named ${d.family} decks such as ${(d.family_like ?? []).join(', ')} (${Math.round((d.family_conf ?? 0) * 100)}% of the vote).`
@@ -47,7 +57,14 @@
     <div>
       <span class="small muted">{ordinal(d.placing)} · {ev.name} · {d.stage === 'swiss' ? 'Played in the Swiss rounds' : `Played in the Top ${ev.cut || 8}`}</span>
       <h2><Mana cost={cost(d.c || 'C')} size={22} /> {d.archetype ?? `${colorName(d.c)} ${d.limited ? 'draft deck' : 'deck'}`}</h2>
-      <p class="fmtline"><span class="fmt">{d.format}</span>
+      <p class="fmtline">
+        {#if row.length > 1}
+          <span class="seg" role="tablist" aria-label="Decks on this row">
+            {#each row as x (x.i)}
+              <button role="tab" class:on={x === d} aria-selected={x === d} onclick={() => go(`event/${ev.id}/deck/${x.i}`)}>{tabLabel(x)}</button>
+            {/each}
+          </span>
+        {:else}<span class="fmt">{d.format}</span>{/if}
         {#if d.family}<span class="fam" class:guess={d.family_source === 'inferred'} title={famWhy}><i class="dot fam-{d.family}"></i>{d.family}{#if d.family_source === 'inferred'}<span class="muted"> · inferred</span>{/if}</span>{/if}
       </p>
       <a href={href('player/' + d.player_id)}>{d.player}</a>

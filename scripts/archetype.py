@@ -15,6 +15,7 @@ import re
 # "deck") are not here; "Black" or "White" alone used to read as aggro.
 NAME_RULES = [
     # names that would otherwise be caught by a broader word below
+    ("aggro", r"death (and|&) taxes|\bd&t\b"),
     ("midrange", r"niv-mizzet reborn|big red|raffine|\bsacrifice\b|\bsac\b|\bscam\b|\bcoco\b|collected company|\bfood\b|\bjund\b|\babzan\b"),
     ("control", r"astral slide|lightning rift|\bcycling\b|temur reclamation|\bwake\b|psychatog|\b4cc\b|draw.go"),
     ("ramp", r"ultimatum|\btron\b|urzatron|\bramp\b|\bomnath\b|\btitans?\b(?! shift)|nykthos|devotion to green|"
