@@ -23,7 +23,7 @@
   "country": "USA",
   "format_label": "Booster Draft",
   "date": "1996-05-05",
-  "winner": "Shawn \"Hammer\" Reigner",
+  "winner": "Shawn \"Hammer\" Regnier",
   "players": 179,
   "prize": "$100,000",
   "wiki": "1996 Pro Tour Los Angeles",
@@ -348,7 +348,7 @@
  },
  {
   "id": "2000-los-angeles",
-  "name": "2000 Los Angeles",
+  "name": "2000 Pro Tour Los Angeles",
   "season": "1999-00",
   "kind": "pro-tour",
   "location": "Los Angeles",
@@ -1804,12 +1804,13 @@
   "location": "London",
   "country": "GBR",
   "format_label": "Modern†, Booster Draft",
-  "date": "2019-02-26",
+  "date": "2019-04-26",
   "winner": "Eli Loveman",
   "players": 515,
   "prize": "$500,000",
   "wiki": "Mythic Championship II",
-  "source_url": "https://mtg.wiki/page/Mythic_Championship_II"
+  "source_url": "https://mtg.wiki/page/Mythic_Championship_II",
+  "date_note": "mtg.wiki's list of events gives 26 February; the event's own page gives 26–28 April 2019."
  },
  {
   "id": "2019-mythic-championship-iii",
@@ -1864,12 +1865,13 @@
   "location": "Long Beach",
   "country": "USA",
   "format_label": "Standard",
-  "date": "2019-11-06",
+  "date": "2019-12-06",
   "winner": "Piotr Głogowski",
   "players": 68,
   "prize": "$750,000",
   "wiki": "Mythic Championship VII",
-  "source_url": "https://mtg.wiki/page/Mythic_Championship_VII"
+  "source_url": "https://mtg.wiki/page/Mythic_Championship_VII",
+  "date_note": "mtg.wiki's list of events gives 6 November; the event's own page gives 6–8 December 2019."
  },
  {
   "id": "2019-mythic-championship-vi",
@@ -2422,11 +2424,12 @@
   "location": "Denver",
   "country": "USA",
   "format_label": "Modern†, Booster Draft",
-  "date": "2027-02-16",
+  "date": "2027-02-26",
   "winner": "",
   "players": null,
   "prize": "$500,000",
   "wiki": "Pro Tour Nauctis",
-  "source_url": "https://mtg.wiki/page/Pro_Tour_Nauctis"
+  "source_url": "https://mtg.wiki/page/Pro_Tour_Nauctis",
+  "date_note": "The event's own page gives 26–28 February 2027."
  }
 ]

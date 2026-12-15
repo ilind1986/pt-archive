@@ -86,7 +86,7 @@
   <header class="head">
     <span class="muted">{fmtDate(ev.date)} · {ev.location}{ev.players ? ` · ${ev.players} players` : ''}</span>
     <h1>{ev.name}</h1>
-    <p class="fmt"><FormatLabel label={ev.format_label} cut={ev.cut} /> · won by <b>{ev.winner}</b></p>
+    <p class="fmt"><FormatLabel label={ev.format_label} cut={ev.cut} />{#if ev.winner} · won by <b>{ev.winner}</b>{/if}</p>
     <a class="small muted" href={ev.source_url} rel="noopener">Event page on MTG Wiki ↗</a>
   </header>
 
@@ -105,11 +105,14 @@
       <div class="panel">
         <h2>Top {ev.cut || 8}</h2>
         {#if ev.families?.length}<div class="fam"><FamilyBar families={ev.families} /></div>{/if}
-        {#if ev.playoff_unpublished}
+        {#if ev.upcoming}
+          <p class="note small">{ev.name.replace(/^\d{4} /, '')} hasn't been played yet. It starts on {fmtDate(ev.date)}, and its Top {ev.cut || 8} will be added once the decklists are published. The Card pool tab shows what's legal as things stand.</p>
+        {:else if ev.playoff_unpublished}
           <p class="note small">The Top {ev.cut || 8} was played in {ev.playoff}, and those decks were never published. Shown here: the decks these players ran in the Swiss rounds.</p>
         {:else if mixed}
           <p class="note small muted">Each player's Top {ev.cut || 8} deck comes first, then the {ev.decks.some((d) => d.stage === 'swiss' && d.type === 'limited') ? 'decks' : 'Constructed decks'} they played in the Swiss rounds.</p>
         {/if}
+        {#if !ev.upcoming}
         <div class="scroll">
           <table>
             <thead><tr><th>Place</th><th>Player</th><th>Deck</th><th class="hide-sm">List</th></tr></thead>
@@ -143,6 +146,7 @@
             </tbody>
           </table>
         </div>
+        {/if}
       </div>
 
     </div>

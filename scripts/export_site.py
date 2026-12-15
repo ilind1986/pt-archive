@@ -3,7 +3,7 @@
   index.json          events, players, decks (for search), cards used in any deck
   events/<id>.json    one event: formats (sets, B&R), standings, bracket, decks, stats
 """
-import glob, json, os, re, shutil, sys
+import datetime, glob, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from legality import Legality, D
 from build_pools import part_for
@@ -56,6 +56,25 @@ def gatherer_code(code, info):
 
 
 GENERIC = {"", "decks", "deck", "top 8", "day 1", "limited", "draft"}
+
+
+def own_arch(a, fmt):
+    """"Standard: Psychatog; Block: UG Threshold" names both of a player's decks: keep the one for this deck's format."""
+    if not a or not re.match(r"^[A-Z][\w ]+:\s", a):
+        return a
+    parts = dict((k.strip().lower(), v.strip()) for k, _, v in (x.partition(":") for x in a.split(";")))
+    f = (fmt or "").lower()
+    return next((v for k, v in parts.items() if v and (k in f or f in k)), None)
+
+
+def clean_arch(a):
+    """A standings row's deck name, without the wiki markup some rows carry (<c>…</c>, <br/>, prize cells, {{W}} symbols)."""
+    if not a or "align=" in a or "formatnum" in a or a.startswith("|"):
+        return None
+    a = re.sub(r"<br\s*/?>", " · ", a)
+    a = re.sub(r"<[^>]+>|\{\{[WUBRGC]\}\}", "", a)
+    a = " · ".join(x.strip() for x in a.split(" · ") if x.strip() and not re.fullmatch(r"[\w ]+:", x.strip()))
+    return a.strip() or None
 
 
 def format_name(d, part, e):
@@ -139,7 +158,7 @@ def main():
     shutil.rmtree(os.path.join(OUT, "pools"), ignore_errors=True)  # rebuilt below; indices are remapped in place
     pool_cards = {}  # oid -> index into pool-cards.json, shared by every event's pool file
 
-    for e in events:
+    for e in sorted(events, key=lambda e: e["date"]):  # the wiki's list is not always in date order
         rec = {k: e.get(k) for k in ("id", "name", "date", "kind", "location", "country", "format_label",
                                      "winner", "players", "source_url")}
         rec["year"] = int(e["date"][:4])
@@ -179,7 +198,7 @@ def main():
                 d = {**d, "archetype": limited_label(d, cards)}
             st = next((s for s in stats.get("decks", []) if s["player"] == d["player"] and s["format"] == d["format"]), {})
             decks.append({"i": i, "player": d["player"], "player_id": d.get("player_id"), "placing": d["placing"],
-                          "archetype": d.get("archetype"), "family": d.get("family"), "format": d["format"],
+                          "archetype": own_arch(d.get("archetype"), d["format"]), "family": d.get("family"), "format": d["format"],
                           "limited": d["limited"], "fidelity": d["fidelity"], "note": d.get("note"),
                           "source_url": d["source_url"], "main": d["main"], "side": d["side"],
                           "curve": st.get("curve"), "colors": st.get("colors"),
@@ -204,6 +223,11 @@ def main():
         if playoff:
             rec["playoff"] = playoff["label"]
             rec["playoff_unpublished"] = not any(d["stage"] == "top8" for d in decks)
+        # an event not yet played has prize rows in place of a Top 8: no standings, bracket or "unpublished" playoff note
+        upcoming = e["date"] > datetime.date.today().isoformat() or not any(s["player"] for s in dk["standings"])
+        dk["standings"] = [] if upcoming else [{**s, "archetype": clean_arch(s.get("archetype"))} for s in dk["standings"] if s["player"]]
+        if upcoming:
+            rec.update(upcoming=True, playoff_unpublished=False)
         rec.update(covered=True, n_decks=len(decks), n_top8=sum(s["place"] <= e.get("cut", 8) for s in dk["standings"]), cut=e.get("cut", 8),
                    with_deck=len({d["placing"] for d in decks}), parts=[p["label"] for p in parts],
                    families=stats.get("families"))
@@ -219,7 +243,7 @@ def main():
         if pool_parts:
             dump({"event_id": e["id"], "parts": pool_parts}, "pools", e["id"] + ".json")
         rec["has_pool"] = bool(pool_parts)
-        dump({**rec, "formats": parts, "standings": dk["standings"], "bracket": brackets.get(e["id"], []),
+        dump({**rec, "formats": parts, "standings": dk["standings"], "bracket": [] if upcoming else brackets.get(e["id"], []),
               "decks": decks, "metagame": stats.get("metagame"), "top_cards": stats.get("top_cards")},
              "events", e["id"] + ".json")
 
