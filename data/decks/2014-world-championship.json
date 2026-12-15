@@ -1,0 +1,1416 @@
+{
+ "event_id": "2014-world-championship",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Shahar Shenhar"
+  },
+  {
+   "place": 2,
+   "player": "Patrick Chapin"
+  },
+  {
+   "place": 3,
+   "player": "Yuuya Watanabe"
+  },
+  {
+   "place": 4,
+   "player": "Kentaro Yamamoto"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Shahar Shenhar",
+   "placing": 1,
+   "archetype": "Patriot Burn",
+   "format": "Modern",
+   "title": "2014 World Championship: Patriot Burn",
+   "main": [
+    [
+     2,
+     "a6fc0b0c-9ba2-47f2-ab92-26fd20d0f86d",
+     "Skullcrack"
+    ],
+    [
+     2,
+     "74b08a70-b0bb-4340-98a0-b1d5b7c9d2cc",
+     "Searing Blaze"
+    ],
+    [
+     4,
+     "c17b9e5b-58b6-4ccf-8283-945ba77429e7",
+     "Mutagenic Growth"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "2679d0dd-ba30-4a1c-b6a0-b3ac6c790496",
+     "Boros Charm"
+    ],
+    [
+     4,
+     "5b6bdf5a-2742-4851-92cd-a857a3852836",
+     "Treasure Cruise"
+    ],
+    [
+     4,
+     "2837888c-bfa8-4955-9334-0605ad409f7e",
+     "Lava Spike"
+    ],
+    [
+     4,
+     "2b8afa9f-4236-4c02-a8d5-3c145caecfd6",
+     "Rift Bolt"
+    ],
+    [
+     4,
+     "dafd2713-d1bc-474b-b390-d2ff20b5375e",
+     "Monastery Swiftspear"
+    ],
+    [
+     4,
+     "2fd7018e-1c36-4d7f-8f72-22f2f7f60c60",
+     "Eidolon of the Great Revel"
+    ],
+    [
+     4,
+     "51d9564b-44fc-4de1-9119-09d7b4089378",
+     "Goblin Guide"
+    ],
+    [
+     2,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     2,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     2,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     3,
+     "6587a463-a108-4854-b6d1-944e89b8c8a4",
+     "Wooded Foothills"
+    ],
+    [
+     3,
+     "c5acf2a5-40f4-433d-a74d-1cb56c521464",
+     "Arid Mesa"
+    ],
+    [
+     4,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "f1ba56e3-3d09-4610-88e7-8681b5736105",
+     "Combust"
+    ],
+    [
+     2,
+     "9842734c-1eac-4509-a731-4c22017ae586",
+     "Wear // Tear"
+    ],
+    [
+     3,
+     "e0583f29-c344-4b56-b0dc-bef1089a95c7",
+     "Smash to Smithereens"
+    ],
+    [
+     4,
+     "4304035c-c3e4-4a19-aa1f-92a83d8aed1f",
+     "Geist of Saint Traft"
+    ],
+    [
+     2,
+     "a6fc0b0c-9ba2-47f2-ab92-26fd20d0f86d",
+     "Skullcrack"
+    ],
+    [
+     2,
+     "74b08a70-b0bb-4340-98a0-b1d5b7c9d2cc",
+     "Searing Blaze"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=8670&d=249545&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "shahar-shenhar"
+  },
+  {
+   "player": "Shahar Shenhar",
+   "placing": 1,
+   "archetype": "Sultai Whip",
+   "format": "Standard",
+   "title": "2014 World Championship: Sultai Whip",
+   "main": [
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "f9e7e855-1e3b-42d3-91b0-64ba8b5b8982",
+     "Opulent Palace"
+    ],
+    [
+     2,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ],
+    [
+     4,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     1,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     2,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     1,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     3,
+     "53987a39-c18c-4c13-b1ea-fd1b2a369f9e",
+     "Whip of Erebos"
+    ],
+    [
+     3,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ],
+    [
+     4,
+     "c0ce7d5a-68fd-41f3-b5ba-a1a178cee9ec",
+     "Murderous Cut"
+    ],
+    [
+     3,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "3fad7072-21e3-446e-a28f-615038c8bfea",
+     "Sidisi, Brood Tyrant"
+    ],
+    [
+     1,
+     "b5ba8155-520b-4053-be31-2744b77fb862",
+     "Soul of Innistrad"
+    ],
+    [
+     2,
+     "ba069664-9f92-47c7-b556-9e5143a22579",
+     "Doomwake Giant"
+    ],
+    [
+     3,
+     "3b1f8108-6911-49e9-8f78-f950bb58cb6c",
+     "Hornet Queen"
+    ],
+    [
+     4,
+     "ead4c01a-e2ae-49c9-95d9-651d81005907",
+     "Satyr Wayfinder"
+    ],
+    [
+     4,
+     "13d4c46b-c2d6-44cc-a252-4a991d471854",
+     "Sylvan Caryatid"
+    ],
+    [
+     4,
+     "46779609-4fa7-4fd2-b5b4-7d4d749339e6",
+     "Courser of Kruphix"
+    ],
+    [
+     2,
+     "b6f52260-9ad5-4024-acf9-d77f3c08c872",
+     "Ashiok, Nightmare Weaver"
+    ],
+    [
+     1,
+     "d0ee5bdc-2b69-4b73-9a20-ffcc18783b29",
+     "Mana Confluence"
+    ],
+    [
+     2,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b5ba8155-520b-4053-be31-2744b77fb862",
+     "Soul of Innistrad"
+    ],
+    [
+     1,
+     "b6f52260-9ad5-4024-acf9-d77f3c08c872",
+     "Ashiok, Nightmare Weaver"
+    ],
+    [
+     1,
+     "b7d05d00-1e69-4d11-bff0-c1ca2026aad6",
+     "Pharika, God of Affliction"
+    ],
+    [
+     1,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     1,
+     "5c93ec85-f87f-4121-9fbf-61fd598d1e65",
+     "Drown in Sorrow"
+    ],
+    [
+     3,
+     "0dd95516-893d-477e-a38c-3cc37c6e7ae0",
+     "Bile Blight"
+    ],
+    [
+     3,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "032ec6e2-6cc3-4a97-9cc7-3233f5e11904",
+     "Reclamation Sage"
+    ],
+    [
+     2,
+     "46ed38d1-e642-4cea-99ed-a9c17fd982b1",
+     "Sultai Charm"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=8671&d=249570&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "shahar-shenhar"
+  },
+  {
+   "player": "Patrick Chapin",
+   "placing": 2,
+   "archetype": "UR Aggro",
+   "format": "Modern",
+   "title": "2014 World Championship: UR Aggro",
+   "main": [
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "6a6c5e17-6465-4a1f-9d63-8a3ce2edc522",
+     "Sulfur Falls"
+    ],
+    [
+     3,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     1,
+     "c5acf2a5-40f4-433d-a74d-1cb56c521464",
+     "Arid Mesa"
+    ],
+    [
+     4,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
+    ],
+    [
+     4,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ],
+    [
+     1,
+     "07b222d7-24f2-4994-9004-ff6672ebe161",
+     "Electrolyze"
+    ],
+    [
+     1,
+     "a07698f6-5ad5-49a3-9da2-f82d407f5cd7",
+     "Izzet Charm"
+    ],
+    [
+     1,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     1,
+     "d71cd08e-3e84-41ff-b9db-9e343c0af6b4",
+     "Remand"
+    ],
+    [
+     2,
+     "38877c68-b69b-4ee1-8e8f-5137a184a8f7",
+     "Spell Snare"
+    ],
+    [
+     2,
+     "a1408bae-ed5f-4837-a1a7-438dc30a2786",
+     "Vapor Snag"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     3,
+     "83101ba8-a569-4827-8c53-9ca0dfcd59a7",
+     "Thought Scour"
+    ],
+    [
+     4,
+     "5b6bdf5a-2742-4851-92cd-a857a3852836",
+     "Treasure Cruise"
+    ],
+    [
+     2,
+     "e0548f0d-4aec-4c39-8c34-52bfa2bf7c60",
+     "Forked Bolt"
+    ],
+    [
+     4,
+     "56956afd-db53-4542-816b-490c8b0bbcf7",
+     "Serum Visions"
+    ],
+    [
+     4,
+     "1d67f5ff-1fce-45e5-b6a1-416c569351e2",
+     "Gitaxian Probe"
+    ],
+    [
+     1,
+     "2bb2eda7-3b38-4c56-870f-c3218a1056f5",
+     "Snapcaster Mage"
+    ],
+    [
+     4,
+     "5fac139a-07d3-4e6c-98e3-d98b199f7a6f",
+     "Young Pyromancer"
+    ],
+    [
+     4,
+     "dafd2713-d1bc-474b-b390-d2ff20b5375e",
+     "Monastery Swiftspear"
+    ],
+    [
+     4,
+     "edd531b9-f615-4399-8c8c-1c5e18c4acbf",
+     "Delver of Secrets // Insectile Aberration"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "e0583f29-c344-4b56-b0dc-bef1089a95c7",
+     "Smash to Smithereens"
+    ],
+    [
+     2,
+     "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
+     "Blood Moon"
+    ],
+    [
+     1,
+     "9d86735c-12e5-457a-beb4-057ab220d18b",
+     "Threads of Disloyalty"
+    ],
+    [
+     1,
+     "d63adbed-07d3-44e4-83f8-1cbdfc186df4",
+     "Izzet Staticaster"
+    ],
+    [
+     1,
+     "00e36265-0cd8-4084-adf5-d1ed44f0d689",
+     "Harvest Pyre"
+    ],
+    [
+     1,
+     "fe16f1ab-58b4-4452-abe4-cbd9addd348f",
+     "Magma Spray"
+    ],
+    [
+     1,
+     "99fd4b51-1698-4168-9366-a6ea2df22361",
+     "Electrickery"
+    ],
+    [
+     1,
+     "13822dcf-0639-4852-9a7f-e1d55719e82c",
+     "Bonfire of the Damned"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "6d7be242-a072-40ce-b540-95880506cccd",
+     "Dispel"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=8670&d=249540&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "patrick-chapin"
+  },
+  {
+   "player": "Patrick Chapin",
+   "placing": 2,
+   "archetype": "Abzan Midrange",
+   "format": "Standard",
+   "title": "2014 World Championship: Abzan Midrange",
+   "main": [
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     2,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     2,
+     "33de01e9-ce5a-42d4-afcb-343cd54a6d80",
+     "Caves of Koilos"
+    ],
+    [
+     4,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ],
+    [
+     1,
+     "e521322b-0e83-458c-8936-7021a80ee279",
+     "Temple of Plenty"
+    ],
+    [
+     3,
+     "e6e6fce8-0f6a-4b84-865e-d4e4a4182f9f",
+     "Temple of Silence"
+    ],
+    [
+     4,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     4,
+     "544dbabd-cbfc-40da-a5ba-2fea9cddb453",
+     "Sandsteppe Citadel"
+    ],
+    [
+     1,
+     "c0ce7d5a-68fd-41f3-b5ba-a1a178cee9ec",
+     "Murderous Cut"
+    ],
+    [
+     1,
+     "cba94732-1f1f-4ffd-9aba-45db990043fa",
+     "Utter End"
+    ],
+    [
+     4,
+     "4137a22c-f793-4e27-a9b2-72740a6e2121",
+     "Abzan Charm"
+    ],
+    [
+     4,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ],
+    [
+     1,
+     "5bf4d8d9-a2b2-4dba-ac05-9d4470a89db2",
+     "Read the Bones"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     1,
+     "5badc2e8-a7d6-48c7-b594-65db953d9d57",
+     "Wingmate Roc"
+    ],
+    [
+     4,
+     "e1087ce2-e3c2-4ab1-bd08-1dc9ab70f12f",
+     "Siege Rhino"
+    ],
+    [
+     2,
+     "49471b65-be9d-4ded-b2e5-dfc81b306b54",
+     "Brimaz, King of Oreskos"
+    ],
+    [
+     4,
+     "46779609-4fa7-4fd2-b5b4-7d4d749339e6",
+     "Courser of Kruphix"
+    ],
+    [
+     4,
+     "13d4c46b-c2d6-44cc-a252-4a991d471854",
+     "Sylvan Caryatid"
+    ],
+    [
+     2,
+     "05e6b243-48a6-4a42-bc5f-413441de9c33",
+     "Elspeth, Sun's Champion"
+    ],
+    [
+     1,
+     "a612bd38-069f-4bdc-9aa6-c172435e3841",
+     "Ajani, Mentor of Heroes"
+    ],
+    [
+     2,
+     "1f1f1ae7-dd00-4825-832e-3a049cf8ce73",
+     "Sorin, Solemn Visitor"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "ebfafabc-5255-4024-be59-7403bdb16ee4",
+     "Anafenza, the Foremost"
+    ],
+    [
+     1,
+     "14104a52-c4e8-4755-8196-7fa5c5a35f36",
+     "Duneblast"
+    ],
+    [
+     1,
+     "468f9b8e-4423-4131-8611-d34b0aa3d96f",
+     "Nissa, Worldwaker"
+    ],
+    [
+     1,
+     "6e127e6e-b292-4398-b3fa-8b520a7d26a3",
+     "Glare of Heresy"
+    ],
+    [
+     2,
+     "7b2e2c4b-b8fd-440c-8a79-de6532022745",
+     "End Hostilities"
+    ],
+    [
+     1,
+     "a6c05941-2cfb-4dac-a7c0-ab808187eb7c",
+     "Liliana Vess"
+    ],
+    [
+     3,
+     "0dd95516-893d-477e-a38c-3cc37c6e7ae0",
+     "Bile Blight"
+    ],
+    [
+     1,
+     "c0ce7d5a-68fd-41f3-b5ba-a1a178cee9ec",
+     "Murderous Cut"
+    ],
+    [
+     1,
+     "cba94732-1f1f-4ffd-9aba-45db990043fa",
+     "Utter End"
+    ],
+    [
+     2,
+     "5bf4d8d9-a2b2-4dba-ac05-9d4470a89db2",
+     "Read the Bones"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=8671&d=249558&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "midrange",
+   "family_source": "keyword",
+   "player_id": "patrick-chapin"
+  },
+  {
+   "player": "Yuuya Watanabe",
+   "placing": 3,
+   "archetype": "UR Delver with Goyfs",
+   "format": "Modern",
+   "title": "2014 World Championship: UR Delver with Goyfs",
+   "main": [
+    [
+     2,
+     "d71cd08e-3e84-41ff-b9db-9e343c0af6b4",
+     "Remand"
+    ],
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "a1408bae-ed5f-4837-a1a7-438dc30a2786",
+     "Vapor Snag"
+    ],
+    [
+     2,
+     "e0548f0d-4aec-4c39-8c34-52bfa2bf7c60",
+     "Forked Bolt"
+    ],
+    [
+     3,
+     "1d67f5ff-1fce-45e5-b6a1-416c569351e2",
+     "Gitaxian Probe"
+    ],
+    [
+     3,
+     "83101ba8-a569-4827-8c53-9ca0dfcd59a7",
+     "Thought Scour"
+    ],
+    [
+     3,
+     "38877c68-b69b-4ee1-8e8f-5137a184a8f7",
+     "Spell Snare"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "56956afd-db53-4542-816b-490c8b0bbcf7",
+     "Serum Visions"
+    ],
+    [
+     4,
+     "5b6bdf5a-2742-4851-92cd-a857a3852836",
+     "Treasure Cruise"
+    ],
+    [
+     1,
+     "2bb2eda7-3b38-4c56-870f-c3218a1056f5",
+     "Snapcaster Mage"
+    ],
+    [
+     4,
+     "edd531b9-f615-4399-8c8c-1c5e18c4acbf",
+     "Delver of Secrets // Insectile Aberration"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     4,
+     "dafd2713-d1bc-474b-b390-d2ff20b5375e",
+     "Monastery Swiftspear"
+    ],
+    [
+     1,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "6a6c5e17-6465-4a1f-9d63-8a3ce2edc522",
+     "Sulfur Falls"
+    ],
+    [
+     2,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     2,
+     "6587a463-a108-4854-b6d1-944e89b8c8a4",
+     "Wooded Foothills"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ],
+    [
+     4,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "7165fade-ea96-4026-bc80-620729b8f70c",
+     "Destructive Revelry"
+    ],
+    [
+     1,
+     "5a4fabfe-a641-49b7-8134-9d9edeb8bf1b",
+     "Savage Knuckleblade"
+    ],
+    [
+     1,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     2,
+     "1065eceb-9150-4ea4-bd6d-acaabda14e00",
+     "Deprive"
+    ],
+    [
+     1,
+     "fe16f1ab-58b4-4452-abe4-cbd9addd348f",
+     "Magma Spray"
+    ],
+    [
+     1,
+     "244d4807-0802-41bc-9460-55ac38a28a72",
+     "Vendilion Clique"
+    ],
+    [
+     2,
+     "9d86735c-12e5-457a-beb4-057ab220d18b",
+     "Threads of Disloyalty"
+    ],
+    [
+     2,
+     "e9774695-b2f1-4014-8504-04b2339be568",
+     "Molten Rain"
+    ],
+    [
+     1,
+     "6d7be242-a072-40ce-b540-95880506cccd",
+     "Dispel"
+    ],
+    [
+     1,
+     "d63adbed-07d3-44e4-83f8-1cbdfc186df4",
+     "Izzet Staticaster"
+    ],
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=8670&d=249532&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "yuuya-watanabe"
+  },
+  {
+   "player": "Yuuya Watanabe",
+   "placing": 3,
+   "archetype": "Jeskai Token",
+   "format": "Standard",
+   "title": "2014 World Championship: Jeskai Token",
+   "main": [
+    [
+     2,
+     "2a9a05b4-1910-4f97-a0fe-0f57017f6df0",
+     "Jeskai Charm"
+    ],
+    [
+     2,
+     "68e12748-9a7b-4e99-a6de-be097a269342",
+     "Chandra, Pyromaster"
+    ],
+    [
+     4,
+     "c3c802ba-dfbb-4f63-ae9a-e29c2e30013d",
+     "Jeskai Ascendancy"
+    ],
+    [
+     4,
+     "2249001c-08d5-4c0a-86f8-d97519a39f37",
+     "Stoke the Flames"
+    ],
+    [
+     4,
+     "5b2364d7-a811-4595-a1b4-224c70555ffa",
+     "Raise the Alarm"
+    ],
+    [
+     4,
+     "f34b9bc4-7bfe-47fd-ba23-4eeeb46026eb",
+     "Lightning Strike"
+    ],
+    [
+     4,
+     "5b6bdf5a-2742-4851-92cd-a857a3852836",
+     "Treasure Cruise"
+    ],
+    [
+     4,
+     "a6450b8e-eb18-431c-9eb7-7daf107978b2",
+     "Hordeling Outburst"
+    ],
+    [
+     4,
+     "e206842f-139b-490d-bc10-d365705ac720",
+     "Seeker of the Way"
+    ],
+    [
+     4,
+     "24661b81-6bee-4ad8-b3ab-53cb65005c51",
+     "Goblin Rabblemaster"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     3,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     3,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
+    ],
+    [
+     3,
+     "6b75b94e-83b7-457e-ac41-7ca90b5a59aa",
+     "Battlefield Forge"
+    ],
+    [
+     4,
+     "834b8f71-9a45-42ae-9e99-e749fa6fb45e",
+     "Mystic Monastery"
+    ],
+    [
+     4,
+     "6f0d94d9-64bb-4175-83bc-301e8f79f54f",
+     "Temple of Triumph"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "c2ceb15c-5d02-4cf4-a7c9-c1a40b7ca667",
+     "Erase"
+    ],
+    [
+     1,
+     "05e6b243-48a6-4a42-bc5f-413441de9c33",
+     "Elspeth, Sun's Champion"
+    ],
+    [
+     3,
+     "7b2e2c4b-b8fd-440c-8a79-de6532022745",
+     "End Hostilities"
+    ],
+    [
+     1,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     2,
+     "6e127e6e-b292-4398-b3fa-8b520a7d26a3",
+     "Glare of Heresy"
+    ],
+    [
+     4,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "fe16f1ab-58b4-4452-abe4-cbd9addd348f",
+     "Magma Spray"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=8671&d=249560&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "yuuya-watanabe"
+  },
+  {
+   "player": "Kentaro Yamamoto",
+   "placing": 4,
+   "archetype": "UR Delver with Goyfs",
+   "format": "Modern",
+   "title": "2014 World Championship: UR Delver with Goyfs",
+   "main": [
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "e0548f0d-4aec-4c39-8c34-52bfa2bf7c60",
+     "Forked Bolt"
+    ],
+    [
+     2,
+     "d71cd08e-3e84-41ff-b9db-9e343c0af6b4",
+     "Remand"
+    ],
+    [
+     2,
+     "a1408bae-ed5f-4837-a1a7-438dc30a2786",
+     "Vapor Snag"
+    ],
+    [
+     3,
+     "38877c68-b69b-4ee1-8e8f-5137a184a8f7",
+     "Spell Snare"
+    ],
+    [
+     3,
+     "83101ba8-a569-4827-8c53-9ca0dfcd59a7",
+     "Thought Scour"
+    ],
+    [
+     3,
+     "1d67f5ff-1fce-45e5-b6a1-416c569351e2",
+     "Gitaxian Probe"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "56956afd-db53-4542-816b-490c8b0bbcf7",
+     "Serum Visions"
+    ],
+    [
+     4,
+     "5b6bdf5a-2742-4851-92cd-a857a3852836",
+     "Treasure Cruise"
+    ],
+    [
+     1,
+     "2bb2eda7-3b38-4c56-870f-c3218a1056f5",
+     "Snapcaster Mage"
+    ],
+    [
+     4,
+     "edd531b9-f615-4399-8c8c-1c5e18c4acbf",
+     "Delver of Secrets // Insectile Aberration"
+    ],
+    [
+     4,
+     "dafd2713-d1bc-474b-b390-d2ff20b5375e",
+     "Monastery Swiftspear"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "6a6c5e17-6465-4a1f-9d63-8a3ce2edc522",
+     "Sulfur Falls"
+    ],
+    [
+     2,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     2,
+     "6587a463-a108-4854-b6d1-944e89b8c8a4",
+     "Wooded Foothills"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     4,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "7165fade-ea96-4026-bc80-620729b8f70c",
+     "Destructive Revelry"
+    ],
+    [
+     1,
+     "5a4fabfe-a641-49b7-8134-9d9edeb8bf1b",
+     "Savage Knuckleblade"
+    ],
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     2,
+     "1065eceb-9150-4ea4-bd6d-acaabda14e00",
+     "Deprive"
+    ],
+    [
+     1,
+     "fe16f1ab-58b4-4452-abe4-cbd9addd348f",
+     "Magma Spray"
+    ],
+    [
+     1,
+     "244d4807-0802-41bc-9460-55ac38a28a72",
+     "Vendilion Clique"
+    ],
+    [
+     2,
+     "9d86735c-12e5-457a-beb4-057ab220d18b",
+     "Threads of Disloyalty"
+    ],
+    [
+     1,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     1,
+     "d63adbed-07d3-44e4-83f8-1cbdfc186df4",
+     "Izzet Staticaster"
+    ],
+    [
+     1,
+     "6d7be242-a072-40ce-b540-95880506cccd",
+     "Dispel"
+    ],
+    [
+     2,
+     "e9774695-b2f1-4014-8504-04b2339be568",
+     "Molten Rain"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=8670&d=249539&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "kentaro-yamamoto"
+  },
+  {
+   "player": "Kentaro Yamamoto",
+   "placing": 4,
+   "archetype": "Sultai Whip",
+   "format": "Standard",
+   "title": "2014 World Championship: Sultai Whip",
+   "main": [
+    [
+     2,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ],
+    [
+     1,
+     "46ed38d1-e642-4cea-99ed-a9c17fd982b1",
+     "Sultai Charm"
+    ],
+    [
+     3,
+     "c0ce7d5a-68fd-41f3-b5ba-a1a178cee9ec",
+     "Murderous Cut"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     3,
+     "3b1f8108-6911-49e9-8f78-f950bb58cb6c",
+     "Hornet Queen"
+    ],
+    [
+     2,
+     "b5ba8155-520b-4053-be31-2744b77fb862",
+     "Soul of Innistrad"
+    ],
+    [
+     2,
+     "ba069664-9f92-47c7-b556-9e5143a22579",
+     "Doomwake Giant"
+    ],
+    [
+     1,
+     "032ec6e2-6cc3-4a97-9cc7-3233f5e11904",
+     "Reclamation Sage"
+    ],
+    [
+     4,
+     "3fad7072-21e3-446e-a28f-615038c8bfea",
+     "Sidisi, Brood Tyrant"
+    ],
+    [
+     4,
+     "ead4c01a-e2ae-49c9-95d9-651d81005907",
+     "Satyr Wayfinder"
+    ],
+    [
+     4,
+     "46779609-4fa7-4fd2-b5b4-7d4d749339e6",
+     "Courser of Kruphix"
+    ],
+    [
+     4,
+     "13d4c46b-c2d6-44cc-a252-4a991d471854",
+     "Sylvan Caryatid"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ],
+    [
+     4,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     3,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     4,
+     "f9e7e855-1e3b-42d3-91b0-64ba8b5b8982",
+     "Opulent Palace"
+    ],
+    [
+     4,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     3,
+     "53987a39-c18c-4c13-b1ea-fd1b2a369f9e",
+     "Whip of Erebos"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     1,
+     "b7d05d00-1e69-4d11-bff0-c1ca2026aad6",
+     "Pharika, God of Affliction"
+    ],
+    [
+     1,
+     "128e0bd1-ed1d-4f53-8dae-83ee95f6fa2a",
+     "Unravel the Aether"
+    ],
+    [
+     2,
+     "5c93ec85-f87f-4121-9fbf-61fd598d1e65",
+     "Drown in Sorrow"
+    ],
+    [
+     2,
+     "0dd95516-893d-477e-a38c-3cc37c6e7ae0",
+     "Bile Blight"
+    ],
+    [
+     4,
+     "10494ce1-7a38-44ae-9881-a83e44daaf7b",
+     "Reaper of the Wilds"
+    ],
+    [
+     4,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=8671&d=249559&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "kentaro-yamamoto"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

@@ -3,35 +3,43 @@
  "standings": [
   {
    "place": 1,
-   "player": ""
+   "player": "",
+   "archetype": "align=center|${{formatnum:50000}}"
   },
   {
    "place": 2,
-   "player": ""
+   "player": "",
+   "archetype": "align=center|${{formatnum:30000}}"
   },
   {
    "place": 3,
-   "player": ""
+   "player": "",
+   "archetype": "align=center|${{formatnum:15000}}"
   },
   {
    "place": 4,
-   "player": ""
+   "player": "",
+   "archetype": "align=center|${{formatnum:15000}}"
   },
   {
    "place": 5,
-   "player": ""
+   "player": "",
+   "archetype": "align=center|${{formatnum:9000}}"
   },
   {
    "place": 6,
-   "player": ""
+   "player": "",
+   "archetype": "align=center|${{formatnum:9000}}"
   },
   {
    "place": 7,
-   "player": ""
+   "player": "",
+   "archetype": "align=center|${{formatnum:9000}}"
   },
   {
    "place": 8,
-   "player": ""
+   "player": "",
+   "archetype": "align=center|${{formatnum:9000}}"
   }
  ],
  "decks": [],

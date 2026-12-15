@@ -32,6 +32,14 @@ OFFLINE = "--offline" in sys.argv
 
 # archive event id -> magic.gg pages: an event slug (magic.gg/events/<slug>) or a news/... article path
 SLUGS = {
+    # World Championships: the event page, then the Top 8 / standings articles mtg.wiki cites
+    "2019-world-championship": ["magic-world-championship-xxvi", "news/magic-world-championship-xxvi-decklists"],
+    "2021-world-championship": ["magic-world-championship-xxvii", "news/magic-world-championship-xxvii-metagame-breakdown"],
+    "2022-world-championship": ["magic-world-championship-xxviii", "news/magic-world-championship-xxviii-final-standings"],
+    "2023-world-championship": ["magic-world-championship-xxix", "news/magic-world-championship-xxix-top-8-players-and-decklists"],
+    "2024-world-championship": ["magic-world-championship-30", "news/magic-world-championship-30-top-8-highlights"],
+    "2025-world-championship": ["magic-world-championship-31", "news/magic-world-championship-31-top-8-players-and-decks"],
+    "2026-world-championship": ["magic-world-championship-32", "news/magic-world-championship-32-top-8-players-and-decks"],
     "2019-mythic-championship-ii": ["mythic-championship-ii"],
     "2019-mythic-championship-iii": ["mythic-championship-iii"],
     "2019-mythic-championship-vii": ["mythic-championship-vii"],

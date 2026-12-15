@@ -17,7 +17,7 @@
       <span>{e.format_label}</span>
       <span class="small">Won by <b>{e.winner}</b>{e.players ? ` · ${e.players} players` : ''}</span>
       {#if e.covered}
-        <span class="small muted">{e.with_deck} of {e.n_top8} Top 8 decklists</span>
+        <span class="small muted">{e.with_deck} of {e.n_top8} Top {e.cut || 8} decklists</span>
         <FamilyBar families={e.families ?? []} legend={false} />
       {:else}
         <span class="small muted">Decklists not yet archived. Opens the MTG Wiki page.</span>

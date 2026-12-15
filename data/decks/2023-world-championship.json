@@ -1,0 +1,1475 @@
+{
+ "event_id": "2023-world-championship",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Jean-Emmanuel Depraz",
+   "archetype": "Esper Legends"
+  },
+  {
+   "place": 2,
+   "player": "Kazune Kosaka",
+   "archetype": "Esper Midrange"
+  },
+  {
+   "place": 3,
+   "player": "Simon Nielsen",
+   "archetype": "Azorius Soldiers"
+  },
+  {
+   "place": 4,
+   "player": "Anthony Lee",
+   "archetype": "Golgari Midrange"
+  },
+  {
+   "place": 5,
+   "player": "Reid Duke",
+   "archetype": "Domain Ramp"
+  },
+  {
+   "place": 6,
+   "player": "Willy Edel",
+   "archetype": "Domain Ramp"
+  },
+  {
+   "place": 7,
+   "player": "Gregory Orange",
+   "archetype": "Bant Control"
+  },
+  {
+   "place": 8,
+   "player": "Lorenzo Terlizzi",
+   "archetype": "Esper Midrange"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Jean-Emmanuel Depraz",
+   "placing": 1,
+   "archetype": "Esper Raffine",
+   "format": "Standard",
+   "title": "Magic World Championship XXIX @ Las Vegas 2023: Esper Raffine",
+   "main": [
+    [
+     2,
+     "3d038f7c-95fa-4b71-8f74-b9b4dd45cde0",
+     "Ertai Resurrected"
+    ],
+    [
+     4,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     4,
+     "9307f7e9-bcd9-41f9-88f8-0fb9700a6b12",
+     "Raffine, Scheming Seer"
+    ],
+    [
+     2,
+     "f5bed085-bb7a-4250-9599-b2a8a95e6b6f",
+     "Lord Skitter, Sewer King"
+    ],
+    [
+     4,
+     "9b7f1d05-707c-4ed3-9f0e-8ced1232c2ee",
+     "Thalia, Guardian of Thraben"
+    ],
+    [
+     4,
+     "45802eb2-6848-416c-95e0-c1c1ea0620d0",
+     "Dennick, Pious Apprentice // Dennick, Pious Apparition"
+    ],
+    [
+     2,
+     "cf5bd3a4-3899-4c25-ad1f-f1778c1d9c60",
+     "Rona, Herald of Invasion // Rona, Tolarian Obliterator"
+    ],
+    [
+     3,
+     "a984db23-40ea-428d-829f-e944267280f8",
+     "Faerie Mastermind"
+    ],
+    [
+     4,
+     "20053847-6623-493c-8cdb-a69cda3b1577",
+     "Skrelv, Defector Mite"
+    ],
+    [
+     3,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     1,
+     "5f12f665-f083-48ae-b61a-541051c996ec",
+     "Make Disappear"
+    ],
+    [
+     4,
+     "9c58d241-4d9f-4b46-b8ee-f4587f9acfd6",
+     "Plaza of Heroes"
+    ],
+    [
+     3,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     4,
+     "9e7a240d-dc33-47ac-9f17-77fab4c1c340",
+     "Seachrome Coast"
+    ],
+    [
+     2,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     4,
+     "33de01e9-ce5a-42d4-afcb-343cd54a6d80",
+     "Caves of Koilos"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "5f42b67f-87fd-4f98-a0e8-0c8313f4bbc8",
+     "Shipwreck Marsh"
+    ],
+    [
+     1,
+     "c854ecb0-cc60-4c48-a9aa-7f2348a7a8c6",
+     "Shattered Sanctum"
+    ],
+    [
+     2,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     4,
+     "a2b48695-f7d7-42ce-a8a0-2a723428542a",
+     "Darkslick Shores"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "697ac261-263b-4879-bf45-6d10d23312ae",
+     "Ao, the Dawn Sky"
+    ],
+    [
+     1,
+     "9609cd5c-b537-4cb2-9dde-4b12795531f7",
+     "Blot Out"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     4,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     1,
+     "b9a62c6b-5848-44b1-932b-8d5de2560976",
+     "Surge of Salvation"
+    ],
+    [
+     4,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=48012&d=553559&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "jean-emmanuel-depraz"
+  },
+  {
+   "player": "Kazune Kosaka",
+   "placing": 2,
+   "archetype": "Esper Raffine",
+   "format": "Standard",
+   "title": "Magic World Championship XXIX @ Las Vegas 2023: Esper Raffine",
+   "main": [
+    [
+     3,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     4,
+     "9307f7e9-bcd9-41f9-88f8-0fb9700a6b12",
+     "Raffine, Scheming Seer"
+    ],
+    [
+     2,
+     "f5bed085-bb7a-4250-9599-b2a8a95e6b6f",
+     "Lord Skitter, Sewer King"
+    ],
+    [
+     4,
+     "45802eb2-6848-416c-95e0-c1c1ea0620d0",
+     "Dennick, Pious Apprentice // Dennick, Pious Apparition"
+    ],
+    [
+     4,
+     "f61f4307-4eec-476a-97e5-d4d3da2b54c3",
+     "Virtue of Loyalty // Ardenvale Fealty"
+    ],
+    [
+     4,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     4,
+     "5f12f665-f083-48ae-b61a-541051c996ec",
+     "Make Disappear"
+    ],
+    [
+     2,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     4,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ],
+    [
+     3,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     2,
+     "8b3726f1-20b8-42ec-8f9b-b361515c3f05",
+     "Restless Fortress"
+    ],
+    [
+     3,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     4,
+     "a2b48695-f7d7-42ce-a8a0-2a723428542a",
+     "Darkslick Shores"
+    ],
+    [
+     2,
+     "d5ad26cc-2bdb-46b7-b8bf-dd099d5fa09b",
+     "Adarkar Wastes"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "9e7a240d-dc33-47ac-9f17-77fab4c1c340",
+     "Seachrome Coast"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     1,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     2,
+     "6e9ef5ef-6aed-4d3e-a59b-9e3dc8740b1b",
+     "Raffine's Tower"
+    ],
+    [
+     2,
+     "f0ec8681-da50-466b-8cdd-1dc710deccd9",
+     "Deserted Beach"
+    ],
+    [
+     4,
+     "c854ecb0-cc60-4c48-a9aa-7f2348a7a8c6",
+     "Shattered Sanctum"
+    ],
+    [
+     1,
+     "9c58d241-4d9f-4b46-b8ee-f4587f9acfd6",
+     "Plaza of Heroes"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     2,
+     "ba48e067-f4d9-45b2-ade1-71cf8cda418c",
+     "Kaito Shizuki"
+    ],
+    [
+     1,
+     "4eb813fd-2d5a-4b02-8193-662681ef4e7d",
+     "Farewell"
+    ],
+    [
+     2,
+     "b75e667a-1ceb-445a-acf4-ae1fd2dae9e7",
+     "Destroy Evil"
+    ],
+    [
+     1,
+     "402c3afe-7041-41a3-8fcd-64a060c12d4a",
+     "Anoint with Affliction"
+    ],
+    [
+     3,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "3f404fe4-4335-4dcc-ba90-78246c4b880b",
+     "Elspeth's Smite"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=48012&d=553547&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "kazune-kosaka"
+  },
+  {
+   "player": "Simon Nielsen",
+   "placing": 3,
+   "archetype": "Azorius Soldiers",
+   "format": "Standard",
+   "title": "Magic World Championship XXIX @ Las Vegas 2023: Azorius Soldiers",
+   "main": [
+    [
+     4,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ],
+    [
+     4,
+     "5f12f665-f083-48ae-b61a-541051c996ec",
+     "Make Disappear"
+    ],
+    [
+     1,
+     "d5ee2ced-29f4-430f-962e-2f930b92624c",
+     "Werefox Bodyguard"
+    ],
+    [
+     2,
+     "efd93428-88a5-4f7b-95f3-1d6eec069a4c",
+     "Regal Bunnicorn"
+    ],
+    [
+     2,
+     "cd39e485-71ba-40cb-8608-f5a0dfb7ef5f",
+     "Yotian Frontliner"
+    ],
+    [
+     3,
+     "d827575f-e364-4a20-887e-3091e5501a4f",
+     "Harbin, Vanguard Aviator"
+    ],
+    [
+     4,
+     "4bd20d79-0861-494a-a8f2-f6ddb5088004",
+     "Knight-Errant of Eos"
+    ],
+    [
+     4,
+     "eaaed253-9b11-47e2-8624-0340ab2207f6",
+     "Resolute Reinforcements"
+    ],
+    [
+     4,
+     "dcddd143-a7d9-4a38-a2da-dd6bd2e48205",
+     "Zephyr Sentinel"
+    ],
+    [
+     4,
+     "0761a0e7-d443-4bab-bb15-307c83d4a6a1",
+     "Lunarch Veteran // Luminous Phantom"
+    ],
+    [
+     4,
+     "97dfc025-afc2-42d8-a20a-f29d60754a2e",
+     "Recruitment Officer"
+    ],
+    [
+     1,
+     "f0ec8681-da50-466b-8cdd-1dc710deccd9",
+     "Deserted Beach"
+    ],
+    [
+     1,
+     "79ba18fd-f184-43c1-86df-56ee18ce806c",
+     "Secluded Courtyard"
+    ],
+    [
+     2,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     2,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     2,
+     "5502741a-e3b9-454e-8121-4360a6db6750",
+     "Mirrex"
+    ],
+    [
+     4,
+     "9e7a240d-dc33-47ac-9f17-77fab4c1c340",
+     "Seachrome Coast"
+    ],
+    [
+     4,
+     "387fe395-e4a0-4fb2-8d6c-88a1a21d2ed8",
+     "Fortified Beachhead"
+    ],
+    [
+     4,
+     "d5ad26cc-2bdb-46b7-b8bf-dd099d5fa09b",
+     "Adarkar Wastes"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "25c983e0-a8c9-4784-91a4-8fe04c6df882",
+     "Tocasia's Welcome"
+    ],
+    [
+     2,
+     "3f404fe4-4335-4dcc-ba90-78246c4b880b",
+     "Elspeth's Smite"
+    ],
+    [
+     2,
+     "06a1c404-d76f-4206-8740-7ad7488fac33",
+     "Lantern Flare"
+    ],
+    [
+     3,
+     "7ccd666a-0d56-4fe3-b16b-d035bf2ad420",
+     "Protect the Negotiators"
+    ],
+    [
+     2,
+     "b75e667a-1ceb-445a-acf4-ae1fd2dae9e7",
+     "Destroy Evil"
+    ],
+    [
+     2,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     1,
+     "efd93428-88a5-4f7b-95f3-1d6eec069a4c",
+     "Regal Bunnicorn"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=48012&d=553545&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "simon-nielsen"
+  },
+  {
+   "player": "Anthony Lee",
+   "placing": 4,
+   "archetype": "Golgari Aggro",
+   "format": "Standard",
+   "title": "Magic World Championship XXIX @ Las Vegas 2023: Golgari Aggro",
+   "main": [
+    [
+     1,
+     "610af0f7-b5e3-43fb-9d02-7c59bd99034c",
+     "Tear Asunder"
+    ],
+    [
+     1,
+     "9270eb03-4600-40cc-83a5-ea987d5d4978",
+     "Gix's Command"
+    ],
+    [
+     1,
+     "9c8845d6-fa65-4731-b348-dc724fc2d285",
+     "Nissa, Ascended Animist"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "fae36da0-bf9c-484f-b2fe-dd8ab2effc5c",
+     "Virtue of Persistence // Locthwain Scorn"
+    ],
+    [
+     2,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     3,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     3,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     1,
+     "683775ac-481e-4c26-ab2f-5d2813af0268",
+     "Sentinel of Lost Lore"
+    ],
+    [
+     1,
+     "68f36dfa-bbd2-4860-b09b-37e35136be72",
+     "Bramble Familiar // Fetch Quest"
+    ],
+    [
+     1,
+     "598e3ed2-659f-4400-b41d-3aee8068fba6",
+     "Tenacious Underdog"
+    ],
+    [
+     1,
+     "928c62fe-9c4d-4e89-bd7a-0d3b6a81f393",
+     "Misery's Shadow"
+    ],
+    [
+     2,
+     "0bbd6cad-9b6f-45a6-9f2e-d7b4853586ae",
+     "Graveyard Trespasser // Graveyard Glutton"
+    ],
+    [
+     3,
+     "5e1bf23b-7fb0-45ff-8544-fce9fa3eba00",
+     "Blossoming Tortoise"
+    ],
+    [
+     3,
+     "8859a692-d107-4de2-9110-4681fc2761c7",
+     "Glissa Sunslayer"
+    ],
+    [
+     3,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     4,
+     "5783facf-d26e-4aae-a753-b9dc553361c1",
+     "Mosswood Dreadknight // Dread Whispers"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     1,
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
+    ],
+    [
+     2,
+     "b43e9772-6ad4-49c7-9557-b18ee1e4587d",
+     "Mishra's Foundry"
+    ],
+    [
+     4,
+     "f6d24565-5b32-4eff-b2e0-6e2c25516ff0",
+     "Deathcap Glade"
+    ],
+    [
+     4,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     4,
+     "7e16595f-bdeb-422e-b99a-bfc0ed52e9f8",
+     "Restless Cottage"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "ee579a32-a048-4335-b966-231ba731cdea",
+     "Phyrexian Arena"
+    ],
+    [
+     2,
+     "d41987b0-2ea0-4cc7-8608-70c486db76eb",
+     "Path of Peril"
+    ],
+    [
+     1,
+     "052e8e1c-d006-4c9f-90da-deafbbf7fed3",
+     "Rankle's Prank"
+    ],
+    [
+     1,
+     "ee2ab1ab-be1e-4e56-99f2-7784f7350b41",
+     "Obstinate Baloth"
+    ],
+    [
+     1,
+     "67d66678-a8e6-4f80-bade-1f1daf4b0610",
+     "Ashiok, Wicked Manipulator"
+    ],
+    [
+     1,
+     "610af0f7-b5e3-43fb-9d02-7c59bd99034c",
+     "Tear Asunder"
+    ],
+    [
+     1,
+     "9270eb03-4600-40cc-83a5-ea987d5d4978",
+     "Gix's Command"
+    ],
+    [
+     1,
+     "9c8845d6-fa65-4731-b348-dc724fc2d285",
+     "Nissa, Ascended Animist"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     1,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=48012&d=553529&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "anthony-lee"
+  },
+  {
+   "player": "Reid Duke",
+   "placing": 5,
+   "archetype": "5cc",
+   "format": "Standard",
+   "title": "Magic World Championship XXIX @ Las Vegas 2023: 5cc",
+   "main": [
+    [
+     1,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     2,
+     "050f5733-7c0b-4991-9a6c-7ea12ccf0ca9",
+     "Up the Beanstalk"
+    ],
+    [
+     2,
+     "00cd3bf9-0dd6-4ec0-a841-1839a71604ab",
+     "Courier's Briefcase"
+    ],
+    [
+     3,
+     "fae36da0-bf9c-484f-b2fe-dd8ab2effc5c",
+     "Virtue of Persistence // Locthwain Scorn"
+    ],
+    [
+     4,
+     "4b1874af-4ea5-4e22-a4d4-e718d75fe95e",
+     "Invasion of Zendikar // Awakened Skyclave"
+    ],
+    [
+     4,
+     "b49642f6-20bd-468d-9dac-e578f9ac3091",
+     "Leyline Binding"
+    ],
+    [
+     4,
+     "fb3f5097-0da0-458c-8508-60823567e2da",
+     "Sunfall"
+    ],
+    [
+     4,
+     "dfdc0eab-309b-4441-a94c-930c6dde4c48",
+     "Herd Migration"
+    ],
+    [
+     3,
+     "abbcb153-0763-44c6-964f-b4ff0eb64257",
+     "Atraxa, Grand Unifier"
+    ],
+    [
+     4,
+     "e3fc10d2-2733-4265-8275-112c285fd11a",
+     "Topiary Stomper"
+    ],
+    [
+     4,
+     "022e97af-2a3a-4e13-9b6b-d34fcc8cf168",
+     "Archangel of Wrath"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "5502741a-e3b9-454e-8121-4360a6db6750",
+     "Mirrex"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "f7e7b78c-c769-4720-8585-1874773eb342",
+     "Ziatora's Proving Ground"
+    ],
+    [
+     4,
+     "f5896356-5744-4f7e-a4e5-1cc36dde5958",
+     "Jetmir's Garden"
+    ],
+    [
+     4,
+     "3123ec89-8e95-4761-ba17-747ec667509f",
+     "Spara's Headquarters"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ee2ab1ab-be1e-4e56-99f2-7784f7350b41",
+     "Obstinate Baloth"
+    ],
+    [
+     1,
+     "837c5d0e-0a33-4f9d-ae25-68a687bdf640",
+     "Chrome Host Seedshark"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "7068637c-b025-41a5-be31-df1850f33b68",
+     "Knockout Blow"
+    ],
+    [
+     3,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "b75e667a-1ceb-445a-acf4-ae1fd2dae9e7",
+     "Destroy Evil"
+    ],
+    [
+     2,
+     "402c3afe-7041-41a3-8fcd-64a060c12d4a",
+     "Anoint with Affliction"
+    ],
+    [
+     1,
+     "3f404fe4-4335-4dcc-ba90-78246c4b880b",
+     "Elspeth's Smite"
+    ],
+    [
+     1,
+     "050f5733-7c0b-4991-9a6c-7ea12ccf0ca9",
+     "Up the Beanstalk"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=48012&d=553532&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "reid-duke"
+  },
+  {
+   "player": "Willy Edel",
+   "placing": 6,
+   "archetype": "4/5C Control",
+   "format": "Standard",
+   "title": "Magic World Championship XXIX @ Las Vegas 2023: 4/5C Control",
+   "main": [
+    [
+     2,
+     "abbcb153-0763-44c6-964f-b4ff0eb64257",
+     "Atraxa, Grand Unifier"
+    ],
+    [
+     4,
+     "022e97af-2a3a-4e13-9b6b-d34fcc8cf168",
+     "Archangel of Wrath"
+    ],
+    [
+     4,
+     "e3fc10d2-2733-4265-8275-112c285fd11a",
+     "Topiary Stomper"
+    ],
+    [
+     2,
+     "837c5d0e-0a33-4f9d-ae25-68a687bdf640",
+     "Chrome Host Seedshark"
+    ],
+    [
+     4,
+     "00cd3bf9-0dd6-4ec0-a841-1839a71604ab",
+     "Courier's Briefcase"
+    ],
+    [
+     2,
+     "fae36da0-bf9c-484f-b2fe-dd8ab2effc5c",
+     "Virtue of Persistence // Locthwain Scorn"
+    ],
+    [
+     3,
+     "dfdc0eab-309b-4441-a94c-930c6dde4c48",
+     "Herd Migration"
+    ],
+    [
+     4,
+     "fb3f5097-0da0-458c-8508-60823567e2da",
+     "Sunfall"
+    ],
+    [
+     4,
+     "b49642f6-20bd-468d-9dac-e578f9ac3091",
+     "Leyline Binding"
+    ],
+    [
+     2,
+     "e29bfd62-286f-4982-813f-7086573c333b",
+     "Ossification"
+    ],
+    [
+     3,
+     "4b1874af-4ea5-4e22-a4d4-e718d75fe95e",
+     "Invasion of Zendikar // Awakened Skyclave"
+    ],
+    [
+     1,
+     "9c8845d6-fa65-4731-b348-dc724fc2d285",
+     "Nissa, Ascended Animist"
+    ],
+    [
+     1,
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
+    ],
+    [
+     4,
+     "3123ec89-8e95-4761-ba17-747ec667509f",
+     "Spara's Headquarters"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "f5896356-5744-4f7e-a4e5-1cc36dde5958",
+     "Jetmir's Garden"
+    ],
+    [
+     3,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "6e9ef5ef-6aed-4d3e-a59b-9e3dc8740b1b",
+     "Raffine's Tower"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "5502741a-e3b9-454e-8121-4360a6db6750",
+     "Mirrex"
+    ],
+    [
+     4,
+     "f7e7b78c-c769-4720-8585-1874773eb342",
+     "Ziatora's Proving Ground"
+    ],
+    [
+     1,
+     "5eb8b497-ec9a-4a89-ad29-1ec3ca82da7c",
+     "Brushland"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     2,
+     "6e42da0c-151e-468d-91cb-5a5b117a9298",
+     "Tyrranax Rex"
+    ],
+    [
+     2,
+     "e87a4461-f3d1-443f-ad4c-dba91a993809",
+     "Tranquil Frillback"
+    ],
+    [
+     1,
+     "4a83c2fa-f2d2-4b86-8407-4269f127936d",
+     "Depopulate"
+    ],
+    [
+     2,
+     "65779f3b-7fc5-4847-99d7-78f697d34c3d",
+     "Sunset Revelry"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     3,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=48012&d=553561&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "willy-edel"
+  },
+  {
+   "player": "Gregory Orange",
+   "placing": 7,
+   "archetype": "Bant Beanstalk Control",
+   "format": "Standard",
+   "title": "Magic World Championship XXIX @ Las Vegas 2023: Bant Beanstalk Control",
+   "main": [
+    [
+     1,
+     "a90de2b8-4d71-4d0e-82b3-3b7ab194165b",
+     "Brokers Charm"
+    ],
+    [
+     1,
+     "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
+     "Dissipate"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "e6fd55f2-7e26-469c-a44a-ea2eb90e19a9",
+     "Memory Deluge"
+    ],
+    [
+     2,
+     "5f12f665-f083-48ae-b61a-541051c996ec",
+     "Make Disappear"
+    ],
+    [
+     2,
+     "ed06e421-480c-40c8-8c3e-1e466e5327b2",
+     "March of Otherworldly Light"
+    ],
+    [
+     3,
+     "318f7f70-e374-40ef-8afb-3389c10461d8",
+     "Syncopate"
+    ],
+    [
+     3,
+     "fb3f5097-0da0-458c-8508-60823567e2da",
+     "Sunfall"
+    ],
+    [
+     4,
+     "aa91d092-7f4a-4e4d-85db-e200692f3d9d",
+     "Lay Down Arms"
+    ],
+    [
+     4,
+     "b49642f6-20bd-468d-9dac-e578f9ac3091",
+     "Leyline Binding"
+    ],
+    [
+     4,
+     "050f5733-7c0b-4991-9a6c-7ea12ccf0ca9",
+     "Up the Beanstalk"
+    ],
+    [
+     4,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     3,
+     "adca3929-4ecc-45bc-932e-604bcc32550a",
+     "Horned Loch-Whale // Lagoon Breach"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     1,
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
+    ],
+    [
+     1,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     1,
+     "5502741a-e3b9-454e-8121-4360a6db6750",
+     "Mirrex"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "f5896356-5744-4f7e-a4e5-1cc36dde5958",
+     "Jetmir's Garden"
+    ],
+    [
+     3,
+     "dd8538e6-cd5f-4a88-aff5-eb5e76ce8ddb",
+     "Dreamroot Cascade"
+    ],
+    [
+     3,
+     "6e9ef5ef-6aed-4d3e-a59b-9e3dc8740b1b",
+     "Raffine's Tower"
+    ],
+    [
+     4,
+     "3123ec89-8e95-4761-ba17-747ec667509f",
+     "Spara's Headquarters"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3f404fe4-4335-4dcc-ba90-78246c4b880b",
+     "Elspeth's Smite"
+    ],
+    [
+     1,
+     "b75e667a-1ceb-445a-acf4-ae1fd2dae9e7",
+     "Destroy Evil"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "7068637c-b025-41a5-be31-df1850f33b68",
+     "Knockout Blow"
+    ],
+    [
+     1,
+     "65779f3b-7fc5-4847-99d7-78f697d34c3d",
+     "Sunset Revelry"
+    ],
+    [
+     3,
+     "837c5d0e-0a33-4f9d-ae25-68a687bdf640",
+     "Chrome Host Seedshark"
+    ],
+    [
+     1,
+     "d4a84e78-d9b9-4c67-8a4b-4329e65f0f15",
+     "Hullbreaker Horror"
+    ],
+    [
+     1,
+     "20a1671d-e8a4-4cf1-87a7-f2f6319f4b9e",
+     "The Eternal Wanderer"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "e6fd55f2-7e26-469c-a44a-ea2eb90e19a9",
+     "Memory Deluge"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=48012&d=553534&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "gregory-orange"
+  },
+  {
+   "player": "Lorenzo Terlizzi",
+   "placing": 8,
+   "archetype": "Esper Raffine",
+   "format": "Standard",
+   "title": "Magic World Championship XXIX @ Las Vegas 2023: Esper Raffine",
+   "main": [
+    [
+     1,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     2,
+     "3d038f7c-95fa-4b71-8f74-b9b4dd45cde0",
+     "Ertai Resurrected"
+    ],
+    [
+     1,
+     "f5bed085-bb7a-4250-9599-b2a8a95e6b6f",
+     "Lord Skitter, Sewer King"
+    ],
+    [
+     4,
+     "9307f7e9-bcd9-41f9-88f8-0fb9700a6b12",
+     "Raffine, Scheming Seer"
+    ],
+    [
+     4,
+     "a984db23-40ea-428d-829f-e944267280f8",
+     "Faerie Mastermind"
+    ],
+    [
+     4,
+     "45802eb2-6848-416c-95e0-c1c1ea0620d0",
+     "Dennick, Pious Apprentice // Dennick, Pious Apparition"
+    ],
+    [
+     1,
+     "f61f4307-4eec-476a-97e5-d4d3da2b54c3",
+     "Virtue of Loyalty // Ardenvale Fealty"
+    ],
+    [
+     4,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     3,
+     "5f12f665-f083-48ae-b61a-541051c996ec",
+     "Make Disappear"
+    ],
+    [
+     3,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     4,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ],
+    [
+     3,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     4,
+     "a2b48695-f7d7-42ce-a8a0-2a723428542a",
+     "Darkslick Shores"
+    ],
+    [
+     2,
+     "33de01e9-ce5a-42d4-afcb-343cd54a6d80",
+     "Caves of Koilos"
+    ],
+    [
+     1,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     4,
+     "c854ecb0-cc60-4c48-a9aa-7f2348a7a8c6",
+     "Shattered Sanctum"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     3,
+     "9e7a240d-dc33-47ac-9f17-77fab4c1c340",
+     "Seachrome Coast"
+    ],
+    [
+     2,
+     "8b3726f1-20b8-42ec-8f9b-b361515c3f05",
+     "Restless Fortress"
+    ],
+    [
+     3,
+     "6e9ef5ef-6aed-4d3e-a59b-9e3dc8740b1b",
+     "Raffine's Tower"
+    ],
+    [
+     2,
+     "d5ad26cc-2bdb-46b7-b8bf-dd099d5fa09b",
+     "Adarkar Wastes"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     1,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     1,
+     "ba48e067-f4d9-45b2-ade1-71cf8cda418c",
+     "Kaito Shizuki"
+    ],
+    [
+     2,
+     "580996d4-db9a-4b57-a0e1-a2dbb524121a",
+     "Razorlash Transmogrant"
+    ],
+    [
+     1,
+     "9270eb03-4600-40cc-83a5-ea987d5d4978",
+     "Gix's Command"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "7068637c-b025-41a5-be31-df1850f33b68",
+     "Knockout Blow"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "402c3afe-7041-41a3-8fcd-64a060c12d4a",
+     "Anoint with Affliction"
+    ],
+    [
+     2,
+     "b75e667a-1ceb-445a-acf4-ae1fd2dae9e7",
+     "Destroy Evil"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=48012&d=553568&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "lorenzo-terlizzi"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

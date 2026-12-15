@@ -1118,17 +1118,42 @@
    "placing": 7,
    "archetype": "Mono-Black Aggro",
    "format": "Pioneer",
-   "title": "Players Tour Europe, Series 1: Mono-Black Aggro",
+   "title": "PT Brussels 2020: Mono-Black Aggro",
    "main": [
+    [
+     1,
+     "746dc1d8-f245-47be-abd5-50ca6ac0d1af",
+     "Drag to the Underworld"
+    ],
+    [
+     2,
+     "494c819d-7d73-432b-8c96-4cb9dcd31094",
+     "Grasp of Darkness"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     2,
+     "6a290adf-7b75-451e-bb79-9c13e10b38aa",
+     "Spawn of Mayhem"
+    ],
+    [
+     3,
+     "b8619990-9dc2-4fcc-bc7e-457b77cd2a8e",
+     "Rankle, Master of Pranks"
+    ],
     [
      4,
      "cad09970-14c8-4d80-82fe-6c855efb0191",
      "Bloodsoaked Champion"
-    ],
-    [
-     4,
-     "76ae3779-c821-4cd3-8d0f-8c42d1206ce4",
-     "Gutterbones"
     ],
     [
      4,
@@ -1141,39 +1166,19 @@
      "Murderous Rider // Swift End"
     ],
     [
-     3,
-     "b8619990-9dc2-4fcc-bc7e-457b77cd2a8e",
-     "Rankle, Master of Pranks"
-    ],
-    [
      4,
      "d309e1e9-26e6-4a10-a3f4-352c7ba3f2ff",
      "Scrapheap Scrounger"
     ],
     [
-     2,
-     "6a290adf-7b75-451e-bb79-9c13e10b38aa",
-     "Spawn of Mayhem"
-    ],
-    [
      4,
-     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
-     "Thoughtseize"
-    ],
-    [
-     1,
-     "746dc1d8-f245-47be-abd5-50ca6ac0d1af",
-     "Drag to the Underworld"
-    ],
-    [
-     4,
-     "16437a83-be52-44cd-a768-a767c9347eb2",
-     "Fatal Push"
+     "76ae3779-c821-4cd3-8d0f-8c42d1206ce4",
+     "Gutterbones"
     ],
     [
      2,
-     "494c819d-7d73-432b-8c96-4cb9dcd31094",
-     "Grasp of Darkness"
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
     ],
     [
      4,
@@ -1189,28 +1194,23 @@
      14,
      "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
      "Swamp"
-    ],
-    [
-     2,
-     "db6174d7-211d-4817-b8e4-8384594c83f9",
-     "Urborg, Tomb of Yawgmoth"
     ]
    ],
    "side": [
     [
-     2,
-     "7b3e74ad-0179-480b-871c-9e3bc30a43ff",
-     "Aethersphere Harvester"
+     3,
+     "28956db0-985c-402d-abae-1075c68b97e7",
+     "Self-Inflicted Wound"
+    ],
+    [
+     3,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
     ],
     [
      2,
-     "1267dfda-eb1a-4963-9fe3-fa619d924d7a",
-     "Agonizing Remorse"
-    ],
-    [
-     2,
-     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
-     "Duress"
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
     ],
     [
      1,
@@ -1219,23 +1219,23 @@
     ],
     [
      2,
-     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
-     "Legion's End"
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
     ],
     [
-     3,
-     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
-     "Leyline of the Void"
+     2,
+     "1267dfda-eb1a-4963-9fe3-fa619d924d7a",
+     "Agonizing Remorse"
     ],
     [
-     3,
-     "28956db0-985c-402d-abae-1075c68b97e7",
-     "Self-Inflicted Wound"
+     2,
+     "7b3e74ad-0179-480b-871c-9e3bc30a43ff",
+     "Aethersphere Harvester"
     ]
    ],
    "limited": false,
-   "source_url": "https://web.archive.org/web/20220626124258/https://magic.wizards.com/en/events/coverage/ptbrussels2020/top-8-decklists-players-tour-brussels-2020-02-01",
-   "source": "Wizards coverage (archived)",
+   "source_url": "https://mtgtop8.com/event?e=24492&d=371150&f=PI",
+   "source": "MTGTop8",
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",

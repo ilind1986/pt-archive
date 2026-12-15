@@ -3170,5 +3170,460 @@
    "default": false,
    "auto": true
   }
+ ],
+ "2012-players-championship": [
+  {
+   "label": "Cube Draft",
+   "type": "limited",
+   "sets": [
+    "isd",
+    "dka",
+    "avr"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Avacyn Restored block); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Modern",
+   "type": "modern",
+   "ban_format": "modern",
+   "match": [
+    "modern"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "isd",
+    "dka",
+    "avr"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Avacyn Restored block); verify against coverage.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2013-world-championship": [
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "rtr",
+    "gtc",
+    "dgm"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Dragon's Maze block); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Modern",
+   "type": "modern",
+   "ban_format": "modern",
+   "match": [
+    "modern"
+   ],
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2014-world-championship": [
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "ktk"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Khans of Tarkir block); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Modern",
+   "type": "modern",
+   "ban_format": "modern",
+   "match": [
+    "modern"
+   ],
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2015-world-championship": [
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "ktk",
+    "frf",
+    "dtk"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Dragons of Tarkir block); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Modern",
+   "type": "modern",
+   "ban_format": "modern",
+   "match": [
+    "modern"
+   ],
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2016-world-championship": [
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "soi",
+    "emn"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Eldritch Moon block); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Modern",
+   "type": "modern",
+   "ban_format": "modern",
+   "match": [
+    "modern"
+   ],
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2017-world-championship": [
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "xln"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Ixalan block); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2018-world-championship": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "dom"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest set at the time (Dominaria); verify against coverage.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2019-world-championship": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "thb"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest set at the time (Theros Beyond Death); verify against coverage.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2021-world-championship": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "mid"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest block at the time (Innistrad: Midnight Hunt block); verify against coverage.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2022-world-championship": [
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "dmu"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest set at the time (Dominaria United); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  },
+  {
+   "label": "Explorer",
+   "type": "arena",
+   "match": [
+    "historic",
+    "alchemy",
+    "explorer",
+    "timeless"
+   ],
+   "note": "Played on MTG Arena: Arena-only cards and rebalanced versions are not modelled, so no card pool is computed.",
+   "default": false,
+   "auto": true
+  }
+ ],
+ "2023-world-championship": [
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "woe"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest set at the time (Wilds of Eldraine); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2024-world-championship": [
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "dsk"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest set at the time (Duskmourn: House of Horror); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2025-world-championship": [
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "tla"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest set at the time (Avatar: The Last Airbender); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  }
+ ],
+ "2026-world-championship": [
+  {
+   "label": "Booster Draft",
+   "type": "limited",
+   "sets": [
+    "trk"
+   ],
+   "match": [
+    "draft",
+    "sealed",
+    "limited"
+   ],
+   "note": "Auto: newest set at the time (Star Trek); verify against coverage.",
+   "default": false,
+   "auto": true
+  },
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "auto": true
+  }
  ]
 }

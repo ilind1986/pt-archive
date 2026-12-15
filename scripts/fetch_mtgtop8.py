@@ -91,6 +91,8 @@ EVENT_IDS = {
     "2001-pt-new-york": ["9199"], "2002-pt-boston": ["9205"], "2003-pt-boston": ["9209"], "2004-pt-kobe": ["9211"],
     "2004-pt-seattle": ["9213"], "2005-pt-atlanta": ["9215"], "2006-pt-charleston": ["9221"],
     "2007-pt-san-diego": ["9225"], "2007-pt-valencia": ["57"],
+    "2012-players-championship": ["3138"], "2014-world-championship": ["8670", "8671"],
+    "2024-world-championship": ["60938"],
 }
 # MTGTop8 transcription errors, checked against the original coverage. 1999 D.C. (Urza block): Wizards' finals decks
 # list "RoP: Black" / "RoP: White" (Rune of Protection); MTGTop8 has Circle of Protection, which wasn't in the block.
@@ -150,6 +152,8 @@ def same_event(e, cand):
     the city), and any event number must agree: MC VI is not MC VII, Players Tour Online 1 is not Online 2.
     Without this, every pro-level deck in the date window counted, so a player in two nearby events could get the
     other event's deck."""
+    if "magic cup" in cand.lower() and "magic cup" not in e["name"].lower():
+        return False  # the World Magic Cup shared Worlds' venue and dates in 2013-14
     nums = lambda t: {x for x in t if x in ROMAN or re.fullmatch(r"\d+(st|nd|rd|th)?", x)}
     a, c = _toks(e["name"]), _toks(cand.split("@")[0])
     if nums(a) != nums(c):

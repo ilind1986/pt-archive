@@ -1,0 +1,1001 @@
+{
+ "event_id": "2016-world-championship",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Brian Braun-Duin"
+  },
+  {
+   "place": 2,
+   "player": "Marcio Carvalho"
+  },
+  {
+   "place": 3,
+   "player": "Oliver Tiu"
+  },
+  {
+   "place": 4,
+   "player": "Shōta Yasooka"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Brian Braun-Duin",
+   "placing": 1,
+   "archetype": "Eldrazi Bant",
+   "format": "Modern",
+   "title": "2016 World Championship (Modern): Eldrazi Bant",
+   "main": [
+    [
+     3,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ],
+    [
+     4,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "7fab8d65-af51-47d3-8f10-2676bf6e8ba3",
+     "Eldrazi Temple"
+    ],
+    [
+     4,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     3,
+     "5eb8b497-ec9a-4a89-ad29-1ec3ca82da7c",
+     "Brushland"
+    ],
+    [
+     1,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     2,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     4,
+     "82f18e7d-5c42-47c4-8e74-3fccc9b7b1f0",
+     "Ancient Stirrings"
+    ],
+    [
+     4,
+     "cef7396d-2168-4282-bf38-670ca9eebd91",
+     "Thought-Knot Seer"
+    ],
+    [
+     1,
+     "e0aa6ce0-ca31-433b-ac6c-32b8675cdb71",
+     "Spellskite"
+    ],
+    [
+     4,
+     "17c651c7-da4e-45e9-9a64-fad3e873123d",
+     "Reality Smasher"
+    ],
+    [
+     4,
+     "98aa9424-5912-4bd6-9300-b3972a31d8af",
+     "Noble Hierarch"
+    ],
+    [
+     3,
+     "38538aff-b6f9-4c30-992e-7fd78da3c44a",
+     "Matter Reshaper"
+    ],
+    [
+     2,
+     "b5661289-a03c-40fc-a1e4-f602adb56f81",
+     "Eldrazi Skyspawner"
+    ],
+    [
+     4,
+     "9b1f552a-bddc-4fcb-ac67-b4a65b2f48ba",
+     "Eldrazi Displacer"
+    ],
+    [
+     3,
+     "2b3f2e85-5ea4-44d6-86e8-e8ce6d4f98c0",
+     "Drowner of Hope"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "99f9a4c8-b59f-4a41-8577-6c1e4684b240",
+     "Worship"
+    ],
+    [
+     3,
+     "12c63a45-7eb2-4262-b571-3358182f5610",
+     "Stony Silence"
+    ],
+    [
+     1,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     2,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     4,
+     "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
+     "Chalice of the Void"
+    ],
+    [
+     2,
+     "05e6b243-48a6-4a42-bc5f-413441de9c33",
+     "Elspeth, Sun's Champion"
+    ],
+    [
+     2,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=13424&d=278777&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "brian-braun-duin"
+  },
+  {
+   "player": "Brian Braun-Duin",
+   "placing": 1,
+   "archetype": "Bant Humans",
+   "format": "Standard",
+   "title": "2016 World Championship: Bant Humans",
+   "main": [
+    [
+     2,
+     "9cf99129-f51a-4418-a8cc-8ca2992b17fa",
+     "Tamiyo, Field Researcher"
+    ],
+    [
+     1,
+     "87c43776-dd98-4e12-9b95-82d2b8f4f1ab",
+     "Duskwatch Recruiter // Krallenhorde Howler"
+    ],
+    [
+     2,
+     "7d0efc64-151f-45b4-8c0b-c32609f9d862",
+     "Knight of the White Orchid"
+    ],
+    [
+     4,
+     "e7d6ef32-616f-4c21-bcdd-467ce8296c31",
+     "Lambholt Pacifist // Lambholt Butcher"
+    ],
+    [
+     4,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     4,
+     "91508175-fa1d-4c51-99d4-036a2de6abb0",
+     "Thalia's Lieutenant"
+    ],
+    [
+     3,
+     "13be47e4-9da2-4f9e-baf0-db96f7777ccb",
+     "Thalia, Heretic Cathar"
+    ],
+    [
+     3,
+     "caa02547-66e3-4e27-a2d3-5e94f3e7a069",
+     "Thraben Inspector"
+    ],
+    [
+     4,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     4,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     2,
+     "dcb7e046-f01b-497c-88e5-57794eb30ce5",
+     "Canopy Vista"
+    ],
+    [
+     4,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "56f1a16a-9f41-41fb-b580-c200bca27cd6",
+     "Fortified Village"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "5330e24a-8568-446e-840a-594cd08bd1bc",
+     "Prairie Stream"
+    ],
+    [
+     2,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "87c43776-dd98-4e12-9b95-82d2b8f4f1ab",
+     "Duskwatch Recruiter // Krallenhorde Howler"
+    ],
+    [
+     1,
+     "7d0efc64-151f-45b4-8c0b-c32609f9d862",
+     "Knight of the White Orchid"
+    ],
+    [
+     3,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     2,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     2,
+     "810a6cf5-e9f4-48e1-8e06-3e0af85633ce",
+     "Day's Undoing"
+    ],
+    [
+     2,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "8a29bd35-33ef-4317-9fe5-8aaff5d7d64d",
+     "Tragic Arrogance"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=13406&d=278667&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "brian-braun-duin"
+  },
+  {
+   "player": "Marcio Carvalho",
+   "placing": 2,
+   "archetype": "HQ Collected Bant",
+   "format": "Standard",
+   "title": "2016 World Championship: HQ Collected Bant",
+   "main": [
+    [
+     1,
+     "9cf99129-f51a-4418-a8cc-8ca2992b17fa",
+     "Tamiyo, Field Researcher"
+    ],
+    [
+     1,
+     "432b37a5-d32a-4b78-91ab-860aa026b7cc",
+     "Archangel Avacyn // Avacyn, the Purifier"
+    ],
+    [
+     4,
+     "87c43776-dd98-4e12-9b95-82d2b8f4f1ab",
+     "Duskwatch Recruiter // Krallenhorde Howler"
+    ],
+    [
+     2,
+     "4eafe717-4ba4-4901-8c67-11757230eb54",
+     "Elder Deep-Fiend"
+    ],
+    [
+     1,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     2,
+     "fb1d521f-cb64-4b87-b3f4-a74e91a60349",
+     "Noose Constrictor"
+    ],
+    [
+     4,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     2,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     4,
+     "135135f2-1643-40db-91f2-bb7b956d212c",
+     "Spell Queller"
+    ],
+    [
+     4,
+     "beaf7a85-426a-4a33-80c8-33ad01614ad3",
+     "Sylvan Advocate"
+    ],
+    [
+     3,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     1,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     4,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "56f1a16a-9f41-41fb-b580-c200bca27cd6",
+     "Fortified Village"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "c2878f4e-3044-4d60-8ec1-b325edfca397",
+     "Lumbering Falls"
+    ],
+    [
+     5,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "5330e24a-8568-446e-840a-594cd08bd1bc",
+     "Prairie Stream"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     2,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     3,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     2,
+     "13be47e4-9da2-4f9e-baf0-db96f7777ccb",
+     "Thalia, Heretic Cathar"
+    ],
+    [
+     1,
+     "56aec5bd-a8e8-403f-b339-0fc817426428",
+     "Clash of Wills"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "f69d65e0-4d8a-4e27-b4dd-dd8c50acb8eb",
+     "Summary Dismissal"
+    ],
+    [
+     2,
+     "8a29bd35-33ef-4317-9fe5-8aaff5d7d64d",
+     "Tragic Arrogance"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=13406&d=278668&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "marcio-carvalho"
+  },
+  {
+   "player": "Oliver Tiu",
+   "placing": 3,
+   "archetype": "Valakut",
+   "format": "Modern",
+   "title": "2016 World Championship (Modern): Valakut",
+   "main": [
+    [
+     4,
+     "ae83ef2c-960f-4c5b-97cc-52465c687c18",
+     "Primeval Titan"
+    ],
+    [
+     4,
+     "e3afc704-220f-498f-9eaa-0821b17dc24c",
+     "Sakura-Tribe Elder"
+    ],
+    [
+     2,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     4,
+     "b8f566ea-8283-4afa-9ac8-737e26419283",
+     "Explore"
+    ],
+    [
+     2,
+     "495e52e6-4c2b-4574-9474-eadbdcc8b4ac",
+     "Farseek"
+    ],
+    [
+     4,
+     "c235015e-a7a9-4f8d-bf4a-cf68b3847f83",
+     "Scapeshift"
+    ],
+    [
+     4,
+     "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
+     "Search for Tomorrow"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     2,
+     "782dcbc4-5a11-42f5-b8d9-4572e36d45b3",
+     "Summoner's Pact"
+    ],
+    [
+     3,
+     "be6155de-c5b2-415c-ad83-142f9926462a",
+     "Khalni Heart Expedition"
+    ],
+    [
+     4,
+     "dfac0258-e148-4d7d-8ded-fc2466d9caa6",
+     "Cinder Glade"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "1bc44216-4e06-4f66-89b7-5c327004604e",
+     "Valakut, the Molten Pinnacle"
+    ],
+    [
+     3,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ],
+    [
+     4,
+     "6587a463-a108-4854-b6d1-944e89b8c8a4",
+     "Wooded Foothills"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     3,
+     "ee2ab1ab-be1e-4e56-99f2-7784f7350b41",
+     "Obstinate Baloth"
+    ],
+    [
+     1,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     2,
+     "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
+     "Chalice of the Void"
+    ],
+    [
+     3,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     2,
+     "6d4e558e-9109-4918-a082-fdcbaffd516b",
+     "Nature's Claim"
+    ],
+    [
+     2,
+     "7b139231-dcd2-4b03-bcf2-fcb040617b69",
+     "Sudden Shock"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=13424&d=278776&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "oliver-tiu"
+  },
+  {
+   "player": "Oliver Tiu",
+   "placing": 3,
+   "archetype": "Temur Emerge Emrakul",
+   "format": "Standard",
+   "title": "2016 World Championship: Temur Emerge Emrakul",
+   "main": [
+    [
+     3,
+     "4eafe717-4ba4-4901-8c67-11757230eb54",
+     "Elder Deep-Fiend"
+    ],
+    [
+     3,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     2,
+     "6f4861f4-1b3b-4dbc-b55b-196075d0a693",
+     "Ishkanah, Grafwidow"
+    ],
+    [
+     2,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     1,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     2,
+     "66155010-cc2c-449a-85d5-92c95aade514",
+     "Pilgrim's Eye"
+    ],
+    [
+     3,
+     "d031d7d2-1e41-4201-9073-c4c1be182ba4",
+     "Primal Druid"
+    ],
+    [
+     2,
+     "83d0c4bc-aab9-4c14-a7dc-a344fcce4fea",
+     "Wretched Gryff"
+    ],
+    [
+     2,
+     "8f31d870-872d-4671-80d1-8d2ecd2c38d2",
+     "Gather the Pack"
+    ],
+    [
+     3,
+     "e83236f8-1c45-4d31-8937-1c76db549955",
+     "Nissa's Pilgrimage"
+    ],
+    [
+     3,
+     "c9dd2bf5-32e0-47f7-9a49-501c262d745b",
+     "Traverse the Ulvenwald"
+    ],
+    [
+     4,
+     "d14c633d-977a-4f78-85c2-88582b3c3670",
+     "Grapple with the Past"
+    ],
+    [
+     4,
+     "6caafe5a-884d-49e8-a62a-7bf609f0ce53",
+     "Kozilek's Return"
+    ],
+    [
+     4,
+     "e33dec01-c114-436a-befc-dab4e806c10b",
+     "Vessel of Nascency"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     2,
+     "8ea46945-d5ab-4209-b473-4769e7b8b962",
+     "Shrine of the Forsaken Gods"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "6f4861f4-1b3b-4dbc-b55b-196075d0a693",
+     "Ishkanah, Grafwidow"
+    ],
+    [
+     1,
+     "0b829189-ff9d-4f6c-9a2a-fdb4a9bfeeb6",
+     "Kiora, Master of the Depths"
+    ],
+    [
+     2,
+     "e823639f-1308-47f6-9b51-8fd9a682489a",
+     "Gnarlwood Dryad"
+    ],
+    [
+     1,
+     "a7dd75bf-ecda-406c-baa2-8c051f138809",
+     "Lashweed Lurker"
+    ],
+    [
+     2,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "0bfa4512-e35a-4c93-b324-80ec659f5a97",
+     "Ulamog, the Ceaseless Hunger"
+    ],
+    [
+     1,
+     "63488c95-c249-40d8-a579-3ca311ed57ca",
+     "Coax from the Blind Eternities"
+    ],
+    [
+     3,
+     "6d7be242-a072-40ce-b540-95880506cccd",
+     "Dispel"
+    ],
+    [
+     1,
+     "a0abd957-01a0-4aa9-8fc8-0e6840d21606",
+     "Explosive Vegetation"
+    ],
+    [
+     2,
+     "545f56c6-b10f-4868-8aa8-ea3154980854",
+     "Invasive Surgery"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=13406&d=278674&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "oliver-tiu"
+  },
+  {
+   "player": "Shōta Yasooka",
+   "placing": 4,
+   "archetype": "Collected Bant",
+   "format": "Standard",
+   "title": "2016 World Championship: Collected Bant",
+   "main": [
+    [
+     3,
+     "87c43776-dd98-4e12-9b95-82d2b8f4f1ab",
+     "Duskwatch Recruiter // Krallenhorde Howler"
+    ],
+    [
+     4,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     2,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     4,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     2,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     2,
+     "135135f2-1643-40db-91f2-bb7b956d212c",
+     "Spell Queller"
+    ],
+    [
+     4,
+     "beaf7a85-426a-4a33-80c8-33ad01614ad3",
+     "Sylvan Advocate"
+    ],
+    [
+     4,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     2,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     2,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     1,
+     "c1fafe93-8fd2-44c1-a4a0-5c9ecee550cc",
+     "Ojutai's Command"
+    ],
+    [
+     3,
+     "dcb7e046-f01b-497c-88e5-57794eb30ce5",
+     "Canopy Vista"
+    ],
+    [
+     4,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "c2878f4e-3044-4d60-8ec1-b325edfca397",
+     "Lumbering Falls"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "5330e24a-8568-446e-840a-594cd08bd1bc",
+     "Prairie Stream"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     2,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     1,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     1,
+     "9cf99129-f51a-4418-a8cc-8ca2992b17fa",
+     "Tamiyo, Field Researcher"
+    ],
+    [
+     2,
+     "432b37a5-d32a-4b78-91ab-860aa026b7cc",
+     "Archangel Avacyn // Avacyn, the Purifier"
+    ],
+    [
+     2,
+     "4eafe717-4ba4-4901-8c67-11757230eb54",
+     "Elder Deep-Fiend"
+    ],
+    [
+     1,
+     "13be47e4-9da2-4f9e-baf0-db96f7777ccb",
+     "Thalia, Heretic Cathar"
+    ],
+    [
+     2,
+     "f325fd7a-dcae-4892-adf5-de9893a23ac5",
+     "Learn from the Past"
+    ],
+    [
+     3,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=13406&d=278675&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "shota-yasooka"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

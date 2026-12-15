@@ -1,0 +1,736 @@
+{
+ "event_id": "2012-players-championship",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Yuuya Watanabe"
+  },
+  {
+   "place": 2,
+   "player": "Shota Yasooka"
+  },
+  {
+   "place": 3,
+   "player": "Paulo Vitor Damo da Rosa"
+  },
+  {
+   "place": 4,
+   "player": "Jon Finkel"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Yuuya Watanabe",
+   "placing": 1,
+   "archetype": "Jund",
+   "format": "Modern",
+   "title": "2012 Players Championship: Jund",
+   "main": [
+    [
+     4,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     2,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "6257c2fd-005f-41e3-8a72-af76df1eb134",
+     "Terminate"
+    ],
+    [
+     2,
+     "95ce305f-34bc-4d6d-b7ba-ffd4b2a25336",
+     "Maelstrom Pulse"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     1,
+     "7bd2ac13-d598-4cf1-a483-2a6878aed93b",
+     "Jund Charm"
+    ],
+    [
+     4,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     4,
+     "5470dcfa-4eff-43da-abf7-19922841f719",
+     "Kitchen Finks"
+    ],
+    [
+     4,
+     "2068185c-1b50-47d0-aa3f-bf505d199428",
+     "Dark Confidant"
+    ],
+    [
+     4,
+     "3f0c9466-5ab9-4205-a84f-b4b27b5a678e",
+     "Bloodbraid Elf"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     3,
+     "db623754-e078-4030-ba07-818803c348a8",
+     "Twilight Mire"
+    ],
+    [
+     4,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     2,
+     "8d38194e-b607-4ff4-9c19-0e8636d463bf",
+     "Raging Ravine"
+    ],
+    [
+     1,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     4,
+     "5ad94412-6f79-4c5d-bbd4-4ef5779a7b6d",
+     "Blackcleave Cliffs"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "f14dbb39-c9f9-4f64-b22a-38dba28f5b1e",
+     "Seal of Primordium"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "dd27d0f2-fe1e-4b63-9ba0-6264ca3c70f8",
+     "Olivia Voldaren"
+    ],
+    [
+     2,
+     "ee2ab1ab-be1e-4e56-99f2-7784f7350b41",
+     "Obstinate Baloth"
+    ],
+    [
+     1,
+     "b713e49f-1b13-42d1-91f2-cc7a579e7614",
+     "Nihil Spellbomb"
+    ],
+    [
+     2,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     1,
+     "d12e5ce0-5705-4c35-9a93-b883db52c80c",
+     "Batterskull"
+    ],
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     1,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     1,
+     "7bd2ac13-d598-4cf1-a483-2a6878aed93b",
+     "Jund Charm"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=3138&d=219671&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "yuuya-watanabe"
+  },
+  {
+   "player": "Shota Yasooka",
+   "placing": 2,
+   "archetype": "Delverless RUG",
+   "format": "Modern",
+   "title": "2012 Players Championship: Delverless RUG",
+   "main": [
+    [
+     2,
+     "a1408bae-ed5f-4837-a1a7-438dc30a2786",
+     "Vapor Snag"
+    ],
+    [
+     2,
+     "939e6f71-185e-41f2-9d54-72cce06f1dce",
+     "Thirst for Knowledge"
+    ],
+    [
+     3,
+     "38877c68-b69b-4ee1-8e8f-5137a184a8f7",
+     "Spell Snare"
+    ],
+    [
+     2,
+     "56956afd-db53-4542-816b-490c8b0bbcf7",
+     "Serum Visions"
+    ],
+    [
+     2,
+     "d71cd08e-3e84-41ff-b9db-9e343c0af6b4",
+     "Remand"
+    ],
+    [
+     3,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "a3e51a35-09df-4189-b131-08a21e6a557d",
+     "Cryptic Command"
+    ],
+    [
+     4,
+     "fc148e1e-dff0-448e-9f16-625341754356",
+     "Aether Vial"
+    ],
+    [
+     3,
+     "244d4807-0802-41bc-9460-55ac38a28a72",
+     "Vendilion Clique"
+    ],
+    [
+     3,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     4,
+     "2bb2eda7-3b38-4c56-870f-c3218a1056f5",
+     "Snapcaster Mage"
+    ],
+    [
+     3,
+     "30b24e8e-3b0e-4d8e-90f3-f66eb7c1858c",
+     "Eternal Witness"
+    ],
+    [
+     1,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "dc974eb4-72b9-4213-887b-8ee684b93420",
+     "Flooded Grove"
+    ],
+    [
+     2,
+     "a05f641c-15c9-43dc-ae0d-1ea372fd33d5",
+     "Copperline Gorge"
+    ],
+    [
+     1,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "9d86735c-12e5-457a-beb4-057ab220d18b",
+     "Threads of Disloyalty"
+    ],
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     3,
+     "582328cd-660d-47a4-bb23-e91e80b9a907",
+     "Huntmaster of the Fells // Ravager of the Fells"
+    ],
+    [
+     1,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     2,
+     "5f3f68b5-8c6a-4181-bb8a-9c73967d198a",
+     "Glen Elendra Archmage"
+    ],
+    [
+     2,
+     "f1ba56e3-3d09-4610-88e7-8681b5736105",
+     "Combust"
+    ],
+    [
+     3,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=3138&d=219670&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "shota-yasooka"
+  },
+  {
+   "player": "Paulo Vitor Damo da Rosa",
+   "placing": 3,
+   "archetype": "Zoo",
+   "format": "Modern",
+   "title": "2012 Players Championship: Zoo",
+   "main": [
+    [
+     4,
+     "c82eda61-d195-49c9-8ff0-a78dfa650689",
+     "Tribal Flames"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     4,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     4,
+     "b16cef02-dcf8-4866-ac42-6ee929ddbea2",
+     "Steppe Lynx"
+    ],
+    [
+     3,
+     "2bb2eda7-3b38-4c56-870f-c3218a1056f5",
+     "Snapcaster Mage"
+    ],
+    [
+     2,
+     "10821e37-8a83-4d8e-a12f-249a10933a22",
+     "Qasali Pridemage"
+    ],
+    [
+     2,
+     "18961e25-3feb-4dba-a77f-240a4d664ecb",
+     "Loam Lion"
+    ],
+    [
+     4,
+     "fbbc3acb-c917-44ff-ac6f-9dd6ebe3f4ad",
+     "Kird Ape"
+    ],
+    [
+     4,
+     "4304035c-c3e4-4a19-aa1f-92a83d8aed1f",
+     "Geist of Saint Traft"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     1,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     1,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ],
+    [
+     1,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     4,
+     "c5acf2a5-40f4-433d-a74d-1cb56c521464",
+     "Arid Mesa"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "1149e5ac-554a-41b1-84ae-bac42579c1aa",
+     "Thrun, the Last Troll"
+    ],
+    [
+     1,
+     "96ce2403-4607-440a-92ae-80aceb458c5d",
+     "Shatterstorm"
+    ],
+    [
+     4,
+     "6a9c3401-570c-41cb-a605-75dfa57d6ab7",
+     "Relic of Progenitus"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
+     "Oblivion Ring"
+    ],
+    [
+     2,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     2,
+     "0b8c3337-04dd-4798-8203-6d8b8cfb936b",
+     "Lingering Souls"
+    ],
+    [
+     2,
+     "eab0d8b9-c66f-402f-b259-f46f15cefd78",
+     "Elspeth, Knight-Errant"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=3138&d=219669&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "paulo-vitor-damo-da-rosa"
+  },
+  {
+   "player": "Jon Finkel",
+   "placing": 4,
+   "archetype": "Caw-Blade",
+   "format": "Modern",
+   "title": "2012 Players Championship: Caw-Blade",
+   "main": [
+    [
+     2,
+     "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
+     "Sword of War and Peace"
+    ],
+    [
+     4,
+     "38877c68-b69b-4ee1-8e8f-5137a184a8f7",
+     "Spell Snare"
+    ],
+    [
+     1,
+     "d71cd08e-3e84-41ff-b9db-9e343c0af6b4",
+     "Remand"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     3,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     2,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     2,
+     "a3e51a35-09df-4189-b131-08a21e6a557d",
+     "Cryptic Command"
+    ],
+    [
+     3,
+     "244d4807-0802-41bc-9460-55ac38a28a72",
+     "Vendilion Clique"
+    ],
+    [
+     4,
+     "2bb2eda7-3b38-4c56-870f-c3218a1056f5",
+     "Snapcaster Mage"
+    ],
+    [
+     4,
+     "dfbd3afc-9905-4cff-a4f4-df08a4d0a7fa",
+     "Restoration Angel"
+    ],
+    [
+     2,
+     "5470dcfa-4eff-43da-abf7-19922841f719",
+     "Kitchen Finks"
+    ],
+    [
+     3,
+     "4304035c-c3e4-4a19-aa1f-92a83d8aed1f",
+     "Geist of Saint Traft"
+    ],
+    [
+     4,
+     "4927150d-7ff6-4232-b20e-d2ea245ac710",
+     "Tectonic Edge"
+    ],
+    [
+     4,
+     "9e7a240d-dc33-47ac-9f17-77fab4c1c340",
+     "Seachrome Coast"
+    ],
+    [
+     2,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     1,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     1,
+     "895a0e00-20a9-44f8-9215-66edcdf016b7",
+     "Eiganjo Castle"
+    ],
+    [
+     4,
+     "876ac6f6-74de-4666-84c6-83d81f054723",
+     "Celestial Colonnade"
+    ],
+    [
+     1,
+     "c5acf2a5-40f4-433d-a74d-1cb56c521464",
+     "Arid Mesa"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     2,
+     "9d86735c-12e5-457a-beb4-057ab220d18b",
+     "Threads of Disloyalty"
+    ],
+    [
+     2,
+     "12c63a45-7eb2-4262-b571-3358182f5610",
+     "Stony Silence"
+    ],
+    [
+     1,
+     "bde94af8-faea-41ff-8eed-ba642eac9968",
+     "Phantasmal Image"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "0e11792b-7fe5-4208-aa0b-e5d09b2b65fe",
+     "Baneslayer Angel"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "244d4807-0802-41bc-9460-55ac38a28a72",
+     "Vendilion Clique"
+    ],
+    [
+     1,
+     "5470dcfa-4eff-43da-abf7-19922841f719",
+     "Kitchen Finks"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=3138&d=219664&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "jon-finkel"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

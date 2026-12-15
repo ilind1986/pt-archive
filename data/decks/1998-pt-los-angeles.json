@@ -3,42 +3,50 @@
  "standings": [
   {
    "place": 1,
-   "player": "David Price"
+   "player": "David Price",
+   "archetype": "align=center|$25,000"
   },
   {
    "place": 2,
-   "player": "Ben Rubin"
+   "player": "Ben Rubin",
+   "archetype": "align=center|$15,000"
   },
   {
    "place": 3,
-   "player": "David Bachmann"
+   "player": "David Bachmann",
+   "archetype": "align=center|$10,000"
   },
   {
    "place": 4,
-   "player": "Adam Katz"
+   "player": "Adam Katz",
+   "archetype": "align=center|$8,000"
   },
   {
    "place": 5,
-   "player": "Kyle Rose"
+   "player": "Kyle Rose",
+   "archetype": "align=center|$6,500"
   },
   {
    "place": 6,
-   "player": "Jakub Šlemr"
+   "player": "Jakub Šlemr",
+   "archetype": "align=center|$5,500"
   },
   {
    "place": 7,
-   "player": "Svend Geertsen"
+   "player": "Svend Geertsen",
+   "archetype": "align=center|$4,800"
   },
   {
    "place": 8,
-   "player": "Andrew Wolf"
+   "player": "Andrew Wolf",
+   "archetype": "align=center|$4,300"
   }
  ],
  "decks": [
   {
    "player": "David Price",
    "placing": 1,
-   "archetype": "Deadguy Red",
+   "archetype": "align=center|$25,000",
    "format": "Block constructed decks",
    "title": "Dave Price's ''Deadguy Red'' deck",
    "main": [
@@ -150,14 +158,14 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
+   "family": null,
    "family_source": "keyword",
    "player_id": "dave-price"
   },
   {
    "player": "Ben Rubin",
    "placing": 2,
-   "archetype": "Corpse Dance",
+   "archetype": "align=center|$15,000",
    "format": "Block constructed decks",
    "title": "Ben Rubin's Corpse Dance deck",
    "main": [
@@ -294,14 +302,14 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "combo",
+   "family": null,
    "family_source": "keyword",
    "player_id": "ben-rubin"
   },
   {
    "player": "David Bachmann",
    "placing": 3,
-   "archetype": "White Weenie",
+   "archetype": "align=center|$10,000",
    "format": "Block constructed decks",
    "title": "David Bachmann's White Weenie deck",
    "main": [
@@ -403,14 +411,14 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
+   "family": null,
    "family_source": "keyword",
    "player_id": "david-bachmann"
   },
   {
    "player": "Adam Katz",
    "placing": 4,
-   "archetype": "Corpse Dance",
+   "archetype": "align=center|$8,000",
    "format": "Block constructed decks",
    "title": "Adam Katz's Corpse Dance deck",
    "main": [
@@ -512,14 +520,14 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "combo",
+   "family": null,
    "family_source": "keyword",
    "player_id": "adam-katz"
   },
   {
    "player": "Kyle Rose",
    "placing": 5,
-   "archetype": "Sligh",
+   "archetype": "align=center|$6,500",
    "format": "Block constructed decks",
    "title": "Kyle Rose's Sligh deck",
    "main": [
@@ -641,14 +649,14 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
+   "family": null,
    "family_source": "keyword",
    "player_id": "kyle-rose"
   },
   {
    "player": "Jakub Šlemr",
    "placing": 6,
-   "archetype": "Sligh",
+   "archetype": "align=center|$5,500",
    "format": "Block constructed decks",
    "title": "Jakub Šlemr's Sligh deck",
    "main": [
@@ -760,14 +768,14 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
+   "family": null,
    "family_source": "keyword",
    "player_id": "jakub-slemr"
   },
   {
    "player": "Svend Geertsen",
    "placing": 7,
-   "archetype": "Sligh",
+   "archetype": "align=center|$4,800",
    "format": "Block constructed decks",
    "title": "Svend Geertsen's Sligh deck",
    "main": [
@@ -879,14 +887,14 @@
    "n_main": 61,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
+   "family": null,
    "family_source": "keyword",
    "player_id": "svend-geertsen"
   },
   {
    "player": "Andrew Wolf",
    "placing": 8,
-   "archetype": null,
+   "archetype": "align=center|$4,300",
    "format": "Block constructed decks",
    "title": "Andrew Wolf's deck",
    "main": [

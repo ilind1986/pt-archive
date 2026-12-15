@@ -1,0 +1,1370 @@
+{
+ "event_id": "2026-world-championship",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Stefan Schütz",
+   "archetype": "Izzet Control"
+  },
+  {
+   "place": 2,
+   "player": "Eduardo Sajgalik",
+   "archetype": "Selesnya Counters"
+  },
+  {
+   "place": 3,
+   "player": "Kellen Pastore",
+   "archetype": "Boros Pixie"
+  },
+  {
+   "place": 4,
+   "player": "James Drake",
+   "archetype": "Selesnya Landfall"
+  },
+  {
+   "place": 5,
+   "player": "Charis Kikadis",
+   "archetype": "Izzet Prowess"
+  },
+  {
+   "place": 6,
+   "player": "Arne Huschenbeth",
+   "archetype": "Azorius Control"
+  },
+  {
+   "place": 7,
+   "player": "Shuhei Nakamura",
+   "archetype": "Azorius Fliers"
+  },
+  {
+   "place": 8,
+   "player": "Abe Schnake",
+   "archetype": "Jund Sacrifice"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Stefan Schütz",
+   "placing": 1,
+   "archetype": "Izzet Mission",
+   "format": "Standard",
+   "title": "World Championship 32: Izzet Mission",
+   "main": [
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "02070488-9203-4304-9392-a111d20218c5",
+     "Flashback"
+    ],
+    [
+     1,
+     "06c1f8a4-4948-435b-ae98-b1276b57e958",
+     "Traumatic Critique"
+    ],
+    [
+     1,
+     "ac2086fe-98ee-4280-9c7c-c5c2d6548a8b",
+     "Burst Lightning"
+    ],
+    [
+     3,
+     "3c970f43-17da-4187-a084-efd53b579067",
+     "Ral, Crackling Wit"
+    ],
+    [
+     1,
+     "4722105b-0085-4bb8-bca1-9de0d3eb5600",
+     "Stormcarved Coast"
+    ],
+    [
+     4,
+     "535c0280-fdb5-4ff8-8608-c2f98b8a7ffc",
+     "Anthropological Mission"
+    ],
+    [
+     2,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     2,
+     "a8c70dab-1e27-4a9c-bd2d-910d5720d02d",
+     "Great Hall of the Biblioplex"
+    ],
+    [
+     3,
+     "8cb36a67-9206-4665-a03f-64f52ba559c4",
+     "Into the Flood Maw"
+    ],
+    [
+     1,
+     "c8da73ed-2834-4094-8723-a4ad75660290",
+     "Impractical Joke"
+    ],
+    [
+     2,
+     "e921839f-9d91-41a9-bc89-016af3c757aa",
+     "Consult the Star Charts"
+    ],
+    [
+     2,
+     "38877c68-b69b-4ee1-8e8f-5137a184a8f7",
+     "Spell Snare"
+    ],
+    [
+     1,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     1,
+     "23b11fdc-61b5-4f5e-ad80-f81b729fc91d",
+     "Sear"
+    ],
+    [
+     2,
+     "f1993767-1d07-49c8-b8dc-04ec9840a999",
+     "Long River's Pull"
+    ],
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     4,
+     "05a039ad-1689-4d13-b393-6c1219583b5d",
+     "Sleight of Hand"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "eaf98e03-729b-4145-b2af-c910c415c15d",
+     "Flashfreeze"
+    ],
+    [
+     1,
+     "c8da73ed-2834-4094-8723-a4ad75660290",
+     "Impractical Joke"
+    ],
+    [
+     1,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     2,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     2,
+     "f1216f36-00fd-4d03-85c1-f4910a02d4d0",
+     "Essence Burn"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ],
+    [
+     1,
+     "78a2972c-14f4-41f3-99f9-167948bdd73a",
+     "Petrified Hamlet"
+    ],
+    [
+     1,
+     "38877c68-b69b-4ee1-8e8f-5137a184a8f7",
+     "Spell Snare"
+    ],
+    [
+     3,
+     "978e07fd-8b8c-4eab-850e-e4c0e712251e",
+     "Bothersome Noisemaker"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/magic-world-championship-32",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "stefan-schutz"
+  },
+  {
+   "player": "Eduardo Sajgalik",
+   "placing": 2,
+   "archetype": "Selesnya Michelangelo",
+   "format": "Standard",
+   "title": "World Championship 32: Selesnya Michelangelo",
+   "main": [
+    [
+     2,
+     "7a0fe73f-6e08-4c9a-80e1-c2ead6cebe06",
+     "Surrak, Elusive Hunter"
+    ],
+    [
+     1,
+     "24f1445c-16c9-45c0-be56-0266e6c78cdb",
+     "Guiding Hydra"
+    ],
+    [
+     3,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     2,
+     "dfd5939e-a71a-4e16-9b93-752162be4ccd",
+     "Seam Rip"
+    ],
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     2,
+     "0c7019a7-3cca-481a-9af0-abedb89c15ad",
+     "Brightglass Gearhulk"
+    ],
+    [
+     4,
+     "99678cc9-59c8-4358-b847-8c38ffb4a050",
+     "Practiced Offense"
+    ],
+    [
+     4,
+     "0a356d04-2e86-435b-9766-27b93b468a61",
+     "Gene Pollinator"
+    ],
+    [
+     2,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "051ff7e0-dd00-4467-8796-a5d1c21934ed",
+     "Bejeweled Warg"
+    ],
+    [
+     4,
+     "cce328b9-6100-417e-9ddf-808bbe3e3bc5",
+     "Hushwood Verge"
+    ],
+    [
+     2,
+     "9575d7ce-f26d-4b90-87a3-6329e9799572",
+     "Abandoned Air Temple"
+    ],
+    [
+     2,
+     "6f9bc0c6-1792-4771-a839-95a22d9c699a",
+     "Meltstrider's Resolve"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "50ab0194-c7dc-4f11-abc0-1a82393cc42e",
+     "Pawpatch Recruit"
+    ],
+    [
+     4,
+     "170ab932-9d50-4ce7-9a42-08e1edce7e7c",
+     "Michelangelo, Weirdness to 11"
+    ],
+    [
+     4,
+     "50d6fd91-23d3-4d32-804f-6233e4386904",
+     "Ouroboroid"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "7a0fe73f-6e08-4c9a-80e1-c2ead6cebe06",
+     "Surrak, Elusive Hunter"
+    ],
+    [
+     4,
+     "0eaea4fd-a377-4541-9bdd-14921034a975",
+     "Doorkeeper Thrull"
+    ],
+    [
+     2,
+     "d13fc657-c6fc-4394-bc70-691050550226",
+     "Sheltered by Ghosts"
+    ],
+    [
+     1,
+     "0c7019a7-3cca-481a-9af0-abedb89c15ad",
+     "Brightglass Gearhulk"
+    ],
+    [
+     1,
+     "decfde5e-ea53-4b15-8f69-51da7ef39d15",
+     "Skateboard"
+    ],
+    [
+     2,
+     "ee9b606a-a1fe-43c8-84d0-9bf7b012cc75",
+     "Leatherhead, Swamp Stalker"
+    ],
+    [
+     1,
+     "28d500ea-720f-4332-891e-404fb03acb5c",
+     "Arachne, Psionic Weaver"
+    ],
+    [
+     1,
+     "2e467fab-e808-44d3-99bf-e3621baeb7cb",
+     "Erode"
+    ],
+    [
+     2,
+     "f1266a1b-bae6-4ded-b4d5-7586a5b6c5d0",
+     "Clarion Conqueror"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/magic-world-championship-32",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "eduardo-sajgalik"
+  },
+  {
+   "player": "Kellen Pastore",
+   "placing": 3,
+   "archetype": "Boros Pixie",
+   "format": "Standard",
+   "title": "World Championship 32: Boros Pixie",
+   "main": [
+    [
+     1,
+     "24f1445c-16c9-45c0-be56-0266e6c78cdb",
+     "Guiding Hydra"
+    ],
+    [
+     4,
+     "a3c56e71-0de6-447a-a9b4-0971f56c2362",
+     "Momo, Friendly Flier"
+    ],
+    [
+     1,
+     "2e467fab-e808-44d3-99bf-e3621baeb7cb",
+     "Erode"
+    ],
+    [
+     3,
+     "3f17c60e-923a-4392-9da8-87d9ded009b7",
+     "Inspiring Vantage"
+    ],
+    [
+     2,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "99678cc9-59c8-4358-b847-8c38ffb4a050",
+     "Practiced Offense"
+    ],
+    [
+     2,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     2,
+     "bdeb440d-a714-40e8-9038-f651e6ae45fb",
+     "Springleaf Drum"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     4,
+     "cfc7cef7-0a95-49f8-970f-abff2cacd82d",
+     "Sage of the Skies"
+    ],
+    [
+     1,
+     "9575d7ce-f26d-4b90-87a3-6329e9799572",
+     "Abandoned Air Temple"
+    ],
+    [
+     4,
+     "42fa99ab-d35f-4439-ab00-fe99bad626ac",
+     "Starfield Shepherd"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "19edde54-153f-46b8-8a8d-a20fdef0667f",
+     "Captain James T. Kirk"
+    ],
+    [
+     4,
+     "2cf79dd0-c9db-403e-969d-6c09e7aaa575",
+     "The Naked Time"
+    ],
+    [
+     4,
+     "8ecd3743-7c32-41ce-9ac1-c8c855a47302",
+     "Nurturing Pixie"
+    ],
+    [
+     4,
+     "9635d79e-62ec-4d80-ae37-2793489cc13b",
+     "Nova Hellkite"
+    ],
+    [
+     4,
+     "a202276b-1f1b-4277-95ee-26877a204f5e",
+     "Sunbillow Verge"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "d13fc657-c6fc-4394-bc70-691050550226",
+     "Sheltered by Ghosts"
+    ],
+    [
+     2,
+     "dfd5939e-a71a-4e16-9b93-752162be4ccd",
+     "Seam Rip"
+    ],
+    [
+     2,
+     "55f3c721-e13a-406e-bc8e-d6cdc91ac477",
+     "Authority of the Consuls"
+    ],
+    [
+     2,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     3,
+     "479adf64-f42c-4cb6-bf25-648c044bca8b",
+     "Sunspine Lynx"
+    ],
+    [
+     1,
+     "2e467fab-e808-44d3-99bf-e3621baeb7cb",
+     "Erode"
+    ],
+    [
+     3,
+     "f1266a1b-bae6-4ded-b4d5-7586a5b6c5d0",
+     "Clarion Conqueror"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/magic-world-championship-32",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "kellen-pastore"
+  },
+  {
+   "player": "James Drake",
+   "placing": 4,
+   "archetype": "Selesnya Landfall",
+   "format": "Standard",
+   "title": "World Championship 32: Selesnya Landfall",
+   "main": [
+    [
+     3,
+     "947b40a2-e272-4ef6-85fb-3d767a21bc7a",
+     "Esper Origins // Summon: Esper Maduin"
+    ],
+    [
+     3,
+     "0eaea4fd-a377-4541-9bdd-14921034a975",
+     "Doorkeeper Thrull"
+    ],
+    [
+     2,
+     "2e467fab-e808-44d3-99bf-e3621baeb7cb",
+     "Erode"
+    ],
+    [
+     2,
+     "0056fc91-4398-471c-b561-7ff99750ac8a",
+     "Escape Tunnel"
+    ],
+    [
+     2,
+     "db655c5a-06f6-42bc-8180-d9ca1c1d939a",
+     "Carnivorous Cultivator // Enroot"
+    ],
+    [
+     3,
+     "8e025cda-71c5-4d06-8436-decd408667af",
+     "Mightform Harmonizer"
+    ],
+    [
+     4,
+     "f8966fd5-2926-4ba0-b7d6-cfea40cd4e05",
+     "Earthbender Ascension"
+    ],
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "c2b082b4-5d9c-4125-b353-d1cf4f334720",
+     "Sazh's Chocobo"
+    ],
+    [
+     3,
+     "de1ae205-ca5b-4d26-8194-ca85f1406e53",
+     "Ba Sing Se"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "109cdefd-e8cc-4ac7-b6ba-2cfdef8d780f",
+     "Icetill Explorer"
+    ],
+    [
+     4,
+     "84122d81-9634-4d3f-85a5-f6cf4303691a",
+     "Mossborn Hydra"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "97a2cd39-6b54-496b-b3ac-dab9dfed7edc",
+     "Elven Passage"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "7a0fe73f-6e08-4c9a-80e1-c2ead6cebe06",
+     "Surrak, Elusive Hunter"
+    ],
+    [
+     2,
+     "d13fc657-c6fc-4394-bc70-691050550226",
+     "Sheltered by Ghosts"
+    ],
+    [
+     1,
+     "dfd5939e-a71a-4e16-9b93-752162be4ccd",
+     "Seam Rip"
+    ],
+    [
+     1,
+     "0eaea4fd-a377-4541-9bdd-14921034a975",
+     "Doorkeeper Thrull"
+    ],
+    [
+     4,
+     "f1266a1b-bae6-4ded-b4d5-7586a5b6c5d0",
+     "Clarion Conqueror"
+    ],
+    [
+     1,
+     "2e467fab-e808-44d3-99bf-e3621baeb7cb",
+     "Erode"
+    ],
+    [
+     3,
+     "8bcbae66-1854-480e-a449-33e5389610ab",
+     "Sapling Nursery"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/magic-world-championship-32",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "james-drake"
+  },
+  {
+   "player": "Charis Kikadis",
+   "placing": 5,
+   "archetype": "Izzet Prowess",
+   "format": "Standard",
+   "title": "World Championship 32: Izzet Prowess",
+   "main": [
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "54175132-2c44-4749-8dfd-d08dcc63e4b3",
+     "Elusive Otter // Grove's Bounty"
+    ],
+    [
+     4,
+     "ac2086fe-98ee-4280-9c7c-c5c2d6548a8b",
+     "Burst Lightning"
+    ],
+    [
+     3,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     2,
+     "a8c70dab-1e27-4a9c-bd2d-910d5720d02d",
+     "Great Hall of the Biblioplex"
+    ],
+    [
+     2,
+     "e6637f9f-8293-43a5-a134-93799a016ecb",
+     "Secret Identity"
+    ],
+    [
+     1,
+     "c8da73ed-2834-4094-8723-a4ad75660290",
+     "Impractical Joke"
+    ],
+    [
+     4,
+     "e7194bca-0cf4-4a86-8b84-d2f9219a08b3",
+     "Flow State"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "33e3793c-098f-4897-88f3-9f9ce9081e0f",
+     "Pompous Battlemage // Improvised Act"
+    ],
+    [
+     2,
+     "61978202-538b-4f92-acfc-e95f4a6ce466",
+     "Wild Ride"
+    ],
+    [
+     2,
+     "5cbe6066-07f8-45de-b3b4-b8590d111b0d",
+     "Ravenous Cosmozoan"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     4,
+     "05a039ad-1689-4d13-b393-6c1219583b5d",
+     "Sleight of Hand"
+    ],
+    [
+     4,
+     "a0cbb1ba-73b1-4418-bbe3-5d1a02007c08",
+     "Vibrant Outburst"
+    ],
+    [
+     4,
+     "74c7a029-59aa-4511-8e4c-f8f167cda4e2",
+     "Slickshot Show-Off"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "535c0280-fdb5-4ff8-8608-c2f98b8a7ffc",
+     "Anthropological Mission"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "8cb36a67-9206-4665-a03f-64f52ba559c4",
+     "Into the Flood Maw"
+    ],
+    [
+     2,
+     "3c970f43-17da-4187-a084-efd53b579067",
+     "Ral, Crackling Wit"
+    ],
+    [
+     1,
+     "38877c68-b69b-4ee1-8e8f-5137a184a8f7",
+     "Spell Snare"
+    ],
+    [
+     1,
+     "aecc621f-67da-41a7-9d47-05ded302ae35",
+     "Karn, Argent Defender"
+    ],
+    [
+     2,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/magic-world-championship-32",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "charis-kikadis"
+  },
+  {
+   "player": "Arne Huschenbeth",
+   "placing": 6,
+   "archetype": "Azorius Control",
+   "format": "Standard",
+   "title": "World Championship 32: Azorius Control",
+   "main": [
+    [
+     4,
+     "f0ec8681-da50-466b-8cdd-1dc710deccd9",
+     "Deserted Beach"
+    ],
+    [
+     1,
+     "91320daf-f69c-4350-b0fc-4bb37a6904b1",
+     "Restless Anchorage"
+    ],
+    [
+     2,
+     "37513bd8-7303-4ac6-a7a7-224184faf758",
+     "Theorist's Sanctum"
+    ],
+    [
+     4,
+     "e921839f-9d91-41a9-bc89-016af3c757aa",
+     "Consult the Star Charts"
+    ],
+    [
+     4,
+     "dfd5939e-a71a-4e16-9b93-752162be4ccd",
+     "Seam Rip"
+    ],
+    [
+     4,
+     "f1e9abfb-c3c8-483e-b446-5c2afc9f6394",
+     "Floodfarm Verge"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "522dd417-364b-44ab-8ca9-fb55db5f26a6",
+     "Get Lost"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "d057289d-5e28-43d5-8ff3-4a1bc723477d",
+     "Day of Judgment"
+    ],
+    [
+     2,
+     "38877c68-b69b-4ee1-8e8f-5137a184a8f7",
+     "Spell Snare"
+    ],
+    [
+     1,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     3,
+     "ead1ee6a-e0da-46d5-89e8-31e8c0270bc2",
+     "No More Lies"
+    ],
+    [
+     4,
+     "fc3353e9-fe24-4ca7-bff8-9da767f2903a",
+     "Countersculpt"
+    ],
+    [
+     2,
+     "ccfb8b4d-651c-418a-aa19-cb23105b3f2f",
+     "Meticulous Archive"
+    ],
+    [
+     3,
+     "89bd056d-8f5b-4d0e-b80a-58a984e21100",
+     "Jace's Machinations"
+    ],
+    [
+     4,
+     "89a6e876-0b00-4671-9652-766fd7ef9bf2",
+     "The Theorist, Jace Beleren"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "10e0b563-4dfc-4530-a010-0ba40bdf02ac",
+     "Pinnacle Starcage"
+    ],
+    [
+     1,
+     "2e665a03-bece-43df-bd15-b4496e233f2e",
+     "Captain Marvel, Earth's Protector"
+    ],
+    [
+     3,
+     "78a2972c-14f4-41f3-99f9-167948bdd73a",
+     "Petrified Hamlet"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "eaf98e03-729b-4145-b2af-c910c415c15d",
+     "Flashfreeze"
+    ],
+    [
+     1,
+     "2bace3ea-7d28-4a1c-857a-d3c3a1c11b59",
+     "Wan Shi Tong, Librarian"
+    ],
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     2,
+     "38877c68-b69b-4ee1-8e8f-5137a184a8f7",
+     "Spell Snare"
+    ],
+    [
+     1,
+     "9f004382-c57b-4fde-af97-0c85516c3cf4",
+     "Sphinx of False Conclusions"
+    ],
+    [
+     1,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     1,
+     "24a29be4-5bc2-469b-b2ce-2fb305c3facb",
+     "Emeritus of Ideation // Ancestral Recall"
+    ],
+    [
+     2,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     1,
+     "2e665a03-bece-43df-bd15-b4496e233f2e",
+     "Captain Marvel, Earth's Protector"
+    ],
+    [
+     2,
+     "0eaea4fd-a377-4541-9bdd-14921034a975",
+     "Doorkeeper Thrull"
+    ],
+    [
+     1,
+     "b12cbda1-ac09-49eb-96b3-a4df27bc37ea",
+     "Voice of Victory"
+    ],
+    [
+     1,
+     "2e467fab-e808-44d3-99bf-e3621baeb7cb",
+     "Erode"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/magic-world-championship-32",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "arne-huschenbeth"
+  },
+  {
+   "player": "Shuhei Nakamura",
+   "placing": 7,
+   "archetype": "Azorius Momo",
+   "format": "Standard",
+   "title": "World Championship 32: Azorius Momo",
+   "main": [
+    [
+     1,
+     "24f1445c-16c9-45c0-be56-0266e6c78cdb",
+     "Guiding Hydra"
+    ],
+    [
+     4,
+     "a3c56e71-0de6-447a-a9b4-0971f56c2362",
+     "Momo, Friendly Flier"
+    ],
+    [
+     1,
+     "2e467fab-e808-44d3-99bf-e3621baeb7cb",
+     "Erode"
+    ],
+    [
+     4,
+     "f1e9abfb-c3c8-483e-b446-5c2afc9f6394",
+     "Floodfarm Verge"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     2,
+     "dfd5939e-a71a-4e16-9b93-752162be4ccd",
+     "Seam Rip"
+    ],
+    [
+     4,
+     "99678cc9-59c8-4358-b847-8c38ffb4a050",
+     "Practiced Offense"
+    ],
+    [
+     4,
+     "bdeb440d-a714-40e8-9038-f651e6ae45fb",
+     "Springleaf Drum"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "094c4486-6cae-4268-850e-ff0082e5ad10",
+     "Daydream"
+    ],
+    [
+     2,
+     "5ad8963b-8091-4787-9147-20a1fe7bf0fb",
+     "The Wondrous Wasp"
+    ],
+    [
+     4,
+     "7785ffd4-f169-475d-9558-ce4877b3378a",
+     "Gleaming Bastion"
+    ],
+    [
+     4,
+     "cfc7cef7-0a95-49f8-970f-abff2cacd82d",
+     "Sage of the Skies"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "42fa99ab-d35f-4439-ab00-fe99bad626ac",
+     "Starfield Shepherd"
+    ],
+    [
+     1,
+     "8ecd3743-7c32-41ce-9ac1-c8c855a47302",
+     "Nurturing Pixie"
+    ],
+    [
+     4,
+     "0fb9a928-9adb-4dc1-9761-857df7e6c643",
+     "Steamcore Scholar"
+    ],
+    [
+     4,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "dfd5939e-a71a-4e16-9b93-752162be4ccd",
+     "Seam Rip"
+    ],
+    [
+     1,
+     "5ea1d89c-8650-4373-9835-e369587020ef",
+     "Pyrrhic Strike"
+    ],
+    [
+     3,
+     "89a6e876-0b00-4671-9652-766fd7ef9bf2",
+     "The Theorist, Jace Beleren"
+    ],
+    [
+     1,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     1,
+     "5ad8963b-8091-4787-9147-20a1fe7bf0fb",
+     "The Wondrous Wasp"
+    ],
+    [
+     2,
+     "ead1ee6a-e0da-46d5-89e8-31e8c0270bc2",
+     "No More Lies"
+    ],
+    [
+     2,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "f1266a1b-bae6-4ded-b4d5-7586a5b6c5d0",
+     "Clarion Conqueror"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/magic-world-championship-32",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "shuhei-nakamura"
+  },
+  {
+   "player": "Abe Schnake",
+   "placing": 8,
+   "archetype": "Jund Sacrifice",
+   "format": "Standard",
+   "title": "World Championship 32: Jund Sacrifice",
+   "main": [
+    [
+     2,
+     "ee1db746-f5c1-4dce-82eb-24b273cc9507",
+     "Witherbloom Charm"
+    ],
+    [
+     1,
+     "e861bc08-4f0b-4d22-9b85-9d20227fd5b4",
+     "Thornspire Verge"
+    ],
+    [
+     4,
+     "7e7abb44-47b0-4d80-b8a1-36f0c1032aa3",
+     "Obsessive Pursuit"
+    ],
+    [
+     4,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "12db6263-75c2-442f-a1a5-7af7915f8f9f",
+     "Umbral Collar Zealot"
+    ],
+    [
+     4,
+     "0b23d9aa-d4ed-4ccf-8810-4a4d11d6fb9c",
+     "Lively Dirge"
+    ],
+    [
+     1,
+     "c6e0574c-3e2b-4c40-b17a-05bce3d49309",
+     "Wastewood Verge"
+    ],
+    [
+     2,
+     "977c2f33-b622-4172-9efb-7f523becd32b",
+     "Blazemire Verge"
+    ],
+    [
+     4,
+     "66fa2326-1b5d-41fb-b919-83bf9f383577",
+     "Blooming Marsh"
+    ],
+    [
+     4,
+     "e3a665f9-6e51-4e0d-923b-e9552d5978a4",
+     "The Sackville-Bagginses"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     4,
+     "d4a9d63a-5a8a-4f51-9e49-43d6dc3234b1",
+     "Greedy Freebooter"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "c53b7602-5e36-4900-896c-844bf6eac22e",
+     "Smaug the Magnificent"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "0a356d04-2e86-435b-9766-27b93b468a61",
+     "Gene Pollinator"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "78de77ef-c325-4342-869f-042921229577",
+     "Biotech Specialist"
+    ],
+    [
+     1,
+     "82a6fa6f-13c2-4ea3-bec2-c51b56b2783b",
+     "The Ooze"
+    ],
+    [
+     1,
+     "6866f0a4-5fe6-40d9-bbfc-6f116f4e415d",
+     "Q, Stacking the Deck"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "776341cb-d2ec-423f-9250-92dc8bd8d503",
+     "Bitter Triumph"
+    ],
+    [
+     2,
+     "30bb01c1-9253-4251-80e7-fb8236b3d858",
+     "Chandra, Spark Hunter"
+    ],
+    [
+     1,
+     "8429ba6a-6c06-4a83-a6ee-023b64b825f8",
+     "Wolverine, Fierce Fighter"
+    ],
+    [
+     2,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     1,
+     "82a6fa6f-13c2-4ea3-bec2-c51b56b2783b",
+     "The Ooze"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "6cb65b68-91b2-45ba-867b-3b31d6dd5643",
+     "Guerrilla Gorilla"
+    ],
+    [
+     1,
+     "101b2387-58a1-4ef9-8395-0024713e217b",
+     "Test of Courage"
+    ],
+    [
+     2,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://magic.gg/events/magic-world-championship-32",
+   "source": "magic.gg",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "abe-schnake"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

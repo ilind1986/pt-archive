@@ -1290,6 +1290,22 @@
   "source_url": "https://mtg.wiki/page/Pro_Tour_Avacyn_Restored"
  },
  {
+  "id": "2012-players-championship",
+  "name": "2012 Players Championship",
+  "season": "2012",
+  "kind": "worlds",
+  "location": "Seattle",
+  "country": "USA",
+  "format_label": "Cube Draft, Modern†, Booster Draft",
+  "date": "2012-08-29",
+  "winner": "Yuuya Watanabe",
+  "players": 16,
+  "prize": "$108,000",
+  "wiki": "2012 Players Championship",
+  "source_url": "https://mtg.wiki/page/2012_Players_Championship",
+  "cut": 4
+ },
+ {
   "id": "2012-pt-return-to-ravnica",
   "name": "Pro Tour Return to Ravnica",
   "season": "2012–13",
@@ -1333,6 +1349,22 @@
   "prize": "$250,000",
   "wiki": "Pro Tour Dragon's Maze",
   "source_url": "https://mtg.wiki/page/Pro_Tour_Dragon%27s_Maze"
+ },
+ {
+  "id": "2013-world-championship",
+  "name": "2013 World Championship",
+  "season": "2012–13",
+  "kind": "worlds",
+  "location": "Amsterdam",
+  "country": "NLD",
+  "format_label": "Booster Draft, Standard†, Modern",
+  "date": "2013-07-31",
+  "winner": "Shahar Shenhar",
+  "players": 16,
+  "prize": "$108,000",
+  "wiki": "2013 World Championship",
+  "source_url": "https://mtg.wiki/page/2013_World_Championship",
+  "cut": 4
  },
  {
   "id": "2013-pt-theros",
@@ -1410,6 +1442,22 @@
   "source_url": "https://mtg.wiki/page/Pro_Tour_Khans_of_Tarkir"
  },
  {
+  "id": "2014-world-championship",
+  "name": "2014 World Championship",
+  "season": "2014–15",
+  "kind": "worlds",
+  "location": "Nice",
+  "country": "FRA",
+  "format_label": "Booster Draft, Modern, Standard†",
+  "date": "2014-12-02",
+  "winner": "Shahar Shenhar",
+  "players": 24,
+  "prize": "$150,000",
+  "wiki": "2014 World Championship",
+  "source_url": "https://mtg.wiki/page/2014_World_Championship",
+  "cut": 4
+ },
+ {
   "id": "2015-pt-fate-reforged",
   "name": "Pro Tour Fate Reforged",
   "season": "2014–15",
@@ -1471,6 +1519,22 @@
   "date_note": "mtg.wiki's list of events repeats Magic Origins' date (2015-07-31); the event's own page gives 16-18 October 2015."
  },
  {
+  "id": "2015-world-championship",
+  "name": "2015 World Championship",
+  "season": "2015–16",
+  "kind": "worlds",
+  "location": "Seattle",
+  "country": "USA",
+  "format_label": "Booster Draft, Modern, Standard†",
+  "date": "2015-08-27",
+  "winner": "Seth Manfield",
+  "players": 24,
+  "prize": "$150,000",
+  "wiki": "2015 World Championship",
+  "source_url": "https://mtg.wiki/page/2015_World_Championship",
+  "cut": 4
+ },
+ {
   "id": "2016-pt-oath-of-the-gatewatch",
   "name": "Pro Tour Oath of the Gatewatch",
   "season": "2015–16",
@@ -1514,6 +1578,22 @@
   "prize": "$250,000",
   "wiki": "Pro Tour Eldritch Moon",
   "source_url": "https://mtg.wiki/page/Pro_Tour_Eldritch_Moon"
+ },
+ {
+  "id": "2016-world-championship",
+  "name": "2016 World Championship",
+  "season": "2015–16",
+  "kind": "worlds",
+  "location": "Seattle",
+  "country": "USA",
+  "format_label": "Booster Draft, Standard†, Modern",
+  "date": "2016-09-01",
+  "winner": "Brian Braun-Duin",
+  "players": 24,
+  "prize": "$250,000",
+  "wiki": "2016 World Championship",
+  "source_url": "https://mtg.wiki/page/2016_World_Championship",
+  "cut": 4
  },
  {
   "id": "2016-pt-kaladesh",
@@ -1576,6 +1656,22 @@
   "source_url": "https://mtg.wiki/page/Pro_Tour_Hour_of_Devastation"
  },
  {
+  "id": "2017-world-championship",
+  "name": "2017 World Championship",
+  "season": "2016–17",
+  "kind": "worlds",
+  "location": "Boston",
+  "country": "USA",
+  "format_label": "Booster Draft, Standard†",
+  "date": "2017-10-06",
+  "winner": "William Jensen",
+  "players": null,
+  "prize": "$300,000",
+  "wiki": "2017 World Championship",
+  "source_url": "https://mtg.wiki/page/2017_World_Championship",
+  "cut": 4
+ },
+ {
   "id": "2017-pt-ixalan",
   "name": "Pro Tour Ixalan",
   "season": "2017–18",
@@ -1634,6 +1730,22 @@
   "prize": "$850,000",
   "wiki": "Pro Tour 25th Anniversary",
   "source_url": "https://mtg.wiki/page/Pro_Tour_25th_Anniversary"
+ },
+ {
+  "id": "2018-world-championship",
+  "name": "2018 World Championship",
+  "season": "2017–18",
+  "kind": "worlds",
+  "location": "Las Vegas",
+  "country": "USA",
+  "format_label": "Standard†, Booster Draft",
+  "date": "2018-09-21",
+  "winner": "Javier Domínguez",
+  "players": 23,
+  "prize": "$300,000",
+  "wiki": "2018 World Championship",
+  "source_url": "https://mtg.wiki/page/2018_World_Championship",
+  "cut": 4
  },
  {
   "id": "2018-pt-guilds-of-ravnica",
@@ -1726,21 +1838,6 @@
   "source_url": "https://mtg.wiki/page/Mythic_Championship_V"
  },
  {
-  "id": "2019-mythic-championship-vi",
-  "name": "Mythic Championship VI",
-  "season": "2018–19",
-  "kind": "pro-tour",
-  "location": "Richmond",
-  "country": "USA",
-  "format_label": "Standard†, Booster Draft",
-  "date": "2019-11-08",
-  "winner": "Ondřej Stráský",
-  "players": 495,
-  "prize": "$500,000",
-  "wiki": "Mythic Championship VI",
-  "source_url": "https://mtg.wiki/page/Mythic_Championship_VI"
- },
- {
   "id": "2019-mythic-championship-vii",
   "name": "Mythic Championship VII",
   "season": "2018–19",
@@ -1754,6 +1851,21 @@
   "prize": "$750,000",
   "wiki": "Mythic Championship VII",
   "source_url": "https://mtg.wiki/page/Mythic_Championship_VII"
+ },
+ {
+  "id": "2019-mythic-championship-vi",
+  "name": "Mythic Championship VI",
+  "season": "2018–19",
+  "kind": "pro-tour",
+  "location": "Richmond",
+  "country": "USA",
+  "format_label": "Standard†, Booster Draft",
+  "date": "2019-11-08",
+  "winner": "Ondřej Stráský",
+  "players": 495,
+  "prize": "$500,000",
+  "wiki": "Mythic Championship VI",
+  "source_url": "https://mtg.wiki/page/Mythic_Championship_VI"
  },
  {
   "id": "2020-players-tour-europe-series-1",
@@ -1799,6 +1911,22 @@
   "prize": "$250,000",
   "wiki": "Players Tour Series 1#PLayers Tour Americas",
   "source_url": "https://mtg.wiki/page/Players_Tour_Series_1%23PLayers_Tour_Americas"
+ },
+ {
+  "id": "2019-world-championship",
+  "name": "2019 World Championship",
+  "season": "2018–19",
+  "kind": "worlds",
+  "location": "Honolulu",
+  "country": "USA",
+  "format_label": "Standard†, Booster Draft",
+  "date": "2020-02-14",
+  "winner": "Paulo Vitor Damo da Rosa",
+  "players": 16,
+  "prize": "$1,000,000",
+  "wiki": "2019 World Championship",
+  "source_url": "https://mtg.wiki/page/2019_World_Championship",
+  "date_note": "World Championship XXVI concluded the 2019 season but was played on 14–16 February 2020 (mtg.wiki)."
  },
  {
   "id": "2020-players-tour-online-1-series-2",
@@ -1951,6 +2079,22 @@
   "source_url": "https://mtg.wiki/page/Strixhaven_Championship"
  },
  {
+  "id": "2021-world-championship",
+  "name": "2021 World Championship",
+  "season": "2020-21",
+  "kind": "worlds",
+  "location": "Online",
+  "country": null,
+  "format_label": "Standard†, Booster Draft",
+  "date": "2021-10-08",
+  "winner": "Yuta Takahashi",
+  "players": 16,
+  "prize": "$1,050,000",
+  "wiki": "2021 World Championship",
+  "source_url": "https://mtg.wiki/page/2021_World_Championship",
+  "cut": 4
+ },
+ {
   "id": "2021-innistrad-championship",
   "name": "Innistrad Championship",
   "season": "2021-22",
@@ -1994,6 +2138,22 @@
   "prize": "$450,000",
   "wiki": "New Capenna Championship",
   "source_url": "https://mtg.wiki/page/New_Capenna_Championship"
+ },
+ {
+  "id": "2022-world-championship",
+  "name": "2022 World Championship",
+  "season": "2021-22",
+  "kind": "worlds",
+  "location": "Las Vegas",
+  "country": "USA",
+  "format_label": "Booster Draft, Standard†, Explorer",
+  "date": "2022-10-28",
+  "winner": "Nathan Steuer",
+  "players": 32,
+  "prize": "$250,000",
+  "wiki": "2022 World Championship",
+  "source_url": "https://mtg.wiki/page/2022_World_Championship",
+  "cut": 4
  },
  {
   "id": "2023-pt-phyrexia",
@@ -2041,6 +2201,21 @@
   "source_url": "https://mtg.wiki/page/Pro_Tour_The_Lord_of_the_Rings"
  },
  {
+  "id": "2023-world-championship",
+  "name": "2023 World Championship",
+  "season": "2022-23",
+  "kind": "worlds",
+  "location": "Las Vegas",
+  "country": "USA",
+  "format_label": "Booster Draft, Standard†",
+  "date": "2023-09-22",
+  "winner": "Jean-Emmanuel Depraz",
+  "players": 105,
+  "prize": "$1,000,000",
+  "wiki": "2023 World Championship",
+  "source_url": "https://mtg.wiki/page/2023_World_Championship"
+ },
+ {
   "id": "2024-pt-murders-at-karlov-manor",
   "name": "Pro Tour Murders at Karlov Manor",
   "season": "2023-24",
@@ -2084,6 +2259,21 @@
   "prize": "$500,000",
   "wiki": "Pro Tour Modern Horizons 3",
   "source_url": "https://mtg.wiki/page/Pro_Tour_Modern_Horizons_3"
+ },
+ {
+  "id": "2024-world-championship",
+  "name": "2024 World Championship",
+  "season": "2023-24",
+  "kind": "worlds",
+  "location": "Las Vegas",
+  "country": "USA",
+  "format_label": "Booster Draft, Standard†",
+  "date": "2024-10-25",
+  "winner": "Javier Domínguez",
+  "players": 116,
+  "prize": "$1,000,000",
+  "wiki": "2024 World Championship",
+  "source_url": "https://mtg.wiki/page/2024_World_Championship"
  },
  {
   "id": "2025-pt-aetherdrift",
@@ -2131,6 +2321,21 @@
   "source_url": "https://mtg.wiki/page/Pro_Tour_Edge_of_Eternities"
  },
  {
+  "id": "2025-world-championship",
+  "name": "2025 World Championship",
+  "season": "2024-25",
+  "kind": "worlds",
+  "location": "Bellevue",
+  "country": "USA",
+  "format_label": "Booster Draft, Standard†",
+  "date": "2025-12-05",
+  "winner": "Seth Manfield",
+  "players": 128,
+  "prize": "$1,000,000",
+  "wiki": "2025 World Championship",
+  "source_url": "https://mtg.wiki/page/2025_World_Championship"
+ },
+ {
   "id": "2026-pt-lorwyn-eclipsed",
   "name": "Pro Tour Lorwyn Eclipsed",
   "season": "2025-26",
@@ -2174,6 +2379,21 @@
   "prize": "$500,000",
   "wiki": "Pro Tour Marvel Super Heroes",
   "source_url": "https://mtg.wiki/page/Pro_Tour_Marvel_Super_Heroes"
+ },
+ {
+  "id": "2026-world-championship",
+  "name": "2026 World Championship",
+  "season": "2025-26",
+  "kind": "worlds",
+  "location": "Atlanta",
+  "country": "USA",
+  "format_label": "Booster Draft, Standard†",
+  "date": "2026-11-13",
+  "winner": "Stefan Schütz",
+  "players": 128,
+  "prize": "$1,000,000",
+  "wiki": "2026 World Championship",
+  "source_url": "https://mtg.wiki/page/2026_World_Championship"
  },
  {
   "id": "2027-pt-nauctis",

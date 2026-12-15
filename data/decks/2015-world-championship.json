@@ -1,0 +1,1321 @@
+{
+ "event_id": "2015-world-championship",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Seth Manfield"
+  },
+  {
+   "place": 2,
+   "player": "Owen Turtenwald"
+  },
+  {
+   "place": 3,
+   "player": "Paul Rietzl"
+  },
+  {
+   "place": 4,
+   "player": "Sam Black"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Seth Manfield",
+   "placing": 1,
+   "archetype": "Abzan Midrange",
+   "format": "Standard",
+   "title": "2015 World Championship: Abzan Midrange",
+   "main": [
+    [
+     4,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     4,
+     "e6e6fce8-0f6a-4b84-865e-d4e4a4182f9f",
+     "Temple of Silence"
+    ],
+    [
+     4,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     4,
+     "544dbabd-cbfc-40da-a5ba-2fea9cddb453",
+     "Sandsteppe Citadel"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "33de01e9-ce5a-42d4-afcb-343cd54a6d80",
+     "Caves of Koilos"
+    ],
+    [
+     1,
+     "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
+     "Ultimate Price"
+    ],
+    [
+     1,
+     "3c2de008-5747-49c0-89c1-83331cb55896",
+     "Silence the Believers"
+    ],
+    [
+     3,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ],
+    [
+     1,
+     "0dd95516-893d-477e-a38c-3cc37c6e7ae0",
+     "Bile Blight"
+    ],
+    [
+     4,
+     "4137a22c-f793-4e27-a9b2-72740a6e2121",
+     "Abzan Charm"
+    ],
+    [
+     1,
+     "8a29bd35-33ef-4317-9fe5-8aaff5d7d64d",
+     "Tragic Arrogance"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "ef1a83f2-6707-41a2-b5ed-861c8e45ae07",
+     "Languish"
+    ],
+    [
+     1,
+     "837e3fde-241f-4826-ad04-f146fdcf2278",
+     "Tasigur, the Golden Fang"
+    ],
+    [
+     4,
+     "e1087ce2-e3c2-4ab1-bd08-1dc9ab70f12f",
+     "Siege Rhino"
+    ],
+    [
+     2,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     3,
+     "59324efc-65b7-4b31-89c5-17aed5c7eeb1",
+     "Den Protector"
+    ],
+    [
+     4,
+     "46779609-4fa7-4fd2-b5b4-7d4d749339e6",
+     "Courser of Kruphix"
+    ],
+    [
+     3,
+     "05e6b243-48a6-4a42-bc5f-413441de9c33",
+     "Elspeth, Sun's Champion"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "6e127e6e-b292-4398-b3fa-8b520a7d26a3",
+     "Glare of Heresy"
+    ],
+    [
+     1,
+     "128e0bd1-ed1d-4f53-8dae-83ee95f6fa2a",
+     "Unravel the Aether"
+    ],
+    [
+     1,
+     "a612bd38-069f-4bdc-9aa6-c172435e3841",
+     "Ajani, Mentor of Heroes"
+    ],
+    [
+     1,
+     "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
+     "Ultimate Price"
+    ],
+    [
+     1,
+     "0dd95516-893d-477e-a38c-3cc37c6e7ae0",
+     "Bile Blight"
+    ],
+    [
+     1,
+     "1f1f1ae7-dd00-4825-832e-3a049cf8ce73",
+     "Sorin, Solemn Visitor"
+    ],
+    [
+     1,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     2,
+     "e3c8cdf7-a26a-45eb-9498-99b618cfba99",
+     "Fleecemane Lion"
+    ],
+    [
+     1,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     2,
+     "5c93ec85-f87f-4121-9fbf-61fd598d1e65",
+     "Drown in Sorrow"
+    ],
+    [
+     1,
+     "8a29bd35-33ef-4317-9fe5-8aaff5d7d64d",
+     "Tragic Arrogance"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=10387&d=259452&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "midrange",
+   "family_source": "keyword",
+   "player_id": "seth-manfield"
+  },
+  {
+   "player": "Seth Manfield",
+   "placing": 1,
+   "archetype": "Aura Hexproof",
+   "format": "Modern",
+   "title": "2015 World Championship: Aura Hexproof",
+   "main": [
+    [
+     1,
+     "e996cd67-739c-40f4-b276-0042acf26c71",
+     "Dryad Arbor"
+    ],
+    [
+     4,
+     "385c1208-bfea-44e2-b236-4f38bc90db9f",
+     "Gladecover Scout"
+    ],
+    [
+     4,
+     "2bfc7467-1316-43d3-9ca6-ff36cc2de607",
+     "Kor Spiritdancer"
+    ],
+    [
+     4,
+     "f64878c1-1fba-44f7-a24f-d24bef2e03ae",
+     "Slippery Bogle"
+    ],
+    [
+     3,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     4,
+     "0f5ac364-447b-4c43-9aed-6098dc0bab82",
+     "Daybreak Coronet"
+    ],
+    [
+     4,
+     "dbba75f5-2404-4bd5-982b-f6c4effa5316",
+     "Ethereal Armor"
+    ],
+    [
+     1,
+     "0b0c98ba-3505-40aa-b0f2-e03c9790f51e",
+     "Glaring Aegis"
+    ],
+    [
+     3,
+     "354affb3-1be7-4a9e-91da-2989eb54f62d",
+     "Hyena Umbra"
+    ],
+    [
+     4,
+     "9d2d6479-531c-4ce1-b52b-00e36fa63b64",
+     "Rancor"
+    ],
+    [
+     4,
+     "f32aaa81-96bd-4213-b0b8-8c021f3cea57",
+     "Spider Umbra"
+    ],
+    [
+     1,
+     "81a51328-b995-4f3b-90bc-a20ae21dd254",
+     "Spirit Mantle"
+    ],
+    [
+     3,
+     "0e969a27-1609-4ab4-b0db-46b1af8066a9",
+     "Unflinching Courage"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "262a5d83-506c-4781-9bc9-1a2b5d83955c",
+     "Horizon Canopy"
+    ],
+    [
+     1,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "94f6c407-e665-4032-be13-a01e40c1f306",
+     "Razorverge Thicket"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     4,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "98dd6d43-cc56-4656-9e0c-240d0679b404",
+     "Gaddock Teeg"
+    ],
+    [
+     4,
+     "492e0e6c-8c27-4376-938b-f8a8b6205810",
+     "Leyline of Sanctity"
+    ],
+    [
+     1,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     2,
+     "f14dbb39-c9f9-4f64-b22a-38dba28f5b1e",
+     "Seal of Primordium"
+    ],
+    [
+     2,
+     "12c63a45-7eb2-4262-b571-3358182f5610",
+     "Stony Silence"
+    ],
+    [
+     3,
+     "63439f19-01e5-4ae1-9841-90493d62d0c8",
+     "Suppression Field"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=10388&d=259476&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "seth-manfield"
+  },
+  {
+   "player": "Owen Turtenwald",
+   "placing": 2,
+   "archetype": "Abzan Midrange",
+   "format": "Standard",
+   "title": "2015 World Championship: Abzan Midrange",
+   "main": [
+    [
+     4,
+     "46779609-4fa7-4fd2-b5b4-7d4d749339e6",
+     "Courser of Kruphix"
+    ],
+    [
+     4,
+     "59324efc-65b7-4b31-89c5-17aed5c7eeb1",
+     "Den Protector"
+    ],
+    [
+     1,
+     "82cdd612-3322-4372-810f-1ff106ea8e6a",
+     "Dragonlord Dromoka"
+    ],
+    [
+     2,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     4,
+     "e1087ce2-e3c2-4ab1-bd08-1dc9ab70f12f",
+     "Siege Rhino"
+    ],
+    [
+     2,
+     "ef1a83f2-6707-41a2-b5ed-861c8e45ae07",
+     "Languish"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "4137a22c-f793-4e27-a9b2-72740a6e2121",
+     "Abzan Charm"
+    ],
+    [
+     1,
+     "c0ce7d5a-68fd-41f3-b5ba-a1a178cee9ec",
+     "Murderous Cut"
+    ],
+    [
+     3,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ],
+    [
+     2,
+     "0dd95516-893d-477e-a38c-3cc37c6e7ae0",
+     "Bile Blight"
+    ],
+    [
+     1,
+     "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
+     "Ultimate Price"
+    ],
+    [
+     3,
+     "33de01e9-ce5a-42d4-afcb-343cd54a6d80",
+     "Caves of Koilos"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "544dbabd-cbfc-40da-a5ba-2fea9cddb453",
+     "Sandsteppe Citadel"
+    ],
+    [
+     4,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     4,
+     "e6e6fce8-0f6a-4b84-865e-d4e4a4182f9f",
+     "Temple of Silence"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     4,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ],
+    [
+     2,
+     "05e6b243-48a6-4a42-bc5f-413441de9c33",
+     "Elspeth, Sun's Champion"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "1f938353-9081-4dc1-b8e7-d18ece038bd4",
+     "Valorous Stance"
+    ],
+    [
+     2,
+     "5bf4d8d9-a2b2-4dba-ac05-9d4470a89db2",
+     "Read the Bones"
+    ],
+    [
+     1,
+     "4d819d35-5cd3-48f1-a77a-b7c3ff82c62e",
+     "Palace Siege"
+    ],
+    [
+     2,
+     "7b2e2c4b-b8fd-440c-8a79-de6532022745",
+     "End Hostilities"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "5c93ec85-f87f-4121-9fbf-61fd598d1e65",
+     "Drown in Sorrow"
+    ],
+    [
+     1,
+     "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
+     "Ultimate Price"
+    ],
+    [
+     1,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     2,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     2,
+     "69bcdb42-c170-4848-b95b-f4621867d084",
+     "Arashin Cleric"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=10387&d=259453&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "midrange",
+   "family_source": "keyword",
+   "player_id": "owen-turtenwald"
+  },
+  {
+   "player": "Owen Turtenwald",
+   "placing": 2,
+   "archetype": "Affinity",
+   "format": "Modern",
+   "title": "2015 World Championship: Affinity",
+   "main": [
+    [
+     4,
+     "62e7e7b1-9887-4d15-b0e5-a8ddc711bd88",
+     "Arcbound Ravager"
+    ],
+    [
+     4,
+     "7cd7102d-6413-4f46-9434-9130aefa2f88",
+     "Etched Champion"
+    ],
+    [
+     2,
+     "7663ac7c-1de3-4250-b96a-fae9dbd66a27",
+     "Memnite"
+    ],
+    [
+     4,
+     "a3a98bc9-caa0-49b7-951c-fe4e4f54e4ba",
+     "Ornithopter"
+    ],
+    [
+     4,
+     "724f3d2f-0513-4efd-961f-56a7ea7b5731",
+     "Signal Pest"
+    ],
+    [
+     2,
+     "e0aa6ce0-ca31-433b-ac6c-32b8675cdb71",
+     "Spellskite"
+    ],
+    [
+     3,
+     "986ae327-f433-4c58-93dc-afc544b9bfcb",
+     "Steel Overseer"
+    ],
+    [
+     4,
+     "64cf5d59-7bcd-4b0b-a160-c8468d4c0f60",
+     "Vault Skirge"
+    ],
+    [
+     4,
+     "d211c03a-03cd-40c5-b7c8-ada352fd01a6",
+     "Galvanic Blast"
+    ],
+    [
+     4,
+     "75564721-e4e9-463a-b49e-f0c7cd6f53a7",
+     "Cranial Plating"
+    ],
+    [
+     4,
+     "de2440de-e948-4811-903c-0bbe376ff64d",
+     "Mox Opal"
+    ],
+    [
+     4,
+     "bdeb440d-a714-40e8-9038-f651e6ae45fb",
+     "Springleaf Drum"
+    ],
+    [
+     4,
+     "8dc067bf-f78f-4ac4-b6e7-b305c42cf0bc",
+     "Darksteel Citadel"
+    ],
+    [
+     4,
+     "40d45c02-6416-4e19-8fe3-0ddadf5ba627",
+     "Blinkmoth Nexus"
+    ],
+    [
+     4,
+     "b92e9854-4527-4133-8615-e282a213e7e3",
+     "Glimmervoid"
+    ],
+    [
+     4,
+     "675281ff-b81f-4e5e-9f85-9f8cd202b50b",
+     "Inkmoth Nexus"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     2,
+     "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
+     "Blood Moon"
+    ],
+    [
+     1,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     1,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     3,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "a6b599db-8d45-4a11-9765-ae7eb235b4b2",
+     "Whipflare"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=10388&d=259475&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "owen-turtenwald"
+  },
+  {
+   "player": "Paul Rietzl",
+   "placing": 3,
+   "archetype": "Abzan Midrange",
+   "format": "Standard",
+   "title": "2015 World Championship: Abzan Midrange",
+   "main": [
+    [
+     4,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     3,
+     "e6e6fce8-0f6a-4b84-865e-d4e4a4182f9f",
+     "Temple of Silence"
+    ],
+    [
+     2,
+     "e521322b-0e83-458c-8936-7021a80ee279",
+     "Temple of Plenty"
+    ],
+    [
+     2,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     4,
+     "544dbabd-cbfc-40da-a5ba-2fea9cddb453",
+     "Sandsteppe Citadel"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "33de01e9-ce5a-42d4-afcb-343cd54a6d80",
+     "Caves of Koilos"
+    ],
+    [
+     1,
+     "1f938353-9081-4dc1-b8e7-d18ece038bd4",
+     "Valorous Stance"
+    ],
+    [
+     1,
+     "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
+     "Ultimate Price"
+    ],
+    [
+     1,
+     "c0ce7d5a-68fd-41f3-b5ba-a1a178cee9ec",
+     "Murderous Cut"
+    ],
+    [
+     1,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ],
+    [
+     2,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     4,
+     "4137a22c-f793-4e27-a9b2-72740a6e2121",
+     "Abzan Charm"
+    ],
+    [
+     2,
+     "5badc2e8-a7d6-48c7-b594-65db953d9d57",
+     "Wingmate Roc"
+    ],
+    [
+     1,
+     "a612bd38-069f-4bdc-9aa6-c172435e3841",
+     "Ajani, Mentor of Heroes"
+    ],
+    [
+     2,
+     "05e6b243-48a6-4a42-bc5f-413441de9c33",
+     "Elspeth, Sun's Champion"
+    ],
+    [
+     1,
+     "1f1f1ae7-dd00-4825-832e-3a049cf8ce73",
+     "Sorin, Solemn Visitor"
+    ],
+    [
+     4,
+     "ebfafabc-5255-4024-be59-7403bdb16ee4",
+     "Anafenza, the Foremost"
+    ],
+    [
+     2,
+     "59324efc-65b7-4b31-89c5-17aed5c7eeb1",
+     "Den Protector"
+    ],
+    [
+     4,
+     "e3c8cdf7-a26a-45eb-9498-99b618cfba99",
+     "Fleecemane Lion"
+    ],
+    [
+     4,
+     "dde55256-5259-44e7-a267-fca45a7f0d04",
+     "Hangarback Walker"
+    ],
+    [
+     4,
+     "e1087ce2-e3c2-4ab1-bd08-1dc9ab70f12f",
+     "Siege Rhino"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "5c9a2789-4b8c-4706-a95a-99561cd6d09c",
+     "Surge of Righteousness"
+    ],
+    [
+     1,
+     "28956db0-985c-402d-abae-1075c68b97e7",
+     "Self-Inflicted Wound"
+    ],
+    [
+     1,
+     "0dd95516-893d-477e-a38c-3cc37c6e7ae0",
+     "Bile Blight"
+    ],
+    [
+     1,
+     "837e3fde-241f-4826-ad04-f146fdcf2278",
+     "Tasigur, the Golden Fang"
+    ],
+    [
+     1,
+     "3c04aeda-ae09-4162-ab51-983e29d21225",
+     "Herald of Torment"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "8a29bd35-33ef-4317-9fe5-8aaff5d7d64d",
+     "Tragic Arrogance"
+    ],
+    [
+     2,
+     "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
+     "Ultimate Price"
+    ],
+    [
+     1,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ],
+    [
+     1,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=10387&d=259454&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "midrange",
+   "family_source": "keyword",
+   "player_id": "paul-rietzl"
+  },
+  {
+   "player": "Paul Rietzl",
+   "placing": 3,
+   "archetype": "Affinity",
+   "format": "Modern",
+   "title": "2015 World Championship: Affinity",
+   "main": [
+    [
+     4,
+     "62e7e7b1-9887-4d15-b0e5-a8ddc711bd88",
+     "Arcbound Ravager"
+    ],
+    [
+     3,
+     "7cd7102d-6413-4f46-9434-9130aefa2f88",
+     "Etched Champion"
+    ],
+    [
+     3,
+     "7663ac7c-1de3-4250-b96a-fae9dbd66a27",
+     "Memnite"
+    ],
+    [
+     4,
+     "a3a98bc9-caa0-49b7-951c-fe4e4f54e4ba",
+     "Ornithopter"
+    ],
+    [
+     4,
+     "724f3d2f-0513-4efd-961f-56a7ea7b5731",
+     "Signal Pest"
+    ],
+    [
+     4,
+     "986ae327-f433-4c58-93dc-afc544b9bfcb",
+     "Steel Overseer"
+    ],
+    [
+     4,
+     "64cf5d59-7bcd-4b0b-a160-c8468d4c0f60",
+     "Vault Skirge"
+    ],
+    [
+     3,
+     "cce9bbff-82dc-4b2f-addd-d6715588de20",
+     "Thoughtcast"
+    ],
+    [
+     2,
+     "d211c03a-03cd-40c5-b7c8-ada352fd01a6",
+     "Galvanic Blast"
+    ],
+    [
+     4,
+     "75564721-e4e9-463a-b49e-f0c7cd6f53a7",
+     "Cranial Plating"
+    ],
+    [
+     4,
+     "de2440de-e948-4811-903c-0bbe376ff64d",
+     "Mox Opal"
+    ],
+    [
+     4,
+     "bdeb440d-a714-40e8-9038-f651e6ae45fb",
+     "Springleaf Drum"
+    ],
+    [
+     1,
+     "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
+     "Welding Jar"
+    ],
+    [
+     4,
+     "8dc067bf-f78f-4ac4-b6e7-b305c42cf0bc",
+     "Darksteel Citadel"
+    ],
+    [
+     4,
+     "40d45c02-6416-4e19-8fe3-0ddadf5ba627",
+     "Blinkmoth Nexus"
+    ],
+    [
+     4,
+     "675281ff-b81f-4e5e-9f85-9f8cd202b50b",
+     "Inkmoth Nexus"
+    ],
+    [
+     3,
+     "b92e9854-4527-4133-8615-e282a213e7e3",
+     "Glimmervoid"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "e0aa6ce0-ca31-433b-ac6c-32b8675cdb71",
+     "Spellskite"
+    ],
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     2,
+     "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
+     "Blood Moon"
+    ],
+    [
+     2,
+     "05d75b10-4f20-4083-af27-f85c6e207fd0",
+     "Ghirapur Aether Grid"
+    ],
+    [
+     2,
+     "6a9c3401-570c-41cb-a605-75dfa57d6ab7",
+     "Relic of Progenitus"
+    ],
+    [
+     2,
+     "3adc3af3-5086-4d61-b38c-c1dddeaeebe6",
+     "Stubborn Denial"
+    ],
+    [
+     1,
+     "9842734c-1eac-4509-a731-4c22017ae586",
+     "Wear // Tear"
+    ],
+    [
+     2,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=10388&d=259482&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "paul-rietzl"
+  },
+  {
+   "player": "Sam Black",
+   "placing": 4,
+   "archetype": "Weenie White",
+   "format": "Standard",
+   "title": "2015 World Championship: Weenie White",
+   "main": [
+    [
+     3,
+     "1f938353-9081-4dc1-b8e7-d18ece038bd4",
+     "Valorous Stance"
+    ],
+    [
+     3,
+     "f28b21a6-f7ce-437a-8c5b-0423cb55cefb",
+     "Banishing Light"
+    ],
+    [
+     4,
+     "ae0701c1-7a99-46fe-bcb1-ea33ad2a0fc9",
+     "Mastery of the Unseen"
+    ],
+    [
+     1,
+     "0498ea14-53d9-4655-a616-0ff3cf73de4e",
+     "Foundry of the Consuls"
+    ],
+    [
+     3,
+     "84dc18f0-8225-4b40-a165-b10321e41769",
+     "Nykthos, Shrine to Nyx"
+    ],
+    [
+     21,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "5badc2e8-a7d6-48c7-b594-65db953d9d57",
+     "Wingmate Roc"
+    ],
+    [
+     4,
+     "a97f3131-586b-440f-a646-50d65e12e13f",
+     "Soldier of the Pantheon"
+    ],
+    [
+     2,
+     "e49d745c-5130-4b54-bcbb-643b08528456",
+     "Kytheon, Hero of Akros // Gideon, Battle-Forged"
+    ],
+    [
+     4,
+     "7d0efc64-151f-45b4-8c0b-c32609f9d862",
+     "Knight of the White Orchid"
+    ],
+    [
+     3,
+     "dde55256-5259-44e7-a267-fca45a7f0d04",
+     "Hangarback Walker"
+    ],
+    [
+     3,
+     "49471b65-be9d-4ded-b2e5-dfc81b306b54",
+     "Brimaz, King of Oreskos"
+    ],
+    [
+     4,
+     "ff5caed4-0276-476d-8fae-edae2536df7f",
+     "Archangel of Tithes"
+    ],
+    [
+     1,
+     "f7fa6ac0-70db-4586-b881-5a19db644dfb",
+     "Anafenza, Kin-Tree Spirit"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "1f938353-9081-4dc1-b8e7-d18ece038bd4",
+     "Valorous Stance"
+    ],
+    [
+     1,
+     "f28b21a6-f7ce-437a-8c5b-0423cb55cefb",
+     "Banishing Light"
+    ],
+    [
+     2,
+     "05e6b243-48a6-4a42-bc5f-413441de9c33",
+     "Elspeth, Sun's Champion"
+    ],
+    [
+     1,
+     "f0e7d147-379e-45b7-bfc4-d926637e060d",
+     "High Sentinels of Arashin"
+    ],
+    [
+     3,
+     "efdaa3eb-e5d1-4438-b21d-2ec0fff44721",
+     "Celestial Flare"
+    ],
+    [
+     2,
+     "6e127e6e-b292-4398-b3fa-8b520a7d26a3",
+     "Glare of Heresy"
+    ],
+    [
+     1,
+     "289e1a7c-b301-4395-baf8-e9a1c6d38aab",
+     "Revoke Existence"
+    ],
+    [
+     2,
+     "5c9a2789-4b8c-4706-a95a-99561cd6d09c",
+     "Surge of Righteousness"
+    ],
+    [
+     2,
+     "8a29bd35-33ef-4317-9fe5-8aaff5d7d64d",
+     "Tragic Arrogance"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=10387&d=259455&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "sam-black"
+  },
+  {
+   "player": "Sam Black",
+   "placing": 4,
+   "archetype": "Affinity",
+   "format": "Modern",
+   "title": "2015 World Championship: Affinity",
+   "main": [
+    [
+     4,
+     "62e7e7b1-9887-4d15-b0e5-a8ddc711bd88",
+     "Arcbound Ravager"
+    ],
+    [
+     3,
+     "7cd7102d-6413-4f46-9434-9130aefa2f88",
+     "Etched Champion"
+    ],
+    [
+     3,
+     "7663ac7c-1de3-4250-b96a-fae9dbd66a27",
+     "Memnite"
+    ],
+    [
+     4,
+     "a3a98bc9-caa0-49b7-951c-fe4e4f54e4ba",
+     "Ornithopter"
+    ],
+    [
+     4,
+     "724f3d2f-0513-4efd-961f-56a7ea7b5731",
+     "Signal Pest"
+    ],
+    [
+     4,
+     "986ae327-f433-4c58-93dc-afc544b9bfcb",
+     "Steel Overseer"
+    ],
+    [
+     4,
+     "64cf5d59-7bcd-4b0b-a160-c8468d4c0f60",
+     "Vault Skirge"
+    ],
+    [
+     3,
+     "cce9bbff-82dc-4b2f-addd-d6715588de20",
+     "Thoughtcast"
+    ],
+    [
+     2,
+     "d211c03a-03cd-40c5-b7c8-ada352fd01a6",
+     "Galvanic Blast"
+    ],
+    [
+     4,
+     "75564721-e4e9-463a-b49e-f0c7cd6f53a7",
+     "Cranial Plating"
+    ],
+    [
+     4,
+     "de2440de-e948-4811-903c-0bbe376ff64d",
+     "Mox Opal"
+    ],
+    [
+     4,
+     "bdeb440d-a714-40e8-9038-f651e6ae45fb",
+     "Springleaf Drum"
+    ],
+    [
+     1,
+     "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
+     "Welding Jar"
+    ],
+    [
+     4,
+     "8dc067bf-f78f-4ac4-b6e7-b305c42cf0bc",
+     "Darksteel Citadel"
+    ],
+    [
+     4,
+     "40d45c02-6416-4e19-8fe3-0ddadf5ba627",
+     "Blinkmoth Nexus"
+    ],
+    [
+     4,
+     "675281ff-b81f-4e5e-9f85-9f8cd202b50b",
+     "Inkmoth Nexus"
+    ],
+    [
+     3,
+     "b92e9854-4527-4133-8615-e282a213e7e3",
+     "Glimmervoid"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "e0aa6ce0-ca31-433b-ac6c-32b8675cdb71",
+     "Spellskite"
+    ],
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     2,
+     "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
+     "Blood Moon"
+    ],
+    [
+     2,
+     "05d75b10-4f20-4083-af27-f85c6e207fd0",
+     "Ghirapur Aether Grid"
+    ],
+    [
+     2,
+     "6a9c3401-570c-41cb-a605-75dfa57d6ab7",
+     "Relic of Progenitus"
+    ],
+    [
+     2,
+     "3adc3af3-5086-4d61-b38c-c1dddeaeebe6",
+     "Stubborn Denial"
+    ],
+    [
+     1,
+     "9842734c-1eac-4509-a731-4c22017ae586",
+     "Wear // Tear"
+    ],
+    [
+     2,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=10388&d=259474&f=MO",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "sam-black"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

@@ -1,0 +1,1400 @@
+{
+ "event_id": "2025-world-championship",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Seth Manfield",
+   "archetype": "Izzet Lessons"
+  },
+  {
+   "place": 2,
+   "player": "Akira Shibata",
+   "archetype": "Izzet Lessons"
+  },
+  {
+   "place": 3,
+   "player": "Shaun Henry",
+   "archetype": "Temur Otters"
+  },
+  {
+   "place": 4,
+   "player": "Derrick Davis",
+   "archetype": "Izzet Lessons"
+  },
+  {
+   "place": 5,
+   "player": "Sam Pardee",
+   "archetype": "Izzet Lessons"
+  },
+  {
+   "place": 6,
+   "player": "Jean-Emmanuel Depraz",
+   "archetype": "Izzet Looting"
+  },
+  {
+   "place": 7,
+   "player": "Arne Huschenbeth",
+   "archetype": "Temur Otters"
+  },
+  {
+   "place": 8,
+   "player": "Ken Yukuhiro",
+   "archetype": "Sultai Reanimator"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Seth Manfield",
+   "placing": 1,
+   "archetype": "Izzet Lesson",
+   "format": "Standard",
+   "title": "World Championship 2025 @ Seattle: Izzet Lesson",
+   "main": [
+    [
+     4,
+     "0259a9ed-0558-4183-b737-871ed5573c32",
+     "Gran-Gran"
+    ],
+    [
+     4,
+     "e69e8de4-b521-4888-8074-17f1efe2f345",
+     "Monument to Endurance"
+    ],
+    [
+     4,
+     "a63eb744-71c4-447d-9372-c3a734f022c5",
+     "Accumulate Wisdom"
+    ],
+    [
+     4,
+     "522a04ff-cbfe-47b0-bd29-ef6fc27a6905",
+     "Combustion Technique"
+    ],
+    [
+     4,
+     "a9282f91-638e-414b-8b3d-9a99e30aec96",
+     "Firebending Lesson"
+    ],
+    [
+     3,
+     "82333385-631f-4abf-b159-bb367f1c6fd9",
+     "Abandon Attachments"
+    ],
+    [
+     1,
+     "cb184995-700f-4900-994a-4ce7fd12f942",
+     "It'll Quench Ya!"
+    ],
+    [
+     3,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     3,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     4,
+     "ea734863-5793-49d6-b10e-109432aec0a3",
+     "Artist's Talent"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "22d0a848-2126-48f0-9050-38daaf93b1d0",
+     "Agna Qel'a"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "82333385-631f-4abf-b159-bb367f1c6fd9",
+     "Abandon Attachments"
+    ],
+    [
+     1,
+     "cb184995-700f-4900-994a-4ce7fd12f942",
+     "It'll Quench Ya!"
+    ],
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "dbf9feb3-0751-47bd-a8dc-ed1c076cf8c7",
+     "Broadside Barrage"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=77460&d=788100&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "seth-manfield"
+  },
+  {
+   "player": "Akira Shibata",
+   "placing": 2,
+   "archetype": "Izzet Lesson",
+   "format": "Standard",
+   "title": "World Championship 2025 @ Seattle: Izzet Lesson",
+   "main": [
+    [
+     3,
+     "0259a9ed-0558-4183-b737-871ed5573c32",
+     "Gran-Gran"
+    ],
+    [
+     4,
+     "e69e8de4-b521-4888-8074-17f1efe2f345",
+     "Monument to Endurance"
+    ],
+    [
+     4,
+     "a63eb744-71c4-447d-9372-c3a734f022c5",
+     "Accumulate Wisdom"
+    ],
+    [
+     4,
+     "522a04ff-cbfe-47b0-bd29-ef6fc27a6905",
+     "Combustion Technique"
+    ],
+    [
+     3,
+     "a9282f91-638e-414b-8b3d-9a99e30aec96",
+     "Firebending Lesson"
+    ],
+    [
+     2,
+     "82333385-631f-4abf-b159-bb367f1c6fd9",
+     "Abandon Attachments"
+    ],
+    [
+     2,
+     "cb184995-700f-4900-994a-4ce7fd12f942",
+     "It'll Quench Ya!"
+    ],
+    [
+     2,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     1,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     4,
+     "ea734863-5793-49d6-b10e-109432aec0a3",
+     "Artist's Talent"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     1,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "22d0a848-2126-48f0-9050-38daaf93b1d0",
+     "Agna Qel'a"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     2,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     2,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     2,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "3c970f43-17da-4187-a084-efd53b579067",
+     "Ral, Crackling Wit"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "201b8936-18f4-4881-a1d4-c308cf3832bf",
+     "The Legend of Kuruk // Avatar Kuruk"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=77460&d=788105&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "akira-shibata"
+  },
+  {
+   "player": "Shaun Henry",
+   "placing": 3,
+   "archetype": "Temur Otters",
+   "format": "Standard",
+   "title": "World Championship 2025 @ Seattle: Temur Otters",
+   "main": [
+    [
+     2,
+     "3c970f43-17da-4187-a084-efd53b579067",
+     "Ral, Crackling Wit"
+    ],
+    [
+     2,
+     "ec7d550b-9e13-4249-89c7-6ad43f71ea11",
+     "Analyze the Pollen"
+    ],
+    [
+     2,
+     "5f4d0c87-7d59-41d5-9910-86765a0c144b",
+     "Song of Totentanz"
+    ],
+    [
+     2,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     3,
+     "c61374e5-a7f6-455e-a40b-a481751b536b",
+     "Bushwhack"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     4,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     2,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     3,
+     "d0be5969-0442-4557-a5fc-bee56e1835c2",
+     "Thundertrap Trainer"
+    ],
+    [
+     3,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     4,
+     "3577c47e-76d3-4659-b922-31c4b74be3a0",
+     "Enduring Vitality"
+    ],
+    [
+     1,
+     "c52eaa87-9251-4a47-83fd-04e582ade612",
+     "Willowrush Verge"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     2,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ],
+    [
+     1,
+     "e7af31ff-fa1b-4225-b3bc-fde80ac72d0a",
+     "Frostcliff Siege"
+    ],
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     1,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=77460&d=788101&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "shaun-henry"
+  },
+  {
+   "player": "Derrick Davis",
+   "placing": 4,
+   "archetype": "Izzet Lesson",
+   "format": "Standard",
+   "title": "World Championship 2025 @ Seattle: Izzet Lesson",
+   "main": [
+    [
+     4,
+     "0259a9ed-0558-4183-b737-871ed5573c32",
+     "Gran-Gran"
+    ],
+    [
+     2,
+     "3c345e24-1726-45ac-91ca-e348d1e7acfe",
+     "Eddymurk Crab"
+    ],
+    [
+     4,
+     "82333385-631f-4abf-b159-bb367f1c6fd9",
+     "Abandon Attachments"
+    ],
+    [
+     4,
+     "a63eb744-71c4-447d-9372-c3a734f022c5",
+     "Accumulate Wisdom"
+    ],
+    [
+     4,
+     "522a04ff-cbfe-47b0-bd29-ef6fc27a6905",
+     "Combustion Technique"
+    ],
+    [
+     4,
+     "a9282f91-638e-414b-8b3d-9a99e30aec96",
+     "Firebending Lesson"
+    ],
+    [
+     3,
+     "cb184995-700f-4900-994a-4ce7fd12f942",
+     "It'll Quench Ya!"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     2,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     2,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     1,
+     "6badc583-fabb-4d63-b70c-e7380acafc23",
+     "Roiling Dragonstorm"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     2,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     1,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     1,
+     "6badc583-fabb-4d63-b70c-e7380acafc23",
+     "Roiling Dragonstorm"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     2,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     1,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=77460&d=788104&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "derrick-davis"
+  },
+  {
+   "player": "Sam Pardee",
+   "placing": 5,
+   "archetype": "Izzet Lesson",
+   "format": "Standard",
+   "title": "World Championship 2025 @ Seattle: Izzet Lesson",
+   "main": [
+    [
+     4,
+     "0259a9ed-0558-4183-b737-871ed5573c32",
+     "Gran-Gran"
+    ],
+    [
+     4,
+     "e69e8de4-b521-4888-8074-17f1efe2f345",
+     "Monument to Endurance"
+    ],
+    [
+     4,
+     "a63eb744-71c4-447d-9372-c3a734f022c5",
+     "Accumulate Wisdom"
+    ],
+    [
+     4,
+     "522a04ff-cbfe-47b0-bd29-ef6fc27a6905",
+     "Combustion Technique"
+    ],
+    [
+     4,
+     "a9282f91-638e-414b-8b3d-9a99e30aec96",
+     "Firebending Lesson"
+    ],
+    [
+     3,
+     "82333385-631f-4abf-b159-bb367f1c6fd9",
+     "Abandon Attachments"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     3,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     4,
+     "ea734863-5793-49d6-b10e-109432aec0a3",
+     "Artist's Talent"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "22d0a848-2126-48f0-9050-38daaf93b1d0",
+     "Agna Qel'a"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     3,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ],
+    [
+     2,
+     "5e6faa98-cf55-430d-87ce-8085f68aa20a",
+     "Price of Freedom"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "dbf9feb3-0751-47bd-a8dc-ed1c076cf8c7",
+     "Broadside Barrage"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     1,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=77460&d=788098&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "sam-pardee"
+  },
+  {
+   "player": "Jean-Emmanuel Depraz",
+   "placing": 6,
+   "archetype": "Izzet Looting",
+   "format": "Standard",
+   "title": "World Championship 2025 @ Seattle: Izzet Looting",
+   "main": [
+    [
+     4,
+     "ff78f166-cca2-44bc-abe3-3a338bf543be",
+     "Duelist of the Mind"
+    ],
+    [
+     4,
+     "236ce592-1321-4a7c-b695-fd84496f8924",
+     "Fear of Missing Out"
+    ],
+    [
+     4,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ],
+    [
+     2,
+     "68f84643-c0f9-4d31-ba2e-38b65ab45d04",
+     "Tiger-Seal"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     2,
+     "8cb36a67-9206-4665-a03f-64f52ba559c4",
+     "Into the Flood Maw"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     3,
+     "d64687e4-ec37-4db2-9e60-4626c7a3b011",
+     "Winternight Stories"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     2,
+     "e7af31ff-fa1b-4225-b3bc-fde80ac72d0a",
+     "Frostcliff Siege"
+    ],
+    [
+     2,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     2,
+     "b2f3c27e-b646-4449-901a-8b809cdfa84e",
+     "Get Out"
+    ],
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ],
+    [
+     1,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     1,
+     "a93a8edf-2879-4cae-b3b9-b46298270823",
+     "Hydro-Man, Fluid Felon"
+    ],
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     1,
+     "5020628c-5e47-4a83-89c3-7bf5726e69ad",
+     "Ruinous Rampage"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=77460&d=788099&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "jean-emmanuel-depraz"
+  },
+  {
+   "player": "Arne Huschenbeth",
+   "placing": 7,
+   "archetype": "Temur Otters",
+   "format": "Standard",
+   "title": "World Championship 2025 @ Seattle: Temur Otters",
+   "main": [
+    [
+     1,
+     "201b8936-18f4-4881-a1d4-c308cf3832bf",
+     "The Legend of Kuruk // Avatar Kuruk"
+    ],
+    [
+     1,
+     "ec7d550b-9e13-4249-89c7-6ad43f71ea11",
+     "Analyze the Pollen"
+    ],
+    [
+     2,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     3,
+     "5f4d0c87-7d59-41d5-9910-86765a0c144b",
+     "Song of Totentanz"
+    ],
+    [
+     3,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     4,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     4,
+     "c61374e5-a7f6-455e-a40b-a481751b536b",
+     "Bushwhack"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     2,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     4,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     4,
+     "3577c47e-76d3-4659-b922-31c4b74be3a0",
+     "Enduring Vitality"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     2,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     2,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "be922360-ee9f-4cfb-bf10-d481c5de5cb1",
+     "The Unagi of Kyoshi Island"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "106e9c0d-67a2-4db7-97d9-03e1ea1b40b5",
+     "Cryogen Relic"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "201b8936-18f4-4881-a1d4-c308cf3832bf",
+     "The Legend of Kuruk // Avatar Kuruk"
+    ],
+    [
+     1,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=77460&d=788102&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "arne-huschenbeth"
+  },
+  {
+   "player": "Ken Yukuhiro",
+   "placing": 8,
+   "archetype": "Superior Reanimator",
+   "format": "Standard",
+   "title": "World Championship 2025 @ Seattle: Superior Reanimator",
+   "main": [
+    [
+     4,
+     "0fb9a8a2-4331-4259-9460-a37397554962",
+     "Bringer of the Last Gift"
+    ],
+    [
+     4,
+     "ad50214c-4d0e-4f95-9098-fd7d64dbf7f4",
+     "Broodspinner"
+    ],
+    [
+     4,
+     "300fd0a2-23e6-4da9-bfaa-ad626097d5b5",
+     "Oblivious Bookworm"
+    ],
+    [
+     4,
+     "652e87af-7cf0-407f-9fb7-1a630fb8dd47",
+     "Overlord of the Balemurk"
+    ],
+    [
+     4,
+     "636cc915-9d1b-4ffe-9e74-795b78663911",
+     "Superior Spider-Man"
+    ],
+    [
+     3,
+     "9ae13026-960a-4d31-b775-d47209a1e313",
+     "Ardyn, the Usurper"
+    ],
+    [
+     2,
+     "a0d3bb63-2977-41b2-bcc3-2488e6696cb8",
+     "Harvester of Misery"
+    ],
+    [
+     1,
+     "f8e17f4f-080d-4bba-bd05-ca27e94ccecc",
+     "Terror of the Peaks"
+    ],
+    [
+     4,
+     "776341cb-d2ec-423f-9250-92dc8bd8d503",
+     "Bitter Triumph"
+    ],
+    [
+     3,
+     "ec7d550b-9e13-4249-89c7-6ad43f71ea11",
+     "Analyze the Pollen"
+    ],
+    [
+     4,
+     "5f694917-f434-4459-bc86-caf9ac1c80e7",
+     "Awaken the Honored Dead"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     3,
+     "66fa2326-1b5d-41fb-b919-83bf9f383577",
+     "Blooming Marsh"
+    ],
+    [
+     3,
+     "c6e0574c-3e2b-4c40-b17a-05bce3d49309",
+     "Wastewood Verge"
+    ],
+    [
+     3,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     2,
+     "840119bf-e60f-4ff7-9c9b-d420d09df545",
+     "Underground Mortuary"
+    ],
+    [
+     2,
+     "c52eaa87-9251-4a47-83fd-04e582ade612",
+     "Willowrush Verge"
+    ],
+    [
+     1,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     1,
+     "ca4b6689-04ee-4227-9bdc-cb5a9590c745",
+     "Hedge Maze"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "08d80efc-9542-4ba2-824c-c8615d8d07f2",
+     "Undercity Sewers"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     4,
+     "121bd1af-da21-4937-a911-377c5b430796",
+     "Intimidation Tactics"
+    ],
+    [
+     3,
+     "e46f6644-6bf1-47b1-817c-906bd3eca99f",
+     "Deep-Cavern Bat"
+    ],
+    [
+     2,
+     "df9409e6-bd6d-4b5b-b807-fcf347ee940a",
+     "Glarb, Calamity's Augur"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "ec74ae5d-1284-443c-9842-18954f8cf5a8",
+     "Disruptive Stormbrood // Petty Revenge"
+    ],
+    [
+     1,
+     "378a6203-0d47-4165-bdc2-43dfdfb4d15d",
+     "Urgent Necropsy"
+    ],
+    [
+     1,
+     "48a1d55e-0b71-4724-ab2a-6d2c87e86b5b",
+     "Webstrike Elite"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=77460&d=788103&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "ken-yukuhiro"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

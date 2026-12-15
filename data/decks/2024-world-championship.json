@@ -1,0 +1,1345 @@
+{
+ "event_id": "2024-world-championship",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Javier Domínguez",
+   "archetype": "Dimir Demons"
+  },
+  {
+   "place": 2,
+   "player": "Márcio Carvalho",
+   "archetype": "Golgari Midrange"
+  },
+  {
+   "place": 3,
+   "player": "Seth Manfield",
+   "archetype": "Golgari Ramp"
+  },
+  {
+   "place": 4,
+   "player": "Quinn Tonole",
+   "archetype": "Mono-Red Aggro"
+  },
+  {
+   "place": 5,
+   "player": "Ha Pham",
+   "archetype": "Dimir Demons"
+  },
+  {
+   "place": 6,
+   "player": "Yoshihiko Ikawa",
+   "archetype": "Dimir Midrange"
+  },
+  {
+   "place": 7,
+   "player": "Kai Budde",
+   "archetype": "Gruul Prowess"
+  },
+  {
+   "place": 8,
+   "player": "Max Rappaport",
+   "archetype": "Dimir Demons"
+  }
+ ],
+ "decks": [
+  {
+   "player": "Javier Domínguez",
+   "placing": 1,
+   "archetype": "Dimir Control",
+   "format": "Standard",
+   "title": "2024 World Championship: Dimir Control",
+   "main": [
+    [
+     1,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     2,
+     "f9bf996e-ae14-40a3-a8d8-f5725ddaa270",
+     "Spell Stutter"
+    ],
+    [
+     2,
+     "2038138e-2e52-41e4-90fc-443fa054c5c0",
+     "Shoot the Sheriff"
+    ],
+    [
+     2,
+     "03dafab4-841f-41cb-8f2e-8188f5177837",
+     "Jace, the Perfected Mind"
+    ],
+    [
+     3,
+     "402c3afe-7041-41a3-8fcd-64a060c12d4a",
+     "Anoint with Affliction"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "bd388ad9-a47b-4b0b-b94a-8e4343cd3de5",
+     "Unholy Annex // Ritual Chamber"
+    ],
+    [
+     4,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     2,
+     "ad0db433-a406-4ef0-8ffa-416af610c4e7",
+     "Doomsday Excruciator"
+    ],
+    [
+     2,
+     "165bdc68-1da0-47db-a069-978fc4c04b3f",
+     "Caustic Bronco"
+    ],
+    [
+     4,
+     "a984db23-40ea-428d-829f-e944267280f8",
+     "Faerie Mastermind"
+    ],
+    [
+     4,
+     "9188031e-1c24-4981-a3d2-461a2bf917b6",
+     "Archfiend of the Dross"
+    ],
+    [
+     1,
+     "08d80efc-9542-4ba2-824c-c8615d8d07f2",
+     "Undercity Sewers"
+    ],
+    [
+     2,
+     "94e8b0a9-44a1-4dce-8d44-78681ae638a1",
+     "Fountainport"
+    ],
+    [
+     3,
+     "a2b48695-f7d7-42ce-a8a0-2a723428542a",
+     "Darkslick Shores"
+    ],
+    [
+     4,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     4,
+     "d71bda4c-3dee-4398-8fd0-f77d8743b887",
+     "Gloomlake Verge"
+    ],
+    [
+     4,
+     "df20f85b-5f81-4ee4-8487-55d90109ac36",
+     "Restless Reef"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     1,
+     "9270eb03-4600-40cc-83a5-ea987d5d4978",
+     "Gix's Command"
+    ],
+    [
+     1,
+     "5b194438-6946-45dd-8d77-c9de8c115d09",
+     "Outrageous Robbery"
+    ],
+    [
+     1,
+     "04e2afbe-0c08-42bc-93e6-662066a958bf",
+     "Deadly Cover-Up"
+    ],
+    [
+     1,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     1,
+     "ffce81c5-1b58-4882-a4e7-6f8d7cb170de",
+     "Withering Torment"
+    ],
+    [
+     2,
+     "8c308ebf-df5e-4f47-9b97-5c31944fe91c",
+     "Dreams of Steel and Oil"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     1,
+     "03dafab4-841f-41cb-8f2e-8188f5177837",
+     "Jace, the Perfected Mind"
+    ],
+    [
+     1,
+     "402c3afe-7041-41a3-8fcd-64a060c12d4a",
+     "Anoint with Affliction"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=60938&d=658078&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "javier-dominguez"
+  },
+  {
+   "player": "Márcio Carvalho",
+   "placing": 2,
+   "archetype": "Golgari Aggro",
+   "format": "Standard",
+   "title": "2024 World Championship: Golgari Aggro",
+   "main": [
+    [
+     4,
+     "9188031e-1c24-4981-a3d2-461a2bf917b6",
+     "Archfiend of the Dross"
+    ],
+    [
+     4,
+     "165bdc68-1da0-47db-a069-978fc4c04b3f",
+     "Caustic Bronco"
+    ],
+    [
+     2,
+     "8859a692-d107-4de2-9110-4681fc2761c7",
+     "Glissa Sunslayer"
+    ],
+    [
+     4,
+     "5783facf-d26e-4aae-a753-b9dc553361c1",
+     "Mosswood Dreadknight // Dread Whispers"
+    ],
+    [
+     1,
+     "a5bbfe32-2fb9-48a0-bc8a-e9899aac1fda",
+     "Sentinel of the Nameless City"
+    ],
+    [
+     2,
+     "e87a4461-f3d1-443f-ad4c-dba91a993809",
+     "Tranquil Frillback"
+    ],
+    [
+     3,
+     "402c3afe-7041-41a3-8fcd-64a060c12d4a",
+     "Anoint with Affliction"
+    ],
+    [
+     3,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     4,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     1,
+     "8c308ebf-df5e-4f47-9b97-5c31944fe91c",
+     "Dreams of Steel and Oil"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     3,
+     "bd388ad9-a47b-4b0b-b94a-8e4343cd3de5",
+     "Unholy Annex // Ritual Chamber"
+    ],
+    [
+     4,
+     "66fa2326-1b5d-41fb-b919-83bf9f383577",
+     "Blooming Marsh"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "94e8b0a9-44a1-4dce-8d44-78681ae638a1",
+     "Fountainport"
+    ],
+    [
+     4,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     4,
+     "7e16595f-bdeb-422e-b99a-bfc0ed52e9f8",
+     "Restless Cottage"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "840119bf-e60f-4ff7-9c9b-d420d09df545",
+     "Underground Mortuary"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e87a4461-f3d1-443f-ad4c-dba91a993809",
+     "Tranquil Frillback"
+    ],
+    [
+     1,
+     "8c308ebf-df5e-4f47-9b97-5c31944fe91c",
+     "Dreams of Steel and Oil"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "158aaeab-1646-4160-9615-bc8747620a03",
+     "Choking Miasma"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     1,
+     "9270eb03-4600-40cc-83a5-ea987d5d4978",
+     "Gix's Command"
+    ],
+    [
+     1,
+     "a0d3bb63-2977-41b2-bcc3-2488e6696cb8",
+     "Harvester of Misery"
+    ],
+    [
+     2,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     2,
+     "9c8845d6-fa65-4731-b348-dc724fc2d285",
+     "Nissa, Ascended Animist"
+    ],
+    [
+     2,
+     "610af0f7-b5e3-43fb-9d02-7c59bd99034c",
+     "Tear Asunder"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=60938&d=658057&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "marcio-carvalho"
+  },
+  {
+   "player": "Seth Manfield",
+   "placing": 3,
+   "archetype": "Golgari Control",
+   "format": "Standard",
+   "title": "2024 World Championship: Golgari Control",
+   "main": [
+    [
+     2,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     4,
+     "4669e8c7-fc37-4b97-9cb7-8d29b43d9176",
+     "Overlord of the Hauntwoods"
+    ],
+    [
+     3,
+     "8859a692-d107-4de2-9110-4681fc2761c7",
+     "Glissa Sunslayer"
+    ],
+    [
+     1,
+     "a0d3bb63-2977-41b2-bcc3-2488e6696cb8",
+     "Harvester of Misery"
+    ],
+    [
+     1,
+     "5b194438-6946-45dd-8d77-c9de8c115d09",
+     "Outrageous Robbery"
+    ],
+    [
+     2,
+     "610af0f7-b5e3-43fb-9d02-7c59bd99034c",
+     "Tear Asunder"
+    ],
+    [
+     2,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     3,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     3,
+     "402c3afe-7041-41a3-8fcd-64a060c12d4a",
+     "Anoint with Affliction"
+    ],
+    [
+     2,
+     "fae36da0-bf9c-484f-b2fe-dd8ab2effc5c",
+     "Virtue of Persistence // Locthwain Scorn"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "9270eb03-4600-40cc-83a5-ea987d5d4978",
+     "Gix's Command"
+    ],
+    [
+     2,
+     "04e2afbe-0c08-42bc-93e6-662066a958bf",
+     "Deadly Cover-Up"
+    ],
+    [
+     1,
+     "91740570-1a97-4513-8af9-b32c363daf15",
+     "Pillage the Bog"
+    ],
+    [
+     4,
+     "050f5733-7c0b-4991-9a6c-7ea12ccf0ca9",
+     "Up the Beanstalk"
+    ],
+    [
+     4,
+     "7e16595f-bdeb-422e-b99a-bfc0ed52e9f8",
+     "Restless Cottage"
+    ],
+    [
+     2,
+     "840119bf-e60f-4ff7-9c9b-d420d09df545",
+     "Underground Mortuary"
+    ],
+    [
+     4,
+     "66fa2326-1b5d-41fb-b919-83bf9f383577",
+     "Blooming Marsh"
+    ],
+    [
+     2,
+     "93953926-a644-49bb-9b5a-4c8f19114c7e",
+     "Demolition Field"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "94e8b0a9-44a1-4dce-8d44-78681ae638a1",
+     "Fountainport"
+    ],
+    [
+     3,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     1,
+     "508189e1-9cef-4f9c-8ff1-078c99a0f603",
+     "Sunken Citadel"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "5b194438-6946-45dd-8d77-c9de8c115d09",
+     "Outrageous Robbery"
+    ],
+    [
+     1,
+     "610af0f7-b5e3-43fb-9d02-7c59bd99034c",
+     "Tear Asunder"
+    ],
+    [
+     2,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "9c8845d6-fa65-4731-b348-dc724fc2d285",
+     "Nissa, Ascended Animist"
+    ],
+    [
+     1,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     1,
+     "e46f6644-6bf1-47b1-817c-906bd3eca99f",
+     "Deep-Cavern Bat"
+    ],
+    [
+     1,
+     "7a0bc265-6b40-48d6-a588-c9624df7d1bc",
+     "Cruelclaw's Heist"
+    ],
+    [
+     1,
+     "835c195a-8c35-4076-896d-8d2972cac270",
+     "The End"
+    ],
+    [
+     2,
+     "fcdfe9d5-2743-4d3e-ab57-bf0f96beaa15",
+     "Aclazotz, Deepest Betrayal // Temple of the Dead"
+    ],
+    [
+     1,
+     "e87a4461-f3d1-443f-ad4c-dba91a993809",
+     "Tranquil Frillback"
+    ],
+    [
+     1,
+     "ebbd5b9c-07ff-4b42-81c2-ba09539f3a42",
+     "Breach the Multiverse"
+    ],
+    [
+     1,
+     "9609cd5c-b537-4cb2-9dde-4b12795531f7",
+     "Blot Out"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=60938&d=658059&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "control",
+   "family_source": "keyword",
+   "player_id": "seth-manfield"
+  },
+  {
+   "player": "Quinn Tonole",
+   "placing": 4,
+   "archetype": "Red Deck Wins",
+   "format": "Standard",
+   "title": "2024 World Championship: Red Deck Wins",
+   "main": [
+    [
+     4,
+     "dafd2713-d1bc-474b-b390-d2ff20b5375e",
+     "Monastery Swiftspear"
+    ],
+    [
+     4,
+     "fcb7c93c-46ab-49b5-a6e0-35d73f3be8f0",
+     "Screaming Nemesis"
+    ],
+    [
+     4,
+     "b254ca74-2a96-4590-91bc-650f407daf5d",
+     "Manifold Mouse"
+    ],
+    [
+     4,
+     "5b4b21ed-c24e-4038-83fb-bd7f3c3426cd",
+     "Emberheart Challenger"
+    ],
+    [
+     4,
+     "49e1e202-37bf-46ed-93d1-1adb13726039",
+     "Heartfire Hero"
+    ],
+    [
+     4,
+     "031cfc7d-8bda-454b-b88a-15d3f5fe47e2",
+     "Hired Claw"
+    ],
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     3,
+     "f46befcb-6a7f-4f5e-8634-393cbf4b3308",
+     "Witchstalker Frenzy"
+    ],
+    [
+     4,
+     "646a2371-54c0-4492-ac2f-20f109d6108c",
+     "Monstrous Rage"
+    ],
+    [
+     4,
+     "f34b9bc4-7bfe-47fd-ba23-4eeeb46026eb",
+     "Lightning Strike"
+    ],
+    [
+     17,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "7e103748-3f76-42ce-a063-d0256b2dce2b",
+     "Rockface Village"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "f46befcb-6a7f-4f5e-8634-393cbf4b3308",
+     "Witchstalker Frenzy"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     1,
+     "57fe941c-a830-4570-afe2-18f93c7a7b84",
+     "Obliterating Bolt"
+    ],
+    [
+     3,
+     "5e414dc2-d0ff-43e5-9aa2-cd9d96de6d89",
+     "Lithomantic Barrage"
+    ],
+    [
+     4,
+     "7c4b2203-a937-4d91-8e39-2283fe686b45",
+     "Urabrask's Forge"
+    ],
+    [
+     2,
+     "a5ae75de-0dff-44bf-9dc6-5895ab3ae731",
+     "Twisted Fealty"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=60938&d=658056&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "quinn-tonole"
+  },
+  {
+   "player": "Ha Pham",
+   "placing": 5,
+   "archetype": "Dimir Midrange",
+   "format": "Standard",
+   "title": "2024 World Championship: Dimir Midrange",
+   "main": [
+    [
+     1,
+     "0dfe6ec6-a0df-41c8-90dd-1ddf0417700a",
+     "Rush of Dread"
+    ],
+    [
+     1,
+     "c9d8c983-2845-42e6-b6b8-bf7cf2729b23",
+     "Shore Up"
+    ],
+    [
+     2,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     3,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     3,
+     "402c3afe-7041-41a3-8fcd-64a060c12d4a",
+     "Anoint with Affliction"
+    ],
+    [
+     4,
+     "bd388ad9-a47b-4b0b-b94a-8e4343cd3de5",
+     "Unholy Annex // Ritual Chamber"
+    ],
+    [
+     2,
+     "9188031e-1c24-4981-a3d2-461a2bf917b6",
+     "Archfiend of the Dross"
+    ],
+    [
+     4,
+     "e46f6644-6bf1-47b1-817c-906bd3eca99f",
+     "Deep-Cavern Bat"
+    ],
+    [
+     4,
+     "a984db23-40ea-428d-829f-e944267280f8",
+     "Faerie Mastermind"
+    ],
+    [
+     4,
+     "6662968e-ca9e-454c-be44-24ad10e43d3e",
+     "Unstoppable Slasher"
+    ],
+    [
+     4,
+     "469956a2-7cd4-4695-b8f4-c841526f160d",
+     "Bloodletter of Aclazotz"
+    ],
+    [
+     1,
+     "0056fc91-4398-471c-b561-7ff99750ac8a",
+     "Escape Tunnel"
+    ],
+    [
+     3,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     4,
+     "a2b48695-f7d7-42ce-a8a0-2a723428542a",
+     "Darkslick Shores"
+    ],
+    [
+     4,
+     "d71bda4c-3dee-4398-8fd0-f77d8743b887",
+     "Gloomlake Verge"
+    ],
+    [
+     4,
+     "08d80efc-9542-4ba2-824c-c8615d8d07f2",
+     "Undercity Sewers"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     2,
+     "8cb36a67-9206-4665-a03f-64f52ba559c4",
+     "Into the Flood Maw"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "5beb8d6e-d3c1-46a5-8516-d6bf66413cff",
+     "Malicious Eclipse"
+    ],
+    [
+     1,
+     "8c308ebf-df5e-4f47-9b97-5c31944fe91c",
+     "Dreams of Steel and Oil"
+    ],
+    [
+     2,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     1,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=60938&d=658067&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "midrange",
+   "family_source": "keyword",
+   "player_id": "ha-pham"
+  },
+  {
+   "player": "Yoshihiko Ikawa",
+   "placing": 6,
+   "archetype": "Gruul Aggro",
+   "format": "Standard",
+   "title": "2024 World Championship: Gruul Aggro",
+   "main": [
+    [
+     4,
+     "49e1e202-37bf-46ed-93d1-1adb13726039",
+     "Heartfire Hero"
+    ],
+    [
+     4,
+     "dafd2713-d1bc-474b-b390-d2ff20b5375e",
+     "Monastery Swiftspear"
+    ],
+    [
+     4,
+     "5b4b21ed-c24e-4038-83fb-bd7f3c3426cd",
+     "Emberheart Challenger"
+    ],
+    [
+     4,
+     "b254ca74-2a96-4590-91bc-650f407daf5d",
+     "Manifold Mouse"
+    ],
+    [
+     2,
+     "555df32f-f8e9-49af-bc4a-1194ea325a97",
+     "Questing Druid // Seek the Beast"
+    ],
+    [
+     4,
+     "74c7a029-59aa-4511-8e4c-f8f167cda4e2",
+     "Slickshot Show-Off"
+    ],
+    [
+     2,
+     "19b5c94b-b4fa-41a9-b649-51c4e6f03602",
+     "Might of the Meek"
+    ],
+    [
+     4,
+     "646a2371-54c0-4492-ac2f-20f109d6108c",
+     "Monstrous Rage"
+    ],
+    [
+     4,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     2,
+     "1e6a24be-8281-41c1-a5ba-b68f0ef1d7b8",
+     "Snakeskin Veil"
+    ],
+    [
+     2,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     1,
+     "e13113ba-1923-493c-a48d-ca320b7adbde",
+     "Scorching Shot"
+    ],
+    [
+     3,
+     "915b75d1-b5e3-4aca-a54c-beaccef0a2e4",
+     "Innkeeper's Talent"
+    ],
+    [
+     4,
+     "a05f641c-15c9-43dc-ae0d-1ea372fd33d5",
+     "Copperline Gorge"
+    ],
+    [
+     4,
+     "bd912666-f37f-4767-af6f-9e6d0fcccacf",
+     "Karplusan Forest"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "4c0f4a63-586a-4dde-9621-b0dd9118b2e5",
+     "Restless Ridgeline"
+    ],
+    [
+     2,
+     "7e103748-3f76-42ce-a063-d0256b2dce2b",
+     "Rockface Village"
+    ],
+    [
+     4,
+     "e861bc08-4f0b-4d22-9b85-9d20227fd5b4",
+     "Thornspire Verge"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "555df32f-f8e9-49af-bc4a-1194ea325a97",
+     "Questing Druid // Seek the Beast"
+    ],
+    [
+     1,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     2,
+     "e13113ba-1923-493c-a48d-ca320b7adbde",
+     "Scorching Shot"
+    ],
+    [
+     3,
+     "57fe941c-a830-4570-afe2-18f93c7a7b84",
+     "Obliterating Bolt"
+    ],
+    [
+     4,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     4,
+     "7c4b2203-a937-4d91-8e39-2283fe686b45",
+     "Urabrask's Forge"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=60938&d=658083&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "yoshihiko-ikawa"
+  },
+  {
+   "player": "Kai Budde",
+   "placing": 7,
+   "archetype": "Dimir Aggro",
+   "format": "Standard",
+   "title": "2024 World Championship: Dimir Aggro",
+   "main": [
+    [
+     4,
+     "e46f6644-6bf1-47b1-817c-906bd3eca99f",
+     "Deep-Cavern Bat"
+    ],
+    [
+     4,
+     "9d2460c3-8eeb-4f35-b6f6-748c478664c7",
+     "Enduring Curiosity"
+    ],
+    [
+     4,
+     "4ec9d9eb-14e2-47ea-88a2-d2394e363784",
+     "Spyglass Siren"
+    ],
+    [
+     4,
+     "a984db23-40ea-428d-829f-e944267280f8",
+     "Faerie Mastermind"
+    ],
+    [
+     3,
+     "6662968e-ca9e-454c-be44-24ad10e43d3e",
+     "Unstoppable Slasher"
+    ],
+    [
+     1,
+     "3d038f7c-95fa-4b71-8f74-b9b4dd45cde0",
+     "Ertai Resurrected"
+    ],
+    [
+     1,
+     "2993dc7d-723d-4a9b-94bd-4bb02a9f7243",
+     "Tishana's Tidebinder"
+    ],
+    [
+     3,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     2,
+     "0db20037-35b3-4b1f-8dd6-3ee797c421ca",
+     "Phantom Interference"
+    ],
+    [
+     4,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     1,
+     "402c3afe-7041-41a3-8fcd-64a060c12d4a",
+     "Anoint with Affliction"
+    ],
+    [
+     2,
+     "282dfeaa-6243-4f92-838a-5cb54fa85184",
+     "Three Steps Ahead"
+    ],
+    [
+     2,
+     "fa43077b-5d8b-4fb1-8dda-2a9185e6715e",
+     "Kaito, Bane of Nightmares"
+    ],
+    [
+     5,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "df20f85b-5f81-4ee4-8487-55d90109ac36",
+     "Restless Reef"
+    ],
+    [
+     4,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     4,
+     "d71bda4c-3dee-4398-8fd0-f77d8743b887",
+     "Gloomlake Verge"
+    ],
+    [
+     2,
+     "94e8b0a9-44a1-4dce-8d44-78681ae638a1",
+     "Fountainport"
+    ],
+    [
+     4,
+     "a2b48695-f7d7-42ce-a8a0-2a723428542a",
+     "Darkslick Shores"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "2993dc7d-723d-4a9b-94bd-4bb02a9f7243",
+     "Tishana's Tidebinder"
+    ],
+    [
+     1,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     1,
+     "402c3afe-7041-41a3-8fcd-64a060c12d4a",
+     "Anoint with Affliction"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "9270eb03-4600-40cc-83a5-ea987d5d4978",
+     "Gix's Command"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     1,
+     "9609cd5c-b537-4cb2-9dde-4b12795531f7",
+     "Blot Out"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=60938&d=658090&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "kai-budde"
+  },
+  {
+   "player": "Max Rappaport",
+   "placing": 8,
+   "archetype": "Dimir Aggro",
+   "format": "Standard",
+   "title": "2024 World Championship: Dimir Aggro",
+   "main": [
+    [
+     1,
+     "776341cb-d2ec-423f-9250-92dc8bd8d503",
+     "Bitter Triumph"
+    ],
+    [
+     2,
+     "fa43077b-5d8b-4fb1-8dda-2a9185e6715e",
+     "Kaito, Bane of Nightmares"
+    ],
+    [
+     2,
+     "282dfeaa-6243-4f92-838a-5cb54fa85184",
+     "Three Steps Ahead"
+    ],
+    [
+     2,
+     "0db20037-35b3-4b1f-8dd6-3ee797c421ca",
+     "Phantom Interference"
+    ],
+    [
+     3,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     3,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     1,
+     "9d2460c3-8eeb-4f35-b6f6-748c478664c7",
+     "Enduring Curiosity"
+    ],
+    [
+     2,
+     "928d977e-cff0-4e0e-83bb-16d73a754f35",
+     "Gix, Yawgmoth Praetor"
+    ],
+    [
+     2,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     2,
+     "3d038f7c-95fa-4b71-8f74-b9b4dd45cde0",
+     "Ertai Resurrected"
+    ],
+    [
+     3,
+     "74947e47-c4ff-4f47-9845-befa7403cbde",
+     "Preacher of the Schism"
+    ],
+    [
+     4,
+     "a984db23-40ea-428d-829f-e944267280f8",
+     "Faerie Mastermind"
+    ],
+    [
+     4,
+     "e46f6644-6bf1-47b1-817c-906bd3eca99f",
+     "Deep-Cavern Bat"
+    ],
+    [
+     4,
+     "4ec9d9eb-14e2-47ea-88a2-d2394e363784",
+     "Spyglass Siren"
+    ],
+    [
+     2,
+     "5502741a-e3b9-454e-8121-4360a6db6750",
+     "Mirrex"
+    ],
+    [
+     3,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "df20f85b-5f81-4ee4-8487-55d90109ac36",
+     "Restless Reef"
+    ],
+    [
+     4,
+     "a2b48695-f7d7-42ce-a8a0-2a723428542a",
+     "Darkslick Shores"
+    ],
+    [
+     4,
+     "d71bda4c-3dee-4398-8fd0-f77d8743b887",
+     "Gloomlake Verge"
+    ],
+    [
+     5,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "2993dc7d-723d-4a9b-94bd-4bb02a9f7243",
+     "Tishana's Tidebinder"
+    ],
+    [
+     1,
+     "fcdfe9d5-2743-4d3e-ab57-bf0f96beaa15",
+     "Aclazotz, Deepest Betrayal // Temple of the Dead"
+    ],
+    [
+     1,
+     "9270eb03-4600-40cc-83a5-ea987d5d4978",
+     "Gix's Command"
+    ],
+    [
+     2,
+     "402c3afe-7041-41a3-8fcd-64a060c12d4a",
+     "Anoint with Affliction"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     2,
+     "ffce81c5-1b58-4882-a4e7-6f8d7cb170de",
+     "Withering Torment"
+    ],
+    [
+     2,
+     "5beb8d6e-d3c1-46a5-8516-d6bf66413cff",
+     "Malicious Eclipse"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=60938&d=658073&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "max-rappaport"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

@@ -1,0 +1,1400 @@
+{
+ "event_id": "2022-world-championship",
+ "standings": [
+  {
+   "place": 1,
+   "player": "Nathan Steuer",
+   "archetype": null
+  },
+  {
+   "place": 2,
+   "player": "Eli Kassis",
+   "archetype": null
+  },
+  {
+   "place": 3,
+   "player": "Jakub Tóth",
+   "archetype": null
+  },
+  {
+   "place": 4,
+   "player": "Karl Sarap",
+   "archetype": null
+  }
+ ],
+ "decks": [
+  {
+   "player": "Nathan Steuer",
+   "placing": 1,
+   "archetype": "Grixis Midrange",
+   "format": "Standard",
+   "title": "Magic World Championship XXVIII: Grixis Midrange",
+   "main": [
+    [
+     1,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     2,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     3,
+     "5f12f665-f083-48ae-b61a-541051c996ec",
+     "Make Disappear"
+    ],
+    [
+     3,
+     "94f0a572-e91c-4b56-a5d1-6cbbeabd210d",
+     "Infernal Grasp"
+    ],
+    [
+     4,
+     "f9ee4c80-20fb-4322-be02-1c78d37d7a99",
+     "Invoke Despair"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     3,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     4,
+     "419a8ab2-cff6-4811-a559-8791c9bb3d8e",
+     "Bloodtithe Harvester"
+    ],
+    [
+     4,
+     "bd3cdd9b-aa67-4bf5-80c8-53574d2c221e",
+     "Corpse Appraiser"
+    ],
+    [
+     2,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     4,
+     "8291543f-d086-48aa-b2b7-5481ca8c9198",
+     "Xander's Lounge"
+    ],
+    [
+     4,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     4,
+     "f5c38c01-4a40-469f-91a0-7479daf4e8e7",
+     "Sulfurous Springs"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     4,
+     "5f42b67f-87fd-4f98-a0e8-0c8313f4bbc8",
+     "Shipwreck Marsh"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "21989fad-9672-46d4-b7d5-101906e7aed2",
+     "Rona's Vortex"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "535f405d-94df-4f45-aedc-b331103720b7",
+     "Atsushi, the Blazing Sky"
+    ],
+    [
+     1,
+     "ba48e067-f4d9-45b2-ade1-71cf8cda418c",
+     "Kaito Shizuki"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "94f0a572-e91c-4b56-a5d1-6cbbeabd210d",
+     "Infernal Grasp"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=39128&d=491664&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "midrange",
+   "family_source": "keyword",
+   "player_id": "nathan-steuer"
+  },
+  {
+   "player": "Nathan Steuer",
+   "placing": 1,
+   "archetype": "Rakdos Aggro",
+   "format": "Explorer",
+   "title": "Magic World Championship XXVIII: Rakdos Aggro",
+   "main": [
+    [
+     2,
+     "365548fb-5acc-4a8a-b20b-26d28b7d029f",
+     "Village Rites"
+    ],
+    [
+     3,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "9bb82829-05e8-4cdd-91e4-b837a620bfc8",
+     "Claim the Firstborn"
+    ],
+    [
+     4,
+     "457af74a-02b3-4659-846d-63e482667f34",
+     "Deadly Dispute"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     1,
+     "2cb1c213-b3f2-4433-8f89-6a3b4c3d2795",
+     "Kroxa, Titan of Death's Hunger"
+    ],
+    [
+     4,
+     "8ff7c8af-de9a-45f8-a9ba-98209a746891",
+     "Unlucky Witness"
+    ],
+    [
+     4,
+     "419a8ab2-cff6-4811-a559-8791c9bb3d8e",
+     "Bloodtithe Harvester"
+    ],
+    [
+     4,
+     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+     "Mayhem Devil"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     1,
+     "f451b8f0-1ff5-4e8d-9f30-9352d83ed687",
+     "Den of the Bugbear"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     1,
+     "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
+     "Sokenzan, Crucible of Defiance"
+    ],
+    [
+     2,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     4,
+     "e580a229-e800-4746-9d37-c32fcef8de28",
+     "Blightstep Pathway // Searstep Pathway"
+    ],
+    [
+     4,
+     "f5c38c01-4a40-469f-91a0-7479daf4e8e7",
+     "Sulfurous Springs"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "94f0a572-e91c-4b56-a5d1-6cbbeabd210d",
+     "Infernal Grasp"
+    ],
+    [
+     2,
+     "60186579-285b-4034-a782-431f79df5b07",
+     "Go Blank"
+    ],
+    [
+     2,
+     "45f1e957-09f0-4d46-8e32-238f26060a87",
+     "Kolaghan's Command"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "598e3ed2-659f-4400-b41d-3aee8068fba6",
+     "Tenacious Underdog"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "f0587c55-06c1-4930-a62e-668f37464ce9",
+     "Jegantha, the Wellspring"
+    ],
+    [
+     1,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=39129&d=491679&f=EXP",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "nathan-steuer"
+  },
+  {
+   "player": "Eli Kassis",
+   "placing": 2,
+   "archetype": "Esper Raffine",
+   "format": "Standard",
+   "title": "Magic World Championship XXVIII: Esper Raffine",
+   "main": [
+    [
+     1,
+     "a67f78be-8fbe-414a-9574-bb11ac50e1a5",
+     "Anointed Peacekeeper"
+    ],
+    [
+     2,
+     "3d038f7c-95fa-4b71-8f74-b9b4dd45cde0",
+     "Ertai Resurrected"
+    ],
+    [
+     2,
+     "598e3ed2-659f-4400-b41d-3aee8068fba6",
+     "Tenacious Underdog"
+    ],
+    [
+     2,
+     "f6f684f6-0c8a-4676-ba4e-d3e064293128",
+     "Ludevic, Necrogenius // Olag, Ludevic's Hubris"
+    ],
+    [
+     3,
+     "697ac261-263b-4879-bf45-6d10d23312ae",
+     "Ao, the Dawn Sky"
+    ],
+    [
+     3,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     4,
+     "45802eb2-6848-416c-95e0-c1c1ea0620d0",
+     "Dennick, Pious Apprentice // Dennick, Pious Apparition"
+    ],
+    [
+     4,
+     "9307f7e9-bcd9-41f9-88f8-0fb9700a6b12",
+     "Raffine, Scheming Seer"
+    ],
+    [
+     1,
+     "5f12f665-f083-48ae-b61a-541051c996ec",
+     "Make Disappear"
+    ],
+    [
+     1,
+     "713f16db-95ec-479e-a48c-7a69f7668d7f",
+     "Void Rend"
+    ],
+    [
+     2,
+     "b75e667a-1ceb-445a-acf4-ae1fd2dae9e7",
+     "Destroy Evil"
+    ],
+    [
+     3,
+     "94f0a572-e91c-4b56-a5d1-6cbbeabd210d",
+     "Infernal Grasp"
+    ],
+    [
+     3,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ],
+    [
+     3,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     1,
+     "f0ec8681-da50-466b-8cdd-1dc710deccd9",
+     "Deserted Beach"
+    ],
+    [
+     3,
+     "d5ad26cc-2bdb-46b7-b8bf-dd099d5fa09b",
+     "Adarkar Wastes"
+    ],
+    [
+     3,
+     "9c58d241-4d9f-4b46-b8ee-f4587f9acfd6",
+     "Plaza of Heroes"
+    ],
+    [
+     3,
+     "33de01e9-ce5a-42d4-afcb-343cd54a6d80",
+     "Caves of Koilos"
+    ],
+    [
+     4,
+     "c854ecb0-cc60-4c48-a9aa-7f2348a7a8c6",
+     "Shattered Sanctum"
+    ],
+    [
+     4,
+     "5f42b67f-87fd-4f98-a0e8-0c8313f4bbc8",
+     "Shipwreck Marsh"
+    ],
+    [
+     4,
+     "6e9ef5ef-6aed-4d3e-a59b-9e3dc8740b1b",
+     "Raffine's Tower"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "5f12f665-f083-48ae-b61a-541051c996ec",
+     "Make Disappear"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "713bcfb6-e5ea-411e-b4b3-52e5eed5cdf1",
+     "Sanctuary Warden"
+    ],
+    [
+     2,
+     "4a83c2fa-f2d2-4b86-8407-4269f127936d",
+     "Depopulate"
+    ],
+    [
+     2,
+     "4eb813fd-2d5a-4b02-8193-662681ef4e7d",
+     "Farewell"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "ba48e067-f4d9-45b2-ade1-71cf8cda418c",
+     "Kaito Shizuki"
+    ],
+    [
+     4,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=39128&d=491651&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "eli-kassis"
+  },
+  {
+   "player": "Eli Kassis",
+   "placing": 2,
+   "archetype": "Mono Blue Aggro",
+   "format": "Explorer",
+   "title": "Magic World Championship XXVIII: Mono Blue Aggro",
+   "main": [
+    [
+     1,
+     "0de4171e-5908-408e-9852-25f148d0fb47",
+     "Spectral Adversary"
+    ],
+    [
+     1,
+     "14fe4531-96cd-415b-aa4a-b41fd271d902",
+     "Cemetery Illuminator"
+    ],
+    [
+     1,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     1,
+     "7a1e4880-9abb-4018-84bd-91b5ec702c51",
+     "Shacklegeist"
+    ],
+    [
+     4,
+     "a8fdbcdf-479d-4582-9ad5-9fbd4c740c29",
+     "Spectral Sailor"
+    ],
+    [
+     4,
+     "784c039d-a9b2-4b22-a937-c8f7b475e96a",
+     "Ascendant Spirit"
+    ],
+    [
+     4,
+     "ee2ca311-7639-436d-8ecb-d2aad075f25f",
+     "Rattlechains"
+    ],
+    [
+     4,
+     "9c5f4d02-eedb-4c6c-9f13-1b7a45382483",
+     "Supreme Phantom"
+    ],
+    [
+     4,
+     "1803850e-9499-4bf7-a4d9-6bf655cbe87d",
+     "Mausoleum Wanderer"
+    ],
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     4,
+     "d799a2c4-628a-45da-b9ca-0337c46e3e14",
+     "Lofty Denial"
+    ],
+    [
+     4,
+     "45f159dc-a5f9-4335-896b-ad544c303801",
+     "Geistlight Snare"
+    ],
+    [
+     1,
+     "fbfd7f38-be9a-49bf-8769-79e1e7e8dfdc",
+     "Combat Research"
+    ],
+    [
+     4,
+     "22a23706-a5fe-46f3-b845-6f58d558c723",
+     "Curious Obsession"
+    ],
+    [
+     2,
+     "f74107d5-fb4a-464b-9251-42b84d91775d",
+     "Faceless Haven"
+    ],
+    [
+     19,
+     "5b2460a5-6ae5-4cad-ba94-1a9e98e6e4c0",
+     "Snow-Covered Island"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     1,
+     "a5f5e71e-83a7-468d-829a-6392b764c76e",
+     "Witness Protection"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "200bbf1d-835d-4d61-a6ab-a0b2abfbed79",
+     "Cobbled Lancer"
+    ],
+    [
+     2,
+     "82506e51-3fe1-446f-83c9-69e67583cefc",
+     "Slip Out the Back"
+    ],
+    [
+     4,
+     "49a5c149-5067-4840-8385-c2989d7e5a34",
+     "Leyline of Combustion"
+    ],
+    [
+     4,
+     "e9117015-1050-44dd-a46b-e7ffe2085fae",
+     "Ledger Shredder"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=39129&d=491692&f=EXP",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "eli-kassis"
+  },
+  {
+   "player": "Jakub Tóth",
+   "placing": 3,
+   "archetype": "Esper Raffine",
+   "format": "Standard",
+   "title": "Magic World Championship XXVIII: Esper Raffine",
+   "main": [
+    [
+     1,
+     "5f12f665-f083-48ae-b61a-541051c996ec",
+     "Make Disappear"
+    ],
+    [
+     1,
+     "713f16db-95ec-479e-a48c-7a69f7668d7f",
+     "Void Rend"
+    ],
+    [
+     2,
+     "b75e667a-1ceb-445a-acf4-ae1fd2dae9e7",
+     "Destroy Evil"
+    ],
+    [
+     3,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     3,
+     "94f0a572-e91c-4b56-a5d1-6cbbeabd210d",
+     "Infernal Grasp"
+    ],
+    [
+     4,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ],
+    [
+     1,
+     "a67f78be-8fbe-414a-9574-bb11ac50e1a5",
+     "Anointed Peacekeeper"
+    ],
+    [
+     1,
+     "3d038f7c-95fa-4b71-8f74-b9b4dd45cde0",
+     "Ertai Resurrected"
+    ],
+    [
+     2,
+     "f6f684f6-0c8a-4676-ba4e-d3e064293128",
+     "Ludevic, Necrogenius // Olag, Ludevic's Hubris"
+    ],
+    [
+     3,
+     "697ac261-263b-4879-bf45-6d10d23312ae",
+     "Ao, the Dawn Sky"
+    ],
+    [
+     3,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     3,
+     "598e3ed2-659f-4400-b41d-3aee8068fba6",
+     "Tenacious Underdog"
+    ],
+    [
+     3,
+     "45802eb2-6848-416c-95e0-c1c1ea0620d0",
+     "Dennick, Pious Apprentice // Dennick, Pious Apparition"
+    ],
+    [
+     4,
+     "9307f7e9-bcd9-41f9-88f8-0fb9700a6b12",
+     "Raffine, Scheming Seer"
+    ],
+    [
+     1,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     1,
+     "f0ec8681-da50-466b-8cdd-1dc710deccd9",
+     "Deserted Beach"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     3,
+     "9c58d241-4d9f-4b46-b8ee-f4587f9acfd6",
+     "Plaza of Heroes"
+    ],
+    [
+     3,
+     "d5ad26cc-2bdb-46b7-b8bf-dd099d5fa09b",
+     "Adarkar Wastes"
+    ],
+    [
+     3,
+     "33de01e9-ce5a-42d4-afcb-343cd54a6d80",
+     "Caves of Koilos"
+    ],
+    [
+     4,
+     "c854ecb0-cc60-4c48-a9aa-7f2348a7a8c6",
+     "Shattered Sanctum"
+    ],
+    [
+     4,
+     "5f42b67f-87fd-4f98-a0e8-0c8313f4bbc8",
+     "Shipwreck Marsh"
+    ],
+    [
+     4,
+     "6e9ef5ef-6aed-4d3e-a59b-9e3dc8740b1b",
+     "Raffine's Tower"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     3,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     2,
+     "4a83c2fa-f2d2-4b86-8407-4269f127936d",
+     "Depopulate"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "4eb813fd-2d5a-4b02-8193-662681ef4e7d",
+     "Farewell"
+    ],
+    [
+     1,
+     "713bcfb6-e5ea-411e-b4b3-52e5eed5cdf1",
+     "Sanctuary Warden"
+    ],
+    [
+     2,
+     "ba48e067-f4d9-45b2-ade1-71cf8cda418c",
+     "Kaito Shizuki"
+    ],
+    [
+     1,
+     "3d038f7c-95fa-4b71-8f74-b9b4dd45cde0",
+     "Ertai Resurrected"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=39128&d=491814&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "jakub-toth"
+  },
+  {
+   "player": "Jakub Tóth",
+   "placing": 3,
+   "archetype": "Mono Blue Aggro",
+   "format": "Explorer",
+   "title": "Magic World Championship XXVIII: Mono Blue Aggro",
+   "main": [
+    [
+     1,
+     "fbfd7f38-be9a-49bf-8769-79e1e7e8dfdc",
+     "Combat Research"
+    ],
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     4,
+     "22a23706-a5fe-46f3-b845-6f58d558c723",
+     "Curious Obsession"
+    ],
+    [
+     4,
+     "d799a2c4-628a-45da-b9ca-0337c46e3e14",
+     "Lofty Denial"
+    ],
+    [
+     4,
+     "45f159dc-a5f9-4335-896b-ad544c303801",
+     "Geistlight Snare"
+    ],
+    [
+     1,
+     "14fe4531-96cd-415b-aa4a-b41fd271d902",
+     "Cemetery Illuminator"
+    ],
+    [
+     1,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     2,
+     "7a1e4880-9abb-4018-84bd-91b5ec702c51",
+     "Shacklegeist"
+    ],
+    [
+     4,
+     "a8fdbcdf-479d-4582-9ad5-9fbd4c740c29",
+     "Spectral Sailor"
+    ],
+    [
+     4,
+     "784c039d-a9b2-4b22-a937-c8f7b475e96a",
+     "Ascendant Spirit"
+    ],
+    [
+     4,
+     "1803850e-9499-4bf7-a4d9-6bf655cbe87d",
+     "Mausoleum Wanderer"
+    ],
+    [
+     4,
+     "9c5f4d02-eedb-4c6c-9f13-1b7a45382483",
+     "Supreme Phantom"
+    ],
+    [
+     4,
+     "ee2ca311-7639-436d-8ecb-d2aad075f25f",
+     "Rattlechains"
+    ],
+    [
+     2,
+     "f74107d5-fb4a-464b-9251-42b84d91775d",
+     "Faceless Haven"
+    ],
+    [
+     19,
+     "5b2460a5-6ae5-4cad-ba94-1a9e98e6e4c0",
+     "Snow-Covered Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "a5f5e71e-83a7-468d-829a-6392b764c76e",
+     "Witness Protection"
+    ],
+    [
+     1,
+     "200bbf1d-835d-4d61-a6ab-a0b2abfbed79",
+     "Cobbled Lancer"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     2,
+     "82506e51-3fe1-446f-83c9-69e67583cefc",
+     "Slip Out the Back"
+    ],
+    [
+     4,
+     "49a5c149-5067-4840-8385-c2989d7e5a34",
+     "Leyline of Combustion"
+    ],
+    [
+     4,
+     "e9117015-1050-44dd-a46b-e7ffe2085fae",
+     "Ledger Shredder"
+    ],
+    [
+     2,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=39129&d=491815&f=EXP",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "jakub-toth"
+  },
+  {
+   "player": "Karl Sarap",
+   "placing": 4,
+   "archetype": "Esper Raffine",
+   "format": "Standard",
+   "title": "Magic World Championship XXVIII: Esper Raffine",
+   "main": [
+    [
+     2,
+     "697ac261-263b-4879-bf45-6d10d23312ae",
+     "Ao, the Dawn Sky"
+    ],
+    [
+     3,
+     "45802eb2-6848-416c-95e0-c1c1ea0620d0",
+     "Dennick, Pious Apprentice // Dennick, Pious Apparition"
+    ],
+    [
+     4,
+     "598e3ed2-659f-4400-b41d-3aee8068fba6",
+     "Tenacious Underdog"
+    ],
+    [
+     4,
+     "9307f7e9-bcd9-41f9-88f8-0fb9700a6b12",
+     "Raffine, Scheming Seer"
+    ],
+    [
+     1,
+     "713f16db-95ec-479e-a48c-7a69f7668d7f",
+     "Void Rend"
+    ],
+    [
+     1,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     2,
+     "94f0a572-e91c-4b56-a5d1-6cbbeabd210d",
+     "Infernal Grasp"
+    ],
+    [
+     3,
+     "b75e667a-1ceb-445a-acf4-ae1fd2dae9e7",
+     "Destroy Evil"
+    ],
+    [
+     3,
+     "aee82122-d13e-4175-b499-9dde718e4da9",
+     "Siphon Insight"
+    ],
+    [
+     4,
+     "5f12f665-f083-48ae-b61a-541051c996ec",
+     "Make Disappear"
+    ],
+    [
+     4,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ],
+    [
+     3,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     1,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "d5ad26cc-2bdb-46b7-b8bf-dd099d5fa09b",
+     "Adarkar Wastes"
+    ],
+    [
+     2,
+     "9c58d241-4d9f-4b46-b8ee-f4587f9acfd6",
+     "Plaza of Heroes"
+    ],
+    [
+     2,
+     "f0ec8681-da50-466b-8cdd-1dc710deccd9",
+     "Deserted Beach"
+    ],
+    [
+     3,
+     "5f42b67f-87fd-4f98-a0e8-0c8313f4bbc8",
+     "Shipwreck Marsh"
+    ],
+    [
+     3,
+     "c854ecb0-cc60-4c48-a9aa-7f2348a7a8c6",
+     "Shattered Sanctum"
+    ],
+    [
+     4,
+     "33de01e9-ce5a-42d4-afcb-343cd54a6d80",
+     "Caves of Koilos"
+    ],
+    [
+     4,
+     "6e9ef5ef-6aed-4d3e-a59b-9e3dc8740b1b",
+     "Raffine's Tower"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "713f16db-95ec-479e-a48c-7a69f7668d7f",
+     "Void Rend"
+    ],
+    [
+     1,
+     "1b30210d-10e9-4703-8967-032063bb4f26",
+     "Cut Down"
+    ],
+    [
+     1,
+     "aee82122-d13e-4175-b499-9dde718e4da9",
+     "Siphon Insight"
+    ],
+    [
+     1,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     1,
+     "4eb813fd-2d5a-4b02-8193-662681ef4e7d",
+     "Farewell"
+    ],
+    [
+     1,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "ba48e067-f4d9-45b2-ade1-71cf8cda418c",
+     "Kaito Shizuki"
+    ],
+    [
+     2,
+     "34f34409-326d-4994-a0ea-1a69aa278f03",
+     "Sheoldred, the Apocalypse"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "21989fad-9672-46d4-b7d5-101906e7aed2",
+     "Rona's Vortex"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=39128&d=491662&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "karl-sarap"
+  },
+  {
+   "player": "Karl Sarap",
+   "placing": 4,
+   "archetype": "Transmogrify",
+   "format": "Explorer",
+   "title": "Magic World Championship XXVIII: Transmogrify",
+   "main": [
+    [
+     1,
+     "1779af8e-38fc-4043-b5fa-ee16a7ea840c",
+     "Voltage Surge"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "8c0b9596-c44f-44fb-89c9-056da0db33d3",
+     "The Akroan War"
+    ],
+    [
+     3,
+     "1ca97394-4e8c-4698-bea1-554f9b10927b",
+     "Lukka, Coppercoat Outcast"
+    ],
+    [
+     3,
+     "5f12f665-f083-48ae-b61a-541051c996ec",
+     "Make Disappear"
+    ],
+    [
+     3,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     4,
+     "8e7b079d-9ede-421c-bd2b-f9a5126a8e6f",
+     "Esika's Chariot"
+    ],
+    [
+     4,
+     "b5e51171-2e36-4b09-b43d-e5d437a19305",
+     "Fire Prophecy"
+    ],
+    [
+     4,
+     "4c1c3a0a-5782-4b7d-8b9c-61eea913166d",
+     "Transmogrify"
+    ],
+    [
+     4,
+     "83959c3d-053c-4d95-a1b0-fe92f2b906db",
+     "Careful Cultivation"
+    ],
+    [
+     4,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     4,
+     "41960d32-ddb5-42be-94b2-3a2e77ca148d",
+     "Omen of the Sea"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     3,
+     "5d8acafe-c13e-43ca-a89e-0cfd12d95662",
+     "Titan of Industry"
+    ],
+    [
+     1,
+     "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
+     "Sokenzan, Crucible of Defiance"
+    ],
+    [
+     1,
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "126e9140-2c05-4c00-8b01-5653456c736a",
+     "Lair of the Hydra"
+    ],
+    [
+     1,
+     "185c70c1-8403-4ae5-b45d-3679d4ee092a",
+     "Rockfall Vale"
+    ],
+    [
+     1,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     3,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     3,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     3,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     4,
+     "6bae00e8-06cf-4ac4-a1cc-757e454109fe",
+     "Ketria Triome"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     4,
+     "727ca426-f4cc-4218-8ae5-8c427af2e816",
+     "Cragcrown Pathway // Timbercrown Pathway"
+    ],
+    [
+     4,
+     "59d22de5-e310-44d7-89cf-ef3529e40cef",
+     "Barkchannel Pathway // Tidechannel Pathway"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     2,
+     "1ef73b3b-ab4a-494b-b969-dcde995cee34",
+     "Soul Sear"
+    ],
+    [
+     2,
+     "3b1f8108-6911-49e9-8f78-f950bb58cb6c",
+     "Hornet Queen"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     1,
+     "3a747893-a514-4689-8486-ecccf654fecb",
+     "Fry"
+    ],
+    [
+     1,
+     "e15504a7-2b67-4185-b916-172145f10b19",
+     "Yorion, Sky Nomad"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "8c0b9596-c44f-44fb-89c9-056da0db33d3",
+     "The Akroan War"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=39129&d=491681&f=EXP",
+   "source": "MTGTop8",
+   "n_main": 80,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "karl-sarap"
+  }
+ ],
+ "unmatched_decks": [],
+ "unresolved": [],
+ "fuzzy": {}
+}

@@ -152,7 +152,7 @@ def main():
                                "s": sorted({oid for _, oid, _ in d["side"] if oid})})
         rec["win"] = [{"c": deck_colors(d, cards), "a": d["archetype"], "f": d["format"] or None, "i": d["i"]}
                       for d in decks if d["placing"] == 1]
-        rec.update(covered=True, n_decks=len(decks), n_top8=len(dk["standings"]),
+        rec.update(covered=True, n_decks=len(decks), n_top8=len(dk["standings"]), cut=e.get("cut", 8),
                    with_deck=len({d["placing"] for d in decks}), parts=[p["label"] for p in parts],
                    families=stats.get("families"))
         ev_index.append(rec)

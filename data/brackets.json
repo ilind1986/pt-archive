@@ -8100,6 +8100,81 @@
   ]
  },
  {
+  "event_id": "2025-world-championship",
+  "matches": [
+   {
+    "round": "QF",
+    "a": "{{flag",
+    "b": "{{flag",
+    "a_id": "flag",
+    "b_id": "flag",
+    "score_a": 1,
+    "score_b": 3,
+    "winner": "{{flag"
+   },
+   {
+    "round": "QF",
+    "a": "{{flag",
+    "b": "{{flag",
+    "a_id": "flag",
+    "b_id": "flag",
+    "score_a": 3,
+    "score_b": 0,
+    "winner": "{{flag"
+   },
+   {
+    "round": "QF",
+    "a": "{{flag",
+    "b": "{{flag",
+    "a_id": "flag",
+    "b_id": "flag",
+    "score_a": 3,
+    "score_b": 0,
+    "winner": "{{flag"
+   },
+   {
+    "round": "QF",
+    "a": "{{flag",
+    "b": "{{flag",
+    "a_id": "flag",
+    "b_id": "flag",
+    "score_a": 2,
+    "score_b": 3,
+    "winner": "{{flag"
+   },
+   {
+    "round": "SF",
+    "a": "{{flag",
+    "b": "{{flag",
+    "a_id": "flag",
+    "b_id": "flag",
+    "score_a": 3,
+    "score_b": 1,
+    "winner": "{{flag"
+   },
+   {
+    "round": "SF",
+    "a": "{{flag",
+    "b": "{{flag",
+    "a_id": "flag",
+    "b_id": "flag",
+    "score_a": 3,
+    "score_b": 0,
+    "winner": "{{flag"
+   },
+   {
+    "round": "F",
+    "a": "{{flag",
+    "b": "{{flag",
+    "a_id": "flag",
+    "b_id": "flag",
+    "score_a": 0,
+    "score_b": 3,
+    "winner": "{{flag"
+   }
+  ]
+ },
+ {
   "event_id": "2026-pt-lorwyn-eclipsed",
   "matches": [
    {
@@ -8321,6 +8396,81 @@
     "score_a": 0,
     "score_b": 3,
     "winner": "Yuuki Ichikawa"
+   }
+  ]
+ },
+ {
+  "event_id": "2026-world-championship",
+  "matches": [
+   {
+    "round": "QF",
+    "a": "Charis Kikadis",
+    "b": "James Drake",
+    "a_id": "charis-kikadis",
+    "b_id": "james-drake",
+    "score_a": 1,
+    "score_b": 3,
+    "winner": "James Drake"
+   },
+   {
+    "round": "QF",
+    "a": "Stefan Schütz",
+    "b": "Shuhei Nakamura",
+    "a_id": "stefan-schutz",
+    "b_id": "shuhei-nakamura",
+    "score_a": 3,
+    "score_b": 2,
+    "winner": "Stefan Schütz"
+   },
+   {
+    "round": "QF",
+    "a": "Kellen Pastore",
+    "b": "Abe Schnake",
+    "a_id": "kellen-pastore",
+    "b_id": "abe-schnake",
+    "score_a": 3,
+    "score_b": 2,
+    "winner": "Kellen Pastore"
+   },
+   {
+    "round": "QF",
+    "a": "Arne Huschenbeth",
+    "b": "Eduardo Sajgalik",
+    "a_id": "arne-huschenbeth",
+    "b_id": "eduardo-sajgalik",
+    "score_a": 2,
+    "score_b": 3,
+    "winner": "Eduardo Sajgalik"
+   },
+   {
+    "round": "SF",
+    "a": "James Drake",
+    "b": "Stefan Schütz",
+    "a_id": "james-drake",
+    "b_id": "stefan-schutz",
+    "score_a": 1,
+    "score_b": 3,
+    "winner": "Stefan Schütz"
+   },
+   {
+    "round": "SF",
+    "a": "Kellen Pastore",
+    "b": "Eduardo Sajgalik",
+    "a_id": "kellen-pastore",
+    "b_id": "eduardo-sajgalik",
+    "score_a": 1,
+    "score_b": 3,
+    "winner": "Eduardo Sajgalik"
+   },
+   {
+    "round": "F",
+    "a": "Stefan Schütz",
+    "b": "Eduardo Sajgalik",
+    "a_id": "stefan-schutz",
+    "b_id": "eduardo-sajgalik",
+    "score_a": 3,
+    "score_b": 0,
+    "winner": "Stefan Schütz"
    }
   ]
  },

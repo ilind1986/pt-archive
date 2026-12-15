@@ -30,7 +30,7 @@
   </header>
 
   <nav class="pages" aria-label="Event sections">
-    <a href={href('event/' + id)} class:on={page !== 'pool'} aria-current={page !== 'pool' ? 'page' : undefined}>Top 8</a>
+    <a href={href('event/' + id)} class:on={page !== 'pool'} aria-current={page !== 'pool' ? 'page' : undefined}>Top {ev.cut || 8}</a>
     {#if ix.eventById[id]?.has_pool}
       <a href={href(`event/${id}/pool`)} class:on={page === 'pool'} aria-current={page === 'pool' ? 'page' : undefined}>Card pool</a>
     {/if}
@@ -42,7 +42,7 @@
   <section class="layout">
     <div class="col">
       <div class="panel">
-        <h2>Top 8</h2>
+        <h2>Top {ev.cut || 8}</h2>
         {#if ev.families?.length}<div class="fam"><FamilyBar families={ev.families} /></div>{/if}
         <div class="scroll">
           <table>
