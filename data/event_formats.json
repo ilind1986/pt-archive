@@ -3625,5 +3625,35 @@
    "default": true,
    "auto": true
   }
+ ],
+ "2018-pt-25th-anniversary": [
+  {
+   "label": "Standard",
+   "type": "standard",
+   "ban_format": "standard",
+   "match": [
+    "standard"
+   ],
+   "default": true,
+   "note": "Team Trios Constructed: each team had one Standard, one Modern and one Legacy player, in every round including the Top 4; there was no Limited portion."
+  },
+  {
+   "label": "Modern",
+   "type": "modern",
+   "ban_format": "modern",
+   "match": [
+    "modern"
+   ],
+   "default": true
+  },
+  {
+   "label": "Legacy",
+   "type": "legacy",
+   "ban_format": "legacy",
+   "match": [
+    "legacy"
+   ],
+   "default": true
+  }
  ]
 }
