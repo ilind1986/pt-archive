@@ -33,7 +33,13 @@
 
 <style>
   .about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 320px); gap: 48px; align-items: start; }
-  @media (max-width: 760px) { .about { grid-template-columns: 1fr; } .me { order: -1; max-width: 220px; } }
+  /* phones: one column, the photo between the intro and the cards */
+  @media (max-width: 760px) {
+    .about { grid-template-columns: 1fr; gap: 0; }
+    article { display: contents; }
+    .me { order: 1; max-width: 220px; margin: 8px 0 0 6px; }
+    .cards { order: 2; }
+  }
   article { max-width: 68ch; }
   .lede { font-size: 21px; line-height: 1.45; }
   .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; margin: 28px 0; }
