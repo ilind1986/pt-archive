@@ -16,7 +16,7 @@ import datetime, difflib, hashlib, html, json, os, re, sys, time, unicodedata, u
 
 sys.path.insert(0, os.path.dirname(__file__))
 from resolve import Resolver, ROOT
-from parse_decks import ALIASES, fidelity, fold, members
+from parse_decks import ALIASES, fidelity, fold, members, kind, same_kind
 
 BASE = "https://mtgtop8.com/"
 UA = "SpikeWeaver/0.1 (fan-made Pro Tour history archive)"
@@ -202,7 +202,9 @@ def main():
                 return [] if st["place"] in have else [st["player"]]
             got = [d["player"] for d in rec["decks"] if d["placing"] == st["place"]]
             return [m for m in team if not any(same_player(m, g) for g in got)]
-        need = [s for s in rec["standings"] if missing(s)]
+        # mixed-format events: Top 8 players also played other formats in the Swiss; look for those decks too
+        mixed = len(specs.get(e["id"], [])) > 1
+        need = [s for s in rec["standings"] if missing(s) or mixed]
         if not need:
             continue
         rows = ([r for x in EVENT_IDS[e["id"]] for r in event_rows(x, e["name"])] if e["id"] in EVENT_IDS
@@ -212,10 +214,14 @@ def main():
         cutoff = (datetime.date.fromisoformat(cutoff) + datetime.timedelta(days=1)).isoformat()
         added, unresolved = 0, set()
         for st in need:
-            names = missing(st) + ALIASES.get(st["player"], [])
+            names = (missing(st) or members(st["player"])) + ALIASES.get(st["player"], [])
+            kinds = [(d["player"], kind(d.get("format"), d.get("limited"))) for d in rec["decks"] if d["placing"] == st["place"]]
             mine = [r for r in rows if any(same_player(n, r["player"]) for n in names)]
             for r in mine:
                 member = next(n for n in names if same_player(n, r["player"]))
+                lim_r = r["format"].lower() in ("limited", "draft", "sealed")
+                if any(same_player(member, pp) and same_kind(k, kind(r["format"], lim_r)) for pp, k in kinds):
+                    continue  # this player already has a deck of this format here
                 parsed = deck_text(r)
                 if not parsed:
                     continue
@@ -235,6 +241,7 @@ def main():
                         "source_url": f'{BASE}event?e={r["e"]}&d={r["d"]}&f={r["f"]}', "source": "MTGTop8"}
                 deck["fidelity"] = fidelity(deck)
                 rec["decks"].append(deck)
+                kinds.append((member, kind(r["format"], lim)))
                 added += 1
         if added:
             rec["decks"].sort(key=lambda d: d["placing"])

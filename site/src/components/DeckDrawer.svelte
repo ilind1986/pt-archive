@@ -37,7 +37,7 @@
 <div class="drawer" role="dialog" aria-modal="true" aria-label="{d.player}'s deck" tabindex="-1" bind:this={panel}>
   <header>
     <div>
-      <span class="small muted">{ordinal(d.placing)} · {ev.name} · {TYPES[d.type] ?? d.format}</span>
+      <span class="small muted">{ordinal(d.placing)} · {ev.name} · {d.stage === 'swiss' ? 'Swiss rounds' : `Top ${ev.cut || 8}`} · {d.type === 'limited' ? 'Draft' : TYPES[d.type] ?? d.format}</span>
       <h2>{d.archetype ?? 'Decklist'}</h2>
       <a href={href('player/' + d.player_id)}>{d.player}</a>
     </div>

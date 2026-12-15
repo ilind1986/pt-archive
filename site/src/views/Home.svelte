@@ -19,7 +19,7 @@
     .sort((a, b) => b.n - a.n).slice(0, 8));
   const figures = [
     [covered.length, 'events with decklists', `of ${ix.events.length} since 1996`],
-    [ix.decks.length, 'Top 8 decklists', 'every one linked to its source'],
+    [ix.decks.length, 'decklists', 'played by Top 8 finishers, each linked to its source'],
     [ix.players.length, 'Top 8 players', ''],
     [Object.keys(ix.cards).length, 'different cards played', ''],
   ];
@@ -56,7 +56,7 @@
   </div>
   <div class="panel">
     <div class="ph">
-      <h2>Most-played cards in Top 8s</h2>
+      <h2>Most-played cards by Top 8 players</h2>
       <div class="seg" role="tablist" aria-label="Deck type">
         {#each [['constructed', 'Constructed'], ['limited', 'Limited']] as [k, l] (k)}
           <button role="tab" aria-selected={mode === k} class:on={mode === k} onclick={() => (mode = k)}>{l}</button>

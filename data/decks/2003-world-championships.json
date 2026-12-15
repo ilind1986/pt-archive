@@ -839,6 +839,171 @@
    "player_id": "tuomo-nieminen"
   },
   {
+   "player": "Tuomo Nieminen",
+   "placing": 3,
+   "archetype": "Wake",
+   "format": "Standard",
+   "title": "Worlds 2003 (Berlin): Wake",
+   "main": [
+    [
+     4,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "d9a10971-f32b-4978-952d-fed0a5bc9e36",
+     "Krosan Verge"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "0a28dff0-2bd6-4105-b73a-b6c4735833fd",
+     "Sungrass Prairie"
+    ],
+    [
+     2,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     4,
+     "3fafb6b2-5cae-45b6-8550-3ff8daa02802",
+     "Compulsion"
+    ],
+    [
+     2,
+     "a3d287ec-1a39-4f91-acf1-7c1d2c00ed89",
+     "Concentrate"
+    ],
+    [
+     3,
+     "bdf80a55-b524-4d17-9be8-a0005403a0e7",
+     "Cunning Wish"
+    ],
+    [
+     1,
+     "67a98359-6f02-4556-ad47-c01b643686d6",
+     "Decree of Justice"
+    ],
+    [
+     3,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     3,
+     "852657c0-18a4-4b28-b9ae-7728acdb5044",
+     "Mirari's Wake"
+    ],
+    [
+     4,
+     "b6d22228-a45e-4296-9ae2-1649e04b1c53",
+     "Moment's Peace"
+    ],
+    [
+     2,
+     "aa4ecefa-808e-4706-af16-4ea5af9743fc",
+     "Renewed Faith"
+    ],
+    [
+     2,
+     "b5e9599f-9561-4e3f-9904-9a4dab98cabb",
+     "Star Compass"
+    ],
+    [
+     4,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     1,
+     "67a98359-6f02-4556-ad47-c01b643686d6",
+     "Decree of Justice"
+    ],
+    [
+     1,
+     "aa4ecefa-808e-4706-af16-4ea5af9743fc",
+     "Renewed Faith"
+    ],
+    [
+     2,
+     "df2738fe-9cd1-4347-8808-105fcfde1190",
+     "Circle of Protection: Red"
+    ],
+    [
+     3,
+     "2f6e9ab8-6951-4c5f-bcde-0e96e0fe87f2",
+     "Exalted Angel"
+    ],
+    [
+     1,
+     "d3e1848a-c236-4352-a7be-b0b4699af968",
+     "Hunting Pack"
+    ],
+    [
+     1,
+     "e69252a6-8c27-4af9-8cbe-11eb416a6a46",
+     "Krosan Reclamation"
+    ],
+    [
+     2,
+     "4620bfa8-7198-44ae-a162-51a19ca0f555",
+     "Ray of Revelation"
+    ],
+    [
+     1,
+     "74316be1-041f-4a2e-a296-0b496f90ca25",
+     "Read the Runes"
+    ],
+    [
+     1,
+     "b3b00911-ece7-4484-bc36-f211ce72b6cc",
+     "Stifle"
+    ],
+    [
+     1,
+     "b302bce5-d7ad-46d8-9dbf-8159e8709b4f",
+     "Wing Shards"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9174&d=252493&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
+   "family_source": "keyword",
+   "player_id": "tuomo-nieminen"
+  },
+  {
    "player": "David Humpherys",
    "placing": 4,
    "archetype": "Reanimator",
@@ -984,6 +1149,161 @@
    "n_side": 15,
    "fidelity": "complete",
    "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "dave-humpherys"
+  },
+  {
+   "player": "David Humpherys",
+   "placing": 4,
+   "archetype": "UG Madness",
+   "format": "Standard",
+   "title": "Worlds 2003 (Berlin): UG Madness",
+   "main": [
+    [
+     1,
+     "4620bfa8-7198-44ae-a162-51a19ca0f555",
+     "Ray of Revelation"
+    ],
+    [
+     1,
+     "e69252a6-8c27-4af9-8cbe-11eb416a6a46",
+     "Krosan Reclamation"
+    ],
+    [
+     2,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     2,
+     "938f48a9-766e-41d3-a425-9c3a6adf675b",
+     "Quiet Speculation"
+    ],
+    [
+     3,
+     "b8b9e6fd-b3ed-4fbc-8753-74018fa33caa",
+     "Roar of the Wurm"
+    ],
+    [
+     3,
+     "837182db-1bf3-4a2c-bd01-1af9d9873561",
+     "Unsummon"
+    ],
+    [
+     4,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     4,
+     "32e9aa23-fc0a-4b82-82f9-1659c304428c",
+     "Careful Study"
+    ],
+    [
+     3,
+     "232284f7-c623-4895-9ab9-8b1a39926830",
+     "Wonder"
+    ],
+    [
+     3,
+     "dc7f0c33-80ea-453e-a237-473f077f038e",
+     "Arrogant Wurm"
+    ],
+    [
+     4,
+     "e9441ab3-7a17-4f9b-a873-e5e82f6e9690",
+     "Wild Mongrel"
+    ],
+    [
+     4,
+     "b2ec080f-ad5d-4274-91e3-bc6ac89fc3e4",
+     "Basking Rootwalla"
+    ],
+    [
+     4,
+     "55de434c-0fb9-4127-81b6-47c1c0b088fe",
+     "Aquamoeba"
+    ],
+    [
+     1,
+     "5cf92fd4-7c0b-4d8e-92f1-53dc2e0476fc",
+     "Centaur Garden"
+    ],
+    [
+     2,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     11,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "566eafea-c8c2-43d6-b491-f20de276cdb6",
+     "Stupefying Touch"
+    ],
+    [
+     2,
+     "9bb8c54b-1228-4b7c-8651-52cb5b0f6e72",
+     "Phantom Centaur"
+    ],
+    [
+     2,
+     "28ea78dc-7ad6-4006-aaf8-4b25057ec019",
+     "Nantuko Vigilante"
+    ],
+    [
+     2,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     2,
+     "30062dd0-c049-4872-8011-8b4810a3fa26",
+     "Envelop"
+    ],
+    [
+     1,
+     "4620bfa8-7198-44ae-a162-51a19ca0f555",
+     "Ray of Revelation"
+    ],
+    [
+     1,
+     "e69252a6-8c27-4af9-8cbe-11eb416a6a46",
+     "Krosan Reclamation"
+    ],
+    [
+     1,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     1,
+     "837182db-1bf3-4a2c-bd01-1af9d9873561",
+     "Unsummon"
+    ],
+    [
+     1,
+     "232284f7-c623-4895-9ab9-8b1a39926830",
+     "Wonder"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9174&d=252489&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
    "family_source": "keyword",
    "player_id": "dave-humpherys"
   },
@@ -1893,6 +2213,161 @@
    "n_side": 15,
    "fidelity": "complete",
    "family": "aggro",
+   "family_source": "keyword",
+   "player_id": "gabe-walls"
+  },
+  {
+   "player": "Gabe Walls",
+   "placing": 8,
+   "archetype": "Astral Slide",
+   "format": "Standard",
+   "title": "Worlds 2003 (Berlin): Astral Slide",
+   "main": [
+    [
+     3,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     4,
+     "c37f1921-7ac3-4185-8579-1dfdfe647ea2",
+     "Spark Spray"
+    ],
+    [
+     2,
+     "463fc961-d34e-4f40-b383-5b78a0fcb5c8",
+     "Slice and Dice"
+    ],
+    [
+     4,
+     "aa4ecefa-808e-4706-af16-4ea5af9743fc",
+     "Renewed Faith"
+    ],
+    [
+     4,
+     "ac3fb7ef-709c-40be-a75b-1b438708388d",
+     "Lightning Rift"
+    ],
+    [
+     3,
+     "67a98359-6f02-4556-ad47-c01b643686d6",
+     "Decree of Justice"
+    ],
+    [
+     4,
+     "13a884b5-8970-4d71-9082-a8b6c8db9a01",
+     "Burning Wish"
+    ],
+    [
+     3,
+     "70f14b10-8129-4249-a267-8b4be5d9befa",
+     "Astral Slide"
+    ],
+    [
+     3,
+     "2f6e9ab8-6951-4c5f-bcde-0e96e0fe87f2",
+     "Exalted Angel"
+    ],
+    [
+     3,
+     "04d8615c-3883-4251-9790-1d8a4a40e142",
+     "Eternal Dragon"
+    ],
+    [
+     3,
+     "cfdd5dc6-593e-495a-8cfe-3a56b3c4c7df",
+     "Temple of the False God"
+    ],
+    [
+     4,
+     "8dec6fcf-1254-4b1b-ba23-7a3e492a7241",
+     "Secluded Steppe"
+    ],
+    [
+     8,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "394c6de5-7957-4a0b-a6b9-ee0c707cd022",
+     "Forgotten Cave"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "acc842a4-26e8-435a-b717-c1043b581ff8",
+     "Overmaster"
+    ],
+    [
+     2,
+     "47496941-8007-45a0-a981-76c683cbddc1",
+     "Obliterate"
+    ],
+    [
+     2,
+     "a8432372-672b-4bf7-9000-17e43356f149",
+     "Morningtide"
+    ],
+    [
+     1,
+     "08c6d2fd-d9ae-4f95-bb9d-7e16b1039814",
+     "Demolish"
+    ],
+    [
+     1,
+     "6679b462-3c90-418c-8727-acd1a61d988b",
+     "Decree of Annihilation"
+    ],
+    [
+     2,
+     "658bccf8-fe73-4d6a-b37b-7a58034e5e5d",
+     "Cleansing Meditation"
+    ],
+    [
+     1,
+     "380ea3b6-8eb4-466a-8680-ce5cfed9b8c4",
+     "Ancestral Tribute"
+    ],
+    [
+     1,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     1,
+     "463fc961-d34e-4f40-b383-5b78a0fcb5c8",
+     "Slice and Dice"
+    ],
+    [
+     1,
+     "67a98359-6f02-4556-ad47-c01b643686d6",
+     "Decree of Justice"
+    ],
+    [
+     1,
+     "2f6e9ab8-6951-4c5f-bcde-0e96e0fe87f2",
+     "Exalted Angel"
+    ],
+    [
+     1,
+     "04d8615c-3883-4251-9790-1d8a4a40e142",
+     "Eternal Dragon"
+    ]
+   ],
+   "limited": false,
+   "source_url": "https://mtgtop8.com/event?e=9174&d=252491&f=ST",
+   "source": "MTGTop8",
+   "n_main": 60,
+   "n_side": 15,
+   "fidelity": "complete",
+   "family": null,
    "family_source": "keyword",
    "player_id": "gabe-walls"
   }

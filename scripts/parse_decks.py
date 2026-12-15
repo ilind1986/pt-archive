@@ -224,6 +224,24 @@ def shared(d):
     return " and " in (d["heading"] or "")
 
 
+KNOWN_KINDS = {"limited", "standard", "extended", "block", "modern", "pioneer", "legacy", "vintage", "historic",
+               "explorer", "alchemy", "timeless"}
+
+
+def kind(fmt, lim):
+    """'limited', or a Constructed deck's format word ('Block constructed decks' -> 'block'): a Top 8 player can have
+    one deck of each kind per event (the Swiss Constructed deck, the draft deck, ...)."""
+    words = [w for w in (fmt or "").lower().split() if w not in ("team", "constructed", "decks", "deck")]
+    return "limited" if lim else words[0] if words else ""
+
+
+def same_kind(a, b):
+    """Constructed decks whose format isn't named (a wiki 'Decks' page) could be any Constructed format."""
+    if a == b:
+        return True
+    return "limited" not in (a, b) and (a not in KNOWN_KINDS or b not in KNOWN_KINDS)
+
+
 def members(player):
     """The people in one standings entry: "A; B; C (Team name)" for a team, else just the player."""
     return [m for m in (re.sub(r"\s*\([^)]*\)\s*$", "", x).strip() for x in re.split(r";\s*", player)) if m]

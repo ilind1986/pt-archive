@@ -19,7 +19,7 @@ from resolve import Resolver, ROOT
 from parse_decks import fidelity
 from fetch_magicgg import get, clean_name, find_standing
 from fetch_mtgtop8 import same_player
-from parse_decks import members
+from parse_decks import members, kind, same_kind
 
 W = "https://magic.wizards.com/en/"
 NEO = [f"{W}content/neon-dynasty-championship-{f}-decklists-{n}" for f in ("alchemy", "historic") for n in (1, 2, 3, 4)]
@@ -153,9 +153,15 @@ def old_decks(page, people):
                 col[1] += tk[1]
         else:
             l = tk[1]
+            who = None
             if len(l) <= 80 and not CARD.match(l) and not NUM.match(l):
                 head = re.split(r"\s+[-–(,]\s*|\s*\(|,", l)[0].strip()
                 who = next((p for p in people if same_player(p, head)), None)
+            elif len(l) > 80 and re.search(r"[.:]\s+\S", l):
+                # a page that runs its intro straight into the first player's name: "...on Saturday. Paul Rietzl"
+                tail = re.split(r"[.:]\s+", l)[-1].strip()
+                who = next((p for p in people if len(tail) <= 40 and same_player(p, tail)), None)
+            if True:
                 if who:
                     cur = {"who": who, "main": [], "side": [], "sb": False}
                     out.append(cur); col = None; i += 1; continue
@@ -194,22 +200,33 @@ def old_decks(page, people):
     return [(d["who"], d["main"], d["side"]) for d in out if sum(q for q, _ in d["main"]) >= 20]
 
 
+# Mixed-format Pro Tours whose Top 8 was a draft: the Constructed decks the Top 8 players used in the Swiss.
+# (archive event id -> [(format, archived Wizards page)])
+SWISS = {
+    "2009-pt-honolulu": [("Block Constructed", "http://web.archive.org/web/20130702080528/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/pthon09/top8bcd")],
+    "2010-pt-san-juan": [("Block Constructed", "http://web.archive.org/web/20130511034916/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/t8blockdecklists")],
+}
+
+
 def old_main(resolve, events):
     """Top 8 decks from the archived 1999-2007 pages, for placings (or team members) that have none yet."""
     total = 0
-    for eid, (fmt, urls) in OLD.items():
+    jobs = {eid: [(fmt, u) for u in urls] for eid, (fmt, urls) in OLD.items()}
+    for eid, pages in SWISS.items():
+        jobs.setdefault(eid, []).extend(pages)
+    for eid, pages in jobs.items():
         p = os.path.join(ROOT, "data", "decks", eid + ".json")
         rec, e = json.load(open(p)), events[eid]
         rec["decks"] = [d for d in rec["decks"] if d.get("source") != SOURCE]
         cutoff = (datetime.date.fromisoformat(e["date"]) + datetime.timedelta(days=3)).isoformat()
         people = {m: st for st in rec["standings"] for m in members(st["player"])}
-        have = [(d["placing"], d["player"]) for d in rec["decks"]]
-        lim = "draft" in fmt.lower()
+        have = [(d["placing"], d["player"], kind(d.get("format"), d.get("limited"))) for d in rec["decks"]]
         added, unresolved, rejected = 0, set(), []
-        for url in urls:
-            for who, main_, side_ in old_decks(get(url) or "", list(people)):
+        for fmt, url in pages:
+          lim = "draft" in fmt.lower()
+          for who, main_, side_ in old_decks(get(url) or "", list(people)):
                 st = people[who]
-                if any(pl == st["place"] and same_player(who, pp) for pl, pp in have):
+                if any(pl == st["place"] and same_player(who, pp) and same_kind(k, kind(fmt, lim)) for pl, pp, k in have):
                     continue
                 n = sum(q for q, _ in main_)
                 if lim and (n < 35 or n > 45) or not lim and n < 60:
@@ -230,7 +247,7 @@ def old_main(resolve, events):
                         "source_url": url, "source": SOURCE}
                 deck["fidelity"] = fidelity(deck)
                 rec["decks"].append(deck)
-                have.append((st["place"], who))
+                have.append((st["place"], who, kind(fmt, lim)))
                 added += 1
         rec["decks"].sort(key=lambda x: x["placing"])
         rec["unresolved"] = sorted(set(rec.get("unresolved", [])) | unresolved)

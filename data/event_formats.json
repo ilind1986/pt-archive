@@ -1576,7 +1576,7 @@
    "match": [
     "block"
    ],
-   "default": false,
+   "default": true,
    "auto": true
   },
   {
@@ -1593,7 +1593,7 @@
     "limited"
    ],
    "note": "Auto: newest block at the time (New Phyrexia block); verify against coverage.",
-   "default": true,
+   "default": false,
    "auto": true
   }
  ],

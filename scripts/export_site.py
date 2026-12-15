@@ -145,13 +145,22 @@ def main():
                           "lands": st.get("lands"), "creatures": st.get("creatures"), "spells": st.get("spells")})
             part = part_for(d, specs.get(e["id"], [])) or {}
             decks[-1]["type"] = part.get("type")
+            # mixed-format events: the playoff (†) part's decks are the Top 8 decks; the rest were played in the Swiss
+            ev_parts = specs.get(e["id"], [])
+            known = len(ev_parts) > 1 and any(sp.get("default") for sp in ev_parts)  # the playoff part is known
+            decks[-1]["stage"] = "swiss" if known and part and not part.get("default") else "top8"
             decks[-1]["_part"] = next((k for k, sp in enumerate(specs.get(e["id"], [])) if sp is part), None)
             deck_index.append({"e": e["id"], "y": int(e["date"][:4]), "t": part.get("type"), "i": i, "p": d["player"], "pid": d.get("player_id"), "pl": d["placing"],
-                               "a": d.get("archetype"), "f": d.get("family"), "lim": d["limited"],
+                               "a": d.get("archetype"), "f": d.get("family"), "lim": d["limited"], "sw": int(decks[-1]["stage"] == "swiss"),
                                "c": sorted({oid for _, oid, _ in d["main"] if oid}),
                                "s": sorted({oid for _, oid, _ in d["side"] if oid})})
         rec["win"] = [{"c": deck_colors(d, cards), "a": d["archetype"], "f": d["format"] or None, "i": d["i"]}
-                      for d in decks if d["placing"] == 1]
+                      for d in decks if d["placing"] == 1 and (d["stage"] == "top8" or not any(
+                          x["placing"] == 1 and x["stage"] == "top8" for x in decks))]
+        playoff = next((sp for sp in specs.get(e["id"], []) if sp.get("default")), None) if len(specs.get(e["id"], [])) > 1 else None
+        if playoff:
+            rec["playoff"] = playoff["label"]
+            rec["playoff_unpublished"] = not any(d["stage"] == "top8" for d in decks)
         rec.update(covered=True, n_decks=len(decks), n_top8=len(dk["standings"]), cut=e.get("cut", 8),
                    with_deck=len({d["placing"] for d in decks}), parts=[p["label"] for p in parts],
                    families=stats.get("families"))

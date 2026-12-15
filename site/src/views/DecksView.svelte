@@ -12,6 +12,7 @@
   const fams = $derived((q.get('family') || '').split(',').filter(Boolean));
   const card = $derived(q.get('card') || '');
   const place = $derived(q.get('place') || '');
+  const stage = $derived(q.get('stage') || '');
 
   function set(k, v) {
     const p = new URLSearchParams(route.query);
@@ -29,12 +30,13 @@
     (!types.length || types.includes(d.t)) &&
     (!fams.length || fams.includes(d.f ?? 'none')) &&
     (!card || d.c.includes(card) || d.s.includes(card)) &&
-    (!place || (place === 'win' ? d.pl === 1 : d.pl <= +place))
+    (!place || (place === 'win' ? d.pl === 1 : d.pl <= +place)) &&
+    (!stage || (stage === 'swiss' ? d.sw : !d.sw))
   ).sort((a, b) => a.y - b.y || a.e.localeCompare(b.e) || a.pl - b.pl));
 </script>
 
 <h1>Decks</h1>
-<p class="muted">{rows.length} of {ix.decks.length} archived Top 8 decks</p>
+<p class="muted">{rows.length} of {ix.decks.length} decks played by Top 8 finishers</p>
 
 <div class="layout">
   <aside class="panel filters">
@@ -53,6 +55,11 @@
     <fieldset><legend>Strategy</legend>
       {#each FAMILIES as f (f)}
         <button class="chip" class:on={fams.includes(f)} onclick={() => toggle('family', fams, f)}><i class="dot fam-{f}"></i>{f}</button>
+      {/each}
+    </fieldset>
+    <fieldset><legend>Played in</legend>
+      {#each [['', 'Any round'], ['top8', 'Top 8'], ['swiss', 'Swiss']] as [v, l] (v)}
+        <button class="chip" class:on={stage === v} onclick={() => set('stage', v)} title={v === 'swiss' ? 'Other formats Top 8 players played during the Swiss rounds of mixed-format events' : undefined}>{l}</button>
       {/each}
     </fieldset>
     <fieldset><legend>Finish</legend>
