@@ -57,7 +57,7 @@
         <h3 class="small muted">Mana curve</h3>
         <div class="curve">
           {#each ['0', '1', '2', '3', '4', '5', '6', '7+'] as k (k)}
-            <div class="col"><span class="b" style:height="{((d.curve?.[k] ?? 0) / curveMax) * 100}%"></span><span class="n">{d.curve?.[k] ?? ''}</span><span class="k">{k}</span></div>
+            <div class="col"><span class="b" style:height="{((d.curve?.[k] ?? 0) / curveMax) * 100}%"></span><span class="n" class:zero={!d.curve?.[k]}>{d.curve?.[k] ?? 0}</span><span class="k">{k}</span></div>
           {/each}
         </div>
       </div>
@@ -134,6 +134,7 @@
   .curve .col { display: grid; grid-template-rows: 1fr auto auto; align-items: end; justify-items: center; font-size: 12px; }
   .curve .b { width: 100%; background: var(--ink); border-radius: 3px 3px 0 0; min-height: 1px; }
   .curve .k { color: var(--muted); }
+  .curve .n.zero { color: var(--muted); }
   .mix { margin: 8px 0 10px; font-size: 14px; }
   .tabs { display: flex; gap: 6px; margin-bottom: 12px; }
   .groups { columns: 2 260px; column-gap: 24px; }

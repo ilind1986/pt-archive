@@ -44,13 +44,14 @@
       <div class="match" class:final={m.round === 'F'} style:grid-column={p.col + 1} style:grid-row="{p.row + 2} / span {p.span}">
         {#each [[m.a, m.a_id, m.score_a], [m.b, m.b_id, m.score_b]] as [name, id, score] (id + name)}
           {@const d = deckOf(id)}
-          <div class="side" class:win={m.winner === name}>
+          <svelte:element this={d ? 'a' : 'div'} class="side" class:win={m.winner === name} class:link={!!d}
+            href={d ? href(`event/${d.e}/deck/${d.i}`) : undefined} title={d ? `Open ${name}'s deck` : undefined}>
             <span class="who">
-              {#if d}<a href={href(`event/${d.e}/deck/${d.i}`)}>{name}</a>{:else}{name}{/if}
+              <span class="name">{name}</span>
               {#if d?.a}<span class="small muted arch">{d.a}</span>{/if}
             </span>
             <span class="score">{score ?? ''}</span>
-          </div>
+          </svelte:element>
         {/each}
       </div>
     {/each}
@@ -74,6 +75,9 @@
   .side.win { font-weight: 600; }
   .side.win .score { color: var(--accent); }
   .who { display: grid; }
-  .who a { text-decoration: none; }
+  a.side { color: inherit; text-decoration: none; transition: background .15s; }
+  a.side:hover { background: var(--panel); }
+  a.side:hover .name { text-decoration: underline; text-underline-offset: 3px; }
+  a.side:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
   .arch { font-weight: 400; }
 </style>
