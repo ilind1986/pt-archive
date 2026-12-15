@@ -23,8 +23,16 @@
   const multiFmt = $derived(ev ? new Set(ev.decks.map((d) => d.format)).size > 1 : false);
   const d0name = (d) => (d.limited ? null : d.archetype);  // a lone constructed deck keeps its archetype beside the symbols
   const deckName = (d) => d.archetype ?? `${colorName(d.c)} ${d.limited ? 'draft deck' : 'deck'}`;
-  // one status per row: the shared status when every list agrees, otherwise "partial"
-  const rowFidelity = (ds) => (ds.every((d) => d.fidelity === ds[0].fidelity) ? ds[0].fidelity : 'partial');
+  // formats that count for every row: those with at least one Top 8 deck here (no 1990s draft lists survive, so
+  // Limited only counts where someone's draft deck was published)
+  const fmts = $derived(ev ? [...new Set(ev.decks.filter((d) => d.placing <= (ev.cut || 8)).map((d) => d.format))] : []);
+  const missing = (ds) => fmts.filter((f) => !ds.some((d) => d.format === f));
+  // one status per row: the shared status when every list agrees and no format is missing, otherwise "partial"
+  const rowFidelity = (ds) => (missing(ds).length || !ds.every((d) => d.fidelity === ds[0].fidelity) ? 'partial' : ds[0].fidelity);
+  const fidTitle = (ds) => (ds.length > 1 || missing(ds).length
+    ? [...ds.map((d) => `${multiFmt ? d.format : d.player}${multiFmt && new Set(ds.map((x) => x.player)).size > 1 ? ` (${d.player})` : ''}: ${d.fidelity}`),
+       ...missing(ds).map((f) => `${f}: not found`)].join('\n')
+    : undefined);
   const stageLabel = (d) => `${d.stage === 'swiss' ? 'Swiss' : 'Top ' + (ev.cut || 8)} · ${d.type === 'limited' ? 'Draft' : TYPES[d.type] ?? d.format}`;
   // the playoff placings, then any lower finishers whose decks were published (e.g. 5th-8th teams at Charleston 2006)
   const shown = $derived(ev ? ev.standings.filter((s) => s.place <= (ev.cut || 8) || decksByPlace[s.place]) : []);
@@ -129,7 +137,7 @@
                       </span>
                     {:else}<span class="muted">{s.archetype && !s.archetype.startsWith('|') ? s.archetype : '—'}</span>{/each}
                   </td>
-                  <td class="hide-sm">{#if ds.length}<span class="fid {rowFidelity(ds)}" title={ds.length > 1 ? ds.map((d) => `${d.player}: ${d.fidelity}`).join('\n') : undefined}>{rowFidelity(ds)}</span>{:else}<span class="small muted">not found</span>{/if}</td>
+                  <td class="hide-sm">{#if ds.length}<span class="fid {rowFidelity(ds)}" title={fidTitle(ds)}>{rowFidelity(ds)}</span>{:else}<span class="small muted">not found</span>{/if}</td>
                 </tr>
               {/each}
             </tbody>
