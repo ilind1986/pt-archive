@@ -39,7 +39,7 @@
     </dl>
   </div>
   {#if weaver?.img}
-    <a class="art" href={href('card/' + SPIKE_WEAVER)} title="Spike Weaver: a 4-mana 0/0 with a Pro Tour Top 8 to its name">
+    <a class="art" href={href('card/' + SPIKE_WEAVER)} title="Spike Weaver: the only 4-mana 0/0 in a winning Constructed deck">
       <img src={weaver.img} alt="Spike Weaver, a Magic card from Exodus (1998)" width="488" height="680" fetchpriority="high" />
     </a>
   {/if}
