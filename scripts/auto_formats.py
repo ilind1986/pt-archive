@@ -54,7 +54,7 @@ NOT_IN_BOOSTERS = {"med"}  # Mythic Edition: sold on its own, never opened in dr
 
 
 def bonus_sheets(L, sets, date):
-    """Masterpiece-style bonus sheets opened in these sets' boosters (Kaladesh Inventions, Breaking News, Marvel
+    """Bonus sheets opened in these sets' boosters (Kaladesh Inventions, Breaking News, The Big Score, Marvel
     Universe): masterpiece cards printed within three weeks of one of the sets' release. Some sheets run across
     several sets (Marvel Universe), so the window is applied to each card's printing date, not the sheet's.
     Returns [[sheet, from, to]]."""
@@ -67,16 +67,32 @@ def bonus_sheets(L, sets, date):
         d = dt.date.fromisoformat(rel)
         lo, hi = (d - dt.timedelta(days=21)).isoformat(), min(date, (d + dt.timedelta(days=21)).isoformat())
         for c, v in L.setinfo.items():
-            if v["type"] == "masterpiece" and c not in NOT_IN_BOOSTERS and c not in sets and \
+            # masterpiece-type sheets, or a sheet Scryfall files as an expansion of the draft set (The Big Score)
+            sheet = v["type"] == "masterpiece" or (v["type"] == "expansion" and v.get("parent") == s)
+            if sheet and c not in NOT_IN_BOOSTERS and c not in sets and \
                     any(lo <= (r or "") <= hi for _, r in L.by_set.get(c, [])):
                 out.append([c, lo, hi])
     return out
 
 
+SPLIT = {k: v for k, v in json.load(open(D("data", "bonus_sheets.json"))).items() if not k.startswith("_")}
+
+
 def limited_sets(L, e):
+    """(sets, why, extra) where extra holds the bonus-sheet cards: {"bonus": [[sheet, from, to]], "bonus_cards":
+    [names opened in a later set's boosters], "bonus_exclude": [those names, kept out of the earlier set's pool]}."""
     sets, why = _limited_sets(L, e)
     bonus = bonus_sheets(L, sets, e["date"])
-    return sets, why + (f", with the {', '.join(L.setinfo[c]['name'] for c, _, _ in bonus)} bonus sheet" if bonus else ""), bonus
+    extra = {"bonus": bonus}
+    later = [s for s in sets if s in SPLIT]
+    if later:
+        extra["bonus_cards"] = sorted({n for s in later for n in SPLIT[s]["cards"]})
+        bonus += [[SPLIT[s]["sheet"], "", ""] for s in later if SPLIT[s]["sheet"] not in [b[0] for b in bonus]]
+    excl = {n for s, v in SPLIT.items() if s not in sets and v["sheet"] in [b[0] for b in bonus] for n in v["cards"]}
+    if excl:
+        extra["bonus_exclude"] = sorted(excl)
+    names = [L.setinfo[c]["name"] for c, _, _ in bonus]
+    return sets, why + (f", with the {', '.join(names)} bonus sheet" if names else ""), extra
 
 
 def _limited_sets(L, e):
@@ -104,8 +120,8 @@ def parts_for(L, e):
         if low.startswith("team"):
             continue  # team portions: decks aren't individual Top 8 lists
         if any(w in low for w in LIMITED):
-            sets, why, bonus = limited_sets(L, e)
-            parts.append({"label": chunk.replace("†", "").strip(), "type": "limited", "sets": sets, "bonus": bonus,
+            sets, why, extra = limited_sets(L, e)
+            parts.append({"label": chunk.replace("†", "").strip(), "type": "limited", "sets": sets, **extra,
                           "match": ["draft", "sealed", "limited"], "note": f"Auto: {why}.", "default": top8})
             continue
         for words, t, match in CONSTRUCTED:

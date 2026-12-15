@@ -160,6 +160,8 @@ class Legality:
             legal.update(oid for oid, _ in self.by_set.get(s, []))
         for s, lo, hi in spec.get("bonus") or []:  # bonus-sheet cards opened in draft boosters, by printing date
             legal.update(oid for oid, rel in self.by_set.get(s, []) if lo <= (rel or "") <= hi)
+        legal |= self._oids(spec.get("bonus_cards") or [])  # a sheet's later-set half (Aether Revolt's Inventions)
+        legal -= self._oids(spec.get("bonus_exclude") or []) - {oid for s in sets for oid, _ in self.by_set.get(s, [])}
         if spec["type"] == "extended":
             kept = set()
             for rot in sorted(self.ext.get("rotations", []), key=lambda r: r["effective"]):

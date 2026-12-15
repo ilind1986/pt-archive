@@ -2212,6 +2212,32 @@
      "2016-10-14"
     ]
    ],
+   "bonus_exclude": [
+    "Arcbound Ravager",
+    "Black Vise",
+    "Chalice of the Void",
+    "Defense Grid",
+    "Duplicant",
+    "Engineered Explosives",
+    "Ensnaring Bridge",
+    "Extraplanar Lens",
+    "Grindstone",
+    "Meekstone",
+    "Oblivion Stone",
+    "Ornithopter",
+    "Paradox Engine",
+    "Pithing Needle",
+    "Planar Bridge",
+    "Platinum Angel",
+    "Sphere of Resistance",
+    "Staff of Domination",
+    "Sundering Titan",
+    "Sword of Body and Mind",
+    "Sword of War and Peace",
+    "Trinisphere",
+    "Vedalken Shackles",
+    "Wurmcoil Engine"
+   ],
    "match": [
     "draft",
     "sealed",
@@ -2239,13 +2265,45 @@
    "sets": [
     "aer"
    ],
-   "bonus": [],
+   "bonus": [
+    [
+     "mps",
+     "",
+     ""
+    ]
+   ],
+   "bonus_cards": [
+    "Arcbound Ravager",
+    "Black Vise",
+    "Chalice of the Void",
+    "Defense Grid",
+    "Duplicant",
+    "Engineered Explosives",
+    "Ensnaring Bridge",
+    "Extraplanar Lens",
+    "Grindstone",
+    "Meekstone",
+    "Oblivion Stone",
+    "Ornithopter",
+    "Paradox Engine",
+    "Pithing Needle",
+    "Planar Bridge",
+    "Platinum Angel",
+    "Sphere of Resistance",
+    "Staff of Domination",
+    "Sundering Titan",
+    "Sword of Body and Mind",
+    "Sword of War and Peace",
+    "Trinisphere",
+    "Vedalken Shackles",
+    "Wurmcoil Engine"
+   ],
    "match": [
     "draft",
     "sealed",
     "limited"
    ],
-   "note": "Auto: named after Aether Revolt.",
+   "note": "Auto: named after Aether Revolt, with the Kaladesh Inventions bonus sheet.",
    "default": false,
    "auto": true
   }
@@ -2274,6 +2332,32 @@
      "2017-05-12"
     ]
    ],
+   "bonus_exclude": [
+    "Armageddon",
+    "Avatar of Woe",
+    "Blood Moon",
+    "Boil",
+    "Capsize",
+    "Choke",
+    "Damnation",
+    "Desolation Angel",
+    "Diabolic Edict",
+    "Doomsday",
+    "Forbid",
+    "Lord of Extinction",
+    "No Mercy",
+    "Omniscience",
+    "Opposition",
+    "Shatterstorm",
+    "Slaughter Pact",
+    "Sunder",
+    "The Locust God",
+    "The Scarab God",
+    "The Scorpion God",
+    "Thoughtseize",
+    "Threads of Disloyalty",
+    "Through the Breach"
+   ],
    "match": [
     "draft",
     "sealed",
@@ -2301,13 +2385,45 @@
    "sets": [
     "hou"
    ],
-   "bonus": [],
+   "bonus": [
+    [
+     "mp2",
+     "",
+     ""
+    ]
+   ],
+   "bonus_cards": [
+    "Armageddon",
+    "Avatar of Woe",
+    "Blood Moon",
+    "Boil",
+    "Capsize",
+    "Choke",
+    "Damnation",
+    "Desolation Angel",
+    "Diabolic Edict",
+    "Doomsday",
+    "Forbid",
+    "Lord of Extinction",
+    "No Mercy",
+    "Omniscience",
+    "Opposition",
+    "Shatterstorm",
+    "Slaughter Pact",
+    "Sunder",
+    "The Locust God",
+    "The Scarab God",
+    "The Scorpion God",
+    "Thoughtseize",
+    "Threads of Disloyalty",
+    "Through the Breach"
+   ],
    "match": [
     "draft",
     "sealed",
     "limited"
    ],
-   "note": "Auto: named after Hour of Devastation.",
+   "note": "Auto: named after Hour of Devastation, with the Amonkhet Invocations bonus sheet.",
    "default": false,
    "auto": true
   }
@@ -3061,6 +3177,11 @@
      "2024-04-26"
     ],
     [
+     "big",
+     "2024-03-29",
+     "2024-04-26"
+    ],
+    [
      "spg",
      "2024-03-29",
      "2024-04-26"
@@ -3071,7 +3192,7 @@
     "sealed",
     "limited"
    ],
-   "note": "Auto: named after Outlaws of Thunder Junction, with the Breaking News, Special Guests bonus sheet.",
+   "note": "Auto: named after Outlaws of Thunder Junction, with the Breaking News, The Big Score, Special Guests bonus sheet.",
    "default": false,
    "auto": true
   }
