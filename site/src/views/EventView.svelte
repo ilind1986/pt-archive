@@ -1,4 +1,5 @@
 <script>
+  import FormatLabel from '../components/FormatLabel.svelte';
   import { loadEvent, fmtDate, ordinal, TYPES } from '../lib/data.js';
   import { href, go } from '../lib/router.svelte.js';
   import FamilyBar from '../components/FamilyBar.svelte';
@@ -25,7 +26,7 @@
   <header class="head">
     <span class="muted">{fmtDate(ev.date)} · {ev.location}{ev.players ? ` · ${ev.players} players` : ''}</span>
     <h1>{ev.name}</h1>
-    <p class="fmt">{ev.format_label} · won by <b>{ev.winner}</b></p>
+    <p class="fmt"><FormatLabel label={ev.format_label} cut={ev.cut} /> · won by <b>{ev.winner}</b></p>
     <a class="small muted" href={ev.source_url} rel="noopener">Event page on MTG Wiki ↗</a>
   </header>
 

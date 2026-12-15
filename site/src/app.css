@@ -42,6 +42,8 @@ button { cursor: pointer; }
 }
 .chip.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 button.chip { min-height: 34px; }
+button.chip, a.chip { transition: background .15s, color .15s, border-color .15s, transform .15s, box-shadow .15s; }
+button.chip:hover, a.chip:hover { background: var(--ink); color: var(--bg); border-color: var(--ink); transform: translateY(-1px); box-shadow: 0 3px 10px rgb(0 0 0 / .12); }
 .fid { font-size: 12px; padding: 1px 8px; border-radius: 99px; border: 1px solid var(--line); color: var(--muted); }
 .fid.complete { border-color: transparent; background: var(--ink); color: var(--bg); }
 .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex: none; }

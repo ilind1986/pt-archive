@@ -1,4 +1,5 @@
 <script>
+  import FormatLabel from '../components/FormatLabel.svelte';
   import { href } from '../lib/router.svelte.js';
   import { fmtDate } from '../lib/data.js';
   import FamilyBar from '../components/FamilyBar.svelte';
@@ -14,7 +15,7 @@
     <a class="ev panel" href={e.covered ? href('event/' + e.id) : e.source_url} class:off={!e.covered}>
       <span class="small muted">{fmtDate(e.date)} · {e.location}</span>
       <h2>{e.name}</h2>
-      <span>{e.format_label}</span>
+      <span><FormatLabel label={e.format_label} cut={e.cut} /></span>
       <span class="small">Won by <b>{e.winner}</b>{e.players ? ` · ${e.players} players` : ''}</span>
       {#if e.covered}
         <span class="small muted">{e.with_deck} of {e.n_top8} Top {e.cut || 8} decklists</span>
