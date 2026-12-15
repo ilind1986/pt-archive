@@ -206,9 +206,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "antoine-ruel"
+   "player_id": "antoine-ruel",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Billy Moreno",
@@ -371,9 +371,15 @@
    "n_main": 61,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "billy-moreno"
+   "player_id": "billy-moreno",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.65,
+   "family_like": [
+    "Azorius Affinity",
+    "Boros Aggro",
+    "Monoblack Aggro"
+   ]
   },
   {
    "player": "Kenji Tsumura",
@@ -591,9 +597,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "kenji-tsumura"
+   "player_id": "kenji-tsumura",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Psychatog",
+    "RUB Psychatog",
+    "Frenetic Control"
+   ]
   },
   {
    "player": "Chris McDaniel",
@@ -741,9 +753,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "chris-mcdaniel",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "chris-mcdaniel"
+   "family_source": "name"
   },
   {
    "player": "Tsuyoshi Fujita",
@@ -881,9 +893,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "tsuyoshi-fujita"
+   "player_id": "tsuyoshi-fujita",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Chih-Hsiang Chang",
@@ -1011,9 +1023,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "chih-hsiang-chang",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "chih-hsiang-chang"
+   "family_source": "name"
   },
   {
    "player": "Ervin Tormos",
@@ -1136,9 +1148,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "ervin-tormos",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "ervin-tormos"
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Red Deck Wins",
+    "Mono-Red",
+    "Domain Zoo"
+   ]
   },
   {
    "player": "Ryuichi Arita",
@@ -1296,9 +1314,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ryuichi-arita"
+   "player_id": "ryuichi-arita",
+   "family": "control",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

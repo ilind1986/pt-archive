@@ -149,9 +149,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "wyatt-darby",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "wyatt-darby"
+   "family_source": "name"
   },
   {
    "player": "Goncalo Pinto",
@@ -314,9 +314,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "goncalo-pinto",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "goncalo-pinto"
+   "family_source": "name"
   },
   {
    "player": "Owen Turtenwald",
@@ -464,9 +464,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "owen-turtenwald",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "owen-turtenwald"
+   "family_source": "name"
   },
   {
    "player": "Marcio Carvalho",
@@ -629,9 +629,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "marcio-carvalho",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "marcio-carvalho"
+   "family_source": "name"
   },
   {
    "player": "Kazuyuki Takimura",
@@ -799,9 +799,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "kazuyuki-takimura",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "kazuyuki-takimura"
+   "family_source": "name"
   },
   {
    "player": "Thomas Hendriks",
@@ -954,9 +954,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "thomas-hendriks",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "thomas-hendriks"
+   "family_source": "name"
   },
   {
    "player": "Ernest Lim",
@@ -1119,9 +1119,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "ernest-lim",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "ernest-lim"
+   "family_source": "name"
   },
   {
    "player": "Manual Lenz",
@@ -1274,9 +1274,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "manual-lenz",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "manual-lenz"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

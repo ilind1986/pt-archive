@@ -8,33 +8,13 @@ in data/archetype_families.json ({"<event_id>|<player>": "control"}), which alwa
 import glob, json, os, re, sys, unicodedata
 sys.path.insert(0, os.path.dirname(__file__))
 from wiki import ROOT
+import archetype
 
 D = lambda *p: os.path.join(ROOT, *p)
-
-FAMILY_WORDS = [
-    ("combo", r"combo|pros.?bloom|bloom|corpse dance|recsur|nightmare|academy|high tide|prosperity|necro.?donate|trix|pandeburst|replenish|dream halls|enchantress|"
-              r"cadaverous bloom|squandered|sneak attack|oath|stompy?\s*combo|forbidian|turbo|bargain|tinker"),
-    ("prison", r"prison|tax|stasis|winter orb|armageddon\s*box|smokestack"),
-    ("tempo", r"tempo|fish|draw-go|draw.go|faerie"),
-    ("control", r"control|millstone|counter|tron|permission|wildfire|rack|deadguy\s*control|parfait|"
-                r"tradewind|abeyance|necropotence|lauer|frenetic|monoblack"),
-    ("aggro", r"sligh|black|cocoa|bugbind|weenie|jank|stompy|aggro|burn|red deck|deadguy|speed|zoo|beatdown|suicide|"
-              r"goblins?|rebels?|elves|blue skies|rock|survival|reanimat|living death|sneak|ponza|white"),
-    ("midrange", r"midrange|good stuff|five-color|rock|gro|ernham|erhnam|armageddon|geddon|haups"),
-]
-
 
 def slug(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
-
-
-def family(arch):
-    a = (arch or "").lower()
-    for fam, rx in FAMILY_WORDS:
-        if re.search(rx, a):
-            return fam
-    return None
 
 
 def main():
@@ -50,6 +30,7 @@ def main():
     fam_over = json.load(open(fam_path)) if os.path.exists(fam_path) else {}
     events = {e["id"]: e for e in json.load(open(D("data", "events.json")))}
     players = {}
+    pending, recs = [], []  # constructed decks to classify once every event is read; files to write back
     for f in sorted(glob.glob(D("data", "decks", "*.json"))):
         rec = json.load(open(f))
         eid = rec["event_id"]
@@ -74,16 +55,25 @@ def main():
                 d["archetype"] = t or None
             if d.get("archetype"):
                 d["archetype"] = re.sub(r"\{\{([WUBRGC])\}\}", r"\1", d["archetype"])
+            for k in ("family", "family_source", "family_conf", "family_like"):
+                d.pop(k, None)
             if d.get("limited"):
                 d["family"], d["family_source"] = None, "limited"
-            elif key in fam_over:
-                d["family"], d["family_source"] = fam_over[key], "curated"
             else:
-                d["family"], d["family_source"] = family(d.get("archetype")), "keyword"
+                pending.append((eid, d, fam_over.get(key)))
             d["player_id"] = slug(canon.get(re.sub(r"\s*\(.*?\)", "", d["player"]).strip(), d["player"]))
             changed = True
         if changed:
-            json.dump(rec, open(f, "w"), indent=1, ensure_ascii=False)
+            recs.append((f, rec))
+    # archetype families: curated, else the deck's name, else its nearest named decks by composition
+    cards = json.load(open(D("build", "cards.json")))
+    feats = {id(d): archetype.features(d["main"], cards) for _, d, _ in pending}
+    ref = [(eid, d.get("archetype"), cur or archetype.by_name(d.get("archetype")), feats[id(d)]) for eid, d, cur in pending]
+    near = archetype.Neighbours(ref)
+    for eid, d, cur in pending:
+        d.update(archetype.classify(d, cards, eid, near, cur))
+    for f, rec in recs:
+        json.dump(rec, open(f, "w"), indent=1, ensure_ascii=False)
     out = sorted(({**p, "aliases": sorted(p["aliases"])} for p in players.values()),
                  key=lambda p: (-len(p["top8s"]), p["name"]))
     json.dump(out, open(D("data", "players.json"), "w"), indent=1, ensure_ascii=False)

@@ -219,9 +219,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "lucas-esper-berthoud"
+   "player_id": "lucas-esper-berthoud",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Marcio Carvalho",
@@ -394,9 +394,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "marcio-carvalho"
+   "player_id": "marcio-carvalho",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Donald Smith",
@@ -549,9 +549,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "donald-smith"
+   "player_id": "donald-smith",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Eduardo Sajgalik",
@@ -699,9 +699,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "eduardo-sajgalik"
+   "player_id": "eduardo-sajgalik",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Yuchen Liu",
@@ -854,9 +854,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "yuchen-liu"
+   "player_id": "yuchen-liu",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -1014,9 +1014,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "paulo-vitor-damo-da-rosa"
+   "player_id": "paulo-vitor-damo-da-rosa",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Jan Ksandr",
@@ -1169,9 +1169,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jan-ksandr",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "jan-ksandr"
+   "family_source": "name"
   },
   {
    "player": "Martin Jůza",
@@ -1329,9 +1329,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "martin-juza"
+   "player_id": "martin-juza",
+   "family": "midrange",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

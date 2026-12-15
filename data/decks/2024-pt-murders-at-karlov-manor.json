@@ -214,9 +214,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "seth-manfield",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "seth-manfield"
+   "family_source": "name"
   },
   {
    "player": "Simon Nielsen",
@@ -379,9 +379,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "simon-nielsen"
+   "player_id": "simon-nielsen",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Christoffer Larsen",
@@ -579,9 +579,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "christoffer-larsen"
+   "player_id": "christoffer-larsen",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.77,
+   "family_like": [
+    "Monowhite Tokens",
+    "White Weenie",
+    "Boros Landfall"
+   ]
   },
   {
    "player": "Mingyang Chen",
@@ -794,9 +800,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "mingyang-chen"
+   "player_id": "mingyang-chen",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Sam Pardee",
@@ -954,9 +960,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "sam-pardee",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "sam-pardee"
+   "family_source": "name"
   },
   {
    "player": "Alex Friedrichsen",
@@ -1149,9 +1155,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "alex-friedrichsen"
+   "player_id": "alex-friedrichsen",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Adam Edelson",
@@ -1339,9 +1345,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "adam-edelson"
+   "player_id": "adam-edelson",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Jean-Emmanuel Depraz",
@@ -1509,9 +1515,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jean-emmanuel-depraz"
+   "player_id": "jean-emmanuel-depraz",
+   "family": "combo",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

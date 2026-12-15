@@ -158,9 +158,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "dave-price"
+   "player_id": "dave-price",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Zoo",
+    "Domain Zoo",
+    "Five-Colour Zoo"
+   ]
   },
   {
    "player": "Ben Rubin",
@@ -302,9 +308,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ben-rubin"
+   "player_id": "ben-rubin",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.57,
+   "family_like": [
+    "Red Green Fires",
+    "Red Green White Fires",
+    "Naya Aggro"
+   ]
   },
   {
    "player": "David Bachmann",
@@ -411,9 +423,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "david-bachmann"
+   "player_id": "david-bachmann",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.77,
+   "family_like": [
+    "Red Deck Wins",
+    "Mardu Knight",
+    "Boros Aggro"
+   ]
   },
   {
    "player": "Adam Katz",
@@ -520,9 +538,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "adam-katz"
+   "player_id": "adam-katz",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.65,
+   "family_like": [
+    "Orzhov Midrange",
+    "Jund",
+    "Junk"
+   ]
   },
   {
    "player": "Kyle Rose",
@@ -649,9 +673,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "kyle-rose"
+   "player_id": "kyle-rose",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Zoo",
+    "Boros",
+    "Boros Deck Wins"
+   ]
   },
   {
    "player": "Jakub Šlemr",
@@ -768,9 +798,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jakub-slemr"
+   "player_id": "jakub-slemr",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Domain Zoo",
+    "Boros Deck Wins",
+    "Sligh"
+   ]
   },
   {
    "player": "Svend Geertsen",
@@ -887,9 +923,15 @@
    "n_main": 61,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "svend-geertsen"
+   "player_id": "svend-geertsen",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Domain Zoo",
+    "Boros Deck Wins",
+    "Sligh"
+   ]
   },
   {
    "player": "Andrew Wolf",
@@ -1001,9 +1043,15 @@
    "n_main": 61,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "andrew-wolf"
+   "player_id": "andrew-wolf",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.88,
+   "family_like": [
+    "Affinity",
+    "Mono-Red Affinity",
+    "Atarka Red"
+   ]
   }
  ],
  "unmatched_decks": [

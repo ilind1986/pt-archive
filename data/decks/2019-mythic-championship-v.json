@@ -164,9 +164,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "javier-dominguez",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "javier-dominguez"
+   "family_source": "name"
   },
   {
    "player": "Jean-Emmanuel Depraz",
@@ -384,9 +384,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jean-emmanuel-depraz"
+   "player_id": "jean-emmanuel-depraz",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Andrea Mengucci",
@@ -529,9 +529,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "andrea-mengucci",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "andrea-mengucci"
+   "family_source": "name"
   },
   {
    "player": "Gabriel Nassif",
@@ -649,9 +649,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "gabriel-nassif",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "gabriel-nassif"
+   "family_source": "name"
   },
   {
    "player": "Stanislav Cifka",
@@ -799,9 +799,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "stanislav-cifka"
+   "player_id": "stanislav-cifka",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Lee Shi Tian",
@@ -899,9 +899,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "lee-shi-tian",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "lee-shi-tian"
+   "family_source": "name"
   },
   {
    "player": "Ken Yukuhiro",
@@ -1014,9 +1014,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ken-yukuhiro"
+   "player_id": "ken-yukuhiro",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "William Jensen",
@@ -1134,9 +1134,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "william-jensen",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "william-jensen"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

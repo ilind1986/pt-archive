@@ -189,9 +189,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "william-jensen"
+   "player_id": "william-jensen",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Javier Domínguez",
@@ -309,9 +309,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "javier-dominguez",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "javier-dominguez"
+   "family_source": "name"
   },
   {
    "player": "Josh Utter-Leyton",
@@ -454,9 +454,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "josh-utter-leyton",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "josh-utter-leyton"
+   "family_source": "name"
   },
   {
    "player": "Kelvin Chew",
@@ -609,9 +609,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "kelvin-chew",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "kelvin-chew"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

@@ -229,9 +229,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "eli-kassis",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "eli-kassis"
+   "family_source": "name"
   },
   {
    "player": "Zach Dunn",
@@ -449,9 +449,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "zach-dunn",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "zach-dunn"
+   "family_source": "name"
   },
   {
    "player": "Zach Dunn",
@@ -654,9 +654,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "zach-dunn"
+   "player_id": "zach-dunn",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.7,
+   "family_like": [
+    "Rakdos Aggro",
+    "Mardu Vehicles",
+    "Red Deck Wins"
+   ]
   },
   {
    "player": "Yudai Miyano",
@@ -819,9 +825,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "yudai-miyano",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "yudai-miyano"
+   "family_source": "name"
   },
   {
    "player": "Jonny Guttman",
@@ -964,9 +970,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jonny-guttman",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "jonny-guttman"
+   "family_source": "name"
   },
   {
    "player": "Jean-Emmanuel Depraz",
@@ -1144,9 +1150,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jean-emmanuel-depraz",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "jean-emmanuel-depraz"
+   "family_source": "name"
   },
   {
    "player": "Jean-Emmanuel Depraz",
@@ -1309,9 +1315,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jean-emmanuel-depraz"
+   "player_id": "jean-emmanuel-depraz",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Yimin Zhi",
@@ -1514,9 +1520,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "yimin-zhi",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "yimin-zhi"
+   "family_source": "name"
   },
   {
    "player": "Jim Davis",
@@ -1689,9 +1695,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jim-davis",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "jim-davis"
+   "family_source": "name"
   },
   {
    "player": "Jim Davis",
@@ -1829,9 +1835,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jim-davis"
+   "player_id": "jim-davis",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.66,
+   "family_like": [
+    "Ur Aggro",
+    "Jeskai Aggro",
+    "Boros Heroic"
+   ]
   },
   {
    "player": "Brent Vos",
@@ -2024,9 +2036,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "brent-vos",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "brent-vos"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

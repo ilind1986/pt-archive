@@ -229,9 +229,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "kristof-prinz"
+   "player_id": "kristof-prinz",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Riku Kumagai",
@@ -349,9 +349,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "riku-kumagai",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "riku-kumagai"
+   "family_source": "name"
   },
   {
    "player": "Michael Jacob",
@@ -544,9 +544,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "michael-jacob"
+   "player_id": "michael-jacob",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.9,
+   "family_like": [
+    "Goblins",
+    "Eldrazi Aggro",
+    "Mardu Knight"
+   ]
   },
   {
    "player": "Allen Wu",
@@ -719,9 +725,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "allen-wu"
+   "player_id": "allen-wu",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Patrick Fernandes",
@@ -889,9 +895,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "patrick-fernandes"
+   "player_id": "patrick-fernandes",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Christoffer Larsen",
@@ -1044,9 +1050,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "christoffer-larsen"
+   "player_id": "christoffer-larsen",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Ben Weitz",
@@ -1209,9 +1215,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ben-weitz"
+   "player_id": "ben-weitz",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Raphael Levy",
@@ -1414,9 +1420,9 @@
    "n_main": 80,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "raphael-levy",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "raphael-levy"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

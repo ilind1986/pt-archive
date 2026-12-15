@@ -169,9 +169,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "paulo-vitor-damo-da-rosa"
+   "player_id": "paulo-vitor-damo-da-rosa",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Sam Pardee",
@@ -329,9 +329,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "sam-pardee"
+   "player_id": "sam-pardee",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Sam Black",
@@ -454,9 +454,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "sam-black"
+   "player_id": "sam-black",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Yam Wing Chun",
@@ -579,9 +579,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "yam-wing-chun"
+   "player_id": "yam-wing-chun",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Shintaro Kurata",
@@ -729,9 +729,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "shintaro-kurata",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "shintaro-kurata"
+   "family_source": "name"
   },
   {
    "player": "Felix Leong",
@@ -839,9 +839,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "felix-leong"
+   "player_id": "felix-leong",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Yusuke Sasabe",
@@ -954,9 +954,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "yusuke-sasabe",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "yusuke-sasabe"
+   "family_source": "name"
   },
   {
    "player": "Seth Manfield",
@@ -1099,9 +1099,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "seth-manfield"
+   "player_id": "seth-manfield",
+   "family": "aggro",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

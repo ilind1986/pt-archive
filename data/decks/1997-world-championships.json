@@ -240,9 +240,9 @@
    "n_main": 61,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "jakub-slemr"
+   "player_id": "jakub-slemr",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Jakub Šlemr",
@@ -409,9 +409,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jakub-slemr"
+   "player_id": "jakub-slemr",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.89,
+   "family_like": [
+    "Zoo",
+    "Gruul Deck Wins",
+    "Domain Zoo"
+   ]
   },
   {
    "player": "Janosch Kühn",
@@ -553,9 +559,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "janosch-kuhn",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "janosch-kuhn"
+   "family_source": "name"
   },
   {
    "player": "Janosch Kühn",
@@ -722,9 +728,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "control",
-   "family_source": "keyword",
-   "player_id": "janosch-kuhn"
+   "player_id": "janosch-kuhn",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Paul McCabe",
@@ -876,9 +882,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "paul-mccabe",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "paul-mccabe"
+   "family_source": "name"
   },
   {
    "player": "Svend Geertsen",
@@ -1005,9 +1011,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "svend-geertsen",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "svend-geertsen"
+   "family_source": "name"
   },
   {
    "player": "Gabriel Tsang",
@@ -1139,9 +1145,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "gabriel-tsang",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "gabriel-tsang"
+   "family_source": "name"
   },
   {
    "player": "John Chinnock",
@@ -1258,9 +1264,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "john-chinnock",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "john-chinnock"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [

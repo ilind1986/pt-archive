@@ -166,9 +166,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "paul-rietzl"
+   "player_id": "paul-rietzl",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.79,
+   "family_like": [
+    "Boros Aggro",
+    "White Weenie",
+    "Monoblack Aggro"
+   ]
   },
   {
    "player": "Brad Nelson",
@@ -331,9 +337,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "brad-nelson"
+   "player_id": "brad-nelson",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Michael Jacob",
@@ -536,9 +542,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "michael-jacob",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "michael-jacob"
+   "family_source": "name"
   },
   {
    "player": "Marijn Lybaert",
@@ -681,9 +687,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "marijn-lybaert"
+   "player_id": "marijn-lybaert",
+   "family": "tempo",
+   "family_source": "name"
   },
   {
    "player": "Guillaume Wafo-Tapa",
@@ -876,9 +882,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "guillaume-wafo-tapa"
+   "player_id": "guillaume-wafo-tapa",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.89,
+   "family_like": [
+    "UB Control",
+    "Esper Control",
+    "Cruel Control"
+   ]
   },
   {
    "player": "Brian Kibler",
@@ -1036,9 +1048,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "brian-kibler"
+   "player_id": "brian-kibler",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Thomas Ma",
@@ -1201,9 +1213,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "thomas-ma"
+   "player_id": "thomas-ma",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Kai Budde",
@@ -1341,9 +1353,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "kai-budde"
+   "player_id": "kai-budde",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.89,
+   "family_like": [
+    "White Weenie",
+    "Boros Aggro",
+    "Tempered Steel"
+   ]
   }
  ],
  "unmatched_decks": [],

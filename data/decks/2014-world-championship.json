@@ -155,9 +155,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "shahar-shenhar",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "shahar-shenhar"
+   "family_source": "name"
   },
   {
    "player": "Shahar Shenhar",
@@ -335,9 +335,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "shahar-shenhar"
+   "player_id": "shahar-shenhar",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Patrick Chapin",
@@ -525,9 +525,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "patrick-chapin",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "patrick-chapin"
+   "family_source": "name"
   },
   {
    "player": "Patrick Chapin",
@@ -715,9 +715,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "patrick-chapin",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "patrick-chapin"
+   "family_source": "name"
   },
   {
    "player": "Yuuya Watanabe",
@@ -905,9 +905,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "yuuya-watanabe"
+   "player_id": "yuuya-watanabe",
+   "family": "tempo",
+   "family_source": "name"
   },
   {
    "player": "Yuuya Watanabe",
@@ -1055,9 +1055,13 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "yuuya-watanabe"
+   "player_id": "yuuya-watanabe",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.57,
+   "family_like": [
+    "Jund"
+   ]
   },
   {
    "player": "Kentaro Yamamoto",
@@ -1245,9 +1249,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "kentaro-yamamoto"
+   "player_id": "kentaro-yamamoto",
+   "family": "tempo",
+   "family_source": "name"
   },
   {
    "player": "Kentaro Yamamoto",
@@ -1405,9 +1409,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "kentaro-yamamoto"
+   "player_id": "kentaro-yamamoto",
+   "family": "midrange",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

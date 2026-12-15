@@ -224,9 +224,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "matt-nass"
+   "player_id": "matt-nass",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "James Dimitrov",
@@ -434,9 +434,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "james-dimitrov"
+   "player_id": "james-dimitrov",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Christopher Leonard",
@@ -634,9 +634,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "christopher-leonard"
+   "player_id": "christopher-leonard",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Yuchen Liu",
@@ -799,9 +799,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "yuchen-liu",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "yuchen-liu"
+   "family_source": "name"
   },
   {
    "player": "Zevin Faust",
@@ -944,9 +944,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "zevin-faust",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "zevin-faust"
+   "family_source": "name"
   },
   {
    "player": "Kenta Harane",
@@ -1099,9 +1099,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "kenta-harane",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "kenta-harane"
+   "family_source": "name"
   },
   {
    "player": "Lucas Duchow",
@@ -1229,9 +1229,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "lucas-duchow",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "lucas-duchow"
+   "family_source": "name"
   },
   {
    "player": "Ian Robb",
@@ -1339,9 +1339,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "ian-robb",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "ian-robb"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

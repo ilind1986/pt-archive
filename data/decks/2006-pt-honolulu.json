@@ -156,9 +156,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "mark-herberholz"
+   "player_id": "mark-herberholz",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Red Green Aggro",
+    "Red Green Beats",
+    "Goblins"
+   ]
   },
   {
    "player": "Craig Jones",
@@ -306,9 +312,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "craig-jones",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "craig-jones"
+   "family_source": "name"
   },
   {
    "player": "Tiago Chan",
@@ -426,9 +432,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "tiago-chan"
+   "player_id": "tiago-chan",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Olivier Ruel",
@@ -581,9 +587,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "olivier-ruel"
+   "player_id": "olivier-ruel",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.58,
+   "family_like": [
+    "Mono Black Zombies",
+    "Orzhov Zombies",
+    "Goblins"
+   ]
   },
   {
    "player": "Osyp Lebedowicz",
@@ -731,9 +743,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "osyp-lebedowicz",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "osyp-lebedowicz"
+   "family_source": "inferred",
+   "family_conf": 0.53,
+   "family_like": [
+    "Dimir Control",
+    "Reveillark",
+    "UB Control"
+   ]
   },
   {
    "player": "Maximilian Bracht",
@@ -876,9 +894,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "maximilian-bracht"
+   "player_id": "maximilian-bracht",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Ruud Warmenhoven",
@@ -1021,9 +1039,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "ruud-warmenhoven",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "ruud-warmenhoven"
+   "family_source": "name"
   },
   {
    "player": "Antoine Ruel",
@@ -1151,9 +1169,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "antoine-ruel"
+   "player_id": "antoine-ruel",
+   "family": "control",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

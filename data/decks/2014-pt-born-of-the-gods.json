@@ -239,9 +239,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "shaun-mclaren",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "shaun-mclaren"
+   "family_source": "name"
   },
   {
    "player": "Jacob Wilson",
@@ -459,9 +459,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jacob-wilson"
+   "player_id": "jacob-wilson",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Patrick Dickmann",
@@ -659,9 +659,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "patrick-dickmann"
+   "player_id": "patrick-dickmann",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Anssi Alkio",
@@ -844,9 +844,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "anssi-alkio"
+   "player_id": "anssi-alkio",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Lee Shi Tian",
@@ -1004,9 +1004,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "lee-shi-tian"
+   "player_id": "lee-shi-tian",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.78,
+   "family_like": [
+    "Psychatog",
+    "Speed Control",
+    "UWR Control"
+   ]
   },
   {
    "player": "Christian Seibold",
@@ -1174,9 +1180,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "christian-seibold"
+   "player_id": "christian-seibold",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Chris Fennell",
@@ -1319,9 +1325,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "chris-fennell"
+   "player_id": "chris-fennell",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Tim Rivera",
@@ -1479,9 +1485,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "tim-rivera"
+   "player_id": "tim-rivera",
+   "family": "combo",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

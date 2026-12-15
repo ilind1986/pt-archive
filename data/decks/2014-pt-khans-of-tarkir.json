@@ -214,9 +214,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "ari-lax",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "ari-lax"
+   "family_source": "name"
   },
   {
    "player": "Shaun McLaren",
@@ -374,9 +374,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "shaun-mclaren",
    "family": "tempo",
-   "family_source": "keyword",
-   "player_id": "shaun-mclaren"
+   "family_source": "name"
   },
   {
    "player": "Mike Sigrist",
@@ -534,9 +534,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "mike-sigrist",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "mike-sigrist"
+   "family_source": "name"
   },
   {
    "player": "Thiago Saporito",
@@ -719,9 +719,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "thiago-saporito",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "thiago-saporito"
+   "family_source": "name"
   },
   {
    "player": "Ivan Floch",
@@ -889,9 +889,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "ivan-floch",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "ivan-floch"
+   "family_source": "name"
   },
   {
    "player": "Ondřej Stráský",
@@ -1034,9 +1034,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "ondrej-strasky",
    "family": "tempo",
-   "family_source": "keyword",
-   "player_id": "ondrej-strasky"
+   "family_source": "name"
   },
   {
    "player": "Yuuya Watanabe",
@@ -1179,9 +1179,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "yuuya-watanabe",
    "family": "tempo",
-   "family_source": "keyword",
-   "player_id": "yuuya-watanabe"
+   "family_source": "name"
   },
   {
    "player": "Lee Shi Tian",
@@ -1344,9 +1344,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "lee-shi-tian",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "lee-shi-tian"
+   "family_source": null
   }
  ],
  "unmatched_decks": [],

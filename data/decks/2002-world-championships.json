@@ -289,9 +289,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "carlos-romao"
+   "player_id": "carlos-romao",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Carlos Romão",
@@ -413,9 +413,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "carlos-romao"
+   "player_id": "carlos-romao",
+   "family": "tempo",
+   "family_source": "name"
   },
   {
    "player": "Mark Ziegner",
@@ -562,9 +562,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "mark-ziegner"
+   "player_id": "mark-ziegner",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Mark Ziegner",
@@ -711,9 +711,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "mark-ziegner"
+   "player_id": "mark-ziegner",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.63,
+   "family_like": [
+    "Affinity",
+    "Bant Aggro",
+    "Azorius Affinity"
+   ]
   },
   {
    "player": "Diego Ostrovich",
@@ -865,9 +871,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "diego-ostrovich"
+   "player_id": "diego-ostrovich",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Diego Ostrovich",
@@ -994,9 +1000,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "diego-ostrovich"
+   "player_id": "diego-ostrovich",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.64,
+   "family_like": [
+    "Bant Aggro",
+    "Monoblack Aggro",
+    "Affinity"
+   ]
   },
   {
    "player": "David Humpherys",
@@ -1158,9 +1170,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "dave-humpherys"
+   "player_id": "dave-humpherys",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "David Humpherys",
@@ -1283,9 +1295,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "dave-humpherys"
+   "player_id": "dave-humpherys",
+   "family": "tempo",
+   "family_source": "name"
   },
   {
    "player": "Sim Han How",
@@ -1412,9 +1424,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "sim-han-how"
+   "player_id": "sim-han-how",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Sim Han How",
@@ -1521,9 +1533,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "sim-han-how",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "sim-han-how"
+   "family_source": "name"
   },
   {
    "player": "John Larkin",
@@ -1675,9 +1687,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "john-larkin"
+   "player_id": "john-larkin",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "John Larkin",
@@ -1794,9 +1806,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "john-larkin"
+   "player_id": "john-larkin",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.62,
+   "family_like": [
+    "Blue Black Midrange",
+    "Jund",
+    "Abzan Megamorph"
+   ]
   },
   {
    "player": "Tuomas Kotiranta",
@@ -1968,9 +1986,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "tuomas-kotiranta"
+   "player_id": "tuomas-kotiranta",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Tuomas Kotiranta",
@@ -2107,9 +2125,15 @@
    "n_main": 60,
    "n_side": 14,
    "fidelity": "partial",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "tuomas-kotiranta"
+   "player_id": "tuomas-kotiranta",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.9,
+   "family_like": [
+    "Mono Black Zombies",
+    "Boros Aggro",
+    "Mardu Knight"
+   ]
   },
   {
    "player": "Ken Krouner",
@@ -2251,9 +2275,9 @@
    "n_main": 39,
    "n_side": 36,
    "fidelity": "partial",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ken-krouner"
+   "player_id": "ken-krouner",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Ken Krouner",
@@ -2370,9 +2394,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ken-krouner"
+   "player_id": "ken-krouner",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.63,
+   "family_like": [
+    "Affinity",
+    "Azorius Affinity",
+    "Bant Aggro"
+   ]
   }
  ],
  "unmatched_decks": [

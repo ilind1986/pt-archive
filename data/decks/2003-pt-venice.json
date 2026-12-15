@@ -151,9 +151,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "osyp-lebedowicz"
+   "player_id": "osyp-lebedowicz",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Tomi Walamies",
@@ -256,9 +256,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "tomi-walamies",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "tomi-walamies"
+   "family_source": "name"
   },
   {
    "player": "Jordan Berkowitz",
@@ -371,9 +371,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jordan-berkowitz"
+   "player_id": "jordan-berkowitz",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.89,
+   "family_like": [
+    "Eldrazi Aggro",
+    "Gruul Aggro",
+    "Red Green Fires"
+   ]
   },
   {
    "player": "William Jensen",
@@ -496,9 +502,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "william-jensen",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "william-jensen"
+   "family_source": "inferred",
+   "family_conf": 0.66,
+   "family_like": [
+    "Eldrazi Aggro",
+    "Gruul Aggro",
+    "Red Green Fires"
+   ]
   },
   {
    "player": "Gabriel Nassif",
@@ -621,9 +633,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "gabriel-nassif",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "gabriel-nassif"
+   "family_source": "name"
   },
   {
    "player": "Darwin Kastle",
@@ -731,9 +743,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "darwin-kastle",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "darwin-kastle"
+   "family_source": null
   },
   {
    "player": "Akihiro Kashima",
@@ -881,9 +893,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "akihiro-kashima",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "akihiro-kashima"
+   "family_source": null
   },
   {
    "player": "Mattias Jorstedt",
@@ -991,9 +1003,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "mattias-jorstedt",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "mattias-jorstedt"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

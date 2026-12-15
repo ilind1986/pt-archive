@@ -194,9 +194,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "ivan-floch",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "ivan-floch"
+   "family_source": "name"
   },
   {
    "player": "Jackson Cunningham",
@@ -314,9 +314,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jackson-cunningham",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "jackson-cunningham"
+   "family_source": "name"
   },
   {
    "player": "Pierre Mondon",
@@ -494,9 +494,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "pierre-mondon"
+   "player_id": "pierre-mondon",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Owen Turtenwald",
@@ -654,9 +654,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "owen-turtenwald",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "owen-turtenwald"
+   "family_source": "name"
   },
   {
    "player": "Patrick Cox",
@@ -799,9 +799,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "patrick-cox",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "patrick-cox"
+   "family_source": "name"
   },
   {
    "player": "Yuuki Ichikawa",
@@ -979,9 +979,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "yuuki-ichikawa"
+   "player_id": "yuuki-ichikawa",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "William Jensen",
@@ -1139,9 +1139,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "william-jensen",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "william-jensen"
+   "family_source": "name"
   },
   {
    "player": "Matt Sperling",
@@ -1274,9 +1274,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "matt-sperling",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "matt-sperling"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

@@ -179,9 +179,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "kenta-harane"
+   "player_id": "kenta-harane",
+   "family": "tempo",
+   "family_source": "name"
   },
   {
    "player": "Ken Yukuhiro",
@@ -319,9 +319,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ken-yukuhiro"
+   "player_id": "ken-yukuhiro",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Aura Hexproof",
+    "Monogreen Stompy",
+    "Rakdos Aggro"
+   ]
   },
   {
    "player": "Yuuta Takahashi",
@@ -484,9 +490,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "yuuta-takahashi"
+   "player_id": "yuuta-takahashi",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Shintaro Ishimura",
@@ -629,9 +635,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "shintaro-ishimura"
+   "player_id": "shintaro-ishimura",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Shota Yasooka",
@@ -824,9 +830,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "shota-yasooka"
+   "player_id": "shota-yasooka",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Akira Asahara",
@@ -994,9 +1000,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "akira-asahara"
+   "player_id": "akira-asahara",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Lee Shi Tian",
@@ -1149,9 +1155,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "lee-shi-tian"
+   "player_id": "lee-shi-tian",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Dmitri Butakov",
@@ -1289,9 +1295,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "dmitri-butakov",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "dmitri-butakov"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

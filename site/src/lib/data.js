@@ -89,7 +89,7 @@ function prepare(ix) {
   return ix;
 }
 
-export const FAMILIES = ['aggro', 'tempo', 'midrange', 'control', 'combo', 'prison'];
+export const FAMILIES = ['aggro', 'tempo', 'midrange', 'control', 'ramp', 'combo', 'prison'];
 export const TYPES = { standard: 'Standard', extended: 'Extended', modern: 'Modern', pioneer: 'Pioneer', legacy: 'Legacy', vintage: 'Vintage', block: 'Block', limited: 'Limited', arena: 'Arena' };
 
 export const fmtDate = (iso) =>

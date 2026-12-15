@@ -194,9 +194,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "control",
-   "family_source": "keyword",
-   "player_id": "thoralf-severin"
+   "player_id": "thoralf-severin",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Alvaro Fernandez Torres",
@@ -334,9 +334,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "alvaro-fernandez-torres"
+   "player_id": "alvaro-fernandez-torres",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Monogreen Stompy",
+    "Aura Hexproof",
+    "Boros Heroic"
+   ]
   },
   {
    "player": "Sean Gifford",
@@ -519,9 +525,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "control",
-   "family_source": "keyword",
-   "player_id": "sean-gifford"
+   "player_id": "sean-gifford",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.54,
+   "family_like": [
+    "Temur Energy",
+    "Temur Lukka",
+    "Abzan"
+   ]
   },
   {
    "player": "Zhang Zhiyang",
@@ -704,9 +716,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "zhang-zhiyang"
+   "player_id": "zhang-zhiyang",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Manuel Lenz",
@@ -904,9 +916,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "manuel-lenz"
+   "player_id": "manuel-lenz",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.57,
+   "family_like": [
+    "The Rock",
+    "Jund Sacrifice",
+    "Temur Otters"
+   ]
   },
   {
    "player": "David Mines",
@@ -1099,9 +1117,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "david-mines"
+   "player_id": "david-mines",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Juan Jose Rodriguez Lopez",
@@ -1239,9 +1257,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "juan-jose-rodriguez-lopez"
+   "player_id": "juan-jose-rodriguez-lopez",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Martin Müller",
@@ -1399,9 +1417,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "martin-muller"
+   "player_id": "martin-muller",
+   "family": "combo",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

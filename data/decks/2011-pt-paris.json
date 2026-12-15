@@ -181,9 +181,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ben-stark"
+   "player_id": "ben-stark",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Paul Rietzl",
@@ -341,9 +341,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "paul-rietzl"
+   "player_id": "paul-rietzl",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Vincent Lemoine",
@@ -496,9 +496,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "vincent-lemoine"
+   "player_id": "vincent-lemoine",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Naoki Nakada",
@@ -666,9 +666,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "naoki-nakada"
+   "player_id": "naoki-nakada",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Nico Bohny",
@@ -811,9 +811,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "nico-bohny"
+   "player_id": "nico-bohny",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Green White Rebels",
+    "Monowhite Rebels",
+    "Simic Aggro"
+   ]
   },
   {
    "player": "Patrick Chapin",
@@ -986,9 +992,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "patrick-chapin",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "patrick-chapin"
+   "family_source": "name"
   },
   {
    "player": "Tom Martell",
@@ -1136,9 +1142,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "tom-martell"
+   "player_id": "tom-martell",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Shintaro Ishimura",
@@ -1291,9 +1297,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "shintaro-ishimura"
+   "player_id": "shintaro-ishimura",
+   "family": "control",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

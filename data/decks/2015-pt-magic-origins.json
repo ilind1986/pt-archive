@@ -144,9 +144,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "joel-larsson",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "joel-larsson"
+   "family_source": "name"
   },
   {
    "player": "Mike Sigrist",
@@ -284,9 +284,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "mike-sigrist"
+   "player_id": "mike-sigrist",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.54,
+   "family_like": [
+    "Selesnya Aggro",
+    "Monoblack Aggro",
+    "Boros Aggro"
+   ]
   },
   {
    "player": "Paul Jackson",
@@ -414,9 +420,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "paul-jackson"
+   "player_id": "paul-jackson",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.56,
+   "family_like": [
+    "Mono Green Aggro",
+    "Red Green White Aggro",
+    "Goblins"
+   ]
   },
   {
    "player": "Matt Sperling",
@@ -589,9 +601,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "matt-sperling",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "matt-sperling"
+   "family_source": "name"
   },
   {
    "player": "Kentaro Yamamoto",
@@ -744,9 +756,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "kentaro-yamamoto"
+   "player_id": "kentaro-yamamoto",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Stephen Neal",
@@ -879,9 +891,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "stephen-neal",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "stephen-neal"
+   "family_source": "name"
   },
   {
    "player": "Patrick Cox",
@@ -1004,9 +1016,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "patrick-cox",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "patrick-cox"
+   "family_source": "name"
   },
   {
    "player": "Stephen Berrios",
@@ -1144,9 +1156,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "stephen-berrios"
+   "player_id": "stephen-berrios",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.78,
+   "family_like": [
+    "Boros Aggro",
+    "Red Deck Wins",
+    "Naya Aggro"
+   ]
   }
  ],
  "unmatched_decks": [],

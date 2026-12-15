@@ -199,9 +199,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "zvi-mowshowitz"
+   "player_id": "zvi-mowshowitz",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.69,
+   "family_like": [
+    "Opp-Orb",
+    "RUB Psychatog",
+    "Psychatog"
+   ]
   },
   {
    "player": "Tsuyoshi Fujita",
@@ -323,9 +329,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "tsuyoshi-fujita",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "tsuyoshi-fujita"
+   "family_source": "name"
   },
   {
    "player": "Lucas Hager",
@@ -442,9 +448,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "lucas-hager",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "lucas-hager"
+   "family_source": "name"
   },
   {
    "player": "Chris Benafel",
@@ -611,9 +617,9 @@
    "n_main": 60,
    "n_side": 45,
    "fidelity": "partial",
+   "player_id": "chris-benafel",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "chris-benafel"
+   "family_source": "name"
   },
   {
    "player": "Ryan Fuller",
@@ -730,9 +736,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "ryan-fuller",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "ryan-fuller"
+   "family_source": "name"
   },
   {
    "player": "Philip Freneau",
@@ -899,9 +905,9 @@
    "n_main": 60,
    "n_side": 45,
    "fidelity": "partial",
+   "player_id": "philip-freneau",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "philip-freneau"
+   "family_source": "name"
   },
   {
    "player": "David Williams",
@@ -1028,9 +1034,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "david-williams",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "david-williams"
+   "family_source": "name"
   },
   {
    "player": "Frederico Bastos",
@@ -1167,9 +1173,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "frederico-bastos",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "frederico-bastos"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [

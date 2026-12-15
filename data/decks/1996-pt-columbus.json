@@ -236,9 +236,9 @@
    "n_main": 61,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "olle-rade",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "olle-rade"
+   "family_source": "name"
   },
   {
    "player": "Sean Fleischman",
@@ -420,9 +420,9 @@
    "n_main": 61,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "sean-fleischman",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "sean-fleischman"
+   "family_source": "name"
   },
   {
    "player": "Alvaro Marques",
@@ -594,9 +594,9 @@
    "n_main": 61,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "alvaro-marques",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "alvaro-marques"
+   "family_source": "name"
   },
   {
    "player": "Peter Radonjic",
@@ -748,9 +748,9 @@
    "n_main": 60,
    "n_side": 11,
    "fidelity": "partial",
+   "player_id": "peter-radonjic",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "peter-radonjic"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [

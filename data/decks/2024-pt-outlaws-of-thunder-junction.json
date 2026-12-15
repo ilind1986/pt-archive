@@ -209,9 +209,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "yoshihiko-ikawa",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "yoshihiko-ikawa"
+   "family_source": "name"
   },
   {
    "player": "Yuta Takahashi",
@@ -384,9 +384,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "yuta-takahashi",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "yuta-takahashi"
+   "family_source": "name"
   },
   {
    "player": "Tatsumi Matsuura",
@@ -529,9 +529,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "tatsumi-matsuura"
+   "player_id": "tatsumi-matsuura",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Arne Huschenbeth",
@@ -719,9 +719,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "arne-huschenbeth"
+   "player_id": "arne-huschenbeth",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Rei Zhang",
@@ -909,9 +909,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "rei-zhang"
+   "player_id": "rei-zhang",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.68,
+   "family_like": [
+    "Golgari Aggro",
+    "Goblins",
+    "Red Deck Wins"
+   ]
   },
   {
    "player": "Lucas Duchow",
@@ -1114,9 +1120,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "lucas-duchow"
+   "player_id": "lucas-duchow",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Jason Ye",
@@ -1309,9 +1315,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jason-ye",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "jason-ye"
+   "family_source": "name"
   },
   {
    "player": "Sean Goddard",
@@ -1454,9 +1460,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "sean-goddard",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "sean-goddard"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

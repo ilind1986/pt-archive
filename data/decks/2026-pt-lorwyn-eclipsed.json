@@ -184,9 +184,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "christoffer-larsen"
+   "player_id": "christoffer-larsen",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Toni Portolan",
@@ -374,9 +374,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "toni-portolan",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "toni-portolan"
+   "family_source": "name"
   },
   {
    "player": "Eduardo Sajgalik",
@@ -539,9 +539,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "eduardo-sajgalik"
+   "player_id": "eduardo-sajgalik",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.61,
+   "family_like": [
+    "Eldrazi Aggro",
+    "Gruul Aggro",
+    "Mono Green Aggro"
+   ]
   },
   {
    "player": "Marco Belacca",
@@ -724,9 +730,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "marco-belacca",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "marco-belacca"
+   "family_source": "name"
   },
   {
    "player": "Francisco Sánchez",
@@ -894,9 +900,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "francisco-sanchez"
+   "player_id": "francisco-sanchez",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Luis Salvatto",
@@ -1039,9 +1045,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "luis-salvatto"
+   "player_id": "luis-salvatto",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Cyprien Tron",
@@ -1204,9 +1210,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "cyprien-tron"
+   "player_id": "cyprien-tron",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Guglielmo Lupi",
@@ -1394,9 +1400,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "guglielmo-lupi",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "guglielmo-lupi"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

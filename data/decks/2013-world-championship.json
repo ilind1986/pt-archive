@@ -210,9 +210,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "shahar-shenhar",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "shahar-shenhar"
+   "family_source": "name"
   },
   {
    "player": "Shahar Shenhar",
@@ -375,9 +375,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "shahar-shenhar",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "shahar-shenhar"
+   "family_source": "name"
   },
   {
    "player": "Reid Duke",
@@ -520,9 +520,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "reid-duke"
+   "player_id": "reid-duke",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Reid Duke",
@@ -705,9 +705,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "reid-duke",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "reid-duke"
+   "family_source": "name"
   },
   {
    "player": "Ben Stark",
@@ -905,9 +905,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "ben-stark",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "ben-stark"
+   "family_source": "name"
   },
   {
    "player": "Ben Stark",
@@ -1080,9 +1080,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "ben-stark",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "ben-stark"
+   "family_source": "name"
   },
   {
    "player": "Josh Utter-Leyton",
@@ -1240,9 +1240,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "josh-utter-leyton"
+   "player_id": "josh-utter-leyton",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Josh Utter-Leyton",
@@ -1415,9 +1415,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "josh-utter-leyton",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "josh-utter-leyton"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

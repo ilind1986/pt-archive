@@ -199,9 +199,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "eli-loveman"
+   "player_id": "eli-loveman",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Matt Sperling",
@@ -354,9 +354,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "matt-sperling"
+   "player_id": "matt-sperling",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Adrian Zhu",
@@ -504,9 +504,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "control",
-   "family_source": "keyword",
-   "player_id": "adrian-zhu"
+   "player_id": "adrian-zhu",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Alexander Hayne",
@@ -649,9 +649,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "partial",
-   "family": "control",
-   "family_source": "keyword",
-   "player_id": "alexander-hayne"
+   "player_id": "alexander-hayne",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Thien Nguyen",
@@ -819,9 +819,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "thien-nguyen"
+   "player_id": "thien-nguyen",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.55,
+   "family_like": [
+    "Temur Treasures",
+    "The Rock",
+    "Boss Naya"
+   ]
   },
   {
    "player": "Brian Braun-Duin",
@@ -974,9 +980,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "brian-braun-duin"
+   "player_id": "brian-braun-duin",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Javier Domínguez",
@@ -1164,9 +1170,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "javier-dominguez"
+   "player_id": "javier-dominguez",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Chris Kvartek",
@@ -1309,9 +1315,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "chris-kvartek"
+   "player_id": "chris-kvartek",
+   "family": "aggro",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

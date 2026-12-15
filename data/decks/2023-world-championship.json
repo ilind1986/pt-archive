@@ -199,9 +199,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jean-emmanuel-depraz"
+   "player_id": "jean-emmanuel-depraz",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Kazune Kosaka",
@@ -374,9 +374,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "kazune-kosaka"
+   "player_id": "kazune-kosaka",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Simon Nielsen",
@@ -529,9 +529,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "simon-nielsen"
+   "player_id": "simon-nielsen",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Anthony Lee",
@@ -729,9 +729,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "anthony-lee",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "anthony-lee"
+   "family_source": "name"
   },
   {
    "player": "Reid Duke",
@@ -899,9 +899,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "reid-duke",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "reid-duke"
+   "family_source": null
   },
   {
    "player": "Willy Edel",
@@ -1079,9 +1079,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "willy-edel",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "willy-edel"
+   "family_source": "name"
   },
   {
    "player": "Gregory Orange",
@@ -1269,9 +1269,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "gregory-orange",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "gregory-orange"
+   "family_source": "name"
   },
   {
    "player": "Lorenzo Terlizzi",
@@ -1464,9 +1464,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "lorenzo-terlizzi"
+   "player_id": "lorenzo-terlizzi",
+   "family": "midrange",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

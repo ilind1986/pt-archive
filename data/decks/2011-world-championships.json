@@ -284,9 +284,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jun-ya-iyanaga"
+   "player_id": "jun-ya-iyanaga",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Jun'ya Iyanaga",
@@ -483,9 +483,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jun-ya-iyanaga",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "jun-ya-iyanaga"
+   "family_source": null
   },
   {
    "player": "Richard Bland",
@@ -622,9 +622,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "richard-bland",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "richard-bland"
+   "family_source": "name"
   },
   {
    "player": "Richard Bland",
@@ -796,9 +796,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "richard-bland",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "richard-bland"
+   "family_source": "name"
   },
   {
    "player": "Conley Woods",
@@ -925,9 +925,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "conley-woods"
+   "player_id": "conley-woods",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Conley Woods",
@@ -1124,9 +1124,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "conley-woods",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "conley-woods"
+   "family_source": "name"
   },
   {
    "player": "David Caplan",
@@ -1238,9 +1238,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "david-caplan",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "david-caplan"
+   "family_source": "name"
   },
   {
    "player": "David Caplan",
@@ -1417,9 +1417,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "david-caplan",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "david-caplan"
+   "family_source": "name"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -1601,9 +1601,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "paulo-vitor-damo-da-rosa",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "paulo-vitor-damo-da-rosa"
+   "family_source": "name"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -1731,9 +1731,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "paulo-vitor-damo-da-rosa"
+   "player_id": "paulo-vitor-damo-da-rosa",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Luis Scott-Vargas",
@@ -1861,9 +1861,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "luis-scott-vargas"
+   "player_id": "luis-scott-vargas",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Josh Utter-Leyton",
@@ -1991,9 +1991,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "josh-utter-leyton"
+   "player_id": "josh-utter-leyton",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Craig Wescoe",
@@ -2145,9 +2145,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "craig-wescoe",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "craig-wescoe"
+   "family_source": "name"
   },
   {
    "player": "Craig Wescoe",
@@ -2314,9 +2314,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "craig-wescoe"
+   "player_id": "craig-wescoe",
+   "family": "midrange",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [

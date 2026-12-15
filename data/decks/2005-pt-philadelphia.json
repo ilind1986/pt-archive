@@ -211,9 +211,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "gadiel-szleifer",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "gadiel-szleifer"
+   "family_source": null
   },
   {
    "player": "Kenji Tsumura",
@@ -391,9 +391,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "kenji-tsumura"
+   "player_id": "kenji-tsumura",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Steven Wolfman",
@@ -536,9 +536,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "steven-wolfman"
+   "player_id": "steven-wolfman",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Olivier Ruel",
@@ -706,9 +706,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "olivier-ruel"
+   "player_id": "olivier-ruel",
+   "family": "ramp",
+   "family_source": "inferred",
+   "family_conf": 0.56,
+   "family_like": [
+    "Gruul Ramp",
+    "Delirium Ramp",
+    "Sultai Yorion Ultimatum"
+   ]
   },
   {
    "player": "Ryan Cimera",
@@ -811,9 +817,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ryan-cimera"
+   "player_id": "ryan-cimera",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.75,
+   "family_like": [
+    "Boros Bushwacker",
+    "White Weenie",
+    "Boros Aggro"
+   ]
   },
   {
    "player": "Jeff Novekoff",
@@ -966,9 +978,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jeff-novekoff",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "jeff-novekoff"
+   "family_source": null
   },
   {
    "player": "Mark Herberholz",
@@ -1156,9 +1168,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "mark-herberholz"
+   "player_id": "mark-herberholz",
+   "family": "ramp",
+   "family_source": "inferred",
+   "family_conf": 0.5,
+   "family_like": [
+    "Gruul Ramp",
+    "Snow Mana Ramp",
+    "Delirium Ramp"
+   ]
   },
   {
    "player": "André Müller",
@@ -1326,9 +1344,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "andre-muller",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "andre-muller"
+   "family_source": null
   }
  ],
  "unmatched_decks": [],

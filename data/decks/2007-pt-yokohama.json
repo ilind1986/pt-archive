@@ -211,9 +211,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "guillaume-wafo-tapa",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "guillaume-wafo-tapa"
+   "family_source": "name"
   },
   {
    "player": "Kazuya Mitamura",
@@ -361,9 +361,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "kazuya-mitamura",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "kazuya-mitamura"
+   "family_source": "name"
   },
   {
    "player": "Mark Herberholz",
@@ -556,9 +556,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "mark-herberholz",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "mark-herberholz"
+   "family_source": "name"
   },
   {
    "player": "Tomoharu Saito",
@@ -661,9 +661,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "tomoharu-saito",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "tomoharu-saito"
+   "family_source": "name"
   },
   {
    "player": "Paulo Carvalho",
@@ -786,9 +786,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "paulo-carvalho"
+   "player_id": "paulo-carvalho",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Raphaël Lévy",
@@ -901,9 +901,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "raphael-levy",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "raphael-levy"
+   "family_source": "name"
   },
   {
    "player": "Masashi Oiso",
@@ -1026,9 +1026,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "masashi-oiso"
+   "player_id": "masashi-oiso",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Sebastian Thaler",
@@ -1176,9 +1176,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "sebastian-thaler"
+   "player_id": "sebastian-thaler",
+   "family": "ramp",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

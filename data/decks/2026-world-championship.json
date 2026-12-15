@@ -229,9 +229,13 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "stefan-schutz"
+   "player_id": "stefan-schutz",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.68,
+   "family_like": [
+    "Izzet Lesson"
+   ]
   },
   {
    "player": "Eduardo Sajgalik",
@@ -389,9 +393,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "eduardo-sajgalik"
+   "player_id": "eduardo-sajgalik",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.57,
+   "family_like": [
+    "Selesnya Landfall",
+    "Red Deck Wins",
+    "Mono Green Aggro"
+   ]
   },
   {
    "player": "Kellen Pastore",
@@ -544,9 +554,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "kellen-pastore"
+   "player_id": "kellen-pastore",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "James Drake",
@@ -684,9 +694,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "james-drake"
+   "player_id": "james-drake",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Charis Kikadis",
@@ -839,9 +849,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "charis-kikadis"
+   "player_id": "charis-kikadis",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Arne Huschenbeth",
@@ -1024,9 +1034,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "arne-huschenbeth",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "arne-huschenbeth"
+   "family_source": "name"
   },
   {
    "player": "Shuhei Nakamura",
@@ -1184,9 +1194,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "shuhei-nakamura"
+   "player_id": "shuhei-nakamura",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.79,
+   "family_like": [
+    "Gruul Aggro",
+    "Red Deck Wins",
+    "Eldrazi Aggro"
+   ]
   },
   {
    "player": "Abe Schnake",
@@ -1359,9 +1375,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "abe-schnake"
+   "player_id": "abe-schnake",
+   "family": "midrange",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

@@ -198,7 +198,8 @@ def main():
                 d = {**d, "archetype": limited_label(d, cards)}
             st = next((s for s in stats.get("decks", []) if s["player"] == d["player"] and s["format"] == d["format"]), {})
             decks.append({"i": i, "player": d["player"], "player_id": d.get("player_id"), "placing": d["placing"],
-                          "archetype": own_arch(d.get("archetype"), d["format"]), "family": d.get("family"), "format": d["format"],
+                          "archetype": own_arch(d.get("archetype"), d["format"]), "family": d.get("family"), "family_source": d.get("family_source"),
+                          "family_conf": d.get("family_conf"), "family_like": d.get("family_like"), "format": d["format"],
                           "limited": d["limited"], "fidelity": d["fidelity"], "note": d.get("note"),
                           "source_url": d["source_url"], "main": d["main"], "side": d["side"],
                           "curve": st.get("curve"), "colors": st.get("colors"),

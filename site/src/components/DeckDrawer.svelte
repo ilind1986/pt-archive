@@ -34,6 +34,10 @@
   function onkey(e) { if (e.key === 'Escape') close(); }
   let panel;
   $effect(() => { panel?.focus(); });
+  // why this deck is in its family: its name, or (when inferred) the named decks its card mix is closest to
+  const famWhy = $derived(d.family_source === 'inferred'
+    ? `Inferred from what the deck plays: its mix of creatures, answers, card draw and mana is closest to named ${d.family} decks such as ${(d.family_like ?? []).join(', ')} (${Math.round((d.family_conf ?? 0) * 100)}% of the vote).`
+    : d.family_source === 'curated' ? 'Family set by hand.' : `Family from the deck's name.`);
 </script>
 
 <svelte:window onkeydown={onkey} />
@@ -43,7 +47,9 @@
     <div>
       <span class="small muted">{ordinal(d.placing)} · {ev.name} · {d.stage === 'swiss' ? 'Played in the Swiss rounds' : `Played in the Top ${ev.cut || 8}`}</span>
       <h2><Mana cost={cost(d.c || 'C')} size={22} /> {d.archetype ?? `${colorName(d.c)} ${d.limited ? 'draft deck' : 'deck'}`}</h2>
-      <p class="fmtline"><span class="fmt">{d.format}</span></p>
+      <p class="fmtline"><span class="fmt">{d.format}</span>
+        {#if d.family}<span class="fam" class:guess={d.family_source === 'inferred'} title={famWhy}><i class="dot fam-{d.family}"></i>{d.family}{#if d.family_source === 'inferred'}<span class="muted"> · inferred</span>{/if}</span>{/if}
+      </p>
       <a href={href('player/' + d.player_id)}>{d.player}</a>
     </div>
     <button class="x" onclick={close} aria-label="Close">×</button>
@@ -131,7 +137,10 @@
   @keyframes fade { from { opacity: 0; } }
   header { display: flex; justify-content: space-between; gap: 12px; }
   header h2 { font-size: 28px; margin: 4px 0; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-  .fmtline { margin: 2px 0 6px; }
+  .fmtline { margin: 2px 0 6px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .fam { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; padding: 2px 10px; border-radius: 99px; border: 1px solid var(--line); cursor: help; }
+  .fam.guess { border-style: dashed; }
+  .fam .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
   .fmt { display: inline-block; font-size: 13px; font-weight: 600; padding: 2px 10px; border-radius: 99px; background: var(--bg); border: 1px solid var(--line); }
   header a { text-decoration: none; font-weight: 500; }
   .x { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: var(--raise); font-size: 24px; line-height: 1; flex: none; }

@@ -329,9 +329,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "brian-selden",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "brian-selden"
+   "family_source": "name"
   },
   {
    "player": "Brian Selden",
@@ -417,9 +417,9 @@
    "n_main": 61,
    "n_side": 0,
    "fidelity": "maindeck-only",
+   "player_id": "brian-selden",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "brian-selden"
+   "family_source": "name"
   },
   {
    "player": "Ben Rubin",
@@ -541,9 +541,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "ben-rubin",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "ben-rubin"
+   "family_source": "name"
   },
   {
    "player": "Ben Rubin",
@@ -665,9 +665,9 @@
    "n_main": 61,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "ben-rubin",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "ben-rubin"
+   "family_source": "name"
   },
   {
    "player": "Jon Finkel",
@@ -774,9 +774,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jon-finkel",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "jon-finkel"
+   "family_source": "name"
   },
   {
    "player": "Jon Finkel",
@@ -968,9 +968,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jon-finkel",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "jon-finkel"
+   "family_source": "inferred",
+   "family_conf": 0.56,
+   "family_like": [
+    "Monowhite Tokens",
+    "Goblins",
+    "Green White Rebels"
+   ]
   },
   {
    "player": "Raphaël Lévy",
@@ -1132,9 +1138,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "raphael-levy",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "raphael-levy"
+   "family_source": "name"
   },
   {
    "player": "Scott Johns",
@@ -1326,9 +1332,9 @@
    "n_main": 61,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "scott-johns",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "scott-johns"
+   "family_source": "name"
   },
   {
    "player": "Chris Pikula",
@@ -1435,9 +1441,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "chris-pikula",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "chris-pikula"
+   "family_source": "name"
   },
   {
    "player": "Brian Hacker",
@@ -1594,9 +1600,9 @@
    "n_main": 61,
    "n_side": 14,
    "fidelity": "partial",
+   "player_id": "brian-hacker",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "brian-hacker"
+   "family_source": "name"
   },
   {
    "player": "Brian Hacker",
@@ -1714,9 +1720,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "brian-hacker",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "brian-hacker"
+   "family_source": "name"
   },
   {
    "player": "Alan Comer",
@@ -1903,9 +1909,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "alan-comer",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "alan-comer"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [

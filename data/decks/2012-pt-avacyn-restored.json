@@ -149,9 +149,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "alexander-hayne"
+   "player_id": "alexander-hayne",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Temur Reclamation",
+    "UBw Control Dragon",
+    "UB Control Dragon"
+   ]
   },
   {
    "player": "Gaudenis Vidugiris",
@@ -279,9 +285,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "gaudenis-vidugiris",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "gaudenis-vidugiris"
+   "family_source": "name"
   },
   {
    "player": "Josh Cho",
@@ -429,9 +435,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "josh-cho"
+   "player_id": "josh-cho",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Ken Yukuhiro",
@@ -569,9 +575,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "ken-yukuhiro",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "ken-yukuhiro"
+   "family_source": null
   },
   {
    "player": "Jon Finkel",
@@ -699,9 +705,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jon-finkel",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "jon-finkel"
+   "family_source": "name"
   },
   {
    "player": "Denniz Rachid",
@@ -859,9 +865,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "denniz-rachid",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "denniz-rachid"
+   "family_source": "name"
   },
   {
    "player": "Thomas Holzinger",
@@ -1019,9 +1025,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "thomas-holzinger"
+   "player_id": "thomas-holzinger",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Naoki Shimizu",
@@ -1169,9 +1175,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "naoki-shimizu"
+   "player_id": "naoki-shimizu",
+   "family": "midrange",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

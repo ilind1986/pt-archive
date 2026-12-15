@@ -204,9 +204,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "ken-ho",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "ken-ho"
+   "family_source": null
   },
   {
    "player": "Olivier Ruel",
@@ -328,9 +328,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "olivier-ruel",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "olivier-ruel"
+   "family_source": "name"
   },
   {
    "player": "Rob Dougherty",
@@ -437,9 +437,9 @@
    "n_main": 61,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "rob-dougherty",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "rob-dougherty"
+   "family_source": "name"
   },
   {
    "player": "Jens Thorén",
@@ -546,9 +546,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jens-thoren",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "jens-thoren"
+   "family_source": "name"
   },
   {
    "player": "Sylvain Lauriol",
@@ -695,9 +695,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "sylvain-lauriol"
+   "player_id": "sylvain-lauriol",
+   "family": "tempo",
+   "family_source": "name"
   },
   {
    "player": "Nicolas Olivieri",
@@ -819,9 +819,9 @@
    "n_main": 60,
    "n_side": 14,
    "fidelity": "partial",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "nicolas-olivieri"
+   "player_id": "nicolas-olivieri",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Osyp Lebedowicz",
@@ -938,9 +938,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "osyp-lebedowicz"
+   "player_id": "osyp-lebedowicz",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Psychatog",
+    "Cog Control",
+    "Owling Mine"
+   ]
   },
   {
    "player": "Christophe Haim",
@@ -1067,9 +1073,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "christophe-haim"
+   "player_id": "christophe-haim",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.63,
+   "family_like": [
+    "Affinity",
+    "Azorius Affinity",
+    "Monogreen Stompy"
+   ]
   }
  ],
  "unmatched_decks": [

@@ -234,9 +234,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jan-moritz-merkel"
+   "player_id": "jan-moritz-merkel",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.69,
+   "family_like": [
+    "Jeskai Control",
+    "Rising Waters",
+    "UB Control"
+   ]
   },
   {
    "player": "Jan-Moritz Merkel",
@@ -409,9 +415,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jan-moritz-merkel",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "jan-moritz-merkel"
+   "family_source": "name"
   },
   {
    "player": "Simon Nielsen",
@@ -584,9 +590,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "simon-nielsen"
+   "player_id": "simon-nielsen",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Simon Nielsen",
@@ -749,9 +755,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "simon-nielsen"
+   "player_id": "simon-nielsen",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Hisamichi Yoshigoe",
@@ -919,9 +925,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "hisamichi-yoshigoe",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "hisamichi-yoshigoe"
+   "family_source": "name"
   },
   {
    "player": "Hisamichi Yoshigoe",
@@ -1104,9 +1110,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "hisamichi-yoshigoe",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "hisamichi-yoshigoe"
+   "family_source": "name"
   },
   {
    "player": "Mike Sigrist",
@@ -1309,9 +1315,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "mike-sigrist",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "mike-sigrist"
+   "family_source": "name"
   },
   {
    "player": "Mike Sigrist",
@@ -1489,9 +1495,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "mike-sigrist"
+   "player_id": "mike-sigrist",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "David Inglis",
@@ -1674,9 +1680,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "david-inglis",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "david-inglis"
+   "family_source": "name"
   },
   {
    "player": "David Inglis",
@@ -1834,9 +1840,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "david-inglis"
+   "player_id": "david-inglis",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Karl Sarap",
@@ -2044,9 +2050,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "karl-sarap"
+   "player_id": "karl-sarap",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Karl Sarap",
@@ -2214,9 +2220,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "karl-sarap"
+   "player_id": "karl-sarap",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Zachary Kiihne",
@@ -2389,9 +2395,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "zachary-kiihne"
+   "player_id": "zachary-kiihne",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Zachary Kiihne",
@@ -2554,9 +2560,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "zachary-kiihne"
+   "player_id": "zachary-kiihne",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Shota Yasooka",
@@ -2734,9 +2740,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "shota-yasooka"
+   "player_id": "shota-yasooka",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Shota Yasooka",
@@ -2909,9 +2915,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "shota-yasooka"
+   "player_id": "shota-yasooka",
+   "family": "combo",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

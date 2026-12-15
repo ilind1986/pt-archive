@@ -199,9 +199,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "bradley-barclay",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "bradley-barclay"
+   "family_source": "name"
   },
   {
    "player": "Autumn Burchett",
@@ -344,9 +344,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "autumn-burchett",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "autumn-burchett"
+   "family_source": "name"
   },
   {
    "player": "Autumn Burchett",
@@ -474,9 +474,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "autumn-burchett",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "autumn-burchett"
+   "family_source": "name"
   },
   {
    "player": "Andrea Mengucci",
@@ -659,9 +659,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "andrea-mengucci"
+   "player_id": "andrea-mengucci",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Tomáš Pokorný",
@@ -794,9 +794,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "tomas-pokorny",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "tomas-pokorny"
+   "family_source": "name"
   },
   {
    "player": "Tomáš Pokorný",
@@ -959,9 +959,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "tomas-pokorny"
+   "player_id": "tomas-pokorny",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Luca Magni",
@@ -1109,9 +1109,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "luca-magni"
+   "player_id": "luca-magni",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.54,
+   "family_like": [
+    "Gruul Aggro",
+    "Red Deck Wins",
+    "Golgari Aggro"
+   ]
   },
   {
    "player": "Luca Magni",
@@ -1294,9 +1300,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "luca-magni"
+   "player_id": "luca-magni",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Brad Nelson",
@@ -1479,9 +1485,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "brad-nelson"
+   "player_id": "brad-nelson",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Jan-Moritz Merkel",
@@ -1634,9 +1640,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jan-moritz-merkel",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "jan-moritz-merkel"
+   "family_source": "name"
   },
   {
    "player": "Jan-Moritz Merkel",
@@ -1824,9 +1830,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jan-moritz-merkel",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "jan-moritz-merkel"
+   "family_source": "name"
   },
   {
    "player": "Gabriel Nassif",
@@ -1979,9 +1985,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "gabriel-nassif",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "gabriel-nassif"
+   "family_source": "name"
   },
   {
    "player": "Gabriel Nassif",
@@ -2159,9 +2165,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "gabriel-nassif",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "gabriel-nassif"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

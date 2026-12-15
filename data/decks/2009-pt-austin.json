@@ -196,9 +196,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "brian-kibler",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "brian-kibler"
+   "family_source": "name"
   },
   {
    "player": "Tsuyoshi Ikeda",
@@ -356,9 +356,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "tsuyoshi-ikeda",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "tsuyoshi-ikeda"
+   "family_source": "name"
   },
   {
    "player": "Naoki Shimizu",
@@ -526,9 +526,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "naoki-shimizu"
+   "player_id": "naoki-shimizu",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Hunter Burton",
@@ -676,9 +676,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "hunter-burton",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "hunter-burton"
+   "family_source": "name"
   },
   {
    "player": "Evangelos Papatrarouchas",
@@ -831,9 +831,9 @@
    "n_main": 61,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "evangelos-papatrarouchas"
+   "player_id": "evangelos-papatrarouchas",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Yuuya Watanabe",
@@ -986,9 +986,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "yuuya-watanabe"
+   "player_id": "yuuya-watanabe",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Martin Jůza",
@@ -1156,9 +1156,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "martin-juza",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "martin-juza"
+   "family_source": "name"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -1311,9 +1311,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "paulo-vitor-damo-da-rosa"
+   "player_id": "paulo-vitor-damo-da-rosa",
+   "family": "combo",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

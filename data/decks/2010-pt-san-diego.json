@@ -176,9 +176,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "simon-gortzen"
+   "player_id": "simon-gortzen",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Kyle Boggemes",
@@ -331,9 +331,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "kyle-boggemes"
+   "player_id": "kyle-boggemes",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Luis Scott-Vargas",
@@ -526,9 +526,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "luis-scott-vargas"
+   "player_id": "luis-scott-vargas",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Craig Wescoe",
@@ -661,9 +661,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "craig-wescoe",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "craig-wescoe"
+   "family_source": "name"
   },
   {
    "player": "Daniel Gräfensteiner",
@@ -816,9 +816,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "daniel-grafensteiner",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "daniel-grafensteiner"
+   "family_source": null
   },
   {
    "player": "Niels Viaene",
@@ -986,9 +986,9 @@
    "n_main": 61,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "niels-viaene",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "niels-viaene"
+   "family_source": null
   },
   {
    "player": "Yoshihiko Ikawa",
@@ -1121,9 +1121,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "yoshihiko-ikawa"
+   "player_id": "yoshihiko-ikawa",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Jeroen Kanis",
@@ -1241,9 +1241,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jeroen-kanis",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "jeroen-kanis"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

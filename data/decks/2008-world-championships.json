@@ -274,9 +274,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "antti-malin",
    "family": "tempo",
-   "family_source": "keyword",
-   "player_id": "antti-malin"
+   "family_source": "name"
   },
   {
    "player": "Antti Malin",
@@ -413,9 +413,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "antti-malin",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "antti-malin"
+   "family_source": "name"
   },
   {
    "player": "Jamie Parke",
@@ -592,9 +592,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jamie-parke",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "jamie-parke"
+   "family_source": "name"
   },
   {
    "player": "Jamie Parke",
@@ -761,9 +761,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jamie-parke",
    "family": "tempo",
-   "family_source": "keyword",
-   "player_id": "jamie-parke"
+   "family_source": "name"
   },
   {
    "player": "Tsuyoshi Ikeda",
@@ -885,9 +885,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "tsuyoshi-ikeda",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "tsuyoshi-ikeda"
+   "family_source": "name"
   },
   {
    "player": "Hannes Kerem",
@@ -1009,9 +1009,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "hannes-kerem",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "hannes-kerem"
+   "family_source": null
   },
   {
    "player": "Hannes Kerem",
@@ -1178,9 +1178,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "hannes-kerem"
+   "player_id": "hannes-kerem",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -1322,9 +1322,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "paulo-vitor-damo-da-rosa",
    "family": "tempo",
-   "family_source": "keyword",
-   "player_id": "paulo-vitor-damo-da-rosa"
+   "family_source": "name"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -1455,9 +1455,9 @@
    "n_main": 60,
    "n_side": 0,
    "fidelity": "maindeck-only",
+   "player_id": "paulo-vitor-damo-da-rosa",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "paulo-vitor-damo-da-rosa"
+   "family_source": "name"
   },
   {
    "player": "Kenji Tsumura",
@@ -1589,9 +1589,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "kenji-tsumura",
    "family": "tempo",
-   "family_source": "keyword",
-   "player_id": "kenji-tsumura"
+   "family_source": "name"
   },
   {
    "player": "Kenji Tsumura",
@@ -1728,9 +1728,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "kenji-tsumura",
    "family": "tempo",
-   "family_source": "keyword",
-   "player_id": "kenji-tsumura"
+   "family_source": "name"
   },
   {
    "player": "Frank Karsten",
@@ -1897,9 +1897,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "frank-karsten",
    "family": "tempo",
-   "family_source": "keyword",
-   "player_id": "frank-karsten"
+   "family_source": "name"
   },
   {
    "player": "Frank Karsten",
@@ -2066,9 +2066,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "frank-karsten"
+   "player_id": "frank-karsten",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Akira Asahara",
@@ -2210,9 +2210,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "akira-asahara",
    "family": "tempo",
-   "family_source": "keyword",
-   "player_id": "akira-asahara"
+   "family_source": "name"
   },
   {
    "player": "Akira Asahara",
@@ -2359,9 +2359,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "akira-asahara"
+   "player_id": "akira-asahara",
+   "family": "combo",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [

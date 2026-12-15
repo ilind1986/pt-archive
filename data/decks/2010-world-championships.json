@@ -294,9 +294,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "guillaume-matignon",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "guillaume-matignon"
+   "family_source": "name"
   },
   {
    "player": "Guillaume Matignon",
@@ -458,9 +458,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "guillaume-matignon",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "guillaume-matignon"
+   "family_source": "name"
   },
   {
    "player": "Guillaume Wafo-Tapa",
@@ -632,9 +632,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "guillaume-wafo-tapa",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "guillaume-wafo-tapa"
+   "family_source": "name"
   },
   {
    "player": "Guillaume Wafo-Tapa",
@@ -796,9 +796,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "guillaume-wafo-tapa",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "guillaume-wafo-tapa"
+   "family_source": "name"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -975,9 +975,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "paulo-vitor-damo-da-rosa",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "paulo-vitor-damo-da-rosa"
+   "family_source": "name"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -1159,9 +1159,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "paulo-vitor-damo-da-rosa",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "paulo-vitor-damo-da-rosa"
+   "family_source": "name"
   },
   {
    "player": "Love Janse",
@@ -1298,9 +1298,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "love-janse"
+   "player_id": "love-janse",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Love Janse",
@@ -1442,9 +1442,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "love-janse",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "love-janse"
+   "family_source": "name"
   },
   {
    "player": "Eric Froehlich",
@@ -1571,9 +1571,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "eric-froehlich"
+   "player_id": "eric-froehlich",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Eric Froehlich",
@@ -1745,9 +1745,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "eric-froehlich"
+   "player_id": "eric-froehlich",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.8,
+   "family_like": [
+    "Gruul Aggro",
+    "Goblins",
+    "Simic Aggro"
+   ]
   },
   {
    "player": "Lukas Jaklovsky",
@@ -1899,9 +1905,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "lukas-jaklovsky",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "lukas-jaklovsky"
+   "family_source": "name"
   },
   {
    "player": "Christopher Wolf",
@@ -2053,9 +2059,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "christopher-wolf",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "christopher-wolf"
+   "family_source": "name"
   },
   {
    "player": "Christopher Wolf",
@@ -2212,9 +2218,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "christopher-wolf",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "christopher-wolf"
+   "family_source": "name"
   },
   {
    "player": "Jonathan Randle",
@@ -2361,9 +2367,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jonathan-randle",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "jonathan-randle"
+   "family_source": "name"
   },
   {
    "player": "Jonathan Randle",
@@ -2520,9 +2526,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jonathan-randle",
    "family": "tempo",
-   "family_source": "keyword",
-   "player_id": "jonathan-randle"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [

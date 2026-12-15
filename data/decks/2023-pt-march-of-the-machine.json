@@ -204,9 +204,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "nathan-steuer",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "nathan-steuer"
+   "family_source": "name"
   },
   {
    "player": "Claire Rianhard",
@@ -374,9 +374,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "claire-rianhard",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "claire-rianhard"
+   "family_source": null
   },
   {
    "player": "Autumn Burchett",
@@ -549,9 +549,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "autumn-burchett",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "autumn-burchett"
+   "family_source": "name"
   },
   {
    "player": "David Olsen",
@@ -704,9 +704,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "david-olsen",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "david-olsen"
+   "family_source": null
   },
   {
    "player": "Javier Dominguez",
@@ -869,9 +869,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "javier-dominguez",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "javier-dominguez"
+   "family_source": "name"
   },
   {
    "player": "Karl Sarap",
@@ -1054,9 +1054,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "karl-sarap",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "karl-sarap"
+   "family_source": "name"
   },
   {
    "player": "Simon Nielsen",
@@ -1224,9 +1224,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "simon-nielsen",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "simon-nielsen"
+   "family_source": "name"
   },
   {
    "player": "Yiwen Chen",
@@ -1399,9 +1399,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "yiwen-chen"
+   "player_id": "yiwen-chen",
+   "family": "aggro",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

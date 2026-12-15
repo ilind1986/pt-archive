@@ -199,9 +199,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "brian-kibler"
+   "player_id": "brian-kibler",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -359,9 +359,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "paulo-vitor-damo-da-rosa"
+   "player_id": "paulo-vitor-damo-da-rosa",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Jon Finkel",
@@ -544,9 +544,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jon-finkel"
+   "player_id": "jon-finkel",
+   "family": "tempo",
+   "family_source": "name"
   },
   {
    "player": "Mamoru Nagai",
@@ -724,9 +724,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "mamoru-nagai"
+   "player_id": "mamoru-nagai",
+   "family": null,
+   "family_source": null
   },
   {
    "player": "Denniz Rachid",
@@ -894,9 +894,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "denniz-rachid"
+   "player_id": "denniz-rachid",
+   "family": "tempo",
+   "family_source": "name"
   },
   {
    "player": "Matt Costa",
@@ -1054,9 +1054,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "matt-costa"
+   "player_id": "matt-costa",
+   "family": "tempo",
+   "family_source": "name"
   },
   {
    "player": "Lukas Blohon",
@@ -1254,9 +1254,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "lukas-blohon"
+   "player_id": "lukas-blohon",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Jelger Wiegersma",
@@ -1439,9 +1439,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jelger-wiegersma"
+   "player_id": "jelger-wiegersma",
+   "family": "tempo",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

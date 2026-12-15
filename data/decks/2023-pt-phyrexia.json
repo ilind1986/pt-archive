@@ -224,9 +224,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "reid-duke"
+   "player_id": "reid-duke",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Benton Madsen",
@@ -409,9 +409,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "benton-madsen"
+   "player_id": "benton-madsen",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.79,
+   "family_like": [
+    "Aura Hexproof",
+    "Monogreen Stompy",
+    "White Weenie"
+   ]
   },
   {
    "player": "Takumi Matsuura",
@@ -529,9 +535,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "takumi-matsuura",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "takumi-matsuura"
+   "family_source": "name"
   },
   {
    "player": "Derrick Davis",
@@ -759,9 +765,9 @@
    "n_main": 80,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "derrick-davis",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "derrick-davis"
+   "family_source": null
   },
   {
    "player": "Shota Yasooka",
@@ -949,9 +955,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "shota-yasooka",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "shota-yasooka"
+   "family_source": "name"
   },
   {
    "player": "Nathan Steuer",
@@ -1154,9 +1160,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "nathan-steuer"
+   "player_id": "nathan-steuer",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Chris Ferber",
@@ -1359,9 +1365,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "chris-ferber"
+   "player_id": "chris-ferber",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Gabriel Nassif",
@@ -1539,9 +1545,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "gabriel-nassif"
+   "player_id": "gabriel-nassif",
+   "family": "combo",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

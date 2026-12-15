@@ -273,9 +273,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "daniel-zink"
+   "player_id": "daniel-zink",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Daniel Zink",
@@ -437,9 +437,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "daniel-zink"
+   "player_id": "daniel-zink",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Jin Okamoto",
@@ -596,9 +596,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jin-okamoto"
+   "player_id": "jin-okamoto",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Jin Okamoto",
@@ -720,9 +720,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "partial",
+   "player_id": "jin-okamoto",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "jin-okamoto"
+   "family_source": "name"
   },
   {
    "player": "Tuomo Nieminen",
@@ -834,9 +834,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "tuomo-nieminen",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "tuomo-nieminen"
+   "family_source": "name"
   },
   {
    "player": "Tuomo Nieminen",
@@ -999,9 +999,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "tuomo-nieminen"
+   "player_id": "tuomo-nieminen",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "David Humpherys",
@@ -1148,9 +1148,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "dave-humpherys"
+   "player_id": "dave-humpherys",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "David Humpherys",
@@ -1303,9 +1303,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "dave-humpherys"
+   "player_id": "dave-humpherys",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.65,
+   "family_like": [
+    "Bant Aggro",
+    "Monoblack Aggro",
+    "Selesnya Aggro"
+   ]
   },
   {
    "player": "Jeroen Remie",
@@ -1467,9 +1473,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jeroen-remie"
+   "player_id": "jeroen-remie",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Jeroen Remie",
@@ -1606,9 +1612,9 @@
    "n_main": 61,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "jeroen-remie"
+   "player_id": "jeroen-remie",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Peer Kröger",
@@ -1800,9 +1806,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "peer-kroger"
+   "player_id": "peer-kroger",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Peer Kröger",
@@ -1929,9 +1935,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "peer-kroger",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "peer-kroger"
+   "family_source": "name"
   },
   {
    "player": "Wolfgang Eder",
@@ -2063,9 +2069,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "wolfgang-eder",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "wolfgang-eder"
+   "family_source": "name"
   },
   {
    "player": "Gabe Walls",
@@ -2212,9 +2218,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "gabe-walls"
+   "player_id": "gabe-walls",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Gabe Walls",
@@ -2367,9 +2373,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "gabe-walls"
+   "player_id": "gabe-walls",
+   "family": "control",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [

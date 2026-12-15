@@ -234,9 +234,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "antonio-del-moral-leon"
+   "player_id": "antonio-del-moral-leon",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Justin Cohen",
@@ -444,9 +444,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "combo",
-   "family_source": "keyword",
-   "player_id": "justin-cohen"
+   "player_id": "justin-cohen",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Jelger Wiegersma",
@@ -614,9 +614,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jelger-wiegersma"
+   "player_id": "jelger-wiegersma",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Jesse Hampton",
@@ -809,9 +809,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jesse-hampton"
+   "player_id": "jesse-hampton",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Eric Froehlich",
@@ -1004,9 +1004,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "eric-froehlich"
+   "player_id": "eric-froehlich",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Seth Manfield",
@@ -1149,9 +1149,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "seth-manfield",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "seth-manfield"
+   "family_source": "name"
   },
   {
    "player": "Jacob Wilson",
@@ -1334,9 +1334,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jacob-wilson"
+   "player_id": "jacob-wilson",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Lee Shi Tian",
@@ -1479,9 +1479,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "lee-shi-tian",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "lee-shi-tian"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

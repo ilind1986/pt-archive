@@ -185,9 +185,14 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "yuta-takahashi"
+   "player_id": "yuta-takahashi",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Izzet Control",
+    "Jeskai Control"
+   ]
   },
   {
    "player": "Yuta Takahashi",
@@ -535,9 +540,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jean-emmanuel-depraz"
+   "player_id": "jean-emmanuel-depraz",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Jean-Emmanuel Depraz",
@@ -930,9 +935,14 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jan-moritz-merkel"
+   "player_id": "jan-moritz-merkel",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Izzet Control",
+    "Rakdos Control"
+   ]
   },
   {
    "player": "Jan-Moritz Merkel",
@@ -1305,9 +1315,13 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ondrej-strasky"
+   "player_id": "ondrej-strasky",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.8,
+   "family_like": [
+    "Izzet Control"
+   ]
   },
   {
    "player": "Ondřej Stráský",

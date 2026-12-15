@@ -189,9 +189,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jiachen-tao",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "jiachen-tao"
+   "family_source": "name"
   },
   {
    "player": "Ivan Floch",
@@ -329,9 +329,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "ivan-floch",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "ivan-floch"
+   "family_source": "name"
   },
   {
    "player": "Luis Scott-Vargas",
@@ -469,9 +469,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "luis-scott-vargas",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "luis-scott-vargas"
+   "family_source": "name"
   },
   {
    "player": "Patrick Dickmann",
@@ -624,9 +624,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "patrick-dickmann"
+   "player_id": "patrick-dickmann",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Shuhei Nakamura",
@@ -764,9 +764,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "shuhei-nakamura",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "shuhei-nakamura"
+   "family_source": "name"
   },
   {
    "player": "Andrew Brown",
@@ -909,9 +909,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "andrew-brown",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "andrew-brown"
+   "family_source": "name"
   },
   {
    "player": "Pascal Maynard",
@@ -1074,9 +1074,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "pascal-maynard"
+   "player_id": "pascal-maynard",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Frank Lepore",
@@ -1214,9 +1214,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "frank-lepore",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "frank-lepore"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

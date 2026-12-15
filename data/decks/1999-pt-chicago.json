@@ -324,9 +324,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "bob-maher-jr",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "bob-maher-jr"
+   "family_source": "name"
   },
   {
    "player": "Brian Davis",
@@ -438,9 +438,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "brian-davis",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "brian-davis"
+   "family_source": "name"
   },
   {
    "player": "Christian Lührs",
@@ -587,9 +587,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "control",
-   "family_source": "keyword",
-   "player_id": "christian-luhrs"
+   "player_id": "christian-luhrs",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Raphaël Lévy",
@@ -791,9 +791,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "raphael-levy",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "raphael-levy"
+   "family_source": "name"
   },
   {
    "player": "Alan Comer",
@@ -940,9 +940,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "alan-comer",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "alan-comer"
+   "family_source": "name"
   },
   {
    "player": "Dirk Baberowski",
@@ -1094,9 +1094,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "dirk-baberowski",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "dirk-baberowski"
+   "family_source": "name"
   },
   {
    "player": "Tony Dobson",
@@ -1238,9 +1238,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "tony-dobson",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "tony-dobson"
+   "family_source": "name"
   },
   {
    "player": "Hector Fuentes",
@@ -1367,9 +1367,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "hector-fuentes",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "hector-fuentes"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [

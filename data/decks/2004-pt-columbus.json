@@ -171,9 +171,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "pierre-canali"
+   "player_id": "pierre-canali",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Shuhei Nakamura",
@@ -286,9 +286,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "shuhei-nakamura",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "shuhei-nakamura"
+   "family_source": "name"
   },
   {
    "player": "Nicholas West",
@@ -461,9 +461,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "nicholas-west",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "nicholas-west"
+   "family_source": "name"
   },
   {
    "player": "Olivier Ruel",
@@ -631,9 +631,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "olivier-ruel",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "olivier-ruel"
+   "family_source": "name"
   },
   {
    "player": "Gadiel Szleifer",
@@ -776,9 +776,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "gadiel-szleifer"
+   "player_id": "gadiel-szleifer",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Masashi Oiso",
@@ -961,9 +961,14 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "masashi-oiso"
+   "player_id": "masashi-oiso",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.65,
+   "family_like": [
+    "Izzet Control",
+    "Owling Mine"
+   ]
   },
   {
    "player": "Ryuichi Arita",
@@ -1151,9 +1156,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ryuichi-arita"
+   "player_id": "ryuichi-arita",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.79,
+   "family_like": [
+    "Monowhite Rebels",
+    "Boros Landfall",
+    "Monowhite Tokens"
+   ]
   },
   {
    "player": "Geoffrey Siron",
@@ -1286,9 +1297,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "geoffrey-siron",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "geoffrey-siron"
+   "family_source": null
   }
  ],
  "unmatched_decks": [],

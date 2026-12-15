@@ -396,9 +396,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "kazuya-mitamura"
+   "player_id": "kazuya-mitamura",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.91,
+   "family_like": [
+    "Jund",
+    "Jund Midrange",
+    "Abzan Yorion"
+   ]
   },
   {
    "player": "Michal Hebky",
@@ -791,9 +797,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "michal-hebky"
+   "player_id": "michal-hebky",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.78,
+   "family_like": [
+    "Esper Control",
+    "Jeskai Control",
+    "UW Control"
+   ]
   },
   {
    "player": "Paul Rietzl",
@@ -1151,9 +1163,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "paul-rietzl"
+   "player_id": "paul-rietzl",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Boros Aggro",
+    "Affinity",
+    "Weenie White"
+   ]
   },
   {
    "player": "Conley Woods",
@@ -1541,9 +1559,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "conley-woods"
+   "player_id": "conley-woods",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.77,
+   "family_like": [
+    "Red Deck Wins",
+    "Gruul Aggro",
+    "Goblins"
+   ]
   },
   {
    "player": "Christophe Gregoir",
@@ -1926,9 +1950,14 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "christophe-gregoir"
+   "player_id": "christophe-gregoir",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.78,
+   "family_like": [
+    "Jund",
+    "Orzhov Midrange"
+   ]
   },
   {
    "player": "Zac Hill",
@@ -2316,9 +2345,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "zac-hill"
+   "player_id": "zac-hill",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.66,
+   "family_like": [
+    "4/5C Control",
+    "UB Control Dragon",
+    "UB Control"
+   ]
   },
   {
    "player": "Brian Kibler",
@@ -2661,9 +2696,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "brian-kibler"
+   "player_id": "brian-kibler",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Affinity",
+    "Boros Aggro",
+    "Red Deck Wins"
+   ]
   },
   {
    "player": "Tom Ross",
@@ -3051,9 +3092,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "tom-ross"
+   "player_id": "tom-ross",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.58,
+   "family_like": [
+    "Green White Tokens",
+    "Black Green Aggro",
+    "Junk Aggro"
+   ]
   }
  ],
  "unmatched_decks": [],

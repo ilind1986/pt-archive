@@ -264,9 +264,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "katsuhiro-mori",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "katsuhiro-mori"
+   "family_source": null
   },
   {
    "player": "Frank Karsten",
@@ -478,9 +478,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "frank-karsten"
+   "player_id": "frank-karsten",
+   "family": "ramp",
+   "family_source": "inferred",
+   "family_conf": 0.57,
+   "family_like": [
+    "Gruul Ramp",
+    "Delirium Ramp",
+    "Green / White Ramp"
+   ]
   },
   {
    "player": "Tomohiro Kaji",
@@ -622,9 +628,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "tomohiro-kaji"
+   "player_id": "tomohiro-kaji",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.53,
+   "family_like": [
+    "Junk",
+    "Temur Energy",
+    "Orzhov Midrange"
+   ]
   },
   {
    "player": "Akira Asahara",
@@ -761,9 +773,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "akira-asahara",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "akira-asahara"
+   "family_source": "name"
   },
   {
    "player": "Márcio Carvalho",
@@ -920,9 +932,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "marcio-carvalho",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "marcio-carvalho"
+   "family_source": "name"
   },
   {
    "player": "Ding Leong",
@@ -1059,9 +1071,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "ding-leong",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "ding-leong"
+   "family_source": "name"
   },
   {
    "player": "Ding Leong",
@@ -1208,9 +1220,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ding-leong"
+   "player_id": "ding-leong",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Shuhei Nakamura",
@@ -1362,9 +1374,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "shuhei-nakamura",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "shuhei-nakamura"
+   "family_source": null
   },
   {
    "player": "André Coimbra",
@@ -1506,9 +1518,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "andre-coimbra",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "andre-coimbra"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [

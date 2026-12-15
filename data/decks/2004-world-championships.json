@@ -224,9 +224,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "julien-nuijten"
+   "player_id": "julien-nuijten",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Aeo Paquette",
@@ -343,9 +343,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "aeo-paquette"
+   "player_id": "aeo-paquette",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Ryou Ogura",
@@ -452,9 +452,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ryou-ogura"
+   "player_id": "ryou-ogura",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Manuel Bevand",
@@ -581,9 +581,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "manuel-bevand",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "manuel-bevand"
+   "family_source": "name"
   },
   {
    "player": "Manuel Bevand",
@@ -716,9 +716,14 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "manuel-bevand"
+   "player_id": "manuel-bevand",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.68,
+   "family_like": [
+    "Izzet Control",
+    "Jeskai Control"
+   ]
   },
   {
    "player": "Kamiel Cornelissen",
@@ -850,9 +855,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "kamiel-cornelissen"
+   "player_id": "kamiel-cornelissen",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Terry Soh",
@@ -979,9 +984,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "terry-soh"
+   "player_id": "terry-soh",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Gabriel Nassif",
@@ -1103,9 +1108,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "gabriel-nassif",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "gabriel-nassif"
+   "family_source": "name"
   },
   {
    "player": "Gabriel Nassif",
@@ -1197,9 +1202,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "gabriel-nassif"
+   "player_id": "gabriel-nassif",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Murray Evans",
@@ -1326,9 +1331,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "murray-evans"
+   "player_id": "murray-evans",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Murray Evans",
@@ -1461,9 +1466,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "murray-evans"
+   "player_id": "murray-evans",
+   "family": "aggro",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [

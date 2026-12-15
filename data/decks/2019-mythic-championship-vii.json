@@ -194,9 +194,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "piotr-glogowski"
+   "player_id": "piotr-glogowski",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Brad Nelson",
@@ -349,9 +349,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "brad-nelson"
+   "player_id": "brad-nelson",
+   "family": "tempo",
+   "family_source": "name"
   },
   {
    "player": "Javier Domínguez",
@@ -499,9 +499,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "javier-dominguez"
+   "player_id": "javier-dominguez",
+   "family": "tempo",
+   "family_source": "name"
   },
   {
    "player": "Andrea Mengucci",
@@ -634,9 +634,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "andrea-mengucci"
+   "player_id": "andrea-mengucci",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -799,9 +799,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "paulo-vitor-damo-da-rosa"
+   "player_id": "paulo-vitor-damo-da-rosa",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.67,
+   "family_like": [
+    "Esper Control",
+    "Astral Slide",
+    "BUG Control"
+   ]
   },
   {
    "player": "Seth Manfield",
@@ -954,9 +960,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "seth-manfield"
+   "player_id": "seth-manfield",
+   "family": "tempo",
+   "family_source": "name"
   },
   {
    "player": "Miguel da Cruz Simões",
@@ -1104,9 +1110,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "miguel-da-cruz-simoes"
+   "player_id": "miguel-da-cruz-simoes",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Chris Kvartek",
@@ -1234,9 +1240,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "chris-kvartek"
+   "player_id": "chris-kvartek",
+   "family": "midrange",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

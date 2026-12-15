@@ -184,9 +184,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "martin-dang"
+   "player_id": "martin-dang",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Shota Yasooka",
@@ -364,9 +364,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "shota-yasooka",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "shota-yasooka"
+   "family_source": "name"
   },
   {
    "player": "Ondřej Stráský",
@@ -489,9 +489,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ondrej-strasky"
+   "player_id": "ondrej-strasky",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.68,
+   "family_like": [
+    "Eldrazi Aggro",
+    "Red Green White Aggro",
+    "Mono Green Aggro"
+   ]
   },
   {
    "player": "Adrian Sullivan",
@@ -694,9 +700,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "adrian-sullivan",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "adrian-sullivan"
+   "family_source": "name"
   },
   {
    "player": "Jason Chung",
@@ -839,9 +845,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jason-chung"
+   "player_id": "jason-chung",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.91,
+   "family_like": [
+    "Red Deck Wins",
+    "Gruul Aggro",
+    "Goblins"
+   ]
   },
   {
    "player": "Marco Cammilluzzi",
@@ -1009,9 +1021,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "control",
-   "family_source": "keyword",
-   "player_id": "marco-cammilluzzi"
+   "player_id": "marco-cammilluzzi",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Thomas Hendriks",
@@ -1154,9 +1166,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "thomas-hendriks"
+   "player_id": "thomas-hendriks",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.67,
+   "family_like": [
+    "Red Green White Aggro",
+    "Mono Green Aggro",
+    "Eldrazi Aggro"
+   ]
   },
   {
    "player": "Andrew Ohlschwager",
@@ -1349,9 +1367,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "andrew-ohlschwager",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "andrew-ohlschwager"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

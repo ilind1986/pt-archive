@@ -219,9 +219,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "shota-yasooka",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "shota-yasooka"
+   "family_source": "name"
   },
   {
    "player": "Carlos Romão",
@@ -379,9 +379,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "carlos-romao",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "carlos-romao"
+   "family_source": "name"
   },
   {
    "player": "Makis Matsoukas",
@@ -519,9 +519,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "makis-matsoukas"
+   "player_id": "makis-matsoukas",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Ben Hull",
@@ -654,9 +654,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ben-hull"
+   "player_id": "ben-hull",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Pierre Dagen",
@@ -794,9 +794,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "pierre-dagen",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "pierre-dagen"
+   "family_source": "name"
   },
   {
    "player": "Matt Nass",
@@ -929,9 +929,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "matt-nass"
+   "player_id": "matt-nass",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Lee Shi Tian",
@@ -1064,9 +1064,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "lee-shi-tian"
+   "player_id": "lee-shi-tian",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Joey Manner",
@@ -1204,9 +1204,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "joey-manner"
+   "player_id": "joey-manner",
+   "family": "tempo",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

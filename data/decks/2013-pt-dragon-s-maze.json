@@ -158,9 +158,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "craig-wescoe",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "craig-wescoe"
+   "family_source": "name"
   },
   {
    "player": "Dusty Ochoa",
@@ -308,9 +308,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "dusty-ochoa",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "dusty-ochoa"
+   "family_source": "name"
   },
   {
    "player": "Makihito Mihara",
@@ -468,9 +468,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "makihito-mihara",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "makihito-mihara"
+   "family_source": "name"
   },
   {
    "player": "Josh Utter-Leyton",
@@ -588,9 +588,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "josh-utter-leyton"
+   "player_id": "josh-utter-leyton",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Rob Castellon",
@@ -798,9 +798,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "rob-castellon"
+   "player_id": "rob-castellon",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Andrew Shrout",
@@ -973,9 +973,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "andrew-shrout",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "andrew-shrout"
+   "family_source": "name"
   },
   {
    "player": "Matej Zatlkaj",
@@ -1128,9 +1128,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "matej-zatlkaj",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "matej-zatlkaj"
+   "family_source": "name"
   },
   {
    "player": "Andrejs Prost",
@@ -1238,9 +1238,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "andrejs-prost",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "andrejs-prost"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

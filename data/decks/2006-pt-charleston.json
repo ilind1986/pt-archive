@@ -178,9 +178,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "tomohiro-kaji",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "tomohiro-kaji"
+   "family_source": null
   },
   {
    "player": "Shota Yasooka",
@@ -337,9 +337,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "shota-yasooka"
+   "player_id": "shota-yasooka",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "UB Control",
+    "Rising Waters",
+    "Esper Control"
+   ]
   },
   {
    "player": "Tomoharu Saito",
@@ -466,9 +472,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "tomoharu-saito"
+   "player_id": "tomoharu-saito",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.54,
+   "family_like": [
+    "BR Aggro",
+    "Monored Aggro",
+    "Mono-Red"
+   ]
   },
   {
    "player": "Celso Zampere",
@@ -605,9 +617,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "celso-zampere"
+   "player_id": "celso-zampere",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.9,
+   "family_like": [
+    "UB Control",
+    "Cruel Control",
+    "5C Control"
+   ]
   },
   {
    "player": "Willy Edel",
@@ -739,9 +757,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "willy-edel"
+   "player_id": "willy-edel",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.88,
+   "family_like": [
+    "Goblins",
+    "Red Green Beats",
+    "Red Green Aggro"
+   ]
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -858,9 +882,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "paulo-vitor-damo-da-rosa",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "paulo-vitor-damo-da-rosa"
+   "family_source": "name"
   },
   {
    "player": "Chikara Nakajima",
@@ -992,9 +1016,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "chikara-nakajima"
+   "player_id": "chikara-nakajima",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.56,
+   "family_like": [
+    "Red Green White Fires",
+    "Naya Aggro",
+    "Red Green Fires"
+   ]
   },
   {
    "player": "Ryuichi Arita",
@@ -1156,9 +1186,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ryuichi-arita"
+   "player_id": "ryuichi-arita",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.89,
+   "family_like": [
+    "UB Control",
+    "Esper Control",
+    "Rising Waters"
+   ]
   },
   {
    "player": "Kazuya Mitamura",
@@ -1320,9 +1356,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "kazuya-mitamura"
+   "player_id": "kazuya-mitamura",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.67,
+   "family_like": [
+    "Temur Emerge",
+    "Zur, Eternal Schemer",
+    "Temur Emerge Emrakul"
+   ]
   },
   {
    "player": "Chris McDaniel",
@@ -1479,9 +1521,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "chris-mcdaniel"
+   "player_id": "chris-mcdaniel",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.57,
+   "family_like": [
+    "Zur, Eternal Schemer",
+    "Temur Emerge Emrakul",
+    "Temur Emerge"
+   ]
   },
   {
    "player": "Gadiel Szleifer",
@@ -1638,9 +1686,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "gadiel-szleifer"
+   "player_id": "gadiel-szleifer",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.52,
+   "family_like": [
+    "WUG Control",
+    "Nether-Go",
+    "Frenetic Control"
+   ]
   },
   {
    "player": "John Pelcak",
@@ -1762,9 +1816,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "john-pelcak"
+   "player_id": "john-pelcak",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Red Deck Wins",
+    "Boros Deck Wins",
+    "Monored Aggro"
+   ]
   },
   {
    "player": "Simon Görtzen",
@@ -1907,9 +1967,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "simon-gortzen",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "simon-gortzen"
+   "family_source": null
   },
   {
    "player": "Harald Stein",
@@ -2047,9 +2107,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "harald-stein",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "harald-stein"
+   "family_source": null
   },
   {
    "player": "Simon Hockwin",
@@ -2212,9 +2272,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "simon-hockwin"
+   "player_id": "simon-hockwin",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.55,
+   "family_like": [
+    "4/5C Control",
+    "UB Control",
+    "Astral Slide"
+   ]
   },
   {
    "player": "David Brucker",
@@ -2357,9 +2423,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "david-brucker",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "david-brucker"
+   "family_source": null
   },
   {
    "player": "Sebastian Aljiaj",
@@ -2527,9 +2593,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "sebastian-aljiaj",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "sebastian-aljiaj"
+   "family_source": null
   },
   {
    "player": "Helmut Summersberger",
@@ -2682,9 +2748,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "helmut-summersberger",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "helmut-summersberger"
+   "family_source": null
   },
   {
    "player": "Steven Jarvis",
@@ -2807,9 +2873,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "steven-jarvis"
+   "player_id": "steven-jarvis",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.55,
+   "family_like": [
+    "Jeskai Control",
+    "4/5C Control",
+    "Mono-Black Control"
+   ]
   },
   {
    "player": "John Sittner",
@@ -2937,9 +3009,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "john-sittner"
+   "player_id": "john-sittner",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.67,
+   "family_like": [
+    "Mono Black Aggro",
+    "Red Deck Wins",
+    "Azorius Soldiers"
+   ]
   },
   {
    "player": "Jack Stanton",
@@ -3107,9 +3185,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jack-stanton"
+   "player_id": "jack-stanton",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.8,
+   "family_like": [
+    "Green White Rebels",
+    "Goblins",
+    "Gruul Aggro"
+   ]
   },
   {
    "player": "Takahiro Suzuki",
@@ -3267,9 +3351,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "takahiro-suzuki"
+   "player_id": "takahiro-suzuki",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "UB Control",
+    "Rising Waters",
+    "Esper Control"
+   ]
   },
   {
    "player": "Shingo Kurihara",
@@ -3397,9 +3487,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "shingo-kurihara"
+   "player_id": "shingo-kurihara",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.54,
+   "family_like": [
+    "BR Aggro",
+    "Monored Aggro",
+    "Mono-Red"
+   ]
   },
   {
    "player": "Kentaro Nonaka",
@@ -3537,9 +3633,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "kentaro-nonaka",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "kentaro-nonaka"
+   "family_source": null
   }
  ],
  "unmatched_decks": [],

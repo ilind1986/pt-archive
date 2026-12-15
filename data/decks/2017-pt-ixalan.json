@@ -194,9 +194,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "seth-manfield"
+   "player_id": "seth-manfield",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Pascal Maynard",
@@ -334,9 +334,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "pascal-maynard"
+   "player_id": "pascal-maynard",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "John Rolf",
@@ -464,9 +464,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "john-rolf",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "john-rolf"
+   "family_source": "name"
   },
   {
    "player": "Samuel Ihlenfeldt",
@@ -624,9 +624,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "samuel-ihlenfeldt"
+   "player_id": "samuel-ihlenfeldt",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Mike Sigrist",
@@ -799,9 +799,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "mike-sigrist"
+   "player_id": "mike-sigrist",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Christian Hauck",
@@ -979,9 +979,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "christian-hauck"
+   "player_id": "christian-hauck",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Guillaume Matignon",
@@ -1129,9 +1129,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "guillaume-matignon"
+   "player_id": "guillaume-matignon",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.79,
+   "family_like": [
+    "UB Control",
+    "Nether-Go",
+    "Bant Flash Control"
+   ]
   },
   {
    "player": "Piotr Glogowski",
@@ -1309,9 +1315,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "piotr-glogowski"
+   "player_id": "piotr-glogowski",
+   "family": "midrange",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

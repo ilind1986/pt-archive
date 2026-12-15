@@ -269,9 +269,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "tom-van-de-logt",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "tom-van-de-logt"
+   "family_source": null
   },
   {
    "player": "Tom van de Logt",
@@ -388,9 +388,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "tom-van-de-logt",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "tom-van-de-logt"
+   "family_source": "name"
   },
   {
    "player": "Alex Borteh",
@@ -502,9 +502,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "alex-borteh"
+   "player_id": "alex-borteh",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Antoine Ruel",
@@ -651,9 +651,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "antoine-ruel"
+   "player_id": "antoine-ruel",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Antoine Ruel",
@@ -770,9 +770,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "antoine-ruel",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "antoine-ruel"
+   "family_source": "name"
   },
   {
    "player": "Andrea Santin",
@@ -889,9 +889,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "andrea-santin"
+   "player_id": "andrea-santin",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Andrea Santin",
@@ -993,9 +993,9 @@
    "n_main": 57,
    "n_side": 15,
    "fidelity": "partial",
+   "player_id": "andrea-santin",
    "family": "prison",
-   "family_source": "keyword",
-   "player_id": "andrea-santin"
+   "family_source": "name"
   },
   {
    "player": "Mike Turian",
@@ -1107,9 +1107,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "mike-turian"
+   "player_id": "mike-turian",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Mike Turian",
@@ -1251,9 +1251,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "mike-turian"
+   "player_id": "mike-turian",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.8,
+   "family_like": [
+    "Gruul Aggro",
+    "Goblins",
+    "Simic Aggro"
+   ]
   },
   {
    "player": "Jan Tomcani",
@@ -1390,9 +1396,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jan-tomcani"
+   "player_id": "jan-tomcani",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.68,
+   "family_like": [
+    "Red Green White Fires",
+    "Gruul Aggro",
+    "Red Green Fires"
+   ]
   },
   {
    "player": "Jan Tomcani",
@@ -1514,9 +1526,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jan-tomcani",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "jan-tomcani"
+   "family_source": "name"
   },
   {
    "player": "Tommi Hovi",
@@ -1668,9 +1680,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "tommi-hovi"
+   "player_id": "tommi-hovi",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Tommi Hovi",
@@ -1847,9 +1859,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "tommi-hovi",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "tommi-hovi"
+   "family_source": "name"
   },
   {
    "player": "John Ormerod",
@@ -1976,9 +1988,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "john-ormerod"
+   "player_id": "john-ormerod",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "John Ormerod",
@@ -2125,9 +2137,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "tempo",
-   "family_source": "keyword",
-   "player_id": "john-ormerod"
+   "player_id": "john-ormerod",
+   "family": "control",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [

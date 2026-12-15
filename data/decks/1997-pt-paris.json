@@ -233,9 +233,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "mike-long",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "mike-long"
+   "family_source": "name"
   },
   {
    "player": "Mark Justice",
@@ -372,9 +372,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "mark-justice",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "mark-justice"
+   "family_source": "name"
   },
   {
    "player": "Darwin Kastle",
@@ -496,9 +496,9 @@
    "n_main": 62,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "darwin-kastle",
    "family": "tempo",
-   "family_source": "keyword",
-   "player_id": "darwin-kastle"
+   "family_source": "name"
   },
   {
    "player": "Henning Rimkus",
@@ -620,9 +620,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "henning-rimkus",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "henning-rimkus"
+   "family_source": "name"
   },
   {
    "player": "Sturla Bingen",
@@ -744,9 +744,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "sturla-bingen",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "sturla-bingen"
+   "family_source": "name"
   },
   {
    "player": "Paul Ferker",
@@ -863,9 +863,9 @@
    "n_main": 60,
    "n_side": 9,
    "fidelity": "partial",
+   "player_id": "paul-ferker",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "paul-ferker"
+   "family_source": "name"
   },
   {
    "player": "Jason Gordon",
@@ -982,9 +982,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jason-gordon",
    "family": "tempo",
-   "family_source": "keyword",
-   "player_id": "jason-gordon"
+   "family_source": "name"
   },
   {
    "player": "Jason Zila",
@@ -1141,9 +1141,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "jason-zila"
+   "player_id": "jason-zila",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.56,
+   "family_like": [
+    "Black Red Necropotence",
+    "Necropotence",
+    "\"Lauer-Potence\""
+   ]
   }
  ],
  "unmatched_decks": [

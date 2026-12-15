@@ -179,9 +179,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "ondrej-strasky",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "ondrej-strasky"
+   "family_source": "name"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -309,9 +309,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "paulo-vitor-damo-da-rosa",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "paulo-vitor-damo-da-rosa"
+   "family_source": "name"
   },
   {
    "player": "Oscar Christensen",
@@ -459,9 +459,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "oscar-christensen",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "oscar-christensen"
+   "family_source": "name"
   },
   {
    "player": "Sebastian Pozzo",
@@ -584,9 +584,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "sebastian-pozzo",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "sebastian-pozzo"
+   "family_source": "name"
   },
   {
    "player": "Austin Bursavich",
@@ -739,9 +739,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "austin-bursavich",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "austin-bursavich"
+   "family_source": "name"
   },
   {
    "player": "Andrew Cuneo",
@@ -884,9 +884,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "andrew-cuneo"
+   "player_id": "andrew-cuneo",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Eli Kassis",
@@ -1029,9 +1029,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "eli-kassis",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "eli-kassis"
+   "family_source": "name"
   },
   {
    "player": "Louis Deltour",
@@ -1184,9 +1184,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "louis-deltour",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "louis-deltour"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

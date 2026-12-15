@@ -241,9 +241,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "yuuki-ichikawa",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "yuuki-ichikawa"
+   "family_source": "name"
   },
   {
    "player": "Yuuki Ichikawa",
@@ -681,9 +681,14 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "lorenzo-gruppi"
+   "player_id": "lorenzo-gruppi",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.56,
+   "family_like": [
+    "Mono Green Landfall",
+    "Selesnya Landfall"
+   ]
   },
   {
    "player": "Lorenzo Gruppi",
@@ -1111,9 +1116,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "bernardo-torres"
+   "player_id": "bernardo-torres",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Bernardo Torres",
@@ -1506,9 +1511,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "timo-bertram",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "timo-bertram"
+   "family_source": "name"
   },
   {
    "player": "Timo Bertram",
@@ -1931,9 +1936,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "eduardo-sajgalik"
+   "player_id": "eduardo-sajgalik",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.69,
+   "family_like": [
+    "Mono Green Landfall",
+    "Selesnya Landfall",
+    "Mono Green Aggro"
+   ]
   },
   {
    "player": "Eduardo Sajgalik",
@@ -2331,9 +2342,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "alex-rohan"
+   "player_id": "alex-rohan",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.57,
+   "family_like": [
+    "Mono Green Landfall",
+    "Selesnya Landfall",
+    "Mono Green Aggro"
+   ]
   },
   {
    "player": "Alex Rohan",
@@ -2721,9 +2738,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ken-yukuhiro"
+   "player_id": "ken-yukuhiro",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Ken Yukuhiro",
@@ -3131,9 +3148,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "mattia-oneto",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "mattia-oneto"
+   "family_source": "name"
   },
   {
    "player": "Mattia Oneto",

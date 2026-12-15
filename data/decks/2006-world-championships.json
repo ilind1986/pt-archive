@@ -259,9 +259,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "makihito-mihara"
+   "player_id": "makihito-mihara",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Ryou Ogura",
@@ -448,9 +448,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "control",
-   "family_source": "keyword",
-   "player_id": "ryou-ogura"
+   "player_id": "ryou-ogura",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Ryou Ogura",
@@ -628,9 +628,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ryou-ogura"
+   "player_id": "ryou-ogura",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Nick Lovett",
@@ -763,9 +763,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "nick-lovett"
+   "player_id": "nick-lovett",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Gabriel Nassif",
@@ -927,9 +927,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "control",
-   "family_source": "keyword",
-   "player_id": "gabriel-nassif"
+   "player_id": "gabriel-nassif",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Gabriel Nassif",
@@ -1116,9 +1116,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "gabriel-nassif",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "gabriel-nassif"
+   "family_source": null
   },
   {
    "player": "Paulo Carvalho",
@@ -1255,9 +1255,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "paulo-carvalho"
+   "player_id": "paulo-carvalho",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Paulo Carvalho",
@@ -1399,9 +1399,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "paulo-carvalho"
+   "player_id": "paulo-carvalho",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -1528,9 +1528,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "paulo-vitor-damo-da-rosa"
+   "player_id": "paulo-vitor-damo-da-rosa",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -1672,9 +1672,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "paulo-vitor-damo-da-rosa"
+   "player_id": "paulo-vitor-damo-da-rosa",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Tiago Chan",
@@ -1831,9 +1831,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "tiago-chan"
+   "player_id": "tiago-chan",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.57,
+   "family_like": [
+    "Kessig Bant",
+    "UWx Midrange",
+    "Blinkie-Haups"
+   ]
   },
   {
    "player": "Tiago Chan",
@@ -1985,9 +1991,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "tiago-chan"
+   "player_id": "tiago-chan",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Katsuhiro Mori",
@@ -2174,9 +2180,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "control",
-   "family_source": "keyword",
-   "player_id": "katsuhiro-mori"
+   "player_id": "katsuhiro-mori",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Katsuhiro Mori",
@@ -2393,9 +2399,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "katsuhiro-mori"
+   "player_id": "katsuhiro-mori",
+   "family": "control",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [

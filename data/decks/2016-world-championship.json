@@ -180,9 +180,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "brian-braun-duin"
+   "player_id": "brian-braun-duin",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Brian Braun-Duin",
@@ -335,9 +335,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "brian-braun-duin"
+   "player_id": "brian-braun-duin",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Marcio Carvalho",
@@ -510,9 +510,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "marcio-carvalho"
+   "player_id": "marcio-carvalho",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Oliver Tiu",
@@ -655,9 +655,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "oliver-tiu"
+   "player_id": "oliver-tiu",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Oliver Tiu",
@@ -825,9 +825,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "oliver-tiu"
+   "player_id": "oliver-tiu",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Shōta Yasooka",
@@ -990,9 +990,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "shota-yasooka"
+   "player_id": "shota-yasooka",
+   "family": "midrange",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

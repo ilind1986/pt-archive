@@ -289,9 +289,9 @@
    "n_main": 62,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "michael-loconto",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "michael-loconto"
+   "family_source": "name"
   },
   {
    "player": "Bertrand Lestrée",
@@ -473,9 +473,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "bertrand-lestree",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "bertrand-lestree"
+   "family_source": "name"
   },
   {
    "player": "Leon Lindbäck",
@@ -642,9 +642,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "leon-lindback",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "leon-lindback"
+   "family_source": "name"
   },
   {
    "player": "Preston Poulter",
@@ -836,9 +836,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "preston-poulter"
+   "player_id": "preston-poulter",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.56,
+   "family_like": [
+    "Jund",
+    "Blinkie-Haups",
+    "Erhnamgeddon"
+   ]
   },
   {
    "player": "George Baxter",
@@ -980,9 +986,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "george-baxter",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "george-baxter"
+   "family_source": "name"
   },
   {
    "player": "Mark Justice",
@@ -1164,9 +1170,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "mark-justice"
+   "player_id": "mark-justice",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.7,
+   "family_like": [
+    "Black Red Necropotence",
+    "\"Lauer-Potence\"",
+    "Owling Mine"
+   ]
   },
   {
    "player": "Shawn \"Hammer\" Regnier",
@@ -1338,9 +1350,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "shawn-regnier"
+   "player_id": "shawn-regnier",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.68,
+   "family_like": [
+    "Scepter Chant",
+    "CounterPost",
+    "Psychatog"
+   ]
   },
   {
    "player": "Eric Tam",
@@ -1567,9 +1585,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "eric-tam",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "eric-tam"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [

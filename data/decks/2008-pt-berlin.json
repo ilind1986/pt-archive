@@ -176,9 +176,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "luis-scott-vargas",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "luis-scott-vargas"
+   "family_source": "name"
   },
   {
    "player": "Matej Zatlkaj",
@@ -331,9 +331,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "matej-zatlkaj",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "matej-zatlkaj"
+   "family_source": "name"
   },
   {
    "player": "Tomoharu Saito",
@@ -466,9 +466,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "tomoharu-saito",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "tomoharu-saito"
+   "family_source": "name"
   },
   {
    "player": "Sebastian Thaler",
@@ -626,9 +626,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "sebastian-thaler",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "sebastian-thaler"
+   "family_source": "name"
   },
   {
    "player": "Kenny Öberg",
@@ -806,9 +806,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "kenny-oberg"
+   "player_id": "kenny-oberg",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.58,
+   "family_like": [
+    "Frenetic Control",
+    "Cog Control",
+    "4C Control"
+   ]
   },
   {
    "player": "Martin Jůza",
@@ -966,9 +972,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "martin-juza",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "martin-juza"
+   "family_source": "name"
   },
   {
    "player": "Denis Sinner",
@@ -1121,9 +1127,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "denis-sinner",
    "family": "tempo",
-   "family_source": "keyword",
-   "player_id": "denis-sinner"
+   "family_source": "name"
   },
   {
    "player": "Jan Doise",
@@ -1286,9 +1292,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jan-doise"
+   "player_id": "jan-doise",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.88,
+   "family_like": [
+    "White Weenie",
+    "Monogreen Stompy",
+    "Weenie White"
+   ]
   }
  ],
  "unmatched_decks": [],

@@ -159,9 +159,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "andrew-elenbogen",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "andrew-elenbogen"
+   "family_source": "name"
   },
   {
    "player": "Luis Scott-Vargas",
@@ -284,9 +284,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "luis-scott-vargas",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "luis-scott-vargas"
+   "family_source": "name"
   },
   {
    "player": "Tay Jun Hao",
@@ -419,9 +419,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "tay-jun-hao",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "tay-jun-hao"
+   "family_source": "name"
   },
   {
    "player": "Jeremy Dezani",
@@ -544,9 +544,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jeremy-dezani",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "jeremy-dezani"
+   "family_source": "name"
   },
   {
    "player": "Wilson Mok",
@@ -719,9 +719,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "wilson-mok",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "wilson-mok"
+   "family_source": "name"
   },
   {
    "player": "Michael Bernat",
@@ -844,9 +844,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "michael-bernat",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "michael-bernat"
+   "family_source": "name"
   },
   {
    "player": "Kasper Nielsen",
@@ -989,9 +989,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "kasper-nielsen",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "kasper-nielsen"
+   "family_source": "name"
   },
   {
    "player": "Yuuya Watanabe",
@@ -1129,9 +1129,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "yuuya-watanabe"
+   "player_id": "yuuya-watanabe",
+   "family": "tempo",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

@@ -209,9 +209,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jake-beardsley"
+   "player_id": "jake-beardsley",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Christian Calcano",
@@ -399,9 +399,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "control",
-   "family_source": "keyword",
-   "player_id": "christian-calcano"
+   "player_id": "christian-calcano",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Simon Nielsen",
@@ -599,9 +599,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "control",
-   "family_source": "keyword",
-   "player_id": "simon-nielsen"
+   "player_id": "simon-nielsen",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Dominic Harvey",
@@ -804,9 +804,9 @@
    "n_main": 61,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "dominic-harvey"
+   "player_id": "dominic-harvey",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Javier Dominguez",
@@ -1004,9 +1004,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "control",
-   "family_source": "keyword",
-   "player_id": "javier-dominguez"
+   "player_id": "javier-dominguez",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Marco Del Pivo",
@@ -1194,9 +1194,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "marco-del-pivo"
+   "player_id": "marco-del-pivo",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Stefano Vinci",
@@ -1374,9 +1374,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "stefano-vinci"
+   "player_id": "stefano-vinci",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Kai Budde",
@@ -1554,9 +1554,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "kai-budde"
+   "player_id": "kai-budde",
+   "family": "combo",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

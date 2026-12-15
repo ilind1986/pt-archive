@@ -189,9 +189,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "michael-debenedetto-plummer"
+   "player_id": "michael-debenedetto-plummer",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Francisco Sánchez",
@@ -404,9 +404,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "francisco-sanchez",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "francisco-sanchez"
+   "family_source": "name"
   },
   {
    "player": "Mikko Airaksinen",
@@ -569,9 +569,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "mikko-airaksinen"
+   "player_id": "mikko-airaksinen",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Makoto Horiuchi",
@@ -749,9 +749,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "makoto-horiuchi",
    "family": "prison",
-   "family_source": "keyword",
-   "player_id": "makoto-horiuchi"
+   "family_source": "name"
   },
   {
    "player": "Justin Schabel",
@@ -899,9 +899,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "justin-schabel"
+   "player_id": "justin-schabel",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Mason Buonadonna",
@@ -1114,9 +1114,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "mason-buonadonna"
+   "player_id": "mason-buonadonna",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Jonny Guttman",
@@ -1309,9 +1309,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "jonny-guttman"
+   "player_id": "jonny-guttman",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Noé Offman",
@@ -1489,9 +1489,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "noe-offman",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "noe-offman"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

@@ -199,9 +199,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "kazuyuki-takimura"
+   "player_id": "kazuyuki-takimura",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Ryoichi Tamada",
@@ -374,9 +374,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "ryoichi-tamada",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "ryoichi-tamada"
+   "family_source": "name"
   },
   {
    "player": "Jon Finkel",
@@ -564,9 +564,14 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jon-finkel"
+   "player_id": "jon-finkel",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Jund",
+    "Jund Midrange"
+   ]
   },
   {
    "player": "Paul Dean",
@@ -744,9 +749,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "paul-dean"
+   "player_id": "paul-dean",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Owen Turtenwald",
@@ -934,9 +939,14 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "owen-turtenwald"
+   "player_id": "owen-turtenwald",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Jund",
+    "Jund Midrange"
+   ]
   },
   {
    "player": "Ricky Chin",
@@ -1084,9 +1094,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ricky-chin"
+   "player_id": "ricky-chin",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.66,
+   "family_like": [
+    "Selesnya Aggro",
+    "Junk Aggro",
+    "Black Green Elves"
+   ]
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -1229,9 +1245,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "paulo-vitor-damo-da-rosa"
+   "player_id": "paulo-vitor-damo-da-rosa",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Martin Müller",
@@ -1404,9 +1420,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "martin-muller"
+   "player_id": "martin-muller",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.56,
+   "family_like": [
+    "Jund",
+    "Rakdos Midrange",
+    "Esper Raffine"
+   ]
   }
  ],
  "unmatched_decks": [],

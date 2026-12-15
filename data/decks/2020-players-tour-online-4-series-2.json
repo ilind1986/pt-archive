@@ -209,9 +209,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "akira-asahara"
+   "player_id": "akira-asahara",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Thomas White",
@@ -379,9 +379,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "thomas-white",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "thomas-white"
+   "family_source": "name"
   },
   {
    "player": "Gabriel Nassif",
@@ -549,9 +549,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "gabriel-nassif",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "gabriel-nassif"
+   "family_source": "name"
   },
   {
    "player": "Arne Huschenbeth",
@@ -714,9 +714,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "arne-huschenbeth"
+   "player_id": "arne-huschenbeth",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Thomas Hendriks",
@@ -869,9 +869,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "thomas-hendriks",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "thomas-hendriks"
+   "family_source": "name"
   },
   {
    "player": "Tomasz Sodomirski",
@@ -1054,9 +1054,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "tomasz-sodomirski"
+   "player_id": "tomasz-sodomirski",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Pesach Israeli",
@@ -1229,9 +1229,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "pesach-israeli",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "pesach-israeli"
+   "family_source": "name"
   },
   {
    "player": "Alexander Hayne",
@@ -1404,9 +1404,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "alexander-hayne"
+   "player_id": "alexander-hayne",
+   "family": "control",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

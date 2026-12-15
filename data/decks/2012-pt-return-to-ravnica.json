@@ -189,9 +189,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "stanislav-cifka"
+   "player_id": "stanislav-cifka",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.56,
+   "family_like": [
+    "Ur Aggro",
+    "Boros Heroic",
+    "Golgari Aggro"
+   ]
   },
   {
    "player": "Yuuya Watanabe",
@@ -359,9 +365,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "yuuya-watanabe"
+   "player_id": "yuuya-watanabe",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "David Ochoa",
@@ -529,9 +535,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "david-ochoa"
+   "player_id": "david-ochoa",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Lee Shi Tian",
@@ -699,9 +705,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "lee-shi-tian"
+   "player_id": "lee-shi-tian",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Kelvin Chew",
@@ -839,9 +845,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "kelvin-chew",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "kelvin-chew"
+   "family_source": "name"
   },
   {
    "player": "Eduardo Sajgalik",
@@ -1019,9 +1025,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "eduardo-sajgalik"
+   "player_id": "eduardo-sajgalik",
+   "family": "tempo",
+   "family_source": "name"
   },
   {
    "player": "Willy Edel",
@@ -1199,9 +1205,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "willy-edel"
+   "player_id": "willy-edel",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Pedro Carvalho",
@@ -1354,9 +1360,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "pedro-carvalho"
+   "player_id": "pedro-carvalho",
+   "family": "aggro",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

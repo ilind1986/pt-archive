@@ -224,9 +224,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ryuji-murae"
+   "player_id": "ryuji-murae",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Jean-Emmanuel Depraz",
@@ -404,9 +404,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jean-emmanuel-depraz"
+   "player_id": "jean-emmanuel-depraz",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Allison Warfield",
@@ -574,9 +574,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "allison-warfield"
+   "player_id": "allison-warfield",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Christoffer Larsen",
@@ -709,9 +709,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "christoffer-larsen"
+   "player_id": "christoffer-larsen",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Eduardo Sajgalik",
@@ -869,9 +869,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "eduardo-sajgalik"
+   "player_id": "eduardo-sajgalik",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Eli Loveman",
@@ -1024,9 +1024,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "eli-loveman",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "eli-loveman"
+   "family_source": "name"
   },
   {
    "player": "Kevin Antonio Perez",
@@ -1194,9 +1194,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "kevin-antonio-perez",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "kevin-antonio-perez"
+   "family_source": "name"
   },
   {
    "player": "Abe Corrigan",
@@ -1359,9 +1359,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "abe-corrigan"
+   "player_id": "abe-corrigan",
+   "family": "control",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

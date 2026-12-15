@@ -189,9 +189,13 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "matias-leveratto"
+   "player_id": "matias-leveratto",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Temur Reclamation"
+   ]
   },
   {
    "player": "Brad Nelson",
@@ -354,9 +358,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "brad-nelson",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "brad-nelson"
+   "family_source": "name"
   },
   {
    "player": "Kai Budde",
@@ -519,9 +523,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "kai-budde",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "kai-budde"
+   "family_source": "name"
   },
   {
    "player": "Shahar Shenhar",
@@ -629,9 +633,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "shahar-shenhar",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "shahar-shenhar"
+   "family_source": "name"
   },
   {
    "player": "Ken Yukuhiro",
@@ -789,9 +793,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "ken-yukuhiro",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "ken-yukuhiro"
+   "family_source": "name"
   },
   {
    "player": "Rei Sato",
@@ -914,9 +918,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "rei-sato",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "rei-sato"
+   "family_source": "name"
   },
   {
    "player": "Shota Yasooka",
@@ -1079,9 +1083,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "shota-yasooka",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "shota-yasooka"
+   "family_source": "name"
   },
   {
    "player": "Jean-Emmanuel Depraz",
@@ -1234,9 +1238,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jean-emmanuel-depraz",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "jean-emmanuel-depraz"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

@@ -264,9 +264,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "simon-nielsen"
+   "player_id": "simon-nielsen",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Sam Pardee",
@@ -479,9 +479,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "sam-pardee"
+   "player_id": "sam-pardee",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Daniel Goetschel",
@@ -694,9 +694,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "daniel-goetschel"
+   "player_id": "daniel-goetschel",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Eli Kassis",
@@ -914,9 +914,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "eli-kassis"
+   "player_id": "eli-kassis",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "No Ah Ma",
@@ -1089,9 +1089,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "no-ah-ma",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "no-ah-ma"
+   "family_source": "name"
   },
   {
    "player": "Jason Ye",
@@ -1299,9 +1299,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jason-ye"
+   "player_id": "jason-ye",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Javier Domínguez",
@@ -1509,9 +1509,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "javier-dominguez"
+   "player_id": "javier-dominguez",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Nether-Go",
+    "Grixis Control",
+    "Psychatog"
+   ]
   },
   {
    "player": "Seth Manfield",
@@ -1654,9 +1660,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "seth-manfield",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "seth-manfield"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

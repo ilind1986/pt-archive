@@ -204,9 +204,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "seth-manfield"
+   "player_id": "seth-manfield",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Akira Shibata",
@@ -374,9 +374,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "akira-shibata"
+   "player_id": "akira-shibata",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Shaun Henry",
@@ -559,9 +559,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "shaun-henry"
+   "player_id": "shaun-henry",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Derrick Davis",
@@ -709,9 +709,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "derrick-davis"
+   "player_id": "derrick-davis",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Sam Pardee",
@@ -864,9 +864,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "sam-pardee"
+   "player_id": "sam-pardee",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Jean-Emmanuel Depraz",
@@ -1029,9 +1029,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jean-emmanuel-depraz"
+   "player_id": "jean-emmanuel-depraz",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.52,
+   "family_like": [
+    "Jeskai Aggro",
+    "UR Aggro",
+    "Ur Aggro"
+   ]
   },
   {
    "player": "Arne Huschenbeth",
@@ -1214,9 +1220,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "arne-huschenbeth"
+   "player_id": "arne-huschenbeth",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Ken Yukuhiro",
@@ -1389,9 +1395,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "ken-yukuhiro"
+   "player_id": "ken-yukuhiro",
+   "family": "combo",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

@@ -264,9 +264,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "tom-chanpheng",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "tom-chanpheng"
+   "family_source": "name"
   },
   {
    "player": "Mark Justice",
@@ -418,9 +418,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "mark-justice",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "mark-justice"
+   "family_source": "name"
   },
   {
    "player": "Henry Stern",
@@ -557,9 +557,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "henry-stern",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "henry-stern"
+   "family_source": "name"
   },
   {
    "player": "Olle Råde",
@@ -721,9 +721,9 @@
    "n_main": 61,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "olle-rade",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "olle-rade"
+   "family_source": "name"
   },
   {
    "player": "Matt Place",
@@ -885,9 +885,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "matt-place",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "matt-place"
+   "family_source": "name"
   },
   {
    "player": "Scott Johns",
@@ -1014,9 +1014,9 @@
    "n_main": 61,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "scott-johns",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "scott-johns"
+   "family_source": "name"
   },
   {
    "player": "Eric Tam",
@@ -1198,9 +1198,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "eric-tam",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "eric-tam"
+   "family_source": "name"
   },
   {
    "player": "Tommi Hovi",
@@ -1362,9 +1362,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "combo",
-   "family_source": "keyword",
-   "player_id": "tommi-hovi"
+   "player_id": "tommi-hovi",
+   "family": "prison",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [

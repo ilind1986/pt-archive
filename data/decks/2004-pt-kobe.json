@@ -136,9 +136,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "masashiro-kuroda"
+   "player_id": "masashiro-kuroda",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Gabriel Nassif",
@@ -271,9 +271,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "gabriel-nassif"
+   "player_id": "gabriel-nassif",
+   "family": "ramp",
+   "family_source": "inferred",
+   "family_conf": 0.68,
+   "family_like": [
+    "Delirium Ramp",
+    "Sultai Yorion Ultimatum",
+    "Red / Green Splash Black Ramp"
+   ]
   },
   {
    "player": "Alexandre Peset",
@@ -396,9 +402,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "alexandre-peset"
+   "player_id": "alexandre-peset",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Jelger Wiegersma",
@@ -541,9 +547,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jelger-wiegersma"
+   "player_id": "jelger-wiegersma",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Luigi Sbrozzi",
@@ -641,9 +647,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "luigi-sbrozzi"
+   "player_id": "luigi-sbrozzi",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Raffaele Lo Moro",
@@ -766,9 +772,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "raffaele-lo-moro"
+   "player_id": "raffaele-lo-moro",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Ben Stark",
@@ -911,9 +917,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ben-stark"
+   "player_id": "ben-stark",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Stefano Fiori",
@@ -1011,9 +1017,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "stefano-fiori"
+   "player_id": "stefano-fiori",
+   "family": "midrange",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

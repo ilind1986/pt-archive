@@ -224,9 +224,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "tommi-hovi",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "tommi-hovi"
+   "family_source": "name"
   },
   {
    "player": "Nicolas Labarre",
@@ -343,9 +343,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "partial",
+   "player_id": "nicolas-labarre",
    "family": "tempo",
-   "family_source": "keyword",
-   "player_id": "nicolas-labarre"
+   "family_source": "name"
   },
   {
    "player": "Mark LePine",
@@ -442,9 +442,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "mark-lepine",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "mark-lepine"
+   "family_source": "name"
   },
   {
    "player": "Federico Dato",
@@ -551,9 +551,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "federico-dato",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "federico-dato"
+   "family_source": "name"
   },
   {
    "player": "Olle Råde",
@@ -700,9 +700,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "olle-rade",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "olle-rade"
+   "family_source": "name"
   },
   {
    "player": "Justin Gary",
@@ -854,9 +854,9 @@
    "n_main": 60,
    "n_side": 16,
    "fidelity": "partial",
+   "player_id": "justin-gary",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "justin-gary"
+   "family_source": "name"
   },
   {
    "player": "Erik Lauer",
@@ -1018,9 +1018,9 @@
    "n_main": 62,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "erik-lauer",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "erik-lauer"
+   "family_source": "name"
   },
   {
    "player": "André Konstanczer",
@@ -1157,9 +1157,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "control",
-   "family_source": "keyword",
-   "player_id": "andre-konstanczer"
+   "player_id": "andre-konstanczer",
+   "family": "combo",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [

@@ -199,9 +199,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "patrick-chapin"
+   "player_id": "patrick-chapin",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Nam Sung-wook",
@@ -344,9 +344,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "nam-sung-wook"
+   "player_id": "nam-sung-wook",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.81,
+   "family_like": [
+    "Abzan Megamorph",
+    "Abzan Midrange",
+    "Blue Black Midrange"
+   ]
   },
   {
    "player": "Josh Utter-Leyton",
@@ -504,9 +510,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "josh-utter-leyton",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "josh-utter-leyton"
+   "family_source": "name"
   },
   {
    "player": "Yuuki Ichikawa",
@@ -634,9 +640,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "yuuki-ichikawa",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "yuuki-ichikawa"
+   "family_source": "name"
   },
   {
    "player": "Reid Duke",
@@ -799,9 +805,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "reid-duke",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "reid-duke"
+   "family_source": "name"
   },
   {
    "player": "Andrea Mengucci",
@@ -934,9 +940,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "andrea-mengucci",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "andrea-mengucci"
+   "family_source": "name"
   },
   {
    "player": "Stanislav Cifka",
@@ -1059,9 +1065,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "stanislav-cifka"
+   "player_id": "stanislav-cifka",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Jamie Parke",
@@ -1224,9 +1230,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jamie-parke",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "jamie-parke"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

@@ -224,9 +224,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jon-finkel",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "jon-finkel"
+   "family_source": "name"
   },
   {
    "player": "Bob Maher, Jr.",
@@ -348,9 +348,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "bob-maher-jr",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "bob-maher-jr"
+   "family_source": "name"
   },
   {
    "player": "Dominik Hothow",
@@ -477,9 +477,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "dominik-hothow"
+   "player_id": "dominik-hothow",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Benedikt Klauser",
@@ -611,9 +611,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "benedikt-klauser",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "benedikt-klauser"
+   "family_source": null
   },
   {
    "player": "Tom van de Logt",
@@ -765,9 +765,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "tom-van-de-logt",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "tom-van-de-logt"
+   "family_source": "name"
   },
   {
    "player": "Helmut Summersberger",
@@ -884,9 +884,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "helmut-summersberger"
+   "player_id": "helmut-summersberger",
+   "family": "control",
+   "family_source": "inferred",
+   "family_conf": 0.8,
+   "family_like": [
+    "Blessing Draw-Go",
+    "Psychatog",
+    "UB Control"
+   ]
   },
   {
    "player": "Janosch Kühn",
@@ -1028,9 +1034,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "janosch-kuhn"
+   "player_id": "janosch-kuhn",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Nicolas Labarre",
@@ -1217,9 +1223,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "nicolas-labarre",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "nicolas-labarre"
+   "family_source": "name"
   },
   {
    "player": "Nicolas Labarre",
@@ -1326,9 +1332,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "nicolas-labarre",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "nicolas-labarre"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [

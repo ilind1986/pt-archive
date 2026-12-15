@@ -174,9 +174,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "william-craddock"
+   "player_id": "william-craddock",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Rei Hirayama",
@@ -329,9 +329,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "rei-hirayama"
+   "player_id": "rei-hirayama",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Iurii Babych",
@@ -514,9 +514,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "iurii-babych",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "iurii-babych"
+   "family_source": "name"
   },
   {
    "player": "Dennis Chan",
@@ -684,9 +684,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "dennis-chan",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "dennis-chan"
+   "family_source": "name"
   },
   {
    "player": "Isaac Egan",
@@ -834,9 +834,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "isaac-egan"
+   "player_id": "isaac-egan",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Logan Nettles",
@@ -999,9 +999,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "logan-nettles"
+   "player_id": "logan-nettles",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Ben Stark",
@@ -1159,9 +1159,15 @@
    "n_main": 80,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "ben-stark"
+   "player_id": "ben-stark",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.63,
+   "family_like": [
+    "Rakdos Midrange",
+    "Abzan",
+    "Jund"
+   ]
   },
   {
    "player": "Joshua Chan",
@@ -1289,9 +1295,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "joshua-chan",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "joshua-chan"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

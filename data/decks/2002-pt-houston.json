@@ -191,9 +191,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "justin-gary",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "justin-gary"
+   "family_source": "name"
   },
   {
    "player": "Rob Dougherty",
@@ -331,9 +331,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "rob-dougherty"
+   "player_id": "rob-dougherty",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Darwin Kastle",
@@ -491,9 +491,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "darwin-kastle"
+   "player_id": "darwin-kastle",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "John Larkin",
@@ -666,9 +666,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "john-larkin"
+   "player_id": "john-larkin",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Peter Myrvig",
@@ -811,9 +811,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "peter-myrvig"
+   "player_id": "peter-myrvig",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Mattias Jorstedt",
@@ -986,9 +986,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "mattias-jorstedt"
+   "player_id": "mattias-jorstedt",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.56,
+   "family_like": [
+    "Boros Dwarves",
+    "Mono Black Infect",
+    "Boros Tokens"
+   ]
   },
   {
    "player": "Bob Maher, Jr.",
@@ -1166,9 +1172,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "bob-maher-jr"
+   "player_id": "bob-maher-jr",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.89,
+   "family_like": [
+    "Monowhite Tokens",
+    "Simic Aggro",
+    "Boros Landfall"
+   ]
   },
   {
    "player": "Jeroen Remie",
@@ -1321,9 +1333,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "jeroen-remie"
+   "player_id": "jeroen-remie",
+   "family": "midrange",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

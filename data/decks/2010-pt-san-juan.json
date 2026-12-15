@@ -330,9 +330,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "paulo-vitor-damo-da-rosa"
+   "player_id": "paulo-vitor-damo-da-rosa",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.56,
+   "family_like": [
+    "Abzan Yorion",
+    "Jund Sacrifice",
+    "Temur Lukka"
+   ]
   },
   {
    "player": "Guillaume Matignon",
@@ -609,9 +615,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "guillaume-matignon",
    "family": null,
-   "family_source": "keyword",
-   "player_id": "guillaume-matignon"
+   "family_source": null
   },
   {
    "player": "Andrea Giarola",
@@ -848,9 +854,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "andrea-giarola"
+   "player_id": "andrea-giarola",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Red Deck Wins",
+    "Gruul Aggro",
+    "Five-Colour Zoo"
+   ]
   },
   {
    "player": "Noah Swartz",
@@ -1112,9 +1124,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "noah-swartz"
+   "player_id": "noah-swartz",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.65,
+   "family_like": [
+    "Mono Green Landfall",
+    "Selesnya Landfall",
+    "Red Deck Wins"
+   ]
   },
   {
    "player": "Josh Utter-Leyton",
@@ -1416,9 +1434,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "josh-utter-leyton"
+   "player_id": "josh-utter-leyton",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.56,
+   "family_like": [
+    "Abzan Yorion",
+    "Jund Sacrifice",
+    "Temur Lukka"
+   ]
   },
   {
    "player": "Brad Nelson",
@@ -1665,9 +1689,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "brad-nelson"
+   "player_id": "brad-nelson",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.65,
+   "family_like": [
+    "Mono Green Landfall",
+    "Selesnya Landfall",
+    "Red Deck Wins"
+   ]
   },
   {
    "player": "Koutarou Ootsuka",
@@ -1944,9 +1974,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "koutarou-ootsuka"
+   "player_id": "koutarou-ootsuka",
+   "family": "ramp",
+   "family_source": "inferred",
+   "family_conf": 0.79,
+   "family_like": [
+    "Omnath Ramp",
+    "Red / Green Splash Black Ramp",
+    "Monogreen Ramp"
+   ]
   },
   {
    "player": "Jeremy Neeman",
@@ -2228,9 +2264,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jeremy-neeman"
+   "player_id": "jeremy-neeman",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.55,
+   "family_like": [
+    "Golgari Constrictor",
+    "Sultai Delirium",
+    "Abzan"
+   ]
   }
  ],
  "unmatched_decks": [],

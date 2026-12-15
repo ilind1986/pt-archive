@@ -204,9 +204,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "elias-watsfeldt"
+   "player_id": "elias-watsfeldt",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Dominik Görtzen",
@@ -369,9 +369,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "dominik-gortzen"
+   "player_id": "dominik-gortzen",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Joonas Eloranta",
@@ -544,9 +544,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "joonas-eloranta"
+   "player_id": "joonas-eloranta",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Louis-Samuel Deltour",
@@ -704,9 +704,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "louis-samuel-deltour",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "louis-samuel-deltour"
+   "family_source": "name"
   },
   {
    "player": "Simon Görtzen",
@@ -874,9 +874,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "simon-gortzen"
+   "player_id": "simon-gortzen",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Shinsuke Hayashi",
@@ -1044,9 +1044,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "shinsuke-hayashi",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "shinsuke-hayashi"
+   "family_source": "name"
   },
   {
    "player": "Jeong Woo Cho",
@@ -1194,9 +1194,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jeong-woo-cho"
+   "player_id": "jeong-woo-cho",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Kazuhiro Noine",
@@ -1359,9 +1359,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "kazuhiro-noine"
+   "player_id": "kazuhiro-noine",
+   "family": "control",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

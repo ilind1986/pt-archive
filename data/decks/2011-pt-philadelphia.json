@@ -196,9 +196,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "samuele-estratti"
+   "player_id": "samuele-estratti",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Josh Utter-Leyton",
@@ -386,9 +386,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "control",
-   "family_source": "keyword",
-   "player_id": "josh-utter-leyton"
+   "player_id": "josh-utter-leyton",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.53,
+   "family_like": [
+    "Doran",
+    "Naya Lightsaber",
+    "The Rock"
+   ]
   },
   {
    "player": "Sam Black",
@@ -541,9 +547,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "sam-black"
+   "player_id": "sam-black",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Chikara Nakajima",
@@ -671,9 +677,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "chikara-nakajima"
+   "player_id": "chikara-nakajima",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Max Sjöblom",
@@ -811,9 +817,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "max-sjoblom"
+   "player_id": "max-sjoblom",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Jesse Hampton",
@@ -976,9 +982,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jesse-hampton"
+   "player_id": "jesse-hampton",
+   "family": "ramp",
+   "family_source": "inferred",
+   "family_conf": 0.77,
+   "family_like": [
+    "Monogreen Ramp",
+    "Wolf Run Ramp",
+    "Red / Green Splash Black Ramp"
+   ]
   },
   {
    "player": "Andrejs Prost",
@@ -1096,9 +1108,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "andrejs-prost"
+   "player_id": "andrejs-prost",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Alessandro Portaro",
@@ -1266,9 +1278,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "alessandro-portaro"
+   "player_id": "alessandro-portaro",
+   "family": "combo",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

@@ -199,9 +199,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "yuuki-ichikawa",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "yuuki-ichikawa"
+   "family_source": "name"
   },
   {
    "player": "Yuuki Ichikawa",
@@ -409,9 +409,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "yuuki-ichikawa",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "yuuki-ichikawa"
+   "family_source": "name"
   },
   {
    "player": "Simon Görtzen",
@@ -574,9 +574,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "simon-gortzen"
+   "player_id": "simon-gortzen",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Simon Görtzen",
@@ -714,9 +714,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "simon-gortzen"
+   "player_id": "simon-gortzen",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Riku Kumagai",
@@ -874,9 +874,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "riku-kumagai"
+   "player_id": "riku-kumagai",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Riku Kumagai",
@@ -1084,9 +1084,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "riku-kumagai",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "riku-kumagai"
+   "family_source": "name"
   },
   {
    "player": "Toru Saito",
@@ -1244,9 +1244,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "toru-saito"
+   "player_id": "toru-saito",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Toru Saito",
@@ -1454,9 +1454,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "toru-saito",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "toru-saito"
+   "family_source": "name"
   },
   {
    "player": "Zachary Kiihne",
@@ -1624,9 +1624,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "zachary-kiihne"
+   "player_id": "zachary-kiihne",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Zachary Kiihne",
@@ -1799,9 +1799,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "zachary-kiihne",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "zachary-kiihne"
+   "family_source": "name"
   },
   {
    "player": "Akaike Yo",
@@ -1969,9 +1969,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "akaike-yo"
+   "player_id": "akaike-yo",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Akaike Yo",
@@ -2139,9 +2139,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "akaike-yo",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "akaike-yo"
+   "family_source": "name"
   },
   {
    "player": "Christian Hauck",
@@ -2279,9 +2279,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "christian-hauck"
+   "player_id": "christian-hauck",
+   "family": "aggro",
+   "family_source": "name"
   },
   {
    "player": "Christian Hauck",
@@ -2414,9 +2414,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "christian-hauck",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "christian-hauck"
+   "family_source": "name"
   },
   {
    "player": "Yuta Takahashi",
@@ -2589,9 +2589,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "yuta-takahashi"
+   "player_id": "yuta-takahashi",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Yuta Takahashi",
@@ -2779,9 +2779,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "yuta-takahashi",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "yuta-takahashi"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

@@ -219,9 +219,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "sigurd-eskeland"
+   "player_id": "sigurd-eskeland",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Warren Marsh",
@@ -348,9 +348,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "warren-marsh",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "warren-marsh"
+   "family_source": "name"
   },
   {
    "player": "Ben Rubin",
@@ -477,9 +477,9 @@
    "n_main": 60,
    "n_side": 16,
    "fidelity": "partial",
+   "player_id": "ben-rubin",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "ben-rubin"
+   "family_source": "name"
   },
   {
    "player": "Mattias Kettil",
@@ -601,9 +601,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "mattias-kettil",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "mattias-kettil"
+   "family_source": "name"
   },
   {
    "player": "John Larkin",
@@ -715,9 +715,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "john-larkin",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "john-larkin"
+   "family_source": "name"
   },
   {
    "player": "Mike Bregoli",
@@ -834,9 +834,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "mike-bregoli"
+   "player_id": "mike-bregoli",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Travis Turning",
@@ -1003,9 +1003,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "travis-turning",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "travis-turning"
+   "family_source": "name"
   },
   {
    "player": "John Hunka",
@@ -1132,9 +1132,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "john-hunka",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "john-hunka"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [

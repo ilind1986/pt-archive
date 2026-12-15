@@ -219,9 +219,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "corey-burkhart"
+   "player_id": "corey-burkhart",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "William Jensen",
@@ -399,9 +399,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "william-jensen"
+   "player_id": "william-jensen",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Jacob Wilson",
@@ -609,9 +609,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "jacob-wilson"
+   "player_id": "jacob-wilson",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Zachary Kiihne",
@@ -744,9 +744,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "zachary-kiihne",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "zachary-kiihne"
+   "family_source": "name"
   },
   {
    "player": "Allen Wu",
@@ -924,9 +924,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "allen-wu"
+   "player_id": "allen-wu",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Austin Bursavich",
@@ -1114,9 +1114,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "austin-bursavich",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "austin-bursavich"
+   "family_source": "name"
   },
   {
    "player": "Peter Ingram",
@@ -1284,9 +1284,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "peter-ingram"
+   "player_id": "peter-ingram",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Thomas Ashton",
@@ -1414,9 +1414,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "thomas-ashton"
+   "player_id": "thomas-ashton",
+   "family": "tempo",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

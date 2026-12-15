@@ -204,9 +204,13 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "arne-huschenbeth"
+   "player_id": "arne-huschenbeth",
+   "family": "tempo",
+   "family_source": "inferred",
+   "family_conf": 0.53,
+   "family_like": [
+    "Faeries"
+   ]
   },
   {
    "player": "Arne Huschenbeth",
@@ -364,9 +368,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "arne-huschenbeth"
+   "player_id": "arne-huschenbeth",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.8,
+   "family_like": [
+    "Aura Hexproof",
+    "Ur Aggro",
+    "Rakdos Aggro"
+   ]
   },
   {
    "player": "Grzegorz Kowalski",
@@ -584,9 +594,9 @@
    "n_main": 80,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "grzegorz-kowalski"
+   "player_id": "grzegorz-kowalski",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Grzegorz Kowalski",
@@ -764,9 +774,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "grzegorz-kowalski"
+   "player_id": "grzegorz-kowalski",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Javier Domínguez",
@@ -934,9 +944,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "javier-dominguez",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "javier-dominguez"
+   "family_source": "name"
   },
   {
    "player": "Javier Domínguez",
@@ -1094,9 +1104,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "javier-dominguez"
+   "player_id": "javier-dominguez",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Noriyuki Mori",
@@ -1259,9 +1269,9 @@
    "n_main": 61,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "noriyuki-mori",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "noriyuki-mori"
+   "family_source": "name"
   },
   {
    "player": "Noriyuki Mori",
@@ -1439,9 +1449,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "noriyuki-mori"
+   "player_id": "noriyuki-mori",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Shahar Shenhar",
@@ -1609,9 +1619,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "shahar-shenhar",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "shahar-shenhar"
+   "family_source": "name"
   },
   {
    "player": "Shahar Shenhar",
@@ -1789,9 +1799,9 @@
    "n_main": 80,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "shahar-shenhar"
+   "player_id": "shahar-shenhar",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Riku Kumagai",
@@ -1909,9 +1919,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "riku-kumagai",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "riku-kumagai"
+   "family_source": "name"
   },
   {
    "player": "Riku Kumagai",
@@ -2069,9 +2079,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "riku-kumagai"
+   "player_id": "riku-kumagai",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.81,
+   "family_like": [
+    "Aura Hexproof",
+    "Ur Aggro",
+    "Monogreen Stompy"
+   ]
   },
   {
    "player": "Shota Yasooka",
@@ -2289,9 +2305,9 @@
    "n_main": 80,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "shota-yasooka"
+   "player_id": "shota-yasooka",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Shota Yasooka",
@@ -2459,9 +2475,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "shota-yasooka"
+   "player_id": "shota-yasooka",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Andrew Cuneo",
@@ -2674,9 +2690,9 @@
    "n_main": 80,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "andrew-cuneo"
+   "player_id": "andrew-cuneo",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Andrew Cuneo",
@@ -2864,9 +2880,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "andrew-cuneo",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "andrew-cuneo"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

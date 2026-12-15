@@ -48,7 +48,7 @@ button.chip:hover, a.chip:hover { background: var(--ink); color: var(--bg); bord
 .fid.complete { border-color: transparent; background: var(--ink); color: var(--bg); }
 .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex: none; }
 .fam-aggro { background: #d0502c; } .fam-tempo { background: #3f8fb0; } .fam-midrange { background: #6d9a4b; }
-.fam-control { background: #2f4d8f; } .fam-combo { background: #9a4fa8; } .fam-prison { background: #7d7468; }
+.fam-control { background: #2f4d8f; } .fam-combo { background: #9a4fa8; } .fam-prison { background: #7d7468; } .fam-ramp { background: #b8892a; }
 .fam-null, .fam-unclassified { background: var(--line); }
 table { border-collapse: collapse; width: 100%; }
 td, th { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }

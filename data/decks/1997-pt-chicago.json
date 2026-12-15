@@ -234,9 +234,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "randy-buehler",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "randy-buehler"
+   "family_source": "name"
   },
   {
    "player": "David Mills",
@@ -403,9 +403,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "david-mills",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "david-mills"
+   "family_source": "name"
   },
   {
    "player": "Jon Finkel",
@@ -577,9 +577,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "jon-finkel",
    "family": "prison",
-   "family_source": "keyword",
-   "player_id": "jon-finkel"
+   "family_source": "name"
   },
   {
    "player": "Max Suver",
@@ -721,9 +721,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "max-suver",
    "family": "tempo",
-   "family_source": "keyword",
-   "player_id": "max-suver"
+   "family_source": "name"
   },
   {
    "player": "Adrian Sayers",
@@ -875,9 +875,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "adrian-sayers",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "adrian-sayers"
+   "family_source": "name"
   },
   {
    "player": "Justin Schneider",
@@ -1039,9 +1039,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "justin-schneider",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "justin-schneider"
+   "family_source": "name"
   },
   {
    "player": "Kyle Rose",
@@ -1183,9 +1183,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "kyle-rose",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "kyle-rose"
+   "family_source": "inferred",
+   "family_conf": 0.59,
+   "family_like": [
+    "Goblins",
+    "PT Jank (White Weenie)",
+    "Boros Aggro"
+   ]
   },
   {
    "player": "Olle Råde",
@@ -1347,9 +1353,15 @@
    "n_main": 62,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "olle-rade",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "olle-rade"
+   "family_source": "inferred",
+   "family_conf": 0.69,
+   "family_like": [
+    "PT Jank (White Weenie)",
+    "Boros Aggro",
+    "White Weenie"
+   ]
   }
  ],
  "unmatched_decks": [

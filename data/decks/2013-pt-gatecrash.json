@@ -199,9 +199,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "tom-martell"
+   "player_id": "tom-martell",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 1.0,
+   "family_like": [
+    "Orzhov Aggro",
+    "Goblins",
+    "Red Deck Wins"
+   ]
   },
   {
    "player": "Joel Larsson",
@@ -369,9 +375,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "joel-larsson",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "joel-larsson"
+   "family_source": "name"
   },
   {
    "player": "Ben Stark",
@@ -539,9 +545,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "ben-stark",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "ben-stark"
+   "family_source": "name"
   },
   {
    "player": "Eric Froehlich",
@@ -684,9 +690,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "eric-froehlich"
+   "player_id": "eric-froehlich",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Owen Turtenwald",
@@ -864,9 +870,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "control",
-   "family_source": "keyword",
-   "player_id": "owen-turtenwald"
+   "player_id": "owen-turtenwald",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Melissa DeTora",
@@ -1039,9 +1045,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "melissa-detora"
+   "player_id": "melissa-detora",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Gerry Thompson",
@@ -1214,9 +1220,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "gerry-thompson",
    "family": "midrange",
-   "family_source": "keyword",
-   "player_id": "gerry-thompson"
+   "family_source": "name"
   },
   {
    "player": "Stephen Mann",
@@ -1384,9 +1390,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": "control",
-   "family_source": "keyword",
-   "player_id": "stephen-mann"
+   "player_id": "stephen-mann",
+   "family": "midrange",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

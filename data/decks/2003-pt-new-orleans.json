@@ -196,9 +196,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "rickard-osterberg"
+   "player_id": "rickard-osterberg",
+   "family": "aggro",
+   "family_source": "inferred",
+   "family_conf": 0.54,
+   "family_like": [
+    "Goblins",
+    "Gruul Aggro",
+    "Monowhite Tokens"
+   ]
   },
   {
    "player": "Gabriel Nassif",
@@ -346,9 +352,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "gabriel-nassif"
+   "player_id": "gabriel-nassif",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Yann Hamon",
@@ -516,9 +522,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "yann-hamon"
+   "player_id": "yann-hamon",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Masashi Oiso",
@@ -666,9 +672,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "masashi-oiso",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "masashi-oiso"
+   "family_source": "name"
   },
   {
    "player": "Hans Joachim Höh",
@@ -826,9 +832,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "hans-joachim-hoh",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "hans-joachim-hoh"
+   "family_source": "name"
   },
   {
    "player": "Eugene Harvey",
@@ -991,9 +997,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "eugene-harvey",
    "family": "combo",
-   "family_source": "keyword",
-   "player_id": "eugene-harvey"
+   "family_source": "name"
   },
   {
    "player": "Tomohiro Yokosuka",
@@ -1166,9 +1172,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "tomohiro-yokosuka"
+   "player_id": "tomohiro-yokosuka",
+   "family": "control",
+   "family_source": "name"
   },
   {
    "player": "Nicolas Labarre",
@@ -1336,9 +1342,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "nicolas-labarre"
+   "player_id": "nicolas-labarre",
+   "family": "combo",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

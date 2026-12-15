@@ -254,9 +254,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "joel-larsson"
+   "player_id": "joel-larsson",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Piotr Glogowski",
@@ -424,9 +424,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "piotr-glogowski"
+   "player_id": "piotr-glogowski",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -669,9 +669,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "paulo-vitor-damo-da-rosa"
+   "player_id": "paulo-vitor-damo-da-rosa",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Brent Vos",
@@ -849,9 +849,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "brent-vos"
+   "player_id": "brent-vos",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Juan Jose Rodriguez Lopez",
@@ -969,9 +969,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "juan-jose-rodriguez-lopez",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "juan-jose-rodriguez-lopez"
+   "family_source": "name"
   },
   {
    "player": "Mattia Rizzi",
@@ -1109,9 +1109,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "mattia-rizzi"
+   "player_id": "mattia-rizzi",
+   "family": "tempo",
+   "family_source": "name"
   },
   {
    "player": "Zhang Zhiyang",
@@ -1239,9 +1239,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "zhang-zhiyang",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "zhang-zhiyang"
+   "family_source": "name"
   },
   {
    "player": "Valerio Luminati",
@@ -1379,9 +1379,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "valerio-luminati"
+   "player_id": "valerio-luminati",
+   "family": "tempo",
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],

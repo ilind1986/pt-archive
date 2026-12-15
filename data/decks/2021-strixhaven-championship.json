@@ -179,9 +179,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "sam-pardee"
+   "player_id": "sam-pardee",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Sam Pardee",
@@ -309,9 +309,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "sam-pardee",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "sam-pardee"
+   "family_source": "name"
   },
   {
    "player": "John Girardot",
@@ -459,9 +459,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "john-girardot"
+   "player_id": "john-girardot",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "John Girardot",
@@ -624,9 +624,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "john-girardot"
+   "player_id": "john-girardot",
+   "family": "midrange",
+   "family_source": "name"
   },
   {
    "player": "Matt Sperling",
@@ -774,9 +774,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "matt-sperling"
+   "player_id": "matt-sperling",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Matt Sperling",
@@ -1009,9 +1009,9 @@
    "n_main": 80,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "matt-sperling"
+   "player_id": "matt-sperling",
+   "family": "ramp",
+   "family_source": "name"
   },
   {
    "player": "Logan Nettles",
@@ -1159,9 +1159,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "logan-nettles"
+   "player_id": "logan-nettles",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Logan Nettles",
@@ -1309,9 +1309,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "logan-nettles",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "logan-nettles"
+   "family_source": "name"
   },
   {
    "player": "David Inglis",
@@ -1489,9 +1489,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "david-inglis"
+   "player_id": "david-inglis",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "David Inglis",
@@ -1649,9 +1649,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "david-inglis"
+   "player_id": "david-inglis",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.79,
+   "family_like": [
+    "Jund",
+    "Big Red",
+    "Jund Sacrifice"
+   ]
   },
   {
    "player": "Matti Kuisma",
@@ -1824,9 +1830,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "matti-kuisma"
+   "player_id": "matti-kuisma",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Matti Kuisma",
@@ -1984,9 +1990,15 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "matti-kuisma"
+   "player_id": "matti-kuisma",
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.79,
+   "family_like": [
+    "Jund",
+    "Big Red",
+    "Jund Sacrifice"
+   ]
   },
   {
    "player": "Seth Manfield",
@@ -2174,9 +2186,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "seth-manfield",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "seth-manfield"
+   "family_source": "name"
   },
   {
    "player": "Seth Manfield",
@@ -2329,9 +2341,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "seth-manfield",
    "family": "control",
-   "family_source": "keyword",
-   "player_id": "seth-manfield"
+   "family_source": "name"
   },
   {
    "player": "Raphael Levy",
@@ -2484,9 +2496,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
-   "family": null,
-   "family_source": "keyword",
-   "player_id": "raphael-levy"
+   "player_id": "raphael-levy",
+   "family": "combo",
+   "family_source": "name"
   },
   {
    "player": "Raphael Levy",
@@ -2634,9 +2646,9 @@
    "n_main": 60,
    "n_side": 15,
    "fidelity": "complete",
+   "player_id": "raphael-levy",
    "family": "aggro",
-   "family_source": "keyword",
-   "player_id": "raphael-levy"
+   "family_source": "name"
   }
  ],
  "unmatched_decks": [],
