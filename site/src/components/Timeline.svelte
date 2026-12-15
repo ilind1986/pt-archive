@@ -1,7 +1,7 @@
 <script>
   // A radio-dial tuning strip: one column per year, one tick per event.
-  // Arrow keys step a year; hovering (or focusing) a year shows each event's winner and the winning colours.
-  import { go } from '../lib/router.svelte.js';
+  // Arrow keys step a year; hovering (or focusing) a year opens a dropdown of its events, each linking to its page.
+  import { go, href } from '../lib/router.svelte.js';
   import { cost } from '../lib/colors.js';
   import Mana from './Mana.svelte';
   let { ix, selected } = $props();
@@ -22,8 +22,13 @@
     if (e.key === 'ArrowLeft' && cur > first) { go('year/' + (cur - 1)); e.preventDefault(); }
     if (e.key === 'Escape') tip = null;
   }
+  // the dropdown stays open while the pointer travels from the year down into it
+  let closing;
+  const keep = () => clearTimeout(closing);
+  const hide = () => { keep(); closing = setTimeout(() => (tip = null), 180); };
   function show(y, el) {
     if (matchMedia('(hover: none)').matches) return;
+    keep();
     const r = el.getBoundingClientRect();
     tip = { y, x: Math.min(Math.max(12, r.left + r.width / 2 - 140), innerWidth - 292), top: r.bottom + 6 };
   }
@@ -35,8 +40,8 @@
       {@const evs = byYear[y] ?? []}
       {@const covered = evs.some((e) => e.covered)}
       <button data-y={y} class="year" class:on={y === selected} class:covered onclick={() => go('year/' + y)}
-        onmouseenter={(e) => show(y, e.currentTarget)} onmouseleave={() => (tip = null)}
-        onfocus={(e) => show(y, e.currentTarget)} onblur={() => (tip = null)}
+        onmouseenter={(e) => show(y, e.currentTarget)} onmouseleave={hide}
+        onfocus={(e) => show(y, e.currentTarget)} onblur={hide}
         aria-current={y === selected ? 'true' : undefined} aria-label="{y}: {evs.length} events">
         <span class="ticks">
           {#each evs as e (e.id)}<i class:worlds={e.kind === 'worlds'} class:has={e.covered}></i>{/each}
@@ -49,10 +54,11 @@
 
 {#if tip}
   {@const evs = (byYear[tip.y] ?? []).toSorted((a, b) => a.date.localeCompare(b.date))}
-  <div class="tip" style:left="{tip.x}px" style:top="{tip.top}px" role="tooltip">
+  <nav class="tip" style:left="{tip.x}px" style:top="{tip.top}px" aria-label="{tip.y} events"
+    onmouseenter={keep} onmouseleave={hide} onfocusin={keep} onfocusout={hide}>
     <div class="head"><b>{tip.y}</b><span class="muted small">{evs.length} {evs.length === 1 ? 'event' : 'events'}</span></div>
     {#each evs as e (e.id)}
-      <div class="ev">
+      <a class="ev" href={href('event/' + e.id)} onclick={() => (tip = null)}>
         <span class="name small">{e.name.replace(/^\d{4} /, '')}</span>
         <span class="syms">
           {#each e.win ?? [] as w, k (w.i)}
@@ -62,9 +68,9 @@
             <span class="muted small" title="Winning list not archived yet">–</span>
           {/each}
         </span>
-      </div>
+      </a>
     {/each}
-  </div>
+  </nav>
 {/if}
 
 <style>
@@ -89,12 +95,17 @@
   .year.on .label { color: var(--accent); font-weight: 700; }
   .year.on .ticks i { background: var(--accent); }
   .tip {
-    position: fixed; z-index: 40; width: 280px; max-height: 70vh; overflow: auto; pointer-events: none;
+    position: fixed; z-index: 40; width: 280px; max-height: 70vh; overflow: auto;
     background: var(--raise); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow);
     padding: 10px 12px; animation: pop .12s ease-out;
   }
   @keyframes pop { from { opacity: 0; transform: translateY(-4px); } }
   .head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 4px; }
-  .ev { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 6px 0; border-top: 1px solid var(--line); }
+  .ev {
+    display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 6px 8px; margin: 0 -8px;
+    border-top: 1px solid var(--line); color: var(--ink); text-decoration: none; border-radius: 6px;
+  }
+  .ev:hover, .ev:focus-visible { background: var(--bg); }
+  .ev:hover .name { text-decoration: underline; text-underline-offset: 2px; }
   .syms { display: inline-flex; gap: 6px; align-items: center; flex: none; }
 </style>

@@ -106,9 +106,9 @@
 {:else if !part}<p class="muted">Loading the card pool…</p>
 {:else}
   {#if parts.length > 1}
-    <div class="parts" role="tablist" aria-label="Format">
+    <div class="parts seg" role="tablist" aria-label="Format">
       {#each parts as p, k (p.label)}
-        <button class="chip" class:on={k === pi} role="tab" aria-selected={k === pi} onclick={() => setQ('part', k)}>{p.label}</button>
+        <button class:on={k === pi} role="tab" aria-selected={k === pi} onclick={() => setQ('part', k)}>{p.label}</button>
       {/each}
     </div>
   {/if}
@@ -224,7 +224,7 @@
 {/if}
 
 <style>
-  .parts { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+  .parts { flex-wrap: wrap; margin-bottom: 16px; }
   .figures { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin: 0 0 12px; background: var(--line); border-radius: var(--radius); overflow: hidden; }
   @media (max-width: 700px) { .figures { grid-template-columns: 1fr 1fr; } }
   .figures div { background: var(--panel); padding: 16px 18px; }
