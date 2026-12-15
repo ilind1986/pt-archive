@@ -43,7 +43,7 @@ def action_of(sentence):
 def parse_bans():
     txt = raw("Banned and restricted cards/Timeline")
     src = page_url("Banned and restricted cards/Timeline")
-    out, year, month, day = [], None, None, 1
+    out, year, month, day, parent = [], None, None, 1, None
     for line in txt.splitlines():
         m = re.match(r"^==\s*(\d{4})\s*==\s*$", line)
         if m:
@@ -55,16 +55,30 @@ def parse_bans():
             continue
         if not (year and month and line.startswith("*")):
             continue
-        m = re.match(r"^\*+\s*'''(.+?)'''\s*:\s*(.*)$", line)
-        if not m:
+        line_day = day
+        m = re.match(r"^\*+\s*'''(.+?):?'''\s*:?\s*(.*)$", line)  # "'''Pioneer''':" or "'''Pioneer:'''"
+        if m:
+            fmt, body = fmt_key(m.group(1)), re.sub(r"<ref.*?(/>|</ref>)", "", m.group(2))
+            # an empty heading ("*'''Pioneer''':") is followed by "**Week 1: ..." sub-bullets (late 2019)
+            parent = fmt if not body.strip() else None
+        elif parent and line.startswith("**"):
+            w = re.match(r"^\*\*\s*Week\s+\d+\s*:\s*(.*)$", line)
+            if not w:
+                continue
+            fmt, body = parent, re.sub(r"<ref.*?(/>|</ref>)", "", w.group(1))
+        else:
             continue
-        fmt, body = fmt_key(m.group(1)), re.sub(r"<ref.*?(/>|</ref>)", "", m.group(2))
+        # the announcement's own date, from its URL ("november-11-2019-pioneer-banned-announcement"), when the
+        # month heading gives none
+        d = re.search(r"([a-z]+)-(\d{1,2})-(\d{4})\b", line)
+        if day == 1 and d and MONTHS.get(d.group(1)) == month and int(d.group(3)) == year:
+            line_day = int(d.group(2))
         for sent in re.split(r"(?<=\.)\s+(?=<c>|\{\{card|[A-Z])", body):
             act = action_of(sent)
             if not act:
                 continue
             ann = f"{year:04d}-{month:02d}"
-            day_s = f"{day:02d}"
+            day_s = f"{line_day:02d}"
             if act == "restricted_to_banned":
                 out.append({"announced": ann, "day": day_s, "format": fmt, "card": None, "action": act, "source": src})
                 continue

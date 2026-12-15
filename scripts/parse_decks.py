@@ -310,7 +310,7 @@ def main():
         for s in subs:
             decks += decks_in(f"{e['wiki']}/{s}", resolve, cutoff, unresolved)
         ov = overrides.get(e["id"], {})
-        standings = ov.get("standings") or parse_standings(txt, e["wiki"].partition("#")[2] or None, e.get("winner"), e.get("cut", 8))
+        standings = ov.get("standings") or parse_standings(txt, e["wiki"].partition("#")[2] or None, e.get("winner"), e.get("standings_cut", e.get("cut", 8)))
         used, out = set(), []
         for st in sorted(standings, key=lambda s: s["place"]):
             picks = []

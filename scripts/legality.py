@@ -72,8 +72,13 @@ class Legality:
 
     def rule_sets(self, fmt, date):
         types, since, extra = self.RULES[fmt]
-        return {c for c, v in self.setinfo.items() if not v.get("digital") and since <= self._released(c) <= date
+        sets = {c for c, v in self.setinfo.items() if not v.get("digital") and since <= self._released(c) <= date
                 and (v["type"] in types or c in extra)}
+        if fmt == "pioneer":
+            # Pioneer is every set Standard-legal since Return to Ravnica, which also brings in the Standard-legal
+            # starter products (Welcome Decks 2016 and 2017)
+            sets |= {c for w in self.std if w["effective"] <= date for c in w["sets"] if since <= self._released(c) <= date}
+        return sets
 
     def latest_set(self, date, types=("expansion",), slack_days=0):
         """Newest paper set of these types released on or before date (+slack, for events held at release)."""

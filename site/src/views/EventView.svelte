@@ -26,6 +26,8 @@
   // one status per row: the shared status when every list agrees, otherwise "partial"
   const rowFidelity = (ds) => (ds.every((d) => d.fidelity === ds[0].fidelity) ? ds[0].fidelity : 'partial');
   const stageLabel = (d) => `${d.stage === 'swiss' ? 'Swiss' : 'Top ' + (ev.cut || 8)} · ${d.type === 'limited' ? 'Draft' : TYPES[d.type] ?? d.format}`;
+  // the playoff placings, then any lower finishers whose decks were published (e.g. 5th-8th teams at Charleston 2006)
+  const shown = $derived(ev ? ev.standings.filter((s) => s.place <= (ev.cut || 8) || decksByPlace[s.place]) : []);
   const mixed = $derived(ev ? ev.decks.some((d) => d.stage === 'swiss') : false);
   const deckOf = (pid) => ix.decks.find((d) => d.e === id && d.pid === pid);
   let tab = $state('all');
@@ -103,8 +105,11 @@
           <table>
             <thead><tr><th>Place</th><th>Player</th><th>Deck</th><th class="hide-sm">List</th></tr></thead>
             <tbody>
-              {#each ev.standings as s (s.place + s.player)}
+              {#each shown as s, k (s.place + s.player)}
                 {@const ds = decksByPlace[s.place] ?? []}
+                {#if s.place > (ev.cut || 8) && (k === 0 || shown[k - 1].place <= (ev.cut || 8))}
+                  <tr class="beyond"><td colspan="4" class="small muted">Finished {ordinal(s.place)}–{ordinal(shown.at(-1).place)}, outside the Top {ev.cut || 8}</td></tr>
+                {/if}
                 <tr class:link={ds.length > 0} onclick={() => ds.length && go(`event/${id}/deck/${ds[0].i}`)}>
                   <td>{ordinal(s.place)}</td>
                   <td><a href={href('player/' + (ds[0]?.player_id ?? ''))} onclick={(e) => e.stopPropagation()}>{s.player}</a></td>
@@ -140,7 +145,7 @@
           {#if f.note}<p class="small muted">{f.note}</p>{/if}
           {#if f.sets.length}
             <h3 class="mt">Legal sets</h3>
-            <div class="chips">{#each f.sets as s (s.code)}<span class="chip" title={s.code.toUpperCase()}>{s.name}</span>{/each}</div>
+            <div class="chips">{#each f.sets as s (s.code)}{#if s.g}<a class="chip" href="https://gatherer.wizards.com/sets/{s.g}" target="_blank" rel="noopener" title="All {s.name} cards on Gatherer ↗">{s.name}</a>{:else}<span class="chip" title="{s.code.toUpperCase()} · not on Gatherer">{s.name}</span>{/if}{/each}</div>
             {#if f.pool_size}<p class="small muted">{f.pool_size.toLocaleString()} different cards legal</p>{/if}
           {:else}<p class="small muted">Card pool not yet curated.</p>{/if}
           {#if f.banned.length}
@@ -212,6 +217,7 @@
   .bracket { margin-top: 16px; }
   .fam { margin: 12px 0 8px; }
   .decks { line-height: 1.9; }
+  tr.beyond td { padding-top: 18px; border-bottom: 1px solid var(--line); }
   .grp { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; }
   .sep { margin: 0 8px; }
   .sym { display: inline-flex; padding: 2px 3px; border-radius: 6px; text-decoration: none; }

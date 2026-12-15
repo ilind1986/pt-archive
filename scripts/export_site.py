@@ -32,6 +32,16 @@ def deck_colors(d, cards):
     return "".join(c for c in "WUBRG" if n[c] >= 2)
 
 
+GATHERER = json.load(open(D("data", "gatherer_sets.json")))
+GATHERER_CODES = set(GATHERER["codes"])
+
+
+def gatherer_code(code, info):
+    """The code of the set's page on Gatherer, or None when Gatherer has no page for it (promos, theme decks)."""
+    g = GATHERER["legacy"].get(code, code.upper())
+    return g if g in GATHERER_CODES or (info.get("released") or "") >= "2025" and info.get("type") in ("expansion", "core", "masters", "draft_innovation") else None
+
+
 GENERIC = {"", "decks", "deck", "top 8", "day 1", "limited", "draft"}
 
 
@@ -144,7 +154,7 @@ def main():
                 b = {n for n in b if L.r(n) in pool["legal"]}
                 r = {n for n in r if L.r(n) in pool["legal"]}
             parts.append({"label": p["label"], "type": p["type"], "note": p.get("note"),
-                          "sets": [{"code": c, "name": sets.get(c, {}).get("name", c.upper())} for c in s],
+                          "sets": [{"code": c, "name": sets.get(c, {}).get("name", c.upper()), "g": gatherer_code(c, sets.get(c, {}))} for c in s],
                           "banned": sorted(b), "restricted": sorted(r), "pool_size": len(pool["legal"]) if pool else None,
                           # image keys for every listed card, so a banned card that was never played still previews
                           "imgs": {n: img_key(cards[o]["img"]) for n in b | r
@@ -183,7 +193,7 @@ def main():
         if playoff:
             rec["playoff"] = playoff["label"]
             rec["playoff_unpublished"] = not any(d["stage"] == "top8" for d in decks)
-        rec.update(covered=True, n_decks=len(decks), n_top8=len(dk["standings"]), cut=e.get("cut", 8),
+        rec.update(covered=True, n_decks=len(decks), n_top8=sum(s["place"] <= e.get("cut", 8) for s in dk["standings"]), cut=e.get("cut", 8),
                    with_deck=len({d["placing"] for d in decks}), parts=[p["label"] for p in parts],
                    families=stats.get("families"))
         ev_index.append(rec)

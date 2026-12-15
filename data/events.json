@@ -312,7 +312,9 @@
   "players": 243,
   "prize": "$100,230",
   "wiki": "1999 Pro Tour Washington, D.C.",
-  "source_url": "https://mtg.wiki/page/1999_Pro_Tour_Washington%2C_D.C."
+  "source_url": "https://mtg.wiki/page/1999_Pro_Tour_Washington%2C_D.C.",
+  "cut": 4,
+  "standings_cut": 8
  },
  {
   "id": "1999-pt-london",
@@ -402,7 +404,9 @@
   "players": 330,
   "prize": "$202,200",
   "wiki": "2000 Pro Tour New York (Team)",
-  "source_url": "https://mtg.wiki/page/2000_Pro_Tour_New_York_%28Team%29"
+  "source_url": "https://mtg.wiki/page/2000_Pro_Tour_New_York_%28Team%29",
+  "cut": 4,
+  "standings_cut": 8
  },
  {
   "id": "2000-pt-chicago",
@@ -492,7 +496,9 @@
   "players": 426,
   "prize": "$202,200",
   "wiki": "2001 Pro Tour New York",
-  "source_url": "https://mtg.wiki/page/2001_Pro_Tour_New_York"
+  "source_url": "https://mtg.wiki/page/2001_Pro_Tour_New_York",
+  "cut": 4,
+  "standings_cut": 8
  },
  {
   "id": "2001-pt-new-orleans",
@@ -582,7 +588,9 @@
   "players": 363,
   "prize": "$200,100",
   "wiki": "2002 Pro Tour Boston",
-  "source_url": "https://mtg.wiki/page/2002_Pro_Tour_Boston"
+  "source_url": "https://mtg.wiki/page/2002_Pro_Tour_Boston",
+  "cut": 4,
+  "standings_cut": 8
  },
  {
   "id": "2002-pt-houston",
@@ -672,7 +680,9 @@
   "players": 399,
   "prize": "$200,100",
   "wiki": "2003 Pro Tour Boston",
-  "source_url": "https://mtg.wiki/page/2003_Pro_Tour_Boston"
+  "source_url": "https://mtg.wiki/page/2003_Pro_Tour_Boston",
+  "cut": 4,
+  "standings_cut": 8
  },
  {
   "id": "2003-pt-new-orleans",
@@ -747,7 +757,9 @@
   "players": 321,
   "prize": "$200,100",
   "wiki": "2004 Pro Tour Seattle",
-  "source_url": "https://mtg.wiki/page/2004_Pro_Tour_Seattle"
+  "source_url": "https://mtg.wiki/page/2004_Pro_Tour_Seattle",
+  "cut": 4,
+  "standings_cut": 8
  },
  {
   "id": "2004-world-championships",
@@ -807,7 +819,9 @@
   "players": 357,
   "prize": "$200,100",
   "wiki": "2005 Pro Tour Atlanta",
-  "source_url": "https://mtg.wiki/page/2005_Pro_Tour_Atlanta"
+  "source_url": "https://mtg.wiki/page/2005_Pro_Tour_Atlanta",
+  "cut": 4,
+  "standings_cut": 8
  },
  {
   "id": "2005-pt-philadelphia",
@@ -912,7 +926,9 @@
   "players": 525,
   "prize": "$234,000",
   "wiki": "2006 Pro Tour Charleston",
-  "source_url": "https://mtg.wiki/page/2006_Pro_Tour_Charleston"
+  "source_url": "https://mtg.wiki/page/2006_Pro_Tour_Charleston",
+  "cut": 4,
+  "standings_cut": 8
  },
  {
   "id": "2006-pt-kobe",
@@ -1731,7 +1747,8 @@
   "prize": "$850,000",
   "wiki": "Pro Tour 25th Anniversary",
   "source_url": "https://mtg.wiki/page/Pro_Tour_25th_Anniversary",
-  "cut": 4
+  "cut": 4,
+  "standings_cut": 8
  },
  {
   "id": "2018-world-championship",

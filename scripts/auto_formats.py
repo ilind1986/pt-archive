@@ -83,6 +83,10 @@ def parts_for(L, e):
             if any(w in low for w in words):
                 note = "Played on MTG Arena: Arena-only cards and rebalanced versions are not modelled, so no card pool is computed." \
                     if t == "arena" or "arena" in low else None
+                if "explorer" in low:
+                    note = ("Explorer was Pioneer as playable on MTG Arena: Pioneer-legal cards available there, with no "
+                            "digital-only or rebalanced cards and bans in place of rebalancing. It was retired in 2025 in "
+                            "favour of Pioneer, which returns to top-level play in 2027. No card pool is computed.")
                 parts.append({"label": chunk.replace("†", "").strip(), "type": t if not note else "arena",
                               "ban_format": t if t != "arena" else None, "match": match, "note": note, "default": top8})
                 break

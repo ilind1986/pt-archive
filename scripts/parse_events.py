@@ -137,6 +137,9 @@ def main():
     ov_path = os.path.join(ROOT, "data", "events_overrides.json")
     overrides = json.load(open(ov_path)) if os.path.exists(ov_path) else {}
     for e in events:
+        # team Pro Tours cut to a Top 4 of teams; the wiki's standings may list 5th-8th, whose decks are kept
+        if e["format_label"].lower().startswith("team"):
+            e.update(cut=4, standings_cut=8)
         e.update(overrides.get(e["id"], {}))
     with open(os.path.join(ROOT, "data", "events.json"), "w") as f:
         json.dump(events, f, indent=1, ensure_ascii=False)
