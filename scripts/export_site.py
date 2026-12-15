@@ -157,6 +157,7 @@ def main():
         for p in specs.get(e["id"], []):
             fmt = L.ban_format(p, e["date"])
             s = sorted(L.sets_for(p, e["date"]), key=lambda c: sets.get(c, {}).get("released") or "")
+            s += [c for c, _, _ in p.get("bonus") or [] if c not in s]  # bonus sheets opened in the boosters
             b, r = (set(), set()) if p["type"] == "limited" else L.bans_at(fmt, e["date"])
             pool = L.pool(p, e["date"]) if s else None
             pools.append(pool)
