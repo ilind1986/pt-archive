@@ -48,13 +48,16 @@
     };
   });
 
+  // Main-deck cards A–Z, then sideboard-only A–Z, then never played A–Z.
+  const band = (c) => (c.main ? 0 : c.side ? 1 : 2);
+
   const groups = $derived.by(() => {
     if (!part) return [];
     const g = GROUPINGS[by] ?? GROUPINGS.color;
     const m = Object.groupBy(part.cards, g.key);
     const order = g.order ?? part.sets;
     return order.filter((k) => m[k]).map((k) => {
-      const cs = m[k].toSorted((a, b) => b.main - a.main || b.side - a.side || b.copies - a.copies || a.n.localeCompare(b.n));
+      const cs = m[k].toSorted((a, b) => band(a) - band(b) || a.n.localeCompare(b.n));
       const played = cs.filter((c) => c.played).length;
       return { k, name: g.name(k), cards: cs, played, copies: cs.reduce((n, c) => n + c.copies, 0) };
     });
