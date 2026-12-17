@@ -1,6 +1,6 @@
 <script>
   import { href } from '../lib/router.svelte.js';
-  import { ordinal } from '../lib/data.js';
+  import { ordinal, deckPath } from '../lib/data.js';
   import DeckRows from '../components/DeckRows.svelte';
   import { scopedDecks } from '../lib/scope.svelte.js';
   let { ix, id } = $props();
@@ -15,7 +15,12 @@
     const c = best && ix.cards[best];
     return c?.img ? { oid: best, name: c.n, art: c.img.replace('/normal/', '/art_crop/'), n: n[best] } : null;
   });
-  const finishes = $derived((p?.top8s ?? []).map((t) => ({ ...t, ev: ix.eventById[t.event_id] })).sort((a, b) => a.ev.date.localeCompare(b.ev.date)));
+  // each finish opens the player's deck from that event when there is one (their Top 8 deck first), else the event
+  const deckAt = (t) => {
+    const ds = rows.filter((r) => r.e === t.event_id && !r.d2);
+    return ds.find((r) => r.pl === t.place) ?? ds[0];
+  };
+  const finishes = $derived((p?.top8s ?? []).map((t) => ({ ...t, ev: ix.eventById[t.event_id], deck: deckAt(t) })).sort((a, b) => a.ev.date.localeCompare(b.ev.date)));
 </script>
 
 {#if !p}<p>No player with this id in the archive.</p>
@@ -35,7 +40,7 @@
   <p class="big">{p.top8s.length} Top 8 {p.top8s.length === 1 ? 'finish' : 'finishes'}{#if p.top8s.some((t) => t.team)}{' '}({p.top8s.filter((t) => t.team).length} with a team){/if} in the archive{#if p.top8s.filter((t) => t.place === 1).length}, <b>{p.top8s.filter((t) => t.place === 1).length} {p.top8s.filter((t) => t.place === 1).length === 1 ? 'win' : 'wins'}</b>{/if}.</p>
   <div class="finishes">
     {#each finishes as f (f.event_id)}
-      <a class="chip" class:on={f.place === 1} href={href('event/' + f.event_id)}>{ordinal(f.place)} · {f.ev.name}{#if f.team}<span class="team"> · {f.team === true ? 'team' : f.team}</span>{/if}</a>
+      <a class="chip" class:on={f.place === 1} href={href(f.deck ? deckPath(f.deck) : 'event/' + f.event_id)}>{ordinal(f.place)} · {f.ev.name}{#if f.team}<span class="team"> · {f.team === true ? 'team' : f.team}</span>{/if}</a>
     {/each}
   </div>
   <h2 class="mt">Decks</h2>
