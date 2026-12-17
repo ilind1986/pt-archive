@@ -156,7 +156,8 @@
                 {/if}
                 <tr class:link={ds.length > 0} onclick={() => ds.length && go(`event/${id}/deck/${ds[0].i}`)}>
                   <td>{ordinal(s.place)}</td>
-                  <td><a href={href('player/' + (ds[0]?.player_id ?? ''))} onclick={(e) => e.stopPropagation()}>{s.player}</a></td>
+                  <td>{#if s.members}<span class="team">{#each s.members as m, mi (m.name)}{mi ? ', ' : ''}{#if m.id}<a href={href('player/' + m.id)} onclick={(e) => e.stopPropagation()}>{m.name}</a>{:else}{m.name}{/if}{/each}</span>{#if s.team}<span class="small muted"> · {s.team}</span>{/if}
+                    {:else}<a href={href('player/' + (ds[0]?.player_id ?? ''))} onclick={(e) => e.stopPropagation()}>{s.player}</a>{/if}</td>
                   <td class="decks">
                     {#each Object.entries(Object.groupBy(ds, (d) => d.format)) as [f, gs], gi (f)}
                       {#if gi}<span class="sep muted">/</span>{/if}

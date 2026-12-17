@@ -25,6 +25,11 @@
     "place": 2
    },
    {
+    "event_id": "1999-pt-washington-d-c",
+    "place": 3,
+    "team": "Antarctica"
+   },
+   {
     "event_id": "2000-pt-chicago",
     "place": 5
    },
@@ -75,6 +80,11 @@
   "name": "Paulo Vitor Damo da Rosa",
   "aliases": [],
   "top8s": [
+   {
+    "event_id": "2006-pt-charleston",
+    "place": 2,
+    "team": "Raaala Pumba"
+   },
    {
     "event_id": "2006-world-championships",
     "place": 6
@@ -147,6 +157,11 @@
   "aliases": [],
   "top8s": [
    {
+    "event_id": "2001-pt-new-york",
+    "place": 2,
+    "team": "Les Plus Class"
+   },
+   {
     "event_id": "2003-pt-new-orleans",
     "place": 2
    },
@@ -161,6 +176,11 @@
    {
     "event_id": "2004-world-championships",
     "place": 7
+   },
+   {
+    "event_id": "2005-pt-atlanta",
+    "place": 1,
+    "team": "Nova"
    },
    {
     "event_id": "2006-world-championships",
@@ -264,6 +284,68 @@
    {
     "event_id": "2025-world-championship",
     "place": 1
+   }
+  ]
+ },
+ {
+  "id": "kai-budde",
+  "name": "Kai Budde",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1999-world-championships",
+    "place": 1
+   },
+   {
+    "event_id": "2000-pt-chicago",
+    "place": 1
+   },
+   {
+    "event_id": "2001-pt-barcelona",
+    "place": 1
+   },
+   {
+    "event_id": "2001-pt-new-orleans",
+    "place": 1
+   },
+   {
+    "event_id": "2001-pt-new-york",
+    "place": 1,
+    "team": "Phoenix Foundation"
+   },
+   {
+    "event_id": "2002-pt-boston",
+    "place": 1,
+    "team": "Phoenix Foundation"
+   },
+   {
+    "event_id": "2002-pt-nice",
+    "place": 5
+   },
+   {
+    "event_id": "2003-pt-boston",
+    "place": 4,
+    "team": "Phoenix Foundation"
+   },
+   {
+    "event_id": "2003-pt-chicago",
+    "place": 1
+   },
+   {
+    "event_id": "2010-pt-amsterdam",
+    "place": 8
+   },
+   {
+    "event_id": "2019-mythic-championship-iii",
+    "place": 3
+   },
+   {
+    "event_id": "2023-pt-the-lord-of-the-rings",
+    "place": 8
+   },
+   {
+    "event_id": "2024-world-championship",
+    "place": 7
    }
   ]
  },
@@ -421,6 +503,58 @@
   ]
  },
  {
+  "id": "shota-yasooka",
+  "name": "Shota Yasooka",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2006-pt-charleston",
+    "place": 1,
+    "team": "Kajiharu80"
+   },
+   {
+    "event_id": "2012-players-championship",
+    "place": 2
+   },
+   {
+    "event_id": "2015-pt-dragons-of-tarkir",
+    "place": 2
+   },
+   {
+    "event_id": "2016-pt-kaladesh",
+    "place": 1
+   },
+   {
+    "event_id": "2016-pt-shadows-over-innistrad",
+    "place": 4
+   },
+   {
+    "event_id": "2016-world-championship",
+    "place": 4
+   },
+   {
+    "event_id": "2019-mythic-championship-iii",
+    "place": 7
+   },
+   {
+    "event_id": "2020-players-tour-asia-pacific-series-1",
+    "place": 5
+   },
+   {
+    "event_id": "2021-kaldheim-championship",
+    "place": 7
+   },
+   {
+    "event_id": "2022-new-capenna-championship",
+    "place": 8
+   },
+   {
+    "event_id": "2023-pt-phyrexia",
+    "place": 5
+   }
+  ]
+ },
+ {
   "id": "jean-emmanuel-depraz",
   "name": "Jean-Emmanuel Depraz",
   "aliases": [],
@@ -468,100 +602,6 @@
   ]
  },
  {
-  "id": "kai-budde",
-  "name": "Kai Budde",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "1999-world-championships",
-    "place": 1
-   },
-   {
-    "event_id": "2000-pt-chicago",
-    "place": 1
-   },
-   {
-    "event_id": "2001-pt-barcelona",
-    "place": 1
-   },
-   {
-    "event_id": "2001-pt-new-orleans",
-    "place": 1
-   },
-   {
-    "event_id": "2002-pt-nice",
-    "place": 5
-   },
-   {
-    "event_id": "2003-pt-chicago",
-    "place": 1
-   },
-   {
-    "event_id": "2010-pt-amsterdam",
-    "place": 8
-   },
-   {
-    "event_id": "2019-mythic-championship-iii",
-    "place": 3
-   },
-   {
-    "event_id": "2023-pt-the-lord-of-the-rings",
-    "place": 8
-   },
-   {
-    "event_id": "2024-world-championship",
-    "place": 7
-   }
-  ]
- },
- {
-  "id": "shota-yasooka",
-  "name": "Shota Yasooka",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2012-players-championship",
-    "place": 2
-   },
-   {
-    "event_id": "2015-pt-dragons-of-tarkir",
-    "place": 2
-   },
-   {
-    "event_id": "2016-pt-kaladesh",
-    "place": 1
-   },
-   {
-    "event_id": "2016-pt-shadows-over-innistrad",
-    "place": 4
-   },
-   {
-    "event_id": "2016-world-championship",
-    "place": 4
-   },
-   {
-    "event_id": "2019-mythic-championship-iii",
-    "place": 7
-   },
-   {
-    "event_id": "2020-players-tour-asia-pacific-series-1",
-    "place": 5
-   },
-   {
-    "event_id": "2021-kaldheim-championship",
-    "place": 7
-   },
-   {
-    "event_id": "2022-new-capenna-championship",
-    "place": 8
-   },
-   {
-    "event_id": "2023-pt-phyrexia",
-    "place": 5
-   }
-  ]
- },
- {
   "id": "marcio-carvalho",
   "name": "Márcio Carvalho",
   "aliases": [],
@@ -581,6 +621,11 @@
    {
     "event_id": "2017-pt-aether-revolt",
     "place": 2
+   },
+   {
+    "event_id": "2018-pt-25th-anniversary",
+    "place": 3,
+    "team": true
    },
    {
     "event_id": "2018-pt-dominaria",
@@ -626,6 +671,11 @@
     "place": 3
    },
    {
+    "event_id": "2018-pt-25th-anniversary",
+    "place": 2,
+    "team": true
+   },
+   {
     "event_id": "2018-world-championship",
     "place": 3
    },
@@ -655,6 +705,11 @@
    {
     "event_id": "1999-pt-london",
     "place": 8
+   },
+   {
+    "event_id": "1999-pt-washington-d-c",
+    "place": 1,
+    "team": "Your Move Games"
    },
    {
     "event_id": "2001-pt-new-orleans",
@@ -702,6 +757,51 @@
    {
     "event_id": "2017-world-championship",
     "place": 3
+   },
+   {
+    "event_id": "2018-pt-25th-anniversary",
+    "place": 2,
+    "team": true
+   }
+  ]
+ },
+ {
+  "id": "william-jensen",
+  "name": "William Jensen",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1999-pt-london",
+    "place": 6
+   },
+   {
+    "event_id": "2003-pt-boston",
+    "place": 1,
+    "team": "The Brockafellars"
+   },
+   {
+    "event_id": "2003-pt-chicago",
+    "place": 8
+   },
+   {
+    "event_id": "2003-pt-venice",
+    "place": 4
+   },
+   {
+    "event_id": "2014-pt-magic-2015",
+    "place": 7
+   },
+   {
+    "event_id": "2017-world-championship",
+    "place": 1
+   },
+   {
+    "event_id": "2019-mythic-championship-v",
+    "place": 8
+   },
+   {
+    "event_id": "2020-players-tour-americas-series-1",
+    "place": 2
    }
   ]
  },
@@ -807,41 +907,6 @@
    {
     "event_id": "2026-world-championship",
     "place": 7
-   }
-  ]
- },
- {
-  "id": "william-jensen",
-  "name": "William Jensen",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "1999-pt-london",
-    "place": 6
-   },
-   {
-    "event_id": "2003-pt-chicago",
-    "place": 8
-   },
-   {
-    "event_id": "2003-pt-venice",
-    "place": 4
-   },
-   {
-    "event_id": "2014-pt-magic-2015",
-    "place": 7
-   },
-   {
-    "event_id": "2017-world-championship",
-    "place": 1
-   },
-   {
-    "event_id": "2019-mythic-championship-v",
-    "place": 8
-   },
-   {
-    "event_id": "2020-players-tour-americas-series-1",
-    "place": 2
    }
   ]
  },
@@ -970,6 +1035,70 @@
    {
     "event_id": "2026-world-championship",
     "place": 2
+   }
+  ]
+ },
+ {
+  "id": "kamiel-cornelissen",
+  "name": "Kamiel Cornelissen",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2000-pt-chicago",
+    "place": 2
+   },
+   {
+    "event_id": "2001-pt-los-angeles",
+    "place": 2
+   },
+   {
+    "event_id": "2004-pt-amsterdam",
+    "place": 5
+   },
+   {
+    "event_id": "2004-pt-seattle",
+    "place": 1,
+    "team": "Von Dutch"
+   },
+   {
+    "event_id": "2004-world-championships",
+    "place": 5
+   },
+   {
+    "event_id": "2013-pt-theros",
+    "place": 8
+   }
+  ]
+ },
+ {
+  "id": "kenji-tsumura",
+  "name": "Kenji Tsumura",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2005-pt-atlanta",
+    "place": 4,
+    "team": "One Spin"
+   },
+   {
+    "event_id": "2005-pt-los-angeles",
+    "place": 3
+   },
+   {
+    "event_id": "2005-pt-philadelphia",
+    "place": 2
+   },
+   {
+    "event_id": "2006-pt-kobe",
+    "place": 5
+   },
+   {
+    "event_id": "2007-pt-geneva",
+    "place": 3
+   },
+   {
+    "event_id": "2008-world-championships",
+    "place": 6
    }
   ]
  },
@@ -1162,6 +1291,34 @@
   ]
  },
  {
+  "id": "alan-comer",
+  "name": "Alan Comer",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1997-pt-los-angeles",
+    "place": 3
+   },
+   {
+    "event_id": "1998-world-championships",
+    "place": 8
+   },
+   {
+    "event_id": "1999-pt-chicago",
+    "place": 5
+   },
+   {
+    "event_id": "1999-pt-washington-d-c",
+    "place": 2,
+    "team": "Game Empire"
+   },
+   {
+    "event_id": "2001-pt-barcelona",
+    "place": 2
+   }
+  ]
+ },
+ {
   "id": "anton-jonsson",
   "name": "Anton Jonsson",
   "aliases": [],
@@ -1297,6 +1454,66 @@
   ]
  },
  {
+  "id": "dave-humpherys",
+  "name": "Dave Humpherys",
+  "aliases": [
+   "David Humpherys"
+  ],
+  "top8s": [
+   {
+    "event_id": "1999-pt-new-york",
+    "place": 4
+   },
+   {
+    "event_id": "1999-pt-washington-d-c",
+    "place": 1,
+    "team": "Your Move Games"
+   },
+   {
+    "event_id": "2001-pt-new-orleans",
+    "place": 4
+   },
+   {
+    "event_id": "2002-world-championships",
+    "place": 4
+   },
+   {
+    "event_id": "2003-world-championships",
+    "place": 4
+   }
+  ]
+ },
+ {
+  "id": "dirk-baberowski",
+  "name": "Dirk Baberowski",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1998-pt-chicago",
+    "place": 1
+   },
+   {
+    "event_id": "1999-pt-chicago",
+    "place": 6
+   },
+   {
+    "event_id": "2001-pt-new-york",
+    "place": 1,
+    "team": "Phoenix Foundation"
+   },
+   {
+    "event_id": "2002-pt-boston",
+    "place": 1,
+    "team": "Phoenix Foundation"
+   },
+   {
+    "event_id": "2003-pt-boston",
+    "place": 4,
+    "team": "Phoenix Foundation"
+   }
+  ]
+ },
+ {
   "id": "eric-froehlich",
   "name": "Eric Froehlich",
   "aliases": [],
@@ -1351,56 +1568,30 @@
   ]
  },
  {
-  "id": "kamiel-cornelissen",
-  "name": "Kamiel Cornelissen",
+  "id": "jelger-wiegersma",
+  "name": "Jelger Wiegersma",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2000-pt-chicago",
-    "place": 2
+    "event_id": "2001-pt-new-orleans",
+    "place": 3
    },
    {
-    "event_id": "2001-pt-los-angeles",
-    "place": 2
+    "event_id": "2004-pt-kobe",
+    "place": 4
    },
    {
-    "event_id": "2004-pt-amsterdam",
-    "place": 5
+    "event_id": "2004-pt-seattle",
+    "place": 1,
+    "team": "Von Dutch"
    },
    {
-    "event_id": "2004-world-championships",
-    "place": 5
-   },
-   {
-    "event_id": "2013-pt-theros",
+    "event_id": "2012-pt-dark-ascension",
     "place": 8
-   }
-  ]
- },
- {
-  "id": "kenji-tsumura",
-  "name": "Kenji Tsumura",
-  "aliases": [],
-  "top8s": [
+   },
    {
-    "event_id": "2005-pt-los-angeles",
+    "event_id": "2015-pt-fate-reforged",
     "place": 3
-   },
-   {
-    "event_id": "2005-pt-philadelphia",
-    "place": 2
-   },
-   {
-    "event_id": "2006-pt-kobe",
-    "place": 5
-   },
-   {
-    "event_id": "2007-pt-geneva",
-    "place": 3
-   },
-   {
-    "event_id": "2008-world-championships",
-    "place": 6
    }
   ]
  },
@@ -1428,6 +1619,35 @@
    {
     "event_id": "2013-pt-theros",
     "place": 4
+   }
+  ]
+ },
+ {
+  "id": "mike-turian",
+  "name": "Mike Turian",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2000-pt-new-york-team",
+    "place": 1,
+    "team": "Potato Nation"
+   },
+   {
+    "event_id": "2001-world-championships",
+    "place": 5
+   },
+   {
+    "event_id": "2003-pt-boston",
+    "place": 3,
+    "team": "Zabutan Nemonaut"
+   },
+   {
+    "event_id": "2004-pt-amsterdam",
+    "place": 8
+   },
+   {
+    "event_id": "2004-pt-san-diego",
+    "place": 3
    }
   ]
  },
@@ -1540,6 +1760,62 @@
   ]
  },
  {
+  "id": "rob-dougherty",
+  "name": "Rob Dougherty",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1999-pt-new-york",
+    "place": 5
+   },
+   {
+    "event_id": "1999-pt-washington-d-c",
+    "place": 1,
+    "team": "Your Move Games"
+   },
+   {
+    "event_id": "2000-pt-chicago",
+    "place": 4
+   },
+   {
+    "event_id": "2002-pt-houston",
+    "place": 2
+   },
+   {
+    "event_id": "2002-pt-osaka",
+    "place": 3
+   }
+  ]
+ },
+ {
+  "id": "scott-johns",
+  "name": "Scott Johns",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1996-pt-columbus",
+    "place": 8
+   },
+   {
+    "event_id": "1996-pt-los-angeles",
+    "place": 5
+   },
+   {
+    "event_id": "1996-world-championships",
+    "place": 6
+   },
+   {
+    "event_id": "1998-world-championships",
+    "place": 5
+   },
+   {
+    "event_id": "2000-pt-new-york-team",
+    "place": 1,
+    "team": "Potato Nation"
+   }
+  ]
+ },
+ {
   "id": "shahar-shenhar",
   "name": "Shahar Shenhar",
   "aliases": [],
@@ -1567,6 +1843,63 @@
   ]
  },
  {
+  "id": "tomoharu-saito",
+  "name": "Tomoharu Saito",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2005-pt-atlanta",
+    "place": 4,
+    "team": "One Spin"
+   },
+   {
+    "event_id": "2006-pt-charleston",
+    "place": 1,
+    "team": "Kajiharu80"
+   },
+   {
+    "event_id": "2006-pt-kobe",
+    "place": 7
+   },
+   {
+    "event_id": "2007-pt-yokohama",
+    "place": 4
+   },
+   {
+    "event_id": "2008-pt-berlin",
+    "place": 3
+   }
+  ]
+ },
+ {
+  "id": "willy-edel",
+  "name": "Willy Edel",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2006-pt-charleston",
+    "place": 2,
+    "team": "Raaala Pumba"
+   },
+   {
+    "event_id": "2006-pt-kobe",
+    "place": 2
+   },
+   {
+    "event_id": "2007-pt-geneva",
+    "place": 7
+   },
+   {
+    "event_id": "2012-pt-return-to-ravnica",
+    "place": 7
+   },
+   {
+    "event_id": "2023-world-championship",
+    "place": 6
+   }
+  ]
+ },
+ {
   "id": "akira-asahara",
   "name": "Akira Asahara",
   "aliases": [],
@@ -1590,25 +1923,27 @@
   ]
  },
  {
-  "id": "alan-comer",
-  "name": "Alan Comer",
+  "id": "andrew-cuneo",
+  "name": "Andrew Cuneo",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "1997-pt-los-angeles",
-    "place": 3
+    "event_id": "2000-pt-new-york-team",
+    "place": 2,
+    "team": "Car Acrobatic Team"
    },
    {
-    "event_id": "1998-world-championships",
+    "event_id": "2001-pt-new-york",
+    "place": 4,
+    "team": "Car Acrobatic Team"
+   },
+   {
+    "event_id": "2019-mythic-championship-vi",
+    "place": 6
+   },
+   {
+    "event_id": "2021-kaldheim-championship",
     "place": 8
-   },
-   {
-    "event_id": "1999-pt-chicago",
-    "place": 5
-   },
-   {
-    "event_id": "2001-pt-barcelona",
-    "place": 2
    }
   ]
  },
@@ -1682,6 +2017,30 @@
   ]
  },
  {
+  "id": "bob-maher-jr",
+  "name": "Bob Maher, Jr.",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1999-pt-chicago",
+    "place": 1
+   },
+   {
+    "event_id": "2000-world-championships",
+    "place": 2
+   },
+   {
+    "event_id": "2002-pt-boston",
+    "place": 3,
+    "team": "Courtney's Boys"
+   },
+   {
+    "event_id": "2002-pt-houston",
+    "place": 7
+   }
+  ]
+ },
+ {
   "id": "bram-snepvangers",
   "name": "Bram Snepvangers",
   "aliases": [],
@@ -1700,31 +2059,6 @@
    },
    {
     "event_id": "2009-world-championships",
-    "place": 4
-   }
-  ]
- },
- {
-  "id": "dave-humpherys",
-  "name": "Dave Humpherys",
-  "aliases": [
-   "David Humpherys"
-  ],
-  "top8s": [
-   {
-    "event_id": "1999-pt-new-york",
-    "place": 4
-   },
-   {
-    "event_id": "2001-pt-new-orleans",
-    "place": 4
-   },
-   {
-    "event_id": "2002-world-championships",
-    "place": 4
-   },
-   {
-    "event_id": "2003-world-championships",
     "place": 4
    }
   ]
@@ -1753,6 +2087,56 @@
   ]
  },
  {
+  "id": "eugene-harvey",
+  "name": "Eugene Harvey",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2003-pt-boston",
+    "place": 3,
+    "team": "Zabutan Nemonaut"
+   },
+   {
+    "event_id": "2003-pt-chicago",
+    "place": 5
+   },
+   {
+    "event_id": "2003-pt-new-orleans",
+    "place": 6
+   },
+   {
+    "event_id": "2007-pt-san-diego",
+    "place": 3
+   }
+  ]
+ },
+ {
+  "id": "gary-wise",
+  "name": "Gary Wise",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1999-world-championships",
+    "place": 7
+   },
+   {
+    "event_id": "2000-pt-new-york-team",
+    "place": 1,
+    "team": "Potato Nation"
+   },
+   {
+    "event_id": "2002-pt-boston",
+    "place": 3,
+    "team": "Courtney's Boys"
+   },
+   {
+    "event_id": "2003-pt-boston",
+    "place": 3,
+    "team": "Zabutan Nemonaut"
+   }
+  ]
+ },
+ {
   "id": "jan-moritz-merkel",
   "name": "Jan-Moritz Merkel",
   "aliases": [],
@@ -1772,29 +2156,6 @@
    {
     "event_id": "2022-new-capenna-championship",
     "place": 1
-   }
-  ]
- },
- {
-  "id": "jelger-wiegersma",
-  "name": "Jelger Wiegersma",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2001-pt-new-orleans",
-    "place": 3
-   },
-   {
-    "event_id": "2004-pt-kobe",
-    "place": 4
-   },
-   {
-    "event_id": "2012-pt-dark-ascension",
-    "place": 8
-   },
-   {
-    "event_id": "2015-pt-fate-reforged",
-    "place": 3
    }
   ]
  },
@@ -1933,6 +2294,30 @@
    {
     "event_id": "1998-pt-new-york",
     "place": 7
+   }
+  ]
+ },
+ {
+  "id": "martin-juza",
+  "name": "Martin Jůza",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2008-pt-berlin",
+    "place": 6
+   },
+   {
+    "event_id": "2009-pt-austin",
+    "place": 7
+   },
+   {
+    "event_id": "2017-pt-aether-revolt",
+    "place": 8
+   },
+   {
+    "event_id": "2018-pt-25th-anniversary",
+    "place": 2,
+    "team": true
    }
   ]
  },
@@ -2098,25 +2483,27 @@
   ]
  },
  {
-  "id": "rob-dougherty",
-  "name": "Rob Dougherty",
+  "id": "ryuichi-arita",
+  "name": "Ryuichi Arita",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "1999-pt-new-york",
-    "place": 5
+    "event_id": "2004-pt-columbus",
+    "place": 7
    },
    {
-    "event_id": "2000-pt-chicago",
-    "place": 4
+    "event_id": "2004-pt-seattle",
+    "place": 3,
+    "team": "S.A.I."
    },
    {
-    "event_id": "2002-pt-houston",
-    "place": 2
+    "event_id": "2005-pt-los-angeles",
+    "place": 8
    },
    {
-    "event_id": "2002-pt-osaka",
-    "place": 3
+    "event_id": "2006-pt-charleston",
+    "place": 3,
+    "team": "D-25"
    }
   ]
  },
@@ -2144,25 +2531,26 @@
   ]
  },
  {
-  "id": "scott-johns",
-  "name": "Scott Johns",
+  "id": "simon-gortzen",
+  "name": "Simon Görtzen",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "1996-pt-columbus",
-    "place": 8
+    "event_id": "2006-pt-charleston",
+    "place": 5,
+    "team": "Schere Stein Papier"
    },
    {
-    "event_id": "1996-pt-los-angeles",
+    "event_id": "2010-pt-san-diego",
+    "place": 1
+   },
+   {
+    "event_id": "2020-players-tour-online-1-series-2",
     "place": 5
    },
    {
-    "event_id": "1996-world-championships",
-    "place": 6
-   },
-   {
-    "event_id": "1998-world-championships",
-    "place": 5
+    "event_id": "2021-innistrad-championship",
+    "place": 2
    }
   ]
  },
@@ -2236,25 +2624,26 @@
   ]
  },
  {
-  "id": "willy-edel",
-  "name": "Willy Edel",
+  "id": "tsuyoshi-ikeda",
+  "name": "Tsuyoshi Ikeda",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2006-pt-kobe",
+    "event_id": "2003-pt-yokohama",
+    "place": 3
+   },
+   {
+    "event_id": "2004-pt-seattle",
+    "place": 2,
+    "team": "www.shop-fireball.com2"
+   },
+   {
+    "event_id": "2008-world-championships",
+    "place": 3
+   },
+   {
+    "event_id": "2009-pt-austin",
     "place": 2
-   },
-   {
-    "event_id": "2007-pt-geneva",
-    "place": 7
-   },
-   {
-    "event_id": "2012-pt-return-to-ravnica",
-    "place": 7
-   },
-   {
-    "event_id": "2023-world-championship",
-    "place": 6
    }
   ]
  },
@@ -2305,6 +2694,30 @@
   ]
  },
  {
+  "id": "zvi-mowshowitz",
+  "name": "Zvi Mowshowitz",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1999-pt-new-york",
+    "place": 3
+   },
+   {
+    "event_id": "2000-pt-chicago",
+    "place": 7
+   },
+   {
+    "event_id": "2001-pt-new-york",
+    "place": 3,
+    "team": "Illuminati"
+   },
+   {
+    "event_id": "2001-pt-tokyo",
+    "place": 1
+   }
+  ]
+ },
+ {
   "id": "alexander-hayne",
   "name": "Alexander Hayne",
   "aliases": [],
@@ -2320,6 +2733,26 @@
    {
     "event_id": "2020-players-tour-online-4-series-2",
     "place": 8
+   }
+  ]
+ },
+ {
+  "id": "allen-wu",
+  "name": "Allen Wu",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2018-pt-25th-anniversary",
+    "place": 1,
+    "team": true
+   },
+   {
+    "event_id": "2020-players-tour-americas-series-1",
+    "place": 5
+   },
+   {
+    "event_id": "2020-players-tour-finals-series-2",
+    "place": 4
    }
   ]
  },
@@ -2343,21 +2776,42 @@
   ]
  },
  {
-  "id": "bob-maher-jr",
-  "name": "Bob Maher, Jr.",
+  "id": "brian-selden",
+  "name": "Brian Selden",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "1999-pt-chicago",
+    "event_id": "1998-world-championships",
     "place": 1
    },
    {
-    "event_id": "2000-world-championships",
+    "event_id": "1999-pt-washington-d-c",
+    "place": 2,
+    "team": "Game Empire"
+   },
+   {
+    "event_id": "2000-los-angeles",
+    "place": 8
+   }
+  ]
+ },
+ {
+  "id": "carlos-romao",
+  "name": "Carlos Romão",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2002-world-championships",
+    "place": 1
+   },
+   {
+    "event_id": "2016-pt-kaladesh",
     "place": 2
    },
    {
-    "event_id": "2002-pt-houston",
-    "place": 7
+    "event_id": "2018-pt-25th-anniversary",
+    "place": 3,
+    "team": true
    }
   ]
  },
@@ -2400,6 +2854,26 @@
   ]
  },
  {
+  "id": "christian-luhrs",
+  "name": "Christian Lührs",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1999-pt-chicago",
+    "place": 3
+   },
+   {
+    "event_id": "1999-pt-new-york",
+    "place": 6
+   },
+   {
+    "event_id": "2000-pt-new-york-team",
+    "place": 4,
+    "team": "Draften und Spielen"
+   }
+  ]
+ },
+ {
   "id": "craig-wescoe",
   "name": "Craig Wescoe",
   "aliases": [],
@@ -2415,6 +2889,27 @@
    {
     "event_id": "2013-pt-dragon-s-maze",
     "place": 1
+   }
+  ]
+ },
+ {
+  "id": "david-rood",
+  "name": "David Rood",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2002-pt-boston",
+    "place": 2,
+    "team": "2020"
+   },
+   {
+    "event_id": "2005-pt-atlanta",
+    "place": 1,
+    "team": "Nova"
+   },
+   {
+    "event_id": "2025-pt-final-fantasy",
+    "place": 6
    }
   ]
  },
@@ -2438,25 +2933,6 @@
   ]
  },
  {
-  "id": "eugene-harvey",
-  "name": "Eugene Harvey",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2003-pt-chicago",
-    "place": 5
-   },
-   {
-    "event_id": "2003-pt-new-orleans",
-    "place": 6
-   },
-   {
-    "event_id": "2007-pt-san-diego",
-    "place": 3
-   }
-  ]
- },
- {
   "id": "frank-karsten",
   "name": "Frank Karsten",
   "aliases": [],
@@ -2472,6 +2948,46 @@
    {
     "event_id": "2008-world-championships",
     "place": 7
+   }
+  ]
+ },
+ {
+  "id": "gabriel-tsang",
+  "name": "Gabriel Tsang",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1997-pt-new-york",
+    "place": 3
+   },
+   {
+    "event_id": "1997-world-championships",
+    "place": 5
+   },
+   {
+    "event_id": "2005-pt-atlanta",
+    "place": 1,
+    "team": "Nova"
+   }
+  ]
+ },
+ {
+  "id": "gadiel-szleifer",
+  "name": "Gadiel Szleifer",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2004-pt-columbus",
+    "place": 5
+   },
+   {
+    "event_id": "2005-pt-philadelphia",
+    "place": 1
+   },
+   {
+    "event_id": "2006-pt-charleston",
+    "place": 4,
+    "team": "Big Timing With Big Oots"
    }
   ]
  },
@@ -2609,6 +3125,26 @@
   ]
  },
  {
+  "id": "jeroen-remie",
+  "name": "Jeroen Remie",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2002-pt-houston",
+    "place": 8
+   },
+   {
+    "event_id": "2003-world-championships",
+    "place": 5
+   },
+   {
+    "event_id": "2004-pt-seattle",
+    "place": 1,
+    "team": "Von Dutch"
+   }
+  ]
+ },
+ {
   "id": "joel-larsson",
   "name": "Joel Larsson",
   "aliases": [],
@@ -2666,6 +3202,26 @@
   ]
  },
  {
+  "id": "justin-gary",
+  "name": "Justin Gary",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1998-pt-rome",
+    "place": 6
+   },
+   {
+    "event_id": "2001-pt-new-york",
+    "place": 3,
+    "team": "Illuminati"
+   },
+   {
+    "event_id": "2002-pt-houston",
+    "place": 1
+   }
+  ]
+ },
+ {
   "id": "karl-sarap",
   "name": "Karl Sarap",
   "aliases": [],
@@ -2704,6 +3260,68 @@
   ]
  },
  {
+  "id": "kazuya-mitamura",
+  "name": "Kazuya Mitamura",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2006-pt-charleston",
+    "place": 3,
+    "team": "D-25"
+   },
+   {
+    "event_id": "2007-pt-yokohama",
+    "place": 2
+   },
+   {
+    "event_id": "2009-pt-honolulu",
+    "place": 1
+   }
+  ]
+ },
+ {
+  "id": "kurt-burgner",
+  "name": "Kurt Burgner",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1997-pt-mainz",
+    "place": 4
+   },
+   {
+    "event_id": "1999-pt-washington-d-c",
+    "place": 2,
+    "team": "Game Empire"
+   },
+   {
+    "event_id": "2000-los-angeles",
+    "place": 3
+   }
+  ]
+ },
+ {
+  "id": "marco-blume",
+  "name": "Marco Blume",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2001-pt-new-york",
+    "place": 1,
+    "team": "Phoenix Foundation"
+   },
+   {
+    "event_id": "2002-pt-boston",
+    "place": 1,
+    "team": "Phoenix Foundation"
+   },
+   {
+    "event_id": "2003-pt-boston",
+    "place": 4,
+    "team": "Phoenix Foundation"
+   }
+  ]
+ },
+ {
   "id": "mark-lepine",
   "name": "Mark LePine",
   "aliases": [],
@@ -2719,25 +3337,6 @@
    {
     "event_id": "1999-world-championships",
     "place": 2
-   }
-  ]
- },
- {
-  "id": "martin-juza",
-  "name": "Martin Jůza",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2008-pt-berlin",
-    "place": 6
-   },
-   {
-    "event_id": "2009-pt-austin",
-    "place": 7
-   },
-   {
-    "event_id": "2017-pt-aether-revolt",
-    "place": 8
    }
   ]
  },
@@ -2795,25 +3394,6 @@
    {
     "event_id": "2001-pt-los-angeles",
     "place": 1
-   }
-  ]
- },
- {
-  "id": "mike-turian",
-  "name": "Mike Turian",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2001-world-championships",
-    "place": 5
-   },
-   {
-    "event_id": "2004-pt-amsterdam",
-    "place": 8
-   },
-   {
-    "event_id": "2004-pt-san-diego",
-    "place": 3
    }
   ]
  },
@@ -2913,25 +3493,6 @@
   ]
  },
  {
-  "id": "simon-gortzen",
-  "name": "Simon Görtzen",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2010-pt-san-diego",
-    "place": 1
-   },
-   {
-    "event_id": "2020-players-tour-online-1-series-2",
-    "place": 5
-   },
-   {
-    "event_id": "2021-innistrad-championship",
-    "place": 2
-   }
-  ]
- },
- {
   "id": "stanislav-cifka",
   "name": "Stanislav Cifka",
   "aliases": [],
@@ -2947,6 +3508,26 @@
    {
     "event_id": "2019-mythic-championship-v",
     "place": 5
+   }
+  ]
+ },
+ {
+  "id": "steven-o-mahoney-schwartz",
+  "name": "Steven O'Mahoney-Schwartz",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1997-pt-mainz",
+    "place": 2
+   },
+   {
+    "event_id": "1999-pt-los-angeles",
+    "place": 1
+   },
+   {
+    "event_id": "1999-pt-washington-d-c",
+    "place": 3,
+    "team": "Antarctica"
    }
   ]
  },
@@ -3008,40 +3589,23 @@
   ]
  },
  {
-  "id": "tomoharu-saito",
-  "name": "Tomoharu Saito",
+  "id": "tomohiro-kaji",
+  "name": "Tomohiro Kaji",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2006-pt-kobe",
-    "place": 7
+    "event_id": "2005-pt-atlanta",
+    "place": 4,
+    "team": "One Spin"
    },
    {
-    "event_id": "2007-pt-yokohama",
-    "place": 4
-   },
-   {
-    "event_id": "2008-pt-berlin",
-    "place": 3
-   }
-  ]
- },
- {
-  "id": "tsuyoshi-ikeda",
-  "name": "Tsuyoshi Ikeda",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2003-pt-yokohama",
+    "event_id": "2005-world-championships",
     "place": 3
    },
    {
-    "event_id": "2008-world-championships",
-    "place": 3
-   },
-   {
-    "event_id": "2009-pt-austin",
-    "place": 2
+    "event_id": "2006-pt-charleston",
+    "place": 1,
+    "team": "Kajiharu80"
    }
   ]
  },
@@ -3122,21 +3686,19 @@
   ]
  },
  {
-  "id": "zvi-mowshowitz",
-  "name": "Zvi Mowshowitz",
+  "id": "aaron-forsythe",
+  "name": "Aaron Forsythe",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "1999-pt-new-york",
-    "place": 3
+    "event_id": "2000-pt-new-york-team",
+    "place": 2,
+    "team": "Car Acrobatic Team"
    },
    {
-    "event_id": "2000-pt-chicago",
-    "place": 7
-   },
-   {
-    "event_id": "2001-pt-tokyo",
-    "place": 1
+    "event_id": "2001-pt-new-york",
+    "place": 4,
+    "team": "Car Acrobatic Team"
    }
   ]
  },
@@ -3152,21 +3714,6 @@
    {
     "event_id": "2004-world-championships",
     "place": 2
-   }
-  ]
- },
- {
-  "id": "allen-wu",
-  "name": "Allen Wu",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2020-players-tour-americas-series-1",
-    "place": 5
-   },
-   {
-    "event_id": "2020-players-tour-finals-series-2",
-    "place": 4
    }
   ]
  },
@@ -3201,17 +3748,19 @@
   ]
  },
  {
-  "id": "andrew-cuneo",
-  "name": "Andrew Cuneo",
+  "id": "andrew-johnson",
+  "name": "Andrew Johnson",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2019-mythic-championship-vi",
-    "place": 6
+    "event_id": "2000-pt-new-york-team",
+    "place": 2,
+    "team": "Car Acrobatic Team"
    },
    {
-    "event_id": "2021-kaldheim-championship",
-    "place": 8
+    "event_id": "2001-pt-new-york",
+    "place": 4,
+    "team": "Car Acrobatic Team"
    }
   ]
  },
@@ -3276,6 +3825,38 @@
   ]
  },
  {
+  "id": "ben-hull",
+  "name": "Ben Hull",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2016-pt-kaladesh",
+    "place": 4
+   },
+   {
+    "event_id": "2018-pt-25th-anniversary",
+    "place": 1,
+    "team": true
+   }
+  ]
+ },
+ {
+  "id": "benjamin-caumes",
+  "name": "Benjamin Caumes",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2003-pt-yokohama",
+    "place": 5
+   },
+   {
+    "event_id": "2005-pt-atlanta",
+    "place": 3,
+    "team": "Les baltringues de Ludipia"
+   }
+  ]
+ },
+ {
   "id": "brent-vos",
   "name": "Brent Vos",
   "aliases": [],
@@ -3336,21 +3917,6 @@
   ]
  },
  {
-  "id": "brian-selden",
-  "name": "Brian Selden",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "1998-world-championships",
-    "place": 1
-   },
-   {
-    "event_id": "2000-los-angeles",
-    "place": 8
-   }
-  ]
- },
- {
   "id": "brian-weissman",
   "name": "Brian Weissman",
   "aliases": [],
@@ -3366,17 +3932,18 @@
   ]
  },
  {
-  "id": "carlos-romao",
-  "name": "Carlos Romão",
+  "id": "chikara-nakajima",
+  "name": "Chikara Nakajima",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2002-world-championships",
-    "place": 1
+    "event_id": "2006-pt-charleston",
+    "place": 3,
+    "team": "D-25"
    },
    {
-    "event_id": "2016-pt-kaladesh",
-    "place": 2
+    "event_id": "2011-pt-philadelphia",
+    "place": 4
    }
   ]
  },
@@ -3426,6 +3993,22 @@
   ]
  },
  {
+  "id": "chris-mcdaniel",
+  "name": "Chris McDaniel",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2005-pt-los-angeles",
+    "place": 4
+   },
+   {
+    "event_id": "2006-pt-charleston",
+    "place": 4,
+    "team": "Big Timing With Big Oots"
+   }
+  ]
+ },
+ {
   "id": "christian-calcano",
   "name": "Christian Calcano",
   "aliases": [],
@@ -3456,17 +4039,18 @@
   ]
  },
  {
-  "id": "christian-luhrs",
-  "name": "Christian Lührs",
+  "id": "christophe-gregoir",
+  "name": "Christophe Gregoir",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "1999-pt-chicago",
-    "place": 3
+    "event_id": "2009-pt-honolulu",
+    "place": 5
    },
    {
-    "event_id": "1999-pt-new-york",
-    "place": 6
+    "event_id": "2018-pt-25th-anniversary",
+    "place": 4,
+    "team": true
    }
   ]
  },
@@ -3481,6 +4065,22 @@
    },
    {
     "event_id": "2011-world-championships",
+    "place": 3
+   }
+  ]
+ },
+ {
+  "id": "daniel-clegg",
+  "name": "Daniel Clegg",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2000-pt-new-york-team",
+    "place": 3,
+    "team": "Rolled-Up Aces"
+   },
+   {
+    "event_id": "2001-pt-barcelona",
     "place": 3
    }
   ]
@@ -3557,21 +4157,6 @@
    {
     "event_id": "2025-world-championship",
     "place": 4
-   }
-  ]
- },
- {
-  "id": "dirk-baberowski",
-  "name": "Dirk Baberowski",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "1998-pt-chicago",
-    "place": 1
-   },
-   {
-    "event_id": "1999-pt-chicago",
-    "place": 6
    }
   ]
  },
@@ -3666,36 +4251,6 @@
   ]
  },
  {
-  "id": "gabriel-tsang",
-  "name": "Gabriel Tsang",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "1997-pt-new-york",
-    "place": 3
-   },
-   {
-    "event_id": "1997-world-championships",
-    "place": 5
-   }
-  ]
- },
- {
-  "id": "gadiel-szleifer",
-  "name": "Gadiel Szleifer",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2004-pt-columbus",
-    "place": 5
-   },
-   {
-    "event_id": "2005-pt-philadelphia",
-    "place": 1
-   }
-  ]
- },
- {
   "id": "gaudenis-vidugiris",
   "name": "Gaudenis Vidugiris",
   "aliases": [],
@@ -3737,6 +4292,38 @@
    {
     "event_id": "1996-pt-new-york",
     "place": 5
+   }
+  ]
+ },
+ {
+  "id": "gregory-orange",
+  "name": "Gregory Orange",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2018-pt-25th-anniversary",
+    "place": 1,
+    "team": true
+   },
+   {
+    "event_id": "2023-world-championship",
+    "place": 7
+   }
+  ]
+ },
+ {
+  "id": "helmut-summersberger",
+  "name": "Helmut Summersberger",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2000-world-championships",
+    "place": 6
+   },
+   {
+    "event_id": "2006-pt-charleston",
+    "place": 6,
+    "team": "Servus"
    }
   ]
  },
@@ -3831,21 +4418,6 @@
   ]
  },
  {
-  "id": "jeroen-remie",
-  "name": "Jeroen Remie",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2002-pt-houston",
-    "place": 8
-   },
-   {
-    "event_id": "2003-world-championships",
-    "place": 5
-   }
-  ]
- },
- {
   "id": "jesse-hampton",
   "name": "Jesse Hampton",
   "aliases": [],
@@ -3857,6 +4429,22 @@
    {
     "event_id": "2015-pt-fate-reforged",
     "place": 4
+   }
+  ]
+ },
+ {
+  "id": "jin-okamoto",
+  "name": "Jin Okamoto",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2003-world-championships",
+    "place": 2
+   },
+   {
+    "event_id": "2004-pt-seattle",
+    "place": 2,
+    "team": "www.shop-fireball.com2"
    }
   ]
  },
@@ -3936,21 +4524,6 @@
   ]
  },
  {
-  "id": "justin-gary",
-  "name": "Justin Gary",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "1998-pt-rome",
-    "place": 6
-   },
-   {
-    "event_id": "2002-pt-houston",
-    "place": 1
-   }
-  ]
- },
- {
   "id": "jeremy-dezani",
   "name": "Jérémy Dezani",
   "aliases": [],
@@ -3962,21 +4535,6 @@
    {
     "event_id": "2018-pt-guilds-of-ravnica",
     "place": 4
-   }
-  ]
- },
- {
-  "id": "kazuya-mitamura",
-  "name": "Kazuya Mitamura",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2007-pt-yokohama",
-    "place": 2
-   },
-   {
-    "event_id": "2009-pt-honolulu",
-    "place": 1
    }
   ]
  },
@@ -4037,21 +4595,6 @@
    {
     "event_id": "2010-pt-san-juan",
     "place": 7
-   }
-  ]
- },
- {
-  "id": "kurt-burgner",
-  "name": "Kurt Burgner",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "1997-pt-mainz",
-    "place": 4
-   },
-   {
-    "event_id": "2000-los-angeles",
-    "place": 3
    }
   ]
  },
@@ -4127,6 +4670,22 @@
    {
     "event_id": "2013-pt-dragon-s-maze",
     "place": 7
+   }
+  ]
+ },
+ {
+  "id": "matt-linde",
+  "name": "Matt Linde",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1999-world-championships",
+    "place": 4
+   },
+   {
+    "event_id": "2003-pt-boston",
+    "place": 1,
+    "team": "The Brockafellars"
    }
   ]
  },
@@ -4238,6 +4797,22 @@
   ]
  },
  {
+  "id": "neil-reeves",
+  "name": "Neil Reeves",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2002-pt-boston",
+    "place": 3,
+    "team": "Courtney's Boys"
+   },
+   {
+    "event_id": "2002-pt-san-diego",
+    "place": 7
+   }
+  ]
+ },
+ {
   "id": "nico-bohny",
   "name": "Nico Bohny",
   "aliases": [],
@@ -4249,6 +4824,22 @@
    {
     "event_id": "2011-pt-paris",
     "place": 5
+   }
+  ]
+ },
+ {
+  "id": "nicolas-olivieri",
+  "name": "Nicolas Olivieri",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2001-pt-new-york",
+    "place": 2,
+    "team": "Les Plus Class"
+   },
+   {
+    "event_id": "2002-pt-osaka",
+    "place": 6
    }
   ]
  },
@@ -4294,6 +4885,22 @@
    {
     "event_id": "2020-season-grand-finals",
     "place": 6
+   }
+  ]
+ },
+ {
+  "id": "patrick-mello",
+  "name": "Patrick Mello",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2000-pt-new-york-team",
+    "place": 4,
+    "team": "Draften und Spielen"
+   },
+   {
+    "event_id": "2001-pt-barcelona",
+    "place": 4
    }
   ]
  },
@@ -4373,6 +4980,22 @@
   ]
  },
  {
+  "id": "rickard-osterberg",
+  "name": "Rickard Österberg",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2003-pt-boston",
+    "place": 2,
+    "team": "Original Slackers"
+   },
+   {
+    "event_id": "2003-pt-new-orleans",
+    "place": 1
+   }
+  ]
+ },
+ {
   "id": "ryan-fuller",
   "name": "Ryan Fuller",
   "aliases": [],
@@ -4399,21 +5022,6 @@
    {
     "event_id": "2006-world-championships",
     "place": 2
-   }
-  ]
- },
- {
-  "id": "ryuichi-arita",
-  "name": "Ryuichi Arita",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2004-pt-columbus",
-    "place": 7
-   },
-   {
-    "event_id": "2005-pt-los-angeles",
-    "place": 8
    }
   ]
  },
@@ -4459,6 +5067,22 @@
    {
     "event_id": "2014-pt-khans-of-tarkir",
     "place": 2
+   }
+  ]
+ },
+ {
+  "id": "shawn-keller",
+  "name": "Shawn Keller",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1999-pt-new-york",
+    "place": 2
+   },
+   {
+    "event_id": "2000-pt-new-york-team",
+    "place": 3,
+    "team": "Rolled-Up Aces"
    }
   ]
  },
@@ -4510,17 +5134,34 @@
   ]
  },
  {
-  "id": "steven-o-mahoney-schwartz",
-  "name": "Steven O'Mahoney-Schwartz",
+  "id": "steven-wolfman",
+  "name": "Steven Wolfman",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "1997-pt-mainz",
-    "place": 2
+    "event_id": "2002-pt-boston",
+    "place": 2,
+    "team": "2020"
    },
    {
-    "event_id": "1999-pt-los-angeles",
-    "place": 1
+    "event_id": "2005-pt-philadelphia",
+    "place": 3
+   }
+  ]
+ },
+ {
+  "id": "takahiro-suzuki",
+  "name": "Takahiro Suzuki",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2006-pt-charleston",
+    "place": 8,
+    "team": "GG Jirou"
+   },
+   {
+    "event_id": "2006-pt-kobe",
+    "place": 8
    }
   ]
  },
@@ -4551,6 +5192,22 @@
    {
     "event_id": "1997-pt-new-york",
     "place": 1
+   }
+  ]
+ },
+ {
+  "id": "thiago-saporito",
+  "name": "Thiago Saporito",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2014-pt-khans-of-tarkir",
+    "place": 4
+   },
+   {
+    "event_id": "2018-pt-25th-anniversary",
+    "place": 3,
+    "team": true
    }
   ]
  },
@@ -4711,6 +5368,18 @@
    {
     "event_id": "2026-world-championship",
     "place": 8
+   }
+  ]
+ },
+ {
+  "id": "adam-chambers",
+  "name": "Adam Chambers",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2005-pt-atlanta",
+    "place": 2,
+    "team": "We Add"
    }
   ]
  },
@@ -4880,6 +5549,18 @@
   ]
  },
  {
+  "id": "alex-shvartsman",
+  "name": "Alex Shvartsman",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2001-pt-new-york",
+    "place": 3,
+    "team": "Illuminati"
+   }
+  ]
+ },
+ {
   "id": "alexandre-peset",
   "name": "Alexandre Peset",
   "aliases": [],
@@ -4920,6 +5601,18 @@
    {
     "event_id": "1996-pt-columbus",
     "place": 3
+   }
+  ]
+ },
+ {
+  "id": "amiel-tenenbaum",
+  "name": "Amiel Tenenbaum",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2001-pt-new-york",
+    "place": 2,
+    "team": "Les Plus Class"
    }
   ]
  },
@@ -4975,6 +5668,18 @@
    {
     "event_id": "2015-pt-dragons-of-tarkir",
     "place": 8
+   }
+  ]
+ },
+ {
+  "id": "andrew-pacifico",
+  "name": "Andrew Pacifico",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2005-pt-atlanta",
+    "place": 2,
+    "team": "We Add"
    }
   ]
  },
@@ -5100,17 +5805,6 @@
   ]
  },
  {
-  "id": "ben-hull",
-  "name": "Ben Hull",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2016-pt-kaladesh",
-    "place": 4
-   }
-  ]
- },
- {
   "id": "ben-possemiers",
   "name": "Ben Possemiers",
   "aliases": [],
@@ -5140,17 +5834,6 @@
    {
     "event_id": "2020-players-tour-finals-series-2",
     "place": 7
-   }
-  ]
- },
- {
-  "id": "benjamin-caumes",
-  "name": "Benjamin Caumes",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2003-pt-yokohama",
-    "place": 5
    }
   ]
  },
@@ -5232,6 +5915,18 @@
   ]
  },
  {
+  "id": "branco-neirynck",
+  "name": "Branco Neirynck",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2018-pt-25th-anniversary",
+    "place": 4,
+    "team": true
+   }
+  ]
+ },
+ {
   "id": "brian-robinson",
   "name": "Brian Robinson",
   "aliases": [],
@@ -5239,6 +5934,18 @@
    {
     "event_id": "2009-pt-kyoto",
     "place": 4
+   }
+  ]
+ },
+ {
+  "id": "brock-parker",
+  "name": "Brock Parker",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2003-pt-boston",
+    "place": 1,
+    "team": "The Brockafellars"
    }
   ]
  },
@@ -5254,6 +5961,18 @@
   ]
  },
  {
+  "id": "camille-fenet",
+  "name": "Camille Fenet",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2005-pt-atlanta",
+    "place": 3,
+    "team": "Les baltringues de Ludipia"
+   }
+  ]
+ },
+ {
   "id": "cedric-phillips",
   "name": "Cedric Phillips",
   "aliases": [],
@@ -5261,6 +5980,18 @@
    {
     "event_id": "2009-pt-kyoto",
     "place": 6
+   }
+  ]
+ },
+ {
+  "id": "celso-zampere",
+  "name": "Celso Zampere",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2006-pt-charleston",
+    "place": 2,
+    "team": "Raaala Pumba"
    }
   ]
  },
@@ -5298,6 +6029,18 @@
   ]
  },
  {
+  "id": "chicken-ranch",
+  "name": "Chicken Ranch",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2005-pt-atlanta",
+    "place": 6,
+    "team": true
+   }
+  ]
+ },
+ {
   "id": "chih-hsiang-chang",
   "name": "Chih-Hsiang Chang",
   "aliases": [],
@@ -5305,17 +6048,6 @@
    {
     "event_id": "2005-pt-los-angeles",
     "place": 6
-   }
-  ]
- },
- {
-  "id": "chikara-nakajima",
-  "name": "Chikara Nakajima",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2011-pt-philadelphia",
-    "place": 4
    }
   ]
  },
@@ -5349,17 +6081,6 @@
    {
     "event_id": "2007-pt-san-diego",
     "place": 1
-   }
-  ]
- },
- {
-  "id": "chris-mcdaniel",
-  "name": "Chris McDaniel",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2005-pt-los-angeles",
-    "place": 4
    }
   ]
  },
@@ -5403,17 +6124,6 @@
   "top8s": [
    {
     "event_id": "2007-world-championships",
-    "place": 5
-   }
-  ]
- },
- {
-  "id": "christophe-gregoir",
-  "name": "Christophe Gregoir",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2009-pt-honolulu",
     "place": 5
    }
   ]
@@ -5496,17 +6206,6 @@
   ]
  },
  {
-  "id": "daniel-clegg",
-  "name": "Daniel Clegg",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2001-pt-barcelona",
-    "place": 3
-   }
-  ]
- },
- {
   "id": "daniel-goetschel",
   "name": "Daniel Goetschel",
   "aliases": [],
@@ -5525,6 +6224,18 @@
    {
     "event_id": "2010-pt-san-diego",
     "place": 5
+   }
+  ]
+ },
+ {
+  "id": "daniel-o-mahoney-schwartz",
+  "name": "Daniel O'Mahoney-Schwartz",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1999-pt-washington-d-c",
+    "place": 3,
+    "team": "Antarctica"
    }
   ]
  },
@@ -5549,6 +6260,18 @@
    {
     "event_id": "1998-pt-los-angeles",
     "place": 1
+   }
+  ]
+ },
+ {
+  "id": "david-brucker",
+  "name": "David Brucker",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2006-pt-charleston",
+    "place": 6,
+    "team": "Servus"
    }
   ]
  },
@@ -5615,17 +6338,6 @@
    {
     "event_id": "2009-world-championships",
     "place": 2
-   }
-  ]
- },
- {
-  "id": "david-rood",
-  "name": "David Rood",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2025-pt-final-fantasy",
-    "place": 6
    }
   ]
  },
@@ -5773,6 +6485,18 @@
   ]
  },
  {
+  "id": "don-smith",
+  "name": "Don Smith",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2005-pt-atlanta",
+    "place": 2,
+    "team": "We Add"
+   }
+  ]
+ },
+ {
   "id": "donald-gallitz",
   "name": "Donald Gallitz",
   "aliases": [],
@@ -5791,6 +6515,18 @@
    {
     "event_id": "2017-pt-aether-revolt",
     "place": 3
+   }
+  ]
+ },
+ {
+  "id": "drew-mclean",
+  "name": "Drew McLean",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1999-pt-washington-d-c",
+    "place": 4,
+    "team": "THL"
    }
   ]
  },
@@ -5846,6 +6582,18 @@
    {
     "event_id": "2011-pt-nagoya",
     "place": 3
+   }
+  ]
+ },
+ {
+  "id": "elijah-pollock",
+  "name": "Elijah Pollock",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2002-pt-boston",
+    "place": 2,
+    "team": "2020"
    }
   ]
  },
@@ -6004,17 +6752,6 @@
   ]
  },
  {
-  "id": "gary-wise",
-  "name": "Gary Wise",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "1999-world-championships",
-    "place": 7
-   }
-  ]
- },
- {
   "id": "genki-taru",
   "name": "Genki Taru",
   "aliases": [],
@@ -6022,6 +6759,18 @@
    {
     "event_id": "2007-pt-san-diego",
     "place": 4
+   }
+  ]
+ },
+ {
+  "id": "gerard-fabiano",
+  "name": "Gerard Fabiano",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2002-pt-boston",
+    "place": 4,
+    "team": "Slay Pillage Gerrard"
    }
   ]
  },
@@ -6044,17 +6793,6 @@
    {
     "event_id": "2018-pt-dominaria",
     "place": 2
-   }
-  ]
- },
- {
-  "id": "gregory-orange",
-  "name": "Gregory Orange",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2023-world-championship",
-    "place": 7
    }
   ]
  },
@@ -6114,6 +6852,18 @@
   ]
  },
  {
+  "id": "harald-stein",
+  "name": "Harald Stein",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2006-pt-charleston",
+    "place": 5,
+    "team": "Schere Stein Papier"
+   }
+  ]
+ },
+ {
   "id": "hector-fuentes",
   "name": "Hector Fuentes",
   "aliases": [],
@@ -6121,17 +6871,6 @@
    {
     "event_id": "1999-pt-chicago",
     "place": 8
-   }
-  ]
- },
- {
-  "id": "helmut-summersberger",
-  "name": "Helmut Summersberger",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2000-world-championships",
-    "place": 6
    }
   ]
  },
@@ -6180,6 +6919,18 @@
   ]
  },
  {
+  "id": "ichirou-shimura",
+  "name": "Ichirou Shimura",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2004-pt-seattle",
+    "place": 3,
+    "team": "S.A.I."
+   }
+  ]
+ },
+ {
   "id": "isaac-egan",
   "name": "Isaac Egan",
   "aliases": [],
@@ -6187,6 +6938,18 @@
    {
     "event_id": "2020-players-tour-online-3-series-2",
     "place": 5
+   }
+  ]
+ },
+ {
+  "id": "itaru-ishida",
+  "name": "Itaru Ishida",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2004-pt-seattle",
+    "place": 2,
+    "team": "www.shop-fireball.com2"
    }
   ]
  },
@@ -6209,6 +6972,18 @@
    {
     "event_id": "1997-pt-new-york",
     "place": 2
+   }
+  ]
+ },
+ {
+  "id": "jack-stanton",
+  "name": "Jack Stanton",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2006-pt-charleston",
+    "place": 7,
+    "team": "atogslc.com"
    }
   ]
  },
@@ -6242,6 +7017,18 @@
    {
     "event_id": "2023-pt-the-lord-of-the-rings",
     "place": 1
+   }
+  ]
+ },
+ {
+  "id": "jake-smith",
+  "name": "Jake Smith",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2003-pt-boston",
+    "place": 2,
+    "team": "Original Slackers"
    }
   ]
  },
@@ -6488,17 +7275,6 @@
   ]
  },
  {
-  "id": "jin-okamoto",
-  "name": "Jin Okamoto",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2003-world-championships",
-    "place": 2
-   }
-  ]
- },
- {
   "id": "joe-crosby",
   "name": "Joe Crosby",
   "aliases": [],
@@ -6576,6 +7352,18 @@
   ]
  },
  {
+  "id": "john-pelcak",
+  "name": "John Pelcak",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2006-pt-charleston",
+    "place": 4,
+    "team": "Big Timing With Big Oots"
+   }
+  ]
+ },
+ {
   "id": "john-rolf",
   "name": "John Rolf",
   "aliases": [],
@@ -6583,6 +7371,30 @@
    {
     "event_id": "2017-pt-ixalan",
     "place": 3
+   }
+  ]
+ },
+ {
+  "id": "john-sittner",
+  "name": "John Sittner",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2006-pt-charleston",
+    "place": 7,
+    "team": "atogslc.com"
+   }
+  ]
+ },
+ {
+  "id": "jon-sonne",
+  "name": "Jon Sonne",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2002-pt-boston",
+    "place": 4,
+    "team": "Slay Pillage Gerrard"
    }
   ]
  },
@@ -6616,6 +7428,18 @@
    {
     "event_id": "2003-pt-venice",
     "place": 3
+   }
+  ]
+ },
+ {
+  "id": "joseph-derro",
+  "name": "Joseph Derro",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2004-pt-seattle",
+    "place": 4,
+    "team": "Pocket Rockets"
    }
   ]
  },
@@ -6796,6 +7620,18 @@
   ]
  },
  {
+  "id": "kentaro-nonaka",
+  "name": "Kentaro Nonaka",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2006-pt-charleston",
+    "place": 8,
+    "team": "GG Jirou"
+   }
+  ]
+ },
+ {
   "id": "kevin-antonio-perez",
   "name": "Kevin Antonio Perez",
   "aliases": [],
@@ -6902,6 +7738,18 @@
    {
     "event_id": "2010-world-championships",
     "place": 4
+   }
+  ]
+ },
+ {
+  "id": "lovre-crnobori",
+  "name": "Lovre Crnobori",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2003-pt-boston",
+    "place": 2,
+    "team": "Original Slackers"
    }
   ]
  },
@@ -7049,6 +7897,18 @@
   ]
  },
  {
+  "id": "marc-aquino",
+  "name": "Marc Aquino",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "1999-pt-washington-d-c",
+    "place": 4,
+    "team": "THL"
+   }
+  ]
+ },
+ {
   "id": "marc-hernandez",
   "name": "Marc Hernandez",
   "aliases": [],
@@ -7170,6 +8030,18 @@
   ]
  },
  {
+  "id": "masami-ibamoto",
+  "name": "Masami Ibamoto",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2004-pt-seattle",
+    "place": 3,
+    "team": "S.A.I."
+   }
+  ]
+ },
+ {
   "id": "masami-kaneko",
   "name": "Masami Kaneko",
   "aliases": [],
@@ -7225,17 +8097,6 @@
   ]
  },
  {
-  "id": "matt-linde",
-  "name": "Matt Linde",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "1999-world-championships",
-    "place": 4
-   }
-  ]
- },
- {
   "id": "matteo-orsini-jones",
   "name": "Matteo Orsini-Jones",
   "aliases": [],
@@ -7265,6 +8126,18 @@
    {
     "event_id": "1996-pt-atlanta",
     "place": 8
+   }
+  ]
+ },
+ {
+  "id": "matthew-wood",
+  "name": "Matthew Wood",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2004-pt-seattle",
+    "place": 4,
+    "team": "Pocket Rockets"
    }
   ]
  },
@@ -7511,17 +8384,6 @@
   ]
  },
  {
-  "id": "neil-reeves",
-  "name": "Neil Reeves",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2002-pt-san-diego",
-    "place": 7
-   }
-  ]
- },
- {
   "id": "nicholas-west",
   "name": "Nicholas West",
   "aliases": [],
@@ -7544,13 +8406,14 @@
   ]
  },
  {
-  "id": "nicolas-olivieri",
-  "name": "Nicolas Olivieri",
+  "id": "nicolas-bornarel",
+  "name": "Nicolas Bornarel",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2002-pt-osaka",
-    "place": 6
+    "event_id": "2005-pt-atlanta",
+    "place": 3,
+    "team": "Les baltringues de Ludipia"
    }
   ]
  },
@@ -7584,6 +8447,18 @@
    {
     "event_id": "2024-pt-modern-horizons-3",
     "place": 5
+   }
+  ]
+ },
+ {
+  "id": "no-links",
+  "name": "No Links",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2005-pt-atlanta",
+    "place": 5,
+    "team": true
    }
   ]
  },
@@ -7665,17 +8540,6 @@
   ]
  },
  {
-  "id": "patrick-mello",
-  "name": "Patrick Mello",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2001-pt-barcelona",
-    "place": 4
-   }
-  ]
- },
- {
   "id": "paul-dean",
   "name": "Paul Dean",
   "aliases": [],
@@ -7705,6 +8569,18 @@
    {
     "event_id": "2015-pt-magic-origins",
     "place": 3
+   }
+  ]
+ },
+ {
+  "id": "paul-russell",
+  "name": "Paul Russell",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2004-pt-seattle",
+    "place": 4,
+    "team": "Pocket Rockets"
    }
   ]
  },
@@ -7929,13 +8805,14 @@
   ]
  },
  {
-  "id": "rickard-osterberg",
-  "name": "Rickard Österberg",
+  "id": "richard-jones",
+  "name": "Richard Jones",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2003-pt-new-orleans",
-    "place": 1
+    "event_id": "1999-pt-washington-d-c",
+    "place": 4,
+    "team": "THL"
    }
   ]
  },
@@ -7969,6 +8846,18 @@
    {
     "event_id": "1996-pt-dallas",
     "place": 7
+   }
+  ]
+ },
+ {
+  "id": "roel-hou-je-smoel",
+  "name": "Roel hou je smoel",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2005-pt-atlanta",
+    "place": 8,
+    "team": true
    }
   ]
  },
@@ -8072,6 +8961,18 @@
   ]
  },
  {
+  "id": "scott-mccord",
+  "name": "Scott McCord",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2002-pt-boston",
+    "place": 4,
+    "team": "Slay Pillage Gerrard"
+   }
+  ]
+ },
+ {
   "id": "sean-fleischman",
   "name": "Sean Fleischman",
   "aliases": [],
@@ -8105,6 +9006,18 @@
   ]
  },
  {
+  "id": "sebastian-aljiaj",
+  "name": "Sebastian Aljiaj",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2006-pt-charleston",
+    "place": 6,
+    "team": "Servus"
+   }
+  ]
+ },
+ {
   "id": "shaun-henry",
   "name": "Shaun Henry",
   "aliases": [],
@@ -8116,13 +9029,14 @@
   ]
  },
  {
-  "id": "shawn-keller",
-  "name": "Shawn Keller",
+  "id": "shingo-kurihara",
+  "name": "Shingo Kurihara",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "1999-pt-new-york",
-    "place": 2
+    "event_id": "2006-pt-charleston",
+    "place": 8,
+    "team": "GG Jirou"
    }
   ]
  },
@@ -8193,6 +9107,18 @@
   ]
  },
  {
+  "id": "simon-hockwin",
+  "name": "Simon Hockwin",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2006-pt-charleston",
+    "place": 5,
+    "team": "Schere Stein Papier"
+   }
+  ]
+ },
+ {
   "id": "stefano-fiori",
   "name": "Stefano Fiori",
   "aliases": [],
@@ -8211,6 +9137,18 @@
    {
     "event_id": "2023-pt-the-lord-of-the-rings",
     "place": 7
+   }
+  ]
+ },
+ {
+  "id": "stephan-valkyser",
+  "name": "Stephan Valkyser",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2000-pt-new-york-team",
+    "place": 4,
+    "team": "Draften und Spielen"
    }
   ]
  },
@@ -8259,13 +9197,14 @@
   ]
  },
  {
-  "id": "steven-wolfman",
-  "name": "Steven Wolfman",
+  "id": "steven-jarvis",
+  "name": "Steven Jarvis",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2005-pt-philadelphia",
-    "place": 3
+    "event_id": "2006-pt-charleston",
+    "place": 7,
+    "team": "atogslc.com"
    }
   ]
  },
@@ -8288,17 +9227,6 @@
    {
     "event_id": "2002-pt-osaka",
     "place": 5
-   }
-  ]
- },
- {
-  "id": "takahiro-suzuki",
-  "name": "Takahiro Suzuki",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2006-pt-kobe",
-    "place": 8
    }
   ]
  },
@@ -8369,13 +9297,14 @@
   ]
  },
  {
-  "id": "thiago-saporito",
-  "name": "Thiago Saporito",
+  "id": "the-rhinettes",
+  "name": "The Rhinettes",
   "aliases": [],
   "top8s": [
    {
-    "event_id": "2014-pt-khans-of-tarkir",
-    "place": 4
+    "event_id": "2005-pt-atlanta",
+    "place": 7,
+    "team": true
    }
   ]
  },
@@ -8435,6 +9364,18 @@
   ]
  },
  {
+  "id": "thomas-keller",
+  "name": "Thomas Keller",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2000-pt-new-york-team",
+    "place": 3,
+    "team": "Rolled-Up Aces"
+   }
+  ]
+ },
+ {
   "id": "thomas-ma",
   "name": "Thomas Ma",
   "aliases": [],
@@ -8453,6 +9394,18 @@
    {
     "event_id": "1999-pt-london",
     "place": 2
+   }
+  ]
+ },
+ {
+  "id": "thomas-van-der-paelt",
+  "name": "Thomas Van Der Paelt",
+  "aliases": [],
+  "top8s": [
+   {
+    "event_id": "2018-pt-25th-anniversary",
+    "place": 4,
+    "team": true
    }
   ]
  },
@@ -8541,17 +9494,6 @@
    {
     "event_id": "2020-players-tour-online-4-series-2",
     "place": 6
-   }
-  ]
- },
- {
-  "id": "tomohiro-kaji",
-  "name": "Tomohiro Kaji",
-  "aliases": [],
-  "top8s": [
-   {
-    "event_id": "2005-world-championships",
-    "place": 3
    }
   ]
  },

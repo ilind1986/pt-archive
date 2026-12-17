@@ -32,10 +32,10 @@
     </div>
   </div>
   {#if p.aliases.length}<p class="muted">Also listed as {p.aliases.join(', ')}</p>{/if}
-  <p class="big">{p.top8s.length} Top 8 {p.top8s.length === 1 ? 'finish' : 'finishes'} in the archive{#if p.top8s.filter((t) => t.place === 1).length}, <b>{p.top8s.filter((t) => t.place === 1).length} {p.top8s.filter((t) => t.place === 1).length === 1 ? 'win' : 'wins'}</b>{/if}.</p>
+  <p class="big">{p.top8s.length} Top 8 {p.top8s.length === 1 ? 'finish' : 'finishes'}{#if p.top8s.some((t) => t.team)}{' '}({p.top8s.filter((t) => t.team).length} with a team){/if} in the archive{#if p.top8s.filter((t) => t.place === 1).length}, <b>{p.top8s.filter((t) => t.place === 1).length} {p.top8s.filter((t) => t.place === 1).length === 1 ? 'win' : 'wins'}</b>{/if}.</p>
   <div class="finishes">
     {#each finishes as f (f.event_id)}
-      <a class="chip" class:on={f.place === 1} href={href('event/' + f.event_id)}>{ordinal(f.place)} · {f.ev.name}</a>
+      <a class="chip" class:on={f.place === 1} href={href('event/' + f.event_id)}>{ordinal(f.place)} · {f.ev.name}{#if f.team}<span class="team"> · {f.team === true ? 'team' : f.team}</span>{/if}</a>
     {/each}
   </div>
   <h2 class="mt">Decks</h2>
@@ -52,5 +52,6 @@
   .big { font-size: 20px; }
   .finishes { display: flex; flex-wrap: wrap; gap: 6px; }
   .finishes a { text-decoration: none; }
+  .finishes .team { opacity: .65; }
   .mt { margin: 32px 0 8px; }
 </style>

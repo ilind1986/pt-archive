@@ -3,7 +3,7 @@
   index.json          events, players, decks (for search), cards used in any deck
   events/<id>.json    one event: formats (sets, B&R), standings, bracket, decks, stats
 """
-import datetime, glob, json, os, re, shutil, sys
+import datetime, glob, json, os, re, shutil, sys, unicodedata
 sys.path.insert(0, os.path.dirname(__file__))
 from legality import Legality, D
 from build_pools import part_for
@@ -168,6 +168,19 @@ def main():
     specs = json.load(open(D("data", "event_formats.json")))
     brackets = {b["event_id"]: b["matches"] for b in json.load(open(D("data", "brackets.json")))}
     players = json.load(open(D("data", "players.json")))
+    def nkey(n):  # names compared without accents, case or punctuation ("Marcio" = "Márcio", "Jr." = ", Jr.")
+        return re.sub(r"[^a-z]", "", unicodedata.normalize("NFKD", n).encode("ascii", "ignore").decode().lower())
+    pid_by_name = {nkey(n): p["id"] for p in players for n in [p["name"], *p["aliases"]]}
+
+    def members(name):
+        """A team row ("A; B; C (Team)"): each member's name and player id, and the team's name."""
+        if ";" not in name:
+            return {}
+        team = re.search(r"\(([^()]*)\)\s*$", name)
+        names = [re.sub(r"\s*\(.*?\)", "", n).strip() for n in name.split(";")]
+        return {"members": [{"name": n, "id": pid_by_name.get(nkey(n))} for n in names if n],
+                **({"team": team.group(1)} if team else {})}
+
     used, deck_index, ev_index = set(), [], []
     used2, day2_index = set(), []  # Day 2 decks beyond the Top 8: a separate index the site loads on demand
     for f in glob.glob(os.path.join(OUT, "events", "*.day2.json")):
@@ -243,7 +256,8 @@ def main():
             rec["playoff_unpublished"] = not any(d["stage"] == "top8" for d in decks)
         # an event not yet played has prize rows in place of a Top 8: no standings, bracket or "unpublished" playoff note
         upcoming = e["date"] > datetime.date.today().isoformat() or not any(s["player"] for s in dk["standings"])
-        dk["standings"] = [] if upcoming else [{**s, "archetype": clean_arch(s.get("archetype"))} for s in dk["standings"] if s["player"]]
+        dk["standings"] = [] if upcoming else [{**s, "archetype": clean_arch(s.get("archetype")), **members(s["player"])}
+                                               for s in dk["standings"] if s["player"]]
         if upcoming:
             rec.update(upcoming=True, playoff_unpublished=False)
         rec.update(covered=True, n_decks=len(decks), n_top8=sum(s["place"] <= e.get("cut", 8) for s in dk["standings"]), cut=e.get("cut", 8),

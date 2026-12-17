@@ -36,8 +36,9 @@ def main():
         eid = rec["event_id"]
         is_team = "team" in events[eid]["format_label"].lower() and "†" not in events[eid]["format_label"]
         for st in rec["standings"]:
-            if is_team or st["player"].lower() == "unknown":
+            if st["player"].lower() == "unknown":
                 continue
+            team = re.search(r"\(([^()]*)\)\s*$", st["player"])
             for name in re.split(r";\s*", st["player"]):
                 name = re.sub(r"\s*\(.*?\)", "", name).strip()
                 if not name:
@@ -46,7 +47,8 @@ def main():
                 p = players.setdefault(slug(c), {"id": slug(c), "name": c, "aliases": set(), "top8s": []})
                 if name != c:
                     p["aliases"].add(name)
-                p["top8s"].append({"event_id": eid, "place": st["place"]})
+                p["top8s"].append({"event_id": eid, "place": st["place"],
+                                   **({"team": team.group(1) if team else True} if is_team else {})})
         changed = False
         for d in rec["decks"]:
             key = f'{eid}|{d["player"]}'
