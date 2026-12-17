@@ -7,7 +7,7 @@ then reduce them to compact indexes in build/:
 
 Run:  python3 -I scripts/fetch_scryfall.py [--offline]
 """
-import gzip, json, os, sys, time, urllib.request
+import gzip, json, os, sys, time, urllib.error, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, "cache")
@@ -15,15 +15,33 @@ BUILD = os.path.join(ROOT, "build")
 HDR = {"User-Agent": "SpikeWeaver/0.1", "Accept": "application/json"}
 
 
+def patiently(fn):
+    """Retry fn when Scryfall is briefly unavailable (5xx, 429, dropped connections): waits 30 s, 1, 2, 4 and 8 min,
+    so a short outage delays a deploy instead of failing it."""
+    def run(*a):
+        for k, wait in enumerate([30, 60, 120, 240, 480, None]):
+            try:
+                return fn(*a)
+            except (urllib.error.HTTPError, urllib.error.URLError, ConnectionError, TimeoutError) as e:
+                code = getattr(e, "code", None)
+                if wait is None or (code is not None and code < 500 and code != 429):
+                    raise
+                print(f"Scryfall unavailable ({code or type(e).__name__}); retrying in {wait} s", flush=True)
+                time.sleep(wait)
+    return run
+
+
+@patiently
 def get(url):
     req = urllib.request.Request(url, headers=HDR)
-    with urllib.request.urlopen(req) as r:
+    with urllib.request.urlopen(req, timeout=120) as r:
         return r.read()
 
 
+@patiently
 def download(url, dest):
     req = urllib.request.Request(url, headers=HDR)
-    with urllib.request.urlopen(req) as r, open(dest + ".part", "wb") as f:
+    with urllib.request.urlopen(req, timeout=120) as r, open(dest + ".part", "wb") as f:
         while chunk := r.read(1 << 20):
             f.write(chunk)
     os.replace(dest + ".part", dest)
