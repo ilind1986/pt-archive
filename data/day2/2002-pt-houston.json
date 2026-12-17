@@ -19,125 +19,6 @@
  },
  "decks": [
   {
-   "player": "=Eric Froehlich",
-   "place": null,
-   "points": null,
-   "archetype": "Psychatog",
-   "format": "Extended",
-   "main": [
-    [
-     13,
-     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
-     "Island"
-    ],
-    [
-     3,
-     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
-     "Swamp"
-    ],
-    [
-     4,
-     "ef86989d-ce80-4e55-aece-7d11710eeffa",
-     "Polluted Delta"
-    ],
-    [
-     4,
-     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
-     "Underground River"
-    ],
-    [
-     4,
-     "d7c4da85-d1a5-4a27-812d-65d8ee1494dd",
-     "Psychatog"
-    ],
-    [
-     1,
-     "232284f7-c623-4895-9ab9-8b1a39926830",
-     "Wonder"
-    ],
-    [
-     4,
-     "1ca25379-d194-4670-a7bf-525ad11cf436",
-     "Accumulated Knowledge"
-    ],
-    [
-     3,
-     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
-     "Fact or Fiction"
-    ],
-    [
-     3,
-     "16d8ee99-8ec8-429f-9ba7-818a74b6f910",
-     "Gush"
-    ],
-    [
-     3,
-     "3c9faba7-f2d3-4978-be94-020dc8003dc0",
-     "Intuition"
-    ],
-    [
-     4,
-     "058917c1-21ab-488a-9f9c-591c55f3c596",
-     "Diabolic Edict"
-    ],
-    [
-     3,
-     "dc8210b4-8e17-4156-994b-e95e215e3e34",
-     "Engineered Plague"
-    ],
-    [
-     4,
-     "cc187110-1148-4090-bbb8-e205694a39f5",
-     "Counterspell"
-    ],
-    [
-     3,
-     "c61fe162-2202-4e56-9ba0-393547f9875f",
-     "Mana Leak"
-    ],
-    [
-     3,
-     "896ea218-3019-47e4-b0a0-2487335872bb",
-     "Force Spike"
-    ],
-    [
-     1,
-     "6e2a695d-305a-4bbe-b302-11fdc5c2a451",
-     "Rushing River"
-    ]
-   ],
-   "side": [
-    [
-     4,
-     "d08e9784-75f7-4164-ac48-d06160f8c56b",
-     "Annul"
-    ],
-    [
-     3,
-     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
-     "Duress"
-    ],
-    [
-     3,
-     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
-     "Deep Analysis"
-    ],
-    [
-     3,
-     "acdf9fb0-96eb-4520-bd4b-b6480c7c9b29",
-     "Smother"
-    ],
-    [
-     2,
-     "8ed57194-7508-4aef-9373-64f7e80612d8",
-     "Treachery"
-    ]
-   ],
-   "source_url": "https://web.archive.org/web/20021121125904/http://www.wizards.com:80/default.asp?x=sideboard/pthou02/decks1",
-   "source": "Wizards coverage (archived)",
-   "fidelity": "complete"
-  },
-  {
    "player": "Adam Bernstein",
    "place": null,
    "points": null,
@@ -15791,6 +15672,125 @@
      2,
      "579cbd92-797f-4cdf-91ed-fca7a523eae5",
      "Deep Analysis"
+    ],
+    [
+     2,
+     "8ed57194-7508-4aef-9373-64f7e80612d8",
+     "Treachery"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20021121125904/http://www.wizards.com:80/default.asp?x=sideboard/pthou02/decks1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Eric Froehlich",
+   "place": null,
+   "points": null,
+   "archetype": "Psychatog",
+   "format": "Extended",
+   "main": [
+    [
+     13,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     4,
+     "857febd9-cdd7-4f8e-a852-d88084b0cfbc",
+     "Underground River"
+    ],
+    [
+     4,
+     "d7c4da85-d1a5-4a27-812d-65d8ee1494dd",
+     "Psychatog"
+    ],
+    [
+     1,
+     "232284f7-c623-4895-9ab9-8b1a39926830",
+     "Wonder"
+    ],
+    [
+     4,
+     "1ca25379-d194-4670-a7bf-525ad11cf436",
+     "Accumulated Knowledge"
+    ],
+    [
+     3,
+     "437b2dab-15e0-4b9a-a204-58622d37a3b3",
+     "Fact or Fiction"
+    ],
+    [
+     3,
+     "16d8ee99-8ec8-429f-9ba7-818a74b6f910",
+     "Gush"
+    ],
+    [
+     3,
+     "3c9faba7-f2d3-4978-be94-020dc8003dc0",
+     "Intuition"
+    ],
+    [
+     4,
+     "058917c1-21ab-488a-9f9c-591c55f3c596",
+     "Diabolic Edict"
+    ],
+    [
+     3,
+     "dc8210b4-8e17-4156-994b-e95e215e3e34",
+     "Engineered Plague"
+    ],
+    [
+     4,
+     "cc187110-1148-4090-bbb8-e205694a39f5",
+     "Counterspell"
+    ],
+    [
+     3,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     3,
+     "896ea218-3019-47e4-b0a0-2487335872bb",
+     "Force Spike"
+    ],
+    [
+     1,
+     "6e2a695d-305a-4bbe-b302-11fdc5c2a451",
+     "Rushing River"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     3,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     3,
+     "acdf9fb0-96eb-4520-bd4b-b6480c7c9b29",
+     "Smother"
     ],
     [
      2,

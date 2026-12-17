@@ -39,7 +39,7 @@
     {#each years as y (y)}
       {@const evs = byYear[y] ?? []}
       {@const covered = evs.some((e) => e.covered)}
-      <button data-y={y} class="year" class:on={y === selected} class:covered onclick={() => go('year/' + y)}
+      <button data-y={y} class="year" class:on={y === selected} class:covered style:--n={evs.length} onclick={() => go('year/' + y)}
         onmouseenter={(e) => show(y, e.currentTarget)} onmouseleave={hide}
         onfocus={(e) => show(y, e.currentTarget)} onblur={hide}
         aria-current={y === selected ? 'true' : undefined} aria-label="{y}: {evs.length} events">
@@ -81,7 +81,7 @@
   }
   .strip::-webkit-scrollbar { display: none; }
   .year {
-    flex: none; width: 64px; scroll-snap-align: center; background: none; border: 0; padding: 0;
+    flex: none; width: max(64px, calc(var(--n, 0) * 6px + 18px)); scroll-snap-align: center; background: none; border: 0; padding: 0;
     display: grid; justify-items: center; gap: 6px; color: var(--muted); position: relative;
     border-left: 1px solid var(--line);
   }

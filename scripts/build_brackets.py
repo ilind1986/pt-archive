@@ -45,7 +45,11 @@ def main(lo="1996", hi="2000"):
             close = difflib.get_close_matches(sn, list(ids), n=1, cutoff=0.6)
             return ids[close[0]] if close else n
 
-        fields = dict(re.findall(r"\|\s*(RD\d-(?:team|score)\d+)\s*=\s*([^\n|]*)", m.group(1)))
+        # flags, citations and piped links carry their own "|": drop them before splitting fields
+        block = re.sub(r"<ref[^>]*/>|<ref.*?</ref>", "", m.group(1), flags=re.S)
+        block = re.sub(r"\{\{flag\|[^}]*\}\}", "", block, flags=re.I)
+        block = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", block)
+        fields = dict(re.findall(r"\|\s*(RD\d-(?:team|score)\d+)\s*=\s*([^\n|]*)", block))
         matches = []
         for rd in (1, 2, 3):
             n = 1

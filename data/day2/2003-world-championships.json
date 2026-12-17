@@ -8,7 +8,7 @@
    "https://web.archive.org/web/20030819151521/http://www.wizards.com:80/default.asp?x=sideboard/worlds03/sttopdecks"
   ],
   "standings": null,
-  "published": 2,
+  "published": 6,
   "cut_round": null,
   "cut_known": false,
   "day2_players": null,
@@ -18,154 +18,189 @@
  },
  "decks": [
   {
-   "player": "Goblin Bidding",
+   "player": "Carlos Barrado",
    "place": null,
    "points": null,
-   "archetype": "Sylvain Lauriol, 6-0",
+   "archetype": "Wake",
    "format": "Standard",
    "main": [
     [
-     4,
-     "f25351e3-539b-4bbc-b92d-6480acf4d722",
-     "City of Brass"
-    ],
-    [
-     4,
-     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
-     "Bloodstained Mire"
-    ],
-    [
-     2,
-     "ef86989d-ce80-4e55-aece-7d11710eeffa",
-     "Polluted Delta"
-    ],
-    [
-     2,
-     "15687ee3-3cdb-4a8f-a726-46b73bceb792",
-     "Shadowblood Ridge"
-    ],
-    [
-     2,
-     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
-     "Swamp"
-    ],
-    [
-     1,
-     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
-     "Island"
-    ],
-    [
      8,
-     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
-     "Mountain"
+     null,
+     "Isalnd"
+    ],
+    [
+     2,
+     "765863c8-1be0-4bb1-9e9c-db7701cffde3",
+     "Lonely Sandbar"
+    ],
+    [
+     2,
+     "76f335d0-7f71-4b1a-b60d-73de954cbe2c",
+     "Skycloud Expanse"
+    ],
+    [
+     2,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
     ],
     [
      4,
-     "39882df0-c20f-469d-94ba-1617224e71a1",
-     "Goblin Warchief"
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
     ],
     [
-     4,
-     "4d74d12b-1ffb-482f-8bac-635a8d4d32e9",
-     "Goblin Piledriver"
-    ],
-    [
-     4,
-     "ae93292a-458a-441b-a7de-4b10f0d20cc0",
-     "Goblin Sledder"
-    ],
-    [
-     4,
-     "b27bc09a-ebea-498c-87f2-753852569a73",
-     "Sparksmith"
-    ],
-    [
-     4,
-     "c18013e4-0b99-44e3-a2b2-027ace68723a",
-     "Skirk Prospector"
-    ],
-    [
-     3,
-     "467ea3e3-7767-405a-9d1a-8fa5de696376",
-     "Gempalm Incinerator"
-    ],
-    [
-     3,
-     "d81285b7-a718-411a-8be3-ecc0cfe0bcb0",
-     "Goblin Sharpshooter"
-    ],
-    [
-     3,
-     "ddc7f59a-bbb1-4ba1-82c8-6813fd191940",
-     "Siege-Gang Commander"
-    ],
-    [
-     3,
-     "25fc3bc2-d852-4f52-9adb-c7e35c06f3af",
-     "Patriarch's Bidding"
-    ],
-    [
-     3,
-     "74316be1-041f-4a2e-a296-0b496f90ca25",
-     "Read the Runes"
+     2,
+     "0a28dff0-2bd6-4105-b73a-b6c4735833fd",
+     "Sungrass Prairie"
     ],
     [
      1,
-     "7aa31280-12c3-479d-a6dd-f1c669043083",
-     "Firebolt"
+     "cade8b94-2998-4d23-87bb-9fbdddd19dea",
+     "Elfhame Palace"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "d9a10971-f32b-4978-952d-fed0a5bc9e36",
+     "Krosan Verge"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     2,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     3,
+     "3fafb6b2-5cae-45b6-8550-3ff8daa02802",
+     "Compulsion"
+    ],
+    [
+     3,
+     "bdf80a55-b524-4d17-9be8-a0005403a0e7",
+     "Cunning Wish"
+    ],
+    [
+     3,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     4,
+     "aa4ecefa-808e-4706-af16-4ea5af9743fc",
+     "Renewed Faith"
+    ],
+    [
+     4,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     2,
+     "67a98359-6f02-4556-ad47-c01b643686d6",
+     "Decree of Justice"
+    ],
+    [
+     3,
+     "b6d22228-a45e-4296-9ae2-1649e04b1c53",
+     "Moment's Peace"
+    ],
+    [
+     3,
+     "852657c0-18a4-4b28-b9ae-7728acdb5044",
+     "Mirari's Wake"
     ],
     [
      1,
-     "e48891e3-30a2-4fc8-a858-cec33c6e4ab5",
-     "Lava Dart"
+     "8f6a2fce-719e-4745-80d3-aabce5c9bafa",
+     "Mirari"
     ]
    ],
    "side": [
     [
      3,
-     "018107d1-ebf7-4657-bc91-c8374af55cc5",
-     "Cabal Therapy"
+     "2f6e9ab8-6951-4c5f-bcde-0e96e0fe87f2",
+     "Exalted Angel"
     ],
     [
      1,
-     "74316be1-041f-4a2e-a296-0b496f90ca25",
-     "Read the Runes"
-    ],
-    [
-     3,
-     "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
-     "Coffin Purge"
-    ],
-    [
-     2,
-     "cad19ad2-3ea9-43f5-bb5a-b0793402fab0",
-     "Flaring Pain"
-    ],
-    [
-     3,
-     "acdf9fb0-96eb-4520-bd4b-b6480c7c9b29",
-     "Smother"
-    ],
-    [
-     2,
-     "64418e1f-4fb1-4029-a31e-135b2d2c0ab9",
-     "Slay"
+     "b302bce5-d7ad-46d8-9dbf-8159e8709b4f",
+     "Wing Shards"
     ],
     [
      1,
-     "dade5835-ccaf-45e3-b9a3-46017e0384b3",
-     "Ensnaring Bridge"
+     "837182db-1bf3-4a2c-bd01-1af9d9873561",
+     "Unsummon"
+    ],
+    [
+     1,
+     "b6d22228-a45e-4296-9ae2-1649e04b1c53",
+     "Moment's Peace"
+    ],
+    [
+     1,
+     "e69252a6-8c27-4af9-8cbe-11eb416a6a46",
+     "Krosan Reclamation"
+    ],
+    [
+     1,
+     "b3b00911-ece7-4484-bc36-f211ce72b6cc",
+     "Stifle"
+    ],
+    [
+     1,
+     "9196c8dc-bca6-4c35-949e-8c14a699a41d",
+     "Flash of Insight"
+    ],
+    [
+     1,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     1,
+     "3ba50802-57d0-450e-9e2f-a46a09d2f6bb",
+     "Seedtime"
+    ],
+    [
+     1,
+     "4620bfa8-7198-44ae-a162-51a19ca0f555",
+     "Ray of Revelation"
+    ],
+    [
+     1,
+     "1c838441-4713-49dd-97e6-4fb7155c36c8",
+     "Ray of Distortion"
+    ],
+    [
+     1,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     1,
+     "bdf80a55-b524-4d17-9be8-a0005403a0e7",
+     "Cunning Wish"
     ]
    ],
    "source_url": "https://web.archive.org/web/20030819151521/http://www.wizards.com:80/default.asp?x=sideboard/worlds03/sttopdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "complete"
+   "fidelity": "partial"
   },
   {
-   "player": "Wake",
+   "player": "Jeroen Remie",
    "place": null,
    "points": null,
-   "archetype": "Jeroen Remie, 6-0",
+   "archetype": "Wake",
    "format": "Standard",
    "main": [
     [
@@ -319,8 +354,618 @@
    "source_url": "https://web.archive.org/web/20030819151521/http://www.wizards.com:80/default.asp?x=sideboard/worlds03/sttopdecks",
    "source": "Wizards coverage (archived)",
    "fidelity": "complete"
+  },
+  {
+   "player": "Jin Okamoto",
+   "place": null,
+   "points": null,
+   "archetype": "Wake",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "76f335d0-7f71-4b1a-b60d-73de954cbe2c",
+     "Skycloud Expanse"
+    ],
+    [
+     4,
+     "d9a10971-f32b-4978-952d-fed0a5bc9e36",
+     "Krosan Verge"
+    ],
+    [
+     3,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
+    ],
+    [
+     2,
+     "cade8b94-2998-4d23-87bb-9fbdddd19dea",
+     "Elfhame Palace"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     4,
+     "aa4ecefa-808e-4706-af16-4ea5af9743fc",
+     "Renewed Faith"
+    ],
+    [
+     4,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     3,
+     "852657c0-18a4-4b28-b9ae-7728acdb5044",
+     "Mirari's Wake"
+    ],
+    [
+     3,
+     "bdf80a55-b524-4d17-9be8-a0005403a0e7",
+     "Cunning Wish"
+    ],
+    [
+     3,
+     "3fafb6b2-5cae-45b6-8550-3ff8daa02802",
+     "Compulsion"
+    ],
+    [
+     3,
+     "67a98359-6f02-4556-ad47-c01b643686d6",
+     "Decree of Justice"
+    ],
+    [
+     3,
+     "b6d22228-a45e-4296-9ae2-1649e04b1c53",
+     "Moment's Peace"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     1,
+     "8f6a2fce-719e-4745-80d3-aabce5c9bafa",
+     "Mirari"
+    ],
+    [
+     2,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "b3b00911-ece7-4484-bc36-f211ce72b6cc",
+     "Stifle"
+    ],
+    [
+     1,
+     "9196c8dc-bca6-4c35-949e-8c14a699a41d",
+     "Flash of Insight"
+    ],
+    [
+     1,
+     "b6d22228-a45e-4296-9ae2-1649e04b1c53",
+     "Moment's Peace"
+    ],
+    [
+     1,
+     "4620bfa8-7198-44ae-a162-51a19ca0f555",
+     "Ray of Revelation"
+    ],
+    [
+     1,
+     "b302bce5-d7ad-46d8-9dbf-8159e8709b4f",
+     "Wing Shards"
+    ],
+    [
+     1,
+     "e69252a6-8c27-4af9-8cbe-11eb416a6a46",
+     "Krosan Reclamation"
+    ],
+    [
+     1,
+     "1c838441-4713-49dd-97e6-4fb7155c36c8",
+     "Ray of Distortion"
+    ],
+    [
+     2,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     2,
+     "b7553f3f-5de1-409c-a184-e12e40f017ab",
+     "Chastise"
+    ],
+    [
+     2,
+     "f9279f8f-3d19-4f5b-b194-cb8c65313b7e",
+     "Transcendence"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20030819151521/http://www.wizards.com:80/default.asp?x=sideboard/worlds03/sttopdecks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Sylvain Lauriol",
+   "place": null,
+   "points": null,
+   "archetype": "Goblin Bidding",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "f25351e3-539b-4bbc-b92d-6480acf4d722",
+     "City of Brass"
+    ],
+    [
+     4,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     2,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     2,
+     "15687ee3-3cdb-4a8f-a726-46b73bceb792",
+     "Shadowblood Ridge"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "39882df0-c20f-469d-94ba-1617224e71a1",
+     "Goblin Warchief"
+    ],
+    [
+     4,
+     "4d74d12b-1ffb-482f-8bac-635a8d4d32e9",
+     "Goblin Piledriver"
+    ],
+    [
+     4,
+     "ae93292a-458a-441b-a7de-4b10f0d20cc0",
+     "Goblin Sledder"
+    ],
+    [
+     4,
+     "b27bc09a-ebea-498c-87f2-753852569a73",
+     "Sparksmith"
+    ],
+    [
+     4,
+     "c18013e4-0b99-44e3-a2b2-027ace68723a",
+     "Skirk Prospector"
+    ],
+    [
+     3,
+     "467ea3e3-7767-405a-9d1a-8fa5de696376",
+     "Gempalm Incinerator"
+    ],
+    [
+     3,
+     "d81285b7-a718-411a-8be3-ecc0cfe0bcb0",
+     "Goblin Sharpshooter"
+    ],
+    [
+     3,
+     "ddc7f59a-bbb1-4ba1-82c8-6813fd191940",
+     "Siege-Gang Commander"
+    ],
+    [
+     3,
+     "25fc3bc2-d852-4f52-9adb-c7e35c06f3af",
+     "Patriarch's Bidding"
+    ],
+    [
+     3,
+     "74316be1-041f-4a2e-a296-0b496f90ca25",
+     "Read the Runes"
+    ],
+    [
+     1,
+     "7aa31280-12c3-479d-a6dd-f1c669043083",
+     "Firebolt"
+    ],
+    [
+     1,
+     "e48891e3-30a2-4fc8-a858-cec33c6e4ab5",
+     "Lava Dart"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "018107d1-ebf7-4657-bc91-c8374af55cc5",
+     "Cabal Therapy"
+    ],
+    [
+     1,
+     "74316be1-041f-4a2e-a296-0b496f90ca25",
+     "Read the Runes"
+    ],
+    [
+     3,
+     "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
+     "Coffin Purge"
+    ],
+    [
+     2,
+     "cad19ad2-3ea9-43f5-bb5a-b0793402fab0",
+     "Flaring Pain"
+    ],
+    [
+     3,
+     "acdf9fb0-96eb-4520-bd4b-b6480c7c9b29",
+     "Smother"
+    ],
+    [
+     2,
+     "64418e1f-4fb1-4029-a31e-135b2d2c0ab9",
+     "Slay"
+    ],
+    [
+     1,
+     "dade5835-ccaf-45e3-b9a3-46017e0384b3",
+     "Ensnaring Bridge"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20030819151521/http://www.wizards.com:80/default.asp?x=sideboard/worlds03/sttopdecks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Tuomas Kotiranta",
+   "place": null,
+   "points": null,
+   "archetype": "Wake",
+   "format": "Standard",
+   "main": [
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "76f335d0-7f71-4b1a-b60d-73de954cbe2c",
+     "Skycloud Expanse"
+    ],
+    [
+     2,
+     "0a28dff0-2bd6-4105-b73a-b6c4735833fd",
+     "Sungrass Prairie"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
+    ],
+    [
+     4,
+     "d9a10971-f32b-4978-952d-fed0a5bc9e36",
+     "Krosan Verge"
+    ],
+    [
+     3,
+     "bdf80a55-b524-4d17-9be8-a0005403a0e7",
+     "Cunning Wish"
+    ],
+    [
+     4,
+     "b6d22228-a45e-4296-9ae2-1649e04b1c53",
+     "Moment's Peace"
+    ],
+    [
+     3,
+     "3fafb6b2-5cae-45b6-8550-3ff8daa02802",
+     "Compulsion"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     3,
+     "67a98359-6f02-4556-ad47-c01b643686d6",
+     "Decree of Justice"
+    ],
+    [
+     4,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     3,
+     "aa4ecefa-808e-4706-af16-4ea5af9743fc",
+     "Renewed Faith"
+    ],
+    [
+     2,
+     "318f7f70-e374-40ef-8afb-3389c10461d8",
+     "Syncopate"
+    ],
+    [
+     3,
+     "852657c0-18a4-4b28-b9ae-7728acdb5044",
+     "Mirari's Wake"
+    ],
+    [
+     4,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "4620bfa8-7198-44ae-a162-51a19ca0f555",
+     "Ray of Revelation"
+    ],
+    [
+     2,
+     "b7553f3f-5de1-409c-a184-e12e40f017ab",
+     "Chastise"
+    ],
+    [
+     1,
+     "837182db-1bf3-4a2c-bd01-1af9d9873561",
+     "Unsummon"
+    ],
+    [
+     3,
+     "2f6e9ab8-6951-4c5f-bcde-0e96e0fe87f2",
+     "Exalted Angel"
+    ],
+    [
+     1,
+     "3fafb6b2-5cae-45b6-8550-3ff8daa02802",
+     "Compulsion"
+    ],
+    [
+     2,
+     "df2738fe-9cd1-4347-8808-105fcfde1190",
+     "Circle of Protection: Red"
+    ],
+    [
+     1,
+     "aa4ecefa-808e-4706-af16-4ea5af9743fc",
+     "Renewed Faith"
+    ],
+    [
+     1,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     1,
+     "9196c8dc-bca6-4c35-949e-8c14a699a41d",
+     "Flash of Insight"
+    ],
+    [
+     1,
+     "e69252a6-8c27-4af9-8cbe-11eb416a6a46",
+     "Krosan Reclamation"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20030819151521/http://www.wizards.com:80/default.asp?x=sideboard/worlds03/sttopdecks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Tuomo Nieminen",
+   "place": null,
+   "points": null,
+   "archetype": "Wake",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "d9a10971-f32b-4978-952d-fed0a5bc9e36",
+     "Krosan Verge"
+    ],
+    [
+     3,
+     "0a28dff0-2bd6-4105-b73a-b6c4735833fd",
+     "Sungrass Prairie"
+    ],
+    [
+     4,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "c61fe162-2202-4e56-9ba0-393547f9875f",
+     "Mana Leak"
+    ],
+    [
+     4,
+     "3fafb6b2-5cae-45b6-8550-3ff8daa02802",
+     "Compulsion"
+    ],
+    [
+     3,
+     "579cbd92-797f-4cdf-91ed-fca7a523eae5",
+     "Deep Analysis"
+    ],
+    [
+     2,
+     "a3d287ec-1a39-4f91-acf1-7c1d2c00ed89",
+     "Concentrate"
+    ],
+    [
+     2,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     3,
+     "bdf80a55-b524-4d17-9be8-a0005403a0e7",
+     "Cunning Wish"
+    ],
+    [
+     3,
+     "852657c0-18a4-4b28-b9ae-7728acdb5044",
+     "Mirari's Wake"
+    ],
+    [
+     4,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     2,
+     "aa4ecefa-808e-4706-af16-4ea5af9743fc",
+     "Renewed Faith"
+    ],
+    [
+     4,
+     "b6d22228-a45e-4296-9ae2-1649e04b1c53",
+     "Moment's Peace"
+    ],
+    [
+     2,
+     "b5e9599f-9561-4e3f-9904-9a4dab98cabb",
+     "Star Compass"
+    ],
+    [
+     1,
+     "67a98359-6f02-4556-ad47-c01b643686d6",
+     "Decree of Justice"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "2f6e9ab8-6951-4c5f-bcde-0e96e0fe87f2",
+     "Exalted Angel"
+    ],
+    [
+     1,
+     "67a98359-6f02-4556-ad47-c01b643686d6",
+     "Decree of Justice"
+    ],
+    [
+     2,
+     "4620bfa8-7198-44ae-a162-51a19ca0f555",
+     "Ray of Revelation"
+    ],
+    [
+     1,
+     "aa4ecefa-808e-4706-af16-4ea5af9743fc",
+     "Renewed Faith"
+    ],
+    [
+     1,
+     "b302bce5-d7ad-46d8-9dbf-8159e8709b4f",
+     "Wing Shards"
+    ],
+    [
+     2,
+     "df2738fe-9cd1-4347-8808-105fcfde1190",
+     "Circle of Protection: Red"
+    ],
+    [
+     1,
+     "d3e1848a-c236-4352-a7be-b0b4699af968",
+     "Hunting Pack"
+    ],
+    [
+     1,
+     "e69252a6-8c27-4af9-8cbe-11eb416a6a46",
+     "Krosan Reclamation"
+    ],
+    [
+     1,
+     "b071bbaf-79fa-413b-807b-2cc86c8a8125",
+     "Circular Logic"
+    ],
+    [
+     1,
+     "b3b00911-ece7-4484-bc36-f211ce72b6cc",
+     "Stifle"
+    ],
+    [
+     1,
+     "74316be1-041f-4a2e-a296-0b496f90ca25",
+     "Read the Runes"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20030819151521/http://www.wizards.com:80/default.asp?x=sideboard/worlds03/sttopdecks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
   }
  ],
- "unresolved": [],
- "fuzzy": {}
+ "unresolved": [
+  "Isalnd"
+ ],
+ "fuzzy": {
+  "Islan": "Island"
+ }
 }

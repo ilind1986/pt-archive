@@ -23,8 +23,13 @@ def _cards(block):
             if _text(n) and not re.match(r"(?i)view|sample|download", _text(n))]
 
 
+RECORD = re.compile(r"[,(]?\s*\b\d{1,2}-\d{1,2}(?:-\d{1,2})?\)?\s*$|^\s*\d{1,2}-\d{1,2}(?:-\d{1,2})?\s")  # "Sylvain Lauriol, 6-0", "(5-0-1)"
+
+
 def _who(head):
     """'Luis Scott-Vargas, 30 points' -> (name, 30)."""
+    head = RECORD.sub("", head).rstrip(" -–:,")
+    head = re.sub(r"^\s*\d{1,2}-\d{1,2}(?:-\d{1,2})?[\s:,-]+", "", head)  # "6-0 Luis Scott-Vargas"
     m = re.search(r"[,(]\s*(\d+)\s*(?:pts|points?)\)?\s*$", head, re.I)
     pts = int(m.group(1)) if m else None
     name = head[:m.start()] if m else head
@@ -92,7 +97,13 @@ def table_decks(page):
     for blk, (a, b) in zip(parts[1:], heads):
         if not a:
             continue
-        name, arch = (b, a) if votes > 0 else (a, b)
+        # a heading that carries a win-loss record is the player, whatever the page's habit
+        if RECORD.search(a) and not RECORD.search(b):
+            name, arch = a, b
+        elif RECORD.search(b) and not RECORD.search(a):
+            name, arch = b, a
+        else:
+            name, arch = (b, a) if votes > 0 else (a, b)
         cells = [c for c in re.findall(r"(?is)<td\b([^>]*)>(.*?)</td>", blk) if _cell_cards(c[1])]
         if not cells:
             continue

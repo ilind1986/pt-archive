@@ -160,6 +160,7 @@ def wiki_standings(e):
 
 def clean_name(n):
     n = re.sub(r"\s*\[[^\]]*\]\s*", " ", html.unescape(re.sub(r"<[^>]+>", "", n))).replace("*", "").strip()
+    n = re.sub(r"(?<=\w)=(?=\w)", "-", n).strip("= ")  # source typos: "=Eric Froehlich", "Tzu=Ching Kuo"
     if "," in n:  # "Barclay, Brad"
         last, first = [x.strip() for x in n.split(",", 1)]
         n = f"{first} {last}"
