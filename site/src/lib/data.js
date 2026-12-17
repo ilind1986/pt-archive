@@ -47,13 +47,16 @@ export function loadPool(id) {
   poolCardsPromise ??= json('./data/pool-cards.json');
   if (!poolCache.has(id)) {
     poolCache.set(id, Promise.all([poolCardsPromise, json(`./data/pools/${encodeURIComponent(id)}.json`)]).then(([pc, pf]) =>
-      pf.parts.map((part) => ({
-        ...part,
-        cards: part.cards.map(([i, s, main = 0, side = 0, copies = 0]) => {
-          const [n, m, cmc, t, col, img] = pc[i];
-          return { key: i, n, m, cmc, t, col, img: imgUrl(img), set: part.sets[s], main, side, copies, played: main + side > 0 };
-        }),
-      }))
+      pf.parts.map((part) => {
+        const d2 = new Map((part.day2?.use ?? []).map(([r, ...u]) => [r, u]));
+        return {
+          ...part,
+          cards: part.cards.map(([i, s, main = 0, side = 0, copies = 0], r) => {
+            const [n, m, cmc, t, col, img] = pc[i];
+            return { key: i, n, m, cmc, t, col, img: imgUrl(img), set: part.sets[s], main, side, copies, played: main + side > 0, d2: d2.get(r) ?? null };
+          }),
+        };
+      })
     ));
   }
   return poolCache.get(id);

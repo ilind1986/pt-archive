@@ -115,11 +115,10 @@ def img_key(url):
 pool_cards_rev = {}
 
 
-def pool_part(spec, pool, pdecks, cards, pool_cards, rel):
-    """Every legal card in one format of one event, and how the Top 8 decks used it.
-    cards: [card index, set index, main decks, sideboard-only decks, main copies]; basic lands left out."""
+def deck_use(decks):
+    """oid -> [main decks, sideboard-only decks, main copies]"""
     use = {}
-    for d in pdecks:
+    for d in decks:
         main = {}
         for q, oid, _ in d["main"]:
             if oid:
@@ -128,6 +127,16 @@ def pool_part(spec, pool, pdecks, cards, pool_cards, rel):
             u = use.setdefault(oid, [0, 0, 0]); u[0] += 1; u[2] += q
         for oid in {oid for _, oid, _ in d["side"] if oid} - set(main):
             use.setdefault(oid, [0, 0, 0])[1] += 1
+    return use
+
+
+def pool_part(spec, pool, pdecks, cards, pool_cards, rel, d2decks=()):
+    """Every legal card in one format of one event, and how the Top 8 decks used it.
+    cards: [card index, set index, main decks, sideboard-only decks, main copies]; basic lands left out.
+    day2: the same counts over the event's published Day 2 lists in this format, as [row, main, side, copies]."""
+    use = deck_use(pdecks)
+    use2 = deck_use(d2decks)
+    d2rows = []
     sets = sorted(pool["sets"], key=lambda c: rel.get(c, {}).get("released") or "")
     rows, outside = [], []
     for oid in pool["legal"]:
@@ -139,12 +148,17 @@ def pool_part(spec, pool, pdecks, cards, pool_cards, rel):
             pool_cards_rev[pool_cards[oid]] = oid
         home = next((p[0] for p in c["printings"] if p[0] in pool["sets"]), sets[0])
         u = use.get(oid)
+        if oid in use2:
+            d2rows.append([len(rows)] + use2[oid])
         rows.append([pool_cards[oid], sets.index(home)] + (u if u else []))  # never-played cards: [card, set] only
     for oid in use:
         if oid not in pool["legal"] and not cards[oid]["type"].startswith("Basic Land"):
             outside.append(cards[oid]["name"])
-    return {"label": spec["label"], "type": spec["type"], "n_decks": len(pdecks),
-            "sets": sets, "cards": rows, "outside": sorted(outside)}
+    out = {"label": spec["label"], "type": spec["type"], "n_decks": len(pdecks),
+           "sets": sets, "cards": rows, "outside": sorted(outside)}
+    if d2decks:
+        out["day2"] = {"n": len(d2decks), "use": d2rows}
+    return out
 
 
 def main():
@@ -237,11 +251,14 @@ def main():
                    families=stats.get("families"))
         ev_index.append(rec)
         pool_parts = []
+        d2p = D("build", "day2", e["id"] + ".json")
+        d2all = json.load(open(d2p))["decks"] if os.path.exists(d2p) and not upcoming else []
         for k, (spec, pool) in enumerate(zip(specs.get(e["id"], []), pools)):
             if not pool:
                 continue
             pdecks = [d for d in decks if d["_part"] == k]
-            pool_parts.append(pool_part(spec, pool, pdecks, cards, pool_cards, sets))
+            d2decks = [d for d in d2all if (part_for({**d, "limited": False}, specs.get(e["id"], [])) or {}) is spec]
+            pool_parts.append(pool_part(spec, pool, pdecks, cards, pool_cards, sets, d2decks))
         for d in decks:
             del d["_part"]
         if pool_parts:

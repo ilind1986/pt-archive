@@ -1,10 +1,12 @@
 <script>
-  // The legal card pool of one event: one tile per card, lit when it reached a Top 8 deck.
+  // The legal card pool of one event: one tile per card, lit when it reached a deck. The decks counted are the
+  // Top 8's, or the published Day 2 field's: in the Day 2 view, and for a format the Top 8 didn't play.
   // Groups double as a breakdown: how much of each colour / type / set / mana value was played.
   import { loadPool } from '../lib/data.js';
   import { route, go, href } from '../lib/router.svelte.js';
   import { preview } from '../lib/preview.svelte.js';
   import CardName from './CardName.svelte';
+  import { isDay2 } from '../lib/scope.svelte.js';
   let { ix, ev } = $props();
 
   let parts = $state.raw(null), err = $state(null);
@@ -16,6 +18,18 @@
   const pi = $derived(Math.min(+(route.query.get('part') || 0), (parts?.length ?? 1) - 1));
   const by = $derived(route.query.get('by') || 'color');
   const part = $derived(parts?.[pi]);
+  const basis = $derived(!part ? null : part.day2 && (isDay2() || !part.n_decks) ? 'day2' : part.n_decks ? 'top8' : null);
+  const nDecks = $derived(basis === 'day2' ? part.day2.n : basis === 'top8' ? part.n_decks : 0);
+  const who = $derived(basis === 'day2' ? 'Day 2' : 'Top 8');
+  const pool = $derived(!part ? [] : basis !== 'day2' ? part.cards : part.cards.map((c) => {
+    const [main, side, copies] = c.d2 ?? [0, 0, 0];
+    return { ...c, main, side, copies, played: main + side > 0 };
+  }));
+  // why a format shows no decks: the playoff was another format, or its decks were never published
+  const why = $derived(!part || basis ? null
+    : ev.playoff && ev.playoff !== part.label ? `The Top ${ev.cut || 8} played ${ev.playoff}, and no ${part.label} decks from this event were published, so this shows the legal pool only.`
+    : part.type === 'limited' ? `${part.label} decks from this event weren't published, so this shows the legal pool only.`
+    : 'No decklists from this format have been recovered yet, so this shows the legal pool only.');
   function setQ(k, v) {
     const p = new URLSearchParams(route.query);
     p.set(k, v);
@@ -40,11 +54,11 @@
 
   const totals = $derived.by(() => {
     if (!part) return null;
-    const played = part.cards.filter((c) => c.played);
+    const played = pool.filter((c) => c.played);
     return {
-      legal: part.cards.length, played: played.length,
+      legal: pool.length, played: played.length,
       main: played.filter((c) => c.main).length,
-      copies: part.cards.reduce((n, c) => n + c.copies, 0),
+      copies: pool.reduce((n, c) => n + c.copies, 0),
     };
   });
 
@@ -54,7 +68,7 @@
   const groups = $derived.by(() => {
     if (!part) return [];
     const g = GROUPINGS[by] ?? GROUPINGS.color;
-    const m = Object.groupBy(part.cards, g.key);
+    const m = Object.groupBy(pool, g.key);
     const order = g.order ?? part.sets;
     return order.filter((k) => m[k]).map((k) => {
       const cs = m[k].toSorted((a, b) => band(a) - band(b) || a.n.localeCompare(b.n));
@@ -63,21 +77,21 @@
     });
   });
 
-  const ranked = $derived(part ? part.cards.filter((c) => c.played).toSorted((a, b) => b.main - a.main || b.copies - a.copies || b.side - a.side) : []);
+  const ranked = $derived(part ? pool.filter((c) => c.played).toSorted((a, b) => b.main - a.main || b.copies - a.copies || b.side - a.side) : []);
   let showAll = $state(false);
 
   // Find a card: matching tiles are ringed, the rest dim.
   let find = $state('');
   const needle = $derived(find.trim().toLowerCase());
   const hit = (c) => needle.length > 1 && c.n.toLowerCase().includes(needle);
-  const hits = $derived(part && needle.length > 1 ? part.cards.filter(hit) : []);
+  const hits = $derived(part && needle.length > 1 ? pool.filter(hit) : []);
 
   // Hover previews (pointer devices); tap/click pins a card in the detail panel (all devices).
   let pinned = $state.raw(null);
   const pct = (a, b) => (b ? Math.round((a / b) * 1000) / 10 : 0);
-  const usage = (c) => !part.n_decks ? 'No Top 8 decklists for this format'
-    : c.main ? `In ${c.main} of ${part.n_decks} Top 8 main decks (${pct(c.main, part.n_decks)}%) · ${c.copies} ${c.copies === 1 ? 'copy' : 'copies'}${c.side ? ` · +${c.side} sideboard` : ''}`
-    : c.side ? `Sideboard only, in ${c.side} of ${part.n_decks} decks` : 'Legal, but not in any Top 8 deck';
+  const usage = (c) => !nDecks ? 'Legal at this event'
+    : c.main ? `In ${c.main} of ${nDecks} ${who} main decks (${pct(c.main, nDecks)}%) · ${c.copies} ${c.copies === 1 ? 'copy' : 'copies'}${c.side ? ` · +${c.side} sideboard` : ''}`
+    : c.side ? `Sideboard only, in ${c.side} of ${nDecks} ${who} decks` : `Legal, but not in any ${who} deck`;
   const cardAt = (el) => {
     const t = el.closest?.('[data-g]');
     return t ? groups[+t.dataset.g]?.cards[+t.dataset.i] : null;
@@ -102,7 +116,7 @@
     const k = colorKey(c);
     return k === 'M' ? '#c9a54a' : k === 'L' ? '#9b8560' : k === 'W' ? '#c8b46a' : `var(--${k})`;
   };
-  const strength = (c) => (part.n_decks ? 0.4 + 0.6 * Math.min(1, (c.main || c.side * 0.5) / part.n_decks) : 1);
+  const strength = (c) => (nDecks ? 0.4 + 0.6 * Math.min(1, (c.main || c.side * 0.5) / nDecks) : 1);
 </script>
 
 {#if err}<p>Couldn't load this pool ({err}).</p>
@@ -116,15 +130,17 @@
     </div>
   {/if}
 
-  <dl class="figures">
+  <dl class="figures" style:--n={basis ? 4 : 2}>
     <div><dt>{totals.legal.toLocaleString()}</dt><dd>cards legal<span class="small muted">basic lands not counted</span></dd></div>
-    <div><dt>{totals.played}</dt><dd>reached a Top 8 deck<span class="small muted">{pct(totals.played, totals.legal)}% of the pool</span></dd></div>
-    <div><dt>{totals.main}</dt><dd>in a main deck<span class="small muted">{pct(totals.main, totals.legal)}% of the pool</span></dd></div>
-    <div><dt>{part.n_decks}</dt><dd>Top 8 decklists<span class="small muted">{part.type === 'limited' ? 'limited decks' : 'constructed decks'} in this format</span></dd></div>
+    {#if basis}
+      <div><dt>{totals.played}</dt><dd>{basis === 'day2' ? 'played on Day 2' : 'reached a Top 8 deck'}<span class="small muted">{pct(totals.played, totals.legal)}% of the pool</span></dd></div>
+      <div><dt>{totals.main}</dt><dd>in a main deck<span class="small muted">{pct(totals.main, totals.legal)}% of the pool</span></dd></div>
+      <div><dt>{nDecks}</dt><dd>{who} decklists<span class="small muted">{basis === 'day2' ? 'published, in this format' : 'in this format'}</span></dd></div>
+    {:else}
+      <div><dt>{part.sets.length}</dt><dd>{part.sets.length === 1 ? 'set' : 'sets'}<span class="small muted">{part.sets.map((c) => setName[c] ?? c.toUpperCase()).join(', ')}</span></dd></div>
+    {/if}
   </dl>
-  {#if !part.n_decks}
-    <p class="note">No Top 8 decklists from this format have been recovered yet, so this shows the legal pool only.</p>
-  {/if}
+  {#if why}<p class="note">{why}</p>{/if}
   {#if part.outside.length}
     <p class="note small">Played but outside the computed pool: {part.outside.join(', ')}. See the source notes for why.</p>
   {/if}
@@ -153,11 +169,11 @@
     </div>
   {/if}
 
-  <div class="legend small muted">
-    <span><i class="tile" style:background="var(--ink)"></i> in Top 8 main decks (stronger = more decks)</span>
+  {#if basis}<div class="legend small muted">
+    <span><i class="tile" style:background="var(--ink)"></i> in {who} main decks (stronger = more decks)</span>
     <span><i class="tile side" style:--c="var(--ink)"></i> sideboard only</span>
     <span><i class="tile"></i> legal, never played</span>
-  </div>
+  </div>{/if}
 
   <div class="stage">
     <div class="field" class:finding={needle.length > 1} onmouseover={over} onmouseleave={out} onclick={pick} role="presentation">
@@ -165,10 +181,10 @@
         <section class="group">
           <header>
             <h3>{g.name}</h3>
-            <span class="stat"><b>{g.played}</b> of {g.cards.length} played · {pct(g.played, g.cards.length)}%</span>
-            {#if totals.copies}<span class="stat muted">{pct(g.copies, totals.copies)}% of Top 8 main-deck cards</span>{/if}
+            {#if basis}<span class="stat"><b>{g.played}</b> of {g.cards.length} played · {pct(g.played, g.cards.length)}%</span>{:else}<span class="stat">{g.cards.length} cards</span>{/if}
+            {#if totals.copies}<span class="stat muted">{pct(g.copies, totals.copies)}% of {who} main-deck cards</span>{/if}
           </header>
-          <div class="meter" aria-hidden="true"><span style:width="{pct(g.played, g.cards.length)}%"></span></div>
+          <div class="meter" aria-hidden="true" class:off={!basis}><span style:width="{pct(g.played, g.cards.length)}%"></span></div>
           <div class="tiles">
             {#each g.cards as c, i (c.key)}
               <i class="tile" class:on={c.main} class:side={!c.main && c.side} class:hit={hit(c)} class:pin={pinned === c}
@@ -188,7 +204,7 @@
           <p class="small muted">{pinned.t} · {setName[pinned.set] ?? pinned.set}</p>
           <p class="small">{usage(pinned)}</p>
           {#if ix.oidByName[pinned.n]}
-            <a class="small" href={href('card/' + ix.oidByName[pinned.n])}>Every Top 8 appearance →</a>
+            <a class="small" href={href('card/' + ix.oidByName[pinned.n])}>Every appearance →</a>
           {:else}
             <a class="small" href="https://scryfall.com/search?q=!%22{encodeURIComponent(pinned.n)}%22" rel="noopener" target="_blank">View on Scryfall ↗</a>
           {/if}
@@ -202,15 +218,15 @@
   {#if ranked.length}
     <section class="panel ranked">
       <h2>Cards that made it</h2>
-      <p class="small muted">{ranked.length} of {totals.legal.toLocaleString()} legal cards, by share of the {part.n_decks} Top 8 decks that played them in the main deck.</p>
+      <p class="small muted">{ranked.length} of {totals.legal.toLocaleString()} legal cards, by share of the {nDecks} {who} decks that played them in the main deck.</p>
       <div class="scroll">
         <table>
-          <thead><tr><th>Card</th><th class="w">Top 8 main decks</th><th>Copies</th><th>Sideboard</th><th class="hide-sm">Set</th></tr></thead>
+          <thead><tr><th>Card</th><th class="w">{who} main decks</th><th>Copies</th><th>Sideboard</th><th class="hide-sm">Set</th></tr></thead>
           <tbody>
             {#each showAll ? ranked : ranked.slice(0, 25) as c (c.key)}
               <tr>
                 <td><CardName {ix} oid={ix.oidByName[c.n] ?? null} name={c.n} /></td>
-                <td class="w"><span class="pbar"><span style:width="{pct(c.main, part.n_decks)}%"></span></span>{c.main ? `${pct(c.main, part.n_decks)}%` : '—'}</td>
+                <td class="w"><span class="pbar"><span style:width="{pct(c.main, nDecks)}%"></span></span>{c.main ? `${pct(c.main, nDecks)}%` : '—'}</td>
                 <td>{c.copies || '—'}</td>
                 <td>{c.side || '—'}</td>
                 <td class="hide-sm muted small">{setName[c.set] ?? c.set}</td>
@@ -227,8 +243,9 @@
 {/if}
 
 <style>
+  .meter.off { display: none; }
   .parts { flex-wrap: wrap; margin-bottom: 16px; }
-  .figures { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin: 0 0 12px; background: var(--line); border-radius: var(--radius); overflow: hidden; }
+  .figures { display: grid; grid-template-columns: repeat(var(--n, 4), 1fr); gap: 1px; margin: 0 0 12px; background: var(--line); border-radius: var(--radius); overflow: hidden; }
   @media (max-width: 700px) { .figures { grid-template-columns: 1fr 1fr; } }
   .figures div { background: var(--panel); padding: 16px 18px; }
   dt { font-size: 34px; font-weight: 700; line-height: 1; }
