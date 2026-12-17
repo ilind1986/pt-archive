@@ -1,7 +1,7 @@
 {
  "event_id": "2019-mythic-championship-vii",
  "coverage": {
-  "source": "MTGTop8",
+  "source": "MTGTop8 + MTGTop8",
   "event_page": "https://magic.gg/events/mythic-championship-vii",
   "articles": [
    "https://mtgtop8.com/event?e=23942"
@@ -12,7 +12,7 @@
   "cut_known": false,
   "day2_players": null,
   "partial": true,
-  "rule": "Day 2 players whose lists survive: the official pages were taken down, so these are the ones MTGTop8 transcribed"
+  "rule": "Day 2 players whose lists survive: the archived official pages are cut short, so these are the ones MTGTop8 transcribed plus those on archived Wizards pages"
  },
  "decks": [
   {

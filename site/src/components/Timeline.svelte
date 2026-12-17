@@ -39,7 +39,7 @@
     {#each years as y (y)}
       {@const evs = byYear[y] ?? []}
       {@const covered = evs.some((e) => e.covered)}
-      <button data-y={y} class="year" class:on={y === selected} class:covered style:--n={evs.length} onclick={() => go('year/' + y)}
+      <button data-y={y} class="year" class:on={y === selected} class:covered class:dense={evs.length > 7} style:--n={evs.length} onclick={() => go('year/' + y)}
         onmouseenter={(e) => show(y, e.currentTarget)} onmouseleave={hide}
         onfocus={(e) => show(y, e.currentTarget)} onblur={hide}
         aria-current={y === selected ? 'true' : undefined} aria-label="{y}: {evs.length} events">
@@ -81,7 +81,7 @@
   }
   .strip::-webkit-scrollbar { display: none; }
   .year {
-    flex: none; width: max(64px, calc(var(--n, 0) * 6px + 18px)); scroll-snap-align: center; background: none; border: 0; padding: 0;
+    flex: none; width: max(64px, calc(var(--n, 0) * 5px + 44px)); scroll-snap-align: center; background: none; border: 0; padding: 0;
     display: grid; justify-items: center; gap: 6px; color: var(--muted); position: relative;
     border-left: 1px solid var(--line);
   }
@@ -89,6 +89,8 @@
   .ticks i { width: 3px; height: 14px; background: var(--line); border-radius: 2px; transition: background .15s, height .15s; }
   .ticks i.has { background: var(--muted); height: 20px; }
   .ticks i.worlds { height: 26px; }
+  /* a crowded year (2020 had 12 events): thinner ticks, and at least 22px of air on each side */
+  .year.dense .ticks i { width: 2px; }
   .label { font-size: 13px; font-weight: 500; }
   .year.covered .label { color: var(--ink); }
   .year:hover .ticks i { background: var(--ink); }

@@ -11956,8 +11956,8 @@
    "main": [
     [
      3,
-     null,
-     "Centaur"
+     "5cf92fd4-7c0b-4d8e-92f1-53dc2e0476fc",
+     "Centaur Garden"
     ],
     [
      7,
@@ -12059,7 +12059,7 @@
    ],
    "source_url": "https://web.archive.org/web/20020606033134/http://www.wizards.com:80/default.asp?x=sideboard/ptosa02/decks1",
    "source": "Wizards coverage (archived)",
-   "fidelity": "partial"
+   "fidelity": "complete"
   },
   {
    "player": "Hans Joachim Hoh",
@@ -13156,8 +13156,8 @@
     ],
     [
      1,
-     null,
-     "Rancid Hunger"
+     "c1972a20-5308-4ee4-b234-751b805d30e4",
+     "Rancid Earth"
     ]
    ],
    "side": [
@@ -13194,7 +13194,7 @@
    ],
    "source_url": "https://web.archive.org/web/20020808100445/http://www.wizards.com:80/default.asp?x=sideboard/ptosa02/decks2",
    "source": "Wizards coverage (archived)",
-   "fidelity": "partial"
+   "fidelity": "complete"
   },
   {
    "player": "James Thompson",
@@ -31590,10 +31590,7 @@
    "fidelity": "partial"
   }
  ],
- "unresolved": [
-  "Centaur",
-  "Rancid Hunger"
- ],
+ "unresolved": [],
  "fuzzy": {
   "Steam Claw": "Steamclaw",
   "Shamblind Swarm": "Shambling Swarm",

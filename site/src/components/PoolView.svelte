@@ -1,4 +1,6 @@
 <script>
+  import { Sort } from '../lib/sort.svelte.js';
+  import SortTh from './SortTh.svelte';
   // The legal card pool of one event: one tile per card, lit when it reached a deck. The decks counted are the
   // Top 8's, or the published Day 2 field's: in the Day 2 view, and for a format the Top 8 didn't play.
   // Groups double as a breakdown: how much of each colour / type / set / mana value was played.
@@ -77,6 +79,9 @@
     });
   });
 
+  const rs = new Sort();
+  const rankedSorted = $derived(rs.apply(ranked, { n: (c) => c.n, main: (c) => c.main || null, copies: (c) => c.copies || null,
+    side: (c) => c.side || null, set: (c) => setName[c.set] ?? c.set }));
   const ranked = $derived(part ? pool.filter((c) => c.played).toSorted((a, b) => b.main - a.main || b.copies - a.copies || b.side - a.side) : []);
   let showAll = $state(false);
 
@@ -221,9 +226,9 @@
       <p class="small muted">{ranked.length} of {totals.legal.toLocaleString()} legal cards, by share of the {nDecks} {who} decks that played them in the main deck.</p>
       <div class="scroll">
         <table>
-          <thead><tr><th>Card</th><th class="w">{who} main decks</th><th>Copies</th><th>Sideboard</th><th class="hide-sm">Set</th></tr></thead>
+          <thead><tr><SortTh s={rs} k="n" label="Card" /><SortTh s={rs} k="main" label="{who} main decks" cls="w" /><SortTh s={rs} k="copies" label="Copies" /><SortTh s={rs} k="side" label="Sideboard" /><SortTh s={rs} k="set" label="Set" cls="hide-sm" /></tr></thead>
           <tbody>
-            {#each showAll ? ranked : ranked.slice(0, 25) as c (c.key)}
+            {#each showAll ? rankedSorted : rankedSorted.slice(0, 25) as c (c.key)}
               <tr>
                 <td><CardName {ix} oid={ix.oidByName[c.n] ?? null} name={c.n} /></td>
                 <td class="w"><span class="pbar"><span style:width="{pct(c.main, nDecks)}%"></span></span>{c.main ? `${pct(c.main, nDecks)}%` : '—'}</td>

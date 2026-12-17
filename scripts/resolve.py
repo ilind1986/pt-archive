@@ -62,3 +62,27 @@ class Resolver:
 
     def name(self, oid):
         return self.cards[oid]["name"]
+
+
+_FIXES = None
+
+
+def fix_rows(event_id, player, rows, resolve, before=None):
+    """Apply data/deck_fixes.json to one list's rows ([qty, oid, name]): per-deck corrections a global alias can't make."""
+    global _FIXES
+    if _FIXES is None:
+        fp = os.path.join(ROOT, "data", "deck_fixes.json")
+        _FIXES = json.load(open(fp))["fixes"] if os.path.exists(fp) else []
+    out = rows
+    for f in _FIXES:
+        if f["event"] != event_id or norm(f["player"]) != norm(player):
+            continue
+        out = []
+        for q, oid, name in rows:
+            to = f["replace"].get(name)
+            if to and (f.get("qty") is None or f["qty"] == q):
+                oid = resolve.by.get(norm(to))
+                name = to
+            out.append([q, oid, name])
+        rows = out
+    return out

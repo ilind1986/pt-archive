@@ -1,25 +1,175 @@
 {
  "event_id": "2020-players-tour-americas-series-1",
  "coverage": {
-  "source": "Wizards coverage (archived)",
+  "source": "Wizards coverage (archived) + MTGTop8",
   "event_page": "https://web.archive.org/web/20201027185022/https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-1",
   "articles": [
    "https://web.archive.org/web/20201027185022/https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-1",
    "https://web.archive.org/web/20201027185925/https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-2",
    "https://web.archive.org/web/20201027174248/https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-3",
    "https://web.archive.org/web/20201027181010/https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-4",
-   "https://web.archive.org/web/20201027182729/https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-5"
+   "https://web.archive.org/web/20201027182729/https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-5",
+   "https://mtgtop8.com/event?e=24594"
   ],
   "standings": null,
-  "published": 65,
+  "published": 78,
   "cut_round": null,
   "cut_known": false,
   "day2_players": null,
-  "rule": "the whole field A-Z; the archived copies of these pages stop after the first 13 or so decks each, so most lists are lost",
-  "covers": "the whole field A-Z; the archived copies of these pages stop after the first 13 or so decks each, so most lists are lost",
+  "rule": "the whole field A-Z; the archived copies of these pages stop at 1 MB, about 13 lists each, so most lists are lost (MTGTop8 kept a few more)",
+  "covers": "the whole field A-Z; the archived copies of these pages stop at 1 MB, about 13 lists each, so most lists are lost (MTGTop8 kept a few more)",
   "partial": true
  },
  "decks": [
+  {
+   "player": "Abe Corrigan",
+   "place": null,
+   "points": null,
+   "archetype": "Dimir Inverter",
+   "format": "Pioneer",
+   "main": [
+    [
+     4,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     4,
+     "941350ba-30e2-4549-865f-ca1bd7626782",
+     "Inverter of Truth"
+    ],
+    [
+     3,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     3,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     1,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     2,
+     "41960d32-ddb5-42be-94b2-3a2e77ca148d",
+     "Omen of the Sea"
+    ],
+    [
+     2,
+     "d473b507-8c33-4118-bc10-b0a268776074",
+     "Choked Estuary"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "32b03b48-06da-4a74-a7ac-e5ae39a4f428",
+     "Fetid Pools"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     1,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "b6f52260-9ad5-4024-acf9-d77f3c08c872",
+     "Ashiok, Nightmare Weaver"
+    ],
+    [
+     2,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     2,
+     "fd50d76c-7654-47b9-a5b6-d075874e4357",
+     "Damping Sphere"
+    ],
+    [
+     2,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     3,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=24594&d=372013",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
   {
    "player": "Adam Snook",
    "place": null,
@@ -223,6 +373,180 @@
    "source_url": "https://web.archive.org/web/20201027182729/https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-5",
    "source": "Wizards coverage (archived)",
    "fidelity": "partial"
+  },
+  {
+   "player": "Allen Wu",
+   "place": null,
+   "points": null,
+   "archetype": "Lotus Breach",
+   "format": "Pioneer",
+   "main": [
+    [
+     1,
+     "51acd176-e84d-42c2-acb2-cceeb28a9fec",
+     "Blink of an Eye"
+    ],
+    [
+     1,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     3,
+     "27e0948b-9916-473b-8d8c-a51bdfbc7457",
+     "Underworld Breach"
+    ],
+    [
+     4,
+     "02b5acf3-47cb-4d39-9307-e02656f1879b",
+     "Strategic Planning"
+    ],
+    [
+     4,
+     "ee24bf27-484d-4e1c-998e-6a74e3d3f6c4",
+     "Sylvan Scrying"
+    ],
+    [
+     4,
+     "a50737d7-dd2d-40da-817c-f913f76b5011",
+     "Hidden Strings"
+    ],
+    [
+     4,
+     "55fe5ec3-1c81-4e9d-9e4c-f68ce6d7c2de",
+     "Pore Over the Pages"
+    ],
+    [
+     1,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     2,
+     "ead4c01a-e2ae-49c9-95d9-651d81005907",
+     "Satyr Wayfinder"
+    ],
+    [
+     4,
+     "d18a0815-59d3-4667-b52b-9acda741215e",
+     "Arboreal Grazer"
+    ],
+    [
+     4,
+     "c0abbed2-d213-47ef-8d6c-4a21efb9a55f",
+     "Fae of Wishes // Granted"
+    ],
+    [
+     4,
+     "699fc7cf-1ad3-4c32-b3e4-49f9a2da4b26",
+     "Vizier of Tumbling Sands"
+    ],
+    [
+     1,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     4,
+     "134d5b82-7940-4b33-a922-7f9d1f403e50",
+     "Lotus Field"
+    ],
+    [
+     4,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     4,
+     "b01e698b-608a-4fc7-8073-b01d044743ec",
+     "Thespian's Stage"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "128e0bd1-ed1d-4f53-8dae-83ee95f6fa2a",
+     "Unravel the Aether"
+    ],
+    [
+     1,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     1,
+     "446a9d7e-9c1a-4e83-8342-2ed5acae2eed",
+     "Tome Scour"
+    ],
+    [
+     1,
+     "5f089ac6-9e92-4ec2-bf46-a0b08d1e2979",
+     "Thought Distortion"
+    ],
+    [
+     1,
+     "33666a98-812f-4892-9f8d-33e0cbecc340",
+     "Niv-Mizzet, Parun"
+    ],
+    [
+     2,
+     "f500f4cc-d5ee-4995-b7b5-96a5f63dfb47",
+     "Natural State"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     1,
+     "b9ea0d4c-cd71-4817-8213-96899e1a14bb",
+     "Hour of Devastation"
+    ],
+    [
+     1,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     1,
+     "8b46b50c-f824-4c4e-86de-38065c6f9a64",
+     "Alpine Moon"
+    ],
+    [
+     1,
+     "27e0948b-9916-473b-8d8c-a51bdfbc7457",
+     "Underworld Breach"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=24594&d=372005",
+   "source": "MTGTop8",
+   "fidelity": "complete"
   },
   {
    "player": "Andrew Baeckstrom",
@@ -1033,6 +1357,190 @@
    "source_url": "https://web.archive.org/web/20201027185022/https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-1",
    "source": "Wizards coverage (archived)",
    "fidelity": "partial"
+  },
+  {
+   "player": "Austin Bursavich",
+   "place": null,
+   "points": null,
+   "archetype": "UW Control",
+   "format": "Pioneer",
+   "main": [
+    [
+     1,
+     "c8909015-ea49-47cb-8d37-653904f965bb",
+     "Seal Away"
+    ],
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     1,
+     "faf296b0-59e5-4ec9-9912-e5e21c0ce9f5",
+     "Elspeth, Sun's Nemesis"
+    ],
+    [
+     1,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "132ca99a-a3c7-4ed6-b4d0-0edcd7140ca2",
+     "Absorb"
+    ],
+    [
+     3,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     3,
+     "973fd4d4-9255-4825-85b7-503606c4e932",
+     "Sinister Sabotage"
+    ],
+    [
+     3,
+     "f2f165b6-ef0a-42ad-9352-ba68be8248b0",
+     "Teferi, Hero of Dominaria"
+    ],
+    [
+     3,
+     "3a42558c-7432-4c05-9599-95343eb09be1",
+     "Censor"
+    ],
+    [
+     3,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     4,
+     "0230de18-8d15-4cfa-9d42-7ccddd9f9570",
+     "Supreme Verdict"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "e7592863-4aee-47b3-9abf-4b863ab0b6ec",
+     "Azorius Charm"
+    ],
+    [
+     1,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "f825c98f-a327-440b-8c0d-ebe02e23bfb7",
+     "Field of Ruin"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     3,
+     "f8f4fc60-725d-46d8-8e8f-e68e00d20589",
+     "Castle Ardenvale"
+    ],
+    [
+     3,
+     "406eabe2-df62-49e2-bb39-c0227509d875",
+     "Irrigated Farmland"
+    ],
+    [
+     4,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "0a0b376d-7824-4ba5-8bc9-bc0be12800c5",
+     "Detention Sphere"
+    ],
+    [
+     2,
+     "fd50d76c-7654-47b9-a5b6-d075874e4357",
+     "Damping Sphere"
+    ],
+    [
+     1,
+     "93723b12-db34-4047-885e-8606415b1553",
+     "Ashiok, Dream Render"
+    ],
+    [
+     3,
+     "661b2159-4040-4a44-b182-46085416ebd9",
+     "Dream Trawler"
+    ],
+    [
+     1,
+     "c8909015-ea49-47cb-8d37-653904f965bb",
+     "Seal Away"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     1,
+     "faf296b0-59e5-4ec9-9912-e5e21c0ce9f5",
+     "Elspeth, Sun's Nemesis"
+    ],
+    [
+     1,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=24594&d=372004",
+   "source": "MTGTop8",
+   "fidelity": "complete"
   },
   {
    "player": "Ben Stark",
@@ -2515,6 +3023,180 @@
    "fidelity": "partial"
   },
   {
+   "player": "Corey Burkhart",
+   "place": null,
+   "points": null,
+   "archetype": "Dimir Inverter",
+   "format": "Pioneer",
+   "main": [
+    [
+     1,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ],
+    [
+     1,
+     "41960d32-ddb5-42be-94b2-3a2e77ca148d",
+     "Omen of the Sea"
+    ],
+    [
+     2,
+     "0f264e5b-264e-4e97-9a8d-8ae1d6a286ce",
+     "Drown in the Loch"
+    ],
+    [
+     2,
+     "3a42558c-7432-4c05-9599-95343eb09be1",
+     "Censor"
+    ],
+    [
+     2,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ],
+    [
+     3,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     4,
+     "941350ba-30e2-4549-865f-ca1bd7626782",
+     "Inverter of Truth"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     1,
+     "c17d799f-adc9-4c41-87cf-b243b5ea3be1",
+     "Ipnu Rivulet"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "d473b507-8c33-4118-bc10-b0a268776074",
+     "Choked Estuary"
+    ],
+    [
+     2,
+     "32b03b48-06da-4a74-a7ac-e5ae39a4f428",
+     "Fetid Pools"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "5632c2df-71e6-41b7-b8f5-c683812cc0e2",
+     "Pack Rat"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     1,
+     "ef1a83f2-6707-41a2-b5ed-861c8e45ae07",
+     "Languish"
+    ],
+    [
+     1,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     1,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     2,
+     "fd50d76c-7654-47b9-a5b6-d075874e4357",
+     "Damping Sphere"
+    ],
+    [
+     1,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     1,
+     "7b0d9139-b3ad-4065-9b55-aeeda8950bee",
+     "Witch's Vengeance"
+    ],
+    [
+     1,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=24594&d=372000",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
    "player": "Daniel Espinoza",
    "place": null,
    "points": null,
@@ -3869,6 +4551,384 @@
    "source_url": "https://web.archive.org/web/20201027185022/https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-1",
    "source": "Wizards coverage (archived)",
    "fidelity": "partial"
+  },
+  {
+   "player": "Jacob Nagro",
+   "place": null,
+   "points": null,
+   "archetype": "Lotus Breach",
+   "format": "Pioneer",
+   "main": [
+    [
+     4,
+     "d18a0815-59d3-4667-b52b-9acda741215e",
+     "Arboreal Grazer"
+    ],
+    [
+     4,
+     "c0abbed2-d213-47ef-8d6c-4a21efb9a55f",
+     "Fae of Wishes // Granted"
+    ],
+    [
+     2,
+     "ead4c01a-e2ae-49c9-95d9-651d81005907",
+     "Satyr Wayfinder"
+    ],
+    [
+     1,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     4,
+     "699fc7cf-1ad3-4c32-b3e4-49f9a2da4b26",
+     "Vizier of Tumbling Sands"
+    ],
+    [
+     4,
+     "a50737d7-dd2d-40da-817c-f913f76b5011",
+     "Hidden Strings"
+    ],
+    [
+     4,
+     "55fe5ec3-1c81-4e9d-9e4c-f68ce6d7c2de",
+     "Pore Over the Pages"
+    ],
+    [
+     4,
+     "02b5acf3-47cb-4d39-9307-e02656f1879b",
+     "Strategic Planning"
+    ],
+    [
+     4,
+     "ee24bf27-484d-4e1c-998e-6a74e3d3f6c4",
+     "Sylvan Scrying"
+    ],
+    [
+     1,
+     "51acd176-e84d-42c2-acb2-cceeb28a9fec",
+     "Blink of an Eye"
+    ],
+    [
+     1,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     3,
+     "27e0948b-9916-473b-8d8c-a51bdfbc7457",
+     "Underworld Breach"
+    ],
+    [
+     1,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     2,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "134d5b82-7940-4b33-a922-7f9d1f403e50",
+     "Lotus Field"
+    ],
+    [
+     4,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     4,
+     "b01e698b-608a-4fc7-8073-b01d044743ec",
+     "Thespian's Stage"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "27e0948b-9916-473b-8d8c-a51bdfbc7457",
+     "Underworld Breach"
+    ],
+    [
+     1,
+     "8b46b50c-f824-4c4e-86de-38065c6f9a64",
+     "Alpine Moon"
+    ],
+    [
+     1,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     1,
+     "b9ea0d4c-cd71-4817-8213-96899e1a14bb",
+     "Hour of Devastation"
+    ],
+    [
+     1,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "f500f4cc-d5ee-4995-b7b5-96a5f63dfb47",
+     "Natural State"
+    ],
+    [
+     1,
+     "33666a98-812f-4892-9f8d-33e0cbecc340",
+     "Niv-Mizzet, Parun"
+    ],
+    [
+     1,
+     "5f089ac6-9e92-4ec2-bf46-a0b08d1e2979",
+     "Thought Distortion"
+    ],
+    [
+     1,
+     "446a9d7e-9c1a-4e83-8342-2ed5acae2eed",
+     "Tome Scour"
+    ],
+    [
+     1,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     2,
+     "128e0bd1-ed1d-4f53-8dae-83ee95f6fa2a",
+     "Unravel the Aether"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=24594&d=372008",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jacob Wilson",
+   "place": null,
+   "points": null,
+   "archetype": "Sultai Delirium",
+   "format": "Pioneer",
+   "main": [
+    [
+     1,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     1,
+     "a89ebf63-63c9-42cd-98b4-ec852cd9b0a8",
+     "Grisly Salvage"
+    ],
+    [
+     1,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     2,
+     "1c747fe2-289e-492a-a846-aa77707e2dc3",
+     "Abrupt Decay"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "c9dd2bf5-32e0-47f7-9a49-501c262d745b",
+     "Traverse the Ulvenwald"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     1,
+     "419b5b4f-cac7-44bf-b1e2-655b5a5d37b1",
+     "Brain Maggot"
+    ],
+    [
+     1,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     1,
+     "6f4861f4-1b3b-4dbc-b55b-196075d0a693",
+     "Ishkanah, Grafwidow"
+    ],
+    [
+     1,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     1,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "4b515bb0-f275-4400-8032-3173b799ab40",
+     "Walking Ballista"
+    ],
+    [
+     2,
+     "46779609-4fa7-4fd2-b5b4-7d4d749339e6",
+     "Courser of Kruphix"
+    ],
+    [
+     2,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     2,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     4,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     4,
+     "ead4c01a-e2ae-49c9-95d9-651d81005907",
+     "Satyr Wayfinder"
+    ],
+    [
+     1,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "c17d799f-adc9-4c41-87cf-b243b5ea3be1",
+     "Ipnu Rivulet"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "66fa2326-1b5d-41fb-b919-83bf9f383577",
+     "Blooming Marsh"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
+    ],
+    [
+     1,
+     "c5c2d209-e3ef-4b0d-85f5-e7402dcf09eb",
+     "Hostage Taker"
+    ],
+    [
+     1,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     1,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     1,
+     "032ec6e2-6cc3-4a97-9cc7-3233f5e11904",
+     "Reclamation Sage"
+    ],
+    [
+     3,
+     "1206b672-e075-45ba-97d4-7c3012be062d",
+     "Unmoored Ego"
+    ],
+    [
+     2,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=24594&d=372006",
+   "source": "MTGTop8",
+   "fidelity": "complete"
   },
   {
    "player": "Jake Lamb",
@@ -6490,6 +7550,180 @@
    "fidelity": "partial"
   },
   {
+   "player": "Luis Scott-Vargas",
+   "place": null,
+   "points": null,
+   "archetype": "Lotus Breach",
+   "format": "Pioneer",
+   "main": [
+    [
+     4,
+     "d18a0815-59d3-4667-b52b-9acda741215e",
+     "Arboreal Grazer"
+    ],
+    [
+     4,
+     "c0abbed2-d213-47ef-8d6c-4a21efb9a55f",
+     "Fae of Wishes // Granted"
+    ],
+    [
+     2,
+     "ead4c01a-e2ae-49c9-95d9-651d81005907",
+     "Satyr Wayfinder"
+    ],
+    [
+     4,
+     "699fc7cf-1ad3-4c32-b3e4-49f9a2da4b26",
+     "Vizier of Tumbling Sands"
+    ],
+    [
+     4,
+     "a50737d7-dd2d-40da-817c-f913f76b5011",
+     "Hidden Strings"
+    ],
+    [
+     4,
+     "55fe5ec3-1c81-4e9d-9e4c-f68ce6d7c2de",
+     "Pore Over the Pages"
+    ],
+    [
+     4,
+     "02b5acf3-47cb-4d39-9307-e02656f1879b",
+     "Strategic Planning"
+    ],
+    [
+     4,
+     "ee24bf27-484d-4e1c-998e-6a74e3d3f6c4",
+     "Sylvan Scrying"
+    ],
+    [
+     1,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     1,
+     "af6f771f-5154-4fb3-8ed4-768d71eea568",
+     "Expansion // Explosion"
+    ],
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     3,
+     "27e0948b-9916-473b-8d8c-a51bdfbc7457",
+     "Underworld Breach"
+    ],
+    [
+     1,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     2,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "134d5b82-7940-4b33-a922-7f9d1f403e50",
+     "Lotus Field"
+    ],
+    [
+     1,
+     "db8d8643-3d0b-4f20-bf53-f4cd26a0e8df",
+     "Sheltered Thicket"
+    ],
+    [
+     4,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     4,
+     "b01e698b-608a-4fc7-8073-b01d044743ec",
+     "Thespian's Stage"
+    ],
+    [
+     3,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "27e0948b-9916-473b-8d8c-a51bdfbc7457",
+     "Underworld Breach"
+    ],
+    [
+     2,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     1,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     1,
+     "532f3f03-37af-46b6-bafb-031e9a3df056",
+     "Lost Legacy"
+    ],
+    [
+     2,
+     "f500f4cc-d5ee-4995-b7b5-96a5f63dfb47",
+     "Natural State"
+    ],
+    [
+     2,
+     "0230de18-8d15-4cfa-9d42-7ccddd9f9570",
+     "Supreme Verdict"
+    ],
+    [
+     1,
+     "5f089ac6-9e92-4ec2-bf46-a0b08d1e2979",
+     "Thought Distortion"
+    ],
+    [
+     1,
+     "446a9d7e-9c1a-4e83-8342-2ed5acae2eed",
+     "Tome Scour"
+    ],
+    [
+     1,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     2,
+     "128e0bd1-ed1d-4f53-8dae-83ee95f6fa2a",
+     "Unravel the Aether"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=24594&d=372009",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
    "player": "Manuel Lenz",
    "place": null,
    "points": null,
@@ -7424,6 +8658,185 @@
    "fidelity": "partial"
   },
   {
+   "player": "Michael Jacob",
+   "place": null,
+   "points": null,
+   "archetype": "Lotus Breach",
+   "format": "Pioneer",
+   "main": [
+    [
+     4,
+     "d18a0815-59d3-4667-b52b-9acda741215e",
+     "Arboreal Grazer"
+    ],
+    [
+     4,
+     "c0abbed2-d213-47ef-8d6c-4a21efb9a55f",
+     "Fae of Wishes // Granted"
+    ],
+    [
+     4,
+     "699fc7cf-1ad3-4c32-b3e4-49f9a2da4b26",
+     "Vizier of Tumbling Sands"
+    ],
+    [
+     2,
+     "8f1c1bd6-8420-4de2-81f4-5faa419da301",
+     "Discovery // Dispersal"
+    ],
+    [
+     4,
+     "a50737d7-dd2d-40da-817c-f913f76b5011",
+     "Hidden Strings"
+    ],
+    [
+     4,
+     "55fe5ec3-1c81-4e9d-9e4c-f68ce6d7c2de",
+     "Pore Over the Pages"
+    ],
+    [
+     4,
+     "02b5acf3-47cb-4d39-9307-e02656f1879b",
+     "Strategic Planning"
+    ],
+    [
+     4,
+     "ee24bf27-484d-4e1c-998e-6a74e3d3f6c4",
+     "Sylvan Scrying"
+    ],
+    [
+     1,
+     "51acd176-e84d-42c2-acb2-cceeb28a9fec",
+     "Blink of an Eye"
+    ],
+    [
+     1,
+     "af6f771f-5154-4fb3-8ed4-768d71eea568",
+     "Expansion // Explosion"
+    ],
+    [
+     3,
+     "27e0948b-9916-473b-8d8c-a51bdfbc7457",
+     "Underworld Breach"
+    ],
+    [
+     2,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     1,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "134d5b82-7940-4b33-a922-7f9d1f403e50",
+     "Lotus Field"
+    ],
+    [
+     1,
+     "db8d8643-3d0b-4f20-bf53-f4cd26a0e8df",
+     "Sheltered Thicket"
+    ],
+    [
+     4,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     4,
+     "b01e698b-608a-4fc7-8073-b01d044743ec",
+     "Thespian's Stage"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "51acd176-e84d-42c2-acb2-cceeb28a9fec",
+     "Blink of an Eye"
+    ],
+    [
+     1,
+     "27e0948b-9916-473b-8d8c-a51bdfbc7457",
+     "Underworld Breach"
+    ],
+    [
+     1,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     1,
+     "7b2a600b-d6c8-45ff-a7fc-06105d27111f",
+     "Chandra, Awakened Inferno"
+    ],
+    [
+     1,
+     "27e9db49-7af7-4bef-ad4c-bf5dfb92030d",
+     "Fog"
+    ],
+    [
+     1,
+     "b9ea0d4c-cd71-4817-8213-96899e1a14bb",
+     "Hour of Devastation"
+    ],
+    [
+     1,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     1,
+     "532f3f03-37af-46b6-bafb-031e9a3df056",
+     "Lost Legacy"
+    ],
+    [
+     1,
+     "f500f4cc-d5ee-4995-b7b5-96a5f63dfb47",
+     "Natural State"
+    ],
+    [
+     2,
+     "5f089ac6-9e92-4ec2-bf46-a0b08d1e2979",
+     "Thought Distortion"
+    ],
+    [
+     1,
+     "446a9d7e-9c1a-4e83-8342-2ed5acae2eed",
+     "Tome Scour"
+    ],
+    [
+     1,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     2,
+     "128e0bd1-ed1d-4f53-8dae-83ee95f6fa2a",
+     "Unravel the Aether"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=24594&d=372014",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
    "player": "Nathan Steuer",
    "place": null,
    "points": null,
@@ -7834,6 +9247,503 @@
    "source_url": "https://web.archive.org/web/20201027185022/https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-1",
    "source": "Wizards coverage (archived)",
    "fidelity": "partial"
+  },
+  {
+   "player": "Oliver Tomajko",
+   "place": null,
+   "points": null,
+   "archetype": "Dimir Inverter",
+   "format": "Pioneer",
+   "main": [
+    [
+     4,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     1,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     4,
+     "941350ba-30e2-4549-865f-ca1bd7626782",
+     "Inverter of Truth"
+    ],
+    [
+     3,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     4,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     1,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     3,
+     "d473b507-8c33-4118-bc10-b0a268776074",
+     "Choked Estuary"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "32b03b48-06da-4a74-a7ac-e5ae39a4f428",
+     "Fetid Pools"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     1,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     1,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     1,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
+    ],
+    [
+     2,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     4,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     1,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=24594&d=372011",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Peter Ingram",
+   "place": null,
+   "points": null,
+   "archetype": "Dimir Inverter",
+   "format": "Pioneer",
+   "main": [
+    [
+     4,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     4,
+     "941350ba-30e2-4549-865f-ca1bd7626782",
+     "Inverter of Truth"
+    ],
+    [
+     3,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     1,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "3a42558c-7432-4c05-9599-95343eb09be1",
+     "Censor"
+    ],
+    [
+     4,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     1,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     2,
+     "41960d32-ddb5-42be-94b2-3a2e77ca148d",
+     "Omen of the Sea"
+    ],
+    [
+     2,
+     "d473b507-8c33-4118-bc10-b0a268776074",
+     "Choked Estuary"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "32b03b48-06da-4a74-a7ac-e5ae39a4f428",
+     "Fetid Pools"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "1267dfda-eb1a-4963-9fe3-fa619d924d7a",
+     "Agonizing Remorse"
+    ],
+    [
+     2,
+     "b6f52260-9ad5-4024-acf9-d77f3c08c872",
+     "Ashiok, Nightmare Weaver"
+    ],
+    [
+     2,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     2,
+     "fd50d76c-7654-47b9-a5b6-d075874e4357",
+     "Damping Sphere"
+    ],
+    [
+     1,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     1,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     2,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     1,
+     "5632c2df-71e6-41b7-b8f5-c683812cc0e2",
+     "Pack Rat"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=24594&d=372007",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Raja Sulaiman",
+   "place": null,
+   "points": null,
+   "archetype": "Orzhov Aggro",
+   "format": "Pioneer",
+   "main": [
+    [
+     1,
+     "ad09b3c3-c8e7-481c-8c45-e7f234935117",
+     "Anguished Unmaking"
+    ],
+    [
+     2,
+     "a9bbaad7-c016-4908-a6a7-2c26112a6bf6",
+     "Gideon of the Trials"
+    ],
+    [
+     3,
+     "e2ee410f-2467-4f1f-84a0-8a79faedc0b3",
+     "Heart of Kiran"
+    ],
+    [
+     3,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "c15bb7eb-aaaa-4468-9641-8f706d6137e8",
+     "History of Benalia"
+    ],
+    [
+     1,
+     "432b37a5-d32a-4b78-91ab-860aa026b7cc",
+     "Archangel Avacyn // Avacyn, the Purifier"
+    ],
+    [
+     1,
+     "d297ce39-da98-4351-be9d-24f4d09bee7f",
+     "Kunoros, Hound of Athreos"
+    ],
+    [
+     1,
+     "13be47e4-9da2-4f9e-baf0-db96f7777ccb",
+     "Thalia, Heretic Cathar"
+    ],
+    [
+     2,
+     "b5582be1-6c2f-4052-80da-bf8f1913567b",
+     "Glory-Bound Initiate"
+    ],
+    [
+     2,
+     "d309e1e9-26e6-4a10-a3f4-352c7ba3f2ff",
+     "Scrapheap Scrounger"
+    ],
+    [
+     4,
+     "caa02547-66e3-4e27-a2d3-5e94f3e7a069",
+     "Thraben Inspector"
+    ],
+    [
+     4,
+     "3b4eaa50-dff6-4825-97da-42b2f5554218",
+     "Knight of the Ebon Legion"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "7e5d9efe-48a9-434b-bb09-056e0e09cc9a",
+     "Isolated Chapel"
+    ],
+    [
+     4,
+     "33de01e9-ce5a-42d4-afcb-343cd54a6d80",
+     "Caves of Koilos"
+    ],
+    [
+     4,
+     "2d899466-b1eb-4901-b626-1f2fb09b786d",
+     "Concealed Courtyard"
+    ],
+    [
+     4,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     4,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "1267dfda-eb1a-4963-9fe3-fa619d924d7a",
+     "Agonizing Remorse"
+    ],
+    [
+     1,
+     "be2a4bc4-8af6-48c5-9421-32d26272e71a",
+     "Arguel's Blood Fast // Temple of Aclazotz"
+    ],
+    [
+     1,
+     "cdaab6b0-1a2d-4809-8e6b-56013acd8f78",
+     "Cast Down"
+    ],
+    [
+     2,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ],
+    [
+     1,
+     "59e7f2ae-4535-4191-98be-3e65b6b2befa",
+     "Doom Blade"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "40c88392-2aa7-4e12-86a4-8d680219e670",
+     "Elspeth Conquers Death"
+    ],
+    [
+     2,
+     "6e127e6e-b292-4398-b3fa-8b520a7d26a3",
+     "Glare of Heresy"
+    ],
+    [
+     2,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     1,
+     "7dd4a1a1-d5f4-4ac7-a9f6-34af411f070b",
+     "Kaya, Orzhov Usurper"
+    ],
+    [
+     1,
+     "d297ce39-da98-4351-be9d-24f4d09bee7f",
+     "Kunoros, Hound of Athreos"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=24594&d=372012",
+   "source": "MTGTop8",
+   "fidelity": "complete"
   },
   {
    "player": "Raymond Perez",
@@ -9759,6 +11669,180 @@
    "fidelity": "partial"
   },
   {
+   "player": "William Jensen",
+   "place": null,
+   "points": null,
+   "archetype": "Lotus Breach",
+   "format": "Pioneer",
+   "main": [
+    [
+     2,
+     "ead4c01a-e2ae-49c9-95d9-651d81005907",
+     "Satyr Wayfinder"
+    ],
+    [
+     4,
+     "c0abbed2-d213-47ef-8d6c-4a21efb9a55f",
+     "Fae of Wishes // Granted"
+    ],
+    [
+     4,
+     "d18a0815-59d3-4667-b52b-9acda741215e",
+     "Arboreal Grazer"
+    ],
+    [
+     3,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ],
+    [
+     4,
+     "b01e698b-608a-4fc7-8073-b01d044743ec",
+     "Thespian's Stage"
+    ],
+    [
+     4,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     1,
+     "db8d8643-3d0b-4f20-bf53-f4cd26a0e8df",
+     "Sheltered Thicket"
+    ],
+    [
+     4,
+     "134d5b82-7940-4b33-a922-7f9d1f403e50",
+     "Lotus Field"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     1,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     3,
+     "27e0948b-9916-473b-8d8c-a51bdfbc7457",
+     "Underworld Breach"
+    ],
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "af6f771f-5154-4fb3-8ed4-768d71eea568",
+     "Expansion // Explosion"
+    ],
+    [
+     1,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     4,
+     "ee24bf27-484d-4e1c-998e-6a74e3d3f6c4",
+     "Sylvan Scrying"
+    ],
+    [
+     4,
+     "02b5acf3-47cb-4d39-9307-e02656f1879b",
+     "Strategic Planning"
+    ],
+    [
+     4,
+     "55fe5ec3-1c81-4e9d-9e4c-f68ce6d7c2de",
+     "Pore Over the Pages"
+    ],
+    [
+     4,
+     "a50737d7-dd2d-40da-817c-f913f76b5011",
+     "Hidden Strings"
+    ],
+    [
+     4,
+     "699fc7cf-1ad3-4c32-b3e4-49f9a2da4b26",
+     "Vizier of Tumbling Sands"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "128e0bd1-ed1d-4f53-8dae-83ee95f6fa2a",
+     "Unravel the Aether"
+    ],
+    [
+     1,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     1,
+     "446a9d7e-9c1a-4e83-8342-2ed5acae2eed",
+     "Tome Scour"
+    ],
+    [
+     1,
+     "5f089ac6-9e92-4ec2-bf46-a0b08d1e2979",
+     "Thought Distortion"
+    ],
+    [
+     2,
+     "0230de18-8d15-4cfa-9d42-7ccddd9f9570",
+     "Supreme Verdict"
+    ],
+    [
+     2,
+     "f500f4cc-d5ee-4995-b7b5-96a5f63dfb47",
+     "Natural State"
+    ],
+    [
+     1,
+     "532f3f03-37af-46b6-bafb-031e9a3df056",
+     "Lost Legacy"
+    ],
+    [
+     1,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     2,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     1,
+     "27e0948b-9916-473b-8d8c-a51bdfbc7457",
+     "Underworld Breach"
+    ],
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=24594&d=372001",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
    "player": "Willy Edel",
    "place": null,
    "points": null,
@@ -10080,6 +12164,135 @@
    "source_url": "https://web.archive.org/web/20201027185022/https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-1",
    "source": "Wizards coverage (archived)",
    "fidelity": "partial"
+  },
+  {
+   "player": "Zachary Kiihne",
+   "place": null,
+   "points": null,
+   "archetype": "Red Deck Wins",
+   "format": "Pioneer",
+   "main": [
+    [
+     1,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     1,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     4,
+     "f34b9bc4-7bfe-47fd-ba23-4eeeb46026eb",
+     "Lightning Strike"
+    ],
+    [
+     4,
+     "f76a0e5b-74c1-4ee8-b502-e8b988086de4",
+     "Wild Slash"
+    ],
+    [
+     2,
+     "8c3495bf-02e7-4ad9-949d-92eb3d2b662a",
+     "Torbran, Thane of Red Fell"
+    ],
+    [
+     2,
+     "46808926-d95b-4313-89d1-6bdfe13fcb77",
+     "Zurgo Bellstriker"
+    ],
+    [
+     4,
+     "009240f3-b7f8-4cbe-a3e9-974da66fb62c",
+     "Soul-Scar Mage"
+    ],
+    [
+     4,
+     "24db950b-e4fe-42d0-977b-4957eb8229d9",
+     "Rimrock Knight // Boulder Rush"
+    ],
+    [
+     4,
+     "dafd2713-d1bc-474b-b390-d2ff20b5375e",
+     "Monastery Swiftspear"
+    ],
+    [
+     4,
+     "24661b81-6bee-4ad8-b3ab-53cb65005c51",
+     "Goblin Rabblemaster"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "09be0f69-9c7f-491f-964d-bfbbc2d4251f",
+     "Abbot of Keral Keep"
+    ],
+    [
+     1,
+     "91fbb25b-8521-483f-88b0-77778d25f7fd",
+     "Castle Embereth"
+    ],
+    [
+     2,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     4,
+     "d0d35864-1edc-4af1-9b89-3d7e94908011",
+     "Ramunap Ruins"
+    ],
+    [
+     15,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e0de0121-6185-45c5-9d88-a415b07347e0",
+     "Kari Zev's Expertise"
+    ],
+    [
+     3,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     2,
+     "3715e8b8-31df-499b-8a91-1bcd1199d6eb",
+     "Experimental Frenzy"
+    ],
+    [
+     3,
+     "2fd7018e-1c36-4d7f-8f72-22f2f7f60c60",
+     "Eidolon of the Great Revel"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     3,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     1,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=24594&d=372002",
+   "source": "MTGTop8",
+   "fidelity": "complete"
   },
   {
    "player": "Zack Fink",

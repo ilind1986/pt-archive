@@ -53936,8 +53936,8 @@
     ],
     [
      2,
-     null,
-     "Day/Night"
+     "cb32ab3e-ef76-4afb-959f-f8cc2d18416e",
+     "Night // Day"
     ],
     [
      2,
@@ -53962,7 +53962,7 @@
    ],
    "source_url": "https://web.archive.org/web/20020820163312/http://www.wizards.com:80/default.asp?x=sideboard/worlds02/t2decks3",
    "source": "Wizards coverage (archived)",
-   "fidelity": "partial"
+   "fidelity": "complete"
   },
   {
    "player": "Scott Richards",
@@ -65585,9 +65585,7 @@
    "fidelity": "complete"
   }
  ],
- "unresolved": [
-  "Day/Night"
- ],
+ "unresolved": [],
  "fuzzy": {
   "Bind": "Bind"
  }

@@ -1,4 +1,6 @@
 <script>
+  import { Sort } from '../lib/sort.svelte.js';
+  import SortTh from '../components/SortTh.svelte';
   import FormatLabel from '../components/FormatLabel.svelte';
   import { loadEvent, loadEventDay2, fmtDate, ordinal, TYPES } from '../lib/data.js';
   import { scope, isDay2, ensureDay2 } from '../lib/scope.svelte.js';
@@ -37,6 +39,7 @@
   const turn = (node) => (matchMedia('(prefers-reduced-motion: reduce)').matches ? { duration: 0 } : {
     duration: 280, css: (t) => `transform: perspective(900px) rotateY(${(1 - t) * -80}deg); opacity: ${Math.min(1, t * 1.6)}`,
   });
+  const d2s = new Sort();
   const d2Rows = $derived(d2 ? [...d2.decks].sort(d2Sort === 'deck'
     ? (a, b) => (a.archetype ?? '~').localeCompare(b.archetype ?? '~') || (a.place ?? 9999) - (b.place ?? 9999)
     : (a, b) => (a.place ?? 9999) - (b.place ?? 9999) || (b.points ?? -1) - (a.points ?? -1) || a.player.localeCompare(b.player)) : []);
@@ -217,9 +220,9 @@
         </p>
         <div class="scroll d2list" tabindex="0" aria-label="Day 2 decks">
           <table>
-            <thead><tr><th>Place</th><th>Player</th><th>Deck</th><th class="hide-sm">Points</th></tr></thead>
+            <thead><tr><SortTh s={d2s} k="pl" label="Place" /><SortTh s={d2s} k="p" label="Player" /><SortTh s={d2s} k="a" label="Deck" /><SortTh s={d2s} k="pts" label="Points" cls="hide-sm" /></tr></thead>
             <tbody>
-              {#each d2Rows as d (d.i)}
+              {#each d2s.apply(d2Rows, { pl: (d) => d.place ?? null, p: (d) => d.player, a: (d) => deckName(d), pts: (d) => d.points ?? null }) as d (d.i)}
                 <tr class="link" onclick={() => go(`event/${id}/day2/${d.i}`)}>
                   <td>{d.place ? ordinal(d.place) : '—'}</td>
                   <td>{#if d.player_id}<a href={href('player/' + d.player_id)} onclick={(e) => e.stopPropagation()}>{d.player}</a>{:else}{d.player}{/if}</td>

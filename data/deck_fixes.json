@@ -1,0 +1,22 @@
+{
+ "_comment": "Corrections to single lists, where a global alias would be wrong. Each says why. Applied by resolve.fix_rows when Top 8 and Day 2 decks are built.",
+ "fixes": [
+  {
+   "event": "1999-world-championships",
+   "player": "Gary Wise",
+   "replace": {
+    "Spawning Pit": "Spawning Pool"
+   },
+   "why": "Spawning Pit was printed later; the list means Spawning Pool (Urza's Saga). Checked by hand, 2026-12-17."
+  },
+  {
+   "event": "2001-world-championships",
+   "player": "Brian Selden",
+   "replace": {
+    "Island Sanctuary": "Island"
+   },
+   "qty": 22,
+   "why": "The source page links 22 Islands to Island Sanctuary. Checked by hand, 2026-12-17."
+  }
+ ]
+}

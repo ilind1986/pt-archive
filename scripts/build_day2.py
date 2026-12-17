@@ -19,6 +19,7 @@ import archetype
 from build_players import slug
 from build_stats import deck_breakdown
 from fetch_mtgtop8 import same_player
+from resolve import Resolver, fix_rows
 
 D = lambda *p: os.path.join(ROOT, *p)
 
@@ -52,6 +53,7 @@ def undouble(rows, cards):
 
 def main():
     cards = json.load(open(D("build", "cards.json")))
+    resolver = Resolver()
     pids = {p["id"] for p in json.load(open(D("data", "players.json")))}
     alias_file = json.load(open(D("data", "player_aliases.json")))
     canon = {a: c for c, alts in alias_file.items() if not c.startswith("_") for a in alts}
@@ -88,6 +90,8 @@ def main():
         out = []
         for d in rec["decks"]:
             d = dict(d)
+            d["main"] = fix_rows(eid, d["player"], d["main"], resolver)
+            d["side"] = fix_rows(eid, d["player"], d["side"], resolver)
             d["top8"] = any(same_player(x["player"], d["player"])
                             and (fmt_key(x["format"]) in (fmt_key(d["format"]), "") or main_key(x) == main_key(d)) for x in t8)
             pid = slug(canon.get(d["player"], d["player"]))

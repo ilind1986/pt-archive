@@ -26,8 +26,8 @@
    "main": [
     [
      8,
-     null,
-     "Isalnd"
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
     ],
     [
      2,
@@ -194,7 +194,7 @@
    ],
    "source_url": "https://web.archive.org/web/20030819151521/http://www.wizards.com:80/default.asp?x=sideboard/worlds03/sttopdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "partial"
+   "fidelity": "complete"
   },
   {
    "player": "Jeroen Remie",
@@ -962,9 +962,7 @@
    "fidelity": "complete"
   }
  ],
- "unresolved": [
-  "Isalnd"
- ],
+ "unresolved": [],
  "fuzzy": {
   "Islan": "Island"
  }

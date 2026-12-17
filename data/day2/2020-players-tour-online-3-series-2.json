@@ -1,7 +1,7 @@
 {
  "event_id": "2020-players-tour-online-3-series-2",
  "coverage": {
-  "source": "Wizards coverage (archived) + MTGTop8",
+  "source": "Wizards coverage (archived) + MTGTop8 + MTGTop8",
   "event_page": "https://web.archive.org/web/20200922021458/https://magic.wizards.com/en/events/coverage/players-tour-online-3-decklists-1",
   "articles": [
    "https://web.archive.org/web/20200922021458/https://magic.wizards.com/en/events/coverage/players-tour-online-3-decklists-1",
@@ -12,7 +12,7 @@
   "cut_round": 10,
   "cut_known": true,
   "day2_players": 74,
-  "rule": "Day 2 players whose lists survive: the official pages were taken down, so these are the ones MTGTop8 transcribed plus those on archived Wizards pages",
+  "rule": "Day 2 players whose lists survive: the archived official pages are cut short, so these are the ones MTGTop8 transcribed plus those on archived Wizards pages",
   "covers": "the first of three alphabetical pages (the other two were taken down before the Internet Archive kept them)",
   "partial": true
  },

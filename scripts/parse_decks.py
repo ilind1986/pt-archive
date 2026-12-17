@@ -15,7 +15,7 @@ Usage: python3 -I scripts/parse_decks.py [from_date] [to_date]
 import datetime, json, os, re, sys, unicodedata
 sys.path.insert(0, os.path.dirname(__file__))
 from wiki import raw, strip_links, page_url, ROOT
-from resolve import Resolver
+from resolve import Resolver, fix_rows
 
 LIMITED_WORDS = ("draft", "sealed", "limited", "rochester")
 
@@ -181,14 +181,17 @@ def parse_standings(txt, sect=None, winner=None, cut=8):
 # ---------- decklists ----------
 
 def parse_block(body, resolve, before, unresolved):
-    main, side = [], []
+    """main, side, and the sideboards kept apart when a shared main deck lists one per player
+    ("Sideboard - Humpherys", "Sideboard - Kastle"): {surname heading: rows}."""
+    main, side, named = [], [], {}
     cur = main
     for line in body.splitlines():
         line = strip_links(line).strip()
         if not line:
             continue
         if re.match(r"^sideboard", line, re.I):
-            cur = side
+            who = re.match(r"^sideboard\s*[-–]\s*([^\W\d][^\d()]*?)\s*$", line, re.I)
+            cur = named.setdefault(who.group(1), []) if who else side
             continue
         m = re.match(r"^(\d+)\s*x?\s+(.+?)\s*$", line)
         if not m:
@@ -198,7 +201,9 @@ def parse_block(body, resolve, before, unresolved):
         if oid is None:
             unresolved.add(name)
         cur.append([qty, oid, resolve.name(oid) if oid else name])
-    return main, side
+    if named and not side:
+        side = [row for rows in named.values() for row in rows]
+    return main, side, named
 
 
 def decks_in(page_title, resolve, before, unresolved):
@@ -209,9 +214,9 @@ def decks_in(page_title, resolve, before, unresolved):
             heading = strip_links(m.group(2))
             continue
         t = re.search(r'title\s*=\s*"([^"]*)"', m.group(3))
-        main, side = parse_block(m.group(4), resolve, before, unresolved)
+        main, side, named = parse_block(m.group(4), resolve, before, unresolved)
         out.append({"page": page_title, "heading": heading, "title": t.group(1) if t else "",
-                    "main": main, "side": side,
+                    "main": main, "side": side, "named_sides": named,
                     "source_url": page_url(page_title) + ("#" + heading.replace(" ", "_") if heading else "")})
     return out
 
@@ -341,8 +346,15 @@ def main():
                 fmt = d["page"].split("/", 1)[1] if "/" in d["page"] else ""
                 lim = any(w in fmt.lower() for w in LIMITED_WORDS) or (
                     any(w in e["format_label"].lower() for w in LIMITED_WORDS) and "†" not in e["format_label"])
+                side = d["side"]
+                if d.get("named_sides"):  # one shared main deck, a sideboard per player: take this player's
+                    sur = fold(who).split()[-1] if fold(who).split() else ""
+                    mine = [rows for k, rows in d["named_sides"].items() if fold(k).split() and fold(k).split()[-1] == sur]
+                    if len(mine) == 1:
+                        side = mine[0]
                 deck = {"player": who, "placing": st["place"], "archetype": label or st.get("archetype"),
-                        "format": fmt, "title": d["title"], "main": d["main"], "side": d["side"],
+                        "format": fmt, "title": d["title"], "main": fix_rows(e["id"], who, d["main"], resolve),
+                        "side": fix_rows(e["id"], who, side, resolve),
                         "limited": lim, "source_url": d["source_url"]}
                 if "day 1" in fmt.lower():
                     deck["note"] = "Listed on the source's Day 1 decks page; may not be the exact Top 8 deck."

@@ -59,13 +59,16 @@ def text(s):
     return html.unescape(re.sub(r"<[^>]+>", "", s or "")).strip()
 
 
-def search(date):
-    """All professional-level decks MTGTop8 lists within a few days of an event's start date."""
+def search(date, event=None, pages=8):
+    """All professional-level decks MTGTop8 lists within a few days of an event's start date
+    (only those of one event, by MTGTop8's event title, when given: big events run past the usual page limit)."""
     d = datetime.date.fromisoformat(date)
     q = {"compet_check[P]": "1", "date_start": (d - datetime.timedelta(days=2)).strftime("%d/%m/%y"),
          "date_end": (d + datetime.timedelta(days=6)).strftime("%d/%m/%y")}
+    if event:
+        q["event_titre"] = event
     rows, seen = [], set()
-    for page in range(1, 9):
+    for page in range(1, pages + 1):
         body = get("search?" + urllib.parse.urlencode({**q, "current_page": page}))
         if not body:
             break

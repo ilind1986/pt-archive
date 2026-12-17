@@ -26,6 +26,12 @@ EVENTS = {
     "2020-players-tour-online-4-series-2": ("2020-06-19", "Players Tour Online 4", "players-tour-online-4", "pairings"),
     "2019-mythic-championship-vii": ("2019-12-06", "Mythic Championship VII Long Beach", "mythic-championship-vii",
                                      "news/mtg-arena-mythic-vii-day-two-standings"),
+    # the archived Wizards pages stop at 1 MB, about 13 lists a page: MTGTop8 has the whole field
+    "2022-neon-dynasty-championship": ("2022-03-11", ("Neon Dynasty Championship - Alchemy",
+                                                      "Neon Dynasty Championship - Historic"),
+                                       "neon-dynasty-championship", "pairings"),
+    # the whole field was published (A-Z), so every list MTGTop8 kept belongs
+    "2020-players-tour-americas-series-1": ("2020-02-07", ("PT Phoenix 2020",), None, "all"),
 }
 
 
@@ -33,9 +39,11 @@ def main():
     events = {e["id"]: e for e in json.load(open(os.path.join(ROOT, "data", "events.json")))}
     resolve = Resolver()
     for eid, (date, name, slug, how) in EVENTS.items():
-        ev_page = F.get(F.SITE + "events/" + slug) or ""
-        cut_round = None
-        if how == "pairings":
+        ev_page = F.get(F.SITE + "events/" + slug) or "" if slug else ""
+        cut_round, st_url, standings, day2 = None, None, [], None
+        if how == "all":
+            pass
+        elif how == "pairings":
             cut_round, day2 = F.day2_cut(slug, ev_page)
             st_url, standings = F.final_standings([F.SITE + l.replace("\\u002F", "/") for l in
                                                    F.links(ev_page, r"news(?:\\u002F|/)[a-z0-9-]*final-standings")])
@@ -47,7 +55,9 @@ def main():
         else:
             st_url, standings = F.final_standings([F.SITE + how])
             day2 = {s["player"] for s in standings} or None
-        rows = [r for r in M.search(date) if r["event"] == name]
+        names = name if isinstance(name, tuple) else (name,)
+        rows = ([r for n in names for r in M.search(date, n, pages=30) if r["event"] == n] if isinstance(name, tuple)
+                else [r for r in M.search(date) if r["event"] == name])
         path = os.path.join(OUT, eid + ".json")
         rec = json.load(open(path)) if os.path.exists(path) else None
         have = rec["decks"] if rec else []
@@ -89,11 +99,13 @@ def main():
         cov = (rec or {}).get("coverage") or {}
         cov.update({
             "source": "MTGTop8" if not rec else cov.get("source", "") + " + MTGTop8",
-            "event_page": cov.get("event_page") or F.SITE + "events/" + slug,
+            "event_page": cov.get("event_page") or (F.SITE + "events/" + slug if slug else None),
             "articles": list(dict.fromkeys((cov.get("articles") or []) + [f"{M.BASE}event?e={rows[0]['e']}"] if rows else cov.get("articles") or [])),
-            "standings": st_url, "published": len(have), "cut_round": cut_round, "cut_known": day2 is not None,
-            "day2_players": n2, "partial": True,
-            "rule": (f"Day 2 players whose lists survive: the official pages were taken down, so these are the ones "
+            "standings": st_url or cov.get("standings"), "published": len(have), "cut_round": cut_round or cov.get("cut_round"),
+            "cut_known": day2 is not None or bool(cov.get("cut_known")),
+            "day2_players": n2 if n2 is not None else cov.get("day2_players"), "partial": True,
+            "rule": (cov.get("rule") if how == "all" and cov.get("rule") else
+                     f"Day 2 players whose lists survive: the archived official pages are cut short, so these are the ones "
                      f"MTGTop8 transcribed{' plus those on archived Wizards pages' if rec else ''}"),
         })
         json.dump({"event_id": eid, "coverage": cov, "decks": have, "unresolved": sorted(unresolved),

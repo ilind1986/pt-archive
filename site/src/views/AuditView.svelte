@@ -85,7 +85,7 @@
       </ul>
     </details>
   </section>
-  <p class="small muted">Updated {a.generated}. Found something? Leave a note with Review, or use the contact link on the About page.</p>
+  <p class="small muted">Updated {a.generated}. Found a fix? <a href="https://github.com/ilind1986/pt-archive/issues" target="_blank" rel="noopener">Open an issue ↗</a> on the archive's GitHub repository, or send a pull request: card-name corrections go in <code>data/aliases.json</code>, and fixes to a single list in <code>data/deck_fixes.json</code>.</p>
 {/if}
 
 <style>

@@ -2,13 +2,21 @@
   // A table of deck-index rows (from ix.decks), newest first, each opening the deck drawer.
   import { href, go } from '../lib/router.svelte.js';
   import { ordinal, TYPES, deckPath } from '../lib/data.js';
+  import { Sort } from '../lib/sort.svelte.js';
+  import SortTh from './SortTh.svelte';
   let { ix, rows, extra = null } = $props();
+  const s = new Sort();
+  const by = $derived({
+    y: (r) => ix.eventById[r.e]?.date ?? String(r.y), e: (r) => ix.eventById[r.e]?.name, pl: (r) => r.pl ?? null,
+    p: (r) => r.p, a: (r) => r.a ?? (r.lim ? 'Limited deck' : 'Decklist'), x: (r) => extra?.cell(r),
+  });
+  const shown = $derived(s.apply(rows, by));
 </script>
 <div class="scroll">
   <table>
-    <thead><tr><th>Year</th><th>Event</th><th>Place</th><th>Player</th><th>Deck</th>{#if extra}<th>{extra.label}</th>{/if}</tr></thead>
+    <thead><tr><SortTh {s} k="y" label="Year" /><SortTh {s} k="e" label="Event" /><SortTh {s} k="pl" label="Place" /><SortTh {s} k="p" label="Player" /><SortTh {s} k="a" label="Deck" />{#if extra}<SortTh {s} k="x" label={extra.label} />{/if}</tr></thead>
     <tbody>
-      {#each rows as r (r.e + (r.d2 ? 'd' : '') + r.i)}
+      {#each shown as r (r.e + (r.d2 ? 'd' : '') + r.i)}
         <tr class="link" onclick={() => go(deckPath(r))}>
           <td>{r.y}</td>
           <td><a href={href(`event/${r.e}`)} onclick={(e) => e.stopPropagation()}>{ix.eventById[r.e]?.name}</a></td>
