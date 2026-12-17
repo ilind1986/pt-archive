@@ -235,6 +235,7 @@ def main():
             "bulk": {k: f"bulk/{k}" for k in sorted(sizes)},
         },
         "bulk_bytes": sizes,
+        "licence_file": "https://github.com/ilind1986/pt-archive/blob/main/LICENSE-DATA.md",
         "ids": "Deck ids are '<event_id>/<player_id>/<format>' and stay the same between builds. Cards use Scryfall oracle ids.",
         "fields": {
             "stage": "top8: the playoff deck; swiss: a Top 8 player's deck from a Swiss-round format; day2: a published Day 2 list",
@@ -243,10 +244,14 @@ def main():
         },
         "sources": dict(sorted(sources.items(), key=lambda kv: -kv[1])),
         "licence": {
-            "status": "not yet decided",
-            "note": "Decklists and results are facts reported by the sources named on each record; credit them. "
-                    "Card data comes from Scryfall. Magic: The Gathering is (c) Wizards of the Coast; this is unofficial "
-                    "Fan Content permitted under the Fan Content Policy, not approved or endorsed by Wizards.",
+            "name": "CC BY-NC-SA 4.0",
+            "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+            "attribution": "Spike Weaver (https://ilind1986.github.io/pt-archive/), compiled from MTG Wiki (CC BY-NC-SA 4.0), "
+                           "Wizards of the Coast coverage, magic.gg and MTGTop8; card data from Scryfall.",
+            "note": "Free to use, share and adapt for non-commercial purposes, with credit, under the same licence. "
+                    "Card data comes from Scryfall and follows Scryfall's terms: no paywalls, and don't imply their endorsement. "
+                    "Magic: The Gathering is (c) Wizards of the Coast; this is unofficial Fan Content permitted under the "
+                    "Fan Content Policy, not approved or endorsed by Wizards.",
         },
     }, "index.json")
     dump(openapi(), "openapi.json")

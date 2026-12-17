@@ -83,7 +83,8 @@ WHERE n &lt;= 2"</code></pre>
         <li><b>Sources</b>: {Object.entries(api.sources).map(([s, n]) => `${s} (${n.toLocaleString()})`).join(', ')}. Every deck links to its own.</li>
         <li>Updated {api.generated} · version {api.version}. Please cache what you fetch.</li>
       </ul>
-      <p class="small muted">{api.licence.note}</p>
+      <p class="small"><b>Licence:</b> <a href={api.licence.url} target="_blank" rel="noopener">{api.licence.name}</a>. {api.licence.note}</p>
+      <p class="small muted">Please credit: {api.licence.attribution}</p>
     </section>
   {/if}
 </article>
