@@ -21,6 +21,7 @@ SITE = os.path.join(ROOT, "site", "public", "data")
 cards = json.load(open(os.path.join(ROOT, "build", "cards.json")))
 
 FIELD_MIN = 40      # an event's published Day 2 field must be at least this big for field comparisons
+WINNER_FIELD_MIN = 30  # lists in the winner's own format, for ranking the winner's deck
 LABELLED_MIN = 0.7  # ... and this share of it must carry an archetype name for archetype comparisons
 
 
@@ -35,8 +36,8 @@ def is_land(oid):
 
 def problems(d):
     out = []
-    if any(not o for _, o, *_ in d["main"] + d["side"]):
-        out.append("unresolved card")
+    for part in ("main", "side"):
+        out += [f"unread card: {n} ({part})" for _, o, n in d[part] if not o]
     if sum(q for q, *_ in d["main"]) < 40:
         out.append("main deck under 40 cards")
     for part in ("main", "side"):
@@ -63,6 +64,50 @@ def names(ps, k=4):
 
 def nonbasic(d):
     return {o for _, o, *_ in d["main"] if o and not many(o)}
+
+
+def jac(a, b):
+    return len(a & b) / (len(a | b) or 1)
+
+
+GROUP_MIN = 0.35  # cards in common (Jaccard, nonbasic main deck) for two lists to count as the same deck
+
+
+def card_groups(decks):
+    """Where coverage didn't name the decks (or named them too loosely to count), group lists by shared cards.
+    Greedy pass, one reassignment pass, then groups that end up with the same name are merged.
+    Returns {id(deck): group name}. A group is named by its lists' most common coverage name, else its signature card."""
+    cl = []
+    for d in sorted(decks, key=lambda d: -len(nonbasic(d))):
+        s = nonbasic(d)
+        best = max(cl, key=lambda c: jac(s, c[0]), default=None)
+        if best and jac(s, best[0]) >= GROUP_MIN:
+            best[1].append(d)
+            cnt = collections.Counter(o for m in best[1] for o in nonbasic(m))
+            best[0] = {o for o, n in cnt.items() if n >= len(best[1]) / 2}
+        else:
+            cl.append([s, [d]])
+    cores = [c[0] for c in cl]
+    members = [[] for _ in cores]
+    for d in decks:
+        s = nonbasic(d)
+        members[max(range(len(cores)), key=lambda i: jac(s, cores[i]))].append(d)
+    freq_all = collections.Counter(o for d in decks for o in nonbasic(d))
+    out = {}
+    for core, ms in zip(cores, members):
+        if not ms:
+            continue
+        names = (collections.Counter(m["archetype"] for m in ms if m.get("archetype") and m.get("stage") == "day2")
+                 or collections.Counter(m["archetype"] for m in ms if m.get("archetype")))
+        if names:
+            name = names.most_common(1)[0][0]
+        else:
+            inside = collections.Counter(o for m in ms for o in nonbasic(m))
+            sig = max(inside, key=lambda o: inside[o] / len(ms) - (freq_all[o] - inside[o]) / max(1, len(decks) - len(ms)))
+            name = f"{cards[sig]['name']} deck"
+        for m in ms:
+            out[id(m)] = name
+    return out
 
 
 def avg_mv(d):
@@ -159,24 +204,32 @@ def main():
                 label[id(d)] = best["archetype"] if sim >= 0.4 else d.get("archetype")
             for d in rest:
                 label[id(d)] = d.get("archetype")
-            win = next((d for d in t8 if d.get("placing") == 1), None)
-            # the winner against its own format's field, and only where the field's names are consistent enough
-            ffield = [d for d in field if win and d.get("format") == win.get("format")]
-            pop = collections.Counter(label[id(d)] for d in ffield if label[id(d)])
-            order = [a for a, _ in pop.most_common()]
-            nfield_w = len(ffield)
-            if win and label.get(id(win)) in pop and nfield_w >= FIELD_MIN and 5 <= len(pop) <= nfield_w / 4:
+        win = next((d for d in t8 if d.get("placing") == 1), None)
+        # the winner against its own format's field: by coverage names where they're consistent, else by shared cards
+        ffield = [d for d in field if win and d.get("format") == win.get("format")]
+        nfield_w = len(ffield)
+        pop = collections.Counter(label[id(d)] for d in ffield if label.get(id(d)))
+        method = "names"
+        if win and nfield_w >= WINNER_FIELD_MIN and not (label.get(id(win)) in pop and 5 <= len(pop) <= nfield_w / 4):
+            g = card_groups(ffield)
+            for d in ffield:
+                label[id(d)] = g[id(d)]
+            pop = collections.Counter(g.values())
+            method = "cards"
+        order = [a for a, _ in pop.most_common()]
+        if True:
+            if win and label.get(id(win)) in pop and nfield_w >= WINNER_FIELD_MIN and len(pop) >= 5:
                 nfield, nall = nfield_w, nfield
                 a = label[id(win)]
                 rank = order.index(a) + 1
                 ties = sum(1 for x in order if pop[x] == pop[a])
                 share = pop[a] / nfield
                 almanac_winners.append({"e": eid, "name": ev["name"], "y": ev["year"], "arch": a, "rank": rank,
-                                        "share": round(share, 3), "n": nfield, "kinds": len(pop), "ties": ties})
+                                        "share": round(share, 3), "n": nfield, "kinds": len(pop), "ties": ties, "method": method})
                 where = "the field's most-played deck" if rank == 1 else f"the {ordinal(rank)} most-played deck in the field"
                 notes["events"][eid].append({"k": "winner", "t": f"Won with {where}: {a}, {pop[a]} of {nfield} published Day 2 lists ({pct(share)})."})
                 top = order[0]
-                if not any(label[id(d)] == top for d in t8):
+                if not any(label.get(id(d)) == top for d in t8):
                     notes["events"][eid].append({"k": "favourite", "t": f"The most-played deck, {top} ({pct(pop[top] / nfield)} of the field), put nobody in the Top {len(t8)}."})
                 nfield = nall
         # cards far more common in the Top 8 than in the field

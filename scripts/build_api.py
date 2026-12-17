@@ -110,7 +110,7 @@ def main():
                     "problems": flags.get(f"event/{eid}/{kind}/{d['i']}", []),
                 }
                 ev_decks.append({**rec, "main": cards_of(d["main"]), "side": cards_of(d["side"])})
-                decks.append(rec)
+                decks.append({**rec, "_i": d["i"]})
                 for sec in ("main", "side"):
                     for q, oid, n in d[sec]:
                         deck_cards.append((d["id"], sec, q, oid, n))
@@ -158,6 +158,7 @@ def main():
         plist.append({"id": pid, "name": (p or seen_players[pid])["name"], "aliases": (p or {}).get("aliases", []),
                       "top8s": (p or {}).get("top8s", []), "decks": seen_players.get(pid, {}).get("decks", 0)})
 
+    audit(index, events, decks, cards)
     dump(events, "events.json")
     dump(plist, "players.json")
 
@@ -257,6 +258,58 @@ def main():
     dump(openapi(), "openapi.json")
     print(f"api: {len(events)} events, {len(decks)} decks, {len(plist)} players, {len(deck_cards)} deck-card rows; "
           + ", ".join(f"{k} {v / 1e6:.1f} MB" for k, v in sizes.items() if v > 1e6))
+
+
+def audit(index, events, decks, cards):
+    """site/public/data/audit.json: what a person should check by hand, and what's still missing."""
+    import difflib
+    names = sorted({c["name"] for c in cards.values()})
+    names_set = set(names)
+    evname = {e["id"]: e["name"] for e in index["events"]}
+    route = lambda d: (f"event/{d['event_id']}/{'day2' if d['stage'] == 'day2' else 'deck'}/"
+                       + str(d["_i"]))
+    flagged = []
+    for d in decks:
+        if not d["problems"]:
+            continue
+        fixes = {}
+        for p in d["problems"]:
+            m = re.match(r"unread card: (.+) \((main|side)\)$", p)
+            if m:
+                if m.group(1) in names_set:
+                    fixes[m.group(1)] = "a real card, but printed after this event: the source likely means another card"
+                    continue
+                close = difflib.get_close_matches(m.group(1), names, n=1, cutoff=0.75)
+                if close:
+                    fixes[m.group(1)] = f"perhaps {close[0]}"
+        flagged.append({"id": d["id"], "e": d["event_id"], "event": evname.get(d["event_id"]), "player": d["player"],
+                        "stage": d["stage"], "href": route(d), "source_url": d["source_url"], "problems": d["problems"],
+                        "suggest": fixes})
+    partial = [{"id": d["id"], "e": d["event_id"], "event": evname.get(d["event_id"]), "player": d["player"],
+                "place": d["place"], "fidelity": d["fidelity"], "href": route(d), "source_url": d["source_url"]}
+               for d in decks if d["stage"] != "day2" and d["fidelity"] != "complete"]
+    today = datetime.date.today().isoformat()
+    short_top8, no_day2 = [], []
+    for e in index["events"]:
+        if e["date"] > today:
+            continue
+        cut = e.get("cut") or 8
+        have = e.get("with_deck") or 0
+        if have < cut:
+            short_top8.append({"e": e["id"], "event": e["name"], "year": e["year"], "have": have, "cut": cut,
+                               "source_url": e.get("source_url")})
+        if not e.get("day2") and (e.get("players") or 0) > 64:
+            no_day2.append({"e": e["id"], "event": e["name"], "year": e["year"], "players": e.get("players")})
+    small_day2 = [{"e": e["id"], "event": e["name"], "year": e["year"], "lists": e["day2"]["field"],
+                   "day2_players": e["day2"].get("players"), "rule": e["day2"].get("rule")}
+                  for e in index["events"] if e.get("day2") and e["day2"].get("players")
+                  and e["day2"]["field"] < 0.5 * e["day2"]["players"]]
+    out = {"generated": today, "flagged": flagged, "partial": partial, "short_top8": short_top8,
+           "no_day2": no_day2, "thin_day2": small_day2}
+    with open(os.path.join(DATA, "audit.json"), "w") as f:
+        json.dump(out, f, separators=(",", ":"), ensure_ascii=False)
+    print(f"audit: {len(flagged)} flagged, {len(partial)} partial Top 8 lists, {len(short_top8)} events short of Top 8 lists, "
+          f"{len(no_day2)} without Day 2 lists, {len(small_day2)} with under half their Day 2 lists")
 
 
 def openapi():

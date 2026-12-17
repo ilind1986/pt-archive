@@ -39,7 +39,7 @@ curl -O https://ilind1986.github.io/pt-archive/api/v1/bulk/spikeweaver.sqlite.gz
 sqlite3 spikeweaver.sqlite "SELECT format, count(*) FROM decks WHERE stage = 'day2' GROUP BY format ORDER BY 2 DESC LIMIT 5"
 ```
 
-The data is **CC BY-NC-SA 4.0**: see [LICENSE-DATA.md](LICENSE-DATA.md) for how to credit it.
+The data is **CC BY-NC-SA 4.0**: see [LICENSE-DATA.md](LICENSE-DATA.md) for how to credit it. The code is **MIT** ([LICENSE](LICENSE)). Lists that fail a check, and what's still missing, are on the [Audit](https://ilind1986.github.io/pt-archive/#/audit) page.
 
 ## Run it locally
 

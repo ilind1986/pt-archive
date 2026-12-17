@@ -15,6 +15,7 @@
       <nav class="links">
         <a href={href('about')}>About</a>
         <a href={href('data')}>Data &amp; API</a>
+        <a href={href('audit')}>Audit</a>
         <a href={href('references')}>References &amp; tributes</a>
         <a href={KOFI} target="_blank" rel="noopener">Support me on Ko-fi</a>
       </nav>

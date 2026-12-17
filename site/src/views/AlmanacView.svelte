@@ -50,7 +50,7 @@
 </script>
 
 <h1>Almanac</h1>
-<p class="muted lede">Patterns across thirty years of published decklists. Each section gives one reading; the numbers are a click away.</p>
+<p class="muted lede">Patterns</p>
 
 {#if !al}<p class="muted">Loading…</p>
 {:else}
@@ -98,7 +98,7 @@
   <section class="panel">
     <h2>Did the most-played deck win?</h2>
     <p class="read">
-      At {winners.length} events with a published, consistently named Day 2 field, the winner's deck was the field's
+      At {winners.length} events with a big enough published Day 2 field, the winner's deck was the field's
       most- or second-most-played in {firstOrSecond}. In {deep}, it was the 5th most-played or rarer.
     </p>
     <div class="strip" role="img" aria-label="Winners by how popular their deck was in the field">
@@ -106,7 +106,7 @@
         <div class="rank">
           <div class="dots">
             {#each col as w (w.e)}
-              <a class="dot" href={href('event/' + w.e)} aria-label="{w.name}: {w.arch}, the {w.rank === 1 ? 'most-played' : `#${w.rank}`} deck, {pct(w.share)} of the field"
+              <a class="dot" class:cards={w.method === 'cards'} href={href('event/' + w.e)} aria-label="{w.name}: {w.arch}, the {w.rank === 1 ? 'most-played' : `#${w.rank}`} deck, {pct(w.share)} of the field"
                 onpointerenter={() => (tip = w)} onpointerleave={() => (tip = null)} onfocus={() => (tip = w)} onblur={() => (tip = null)}></a>
             {/each}
           </div>
@@ -115,20 +115,21 @@
       {/each}
     </div>
     <p class="axis"><span class="muted">← the field's most-played deck</span><span class="muted">rarer decks →</span></p>
-    <p class="tip small" aria-live="polite">{#if tip}<b>{tip.name}</b>: {tip.arch}, {tip.rank === 1 ? 'the most-played deck' : `#${tip.rank} in the field`} ({pct(tip.share)} of {tip.n} lists){:else}<span class="muted">Each dot is an event. Point at one for its winner.</span>{/if}</p>
+    <p class="tip small" aria-live="polite">{#if tip}<b>{tip.name}</b>: {tip.arch}, {tip.rank === 1 ? 'the most-played deck' : `#${tip.rank} in the field`} ({pct(tip.share)} of {tip.n} lists){:else}<span class="muted">Each dot is an event; hollow ones were counted by shared cards. Point at one for its winner.</span>{/if}</p>
     <details>
       <summary>Every event</summary>
       <div class="scroll"><table class="small">
-        <thead><tr><th>Event</th><th>Winning deck</th><th class="num">Rank in field</th><th class="num">Share</th></tr></thead>
-        <tbody>{#each winners as w (w.e)}<tr><td><a href={href('event/' + w.e)}>{w.name}</a></td><td>{w.arch}</td><td class="num">{w.rank}{w.ties > 1 ? ' (tied)' : ''}</td><td class="num">{pct(w.share)}</td></tr>{/each}</tbody>
+        <thead><tr><th>Event</th><th>Winning deck</th><th class="num">Rank in field</th><th class="num">Share</th><th>Decks told apart by</th></tr></thead>
+        <tbody>{#each winners as w (w.e)}<tr><td><a href={href('event/' + w.e)}>{w.name}</a></td><td>{w.arch}</td><td class="num">{w.rank}{w.ties > 1 ? ' (tied)' : ''}</td><td class="num">{pct(w.share)}</td><td class="muted">{w.method === 'cards' ? 'shared cards' : 'coverage names'}</td></tr>{/each}</tbody>
       </table></div>
-      <p class="small muted">Rank among the winner's format's published Day 2 lists, with each Top 8 deck named after the Day 2 decks it's closest to, so both sides use the same names. Events whose fields use too many one-off names to count are left out.</p>
+      <p class="small muted">Rank among the published Day 2 lists in the winner's format. Where coverage named the decks consistently ({winners.filter((w) => w.method !== 'cards').length} events, solid dots), each Top 8 deck takes the name of the Day 2 decks it's closest to. Elsewhere ({winners.filter((w) => w.method === 'cards').length} events, hollow dots), lists that share most of their cards count as one deck, named after their most common coverage name or their signature card. Events with fewer than 30 published lists in the winner's format are left out.</p>
     </details>
   </section>
 
   <section class="panel">
     <h2>Cards that outran their field</h2>
     <p class="read">Cards far more common in a Top 8 than in that event's Day 2 field. Most of the time it's the deck, not the card; the ones listed here were a build choice, or turned up in several different decks.</p>
+    <p class="over-head small muted"><span>Card and event</span><span title="Its share of Top 8 lists divided by its share of the Day 2 field">Top 8 share ÷ field share</span></p>
     <ul class="over">
       {#each al.over.slice(0, 5) as o (o.e + o.oid)}
         <li><a href={href('card/' + o.oid)}>{o.card}</a> <span class="muted">at <a href={href('event/' + o.e)}>{o.name}</a>: {o.k} of {o.t8} Top 8 lists, {pct(o.f / o.n)} of the field</span> <b class="lift">{o.lift}×</b></li>
@@ -151,14 +152,14 @@
           <h3>{r.title}</h3>
           <ol>
             {#each r.items.slice(0, 3) as it, i (i)}
-              <li><b class="v">{it.v}</b> <a href={href(it.href)}>{it.who}</a> <span class="muted small">{it.e}</span></li>
+              <li><b class="v">{it.v}</b><span><a href={href(it.href)}>{it.who}</a> <span class="muted small e">{it.e}</span></span></li>
             {/each}
           </ol>
         </div>
       {/each}
     </div>
   </section>
-  <p class="small muted">From {al.validated.toLocaleString()} Constructed lists that pass the archive's checks; {al.flagged} with impossible card counts or unreadable cards are left out.</p>
+  <p class="small muted">From {al.validated.toLocaleString()} Constructed lists that pass the archive's checks; {al.flagged} with impossible card counts or unreadable cards are left out (<a href={href('audit')}>see the audit</a>).</p>
 {/if}
 
 <style>
@@ -180,10 +181,11 @@
   details { margin-top: 14px; }
   summary { cursor: pointer; color: var(--accent); font-size: 13px; min-height: 28px; }
   .num { font-variant-numeric: tabular-nums; }
-  .strip { display: grid; grid-template-columns: repeat(12, 1fr); gap: 6px; align-items: end; height: 150px; border-bottom: 1px solid var(--line); padding-bottom: 2px; }
+  .strip { display: grid; grid-template-columns: repeat(12, 1fr); gap: 6px; align-items: end; min-height: 150px; border-bottom: 1px solid var(--line); padding-bottom: 2px; }
   .rank { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; position: relative; }
   .dots { display: flex; flex-direction: column-reverse; gap: 2px; align-items: center; }
   .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--ink); box-shadow: 0 0 0 2px var(--panel); display: block; }
+  .dot.cards { background: var(--panel); box-shadow: inset 0 0 0 1.5px var(--ink), 0 0 0 2px var(--panel); }
   .dot:hover, .dot:focus-visible { background: var(--accent); outline: none; transform: scale(1.4); }
   .rank .k { position: absolute; bottom: -22px; font-size: 12px; color: var(--muted); }
   .strip + .axis { margin-top: 26px; }
@@ -191,8 +193,12 @@
   .over { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
   .over li { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
   .lift { margin-left: auto; font-variant-numeric: tabular-nums; }
-  .records { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px 28px; }
+  .records { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px 36px; }
+  .records ol { grid-template-columns: max-content 1fr; column-gap: 12px; row-gap: 6px; }
+  .records li { display: contents; }
+  .records .e { white-space: nowrap; }
+  .over-head { display: flex; justify-content: space-between; border-bottom: 1px solid var(--line); padding-bottom: 4px; margin: 0 0 8px; }
   h3 { font-size: 13px; color: var(--muted); font-weight: 500; margin: 0 0 6px; }
   ol { margin: 0; padding-left: 0; list-style: none; display: grid; gap: 4px; }
-  .v { display: inline-block; min-width: 3.2em; font-variant-numeric: tabular-nums; }
+  .v { font-variant-numeric: tabular-nums; }
 </style>
