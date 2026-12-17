@@ -1,5 +1,6 @@
 <script>
   import { href, go } from '../lib/router.svelte.js';
+  import Notes from './Notes.svelte';
   import { ordinal, small, TYPES } from '../lib/data.js';
   import CardName from './CardName.svelte';
   import Mana from './Mana.svelte';
@@ -78,6 +79,7 @@
     <a class="small muted" href={d.source_url} rel="noopener">Source ↗</a>
   </div>
   {#if d.note}<p class="small muted">{d.note}</p>{/if}
+  <Notes kind="decks" id="{ev.id}/{day2 ? 'day2' : 'deck'}/{d.i}" />
 
   {#if d.curve}
     <div class="stats">

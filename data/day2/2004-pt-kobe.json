@@ -2,6 +2,7 @@
  "event_id": "2004-pt-kobe",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
   "articles": [
    "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks"
@@ -13,8 +14,7 @@
   "day2_players": null,
   "rule": "complete Day 2 decklists",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {
@@ -103,7 +103,9 @@
      3,
      "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c",
      "Talisman of Indulgence"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "aa7714b0-2bfb-458a-8ebf-37ec2c53383e",
@@ -135,10 +137,9 @@
      "Vulshok War Boar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alexander Shrer",
@@ -231,7 +232,9 @@
      3,
      "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c",
      "Talisman of Indulgence"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "daa90a75-c600-41bd-9311-ec21cf51480b",
@@ -273,10 +276,9 @@
      "Unforge"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alexandre Peset",
@@ -359,7 +361,9 @@
      2,
      "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c",
      "Talisman of Indulgence"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "daa90a75-c600-41bd-9311-ec21cf51480b",
@@ -391,10 +395,9 @@
      "Shunt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Antoine Ruel",
@@ -487,7 +490,9 @@
      4,
      "382b7873-e78d-473b-8346-d92d16e8f634",
      "Tooth and Nail"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
@@ -524,10 +529,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Asger Rohde Mow",
@@ -620,7 +624,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "8dc067bf-f78f-4ac4-b6e7-b305c42cf0bc",
@@ -652,10 +658,9 @@
      "Welding Jar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ben Stark",
@@ -753,7 +758,9 @@
      2,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "428cc1cb-a491-4cc4-9436-28ee8acc37d6",
@@ -790,10 +797,9 @@
      "Tree of Tales"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Benjamin Caumes",
@@ -901,7 +907,9 @@
      1,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "ec4f2266-3e8e-4194-8f06-d95ebc543661",
@@ -933,10 +941,9 @@
      "Slobad, Goblin Tinkerer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Bernardo Da Costa Cabral",
@@ -1034,7 +1041,9 @@
      4,
      "382b7873-e78d-473b-8346-d92d16e8f634",
      "Tooth and Nail"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
@@ -1061,10 +1070,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brian Kibler",
@@ -1157,7 +1165,9 @@
      3,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "a1e46cc7-47da-4165-8c6b-f1cd2aa79aa5",
@@ -1184,10 +1194,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brock Parker",
@@ -1275,7 +1284,9 @@
      3,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "a1e46cc7-47da-4165-8c6b-f1cd2aa79aa5",
@@ -1302,10 +1313,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Chi Chung Hwang",
@@ -1403,7 +1413,9 @@
      4,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "8dc067bf-f78f-4ac4-b6e7-b305c42cf0bc",
@@ -1435,10 +1447,9 @@
      "Terror"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Chih-Hsiang Chang",
@@ -1526,7 +1537,9 @@
      4,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "daa90a75-c600-41bd-9311-ec21cf51480b",
@@ -1553,10 +1566,9 @@
      "Terror"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Durand",
@@ -1644,7 +1656,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "085bc7be-bd44-40af-8e8f-a1a8006fe22c",
@@ -1681,10 +1695,9 @@
      "Somber Hoverguard"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Humpherys",
@@ -1777,7 +1790,9 @@
      3,
      "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c",
      "Talisman of Indulgence"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "13d92af9-a6e2-4847-b2e9-179fe0cc840e",
@@ -1809,10 +1824,9 @@
      "Terror"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Diego Ostrovich",
@@ -1880,7 +1894,9 @@
      4,
      "f62e9a9f-9989-4a62-b063-cca32e21fe8b",
      "Predator's Strike"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "b2aabfaf-5996-4b41-987a-6bd941f6ae88",
@@ -1907,10 +1923,9 @@
      "Plated Slagwurm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Dirk Baberowski",
@@ -1993,7 +2008,9 @@
      3,
      "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c",
      "Talisman of Indulgence"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "daa90a75-c600-41bd-9311-ec21cf51480b",
@@ -2025,10 +2042,9 @@
      "Thought Prison"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Emanuele Canavesi",
@@ -2091,7 +2107,9 @@
      4,
      "2c10cae2-951a-4f4f-94e4-8713b58d07dd",
      "Pyrite Spellbomb"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "ec4f2266-3e8e-4194-8f06-d95ebc543661",
@@ -2118,10 +2136,9 @@
      "Shatter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Eugene Harvey",
@@ -2214,7 +2231,9 @@
      2,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "428cc1cb-a491-4cc4-9436-28ee8acc37d6",
@@ -2256,10 +2275,9 @@
      "Tree of Tales"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Eugene Sanchez",
@@ -2322,7 +2340,9 @@
      4,
      "26f034b1-9a96-4371-a28e-be00b02d9d60",
      "Pulse of the Tangle"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "b2aabfaf-5996-4b41-987a-6bd941f6ae88",
@@ -2349,10 +2369,9 @@
      "Trinisphere"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Florent Jeudon",
@@ -2440,7 +2459,9 @@
      4,
      "65986c1b-8e51-4604-b685-d82fa7d1263a",
      "Skullclamp"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "ec4f2266-3e8e-4194-8f06-d95ebc543661",
@@ -2467,10 +2488,9 @@
      "Terror"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Frank Karsten",
@@ -2578,7 +2598,9 @@
      3,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "40d45c02-6416-4e19-8fe3-0ddadf5ba627",
@@ -2625,10 +2647,9 @@
      "Terror"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Frederic Courtois",
@@ -2706,7 +2727,9 @@
      2,
      "f2ccc9e8-8e92-4f8c-8728-8c748630e0dd",
      "Talisman of Impulse"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "daa90a75-c600-41bd-9311-ec21cf51480b",
@@ -2743,10 +2766,9 @@
      "Talisman of Indulgence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "partial"
   },
   {
    "player": "Gines Hernandez",
@@ -2824,7 +2846,9 @@
      4,
      "0ff78353-a26e-4b5a-948d-1c3b41d2dd1f",
      "Oxidize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6fc26faa-94a8-433f-8863-126c2d2e73b0",
@@ -2856,10 +2880,9 @@
      "Sword of Light and Shadow"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gustaf Sjlom",
@@ -2942,7 +2965,9 @@
      4,
      "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c",
      "Talisman of Indulgence"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "e04ca2dc-873e-4d80-b1d7-4873ffdb3af5",
@@ -2969,10 +2994,9 @@
      "Shrapnel Blast"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Hannes Scholz",
@@ -3060,7 +3084,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d08e9784-75f7-4164-ac48-d06160f8c56b",
@@ -3092,10 +3118,9 @@
      "Welding Jar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Hans Joachim Hoeh",
@@ -3183,7 +3208,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d08e9784-75f7-4164-ac48-d06160f8c56b",
@@ -3215,10 +3242,9 @@
      "Welding Jar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Hideaki Maeba",
@@ -3311,7 +3337,9 @@
      4,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "d08e9784-75f7-4164-ac48-d06160f8c56b",
@@ -3348,10 +3376,9 @@
      "Terror"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ichirou Shimura",
@@ -3424,7 +3451,9 @@
      4,
      "0ff78353-a26e-4b5a-948d-1c3b41d2dd1f",
      "Oxidize"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "ea86abfa-6cab-4ef0-8463-34136fc25b59",
@@ -3446,10 +3475,9 @@
      "Troll Ascetic"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "J. Sawyer Lucy",
@@ -3512,7 +3540,9 @@
      4,
      "0ff78353-a26e-4b5a-948d-1c3b41d2dd1f",
      "Oxidize"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "b2aabfaf-5996-4b41-987a-6bd941f6ae88",
@@ -3534,10 +3564,9 @@
      "Sword of Light and Shadow"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jelger Wiegersma",
@@ -3635,7 +3664,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "6fc26faa-94a8-433f-8863-126c2d2e73b0",
@@ -3672,10 +3703,9 @@
      "Terror"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jens Thoren",
@@ -3758,7 +3788,9 @@
      3,
      "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c",
      "Talisman of Indulgence"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "daa90a75-c600-41bd-9311-ec21cf51480b",
@@ -3790,10 +3822,9 @@
      "Thought Prison"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jonathan Sonne",
@@ -3886,7 +3917,9 @@
      2,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "428cc1cb-a491-4cc4-9436-28ee8acc37d6",
@@ -3928,10 +3961,9 @@
      "Tree of Tales"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jordan Berkowitz",
@@ -4019,7 +4051,9 @@
      3,
      "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c",
      "Talisman of Indulgence"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "9e608ace-2844-419b-9204-9054127557b2",
@@ -4051,10 +4085,9 @@
      "Vulshok War Boar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jose Barbero",
@@ -4147,7 +4180,9 @@
      4,
      "382b7873-e78d-473b-8346-d92d16e8f634",
      "Tooth and Nail"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "40d45c02-6416-4e19-8fe3-0ddadf5ba627",
@@ -4179,10 +4214,9 @@
      "Tel-Jilad Chosen"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kai Budde",
@@ -4265,7 +4299,9 @@
      3,
      "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c",
      "Talisman of Indulgence"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "daa90a75-c600-41bd-9311-ec21cf51480b",
@@ -4297,10 +4333,9 @@
      "Thought Prison"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kamiel Cornelissen",
@@ -4393,7 +4428,9 @@
      4,
      "65986c1b-8e51-4604-b685-d82fa7d1263a",
      "Skullclamp"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "6fc26faa-94a8-433f-8863-126c2d2e73b0",
@@ -4425,10 +4462,9 @@
      "Terror"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Katsuhiro Mori",
@@ -4516,7 +4552,9 @@
      4,
      "e5e7e7e4-a774-4d68-8767-8ba2bae38250",
      "Tooth of Chiss-Goria"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "9167998d-5cac-47d7-99f2-f38122f7b8e7",
@@ -4553,10 +4591,9 @@
      "Terror"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kazuhiko Mitsuya",
@@ -4644,7 +4681,9 @@
      4,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "97b37822-b030-4792-bcd7-c84499f51b18",
@@ -4676,10 +4715,9 @@
      "Terror"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kazumaso Shiki",
@@ -4777,7 +4815,9 @@
      4,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "3095f2cf-05c3-4381-929f-c526b6fc30a7",
@@ -4819,10 +4859,9 @@
      "Terror"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kazuya Hirabayashi",
@@ -4905,7 +4944,9 @@
      1,
      "e5fcc5d7-6a60-4a5b-9d02-6c30041a95b9",
      "Talisman of Unity"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "10403a8c-2534-421e-8809-5fc019623452",
@@ -4937,10 +4978,9 @@
      "Shunt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kentaro Ino",
@@ -5008,7 +5048,9 @@
      4,
      "0ff78353-a26e-4b5a-948d-1c3b41d2dd1f",
      "Oxidize"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "ea86abfa-6cab-4ef0-8463-34136fc25b59",
@@ -5035,10 +5077,9 @@
      "Solemn Simulacrum"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kevin Quirk",
@@ -5121,7 +5162,9 @@
      4,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "daa90a75-c600-41bd-9311-ec21cf51480b",
@@ -5143,10 +5186,9 @@
      "Terror"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Koji Nose",
@@ -5224,7 +5266,9 @@
      1,
      "e5fcc5d7-6a60-4a5b-9d02-6c30041a95b9",
      "Talisman of Unity"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "10403a8c-2534-421e-8809-5fc019623452",
@@ -5251,10 +5295,9 @@
      "Shunt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lovre Crnobori",
@@ -5342,7 +5385,9 @@
      4,
      "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c",
      "Talisman of Indulgence"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "daa90a75-c600-41bd-9311-ec21cf51480b",
@@ -5379,10 +5424,9 @@
      "Terror"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Luigi Sbrozzi",
@@ -5445,7 +5489,9 @@
      4,
      "2c10cae2-951a-4f4f-94e4-8713b58d07dd",
      "Pyrite Spellbomb"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "10403a8c-2534-421e-8809-5fc019623452",
@@ -5472,10 +5518,9 @@
      "Shatter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Makihito Mihara",
@@ -5563,7 +5608,9 @@
      4,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "a2845761-7e43-4a88-8fc2-2d95d471b00c",
@@ -5590,10 +5637,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Martin Heidemann",
@@ -5666,7 +5712,9 @@
      4,
      "84d32e68-72b9-432d-a023-7bc6a26b8ad0",
      "Shatter"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "ec4f2266-3e8e-4194-8f06-d95ebc543661",
@@ -5703,10 +5751,9 @@
      "Sword of Light and Shadow"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Masahiko Morita",
@@ -5774,7 +5821,9 @@
      4,
      "d3c623f3-c7c9-47c0-8096-6dee3267baff",
      "Shrapnel Blast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "e04ca2dc-873e-4d80-b1d7-4873ffdb3af5",
@@ -5806,10 +5855,9 @@
      "Talisman of Indulgence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Masahiro Nishiwaki",
@@ -5887,7 +5935,9 @@
      1,
      "e5fcc5d7-6a60-4a5b-9d02-6c30041a95b9",
      "Talisman of Unity"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "10403a8c-2534-421e-8809-5fc019623452",
@@ -5914,10 +5964,9 @@
      "Shunt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Masashiro Kuroda",
@@ -5985,7 +6034,9 @@
      4,
      "d3c623f3-c7c9-47c0-8096-6dee3267baff",
      "Shrapnel Blast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "e04ca2dc-873e-4d80-b1d7-4873ffdb3af5",
@@ -6012,10 +6063,9 @@
      "Talisman of Indulgence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Massimo Guarino",
@@ -6078,7 +6128,9 @@
      4,
      "2c10cae2-951a-4f4f-94e4-8713b58d07dd",
      "Pyrite Spellbomb"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "10403a8c-2534-421e-8809-5fc019623452",
@@ -6105,10 +6157,9 @@
      "Shatter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matteo Cirigliano",
@@ -6176,7 +6227,9 @@
      2,
      "26f034b1-9a96-4371-a28e-be00b02d9d60",
      "Pulse of the Tangle"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "36a8ceb1-148b-41e0-a7bf-ceb879bf08e7",
@@ -6213,10 +6266,9 @@
      "Predator's Strike"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Michael Stranc",
@@ -6294,7 +6346,9 @@
      4,
      "f2ccc9e8-8e92-4f8c-8728-8c748630e0dd",
      "Talisman of Impulse"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "a28fc506-a98c-4b4d-a0f4-7d971489ccbb",
@@ -6326,10 +6380,9 @@
      "Viridian Zealot"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Michel Neumanin",
@@ -6397,7 +6450,9 @@
      4,
      "84d32e68-72b9-432d-a023-7bc6a26b8ad0",
      "Shatter"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "f6e1eb52-9f13-425c-8309-1b08ed6557db",
@@ -6424,10 +6479,9 @@
      "Molder Slug"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nakano Yoshitaka",
@@ -6495,7 +6549,9 @@
      4,
      "d3c623f3-c7c9-47c0-8096-6dee3267baff",
      "Shrapnel Blast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "e04ca2dc-873e-4d80-b1d7-4873ffdb3af5",
@@ -6517,10 +6573,9 @@
      "Talisman of Indulgence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nassif Gabriel",
@@ -6613,7 +6668,9 @@
      4,
      "382b7873-e78d-473b-8346-d92d16e8f634",
      "Tooth and Nail"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
@@ -6645,10 +6702,9 @@
      "Tel-Jilad Chosen"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nathan Heiss",
@@ -6746,7 +6802,9 @@
      2,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "4b033a0a-c1ae-44d7-9662-72cbbfda024b",
@@ -6788,10 +6846,9 @@
      "Tree of Tales"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Neil Reeves",
@@ -6879,7 +6936,9 @@
      4,
      "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c",
      "Talisman of Indulgence"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "a28fc506-a98c-4b4d-a0f4-7d971489ccbb",
@@ -6911,10 +6970,9 @@
      "Vulshok War Boar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nicolas Boistard",
@@ -7002,7 +7060,9 @@
      4,
      "65986c1b-8e51-4604-b685-d82fa7d1263a",
      "Skullclamp"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "5f4d0a43-ff5b-4f75-9144-a218ec352489",
@@ -7034,10 +7094,9 @@
      "Welding Jar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nicolas Labarre",
@@ -7125,7 +7184,9 @@
      4,
      "65986c1b-8e51-4604-b685-d82fa7d1263a",
      "Skullclamp"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "5f4d0a43-ff5b-4f75-9144-a218ec352489",
@@ -7157,10 +7218,9 @@
      "Welding Jar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Oriol Milano",
@@ -7258,7 +7318,9 @@
      2,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "4b033a0a-c1ae-44d7-9662-72cbbfda024b",
@@ -7290,10 +7352,9 @@
      "Welding Jar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Osaka Yusuke",
@@ -7376,7 +7437,9 @@
      1,
      "e5fcc5d7-6a60-4a5b-9d02-6c30041a95b9",
      "Talisman of Unity"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "10403a8c-2534-421e-8809-5fc019623452",
@@ -7408,10 +7471,9 @@
      "Shunt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Osamu Fujita",
@@ -7479,7 +7541,9 @@
      4,
      "d3c623f3-c7c9-47c0-8096-6dee3267baff",
      "Shrapnel Blast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "e04ca2dc-873e-4d80-b1d7-4873ffdb3af5",
@@ -7501,10 +7565,9 @@
      "Talisman of Indulgence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Patrick Tonelitsch",
@@ -7592,7 +7655,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d08e9784-75f7-4164-ac48-d06160f8c56b",
@@ -7624,10 +7689,9 @@
      "Welding Jar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Paul Rietzel",
@@ -7715,7 +7779,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "40d45c02-6416-4e19-8fe3-0ddadf5ba627",
@@ -7742,10 +7808,9 @@
      "Terror"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Paul Willis",
@@ -7848,7 +7913,9 @@
      4,
      "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c",
      "Talisman of Indulgence"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "13d92af9-a6e2-4847-b2e9-179fe0cc840e",
@@ -7880,10 +7947,9 @@
      "Slobad, Goblin Tinkerer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Raffaele Lo Moro",
@@ -7961,7 +8027,9 @@
      1,
      "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c",
      "Talisman of Indulgence"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "10403a8c-2534-421e-8809-5fc019623452",
@@ -7998,10 +8066,9 @@
      "Stalking Stones"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Raphael Levy",
@@ -8099,7 +8166,9 @@
      4,
      "382b7873-e78d-473b-8346-d92d16e8f634",
      "Tooth and Nail"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
@@ -8131,10 +8200,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Rickard ﾖsterberg",
@@ -8222,7 +8290,9 @@
      4,
      "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c",
      "Talisman of Indulgence"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "daa90a75-c600-41bd-9311-ec21cf51480b",
@@ -8269,10 +8339,9 @@
      "Thought Prison"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Roger Leu",
@@ -8355,7 +8424,9 @@
      4,
      "ee24bf27-484d-4e1c-998e-6a74e3d3f6c4",
      "Sylvan Scrying"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "a28fc506-a98c-4b4d-a0f4-7d971489ccbb",
@@ -8397,10 +8468,9 @@
      "Troll Ascetic"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Romain Clere",
@@ -8468,7 +8538,9 @@
      1,
      "54bfd255-cce6-4c67-8a18-2bc01400f4b6",
      "Stand Together"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "b2aabfaf-5996-4b41-987a-6bd941f6ae88",
@@ -8505,10 +8577,9 @@
      "Sword of Fire and Ice"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sang-Ryeol Lee",
@@ -8576,7 +8647,9 @@
      3,
      "26f034b1-9a96-4371-a28e-be00b02d9d60",
      "Pulse of the Tangle"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "10403a8c-2534-421e-8809-5fc019623452",
@@ -8603,10 +8676,9 @@
      "Stand Together"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shota Yasooka",
@@ -8689,7 +8761,9 @@
      3,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "60b6a31f-043e-4de3-ad37-67eec02114f8",
@@ -8731,10 +8805,9 @@
      "Vex"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Stefano Fiori",
@@ -8797,7 +8870,9 @@
      4,
      "2c10cae2-951a-4f4f-94e4-8713b58d07dd",
      "Pyrite Spellbomb"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "10403a8c-2534-421e-8809-5fc019623452",
@@ -8824,7 +8899,6 @@
      "Shatter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
    "fidelity": "partial"
@@ -8920,7 +8994,9 @@
      3,
      "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c",
      "Talisman of Indulgence"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "daa90a75-c600-41bd-9311-ec21cf51480b",
@@ -8942,10 +9018,9 @@
      "Welding Jar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sylvain Lauriol",
@@ -9008,7 +9083,9 @@
      4,
      "f62e9a9f-9989-4a62-b063-cca32e21fe8b",
      "Predator's Strike"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "b2aabfaf-5996-4b41-987a-6bd941f6ae88",
@@ -9050,10 +9127,9 @@
      "Sword of Light and Shadow"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tim Rivera",
@@ -9146,7 +9222,9 @@
      2,
      "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c",
      "Talisman of Indulgence"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "daa90a75-c600-41bd-9311-ec21cf51480b",
@@ -9178,10 +9256,9 @@
      "Terror"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tom Hay",
@@ -9279,7 +9356,9 @@
      4,
      "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c",
      "Talisman of Indulgence"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "13d92af9-a6e2-4847-b2e9-179fe0cc840e",
@@ -9311,10 +9390,9 @@
      "Slobad, Goblin Tinkerer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tomohiro Yokosuka",
@@ -9387,7 +9465,9 @@
      4,
      "0ff78353-a26e-4b5a-948d-1c3b41d2dd1f",
      "Oxidize"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "ea86abfa-6cab-4ef0-8463-34136fc25b59",
@@ -9409,10 +9489,9 @@
      "Troll Ascetic"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tsuyoshi Fujita",
@@ -9480,7 +9559,9 @@
      4,
      "d3c623f3-c7c9-47c0-8096-6dee3267baff",
      "Shrapnel Blast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "e04ca2dc-873e-4d80-b1d7-4873ffdb3af5",
@@ -9502,10 +9583,9 @@
      "Talisman of Indulgence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tsuyoshi Ikeda",
@@ -9583,7 +9663,9 @@
      1,
      "e5fcc5d7-6a60-4a5b-9d02-6c30041a95b9",
      "Talisman of Unity"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "10403a8c-2534-421e-8809-5fc019623452",
@@ -9610,10 +9692,9 @@
      "Shunt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tuomas Vanhanen",
@@ -9711,7 +9792,9 @@
      4,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "13d92af9-a6e2-4847-b2e9-179fe0cc840e",
@@ -9753,10 +9836,9 @@
      "Wail of the Nim"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ulf Baldrian",
@@ -9849,7 +9931,9 @@
      3,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "8dc067bf-f78f-4ac4-b6e7-b305c42cf0bc",
@@ -9881,10 +9965,9 @@
      "Welding Jar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Werner Cloete",
@@ -9952,7 +10035,9 @@
      4,
      "26f034b1-9a96-4371-a28e-be00b02d9d60",
      "Pulse of the Tangle"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "36a8ceb1-148b-41e0-a7bf-ceb879bf08e7",
@@ -9979,10 +10064,9 @@
      "Skullclamp"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yann Hamon",
@@ -10070,7 +10154,9 @@
      4,
      "65986c1b-8e51-4604-b685-d82fa7d1263a",
      "Skullclamp"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "daa90a75-c600-41bd-9311-ec21cf51480b",
@@ -10102,10 +10188,9 @@
      "Welding Jar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yi Jie Lin",
@@ -10198,7 +10283,9 @@
      4,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "2e03e44a-9fff-4490-859f-b42e89e8563a",
@@ -10230,10 +10317,9 @@
      "Terror"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yuen Kwan Ching",
@@ -10321,7 +10407,9 @@
      4,
      "65986c1b-8e51-4604-b685-d82fa7d1263a",
      "Skullclamp"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "6fc26faa-94a8-433f-8863-126c2d2e73b0",
@@ -10353,7 +10441,6 @@
      "Welding Jar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130623122508/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptkob04/day2decks",
    "source": "Wizards coverage (archived)",
    "fidelity": "partial"

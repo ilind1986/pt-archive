@@ -2,6 +2,7 @@
  "event_id": "2005-pt-los-angeles",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
   "articles": [
    "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
@@ -16,8 +17,7 @@
   "day2_players": null,
   "rule": "complete decklists",
   "whole_field": true,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {
@@ -141,7 +141,9 @@
      3,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -173,10 +175,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Aaron Simpson",
@@ -289,7 +290,9 @@
      4,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "bddf5e9a-7c41-45a8-8fa1-18093c408e15",
@@ -346,10 +349,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Aaron Vanderbeek",
@@ -437,7 +439,9 @@
      3,
      "842578ca-0a86-4e96-bfd5-45931488f7c1",
      "Violent Eruption"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -464,10 +468,9 @@
      "Kataki, War's Wage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Adam Chambers",
@@ -565,7 +568,9 @@
      2,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -602,10 +607,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Adam Fox",
@@ -693,7 +697,9 @@
      2,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "b215196a-3716-451f-bdbd-d16c05ace5b4",
@@ -725,10 +731,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Adam Horvath",
@@ -821,7 +826,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "b071bbaf-79fa-413b-807b-2cc86c8a8125",
@@ -863,10 +870,9 @@
      "Wing Shards"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Adam Racht",
@@ -974,7 +980,9 @@
      3,
      "b8b9e6fd-b3ed-4fbc-8753-74018fa33caa",
      "Roar of the Wurm"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "579cbd92-797f-4cdf-91ed-fca7a523eae5",
@@ -1006,10 +1014,9 @@
      "Wonder"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Adam Yarchick",
@@ -1117,7 +1124,9 @@
      3,
      "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
      "Pithing Needle"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -1144,10 +1153,9 @@
      "Sword of Fire and Ice"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Adrian Olivera",
@@ -1255,7 +1263,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "dc8210b4-8e17-4156-994b-e95e215e3e34",
@@ -1282,10 +1292,9 @@
      "Rule of Law"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Akira Asahara",
@@ -1378,7 +1387,9 @@
      4,
      "9e7ade56-ab68-42ab-8a6f-bc38957f1563",
      "Terrarion"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "4c68282b-776f-463a-9652-f611538c53ee",
@@ -1445,10 +1456,9 @@
      "Roar of the Wurm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Akiriro Kawamura",
@@ -1541,7 +1551,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6fc26faa-94a8-433f-8863-126c2d2e73b0",
@@ -1578,10 +1590,9 @@
      "Scale of Chiss-Goria"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alejandro Perez",
@@ -1669,7 +1680,9 @@
      2,
      "d3c623f3-c7c9-47c0-8096-6dee3267baff",
      "Shrapnel Blast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -1696,10 +1709,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alex Lieberman",
@@ -1792,7 +1804,9 @@
      2,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "3095f2cf-05c3-4381-929f-c526b6fc30a7",
@@ -1814,10 +1828,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alex O'Connell",
@@ -1905,7 +1918,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "6fc26faa-94a8-433f-8863-126c2d2e73b0",
@@ -1937,10 +1952,9 @@
      "Shrapnel Blast"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alex Wappelhorst",
@@ -2043,7 +2057,9 @@
      4,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -2075,10 +2091,9 @@
      "Silver Knight"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alexandre Peset",
@@ -2201,7 +2216,9 @@
      2,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -2238,10 +2255,9 @@
      "Stalking Stones"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ander Zurimendi",
@@ -2334,7 +2350,9 @@
      3,
      "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
      "Pithing Needle"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "b215196a-3716-451f-bdbd-d16c05ace5b4",
@@ -2361,10 +2379,9 @@
      "Sulfuric Vortex"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andre Muller",
@@ -2477,7 +2494,9 @@
      4,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
@@ -2524,10 +2543,9 @@
      "Terminate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andrea Failla",
@@ -2635,7 +2653,9 @@
      4,
      "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
      "Chrome Mox"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -2657,10 +2677,9 @@
      "Sphere of Law"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andrei Häyrynen",
@@ -2773,7 +2792,9 @@
      1,
      "6257c2fd-005f-41e3-8a72-af76df1eb134",
      "Terminate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
@@ -2825,10 +2846,9 @@
      "Stifle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andrew Buchanan",
@@ -2921,7 +2941,9 @@
      3,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "64446130-46d0-4129-a718-ed6a04218100",
@@ -2948,10 +2970,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andrew Pacifico",
@@ -3059,7 +3080,9 @@
      2,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -3101,10 +3124,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andrew Stokinger",
@@ -3197,7 +3219,9 @@
      2,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "4c68282b-776f-463a-9652-f611538c53ee",
@@ -3239,10 +3263,9 @@
      "Pyroclasm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andy Custer",
@@ -3355,7 +3378,9 @@
      1,
      "b8b9e6fd-b3ed-4fbc-8753-74018fa33caa",
      "Roar of the Wurm"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "579cbd92-797f-4cdf-91ed-fca7a523eae5",
@@ -3387,10 +3412,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Aniol Alcaraz",
@@ -3498,7 +3522,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "dc8210b4-8e17-4156-994b-e95e215e3e34",
@@ -3525,10 +3551,9 @@
      "Shock"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Antoine Ruel",
@@ -3651,7 +3676,9 @@
      2,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "64446130-46d0-4129-a718-ed6a04218100",
@@ -3693,10 +3720,9 @@
      "Stalking Stones"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Anton Jonsson",
@@ -3849,7 +3875,9 @@
      3,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -3916,10 +3944,9 @@
      "Tsabo's Decree"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Antonino De Rosa",
@@ -4012,7 +4039,9 @@
      2,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "3095f2cf-05c3-4381-929f-c526b6fc30a7",
@@ -4034,10 +4063,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Antonio Pereira",
@@ -4125,7 +4153,9 @@
      1,
      "b27bc09a-ebea-498c-87f2-753852569a73",
      "Sparksmith"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -4167,10 +4197,9 @@
      "Rathi Dragon"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Antti Malin",
@@ -4273,7 +4302,9 @@
      4,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -4305,10 +4336,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Arnost Zidek",
@@ -4396,7 +4426,9 @@
      4,
      "800c258a-cfc4-4a54-a667-065ea8dea69e",
      "Lightning Helix"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "b373e978-c58b-465a-b68a-9d4acec9dce0",
@@ -4418,10 +4450,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Artem Duskevich",
@@ -4529,7 +4560,9 @@
      2,
      "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
      "Pithing Needle"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -4561,10 +4594,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Arthur Morris",
@@ -4672,7 +4704,9 @@
      2,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7975cb9d-d37e-44f8-9614-86d2ad453c35",
@@ -4729,10 +4763,9 @@
      "Viridian Zealot"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Austin Chaney",
@@ -4815,7 +4848,9 @@
      4,
      "98fa5a06-0553-40fd-999c-bc31c9b3f4db",
      "Volcanic Hammer"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -4837,10 +4872,9 @@
      "Pyroclasm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Avri Rahamim",
@@ -4938,7 +4972,9 @@
      2,
      "a38ad1aa-fc12-49be-b9f7-fe287597a5ca",
      "Sprouting Vines"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ef100544-3e6d-4661-a1d1-8b02e58c059c",
@@ -4985,10 +5021,9 @@
      "Suppress"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Baojie Felix Leong",
@@ -5071,7 +5106,9 @@
      3,
      "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
      "Pithing Needle"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "b215196a-3716-451f-bdbd-d16c05ace5b4",
@@ -5093,10 +5130,9 @@
      "Sulfuric Vortex"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ben Blackman",
@@ -5189,7 +5225,9 @@
      3,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "3095f2cf-05c3-4381-929f-c526b6fc30a7",
@@ -5211,10 +5249,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Benjamin Caumes",
@@ -5332,7 +5369,9 @@
      2,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -5364,10 +5403,9 @@
      "Stifle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Benjamin Peebles-Mundy",
@@ -5455,7 +5493,9 @@
      3,
      "842578ca-0a86-4e96-bfd5-45931488f7c1",
      "Violent Eruption"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -5482,10 +5522,9 @@
      "Kataki, War's Wage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Bernardo da Costa Cabral",
@@ -5618,7 +5657,9 @@
      2,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -5655,10 +5696,9 @@
      "Ray of Revelation"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Bill Stark",
@@ -5756,7 +5796,9 @@
      2,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "3095f2cf-05c3-4381-929f-c526b6fc30a7",
@@ -5783,10 +5825,9 @@
      "Shatter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Blake Quelle",
@@ -5874,7 +5915,9 @@
      1,
      "51991d28-137e-4690-a674-d852b904bd1a",
      "Revive"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -5926,10 +5969,9 @@
      "Seedtime"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Bram Snepvangers",
@@ -6027,7 +6069,9 @@
      4,
      "9e7ade56-ab68-42ab-8a6f-bc38957f1563",
      "Terrarion"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "4c68282b-776f-463a-9652-f611538c53ee",
@@ -6069,10 +6113,9 @@
      "Roar of the Wurm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brandon Scheel",
@@ -6165,7 +6208,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "6fc26faa-94a8-433f-8863-126c2d2e73b0",
@@ -6192,10 +6237,9 @@
      "Welding Jar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brett McCleaf",
@@ -6288,7 +6332,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "6fc26faa-94a8-433f-8863-126c2d2e73b0",
@@ -6315,10 +6361,9 @@
      "Seething Song"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brett Reason",
@@ -6421,7 +6466,9 @@
      2,
      "2ccdc60a-49a9-44b9-a7af-0ebf18b26785",
      "Sword of Fire and Ice"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -6463,10 +6510,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Camille Fenet",
@@ -6559,7 +6605,9 @@
      2,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -6586,10 +6634,9 @@
      "Naturalize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Carlos Romao",
@@ -6692,7 +6739,9 @@
      2,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -6719,10 +6768,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Cesar Baldellon",
@@ -6815,7 +6863,9 @@
      1,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "dc8210b4-8e17-4156-994b-e95e215e3e34",
@@ -6842,10 +6892,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Chih-Hsiang Chang",
@@ -6938,7 +6987,9 @@
      4,
      "0b137853-7cb9-424b-8285-12938991eafb",
      "Pillage"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -6965,10 +7016,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Chikara Nakajima",
@@ -7061,7 +7111,9 @@
      3,
      "6257c2fd-005f-41e3-8a72-af76df1eb134",
      "Terminate"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -7088,10 +7140,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Chris Kelly",
@@ -7184,7 +7235,9 @@
      4,
      "2ccdc60a-49a9-44b9-a7af-0ebf18b26785",
      "Sword of Fire and Ice"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
@@ -7231,10 +7284,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Chris McDaniel",
@@ -7322,7 +7374,9 @@
      1,
      "51991d28-137e-4690-a674-d852b904bd1a",
      "Revive"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -7374,10 +7428,9 @@
      "Words of Wisdom"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Christian Dietl",
@@ -7480,7 +7533,9 @@
      4,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -7507,10 +7562,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Christian Kreher",
@@ -7618,7 +7672,9 @@
      2,
      "2ccdc60a-49a9-44b9-a7af-0ebf18b26785",
      "Sword of Fire and Ice"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d08e9784-75f7-4164-ac48-d06160f8c56b",
@@ -7650,10 +7706,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Christian von Kalkstein",
@@ -7766,7 +7821,9 @@
      2,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -7813,10 +7870,9 @@
      "Viridian Zealot"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Christoph Huber",
@@ -7924,7 +7980,9 @@
      3,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -7946,10 +8004,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Christopher Davis",
@@ -8047,7 +8104,9 @@
      4,
      "bc3d5911-3580-4132-9daf-2826495b5739",
      "Stitch Together"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
@@ -8079,10 +8138,9 @@
      "Shadow of Doubt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Craig Edwards",
@@ -8175,7 +8233,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6fc26faa-94a8-433f-8863-126c2d2e73b0",
@@ -8207,10 +8267,9 @@
      "Relic Barrier"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Craig Jones",
@@ -8333,7 +8392,9 @@
      2,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -8365,10 +8426,9 @@
      "Ray of Revelation"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Craig Krempels",
@@ -8456,7 +8516,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "64446130-46d0-4129-a718-ed6a04218100",
@@ -8493,10 +8555,9 @@
      "Welding Jar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Dallin Atkinson",
@@ -8599,7 +8660,9 @@
      3,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "dd3fd7cd-d8a1-48e2-861d-c7c40086dc75",
@@ -8631,10 +8694,9 @@
      "Vindicate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Damien Brerat",
@@ -8732,7 +8794,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -8774,10 +8838,9 @@
      "Wing Shards"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Daniel Fior",
@@ -8865,7 +8928,9 @@
      3,
      "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
      "Pithing Needle"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "b215196a-3716-451f-bdbd-d16c05ace5b4",
@@ -8892,10 +8957,9 @@
      "Sulfuric Vortex"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Darrell Schinkel",
@@ -8998,7 +9062,9 @@
      3,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "132ca99a-a3c7-4ed6-b4d0-0edcd7140ca2",
@@ -9050,10 +9116,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Carvajal",
@@ -9181,7 +9246,9 @@
      4,
      "d71cd08e-3e84-41ff-b9db-9e343c0af6b4",
      "Remand"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -9248,10 +9315,9 @@
      "Upheaval"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Ochoa",
@@ -9344,7 +9410,9 @@
      3,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "6fc26faa-94a8-433f-8863-126c2d2e73b0",
@@ -9366,10 +9434,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Shields",
@@ -9462,7 +9529,9 @@
      4,
      "64bf8929-f5f2-4d50-8667-13b1d007bcfc",
      "Seething Song"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "a28fc506-a98c-4b4d-a0f4-7d971489ccbb",
@@ -9489,10 +9558,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Tu",
@@ -9595,7 +9663,9 @@
      1,
      "685a7f67-6809-4386-990f-c52d1846a584",
      "Rude Awakening"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -9657,10 +9727,9 @@
      "Sphere of Law"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Williams",
@@ -9788,7 +9857,9 @@
      4,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -9810,10 +9881,9 @@
      "Kataki, War's Wage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Davide Gubitta",
@@ -9906,7 +9976,9 @@
      4,
      "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
      "Chrome Mox"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -9928,10 +10000,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Dennis Johannsen",
@@ -10024,7 +10095,9 @@
      4,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -10061,10 +10134,9 @@
      "Terror"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Derek Huang",
@@ -10167,7 +10239,9 @@
      4,
      "9e7ade56-ab68-42ab-8a6f-bc38957f1563",
      "Terrarion"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "13a884b5-8970-4d71-9082-a8b6c8db9a01",
@@ -10199,10 +10273,9 @@
      "Obliterate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Domingo Ottati",
@@ -10340,7 +10413,9 @@
      1,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "36937483-30cb-449a-8028-75017a124922",
@@ -10402,10 +10477,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Don Smith",
@@ -10503,7 +10577,9 @@
      2,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -10540,10 +10616,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ed Greer",
@@ -10646,7 +10721,9 @@
      3,
      "acdf9fb0-96eb-4520-bd4b-b6480c7c9b29",
      "Smother"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -10688,10 +10765,9 @@
      "Smother"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Edgar Murguia Leiva",
@@ -10789,7 +10865,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -10821,10 +10899,9 @@
      "Stifle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Elie Ferretti",
@@ -10922,7 +10999,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -10949,10 +11028,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Emilio Lopez Campos",
@@ -11060,7 +11138,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -11112,10 +11192,9 @@
      "Stifle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Enne Faber",
@@ -11228,7 +11307,9 @@
      2,
      "25fc3bc2-d852-4f52-9adb-c7e35c06f3af",
      "Patriarch's Bidding"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -11270,10 +11351,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Enrico Vigato",
@@ -11386,7 +11466,9 @@
      4,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9",
@@ -11418,10 +11500,9 @@
      "Smother"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Eric Froelich",
@@ -11519,7 +11600,9 @@
      4,
      "9e7ade56-ab68-42ab-8a6f-bc38957f1563",
      "Terrarion"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "4c68282b-776f-463a-9652-f611538c53ee",
@@ -11566,10 +11649,9 @@
      "Seedtime"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Erik Gröndahl",
@@ -11692,7 +11774,9 @@
      4,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "f5e3c26c-c28c-455f-a682-2597e4b92d10",
@@ -11724,10 +11808,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ernesto Padilla",
@@ -11820,7 +11903,9 @@
      4,
      "706ae742-1807-44b7-a4fa-f2e26f61519a",
      "Wild Growth"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -11877,10 +11962,9 @@
      "Stifle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ernie Marchesano",
@@ -12003,7 +12087,9 @@
      2,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -12025,10 +12111,9 @@
      "Oxidize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ervin Tormos",
@@ -12116,7 +12201,9 @@
      3,
      "842578ca-0a86-4e96-bfd5-45931488f7c1",
      "Violent Eruption"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -12143,10 +12230,9 @@
      "Kataki, War's Wage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Eugene Harvey",
@@ -12239,7 +12325,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "64446130-46d0-4129-a718-ed6a04218100",
@@ -12276,10 +12364,9 @@
      "Welding Jar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Eugene Levin",
@@ -12367,7 +12454,9 @@
      1,
      "51991d28-137e-4690-a674-d852b904bd1a",
      "Revive"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -12424,10 +12513,9 @@
      "Seedtime"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Fabio Reinhardt",
@@ -12530,7 +12618,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "dc8210b4-8e17-4156-994b-e95e215e3e34",
@@ -12557,10 +12647,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Federico Trobia",
@@ -12648,7 +12737,9 @@
      2,
      "25fc3bc2-d852-4f52-9adb-c7e35c06f3af",
      "Patriarch's Bidding"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -12675,10 +12766,9 @@
      "Terminate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Fernando Dominguez",
@@ -12801,7 +12891,9 @@
      4,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -12853,10 +12945,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Francois Bricout",
@@ -12949,7 +13040,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -12981,10 +13074,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Frank Karsten",
@@ -13127,7 +13219,9 @@
      2,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -13174,10 +13268,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Fredrik Boberg",
@@ -13270,7 +13363,9 @@
      4,
      "1a85ba2b-ae10-4917-954a-7709b75a9740",
      "Tainted Pact"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -13312,10 +13407,9 @@
      "Yosei, the Morning Star"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Fried Meulders",
@@ -13448,7 +13542,9 @@
      2,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -13485,10 +13581,9 @@
      "Ray of Revelation"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gabe Walls",
@@ -13811,7 +13906,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -13838,10 +13935,9 @@
      "Shadow of Doubt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gabriel Nassif",
@@ -13939,7 +14035,9 @@
      4,
      "9e7ade56-ab68-42ab-8a6f-bc38957f1563",
      "Terrarion"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "4c68282b-776f-463a-9652-f611538c53ee",
@@ -13991,10 +14089,9 @@
      "Sensei's Divining Top"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gadiel Szleifer",
@@ -14092,7 +14189,9 @@
      2,
      "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
      "Pithing Needle"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -14119,10 +14218,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gary Cornwall",
@@ -14220,7 +14318,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -14252,10 +14352,9 @@
      "Wing Shards"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Genki Taru",
@@ -14338,7 +14437,9 @@
      1,
      "51991d28-137e-4690-a674-d852b904bd1a",
      "Revive"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -14400,10 +14501,9 @@
      "Stifle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Geoffrey Siron",
@@ -14526,7 +14626,9 @@
      2,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -14563,10 +14665,9 @@
      "Ray of Revelation"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Georgi Benev",
@@ -14689,7 +14790,9 @@
      2,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -14751,10 +14854,9 @@
      "Smother"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gerard Fabiano",
@@ -14887,7 +14989,9 @@
      2,
      "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
      "Upheaval"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
@@ -14949,10 +15053,9 @@
      "Tsabo's Decree"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gerardo Godinez Estrada",
@@ -15095,7 +15198,9 @@
      1,
      "acdf9fb0-96eb-4520-bd4b-b6480c7c9b29",
      "Smother"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -15147,10 +15252,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gerry Thompson",
@@ -15238,7 +15342,9 @@
      3,
      "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
      "Pithing Needle"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -15265,10 +15371,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Go Anan",
@@ -15361,7 +15466,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -15398,10 +15505,9 @@
      "Scale of Chiss-Goria"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Graeme McIntyre",
@@ -15489,7 +15595,9 @@
      2,
      "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
      "Chrome Mox"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "ff48cf80-4950-4ae4-9f7c-8d826b2f26f7",
@@ -15516,10 +15624,9 @@
      "Sword of Fire and Ice"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Greg Ullmann",
@@ -15612,7 +15719,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "c61fe162-2202-4e56-9ba0-393547f9875f",
@@ -15634,10 +15743,9 @@
      "Stifle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Greg Weiss",
@@ -15735,7 +15843,9 @@
      2,
      "ae0a1d9c-19cb-42ee-97c3-464e38e84615",
      "Twilight's Call"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "4135131d-4653-4767-ad1d-68c9bf393c3a",
@@ -15772,10 +15882,9 @@
      "Twilight's Call"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Guido Gucci",
@@ -15883,7 +15992,9 @@
      3,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -15935,10 +16046,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Harald Stein",
@@ -16046,7 +16156,9 @@
      4,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -16078,10 +16190,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Hirokazu Kishida",
@@ -16169,7 +16280,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -16196,10 +16309,9 @@
      "Shatter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Hiroki Hayashi",
@@ -16337,7 +16449,9 @@
      3,
      "382b7873-e78d-473b-8346-d92d16e8f634",
      "Tooth and Nail"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -16384,10 +16498,9 @@
      "Tooth and Nail"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Hiroki Takeda",
@@ -16480,7 +16593,9 @@
      4,
      "64bf8929-f5f2-4d50-8667-13b1d007bcfc",
      "Seething Song"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -16507,10 +16622,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Hiromitsu Okutomi",
@@ -16628,7 +16742,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "ef100544-3e6d-4661-a1d1-8b02e58c059c",
@@ -16660,10 +16776,9 @@
      "Xantid Swarm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Hironobu Hasegawa",
@@ -16781,7 +16896,9 @@
      3,
      "62e44e0d-eda0-4275-8367-49dab9a087c3",
      "Pernicious Deed"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "e77e8768-3ea8-44f9-aba6-1e023e006946",
@@ -16828,10 +16945,9 @@
      "Pyroclasm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Homi-Gi Tsai",
@@ -16954,7 +17070,9 @@
      4,
      "382b7873-e78d-473b-8346-d92d16e8f634",
      "Tooth and Nail"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -16981,10 +17099,9 @@
      "Plow Under"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ichiro Shimura",
@@ -17072,7 +17189,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "dc8210b4-8e17-4156-994b-e95e215e3e34",
@@ -17104,10 +17223,9 @@
      "Welding Jar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Itaru Ishida",
@@ -17235,7 +17353,9 @@
      2,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "b071bbaf-79fa-413b-807b-2cc86c8a8125",
@@ -17292,10 +17412,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "James Beeton",
@@ -17378,7 +17497,9 @@
      1,
      "51991d28-137e-4690-a674-d852b904bd1a",
      "Revive"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -17440,10 +17561,9 @@
      "Seedtime"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "James Gates",
@@ -17541,7 +17661,9 @@
      3,
      "fc401c08-514d-43ea-9f57-6c3afe7c2652",
      "Pulse of the Fields"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "27ffa6e9-c161-4f53-8b41-7fae5f199f41",
@@ -17568,10 +17690,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "James King",
@@ -17669,7 +17790,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -17696,10 +17819,9 @@
      "Kataki, War's Wage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jan Brodzak",
@@ -17797,7 +17919,9 @@
      4,
      "9e7ade56-ab68-42ab-8a6f-bc38957f1563",
      "Terrarion"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "4c68282b-776f-463a-9652-f611538c53ee",
@@ -17849,10 +17973,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jason Barker",
@@ -17930,7 +18053,9 @@
      3,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -17952,10 +18077,9 @@
      "Oxidize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "partial"
   },
   {
    "player": "Jason Brown",
@@ -18048,7 +18172,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "cad19ad2-3ea9-43f5-bb5a-b0793402fab0",
@@ -18075,10 +18201,9 @@
      "Welding Jar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Javier Dominguez",
@@ -18206,7 +18331,9 @@
      4,
      "382b7873-e78d-473b-8346-d92d16e8f634",
      "Tooth and Nail"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "36937483-30cb-449a-8028-75017a124922",
@@ -18268,10 +18395,9 @@
      "Urza's Tower"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jeff Cunningham",
@@ -18364,7 +18490,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "64446130-46d0-4129-a718-ed6a04218100",
@@ -18396,10 +18524,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jeff Liu",
@@ -18502,7 +18629,9 @@
      4,
      "9e7ade56-ab68-42ab-8a6f-bc38957f1563",
      "Terrarion"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "4c68282b-776f-463a-9652-f611538c53ee",
@@ -18554,10 +18683,9 @@
      "Terashi's Grasp"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jeff Novekoff",
@@ -18670,7 +18798,9 @@
      2,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "dd3fd7cd-d8a1-48e2-861d-c7c40086dc75",
@@ -18732,10 +18862,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jelger Wiegersma",
@@ -18873,7 +19002,9 @@
      2,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -18915,10 +19046,9 @@
      "Naturalize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jeremy Jackson",
@@ -19026,7 +19156,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "dc8210b4-8e17-4156-994b-e95e215e3e34",
@@ -19053,10 +19185,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jeremy Sallie",
@@ -19149,7 +19280,9 @@
      3,
      "b3b00911-ece7-4484-bc36-f211ce72b6cc",
      "Stifle"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "cbc052e7-817f-43b0-b8e3-96b1644d798b",
@@ -19186,10 +19319,9 @@
      "Uyo, Silent Prophet"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jeroen Remie",
@@ -19317,7 +19449,9 @@
      2,
      "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
      "Upheaval"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
@@ -19374,10 +19508,9 @@
      "Tsabo's Decree"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jerret Rocha",
@@ -19490,7 +19623,9 @@
      4,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -19542,10 +19677,9 @@
      "Pulse of the Fields"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jesse Holland",
@@ -19648,7 +19782,9 @@
      4,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -19705,10 +19841,9 @@
      "Visara the Dreadful"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jia Wu",
@@ -19831,7 +19966,9 @@
      2,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "8203c621-a1a0-4865-8c9a-0d4064c86107",
@@ -19888,10 +20025,9 @@
      "Ravenous Baloth"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jin Okamoto",
@@ -20024,7 +20160,9 @@
      2,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "b071bbaf-79fa-413b-807b-2cc86c8a8125",
@@ -20076,10 +20214,9 @@
      "Tsabo's Decree"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Joao Rafael",
@@ -20162,7 +20299,9 @@
      4,
      "6e880df6-fc00-43d2-a9c8-f575f40b78c6",
      "Stone Rain"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "3a51485b-31b2-4fa5-824a-a919f9d28ca8",
@@ -20214,10 +20353,9 @@
      "Pyroclasm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Joe Angelo",
@@ -20305,7 +20443,9 @@
      3,
      "b27bc09a-ebea-498c-87f2-753852569a73",
      "Sparksmith"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -20327,10 +20467,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "partial"
   },
   {
    "player": "Johan Kennes",
@@ -20423,7 +20562,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "dc4a4996-108a-4aac-850f-2d9f76403446",
@@ -20465,10 +20606,9 @@
      "Suppression Field"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Johan Sadeghpour",
@@ -20621,7 +20761,9 @@
      3,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -20688,10 +20830,9 @@
      "Tsabo's Decree"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "John Alesi-Mullen",
@@ -20784,7 +20925,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "3095f2cf-05c3-4381-929f-c526b6fc30a7",
@@ -20811,10 +20954,9 @@
      "Welding Jar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "John Fiorillo",
@@ -20902,7 +21044,9 @@
      1,
      "51991d28-137e-4690-a674-d852b904bd1a",
      "Revive"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -20959,10 +21103,9 @@
      "Words of Wisdom"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "John Pelcak",
@@ -21060,7 +21203,9 @@
      3,
      "1a85ba2b-ae10-4917-954a-7709b75a9740",
      "Tainted Pact"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -21097,10 +21242,9 @@
      "Yosei, the Morning Star"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jon Kosmidis",
@@ -21208,7 +21352,9 @@
      3,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "36937483-30cb-449a-8028-75017a124922",
@@ -21260,10 +21406,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jonathan Bergström",
@@ -21366,7 +21511,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "dc8210b4-8e17-4156-994b-e95e215e3e34",
@@ -21388,10 +21535,9 @@
      "Smother"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jonathan Goudonnet",
@@ -21504,7 +21650,9 @@
      4,
      "64bf8929-f5f2-4d50-8667-13b1d007bcfc",
      "Seething Song"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -21531,10 +21679,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jonathan Sonne",
@@ -21627,7 +21774,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "64446130-46d0-4129-a718-ed6a04218100",
@@ -21664,10 +21813,9 @@
      "Welding Jar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jose Barbero",
@@ -21765,7 +21913,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -21792,10 +21942,9 @@
      "Relic Barrier"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Joseph Kambourakis",
@@ -21888,7 +22037,9 @@
      4,
      "9e7ade56-ab68-42ab-8a6f-bc38957f1563",
      "Terrarion"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "4c68282b-776f-463a-9652-f611538c53ee",
@@ -21935,10 +22086,9 @@
      "Terashi's Grasp"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Josh Beck",
@@ -22046,7 +22196,9 @@
      4,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "dd3fd7cd-d8a1-48e2-861d-c7c40086dc75",
@@ -22088,10 +22240,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Joshua Ravitz",
@@ -22174,7 +22325,9 @@
      4,
      "64bf8929-f5f2-4d50-8667-13b1d007bcfc",
      "Seething Song"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "a28fc506-a98c-4b4d-a0f4-7d971489ccbb",
@@ -22206,10 +22359,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jr. Celso Zampere",
@@ -22307,7 +22459,9 @@
      2,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -22334,10 +22488,9 @@
      "Naturalize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Julien Goron",
@@ -22440,7 +22593,9 @@
      3,
      "99f9a4c8-b59f-4a41-8577-6c1e4684b240",
      "Worship"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -22467,10 +22622,9 @@
      "Worship"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Julien Nuijten",
@@ -22613,7 +22767,9 @@
      2,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -22660,10 +22816,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jun'ichiro Bando",
@@ -22751,7 +22906,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "dc8210b4-8e17-4156-994b-e95e215e3e34",
@@ -22783,10 +22940,9 @@
      "Welding Jar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Justin Morcate",
@@ -22874,7 +23030,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "3095f2cf-05c3-4381-929f-c526b6fc30a7",
@@ -22901,10 +23059,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kamiel Cornelissen",
@@ -23047,7 +23204,9 @@
      2,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -23094,10 +23253,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Karl Briem",
@@ -23190,7 +23348,9 @@
      4,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "30b24e8e-3b0e-4d8e-90f3-f66eb7c1858c",
@@ -23252,10 +23412,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Katherine Donnelly",
@@ -23353,7 +23512,9 @@
      3,
      "25fc3bc2-d852-4f52-9adb-c7e35c06f3af",
      "Patriarch's Bidding"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "e77e8768-3ea8-44f9-aba6-1e023e006946",
@@ -23375,10 +23536,9 @@
      "Terminate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Katsuhiko Okumura",
@@ -23496,7 +23656,9 @@
      3,
      "62e44e0d-eda0-4275-8367-49dab9a087c3",
      "Pernicious Deed"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "e77e8768-3ea8-44f9-aba6-1e023e006946",
@@ -23543,10 +23705,9 @@
      "Pyroclasm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Katsuhiro Mori",
@@ -23649,7 +23810,9 @@
      3,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -23696,10 +23859,9 @@
      "Sphere of Law"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kei Ikeda",
@@ -23822,7 +23984,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "b071bbaf-79fa-413b-807b-2cc86c8a8125",
@@ -23884,10 +24048,9 @@
      "Wing Shards"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kenji Tsumura",
@@ -24035,7 +24198,9 @@
      1,
      "acdf9fb0-96eb-4520-bd4b-b6480c7c9b29",
      "Smother"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "b071bbaf-79fa-413b-807b-2cc86c8a8125",
@@ -24097,10 +24262,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kevin Desprez",
@@ -24198,7 +24362,9 @@
      3,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "4c68282b-776f-463a-9652-f611538c53ee",
@@ -24240,10 +24406,9 @@
      "Seedtime"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kirk Dalton",
@@ -24371,7 +24536,9 @@
      4,
      "382b7873-e78d-473b-8346-d92d16e8f634",
      "Tooth and Nail"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -24403,10 +24570,9 @@
      "Xantid Swarm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Klaus Joens",
@@ -24519,7 +24685,9 @@
      4,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
@@ -24566,10 +24734,9 @@
      "Terminate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kostya Synakh",
@@ -24662,7 +24829,9 @@
      3,
      "2ccdc60a-49a9-44b9-a7af-0ebf18b26785",
      "Sword of Fire and Ice"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -24694,10 +24863,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Koutarou Otsuka",
@@ -24825,7 +24993,9 @@
      2,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "b071bbaf-79fa-413b-807b-2cc86c8a8125",
@@ -24882,10 +25052,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kyle Goodman",
@@ -25013,7 +25182,9 @@
      4,
      "382b7873-e78d-473b-8346-d92d16e8f634",
      "Tooth and Nail"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "df2738fe-9cd1-4347-8808-105fcfde1190",
@@ -25060,10 +25231,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kyle Jefferson",
@@ -25186,7 +25356,9 @@
      1,
      "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
      "Upheaval"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -25243,10 +25415,9 @@
      "Stifle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kyle Monson",
@@ -25339,7 +25510,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -25361,10 +25534,9 @@
      "Smother"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kyle Montgomery",
@@ -25452,7 +25624,9 @@
      2,
      "25fc3bc2-d852-4f52-9adb-c7e35c06f3af",
      "Patriarch's Bidding"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -25494,10 +25668,9 @@
      "Patriarch's Bidding"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kyle Saugier",
@@ -25595,7 +25768,9 @@
      2,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d08e9784-75f7-4164-ac48-d06160f8c56b",
@@ -25647,10 +25822,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kyle Tracy",
@@ -25743,7 +25917,9 @@
      3,
      "842578ca-0a86-4e96-bfd5-45931488f7c1",
      "Violent Eruption"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -25770,10 +25946,9 @@
      "Kataki, War's Wage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lasse Nørgaard",
@@ -25881,7 +26056,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "df2738fe-9cd1-4347-8808-105fcfde1190",
@@ -25938,10 +26115,9 @@
      "Vengeful Dreams"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lucas Glavin",
@@ -26034,7 +26210,9 @@
      3,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "4c68282b-776f-463a-9652-f611538c53ee",
@@ -26081,10 +26259,9 @@
      "Terashi's Grasp"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lucien Bui",
@@ -26177,7 +26354,9 @@
      3,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "dc8210b4-8e17-4156-994b-e95e215e3e34",
@@ -26199,10 +26378,9 @@
      "Wooded Foothills"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Luis Scott-Vargas",
@@ -26305,7 +26483,9 @@
      3,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9",
@@ -26337,10 +26517,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Luke Weaver",
@@ -26483,7 +26662,9 @@
      3,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "7975cb9d-d37e-44f8-9614-86d2ad453c35",
@@ -26525,10 +26706,9 @@
      "Seedtime"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marc Pohlmuller",
@@ -26631,7 +26811,9 @@
      4,
      "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
      "Pithing Needle"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -26663,10 +26845,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marcio Carvalho",
@@ -26759,7 +26940,9 @@
      2,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "6fc26faa-94a8-433f-8863-126c2d2e73b0",
@@ -26786,10 +26969,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marco Dolazza",
@@ -26897,7 +27079,9 @@
      4,
      "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
      "Pithing Needle"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -26929,10 +27113,9 @@
      "Sulfuric Vortex"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marco Esposito",
@@ -27025,7 +27208,9 @@
      4,
      "64bf8929-f5f2-4d50-8667-13b1d007bcfc",
      "Seething Song"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "a28fc506-a98c-4b4d-a0f4-7d971489ccbb",
@@ -27052,10 +27237,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mario Klocker",
@@ -27168,7 +27352,9 @@
      4,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -27195,10 +27381,9 @@
      "Worship"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mark Herberholz",
@@ -27366,7 +27551,9 @@
      1,
      "d41ab41d-07c8-4f6d-be5e-7aec9f5f6365",
      "Solitary Confinement"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f5e3c26c-c28c-455f-a682-2597e4b92d10",
@@ -27428,10 +27615,9 @@
      "Tsabo's Decree"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mark Ioli",
@@ -27519,7 +27705,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "3095f2cf-05c3-4381-929f-c526b6fc30a7",
@@ -27546,10 +27734,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Markus Pettersson",
@@ -27672,7 +27859,9 @@
      4,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "f5e3c26c-c28c-455f-a682-2597e4b92d10",
@@ -27699,10 +27888,9 @@
      "Worship"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marshall Fine",
@@ -27810,7 +27998,9 @@
      2,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "132ca99a-a3c7-4ed6-b4d0-0edcd7140ca2",
@@ -27867,10 +28057,9 @@
      "Stifle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Martin Davant",
@@ -27968,7 +28157,9 @@
      2,
      "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
      "Chrome Mox"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -28000,10 +28191,9 @@
      "Smother"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Martin Scheinin",
@@ -28131,7 +28321,9 @@
      4,
      "382b7873-e78d-473b-8346-d92d16e8f634",
      "Tooth and Nail"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "36937483-30cb-449a-8028-75017a124922",
@@ -28193,10 +28385,9 @@
      "Urza's Tower"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Masafumi Ogawa",
@@ -28284,7 +28475,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "8783a94a-d0b2-4291-a550-dbcf8e16bf4b",
@@ -28306,10 +28499,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Masahiko Morita",
@@ -28402,7 +28594,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -28439,10 +28633,9 @@
      "Scale of Chiss-Goria"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Masami Ibamoto",
@@ -28555,7 +28748,9 @@
      2,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -28582,10 +28777,9 @@
      "Pernicious Deed"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "partial"
   },
   {
    "player": "Masashi Oiso",
@@ -28688,7 +28882,9 @@
      3,
      "9e7ade56-ab68-42ab-8a6f-bc38957f1563",
      "Terrarion"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "4c68282b-776f-463a-9652-f611538c53ee",
@@ -28730,10 +28926,9 @@
      "Pyroclasm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mathieu Lotzer",
@@ -28836,7 +29031,9 @@
      1,
      "51991d28-137e-4690-a674-d852b904bd1a",
      "Revive"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -28898,10 +29095,9 @@
      "Tolarian Winds"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matt Abrams",
@@ -28994,7 +29190,9 @@
      2,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "3095f2cf-05c3-4381-929f-c526b6fc30a7",
@@ -29016,10 +29214,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matt Frazier",
@@ -29127,7 +29324,9 @@
      4,
      "99f9a4c8-b59f-4a41-8577-6c1e4684b240",
      "Worship"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "969626f0-19d9-47ae-8766-4d59269e389c",
@@ -29164,10 +29363,9 @@
      "Turbulent Dreams"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matt Hansen",
@@ -29260,7 +29458,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "6fc26faa-94a8-433f-8863-126c2d2e73b0",
@@ -29287,10 +29487,9 @@
      "Welding Jar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matt Jendro",
@@ -29388,7 +29587,9 @@
      2,
      "8d0adc5c-3fdd-4e22-b783-5651f8e57b65",
      "Final Fortune"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "dd3fd7cd-d8a1-48e2-861d-c7c40086dc75",
@@ -29425,10 +29626,9 @@
      "Shock"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matt Sperling",
@@ -29526,7 +29726,9 @@
      4,
      "9e7ade56-ab68-42ab-8a6f-bc38957f1563",
      "Terrarion"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "4c68282b-776f-463a-9652-f611538c53ee",
@@ -29573,10 +29775,9 @@
      "Seedtime"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matthew Lackey",
@@ -29684,7 +29885,9 @@
      3,
      "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
      "Pithing Needle"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -29711,10 +29914,9 @@
      "Sword of Fire and Ice"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matthew Wood",
@@ -29802,7 +30004,9 @@
      2,
      "56956afd-db53-4542-816b-490c8b0bbcf7",
      "Serum Visions"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -29859,10 +30063,9 @@
      "Stifle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mauro Kina",
@@ -29945,7 +30148,9 @@
      1,
      "5b38fafb-3999-46dc-928b-1677625c1943",
      "Recollect"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d08e9784-75f7-4164-ac48-d06160f8c56b",
@@ -30022,10 +30227,9 @@
      "Stifle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Maximilian Bracht",
@@ -30133,7 +30337,9 @@
      4,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -30165,10 +30371,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Maximilianon Liprandi",
@@ -30261,7 +30466,9 @@
      3,
      "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
      "Pithing Needle"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "b215196a-3716-451f-bdbd-d16c05ace5b4",
@@ -30288,10 +30495,9 @@
      "Sulfuric Vortex"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Micah Amado",
@@ -30394,7 +30600,9 @@
      3,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9",
@@ -30421,10 +30629,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Michael Aitchison",
@@ -30512,7 +30719,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -30539,10 +30748,9 @@
      "Shock"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Michael Bernat",
@@ -30630,7 +30838,9 @@
      4,
      "2f292253-64d3-4cf2-881f-a3eea4fda388",
      "Magma Jet"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -30652,10 +30862,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Michael Day",
@@ -30748,7 +30957,9 @@
      2,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -30775,10 +30986,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Michael Donovan",
@@ -30876,7 +31086,9 @@
      2,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "cc187110-1148-4090-bbb8-e205694a39f5",
@@ -30928,10 +31140,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Michael Groves",
@@ -31024,7 +31235,9 @@
      3,
      "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
      "Pithing Needle"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -31061,10 +31274,9 @@
      "Patriarch's Bidding"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Michael J Flores",
@@ -31157,7 +31369,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ae19dce5-c9fc-4fbe-99b5-dc6a12124a68",
@@ -31189,10 +31403,9 @@
      "Sphere of Law"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Michael Tinnell",
@@ -31310,7 +31523,9 @@
      4,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "36937483-30cb-449a-8028-75017a124922",
@@ -31372,10 +31587,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mickey Petersen",
@@ -31458,7 +31672,9 @@
      2,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "b373e978-c58b-465a-b68a-9d4acec9dce0",
@@ -31480,10 +31696,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mike Thompson",
@@ -31566,7 +31781,9 @@
      3,
      "842578ca-0a86-4e96-bfd5-45931488f7c1",
      "Violent Eruption"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "e77e8768-3ea8-44f9-aba6-1e023e006946",
@@ -31593,10 +31810,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mikko Nurmi",
@@ -31739,7 +31955,9 @@
      4,
      "382b7873-e78d-473b-8346-d92d16e8f634",
      "Tooth and Nail"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "df2738fe-9cd1-4347-8808-105fcfde1190",
@@ -31786,10 +32004,9 @@
      "Sphere of Law"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mitsuhori Sato",
@@ -31882,7 +32099,9 @@
      3,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ae19dce5-c9fc-4fbe-99b5-dc6a12124a68",
@@ -31934,10 +32153,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Morgan Douglass",
@@ -32030,7 +32248,9 @@
      3,
      "7652f328-e142-494b-a869-772ced10c26a",
      "Sulfuric Vortex"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -32052,10 +32272,9 @@
      "Sphere of Law"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Motonori Kashihara",
@@ -32168,7 +32387,9 @@
      3,
      "bdb3ca68-ec1f-4e16-81cc-d23f8f52c728",
      "Naturalize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "467ea3e3-7767-405a-9d1a-8fa5de696376",
@@ -32205,10 +32426,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Murray Evans",
@@ -32306,7 +32526,9 @@
      4,
      "5b2364d7-a811-4595-a1b4-224c70555ffa",
      "Raise the Alarm"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -32333,10 +32555,9 @@
      "True Believer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Neil Reeves",
@@ -32464,7 +32685,9 @@
      2,
      "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
      "Upheaval"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
@@ -32521,10 +32744,9 @@
      "Tsabo's Decree"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nicholas J. Wong",
@@ -32617,7 +32839,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -32654,10 +32878,9 @@
      "Scale of Chiss-Goria"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nicholas Neary",
@@ -32750,7 +32973,9 @@
      4,
      "bc3d5911-3580-4132-9daf-2826495b5739",
      "Stitch Together"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "82a70e4c-01ed-4280-80e4-86cb2bf6e63d",
@@ -32777,10 +33002,9 @@
      "Smother"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nicholas West",
@@ -32943,7 +33167,9 @@
      3,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "36937483-30cb-449a-8028-75017a124922",
@@ -33020,10 +33246,9 @@
      "Tsabo's Decree"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nicola Scardone",
@@ -33116,7 +33341,9 @@
      2,
      "25fc3bc2-d852-4f52-9adb-c7e35c06f3af",
      "Patriarch's Bidding"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -33148,7 +33375,6 @@
      "Terminate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
    "fidelity": "partial"
@@ -33254,7 +33480,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -33281,10 +33509,9 @@
      "Temporal Fissure"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nikolaus Eigner",
@@ -33387,7 +33614,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -33414,10 +33643,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Noah Weil",
@@ -33510,7 +33738,9 @@
      1,
      "05a039ad-1689-4d13-b393-6c1219583b5d",
      "Sleight of Hand"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d08e9784-75f7-4164-ac48-d06160f8c56b",
@@ -33537,10 +33767,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Olivier Hauchard",
@@ -33643,7 +33872,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "dc8210b4-8e17-4156-994b-e95e215e3e34",
@@ -33685,10 +33916,9 @@
      "Temporal Fissure"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Olivier Ruel",
@@ -33786,7 +34016,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f5e3c26c-c28c-455f-a682-2597e4b92d10",
@@ -33818,10 +34050,9 @@
      "Engineered Plague"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Omid Najafpoor",
@@ -33919,7 +34150,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -33951,10 +34184,9 @@
      "Relic Barrier"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Osamu Fujita",
@@ -34057,7 +34289,9 @@
      2,
      "b8b9e6fd-b3ed-4fbc-8753-74018fa33caa",
      "Roar of the Wurm"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "27ffa6e9-c161-4f53-8b41-7fae5f199f41",
@@ -34089,10 +34323,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Oscar Perez",
@@ -34180,7 +34413,9 @@
      4,
      "6257c2fd-005f-41e3-8a72-af76df1eb134",
      "Terminate"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -34202,10 +34437,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Osyp Lebedowicz",
@@ -34283,7 +34517,9 @@
      4,
      "c18013e4-0b99-44e3-a2b2-027ace68723a",
      "Skirk Prospector"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -34315,10 +34551,9 @@
      "Sword of Fire and Ice"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "partial"
   },
   {
    "player": "Pablo Leonardo",
@@ -34441,7 +34676,9 @@
      2,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -34468,10 +34705,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Patrick Sullivan",
@@ -34554,7 +34790,9 @@
      3,
      "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
      "Pithing Needle"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -34576,10 +34814,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Paul Rietzl",
@@ -34682,7 +34919,9 @@
      1,
      "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
      "Upheaval"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -34709,10 +34948,9 @@
      "Threads of Disloyalty"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Paul Russell",
@@ -34795,7 +35033,9 @@
      4,
      "98fa5a06-0553-40fd-999c-bc31c9b3f4db",
      "Volcanic Hammer"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "be007706-3da7-4dd3-84db-dbb5d8831bba",
@@ -34822,10 +35062,9 @@
      "Sulfuric Vortex"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Peter Opolka",
@@ -34923,7 +35162,9 @@
      2,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -34960,10 +35201,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Petr Nahodil",
@@ -35051,7 +35291,9 @@
      4,
      "800c258a-cfc4-4a54-a667-065ea8dea69e",
      "Lightning Helix"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "b373e978-c58b-465a-b68a-9d4acec9dce0",
@@ -35073,10 +35315,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Philip Hunn",
@@ -35164,7 +35405,9 @@
      4,
      "fddac567-c42c-453b-9c82-c3140b374a06",
      "Vedalken Shackles"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "d08e9784-75f7-4164-ac48-d06160f8c56b",
@@ -35201,10 +35444,9 @@
      "Shadow of Doubt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Phimus Pan",
@@ -35292,7 +35534,9 @@
      4,
      "842578ca-0a86-4e96-bfd5-45931488f7c1",
      "Violent Eruption"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "e77e8768-3ea8-44f9-aba6-1e023e006946",
@@ -35314,10 +35558,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Pierre Canali",
@@ -35470,7 +35713,9 @@
      3,
      "99f9a4c8-b59f-4a41-8577-6c1e4684b240",
      "Worship"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -35502,10 +35747,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Pierre-Christophe Mondon",
@@ -35603,7 +35847,9 @@
      3,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9167998d-5cac-47d7-99f2-f38122f7b8e7",
@@ -35635,10 +35881,9 @@
      "Ravenous Baloth"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Pieter Soons",
@@ -35781,7 +36026,9 @@
      2,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -35818,10 +36065,9 @@
      "Naturalize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Quentin Martin",
@@ -35979,7 +36225,9 @@
      3,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "36937483-30cb-449a-8028-75017a124922",
@@ -36041,10 +36289,9 @@
      "Tsabo's Decree"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Rafael Coqueiro",
@@ -36147,7 +36394,9 @@
      2,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -36169,10 +36418,9 @@
      "Naturalize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Rafal Arendt",
@@ -36265,7 +36513,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "6fc26faa-94a8-433f-8863-126c2d2e73b0",
@@ -36292,10 +36542,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Raffaele Lo Moro",
@@ -36383,7 +36632,9 @@
      2,
      "6257c2fd-005f-41e3-8a72-af76df1eb134",
      "Terminate"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "d236b3fc-0d3f-4d99-875d-e32a33fe5767",
@@ -36415,10 +36666,9 @@
      "Terminate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Raja Burrows",
@@ -36511,7 +36761,9 @@
      4,
      "b8b9e6fd-b3ed-4fbc-8753-74018fa33caa",
      "Roar of the Wurm"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -36538,10 +36790,9 @@
      "Scrabbling Claws"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Raphael Levy",
@@ -36634,7 +36885,9 @@
      3,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "dc8210b4-8e17-4156-994b-e95e215e3e34",
@@ -36656,10 +36909,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Rasmus Højslet",
@@ -36742,7 +36994,9 @@
      2,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "b373e978-c58b-465a-b68a-9d4acec9dce0",
@@ -36764,10 +37018,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Rasmus Sibast",
@@ -36865,7 +37118,9 @@
      3,
      "1a85ba2b-ae10-4917-954a-7709b75a9740",
      "Tainted Pact"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -36902,10 +37157,9 @@
      "Yosei, the Morning Star"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ray Tautiz",
@@ -36998,7 +37252,9 @@
      4,
      "9e7ade56-ab68-42ab-8a6f-bc38957f1563",
      "Terrarion"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "4c68282b-776f-463a-9652-f611538c53ee",
@@ -37045,10 +37301,9 @@
      "Terashi's Grasp"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Richard Cook",
@@ -37141,7 +37396,9 @@
      4,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "36937483-30cb-449a-8028-75017a124922",
@@ -37173,10 +37430,9 @@
      "Stifle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Richard Hoaen",
@@ -37269,7 +37525,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "64446130-46d0-4129-a718-ed6a04218100",
@@ -37301,10 +37559,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Richard Shay",
@@ -37397,7 +37654,9 @@
      3,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -37424,10 +37683,9 @@
      "Overload"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Rijal St. Michel",
@@ -37530,7 +37788,9 @@
      4,
      "9e7ade56-ab68-42ab-8a6f-bc38957f1563",
      "Terrarion"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fcdeb83f-531c-4087-9254-7f19eb065f00",
@@ -37582,10 +37842,9 @@
      "Terashi's Grasp"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Robert van Medevoort",
@@ -37723,7 +37982,9 @@
      2,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -37760,10 +38021,9 @@
      "Naturalize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Roel Heeswijk",
@@ -37886,7 +38146,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -37933,10 +38195,9 @@
      "Plow Under"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Rogier Maaten",
@@ -38079,7 +38340,9 @@
      2,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -38126,10 +38389,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Romain Clere",
@@ -38227,7 +38489,9 @@
      2,
      "25fc3bc2-d852-4f52-9adb-c7e35c06f3af",
      "Patriarch's Bidding"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "ff48cf80-4950-4ae4-9f7c-8d826b2f26f7",
@@ -38269,10 +38533,9 @@
      "Terminate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Roy Oever",
@@ -38370,7 +38633,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "67a98359-6f02-4556-ad47-c01b643686d6",
@@ -38417,10 +38682,9 @@
      "Starstorm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ruben Snijdewind",
@@ -38513,7 +38777,9 @@
      3,
      "706ae742-1807-44b7-a4fa-f2e26f61519a",
      "Wild Growth"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -38575,10 +38841,9 @@
      "Swamp"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ruud Warmenhoven",
@@ -38686,7 +38951,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "67a98359-6f02-4556-ad47-c01b643686d6",
@@ -38743,10 +39010,9 @@
      "Starstorm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ryo Ogura",
@@ -38874,7 +39140,9 @@
      2,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "b071bbaf-79fa-413b-807b-2cc86c8a8125",
@@ -38931,10 +39199,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ryosuke Aoki",
@@ -39022,7 +39289,9 @@
      4,
      "842578ca-0a86-4e96-bfd5-45931488f7c1",
      "Violent Eruption"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "6fc26faa-94a8-433f-8863-126c2d2e73b0",
@@ -39044,10 +39313,9 @@
      "Oxidize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ryouma Shiozu",
@@ -39180,7 +39448,9 @@
      2,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "b071bbaf-79fa-413b-807b-2cc86c8a8125",
@@ -39237,10 +39507,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ryuichi Arita",
@@ -39343,7 +39612,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -39390,10 +39661,9 @@
      "Sphere of Law"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sam Gomersall",
@@ -39716,7 +39986,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -39743,10 +40015,9 @@
      "Second Sunrise"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "partial"
   },
   {
    "player": "Sam Stein",
@@ -39839,7 +40110,9 @@
      2,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "3095f2cf-05c3-4381-929f-c526b6fc30a7",
@@ -39861,10 +40134,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sam Wasserman",
@@ -39957,7 +40229,9 @@
      3,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "bdb3ca68-ec1f-4e16-81cc-d23f8f52c728",
@@ -39989,10 +40263,9 @@
      "Threads of Disloyalty"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Samuel Stoddard",
@@ -40120,7 +40393,9 @@
      4,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -40142,10 +40417,9 @@
      "Kataki, War's Wage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sean Fitzgerald",
@@ -40233,7 +40507,9 @@
      3,
      "25fc3bc2-d852-4f52-9adb-c7e35c06f3af",
      "Patriarch's Bidding"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -40270,10 +40546,9 @@
      "Sword of Fire and Ice"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sean Inlow",
@@ -40366,7 +40641,9 @@
      4,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -40393,10 +40670,9 @@
      "Overload"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sebastian Gulinski",
@@ -40484,7 +40760,9 @@
      4,
      "2f292253-64d3-4cf2-881f-a3eea4fda388",
      "Magma Jet"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -40506,10 +40784,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sebastian Homann",
@@ -40617,7 +40894,9 @@
      4,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -40649,10 +40928,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sergio Fialho Martins",
@@ -40755,7 +41033,9 @@
      2,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -40777,10 +41057,9 @@
      "Naturalize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sergio Ventura",
@@ -40878,7 +41157,9 @@
      2,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "6fc26faa-94a8-433f-8863-126c2d2e73b0",
@@ -40905,10 +41186,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shane Houston",
@@ -41001,7 +41281,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "6fc26faa-94a8-433f-8863-126c2d2e73b0",
@@ -41038,10 +41320,9 @@
      "Stifle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shoji Tetamoto",
@@ -41129,7 +41410,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "6fc26faa-94a8-433f-8863-126c2d2e73b0",
@@ -41156,10 +41439,9 @@
      "Seething Song"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shota Yokoyama",
@@ -41272,7 +41554,9 @@
      2,
      "acdf9fb0-96eb-4520-bd4b-b6480c7c9b29",
      "Smother"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "bddf5e9a-7c41-45a8-8fa1-18093c408e15",
@@ -41324,10 +41608,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shu Komuro",
@@ -41455,7 +41738,9 @@
      2,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "b071bbaf-79fa-413b-807b-2cc86c8a8125",
@@ -41512,10 +41797,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shu Nu Zang",
@@ -41613,7 +41897,9 @@
      3,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -41650,10 +41936,9 @@
      "Sulfuric Vortex"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shuuhei Nakamura",
@@ -41756,7 +42041,9 @@
      2,
      "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
      "Pithing Needle"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -41788,10 +42075,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Simon Carlsson",
@@ -41889,7 +42175,9 @@
      1,
      "25fc3bc2-d852-4f52-9adb-c7e35c06f3af",
      "Patriarch's Bidding"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -41931,10 +42219,9 @@
      "Sparksmith"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Simone CArcboni",
@@ -42042,7 +42329,9 @@
      4,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9",
@@ -42089,10 +42378,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Soo Han Yun",
@@ -42195,7 +42483,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -42242,10 +42532,9 @@
      "Sphere of Law"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Stefan Urban",
@@ -42343,7 +42632,9 @@
      2,
      "1602f8c7-fe00-4bc9-b4fc-b26b7223ac75",
      "Smash"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "9e608ace-2844-419b-9204-9054127557b2",
@@ -42370,10 +42661,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Steinar Nerhus",
@@ -42481,7 +42771,9 @@
      3,
      "d3c623f3-c7c9-47c0-8096-6dee3267baff",
      "Shrapnel Blast"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -42513,10 +42805,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Stephane Faure",
@@ -42609,7 +42900,9 @@
      3,
      "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
      "Welding Jar"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "cad19ad2-3ea9-43f5-bb5a-b0793402fab0",
@@ -42631,10 +42924,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Steven Tan",
@@ -42712,7 +43004,9 @@
      3,
      "842578ca-0a86-4e96-bfd5-45931488f7c1",
      "Violent Eruption"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "e77e8768-3ea8-44f9-aba6-1e023e006946",
@@ -42739,10 +43033,9 @@
      "Pyrostatic Pillar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Steven Wolfman",
@@ -42835,7 +43128,9 @@
      1,
      "51991d28-137e-4690-a674-d852b904bd1a",
      "Revive"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -42897,10 +43192,9 @@
      "Words of Wisdom"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Stewart Shinkins",
@@ -43008,7 +43302,9 @@
      2,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -43065,10 +43361,9 @@
      "Tsabo's Decree"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Stuart Wright",
@@ -43216,7 +43511,9 @@
      3,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f5e3c26c-c28c-455f-a682-2597e4b92d10",
@@ -43293,10 +43590,9 @@
      "Tsabo's Decree"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Takafumi Sugiki",
@@ -43379,7 +43675,9 @@
      1,
      "51991d28-137e-4690-a674-d852b904bd1a",
      "Revive"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -43441,10 +43739,9 @@
      "Stifle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Takahiro Katayama",
@@ -43557,7 +43854,9 @@
      2,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "67a98359-6f02-4556-ad47-c01b643686d6",
@@ -43614,10 +43913,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Takeshi Odan",
@@ -43715,7 +44013,9 @@
      4,
      "2ccdc60a-49a9-44b9-a7af-0ebf18b26785",
      "Sword of Fire and Ice"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "dc8210b4-8e17-4156-994b-e95e215e3e34",
@@ -43742,10 +44042,9 @@
      "Worship"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Takuo Suto",
@@ -43843,7 +44142,9 @@
      2,
      "25fc3bc2-d852-4f52-9adb-c7e35c06f3af",
      "Patriarch's Bidding"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "c9b1557b-70b1-44f2-9fc2-7aa0b035b187",
@@ -43865,10 +44166,9 @@
      "Sword of Fire and Ice"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tarjei Kvalø",
@@ -43996,7 +44296,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -44038,10 +44340,9 @@
      "Sphere of Law"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Taylor Putname",
@@ -44139,7 +44440,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -44166,10 +44469,9 @@
      "Sphere of Law"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Taylor Webb",
@@ -44302,7 +44604,9 @@
      2,
      "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
      "Upheaval"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
@@ -44359,10 +44663,9 @@
      "Tsabo's Decree"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Terry Soh",
@@ -44450,7 +44753,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -44487,10 +44792,9 @@
      "Scale of Chiss-Goria"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Thomas Howard",
@@ -44593,7 +44897,9 @@
      3,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "b071bbaf-79fa-413b-807b-2cc86c8a8125",
@@ -44655,10 +44961,9 @@
      "Vengeful Dreams"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Thomas Kiene",
@@ -44751,7 +45056,9 @@
      4,
      "56956afd-db53-4542-816b-490c8b0bbcf7",
      "Serum Visions"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "d08e9784-75f7-4164-ac48-d06160f8c56b",
@@ -44778,10 +45085,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Thor Nordwick",
@@ -44899,7 +45205,9 @@
      3,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "96cf3c10-733d-4110-9dab-43d0cd4e6629",
@@ -44931,10 +45239,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tiago Chan",
@@ -45087,7 +45394,9 @@
      1,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -45119,10 +45428,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tim Aten",
@@ -45210,7 +45518,9 @@
      1,
      "51991d28-137e-4690-a674-d852b904bd1a",
      "Revive"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -45267,10 +45577,9 @@
      "Words of Wisdom"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tim Bulger",
@@ -45368,7 +45677,9 @@
      3,
      "1a85ba2b-ae10-4917-954a-7709b75a9740",
      "Tainted Pact"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -45405,10 +45716,9 @@
      "Yosei, the Morning Star"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tim Galbiati",
@@ -45496,7 +45806,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "6fc26faa-94a8-433f-8863-126c2d2e73b0",
@@ -45523,10 +45835,9 @@
      "Remand"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tim Glover",
@@ -45629,7 +45940,9 @@
      3,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "132ca99a-a3c7-4ed6-b4d0-0edcd7140ca2",
@@ -45691,10 +46004,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tim Gruneich",
@@ -45802,7 +46114,9 @@
      2,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -45849,10 +46163,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tobias Henke",
@@ -45965,7 +46278,9 @@
      4,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9db5aa54-3deb-45ee-82a2-e88a4367c6d9",
@@ -46012,10 +46327,9 @@
      "Terminate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tokuya Osawa",
@@ -46143,7 +46457,9 @@
      2,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "b071bbaf-79fa-413b-807b-2cc86c8a8125",
@@ -46200,10 +46516,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tom Harle",
@@ -46306,7 +46621,9 @@
      3,
      "d71cd08e-3e84-41ff-b9db-9e343c0af6b4",
      "Remand"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -46358,10 +46675,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tom LaPille",
@@ -46469,7 +46785,9 @@
      3,
      "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
      "Pithing Needle"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -46496,10 +46814,9 @@
      "Sword of Fire and Ice"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tommi Vainikainen",
@@ -46612,7 +46929,9 @@
      3,
      "192f3c8a-1120-4f7f-ae0f-fe9bde59cd08",
      "Telling Time"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -46664,10 +46983,9 @@
      "Stifle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tomoharu Saito",
@@ -46770,7 +47088,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -46817,10 +47137,9 @@
      "Sphere of Law"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tomohiro Kaji",
@@ -46923,7 +47242,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -46965,10 +47286,9 @@
      "Sphere of Law"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "partial"
   },
   {
    "player": "Torben Twiefel",
@@ -47076,7 +47396,9 @@
      4,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -47103,10 +47425,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Toshifumi Hanaoka",
@@ -47204,7 +47525,9 @@
      4,
      "bc3d5911-3580-4132-9daf-2826495b5739",
      "Stitch Together"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -47236,10 +47559,9 @@
      "Petradon"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tsuyoshi Fujita",
@@ -47342,7 +47664,9 @@
      1,
      "f1c05ba3-7225-4d29-96aa-9d9c0b54de53",
      "Pulse of the Forge"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -47369,10 +47693,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tsuyoshi Ikeda",
@@ -47460,7 +47783,9 @@
      4,
      "706ae742-1807-44b7-a4fa-f2e26f61519a",
      "Wild Growth"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -47517,10 +47842,9 @@
      "Twincast"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tsuyoshi Iwai",
@@ -47618,7 +47942,9 @@
      4,
      "bc3d5911-3580-4132-9daf-2826495b5739",
      "Stitch Together"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -47650,10 +47976,9 @@
      "Petradon"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tyler Hatchel",
@@ -47776,7 +48101,9 @@
      3,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -47803,10 +48130,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Vasilis Fatourous",
@@ -47889,7 +48215,9 @@
      3,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "579cbd92-797f-4cdf-91ed-fca7a523eae5",
@@ -47926,10 +48254,9 @@
      "Unsummon"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Vavra Vit",
@@ -48022,7 +48349,9 @@
      2,
      "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
      "Pithing Needle"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "b373e978-c58b-465a-b68a-9d4acec9dce0",
@@ -48054,10 +48383,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130625174029/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/tzdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Vishu Doshi",
@@ -48145,7 +48473,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
@@ -48167,10 +48497,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Wilco Pinkster",
@@ -48313,7 +48642,9 @@
      2,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -48360,10 +48691,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "William Moreno",
@@ -48496,7 +48826,9 @@
      3,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -48518,10 +48850,9 @@
      "Smother"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "William Postlethwait",
@@ -48599,7 +48930,9 @@
      4,
      "64bf8929-f5f2-4d50-8667-13b1d007bcfc",
      "Seething Song"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -48631,10 +48964,9 @@
      "Sword of Fire and Ice"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yann Hamon",
@@ -48747,7 +49079,9 @@
      4,
      "fddac567-c42c-453b-9c82-c3140b374a06",
      "Vedalken Shackles"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -48804,10 +49138,9 @@
      "Stifle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yasuharu Iwashita",
@@ -48915,7 +49248,9 @@
      4,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f25351e3-539b-4bbc-b92d-6480acf4d722",
@@ -48982,10 +49317,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130624023743/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/gldecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yoshinori Ogo",
@@ -49103,7 +49437,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -49155,10 +49491,9 @@
      "Teferi's Moat"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yuta Takahashi",
@@ -49261,7 +49596,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -49308,10 +49645,9 @@
      "Sphere of Law"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Zach Scales",
@@ -49439,7 +49775,9 @@
      3,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -49496,10 +49834,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20121110165323/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/msdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Zhong Dong",
@@ -49617,7 +49954,9 @@
      4,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "8203c621-a1a0-4865-8c9a-0d4064c86107",
@@ -49679,10 +50018,9 @@
      "Recollect"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Øyvind Andersen",
@@ -49790,7 +50128,9 @@
      3,
      "d3c623f3-c7c9-47c0-8096-6dee3267baff",
      "Shrapnel Blast"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -49822,10 +50162,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507094737/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptla05/afdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   }
  ],
  "unresolved": [

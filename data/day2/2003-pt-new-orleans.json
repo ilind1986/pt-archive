@@ -2,6 +2,7 @@
  "event_id": "2003-pt-new-orleans",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20040203124315/http://www.wizards.com:80/default.asp?x=sideboard/ptno03/d2decks",
   "articles": [
    "https://web.archive.org/web/20040203124315/http://www.wizards.com:80/default.asp?x=sideboard/ptno03/d2decks"
@@ -13,8 +14,7 @@
   "day2_players": null,
   "rule": "all Day 2 decks",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

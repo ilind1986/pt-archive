@@ -2,6 +2,7 @@
  "event_id": "2014-pt-khans-of-tarkir",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20200528024430/https://magic.wizards.com/en/events/coverage/ptktk/top-standard-decks-n-2014-10-12",
   "articles": [
    "https://web.archive.org/web/20200528024430/https://magic.wizards.com/en/events/coverage/ptktk/top-standard-decks-n-2014-10-12",
@@ -14,8 +15,7 @@
   "day2_players": null,
   "rule": "top Standard decks (18+ points in Constructed rounds per Wizards practice)",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

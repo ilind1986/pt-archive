@@ -2,6 +2,7 @@
  "event_id": "2013-pt-dragon-s-maze",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
   "articles": [
    "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block"
@@ -13,8 +14,7 @@
   "day2_players": null,
   "rule": "18+ points in the 10 Block Constructed rounds",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {
@@ -123,7 +123,9 @@
      1,
      "934c50aa-7d2e-4c9e-b91b-1e8c4055e1c6",
      "Spell Rupture"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "d75b9c82-1b49-4c3e-a1b5-aeef57d6644b",
@@ -170,10 +172,9 @@
      "Unflinching Courage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alessandrop Portaro",
@@ -281,7 +282,9 @@
      2,
      "f45fdef0-15b1-472b-9485-465c49a48a85",
      "Warped Physique"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "b980bf11-9e12-4ee9-83c1-45706d9ae344",
@@ -318,10 +321,9 @@
      "Sin Collector"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alex Brown",
@@ -429,7 +431,9 @@
      2,
      "71d83fca-e40e-4d0e-956d-d0d6da9cc472",
      "Sphinx's Revelation"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -466,10 +470,9 @@
      "Trostani, Selesnya's Voice"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alexandru Stefanescu",
@@ -587,7 +590,9 @@
      2,
      "41841bbf-1c51-494b-b299-c997cce88e44",
      "Turn // Burn"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "b980bf11-9e12-4ee9-83c1-45706d9ae344",
@@ -634,10 +639,9 @@
      "Rapid Hybridization"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ali Aintrazi",
@@ -715,7 +719,9 @@
      3,
      "a1a49639-bcc4-4522-8862-c9fb13d40880",
      "Selesnya Charm"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -757,10 +763,9 @@
      "Unflinching Courage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andreas Nordahl",
@@ -853,7 +858,9 @@
      3,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "326adf88-3f6d-4bc2-aafa-dd55c6c95784",
@@ -895,10 +902,9 @@
      "Woodlot Crawler"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andreas Pranoto",
@@ -1016,7 +1022,9 @@
      3,
      "71d83fca-e40e-4d0e-956d-d0d6da9cc472",
      "Sphinx's Revelation"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "b268fe15-2860-4730-865e-eed7f308fc45",
@@ -1048,10 +1056,9 @@
      "Syncopate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andrejs Prost",
@@ -1124,7 +1131,9 @@
      4,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -1151,10 +1160,9 @@
      "Precinct Captain"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andres Monsalve",
@@ -1262,7 +1270,9 @@
      1,
      "71d83fca-e40e-4d0e-956d-d0d6da9cc472",
      "Sphinx's Revelation"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "464d5db8-5da1-4ced-aebf-33b3b6cb5bb2",
@@ -1309,10 +1319,9 @@
      "Sin Collector"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andrew Cantillana",
@@ -1420,7 +1429,9 @@
      2,
      "52d1d575-3e7f-4df1-8c89-aee0cac03aca",
      "Rakdos's Return"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6f81bef3-6ca0-4cf4-aa99-7b2813eeef04",
@@ -1457,10 +1468,9 @@
      "Wear // Tear"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andrew Shrout",
@@ -1583,7 +1593,9 @@
      2,
      "41841bbf-1c51-494b-b299-c997cce88e44",
      "Turn // Burn"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "b980bf11-9e12-4ee9-83c1-45706d9ae344",
@@ -1625,10 +1637,9 @@
      "Rakdos's Return"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ari Lax",
@@ -1746,7 +1757,9 @@
      4,
      "0230de18-8d15-4cfa-9d42-7ccddd9f9570",
      "Supreme Verdict"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "326adf88-3f6d-4bc2-aafa-dd55c6c95784",
@@ -1803,10 +1816,9 @@
      "Woodlot Crawler"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ben Friedman",
@@ -1909,7 +1921,9 @@
      2,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "326adf88-3f6d-4bc2-aafa-dd55c6c95784",
@@ -1946,10 +1960,9 @@
      "Psychic Strike"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Bob Maher",
@@ -2062,7 +2075,9 @@
      2,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "eb62aa4b-c11b-4195-ae85-cff8f78ce17b",
@@ -2119,10 +2134,9 @@
      "Syncopate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brad Nelson",
@@ -2235,7 +2249,9 @@
      2,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "eb62aa4b-c11b-4195-ae85-cff8f78ce17b",
@@ -2282,10 +2298,9 @@
      "Syncopate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brian Kibler",
@@ -2393,7 +2408,9 @@
      3,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "326adf88-3f6d-4bc2-aafa-dd55c6c95784",
@@ -2435,10 +2452,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Chi Hoi Yim",
@@ -2546,7 +2562,9 @@
      3,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "b980bf11-9e12-4ee9-83c1-45706d9ae344",
@@ -2593,10 +2611,9 @@
      "Supreme Verdict"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Chris Fennell",
@@ -2694,7 +2711,9 @@
      3,
      "0c4a2c42-0874-40b4-8d12-47eeadc3e976",
      "Domri Rade"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "6bac1495-16cf-4e1e-9126-482f85322c78",
@@ -2731,10 +2750,9 @@
      "Unflinching Courage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Christopher Le Friant",
@@ -2812,7 +2830,9 @@
      4,
      "a1a49639-bcc4-4522-8862-c9fb13d40880",
      "Selesnya Charm"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "fde7645a-5f02-4d5f-b38c-8390f325899e",
@@ -2839,10 +2859,9 @@
      "Unflinching Courage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Christopher Passow",
@@ -2950,7 +2969,9 @@
      4,
      "48ddba1e-2ad7-463f-9307-d2379a800e51",
      "Mizzium Mortars"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "6f81bef3-6ca0-4cf4-aa99-7b2813eeef04",
@@ -2992,10 +3013,9 @@
      "Unflinching Courage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Christopher Rolin",
@@ -3113,7 +3133,9 @@
      1,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -3165,10 +3187,9 @@
      "Supreme Verdict"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Conley Woods",
@@ -3276,7 +3297,9 @@
      2,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "326adf88-3f6d-4bc2-aafa-dd55c6c95784",
@@ -3328,10 +3351,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Craig Wescoe",
@@ -3409,7 +3431,9 @@
      4,
      "a1a49639-bcc4-4522-8862-c9fb13d40880",
      "Selesnya Charm"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fde7645a-5f02-4d5f-b38c-8390f325899e",
@@ -3441,10 +3465,9 @@
      "Vitu-Ghazi Guildmage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Dan Gushen",
@@ -3562,7 +3585,9 @@
      2,
      "f45fdef0-15b1-472b-9485-465c49a48a85",
      "Warped Physique"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
@@ -3604,10 +3629,9 @@
      "Woodlot Crawler"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Daniel Ahlberg",
@@ -3740,7 +3764,9 @@
      3,
      "b1ea88f5-162b-4f08-bec3-be1f06dec392",
      "Warleader's Helix"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "326adf88-3f6d-4bc2-aafa-dd55c6c95784",
@@ -3777,10 +3803,9 @@
      "Ubul Sar Gatekeepers"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Dave Shiels",
@@ -3888,7 +3913,9 @@
      1,
      "f45fdef0-15b1-472b-9485-465c49a48a85",
      "Warped Physique"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "326adf88-3f6d-4bc2-aafa-dd55c6c95784",
@@ -3925,10 +3952,9 @@
      "Psychic Strike"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Ochoa",
@@ -4036,7 +4062,9 @@
      2,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "326adf88-3f6d-4bc2-aafa-dd55c6c95784",
@@ -4083,10 +4111,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Sharfman",
@@ -4184,7 +4211,9 @@
      3,
      "0c4a2c42-0874-40b4-8d12-47eeadc3e976",
      "Domri Rade"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6f81bef3-6ca0-4cf4-aa99-7b2813eeef04",
@@ -4221,10 +4250,9 @@
      "Unflinching Courage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Denniz Rachid",
@@ -4362,7 +4390,9 @@
      3,
      "b1ea88f5-162b-4f08-bec3-be1f06dec392",
      "Warleader's Helix"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "1c747fe2-289e-492a-a846-aa77707e2dc3",
@@ -4404,10 +4434,9 @@
      "Slaughter Games"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Dustin Ochoa",
@@ -4510,7 +4539,9 @@
      4,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "0a0b376d-7824-4ba5-8bc9-bc0be12800c5",
@@ -4547,10 +4578,9 @@
      "Sin Collector"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Enrico Russon",
@@ -4658,7 +4688,9 @@
      4,
      "0230de18-8d15-4cfa-9d42-7ccddd9f9570",
      "Supreme Verdict"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "8c983da8-1436-4c06-af9c-91b72cab48c1",
@@ -4700,10 +4732,9 @@
      "Slaughter Games"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Eric Froehlich",
@@ -4811,7 +4842,9 @@
      2,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "326adf88-3f6d-4bc2-aafa-dd55c6c95784",
@@ -4853,10 +4886,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Erik Klump",
@@ -4984,7 +5016,9 @@
      2,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "1c747fe2-289e-492a-a846-aa77707e2dc3",
@@ -5031,10 +5065,9 @@
      "Sire of Insanity"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Felipe Tapia Becerra",
@@ -5137,7 +5170,9 @@
      4,
      "a1a49639-bcc4-4522-8862-c9fb13d40880",
      "Selesnya Charm"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "2679d0dd-ba30-4a1c-b6a0-b3ac6c790496",
@@ -5179,10 +5214,9 @@
      "Vitu-Ghazi Guildmage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Franci Moreno Morales",
@@ -5290,7 +5324,9 @@
      2,
      "0e969a27-1609-4ab4-b0db-46b1af8066a9",
      "Unflinching Courage"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "a0593a5b-6f76-4eb3-a1b1-9794d2d36c92",
@@ -5337,10 +5373,9 @@
      "Unflinching Courage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Frank Skarren",
@@ -5418,7 +5453,9 @@
      4,
      "a1a49639-bcc4-4522-8862-c9fb13d40880",
      "Selesnya Charm"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "ff435f84-73ab-4a16-8af6-6576af4e4edb",
@@ -5455,10 +5492,9 @@
      "Vitu-Ghazi Guildmage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gabriel Carleton-Barnes",
@@ -5536,7 +5572,9 @@
      4,
      "a1a49639-bcc4-4522-8862-c9fb13d40880",
      "Selesnya Charm"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fde7645a-5f02-4d5f-b38c-8390f325899e",
@@ -5568,10 +5606,9 @@
      "Vitu-Ghazi Guildmage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gabriel Nassif",
@@ -5684,7 +5721,9 @@
      2,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "eb62aa4b-c11b-4195-ae85-cff8f78ce17b",
@@ -5731,10 +5770,9 @@
      "Syncopate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gerald Sixkiller",
@@ -5827,7 +5865,9 @@
      4,
      "a1a49639-bcc4-4522-8862-c9fb13d40880",
      "Selesnya Charm"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fde7645a-5f02-4d5f-b38c-8390f325899e",
@@ -5864,10 +5904,9 @@
      "Unflinching Courage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Helmut Summersberger",
@@ -5980,7 +6019,9 @@
      2,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -6027,10 +6068,9 @@
      "Woodlot Crawler"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ian Pirouet",
@@ -6113,7 +6153,9 @@
      3,
      "0e969a27-1609-4ab4-b0db-46b1af8066a9",
      "Unflinching Courage"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "81728b98-8cf9-4734-a318-69184bb4d15c",
@@ -6155,10 +6197,9 @@
      "Unflinching Courage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "J. Sawyer Lucy",
@@ -6251,7 +6292,9 @@
      2,
      "48ddba1e-2ad7-463f-9307-d2379a800e51",
      "Mizzium Mortars"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "9d08af23-9f4a-4097-9abc-3b17475ab744",
@@ -6283,10 +6326,9 @@
      "Voice of Resurgence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jacob Wilson",
@@ -6364,7 +6406,9 @@
      4,
      "a1a49639-bcc4-4522-8862-c9fb13d40880",
      "Selesnya Charm"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -6411,10 +6455,9 @@
      "Unflinching Courage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jan van der Vegt",
@@ -6522,7 +6565,9 @@
      2,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -6569,10 +6614,9 @@
      "Woodlot Crawler"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Javier Rodriguez",
@@ -6680,7 +6724,9 @@
      4,
      "0230de18-8d15-4cfa-9d42-7ccddd9f9570",
      "Supreme Verdict"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d75b9c82-1b49-4c3e-a1b5-aeef57d6644b",
@@ -6712,10 +6758,9 @@
      "Sin Collector"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jeremy Dezani",
@@ -6828,7 +6873,9 @@
      2,
      "41841bbf-1c51-494b-b299-c997cce88e44",
      "Turn // Burn"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "b980bf11-9e12-4ee9-83c1-45706d9ae344",
@@ -6870,10 +6917,9 @@
      "Tablet of the Guilds"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jonas Koestler",
@@ -6941,7 +6987,9 @@
      1,
      "48ddba1e-2ad7-463f-9307-d2379a800e51",
      "Mizzium Mortars"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "99fd4b51-1698-4168-9366-a6ea2df22361",
@@ -6968,10 +7016,9 @@
      "Skullcrack"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jonas Zimmerman",
@@ -7054,7 +7101,9 @@
      4,
      "a1a49639-bcc4-4522-8862-c9fb13d40880",
      "Selesnya Charm"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ff435f84-73ab-4a16-8af6-6576af4e4edb",
@@ -7101,10 +7150,9 @@
      "Trostani, Selesnya's Voice"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jonathan Bergstrom",
@@ -7222,7 +7270,9 @@
      3,
      "0e969a27-1609-4ab4-b0db-46b1af8066a9",
      "Unflinching Courage"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -7264,10 +7314,9 @@
      "Unflinching Courage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jose Francisco de Silva",
@@ -7380,7 +7429,9 @@
      2,
      "a1a49639-bcc4-4522-8862-c9fb13d40880",
      "Selesnya Charm"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "2679d0dd-ba30-4a1c-b6a0-b3ac6c790496",
@@ -7422,10 +7473,9 @@
      "Unflinching Courage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Josh Utter-Leyton",
@@ -7503,7 +7553,9 @@
      4,
      "48ddba1e-2ad7-463f-9307-d2379a800e51",
      "Mizzium Mortars"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "9d08af23-9f4a-4097-9abc-3b17475ab744",
@@ -7535,10 +7587,9 @@
      "Viashino Firstblade"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Juan Carlo Adebo Diaz",
@@ -7646,7 +7697,9 @@
      2,
      "0e969a27-1609-4ab4-b0db-46b1af8066a9",
      "Unflinching Courage"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "a0593a5b-6f76-4eb3-a1b1-9794d2d36c92",
@@ -7693,10 +7746,9 @@
      "Unflinching Courage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kai Budde",
@@ -7809,7 +7861,9 @@
      2,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -7856,10 +7910,9 @@
      "Woodlot Crawler"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ken Yukuhiro",
@@ -7972,7 +8025,9 @@
      3,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "326adf88-3f6d-4bc2-aafa-dd55c6c95784",
@@ -8014,10 +8069,9 @@
      "Unflinching Courage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kenichirou Oomori",
@@ -8120,7 +8174,9 @@
      3,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "b980bf11-9e12-4ee9-83c1-45706d9ae344",
@@ -8157,10 +8213,9 @@
      "Woodlot Crawler"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kenny Oberg",
@@ -8288,7 +8343,9 @@
      3,
      "b1ea88f5-162b-4f08-bec3-be1f06dec392",
      "Warleader's Helix"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "326adf88-3f6d-4bc2-aafa-dd55c6c95784",
@@ -8320,10 +8377,9 @@
      "Slaughter Games"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lance Behrens",
@@ -8446,7 +8502,9 @@
      3,
      "41841bbf-1c51-494b-b299-c997cce88e44",
      "Turn // Burn"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -8498,10 +8556,9 @@
      "Warleader's Helix"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Laurence Swasey",
@@ -8609,7 +8666,9 @@
      2,
      "71d83fca-e40e-4d0e-956d-d0d6da9cc472",
      "Sphinx's Revelation"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -8646,10 +8705,9 @@
      "Trostani, Selesnya's Voice"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lloyd Kurth",
@@ -8762,7 +8820,9 @@
      2,
      "f45fdef0-15b1-472b-9485-465c49a48a85",
      "Warped Physique"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "326adf88-3f6d-4bc2-aafa-dd55c6c95784",
@@ -8819,10 +8879,9 @@
      "Sin Collector"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Luis Scott-Vargas",
@@ -8930,7 +8989,9 @@
      2,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "326adf88-3f6d-4bc2-aafa-dd55c6c95784",
@@ -8977,10 +9038,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Makihito Mihara",
@@ -9088,7 +9148,9 @@
      1,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "326adf88-3f6d-4bc2-aafa-dd55c6c95784",
@@ -9130,10 +9192,9 @@
      "Woodlot Crawler"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marten Jensen",
@@ -9246,7 +9307,9 @@
      2,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -9293,10 +9356,9 @@
      "Woodlot Crawler"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Martin Jůza",
@@ -9409,7 +9471,9 @@
      2,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "326adf88-3f6d-4bc2-aafa-dd55c6c95784",
@@ -9456,10 +9520,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Massimo Sabbadini",
@@ -9567,7 +9630,9 @@
      4,
      "0230de18-8d15-4cfa-9d42-7ccddd9f9570",
      "Supreme Verdict"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -9609,10 +9674,9 @@
      "Warped Physique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matej Zatlkaj",
@@ -9710,7 +9774,9 @@
      3,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "b980bf11-9e12-4ee9-83c1-45706d9ae344",
@@ -9757,10 +9823,9 @@
      "Reap Intellect"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matt Costa",
@@ -9878,7 +9943,9 @@
      2,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "eb62aa4b-c11b-4195-ae85-cff8f78ce17b",
@@ -9930,10 +9997,9 @@
      "Rapid Hybridization"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Michael Bernat",
@@ -10041,7 +10107,9 @@
      2,
      "71d83fca-e40e-4d0e-956d-d0d6da9cc472",
      "Sphinx's Revelation"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -10078,10 +10146,9 @@
      "Trostani, Selesnya's Voice"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Milos Stajic",
@@ -10169,7 +10236,9 @@
      2,
      "97759579-b676-46e8-b566-fcad10751920",
      "Toil // Trouble"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "9d08af23-9f4a-4097-9abc-3b17475ab744",
@@ -10206,10 +10275,9 @@
      "Slaughter Games"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nathan Holiday",
@@ -10317,7 +10385,9 @@
      2,
      "f45fdef0-15b1-472b-9485-465c49a48a85",
      "Warped Physique"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -10359,10 +10429,9 @@
      "Warped Physique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nick Cuenca",
@@ -10470,7 +10539,9 @@
      2,
      "71d83fca-e40e-4d0e-956d-d0d6da9cc472",
      "Sphinx's Revelation"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -10512,10 +10583,9 @@
      "Trostani, Selesnya's Voice"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nick Edgerle",
@@ -10593,7 +10663,9 @@
      4,
      "a1a49639-bcc4-4522-8862-c9fb13d40880",
      "Selesnya Charm"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "5843bf12-27db-4e7d-81ee-98874bea72c7",
@@ -10625,10 +10697,9 @@
      "Unflinching Courage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Oliver Polak-Rottmann",
@@ -10741,7 +10812,9 @@
      2,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -10788,10 +10861,9 @@
      "Woodlot Crawler"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Orrin Swift",
@@ -10864,7 +10936,9 @@
      3,
      "4a9dc9ef-a603-467a-aeed-32cc111394b0",
      "Madcap Skills"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "c30e89fa-8993-468d-b2ee-093c3950f520",
@@ -10886,10 +10960,9 @@
      "Skullcrack"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Patrick Sullivan",
@@ -10972,7 +11045,9 @@
      3,
      "48ddba1e-2ad7-463f-9307-d2379a800e51",
      "Mizzium Mortars"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "9d08af23-9f4a-4097-9abc-3b17475ab744",
@@ -11004,10 +11079,9 @@
      "Viashino Firstblade"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Raphael Levy",
@@ -11075,7 +11149,9 @@
      4,
      "48ddba1e-2ad7-463f-9307-d2379a800e51",
      "Mizzium Mortars"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "9d08af23-9f4a-4097-9abc-3b17475ab744",
@@ -11102,10 +11178,9 @@
      "Toil // Trouble"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Raymond Veenis",
@@ -11223,7 +11298,9 @@
      2,
      "52d1d575-3e7f-4df1-8c89-aee0cac03aca",
      "Rakdos's Return"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "326adf88-3f6d-4bc2-aafa-dd55c6c95784",
@@ -11260,10 +11337,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Reid Duke",
@@ -11386,7 +11462,9 @@
      1,
      "c715e525-fc3a-4cab-94a0-04e0a22a5013",
      "Urban Evolution"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "b980bf11-9e12-4ee9-83c1-45706d9ae344",
@@ -11428,10 +11506,9 @@
      "Rapid Hybridization"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Richard Bland",
@@ -11524,7 +11601,9 @@
      3,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "326adf88-3f6d-4bc2-aafa-dd55c6c95784",
@@ -11566,10 +11645,9 @@
      "Woodlot Crawler"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Rob Castellon",
@@ -11717,7 +11795,9 @@
      3,
      "a1a49639-bcc4-4522-8862-c9fb13d40880",
      "Selesnya Charm"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -11769,10 +11849,9 @@
      "Slaughter Games"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Rodrigo Borba",
@@ -11865,7 +11944,9 @@
      2,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d75b9c82-1b49-4c3e-a1b5-aeef57d6644b",
@@ -11892,10 +11973,9 @@
      "Putrefy"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sam Black",
@@ -12013,7 +12093,9 @@
      2,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "eb62aa4b-c11b-4195-ae85-cff8f78ce17b",
@@ -12060,10 +12142,9 @@
      "Rapid Hybridization"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sethsilp Chanpleng",
@@ -12156,7 +12237,9 @@
      3,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9d08af23-9f4a-4097-9abc-3b17475ab744",
@@ -12193,10 +12276,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shuhei Nakamura",
@@ -12314,7 +12396,9 @@
      2,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "326adf88-3f6d-4bc2-aafa-dd55c6c95784",
@@ -12361,10 +12445,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Simon Bertiou",
@@ -12447,7 +12530,9 @@
      1,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "b980bf11-9e12-4ee9-83c1-45706d9ae344",
@@ -12479,10 +12564,9 @@
      "Precinct Captain"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Simone Zulian",
@@ -12590,7 +12674,9 @@
      2,
      "934c50aa-7d2e-4c9e-b91b-1e8c4055e1c6",
      "Spell Rupture"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d75b9c82-1b49-4c3e-a1b5-aeef57d6644b",
@@ -12632,10 +12718,9 @@
      "Syncopate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Stanislav Cifka",
@@ -12733,7 +12818,9 @@
      2,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "b980bf11-9e12-4ee9-83c1-45706d9ae344",
@@ -12785,10 +12872,9 @@
      "Reap Intellect"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "partial"
   },
   {
    "player": "Stephen Mann",
@@ -12876,7 +12962,9 @@
      4,
      "0c4a2c42-0874-40b4-8d12-47eeadc3e976",
      "Domri Rade"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "9d08af23-9f4a-4097-9abc-3b17475ab744",
@@ -12903,10 +12991,9 @@
      "Wasteland Viper"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Timmy Kaurinovic",
@@ -13019,7 +13106,9 @@
      2,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -13066,10 +13155,9 @@
      "Woodlot Crawler"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tom Martell",
@@ -13182,7 +13270,9 @@
      2,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "eb62aa4b-c11b-4195-ae85-cff8f78ce17b",
@@ -13234,10 +13324,9 @@
      "Rapid Hybridization"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tomas Westling",
@@ -13355,7 +13444,9 @@
      3,
      "0e969a27-1609-4ab4-b0db-46b1af8066a9",
      "Unflinching Courage"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -13392,10 +13483,9 @@
      "Unflinching Courage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tomoharu Saito",
@@ -13473,7 +13563,9 @@
      4,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "b268fe15-2860-4730-865e-eed7f308fc45",
@@ -13500,10 +13592,9 @@
      "Render Silent"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tomomi Shiraishi",
@@ -13606,7 +13697,9 @@
      3,
      "9b271430-f53d-42d6-a547-2f286dd9bcb6",
      "Putrefy"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33598888-0367-4085-9415-f4e21da08354",
@@ -13643,10 +13736,9 @@
      "Unflinching Courage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Uri Peleg",
@@ -13729,7 +13821,9 @@
      1,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "b980bf11-9e12-4ee9-83c1-45706d9ae344",
@@ -13761,10 +13855,9 @@
      "Precinct Captain"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Walter Filho",
@@ -13887,7 +13980,9 @@
      2,
      "a1a49639-bcc4-4522-8862-c9fb13d40880",
      "Selesnya Charm"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "eb62aa4b-c11b-4195-ae85-cff8f78ce17b",
@@ -13924,10 +14019,9 @@
      "Skylasher"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yasutaka Hibino",
@@ -14050,7 +14144,9 @@
      1,
      "09381494-393d-4ddf-b79f-7c0ae5dce912",
      "Verdant Haven"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "b980bf11-9e12-4ee9-83c1-45706d9ae344",
@@ -14087,10 +14183,9 @@
      "Supreme Verdict"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yoshihiko Ikawa",
@@ -14203,7 +14298,9 @@
      1,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "326adf88-3f6d-4bc2-aafa-dd55c6c95784",
@@ -14245,10 +14342,9 @@
      "Woodlot Crawler"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Zachariah Dorsett",
@@ -14336,7 +14432,9 @@
      4,
      "a1a49639-bcc4-4522-8862-c9fb13d40880",
      "Selesnya Charm"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "36a3c910-95b8-45a2-9f84-5681336d868c",
@@ -14368,10 +14466,9 @@
      "Unflinching Courage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Zvi Mowshowitz",
@@ -14484,7 +14581,9 @@
      2,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "eb62aa4b-c11b-4195-ae85-cff8f78ce17b",
@@ -14536,10 +14635,9 @@
      "Trostani, Selesnya's Voice"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130607193913/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/Top_Block",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   }
  ],
  "unresolved": [],

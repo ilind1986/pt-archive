@@ -2,6 +2,7 @@
  "event_id": "2011-pt-paris",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20110216195703/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/decklists/topstandard",
   "articles": [
    "https://web.archive.org/web/20110216195703/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/decklists/topstandard"
@@ -13,8 +14,7 @@
   "day2_players": null,
   "rule": "18+ points in the 10 Standard rounds",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

@@ -2,6 +2,7 @@
  "event_id": "2009-pt-austin",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20091021135311/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptaus09/tedecks",
   "articles": [
    "https://web.archive.org/web/20091021135311/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptaus09/tedecks"
@@ -13,8 +14,7 @@
   "day2_players": null,
   "rule": "18+ points in the 10 Extended rounds",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

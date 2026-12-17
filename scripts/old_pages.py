@@ -43,7 +43,7 @@ def div_decks(page):
         arch = _text(sub.group(1)) if sub else None
         if arch and (EVENTISH.search(arch) or not re.search(r"[A-Za-z]", arch)):
             arch = None
-        sb = re.search(r'class="decktitle">\s*(?:<[^>]+>\s*)*Sideboard', blk)
+        sb = re.search(r'class="decktitle"[^>]*>\s*(?:<[^>]+>\s*)*Sideboard|class="cardgroup sideboard"', blk)
         main = _cards(blk[:sb.start()] if sb else blk)
         side = _cards(blk[sb.start():]) if sb else []
         if name and sum(q for q, _ in main) >= 30:

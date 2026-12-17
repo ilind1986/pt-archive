@@ -14,6 +14,7 @@
   import SearchView from './views/SearchView.svelte';
   import ReferencesView from './views/ReferencesView.svelte';
   import AboutView from './views/AboutView.svelte';
+  import AlmanacView from './views/AlmanacView.svelte';
 
   // Review mode exists only on the dev server; the production build drops this import entirely.
   let Feedback = $state(null);
@@ -45,6 +46,7 @@
     {:else if view === 'player'}<PlayerView {ix} id={route.parts[1]} />
     {:else if view === 'card'}<CardView {ix} id={route.parts[1]} />
     {:else if view === 'decks'}<DecksView {ix} />
+    {:else if view === 'almanac'}<AlmanacView {ix} />
     {:else if view === 'references'}<ReferencesView />
     {:else if view === 'about'}<AboutView />
     {:else if view === 'search'}<SearchView {ix} q={route.query.get('q') || ''} />

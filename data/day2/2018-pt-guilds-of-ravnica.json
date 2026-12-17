@@ -2,6 +2,7 @@
  "event_id": "2018-pt-guilds-of-ravnica",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20200527200935/https://magic.wizards.com/en/events/coverage/ptgrn/18-20-match-point-decklists-2018-11-11",
   "articles": [
    "https://web.archive.org/web/20200527200935/https://magic.wizards.com/en/events/coverage/ptgrn/18-20-match-point-decklists-2018-11-11",
@@ -15,8 +16,7 @@
   "day2_players": null,
   "rule": "18+ points in Standard rounds: 18-20 (83 decks), 21-23 (49), 24-30 (23)",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

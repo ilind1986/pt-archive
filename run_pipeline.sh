@@ -22,3 +22,4 @@ python3 -I scripts/test_legality.py
 python3 -I scripts/build_stats.py
 python3 -I scripts/build_day2.py
 python3 -I scripts/export_site.py
+python3 -I scripts/build_trivia.py

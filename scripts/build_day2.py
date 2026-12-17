@@ -27,6 +27,22 @@ def fmt_key(f):
     return re.sub(r"[^a-z]", "", (f or "").lower())
 
 
+def undouble(rows, cards):
+    """A source that repeats a row (magic.gg's Strixhaven Championship Historic lists show Mizzix's Mastery as two
+    4-ofs): when the same card appears twice with the same count and together they break the four-copy limit,
+    keep one row. Basic lands and cards that allow any number (Relentless Rats and the like) are left alone."""
+    out, seen = [], {}
+    for r in rows:
+        q, oid = r[0], r[1]
+        c = cards.get(oid) or {}
+        many = c.get("type", "").startswith("Basic") or "any number of cards named" in (c.get("text") or "")
+        if oid and not many and (oid, q) in seen and q + seen[(oid, q)] > 4:
+            continue
+        seen[(oid, q)] = q
+        out.append(r)
+    return out
+
+
 def main():
     cards = json.load(open(D("build", "cards.json")))
     pids = {p["id"] for p in json.load(open(D("data", "players.json")))}
@@ -39,6 +55,9 @@ def main():
         rec = json.load(open(f))
         top8[rec["event_id"]] = rec["decks"]
     recs = [json.load(open(f)) for f in sorted(glob.glob(D("data", "day2", "*.json")))]
+    for rec in recs:
+        for d in rec["decks"]:
+            d["main"] = undouble(d["main"], cards)
 
     # reference decks for the composition vote: named Top 8 and Day 2 decks
     ref = []

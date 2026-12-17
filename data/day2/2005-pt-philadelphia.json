@@ -2,6 +2,7 @@
  "event_id": "2005-pt-philadelphia",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20090602091311/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptphi05/decksad",
   "articles": [
    "https://web.archive.org/web/20090602091311/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptphi05/decksad",
@@ -16,8 +17,7 @@
   "day2_players": null,
   "rule": "complete field",
   "whole_field": true,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

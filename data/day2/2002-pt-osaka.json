@@ -2,6 +2,7 @@
  "event_id": "2002-pt-osaka",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20020606033134/http://www.wizards.com:80/default.asp?x=sideboard/ptosa02/decks1",
   "articles": [
    "https://web.archive.org/web/20020606033134/http://www.wizards.com:80/default.asp?x=sideboard/ptosa02/decks1",
@@ -16,8 +17,7 @@
   "day2_players": null,
   "rule": "all decks",
   "whole_field": true,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

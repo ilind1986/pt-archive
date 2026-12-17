@@ -3,6 +3,7 @@
   import { fmtDate, loadCardText } from '../lib/data.js';
   import Mana from '../components/Mana.svelte';
   import DeckRows from '../components/DeckRows.svelte';
+  import Notes from '../components/Notes.svelte';
   import { scopedCardDecks, isDay2 } from '../lib/scope.svelte.js';
   let { ix, id } = $props();
   const c = $derived(ix.cards[id]);
@@ -28,6 +29,7 @@
         In <b>{main.length}</b> {where} main {main.length === 1 ? 'deck' : 'decks'}{hits.length > main.length ? ` and ${hits.length - main.length} ${hits.length - main.length === 1 ? 'sideboard' : 'sideboards'}` : ''},
         across {years.length} {years.length === 1 ? 'year' : 'years'} ({years[0]}{years.length > 1 ? `–${years.at(-1)}` : ''}){wins ? `, including ${wins} winning ${wins === 1 ? 'deck' : 'decks'}` : ''}.
       </p>
+      <Notes kind="cards" {id} />
     </div>
   </section>
   <DeckRows {ix} rows={hits.map((h) => h.d)} extra={{ label: 'Where', cell: (r) => (r.c.includes(id) ? 'Main' : 'Sideboard') }} />

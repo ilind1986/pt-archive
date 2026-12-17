@@ -121,6 +121,12 @@ export function loadEventDay2(id) {
   return day2EventCache.get(id);
 }
 
+// facts computed at build time (scripts/build_trivia.py): one small file, fetched the first time a page shows notes
+let notesPromise;
+export const loadNotes = () => (notesPromise ??= json('./data/notes.json'));
+let almanacPromise;
+export const loadAlmanac = () => (almanacPromise ??= json('./data/almanac.json'));
+
 // a deck-index row's page: Top 8 decks by position in the event file, Day 2 decks in the event's Day 2 file
 export const deckPath = (r) => `event/${r.e}/${r.d2 ? 'day2' : 'deck'}/${r.i}`;
 

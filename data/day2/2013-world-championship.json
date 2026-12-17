@@ -2,6 +2,7 @@
  "event_id": "2013-world-championship",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20130804092144/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/StandardDecklists",
   "articles": [
    "https://web.archive.org/web/20130804092144/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/StandardDecklists",
@@ -14,8 +15,7 @@
   "day2_players": null,
   "rule": "all 16 players",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {
@@ -139,7 +139,9 @@
      2,
      "2274c7ae-5a40-4fd4-a4ac-6f56b23034e4",
      "Jace, Architect of Thought"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6f81bef3-6ca0-4cf4-aa99-7b2813eeef04",
@@ -181,10 +183,9 @@
      "Ratchet Bomb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130804092144/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/StandardDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ben Stark",
@@ -312,7 +313,9 @@
      1,
      "7340dbcb-4b26-4038-be8c-a89e76294221",
      "Gideon Jura"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d9517c5d-66d0-4178-96fb-a8c04f311ad8",
@@ -374,10 +377,9 @@
      "Wear // Tear"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130805014948/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/ModernDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brian Kibler",
@@ -460,7 +462,9 @@
      4,
      "0c4a2c42-0874-40b4-8d12-47eeadc3e976",
      "Domri Rade"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "13822dcf-0639-4852-9a7f-e1d55719e82c",
@@ -497,10 +501,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130804092144/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/StandardDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brian Kibler",
@@ -598,7 +601,9 @@
      4,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "70bb275b-3458-4690-a50f-b231fbf0bccb",
@@ -635,10 +640,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130805014948/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/ModernDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Craig Wescoe",
@@ -721,7 +725,9 @@
      4,
      "aafd44c1-74a9-4aa7-a4a2-67eb39a07478",
      "Searing Spear"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9f560b83-32d4-4bb4-a956-8f5db18599db",
@@ -758,10 +764,9 @@
      "Rest in Peace"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130804092144/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/StandardDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Craig Wescoe",
@@ -869,7 +874,9 @@
      3,
      "ccf8d919-1399-4bef-94ac-04c67f122828",
      "Zealous Persecution"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "633fd158-19d0-4d97-a076-2ad897bbed19",
@@ -916,10 +923,9 @@
      "Stony Silence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130805014948/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/ModernDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Ochoa",
@@ -1032,7 +1038,9 @@
      1,
      "298a7e1a-b254-442e-bc1d-2a3e5296d849",
      "Garruk, Primal Hunter"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9167998d-5cac-47d7-99f2-f38122f7b8e7",
@@ -1084,10 +1092,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130804092144/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/StandardDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Ochoa",
@@ -1200,7 +1207,9 @@
      4,
      "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
      "Liliana of the Veil"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "cf09b0af-3cf1-4486-8f65-8cfd2410314a",
@@ -1237,10 +1246,9 @@
      "Wrench Mind"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130805014948/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/ModernDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Dmitriy Butakov",
@@ -1368,7 +1376,9 @@
      2,
      "b1ea88f5-162b-4f08-bec3-be1f06dec392",
      "Warleader's Helix"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "6f81bef3-6ca0-4cf4-aa99-7b2813eeef04",
@@ -1415,10 +1425,9 @@
      "Supreme Verdict"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130804092144/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/StandardDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Dmitriy Butakov",
@@ -1581,7 +1590,9 @@
      3,
      "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
      "Liliana of the Veil"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "04b7362d-0490-4cb0-b5d7-2a7732f659ce",
@@ -1628,10 +1639,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130805014948/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/ModernDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Eric Froehlich",
@@ -1744,7 +1754,9 @@
      1,
      "298a7e1a-b254-442e-bc1d-2a3e5296d849",
      "Garruk, Primal Hunter"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9167998d-5cac-47d7-99f2-f38122f7b8e7",
@@ -1796,10 +1808,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130804092144/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/StandardDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Eric Froehlich",
@@ -1912,7 +1923,9 @@
      4,
      "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
      "Liliana of the Veil"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "cf09b0af-3cf1-4486-8f65-8cfd2410314a",
@@ -1949,10 +1962,9 @@
      "Wrench Mind"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130805014948/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/ModernDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Josh Utter-Leyton",
@@ -2065,7 +2077,9 @@
      1,
      "298a7e1a-b254-442e-bc1d-2a3e5296d849",
      "Garruk, Primal Hunter"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9167998d-5cac-47d7-99f2-f38122f7b8e7",
@@ -2117,10 +2131,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130804092144/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/StandardDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Josh Utter-Leyton",
@@ -2233,7 +2246,9 @@
      4,
      "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
      "Liliana of the Veil"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "cf09b0af-3cf1-4486-8f65-8cfd2410314a",
@@ -2270,10 +2285,9 @@
      "Wrench Mind"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130805014948/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/ModernDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lee Shi Tian",
@@ -2396,7 +2410,9 @@
      2,
      "298a7e1a-b254-442e-bc1d-2a3e5296d849",
      "Garruk, Primal Hunter"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9167998d-5cac-47d7-99f2-f38122f7b8e7",
@@ -2433,10 +2449,9 @@
      "Scavenging Ooze"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130804092144/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/StandardDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lee Shi Tian",
@@ -2549,7 +2564,9 @@
      3,
      "192f3c8a-1120-4f7f-ae0f-fe9bde59cd08",
      "Telling Time"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d12e5ce0-5705-4c35-9a93-b883db52c80c",
@@ -2586,10 +2603,9 @@
      "Volcanic Fallout"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130805014948/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/ModernDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Martin Jůza",
@@ -2712,7 +2728,9 @@
      2,
      "2274c7ae-5a40-4fd4-a4ac-6f56b23034e4",
      "Jace, Architect of Thought"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6f81bef3-6ca0-4cf4-aa99-7b2813eeef04",
@@ -2754,10 +2772,9 @@
      "Ratchet Bomb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130804092144/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/StandardDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Martin Jůza",
@@ -2885,7 +2902,9 @@
      1,
      "7340dbcb-4b26-4038-be8c-a89e76294221",
      "Gideon Jura"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d9517c5d-66d0-4178-96fb-a8c04f311ad8",
@@ -2947,10 +2966,9 @@
      "Wear // Tear"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130805014948/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/ModernDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Reid Duke",
@@ -3073,7 +3091,9 @@
      2,
      "298a7e1a-b254-442e-bc1d-2a3e5296d849",
      "Garruk, Primal Hunter"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -3125,10 +3145,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130804092144/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/StandardDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Reid Duke",
@@ -3226,7 +3245,9 @@
      3,
      "0e969a27-1609-4ab4-b0db-46b1af8066a9",
      "Unflinching Courage"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -3263,10 +3284,9 @@
      "Suppression Field"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130805014948/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/ModernDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shahar Shenhar",
@@ -3379,7 +3399,9 @@
      2,
      "b1ea88f5-162b-4f08-bec3-be1f06dec392",
      "Warleader's Helix"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "efdaa3eb-e5d1-4438-b21d-2ec0fff44721",
@@ -3421,10 +3443,9 @@
      "Turn // Burn"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130804092144/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/StandardDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shahar Shenhar",
@@ -3562,7 +3583,9 @@
      1,
      "f953afdf-96f7-4851-994c-1617e8f5e5c9",
      "Ajani Vengeant"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -3609,10 +3632,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130805014948/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/ModernDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shuhei Nakamura",
@@ -3735,7 +3757,9 @@
      2,
      "2274c7ae-5a40-4fd4-a4ac-6f56b23034e4",
      "Jace, Architect of Thought"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6f81bef3-6ca0-4cf4-aa99-7b2813eeef04",
@@ -3777,10 +3801,9 @@
      "Ratchet Bomb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130804092144/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/StandardDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shuuhei Nakamura",
@@ -3908,7 +3931,9 @@
      1,
      "7340dbcb-4b26-4038-be8c-a89e76294221",
      "Gideon Jura"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d9517c5d-66d0-4178-96fb-a8c04f311ad8",
@@ -3970,10 +3995,9 @@
      "Wear // Tear"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130805014948/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/ModernDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Stanislav Cifka",
@@ -4096,7 +4120,9 @@
      2,
      "2274c7ae-5a40-4fd4-a4ac-6f56b23034e4",
      "Jace, Architect of Thought"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6f81bef3-6ca0-4cf4-aa99-7b2813eeef04",
@@ -4138,10 +4164,9 @@
      "Ratchet Bomb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130804092144/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/StandardDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Stanislav Cifka",
@@ -4269,7 +4294,9 @@
      1,
      "7340dbcb-4b26-4038-be8c-a89e76294221",
      "Gideon Jura"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d9517c5d-66d0-4178-96fb-a8c04f311ad8",
@@ -4331,10 +4358,9 @@
      "Wear // Tear"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130805014948/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/ModernDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tom Martell",
@@ -4447,7 +4473,9 @@
      2,
      "b1ea88f5-162b-4f08-bec3-be1f06dec392",
      "Warleader's Helix"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "efdaa3eb-e5d1-4438-b21d-2ec0fff44721",
@@ -4489,10 +4517,9 @@
      "Turn // Burn"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130804092144/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/StandardDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tom Martell",
@@ -4630,7 +4657,9 @@
      1,
      "f953afdf-96f7-4851-994c-1617e8f5e5c9",
      "Ajani Vengeant"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -4677,10 +4706,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130805014948/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/ModernDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Willy Edel",
@@ -4793,7 +4821,9 @@
      4,
      "0c4a2c42-0874-40b4-8d12-47eeadc3e976",
      "Domri Rade"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "2679d0dd-ba30-4a1c-b6a0-b3ac6c790496",
@@ -4845,10 +4875,9 @@
      "Unflinching Courage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130804092144/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/StandardDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Willy Edel",
@@ -5001,7 +5030,9 @@
      4,
      "0c4a2c42-0874-40b4-8d12-47eeadc3e976",
      "Domri Rade"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -5058,10 +5089,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130805014948/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/ModernDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yuuya Watanabe",
@@ -5184,7 +5214,9 @@
      2,
      "2274c7ae-5a40-4fd4-a4ac-6f56b23034e4",
      "Jace, Architect of Thought"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6f81bef3-6ca0-4cf4-aa99-7b2813eeef04",
@@ -5226,10 +5258,9 @@
      "Ratchet Bomb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130804092144/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/StandardDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yuuya Watanabe",
@@ -5357,7 +5388,9 @@
      1,
      "7340dbcb-4b26-4038-be8c-a89e76294221",
      "Gideon Jura"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d9517c5d-66d0-4178-96fb-a8c04f311ad8",
@@ -5419,10 +5452,9 @@
      "Wear // Tear"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130805014948/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/wc13/ModernDecklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   }
  ],
  "unresolved": [],

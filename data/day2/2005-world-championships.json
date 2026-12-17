@@ -2,6 +2,7 @@
  "event_id": "2005-world-championships",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20090602035816/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds05/d1decks",
   "articles": [
    "https://web.archive.org/web/20090602035816/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds05/d1decks",
@@ -14,8 +15,7 @@
   "day2_players": null,
   "rule": "6-0 Standard decks from Day 1; 6-0 and 5-0-1 Extended decks (Day 3)",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

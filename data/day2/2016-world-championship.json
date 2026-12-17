@@ -2,6 +2,7 @@
  "event_id": "2016-world-championship",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
   "articles": [
    "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
@@ -14,8 +15,7 @@
   "day2_players": null,
   "rule": "all 24 players (Modern and Standard)",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

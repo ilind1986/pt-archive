@@ -2,6 +2,7 @@
  "event_id": "2001-world-championships",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20030614201420/http://www.wizards.com:80/sideboard/article.asp?x=Worlds2001/441extendeddecks",
   "articles": [
    "https://web.archive.org/web/20030614201420/http://www.wizards.com:80/sideboard/article.asp?x=Worlds2001/441extendeddecks"
@@ -13,15 +14,14 @@
   "day2_players": null,
   "rule": "all Extended decks (whole field)",
   "whole_field": true,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {
    "player": "\"Doctor Wong\" Chen-Yu Weng",
    "place": null,
    "points": null,
-   "archetype": "Stompy, \"Vice-tompy\"",
+   "archetype": null,
    "format": "Extended",
    "main": [
     [
@@ -13343,7 +13343,7 @@
    "player": "Gary Wise",
    "place": null,
    "points": null,
-   "archetype": "Draw-Go, \"Blessing-Go\"",
+   "archetype": null,
    "format": "Extended",
    "main": [
     [
@@ -13794,7 +13794,7 @@
    "player": "Giorgos Theodeclau",
    "place": null,
    "points": null,
-   "archetype": "White-Green LD, \"UPS no lands\"",
+   "archetype": null,
    "format": "Extended",
    "main": [
     [
@@ -16816,7 +16816,7 @@
    "player": "Jelger Wiegersma",
    "place": null,
    "points": null,
-   "archetype": "Draw-Go, \"MennoD Fanclub\"",
+   "archetype": null,
    "format": "Extended",
    "main": [
     [
@@ -17814,7 +17814,7 @@
    "player": "Joe Weber",
    "place": null,
    "points": null,
-   "archetype": "Stompy, \"8 Land Green\"",
+   "archetype": null,
    "format": "Extended",
    "main": [
     [
@@ -18067,7 +18067,7 @@
    "player": "Johan Verhulst",
    "place": null,
    "points": null,
-   "archetype": "Stompy, \"Ten Land Stompy\"",
+   "archetype": null,
    "format": "Extended",
    "main": [
     [
@@ -36453,7 +36453,7 @@
    "player": "Zsolt Tokoli",
    "place": null,
    "points": null,
-   "archetype": "Tinker, \"Welder or no?\"",
+   "archetype": null,
    "format": "Extended",
    "main": [
     [

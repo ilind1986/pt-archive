@@ -2,6 +2,7 @@
  "event_id": "2017-pt-aether-revolt",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20210429110859/https://magic.wizards.com/en/events/coverage/ptaer/18-20-point-standard-decklists-2017-02-04",
   "articles": [
    "https://web.archive.org/web/20210429110859/https://magic.wizards.com/en/events/coverage/ptaer/18-20-point-standard-decklists-2017-02-04",
@@ -16,8 +17,7 @@
   "day2_players": null,
   "rule": "18+ points in Standard rounds",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

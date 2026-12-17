@@ -2,6 +2,7 @@
  "event_id": "2010-world-championships",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20101215165903/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds10/decks/standard",
   "articles": [
    "https://web.archive.org/web/20101215165903/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds10/decks/standard",
@@ -14,8 +15,7 @@
   "day2_players": null,
   "rule": "13+ points in the 6 Standard rounds (Day 1); 13+ points in the 6 Extended rounds (Day 3)",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

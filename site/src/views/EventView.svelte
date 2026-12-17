@@ -8,6 +8,7 @@
   import CardName from '../components/CardName.svelte';
   import DeckDrawer from '../components/DeckDrawer.svelte';
   import PoolView from '../components/PoolView.svelte';
+  import Notes from '../components/Notes.svelte';
   import Mana from '../components/Mana.svelte';
   import { cost, colorName } from '../lib/colors.js';
   let { ix, id, deck = null, day2Deck = null, tab: page = 'top8' } = $props();
@@ -174,6 +175,7 @@
             </tbody>
           </table>
         </div>
+        <Notes kind="events" {id} />
         {/if}
       </div>
 

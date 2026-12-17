@@ -2,6 +2,7 @@
  "event_id": "2004-world-championships",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20090602031517/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds04/decks1",
   "articles": [
    "https://web.archive.org/web/20090602031517/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds04/decks1",
@@ -14,8 +15,7 @@
   "day2_players": null,
   "rule": "Day 1 Standard decks with 15+ points (5-1/4-1-1 or better); 6-0 Mirrodin Block decks on Day 3",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

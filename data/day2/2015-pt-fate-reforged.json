@@ -2,6 +2,7 @@
  "event_id": "2015-pt-fate-reforged",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20210429102227/https://magic.wizards.com/en/events/coverage/ptfrf/top-modern-decklists-a-e",
   "articles": [
    "https://web.archive.org/web/20210429102227/https://magic.wizards.com/en/events/coverage/ptfrf/top-modern-decklists-a-e",
@@ -16,8 +17,7 @@
   "day2_players": null,
   "rule": "18+ points in Modern rounds",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

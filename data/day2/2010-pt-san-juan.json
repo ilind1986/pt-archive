@@ -2,6 +2,7 @@
  "event_id": "2010-pt-san-juan",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20100603135603/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/blockdecklists",
   "articles": [
    "https://web.archive.org/web/20100603135603/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/blockdecklists"
@@ -13,8 +14,7 @@
   "day2_players": null,
   "rule": "18+ points in the 10 Block Constructed rounds (4 lists missing per intro)",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

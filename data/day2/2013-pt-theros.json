@@ -2,6 +2,7 @@
  "event_id": "2013-pt-theros",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20210502125415/https://magic.wizards.com/en/events/coverage/ptthe/top-standard-decklists-2013-10-13",
   "articles": [
    "https://web.archive.org/web/20210502125415/https://magic.wizards.com/en/events/coverage/ptthe/top-standard-decklists-2013-10-13"
@@ -13,8 +14,7 @@
   "day2_players": null,
   "rule": "18+ points in Standard (Constructed) rounds",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

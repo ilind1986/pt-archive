@@ -2,6 +2,7 @@
  "event_id": "2014-world-championship",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20210503020815/https://magic.wizards.com/en/events/coverage/2014WC/modern-decklists-2014-12-02",
   "articles": [
    "https://web.archive.org/web/20210503020815/https://magic.wizards.com/en/events/coverage/2014WC/modern-decklists-2014-12-02",
@@ -14,8 +15,7 @@
   "day2_players": null,
   "rule": "all 24 players (Modern, Standard, Vintage Masters draft, Khans draft)",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

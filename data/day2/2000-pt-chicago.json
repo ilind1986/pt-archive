@@ -2,6 +2,7 @@
  "event_id": "2000-pt-chicago",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20010414041605/http://www.wizards.com:80/sideboard/article.asp?x=PTCHI00/856day2decks",
   "articles": [
    "https://web.archive.org/web/20010414041605/http://www.wizards.com:80/sideboard/article.asp?x=PTCHI00/856day2decks"
@@ -13,8 +14,7 @@
   "day2_players": null,
   "rule": "all Day 2 decklists",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

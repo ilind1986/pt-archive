@@ -2,6 +2,7 @@
  "event_id": "2011-world-championships",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
   "articles": [
    "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
@@ -14,8 +15,7 @@
   "day2_players": null,
   "rule": "4-2 or better in the 6 Standard rounds; 4-2 or better in the 6 Modern rounds",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {
@@ -134,7 +134,9 @@
      2,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -171,10 +173,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Adam Skotak",
@@ -312,7 +313,9 @@
      1,
      "01c8a554-45a6-46ca-b40a-af0fd4529e40",
      "Sword of Light and Shadow"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -354,10 +357,9 @@
      "Unified Will"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Akira Asahara",
@@ -475,7 +477,9 @@
      1,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "7194cf15-69fc-46f0-987a-2cea8b498f50",
@@ -522,10 +526,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alan Comer",
@@ -633,7 +636,9 @@
      1,
      "2df3187b-4b91-4de9-9b26-d48a30700cec",
      "Splinter Twin"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
@@ -660,10 +665,9 @@
      "Surgical Extraction"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alan Warnock",
@@ -756,7 +760,9 @@
      3,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "492e0e6c-8c27-4376-938b-f8a8b6205810",
@@ -778,10 +784,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alex Majlaton",
@@ -864,7 +869,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "e076067c-77b7-4a37-a62d-51434392dd53",
@@ -901,10 +908,9 @@
      "Stitched Drake"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alex Majlaton",
@@ -992,7 +998,9 @@
      3,
      "bdeb440d-a714-40e8-9038-f651e6ae45fb",
      "Springleaf Drum"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -1019,10 +1027,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alex McCormick",
@@ -1125,7 +1132,9 @@
      2,
      "45bb536c-c173-4b6e-a5a8-354c74fd93a1",
      "Wring Flesh"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7194cf15-69fc-46f0-987a-2cea8b498f50",
@@ -1167,10 +1176,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alexander Hayne",
@@ -1263,7 +1271,9 @@
      3,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "bbf9fd47-10e1-4749-b06f-4fe72200afc7",
@@ -1300,10 +1310,9 @@
      "Stitched Drake"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alexey Petrykin",
@@ -1441,7 +1450,9 @@
      1,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "7194cf15-69fc-46f0-987a-2cea8b498f50",
@@ -1493,10 +1504,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alfredo Dominguez Roldan",
@@ -1594,7 +1604,9 @@
      4,
      "8ab7358e-a0f5-4220-8769-25177237bcdf",
      "Tezzeret, Agent of Bolas"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "f1c26b25-371e-4fbf-a43d-7fd59a364d3a",
@@ -1636,10 +1648,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ali Aintrazi",
@@ -1767,7 +1778,9 @@
      3,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d057289d-5e28-43d5-8ff3-4a1bc723477d",
@@ -1809,10 +1822,9 @@
      "Wring Flesh"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Allan Christensen",
@@ -1885,7 +1897,9 @@
      4,
      "e2535383-79f5-4900-8dce-227b0b3650c4",
      "Shrine of Burning Rage"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "f1c26b25-371e-4fbf-a43d-7fd59a364d3a",
@@ -1917,10 +1931,9 @@
      "Vulshok Refugee"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andrea Giarola",
@@ -2043,7 +2056,9 @@
      3,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -2085,10 +2100,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andrej Loparski",
@@ -2201,7 +2215,9 @@
      4,
      "2df3187b-4b91-4de9-9b26-d48a30700cec",
      "Splinter Twin"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -2248,10 +2264,9 @@
      "Twisted Image"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andrew Bennett",
@@ -2344,7 +2359,9 @@
      3,
      "204f9afe-c20b-4933-b5cd-aa572784762a",
      "Overrun"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -2391,10 +2408,9 @@
      "Thrun, the Last Troll"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andrew Cuneo",
@@ -2492,7 +2508,9 @@
      4,
      "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
      "Think Twice"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -2549,10 +2567,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andrew Cuneo",
@@ -2700,7 +2717,9 @@
      3,
      "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
      "Inquisition of Kozilek"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec3471ad-b65c-4e35-a7d1-68da9555a9ec",
@@ -2752,10 +2771,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andrew Morrison",
@@ -2878,7 +2896,9 @@
      4,
      "1890ef1b-38e5-432d-b040-f33cea7814e7",
      "Punishing Fire"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -2920,10 +2940,9 @@
      "Sword of Feast and Famine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andrew Roistan",
@@ -3046,7 +3065,9 @@
      1,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -3083,10 +3104,9 @@
      "Rule of Law"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Anton Jonsson",
@@ -3174,7 +3194,9 @@
      3,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -3221,10 +3243,9 @@
      "Stitched Drake"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Armel Primot",
@@ -3352,7 +3373,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9d7624ea-ffff-470b-928b-bbac66ddbd1c",
@@ -3394,7 +3417,6 @@
      "Spell Pierce"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
    "fidelity": "partial"
@@ -3535,7 +3557,9 @@
      1,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -3587,10 +3611,9 @@
      "Thrun, the Last Troll"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Axel Rodriguez",
@@ -3688,7 +3711,9 @@
      2,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -3735,10 +3760,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Balazs Varady",
@@ -3831,7 +3855,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -3863,10 +3889,9 @@
      "Spellskite"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ben Friedman",
@@ -3954,7 +3979,9 @@
      3,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -4001,10 +4028,9 @@
      "Stitched Drake"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ben Stark",
@@ -4087,7 +4113,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -4124,10 +4152,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ben Stark",
@@ -4255,7 +4282,9 @@
      4,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -4297,10 +4326,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Bing Luke",
@@ -4423,7 +4451,9 @@
      4,
      "8539f295-5d58-4436-a73a-b9277c4c7795",
      "Rampant Growth"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -4480,10 +4510,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Bo Ruad Chun",
@@ -4581,7 +4610,9 @@
      2,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "958d71ff-c9f7-46f0-96ca-79e7f4d65a16",
@@ -4623,10 +4654,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Bo Ruad Chun",
@@ -4739,7 +4769,9 @@
      4,
      "1890ef1b-38e5-432d-b040-f33cea7814e7",
      "Punishing Fire"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -4786,10 +4818,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Bob Maher",
@@ -4887,7 +4918,9 @@
      4,
      "05a039ad-1689-4d13-b393-6c1219583b5d",
      "Sleight of Hand"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ef100544-3e6d-4661-a1d1-8b02e58c059c",
@@ -4914,10 +4947,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brad Nelson",
@@ -5050,7 +5082,9 @@
      4,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -5092,10 +5126,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Bram Snapvangers",
@@ -5188,7 +5221,9 @@
      2,
      "204f9afe-c20b-4933-b5cd-aa572784762a",
      "Overrun"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -5235,10 +5270,9 @@
      "Thrun, the Last Troll"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brandon Burton",
@@ -5361,7 +5395,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -5398,10 +5434,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brandon Nelson",
@@ -5584,7 +5619,9 @@
      2,
      "dc5a501c-e16c-4d4b-a510-70a14272473e",
      "Tribute to Hunger"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
@@ -5636,10 +5673,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brian Kibler",
@@ -5722,7 +5758,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -5759,10 +5797,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brian Kowal",
@@ -5895,7 +5932,9 @@
      1,
      "67c4b1d5-757c-46cf-8bb1-9889d9ed1a1f",
      "Slaughter Pact"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -5927,10 +5966,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Bryan Eleyet",
@@ -6038,7 +6076,9 @@
      1,
      "ad9b6737-22c4-45cc-976b-32743ed48462",
      "Wipe Away"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "95fd897e-9086-42c4-8e0d-61bb02333c5f",
@@ -6065,10 +6105,9 @@
      "Wipe Away"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Chikara Nakajima",
@@ -6151,7 +6190,9 @@
      3,
      "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
      "Oblivion Ring"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -6183,10 +6224,9 @@
      "Sword of War and Peace"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Chikara Nakajima",
@@ -6274,7 +6314,9 @@
      3,
      "bdeb440d-a714-40e8-9038-f651e6ae45fb",
      "Springleaf Drum"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -6306,10 +6348,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Christopher Kane",
@@ -6412,7 +6453,9 @@
      1,
      "d92b9f63-17b6-4ed2-b6ae-083a8161863e",
      "Victim of Night"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33eefb22-51a6-4630-9bd2-0895997f6f33",
@@ -6449,10 +6492,9 @@
      "Spellskite"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Conley Woods",
@@ -6535,7 +6577,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -6572,10 +6616,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Conley Woods",
@@ -6713,7 +6756,9 @@
      4,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -6765,10 +6810,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Corey Baumeister",
@@ -6851,7 +6895,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "027dd013-baa7-4111-b3c9-f4d1414e9c45",
@@ -6883,10 +6929,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Craig Wescoe",
@@ -6979,7 +7024,9 @@
      2,
      "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
      "Oblivion Ring"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "8ba36878-0816-44c7-b543-8ebfc28c2ecd",
@@ -7031,10 +7078,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Cynic Kim",
@@ -7172,7 +7218,9 @@
      1,
      "d92b9f63-17b6-4ed2-b6ae-083a8161863e",
      "Victim of Night"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "c2555c38-1bfc-48c1-85aa-7e40117db78b",
@@ -7244,10 +7292,9 @@
      "Victim of Night"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Damian Buckley",
@@ -7370,7 +7417,9 @@
      3,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "cf09b0af-3cf1-4486-8f65-8cfd2410314a",
@@ -7402,10 +7451,9 @@
      "Sudden Death"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Daniel Moreno",
@@ -7523,7 +7571,9 @@
      3,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "c3df3574-c4da-415f-a56b-807ed8e41d73",
@@ -7560,10 +7610,9 @@
      "Sudden Death"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Dario Vicedomini",
@@ -7651,7 +7700,9 @@
      3,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -7703,10 +7754,9 @@
      "Stitched Drake"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Caplan",
@@ -7779,7 +7829,9 @@
      4,
      "c57907d1-c5a1-45c7-80a8-38fedf86dd19",
      "Volt Charge"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "f1c26b25-371e-4fbf-a43d-7fd59a364d3a",
@@ -7811,10 +7863,9 @@
      "Vulshok Refugee"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Kaliski",
@@ -7912,7 +7963,9 @@
      4,
      "8ab7358e-a0f5-4220-8769-25177237bcdf",
      "Tezzeret, Agent of Bolas"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f1c26b25-371e-4fbf-a43d-7fd59a364d3a",
@@ -7954,10 +8007,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Ochoa",
@@ -8085,7 +8137,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -8132,10 +8186,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Sharfman",
@@ -8243,7 +8296,9 @@
      2,
      "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
      "Slagstorm"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -8290,10 +8345,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Dinko Sulicic",
@@ -8386,7 +8440,9 @@
      4,
      "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
      "Oblivion Ring"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -8423,10 +8479,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Dmitry Olenin",
@@ -8579,7 +8634,9 @@
      1,
      "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
      "Oblivion Ring"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -8626,10 +8683,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Edwin Garcia",
@@ -8717,7 +8773,9 @@
      3,
      "d0901053-6de0-46d0-9ee3-8d40510236c1",
      "Sword of Feast and Famine"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -8749,10 +8807,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Edwin Garcia",
@@ -8845,7 +8902,9 @@
      3,
      "bdeb440d-a714-40e8-9038-f651e6ae45fb",
      "Springleaf Drum"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -8867,10 +8926,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Elias Watsfeldt",
@@ -8953,7 +9011,9 @@
      3,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -8990,10 +9050,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Elias Watsfelot",
@@ -9126,7 +9185,9 @@
      2,
      "d8239a86-7184-4005-ba1e-2dddcd756c47",
      "Snow-Covered Swamp"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d44a8f89-b9c0-4e8a-9179-baa0c448a3c9",
@@ -9173,10 +9234,9 @@
      "Wipe Away"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Elie Pichon",
@@ -9304,7 +9364,9 @@
      1,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -9351,10 +9413,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Eric Froehlich",
@@ -9487,7 +9548,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -9534,10 +9597,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Fabian Thiele",
@@ -9630,7 +9692,9 @@
      3,
      "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
      "Oblivion Ring"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -9682,10 +9746,9 @@
      "Thrun, the Last Troll"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ferenc Nagy",
@@ -9853,7 +9916,9 @@
      2,
      "6ebdc9f3-6b23-4716-8011-48f00d7e30c8",
      "Mimic Vat"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -9910,10 +9975,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Filip Valis",
@@ -10001,7 +10065,9 @@
      3,
      "bdeb440d-a714-40e8-9038-f651e6ae45fb",
      "Springleaf Drum"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -10028,10 +10094,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Filipe Cardoso",
@@ -10114,7 +10179,9 @@
      3,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
@@ -10156,10 +10223,9 @@
      "Stitched Drake"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Florian Pils",
@@ -10237,7 +10303,9 @@
      4,
      "e2535383-79f5-4900-8dce-227b0b3650c4",
      "Shrine of Burning Rage"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "f1c26b25-371e-4fbf-a43d-7fd59a364d3a",
@@ -10274,10 +10342,9 @@
      "Vulshok Refugee"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Florian Pils",
@@ -10375,7 +10442,9 @@
      4,
      "05a039ad-1689-4d13-b393-6c1219583b5d",
      "Sleight of Hand"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "2031bc31-81cc-407a-8615-29832f586bbc",
@@ -10417,10 +10486,9 @@
      "Shattering Spree"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Fondas Papadatos",
@@ -10513,7 +10581,9 @@
      3,
      "bdeb440d-a714-40e8-9038-f651e6ae45fb",
      "Springleaf Drum"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f1c26b25-371e-4fbf-a43d-7fd59a364d3a",
@@ -10540,10 +10610,9 @@
      "Spellskite"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Frank Karsten",
@@ -10636,7 +10705,9 @@
      1,
      "c57907d1-c5a1-45c7-80a8-38fedf86dd19",
      "Volt Charge"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f1c26b25-371e-4fbf-a43d-7fd59a364d3a",
@@ -10683,10 +10754,9 @@
      "Vulshok Refugee"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Frank Karsten",
@@ -10809,7 +10879,9 @@
      4,
      "1890ef1b-38e5-432d-b040-f33cea7814e7",
      "Punishing Fire"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -10856,10 +10928,9 @@
      "Ranger of Eos"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gabor Kocsis",
@@ -10947,7 +11018,9 @@
      4,
      "e2535383-79f5-4900-8dce-227b0b3650c4",
      "Shrine of Burning Rage"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -10979,10 +11052,9 @@
      "Vulshok Refugee"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gabriel Meier",
@@ -11090,7 +11162,9 @@
      3,
      "64f4f0ed-e924-459e-86a4-8202fae6ef3e",
      "Timely Reinforcements"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -11142,10 +11216,9 @@
      "White Sun's Zenith"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gerry Thompson",
@@ -11278,7 +11351,9 @@
      1,
      "ea4a9299-c2b3-4092-89dd-28142b203d60",
      "White Sun's Zenith"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -11330,10 +11405,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gorka Fernandez",
@@ -11406,7 +11480,9 @@
      3,
      "c57907d1-c5a1-45c7-80a8-38fedf86dd19",
      "Volt Charge"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "f1c26b25-371e-4fbf-a43d-7fd59a364d3a",
@@ -11438,10 +11514,9 @@
      "Vulshok Refugee"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gregory Cassini",
@@ -11549,7 +11624,9 @@
      1,
      "e69b8388-1311-427f-9300-42badd5338ff",
      "Sylvok Lifestaff"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -11586,10 +11663,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Haibing Hu",
@@ -11702,7 +11778,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -11739,10 +11817,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Hao-Shan Huang",
@@ -11860,7 +11937,9 @@
      3,
      "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
      "Slagstorm"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -11922,10 +12001,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Helge Nelson",
@@ -12008,7 +12086,9 @@
      4,
      "e2535383-79f5-4900-8dce-227b0b3650c4",
      "Shrine of Burning Rage"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -12050,10 +12130,9 @@
      "Vulshok Refugee"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Humberto Rivera Morales",
@@ -12171,7 +12250,9 @@
      2,
      "d92b9f63-17b6-4ed2-b6ae-083a8161863e",
      "Victim of Night"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d057289d-5e28-43d5-8ff3-4a1bc723477d",
@@ -12213,10 +12294,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ian Spaulding",
@@ -12319,7 +12399,9 @@
      2,
      "ea4a9299-c2b3-4092-89dd-28142b203d60",
      "White Sun's Zenith"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -12361,10 +12443,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Isaias Cantu",
@@ -12467,7 +12548,9 @@
      4,
      "8539f295-5d58-4436-a73a-b9277c4c7795",
      "Rampant Growth"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -12514,10 +12597,9 @@
      "Tree of Redemption"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ivan Floch",
@@ -12615,7 +12697,9 @@
      2,
      "45bb536c-c173-4b6e-a5a8-354c74fd93a1",
      "Wring Flesh"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "7194cf15-69fc-46f0-987a-2cea8b498f50",
@@ -12662,10 +12746,9 @@
      "Wring Flesh"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jamie Hannah",
@@ -12803,7 +12886,9 @@
      3,
      "1890ef1b-38e5-432d-b040-f33cea7814e7",
      "Punishing Fire"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -12860,10 +12945,9 @@
      "Sun Titan"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jan Mechura",
@@ -12991,7 +13075,9 @@
      2,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d057289d-5e28-43d5-8ff3-4a1bc723477d",
@@ -13028,10 +13114,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Janus Kofoed",
@@ -13109,7 +13194,9 @@
      4,
      "e2535383-79f5-4900-8dce-227b0b3650c4",
      "Shrine of Burning Rage"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "f1c26b25-371e-4fbf-a43d-7fd59a364d3a",
@@ -13141,10 +13228,9 @@
      "Vulshok Refugee"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Janus Kofoed",
@@ -13272,7 +13358,9 @@
      4,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -13304,10 +13392,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jeong Woo Cho",
@@ -13425,7 +13512,9 @@
      2,
      "64f4f0ed-e924-459e-86a4-8202fae6ef3e",
      "Timely Reinforcements"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -13482,10 +13571,9 @@
      "Tumble Magnet"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jeremy Neeman",
@@ -13598,7 +13686,9 @@
      2,
      "ea4a9299-c2b3-4092-89dd-28142b203d60",
      "White Sun's Zenith"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d057289d-5e28-43d5-8ff3-4a1bc723477d",
@@ -13635,10 +13725,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jeremy Neeman",
@@ -13741,7 +13830,9 @@
      4,
      "05a039ad-1689-4d13-b393-6c1219583b5d",
      "Sleight of Hand"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -13768,10 +13859,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jesse Hampton",
@@ -13914,7 +14004,9 @@
      1,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -13956,10 +14048,9 @@
      "Surgical Extraction"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Joel Calafell",
@@ -14042,7 +14133,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -14089,10 +14182,9 @@
      "Stitched Drake"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Joel Larsson",
@@ -14195,7 +14287,9 @@
      3,
      "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
      "Think Twice"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "d12e5ce0-5705-4c35-9a93-b883db52c80c",
@@ -14247,10 +14341,9 @@
      "Steel Sabotage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Joel Larsson",
@@ -14388,7 +14481,9 @@
      3,
      "38877c68-b69b-4ee1-8e8f-5137a184a8f7",
      "Spell Snare"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "12326d23-1fb5-4084-a23a-d6e2c90ea36c",
@@ -14430,10 +14525,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "John Sittner",
@@ -14506,7 +14600,9 @@
      1,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -14543,10 +14639,9 @@
      "Vulshok Refugee"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "John Stolzmann",
@@ -14624,7 +14719,9 @@
      3,
      "e2535383-79f5-4900-8dce-227b0b3650c4",
      "Shrine of Burning Rage"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f1c26b25-371e-4fbf-a43d-7fd59a364d3a",
@@ -14666,10 +14763,9 @@
      "Whipflare"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Josh Utter-Leyton",
@@ -14752,7 +14848,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -14789,10 +14887,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Josh Utter-Leyton",
@@ -14920,7 +15017,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -14967,10 +15066,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Joshua Hakakian",
@@ -15103,7 +15201,9 @@
      4,
      "c0f69063-9079-4e7a-98dc-c29da8171d33",
      "Violent Outburst"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "7735eeba-693b-47e2-bd51-414379cf1016",
@@ -15130,10 +15230,9 @@
      "Leyline of the Void"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Joshua Howe",
@@ -15216,7 +15315,9 @@
      3,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "e076067c-77b7-4a37-a62d-51434392dd53",
@@ -15258,10 +15359,9 @@
      "Stitched Drake"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Joshua Yang",
@@ -15399,7 +15499,9 @@
      2,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -15446,10 +15548,9 @@
      "Unified Will"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jun'ya Iyanaga",
@@ -15547,7 +15648,9 @@
      4,
      "7c709413-dacf-48af-8ac9-8f61b2699bf1",
      "Sphere of the Suns"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -15589,10 +15692,9 @@
      "Viridian Corrupter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Junya Iyanaga",
@@ -15750,7 +15852,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d57a8f0b-7989-4db5-8756-6f2690097252",
@@ -15782,10 +15886,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kai Burnett",
@@ -15928,7 +16031,9 @@
      4,
      "6789a170-f2c5-4fc0-8a45-2b2361e67410",
      "Chord of Calling"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "27ffa6e9-c161-4f53-8b41-7fae5f199f41",
@@ -15980,10 +16085,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Katsahiro Mori",
@@ -16071,7 +16175,9 @@
      2,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
@@ -16118,10 +16224,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kelvin Chew",
@@ -16229,7 +16334,9 @@
      2,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
@@ -16261,10 +16368,9 @@
      "Threads of Disloyalty"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ken Yukuhiro",
@@ -16382,7 +16488,9 @@
      2,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -16424,10 +16532,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kevin Gonzales",
@@ -16540,7 +16647,9 @@
      3,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "64446130-46d0-4129-a718-ed6a04218100",
@@ -16577,10 +16686,9 @@
      "Thrun, the Last Troll"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kitt Holland",
@@ -16698,7 +16806,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -16750,10 +16860,9 @@
      "Slaughter Pact"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Korey McDuffie",
@@ -16866,7 +16975,9 @@
      3,
      "38877c68-b69b-4ee1-8e8f-5137a184a8f7",
      "Spell Snare"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d057289d-5e28-43d5-8ff3-4a1bc723477d",
@@ -16918,10 +17029,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kristoffer Jonassen",
@@ -17009,7 +17119,9 @@
      4,
      "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
      "Oblivion Ring"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -17051,10 +17163,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kristoffer Jonassen",
@@ -17177,7 +17288,9 @@
      4,
      "1890ef1b-38e5-432d-b040-f33cea7814e7",
      "Punishing Fire"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -17224,10 +17337,9 @@
      "Sword of Feast and Famine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kyle Boggemes",
@@ -17350,7 +17462,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f953afdf-96f7-4851-994c-1617e8f5e5c9",
@@ -17397,10 +17511,9 @@
      "Tectonic Edge"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kyle Stoll",
@@ -17493,7 +17606,9 @@
      2,
      "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
      "Slagstorm"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -17540,10 +17655,9 @@
      "Viridian Corrupter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lino Burgold",
@@ -17666,7 +17780,9 @@
      1,
      "3bfa088c-9a47-4123-aee5-4de44e355bef",
      "Surgical Extraction"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "c2555c38-1bfc-48c1-85aa-7e40117db78b",
@@ -17723,10 +17839,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lucas Mercader",
@@ -17809,7 +17924,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -17856,10 +17973,9 @@
      "Stitched Drake"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Luis Scott-Vargas",
@@ -17942,7 +18058,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -17979,10 +18097,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Luis Scott-Vargas",
@@ -18110,7 +18227,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -18157,10 +18276,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lukas Blohon",
@@ -18303,7 +18421,9 @@
      3,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -18370,10 +18490,9 @@
      "Viridian Corrupter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lukas Jankovsky",
@@ -18516,7 +18635,9 @@
      3,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -18583,10 +18704,9 @@
      "Viridian Corrupter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Maitland Cameron",
@@ -18694,7 +18814,9 @@
      2,
      "ea4a9299-c2b3-4092-89dd-28142b203d60",
      "White Sun's Zenith"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "2ec4288e-34c6-4831-a2c0-ba1ca1d9d1dc",
@@ -18731,10 +18853,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Makihito Mihara",
@@ -18842,7 +18963,9 @@
      3,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -18884,10 +19007,9 @@
      "Threads of Disloyalty"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Manuel Orellana",
@@ -18955,7 +19077,9 @@
      4,
      "e2535383-79f5-4900-8dce-227b0b3650c4",
      "Shrine of Burning Rage"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "f1ba56e3-3d09-4610-88e7-8681b5736105",
@@ -18987,10 +19111,9 @@
      "Traitorous Blood"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marc Anderson",
@@ -19068,7 +19191,9 @@
      4,
      "c57907d1-c5a1-45c7-80a8-38fedf86dd19",
      "Volt Charge"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "f1c26b25-371e-4fbf-a43d-7fd59a364d3a",
@@ -19100,10 +19225,9 @@
      "Vulshok Refugee"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marc Anderson",
@@ -19196,7 +19320,9 @@
      2,
      "bdeb440d-a714-40e8-9038-f651e6ae45fb",
      "Springleaf Drum"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -19223,10 +19349,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marcel Zafra",
@@ -19314,7 +19439,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d12e5ce0-5705-4c35-9a93-b883db52c80c",
@@ -19356,10 +19483,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marcelivo Freeman",
@@ -19432,7 +19558,9 @@
      4,
      "e2535383-79f5-4900-8dce-227b0b3650c4",
      "Shrine of Burning Rage"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f1c26b25-371e-4fbf-a43d-7fd59a364d3a",
@@ -19474,10 +19602,9 @@
      "Vulshok Refugee"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marcello Calvetto",
@@ -19565,7 +19692,9 @@
      3,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -19607,10 +19736,9 @@
      "Negate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marcus Camargo",
@@ -19693,7 +19821,9 @@
      2,
      "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
      "Oblivion Ring"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -19720,10 +19850,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Markko Rikola",
@@ -19876,7 +20005,9 @@
      4,
      "6789a170-f2c5-4fc0-8a45-2b2361e67410",
      "Chord of Calling"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -19928,10 +20059,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Martin Berlin",
@@ -20069,7 +20199,9 @@
      3,
      "38877c68-b69b-4ee1-8e8f-5137a184a8f7",
      "Spell Snare"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "12326d23-1fb5-4084-a23a-d6e2c90ea36c",
@@ -20111,10 +20243,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Martin Juza",
@@ -20197,7 +20328,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -20234,10 +20367,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Martin Juza",
@@ -20380,7 +20512,9 @@
      3,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -20447,10 +20581,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Masahiko Morita",
@@ -20538,7 +20671,9 @@
      4,
      "9696ad3d-2e17-4ab7-88ee-3c56a632b7a8",
      "Shrine of Loyal Legions"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7735eeba-693b-47e2-bd51-414379cf1016",
@@ -20570,10 +20705,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Masahiko Morita",
@@ -20681,7 +20815,9 @@
      3,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -20718,10 +20854,9 @@
      "Teferi, Mage of Zhalfir"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mat Marr",
@@ -20809,7 +20944,9 @@
      4,
      "6a555c10-4dc2-455d-87b4-c7fdbf3d29a6",
      "Virulent Wound"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "038c0165-32b6-4e81-8180-604b49905207",
@@ -20851,10 +20988,9 @@
      "Whispering Specter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matthew Anderson",
@@ -20982,7 +21118,9 @@
      3,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -21029,10 +21167,9 @@
      "Surgical Extraction"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matthew Costa",
@@ -21150,7 +21287,9 @@
      3,
      "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
      "Think Twice"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "2ec4288e-34c6-4831-a2c0-ba1ca1d9d1dc",
@@ -21192,10 +21331,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matthew Rogers",
@@ -21283,7 +21421,9 @@
      3,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
@@ -21320,10 +21460,9 @@
      "Stitched Drake"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matthias Hunt",
@@ -21416,7 +21555,9 @@
      2,
      "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
      "Slagstorm"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -21463,10 +21604,9 @@
      "Viridian Corrupter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matthias Künzler",
@@ -21554,7 +21694,9 @@
      2,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
@@ -21596,10 +21738,9 @@
      "Stitched Drake"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Max Sjoblom",
@@ -21687,7 +21828,9 @@
      3,
      "98fa5a06-0553-40fd-999c-bc31c9b3f4db",
      "Volcanic Hammer"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7485cf25-eb41-4397-be13-7f0b8c10c70a",
@@ -21724,10 +21867,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Maxime Gateaud",
@@ -21820,7 +21962,9 @@
      2,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -21867,10 +22011,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Michael Jacob",
@@ -22003,7 +22146,9 @@
      1,
      "ea4a9299-c2b3-4092-89dd-28142b203d60",
      "White Sun's Zenith"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -22060,10 +22205,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mikko Nurmi",
@@ -22191,7 +22335,9 @@
      1,
      "64f4f0ed-e924-459e-86a4-8202fae6ef3e",
      "Timely Reinforcements"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -22233,10 +22379,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mikko Nurmi",
@@ -22324,7 +22469,9 @@
      3,
      "98fa5a06-0553-40fd-999c-bc31c9b3f4db",
      "Volcanic Hammer"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7485cf25-eb41-4397-be13-7f0b8c10c70a",
@@ -22366,10 +22513,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mircea Adrian Posoiu",
@@ -22457,7 +22603,9 @@
      2,
      "204f9afe-c20b-4933-b5cd-aa572784762a",
      "Overrun"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -22499,10 +22647,9 @@
      "Thrun, the Last Troll"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mircea Posoiv",
@@ -22605,7 +22752,9 @@
      3,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "d57a8f0b-7989-4db5-8756-6f2690097252",
@@ -22642,10 +22791,9 @@
      "Thrun, the Last Troll"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Naoaki Umesaki",
@@ -22723,7 +22871,9 @@
      1,
      "c57907d1-c5a1-45c7-80a8-38fedf86dd19",
      "Volt Charge"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -22760,10 +22910,9 @@
      "Tumble Magnet"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nico Bohny",
@@ -22851,7 +23000,9 @@
      2,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
@@ -22893,10 +23044,9 @@
      "Stitched Drake"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nico Bohny",
@@ -23019,7 +23169,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "2068185c-1b50-47d0-aa3f-bf505d199428",
@@ -23061,10 +23213,9 @@
      "Smother"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nikola Fercek",
@@ -23217,7 +23368,9 @@
      1,
      "dc5a501c-e16c-4d4b-a510-70a14272473e",
      "Tribute to Hunger"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "cf09b0af-3cf1-4486-8f65-8cfd2410314a",
@@ -23259,10 +23412,9 @@
      "Steel Sabotage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nikolay Zlobnov",
@@ -23365,7 +23517,9 @@
      4,
      "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
      "Slagstorm"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -23407,10 +23561,9 @@
      "Sword of War and Peace"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Noah Long",
@@ -23483,7 +23636,9 @@
      4,
      "c57907d1-c5a1-45c7-80a8-38fedf86dd19",
      "Volt Charge"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "f1c26b25-371e-4fbf-a43d-7fd59a364d3a",
@@ -23515,10 +23670,9 @@
      "Vulshok Refugee"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Noah Swartz",
@@ -23606,7 +23760,9 @@
      3,
      "2df3187b-4b91-4de9-9b26-d48a30700cec",
      "Splinter Twin"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "eb2524ae-899a-4f91-9feb-0716cf689db3",
@@ -23638,10 +23794,9 @@
      "Threads of Disloyalty"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nuno Costa",
@@ -23724,7 +23879,9 @@
      1,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -23756,10 +23913,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Owen Turtenwald",
@@ -23842,7 +23998,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -23879,10 +24037,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Pat Cox",
@@ -23985,7 +24142,9 @@
      3,
      "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
      "Oblivion Ring"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "958d71ff-c9f7-46f0-96ca-79e7f4d65a16",
@@ -24037,10 +24196,9 @@
      "Tumble Magnet"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Pat Cox",
@@ -24158,7 +24316,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -24210,10 +24370,9 @@
      "Slaughter Pact"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Patrick Chapin",
@@ -24346,7 +24505,9 @@
      3,
      "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
      "Slagstorm"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -24408,10 +24569,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -24494,7 +24654,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -24531,10 +24693,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -24662,7 +24823,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -24709,10 +24872,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Pawel Pedrakowski",
@@ -24795,7 +24957,9 @@
      3,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -24832,10 +24996,9 @@
      "Stitched Drake"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Peter Kesteloo",
@@ -24938,7 +25101,9 @@
      4,
      "8539f295-5d58-4436-a73a-b9277c4c7795",
      "Rampant Growth"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -24990,10 +25155,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Peter Kesteloo",
@@ -25126,7 +25290,9 @@
      2,
      "05a039ad-1689-4d13-b393-6c1219583b5d",
      "Sleight of Hand"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d57a8f0b-7989-4db5-8756-6f2690097252",
@@ -25188,10 +25354,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Petr Brozek",
@@ -25254,7 +25419,9 @@
      4,
      "c57907d1-c5a1-45c7-80a8-38fedf86dd19",
      "Volt Charge"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -25286,10 +25453,9 @@
      "Vulshok Refugee"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Phillip Lorren",
@@ -25377,7 +25543,9 @@
      3,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "e076067c-77b7-4a37-a62d-51434392dd53",
@@ -25419,10 +25587,9 @@
      "Stitched Drake"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Phillip Lorren",
@@ -25555,7 +25722,9 @@
      4,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -25602,10 +25771,9 @@
      "Unified Will"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Raphael Levy",
@@ -25708,7 +25876,9 @@
      3,
      "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
      "Think Twice"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -25750,10 +25920,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Reid Duke",
@@ -25876,7 +26045,9 @@
      4,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -25913,10 +26084,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ricardo Madriz",
@@ -26004,7 +26174,9 @@
      4,
      "e2535383-79f5-4900-8dce-227b0b3650c4",
      "Shrine of Burning Rage"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -26036,10 +26208,9 @@
      "Traitorous Blood"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Richard Bland",
@@ -26162,7 +26333,9 @@
      4,
      "1890ef1b-38e5-432d-b040-f33cea7814e7",
      "Punishing Fire"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -26204,10 +26377,9 @@
      "Sword of Feast and Famine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Richard Hoaen",
@@ -26310,7 +26482,9 @@
      4,
      "8539f295-5d58-4436-a73a-b9277c4c7795",
      "Rampant Growth"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -26357,10 +26531,9 @@
      "Viridian Corrupter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Richard Hoaen",
@@ -26478,7 +26651,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -26515,10 +26690,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Rigo Cástellan Robles",
@@ -26621,7 +26795,9 @@
      1,
      "d0901053-6de0-46d0-9ee3-8d40510236c1",
      "Sword of Feast and Famine"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -26678,10 +26854,9 @@
      "Thrun, the Last Troll"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Robert Dougherty",
@@ -26784,7 +26959,9 @@
      4,
      "9696ad3d-2e17-4ab7-88ee-3c56a632b7a8",
      "Shrine of Loyal Legions"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -26826,10 +27003,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Robert Jurkovic",
@@ -26967,7 +27143,9 @@
      1,
      "3bfa088c-9a47-4123-aee5-4de44e355bef",
      "Surgical Extraction"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "c2555c38-1bfc-48c1-85aa-7e40117db78b",
@@ -27019,10 +27197,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ronald Guetl",
@@ -27155,7 +27332,9 @@
      3,
      "d64b0848-0193-4025-ba62-63ecd8fb9f50",
      "Spell Pierce"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "0e11792b-7fe5-4208-aa0b-e5d09b2b65fe",
@@ -27207,10 +27386,9 @@
      "Threads of Disloyalty"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ronald Rodriguez",
@@ -27313,7 +27491,9 @@
      1,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "d057289d-5e28-43d5-8ff3-4a1bc723477d",
@@ -27360,10 +27540,9 @@
      "Thrun, the Last Troll"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ruben Snijdewind",
@@ -27446,7 +27625,9 @@
      4,
      "e2535383-79f5-4900-8dce-227b0b3650c4",
      "Shrine of Burning Rage"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f1c26b25-371e-4fbf-a43d-7fd59a364d3a",
@@ -27493,10 +27674,9 @@
      "Vulshok Refugee"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ruben Snijdewind",
@@ -27639,7 +27819,9 @@
      3,
      "05a039ad-1689-4d13-b393-6c1219583b5d",
      "Sleight of Hand"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -27701,10 +27883,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ryo Jumonji",
@@ -27772,7 +27953,9 @@
      2,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "f1c26b25-371e-4fbf-a43d-7fd59a364d3a",
@@ -27804,10 +27987,9 @@
      "Traitorous Blood"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ryo Jumonji",
@@ -27940,7 +28122,9 @@
      2,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -27987,10 +28171,9 @@
      "Thrun, the Last Troll"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ryuichiro Ishida",
@@ -28118,7 +28301,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -28150,10 +28335,9 @@
      "Seal of Primordium"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sam Black",
@@ -28286,7 +28470,9 @@
      3,
      "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
      "Slagstorm"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -28348,10 +28534,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Samuele Estratti",
@@ -28474,7 +28659,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -28511,10 +28698,9 @@
      "Oblivion Ring"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Scott Richards",
@@ -28632,7 +28818,9 @@
      2,
      "05a039ad-1689-4d13-b393-6c1219583b5d",
      "Sleight of Hand"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -28664,10 +28852,9 @@
      "Threads of Disloyalty"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sebastian Aguilar",
@@ -28760,7 +28947,9 @@
      4,
      "bdeb440d-a714-40e8-9038-f651e6ae45fb",
      "Springleaf Drum"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -28787,10 +28976,9 @@
      "Spellskite"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shahar Shenhar",
@@ -28878,7 +29066,9 @@
      2,
      "0481adcd-b66d-432e-80ba-3a4718bb3a7d",
      "Tumble Magnet"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "33eefb22-51a6-4630-9bd2-0895997f6f33",
@@ -28925,10 +29115,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shitaro Ishimura",
@@ -29026,7 +29215,9 @@
      4,
      "7c709413-dacf-48af-8ac9-8f61b2699bf1",
      "Sphere of the Suns"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -29068,10 +29259,9 @@
      "Viridian Corrupter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shota Yasooka",
@@ -29194,7 +29384,9 @@
      2,
      "45bb536c-c173-4b6e-a5a8-354c74fd93a1",
      "Wring Flesh"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "434e82b5-abd4-41ac-a5b1-2dd01c667374",
@@ -29236,10 +29428,9 @@
      "Ratchet Bomb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shuhei Nakamura",
@@ -29322,7 +29513,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -29359,10 +29552,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shuhei Nakamura",
@@ -29545,7 +29737,9 @@
      2,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -29582,10 +29776,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Simon Bertiou",
@@ -29653,7 +29846,9 @@
      4,
      "e2535383-79f5-4900-8dce-227b0b3650c4",
      "Shrine of Burning Rage"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -29695,10 +29890,9 @@
      "Vulshok Refugee"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Simon Görtzen",
@@ -29786,7 +29980,9 @@
      3,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -29833,10 +30029,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Stan van der Velden",
@@ -29949,7 +30144,9 @@
      2,
      "45bb536c-c173-4b6e-a5a8-354c74fd93a1",
      "Wring Flesh"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "d12e5ce0-5705-4c35-9a93-b883db52c80c",
@@ -30001,10 +30198,9 @@
      "Wring Flesh"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Stanislav Cifka",
@@ -30102,7 +30298,9 @@
      1,
      "45bb536c-c173-4b6e-a5a8-354c74fd93a1",
      "Wring Flesh"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d12e5ce0-5705-4c35-9a93-b883db52c80c",
@@ -30144,10 +30342,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Stanislav Cifka",
@@ -30285,7 +30482,9 @@
      1,
      "3bfa088c-9a47-4123-aee5-4de44e355bef",
      "Surgical Extraction"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "c2555c38-1bfc-48c1-85aa-7e40117db78b",
@@ -30332,10 +30531,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sveinung Bjornerud",
@@ -30458,7 +30656,9 @@
      4,
      "1890ef1b-38e5-432d-b040-f33cea7814e7",
      "Punishing Fire"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -30500,10 +30700,9 @@
      "Sword of Feast and Famine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Takeshi Takagi",
@@ -30591,7 +30790,9 @@
      2,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -30633,10 +30834,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tamas Nagy",
@@ -30724,7 +30924,9 @@
      3,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -30776,10 +30978,9 @@
      "Sword of Body and Mind"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Terry Soh",
@@ -30917,7 +31118,9 @@
      4,
      "1890ef1b-38e5-432d-b040-f33cea7814e7",
      "Punishing Fire"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -30959,10 +31162,9 @@
      "Unified Will"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Thierry Ramboa",
@@ -31070,7 +31272,9 @@
      1,
      "e69b8388-1311-427f-9300-42badd5338ff",
      "Sylvok Lifestaff"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -31107,10 +31311,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Thomos Holzinger",
@@ -31203,7 +31406,9 @@
      3,
      "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
      "Oblivion Ring"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "194166ad-0179-42a3-86b9-ba7f322ec576",
@@ -31255,10 +31460,9 @@
      "Thrun, the Last Troll"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Thoralf Severin",
@@ -31346,7 +31550,9 @@
      3,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -31393,10 +31599,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tobias Gräfensteiner",
@@ -31484,7 +31689,9 @@
      3,
      "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
      "Oblivion Ring"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -31531,10 +31738,9 @@
      "Thrun, the Last Troll"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tom Martell",
@@ -31647,7 +31853,9 @@
      4,
      "2df3187b-4b91-4de9-9b26-d48a30700cec",
      "Splinter Twin"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -31689,10 +31897,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tomasz Figarski",
@@ -31815,7 +32022,9 @@
      3,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -31852,10 +32061,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tommy Ashton",
@@ -31938,7 +32146,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "e076067c-77b7-4a37-a62d-51434392dd53",
@@ -31975,10 +32185,9 @@
      "Stitched Drake"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tommy Ashton",
@@ -32096,7 +32305,9 @@
      3,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -32138,10 +32349,9 @@
      "Thrun, the Last Troll"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tomohiro Kaji",
@@ -32254,7 +32464,9 @@
      3,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -32291,10 +32503,9 @@
      "Twisted Image"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tomoya Fujimoto",
@@ -32392,7 +32603,9 @@
      2,
      "204f9afe-c20b-4933-b5cd-aa572784762a",
      "Overrun"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "280624aa-5f9a-48fd-85ea-815c96c747b3",
@@ -32444,10 +32657,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tzu-ching Kuo",
@@ -32535,7 +32747,9 @@
      4,
      "bdeb440d-a714-40e8-9038-f651e6ae45fb",
      "Springleaf Drum"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -32567,10 +32781,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "William Postlethwait",
@@ -32683,7 +32896,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "64446130-46d0-4129-a718-ed6a04218100",
@@ -32715,10 +32930,9 @@
      "Thrun, the Last Troll"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yaroslav Shlyakhov",
@@ -32801,7 +33015,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -32838,10 +33054,9 @@
      "Surgical Extraction"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yorick Pieters",
@@ -32929,7 +33144,9 @@
      2,
      "d0901053-6de0-46d0-9ee3-8d40510236c1",
      "Sword of Feast and Famine"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -32976,10 +33193,9 @@
      "Viridian Corrupter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yuichiro Yamamoto",
@@ -33047,7 +33263,9 @@
      2,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "e828b189-0e8f-43b8-b909-4c23e742e028",
@@ -33079,10 +33297,9 @@
      "Suppression Field"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123144048/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topmod",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yuki Yoshioka",
@@ -33170,7 +33387,9 @@
      3,
      "d0901053-6de0-46d0-9ee3-8d40510236c1",
      "Sword of Feast and Famine"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -33202,10 +33421,9 @@
      "Vulshok Refugee"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yuuta Takahashi",
@@ -33303,7 +33521,9 @@
      3,
      "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
      "Slagstorm"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -33340,10 +33560,9 @@
      "Viridian Corrupter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yuuya Watanabe",
@@ -33456,7 +33675,9 @@
      3,
      "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
      "Think Twice"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7194cf15-69fc-46f0-987a-2cea8b498f50",
@@ -33498,10 +33719,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Zhang Meng Qiu",
@@ -33629,7 +33849,9 @@
      1,
      "64f4f0ed-e924-459e-86a4-8202fae6ef3e",
      "Timely Reinforcements"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -33681,10 +33903,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20111123131627/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/topstd",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   }
  ],
  "unresolved": [

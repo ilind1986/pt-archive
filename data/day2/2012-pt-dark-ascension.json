@@ -2,6 +2,7 @@
  "event_id": "2012-pt-dark-ascension",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
   "articles": [
    "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks"
@@ -13,8 +14,7 @@
   "day2_players": null,
   "rule": "18+ points in the 10 Standard rounds",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {
@@ -108,7 +108,9 @@
      4,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -140,10 +142,9 @@
      "Sword of Feast and Famine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alessandro Portaro",
@@ -281,7 +282,9 @@
      2,
      "fa6e2a47-a8cb-4224-ae3e-f61c90477285",
      "Tragic Slip"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d057289d-5e28-43d5-8ff3-4a1bc723477d",
@@ -318,10 +321,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alex Majlaton",
@@ -404,7 +406,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -451,10 +455,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Allan Christensen",
@@ -552,7 +555,9 @@
      1,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -604,10 +609,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andre Mueller",
@@ -705,7 +709,9 @@
      4,
      "02090581-61aa-4348-ad57-451be8ee91c2",
      "Ponder"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "482bd55a-ba73-4722-8643-94fa12818515",
@@ -747,10 +753,9 @@
      "Ratchet Bomb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andreas Nordahl",
@@ -833,7 +838,9 @@
      2,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "231f8edb-4ea1-44be-8794-b76a31462dfc",
@@ -880,10 +887,9 @@
      "Sword of War and Peace"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andrej Strasky",
@@ -981,7 +987,9 @@
      1,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "8ba36878-0816-44c7-b543-8ebfc28c2ecd",
@@ -1033,10 +1041,9 @@
      "Sword of War and Peace"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Antonio Martos Donaire",
@@ -1129,7 +1136,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -1181,10 +1190,9 @@
      "Surgical Extraction"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Armand Duval",
@@ -1267,7 +1275,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "454a8902-8120-4373-96ee-bbf352b04e8d",
@@ -1299,10 +1309,9 @@
      "Spellskite"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Basil Nabi",
@@ -1385,7 +1394,9 @@
      4,
      "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
      "Oblivion Ring"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "d057289d-5e28-43d5-8ff3-4a1bc723477d",
@@ -1412,10 +1423,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ben Stark",
@@ -1518,7 +1528,9 @@
      1,
      "a6b599db-8d45-4a11-9765-ae7eb235b4b2",
      "Whipflare"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -1565,10 +1577,9 @@
      "Whipflare"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ben Wienburg",
@@ -1651,7 +1662,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
@@ -1703,10 +1716,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Benjamin Leitner",
@@ -1804,7 +1816,9 @@
      4,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -1841,10 +1855,9 @@
      "Traitorous Blood"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Bernd Brendemuhl",
@@ -1927,7 +1940,9 @@
      3,
      "e2535383-79f5-4900-8dce-227b0b3650c4",
      "Shrine of Burning Rage"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "f1ba56e3-3d09-4610-88e7-8681b5736105",
@@ -1969,10 +1984,9 @@
      "Vapor Snag"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brandon Nelson",
@@ -2065,7 +2079,9 @@
      4,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -2102,10 +2118,9 @@
      "Viridian Corrupter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brian Kibler",
@@ -2208,7 +2223,9 @@
      1,
      "a6b599db-8d45-4a11-9765-ae7eb235b4b2",
      "Whipflare"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -2255,10 +2272,9 @@
      "Whipflare"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brian Schneider",
@@ -2401,7 +2417,9 @@
      2,
      "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
      "Think Twice"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -2458,10 +2476,9 @@
      "Tree of Redemption"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Caleb Durward",
@@ -2574,7 +2591,9 @@
      2,
      "a6b599db-8d45-4a11-9765-ae7eb235b4b2",
      "Whipflare"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "231f8edb-4ea1-44be-8794-b76a31462dfc",
@@ -2621,10 +2640,9 @@
      "Sword of War and Peace"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Carlos Romão",
@@ -2717,7 +2735,9 @@
      3,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -2754,10 +2774,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Chen Zhuang",
@@ -2850,7 +2869,9 @@
      3,
      "c61fe162-2202-4e56-9ba0-393547f9875f",
      "Mana Leak"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "8ba36878-0816-44c7-b543-8ebfc28c2ecd",
@@ -2907,10 +2928,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Chris Davis",
@@ -3003,7 +3023,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "e076067c-77b7-4a37-a62d-51434392dd53",
@@ -3055,10 +3077,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Christian Calcano",
@@ -3151,7 +3172,9 @@
      2,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "8ba36878-0816-44c7-b543-8ebfc28c2ecd",
@@ -3208,10 +3231,9 @@
      "Sword of Feast and Famine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Christian Valenti",
@@ -3299,7 +3321,9 @@
      4,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33eefb22-51a6-4630-9bd2-0895997f6f33",
@@ -3341,10 +3365,9 @@
      "Viridian Corrupter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Dan Jordan",
@@ -3437,7 +3460,9 @@
      2,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "8ba36878-0816-44c7-b543-8ebfc28c2ecd",
@@ -3494,10 +3519,9 @@
      "Sword of War and Peace"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Daniel Frias",
@@ -3585,7 +3609,9 @@
      3,
      "5c780dda-ee76-482a-a610-53c321c4fdec",
      "Sorin, Lord of Innistrad"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "231f8edb-4ea1-44be-8794-b76a31462dfc",
@@ -3617,10 +3643,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Daniel Grafensteiner",
@@ -3718,7 +3743,9 @@
      4,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -3760,10 +3787,9 @@
      "Urabrask the Hidden"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Daniel Grenier",
@@ -3856,7 +3882,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
@@ -3903,10 +3931,9 @@
      "Sword of Feast and Famine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Daniel Larena",
@@ -3999,7 +4026,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -4051,10 +4080,9 @@
      "Surgical Extraction"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Daniel Pham",
@@ -4157,7 +4185,9 @@
      2,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -4199,10 +4229,9 @@
      "Thrun, the Last Troll"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Daniel Royde",
@@ -4285,7 +4314,9 @@
      2,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "231f8edb-4ea1-44be-8794-b76a31462dfc",
@@ -4332,10 +4363,9 @@
      "Sword of War and Peace"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Gleicher",
@@ -4428,7 +4458,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "e076067c-77b7-4a37-a62d-51434392dd53",
@@ -4490,10 +4522,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Denniz Rachid",
@@ -4596,7 +4627,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -4653,10 +4686,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Dishun Ouyang",
@@ -4769,7 +4801,9 @@
      3,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
@@ -4826,10 +4860,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Dominic Morel",
@@ -4907,7 +4940,9 @@
      1,
      "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
      "Oblivion Ring"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "8ba36878-0816-44c7-b543-8ebfc28c2ecd",
@@ -4949,10 +4984,9 @@
      "Sword of War and Peace"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Elias Watsfeldt",
@@ -5080,7 +5114,9 @@
      2,
      "0d96b60b-a060-48ee-bb83-93f1c4a10669",
      "Green Sun's Zenith"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "cb9d557a-fc06-428c-8be6-7d28add33028",
@@ -5117,10 +5153,9 @@
      "Thrun, the Last Troll"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Emmanuel Chieregato",
@@ -5243,7 +5278,9 @@
      3,
      "fa6e2a47-a8cb-4224-ae3e-f61c90477285",
      "Tragic Slip"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "7194cf15-69fc-46f0-987a-2cea8b498f50",
@@ -5285,10 +5322,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Eric Meng",
@@ -5381,7 +5417,9 @@
      1,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9d7624ea-ffff-470b-928b-bbac66ddbd1c",
@@ -5433,10 +5471,9 @@
      "Sword of War and Peace"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Erwin Sneek",
@@ -5519,7 +5556,9 @@
      1,
      "d92b9f63-17b6-4ed2-b6ae-083a8161863e",
      "Victim of Night"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "43f2d81e-aa01-4fa9-9046-6a27a05dbd2d",
@@ -5566,10 +5605,9 @@
      "Tumble Magnet"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Francesco Biscardi",
@@ -5647,7 +5685,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -5679,10 +5719,9 @@
      "Shrine of Loyal Legions"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gaudenis Vidugiris",
@@ -5825,7 +5864,9 @@
      4,
      "f8b9dd54-0837-47f4-ad14-7a0322d46d5f",
      "Birthing Pod"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -5882,10 +5923,9 @@
      "Viridian Corrupter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gerry Thompson",
@@ -5993,7 +6033,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -6055,10 +6097,9 @@
      "Surgical Extraction"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Iain Bartolomei",
@@ -6136,7 +6177,9 @@
      4,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d12e5ce0-5705-4c35-9a93-b883db52c80c",
@@ -6178,10 +6221,9 @@
      "Tumble Magnet"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ivan Floch",
@@ -6314,7 +6356,9 @@
      2,
      "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
      "Oblivion Ring"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -6366,10 +6410,9 @@
      "Vorapede"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ivan Schroder",
@@ -6492,7 +6535,9 @@
      1,
      "b9019332-2f02-48d9-be0a-a2b41b79e136",
      "Sever the Bloodline"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "038c0165-32b6-4e81-8180-604b49905207",
@@ -6549,10 +6594,9 @@
      "Viridian Corrupter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jason Ford",
@@ -6650,7 +6694,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "311a449d-dc74-46e6-9a47-6a597931f736",
@@ -6702,10 +6748,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jason Schousboe",
@@ -6798,7 +6843,9 @@
      4,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -6830,10 +6877,9 @@
      "Viridian Corrupter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jasper Johnson-Epstein",
@@ -6906,7 +6952,9 @@
      4,
      "fa6e2a47-a8cb-4224-ae3e-f61c90477285",
      "Tragic Slip"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "038c0165-32b6-4e81-8180-604b49905207",
@@ -6943,10 +6991,9 @@
      "Sword of War and Peace"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jelger Wiegersma",
@@ -7059,7 +7106,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -7121,10 +7170,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jesse Hampton",
@@ -7222,7 +7270,9 @@
      3,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -7274,10 +7324,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Joffrey Patriarca",
@@ -7365,7 +7414,9 @@
      2,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "8ba36878-0816-44c7-b543-8ebfc28c2ecd",
@@ -7412,10 +7463,9 @@
      "Ratchet Bomb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jon Finkel",
@@ -7528,7 +7578,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -7590,10 +7642,9 @@
      "Surgical Extraction"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Josh Utter-Leyton",
@@ -7696,7 +7747,9 @@
      4,
      "7c709413-dacf-48af-8ac9-8f61b2699bf1",
      "Sphere of the Suns"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -7738,10 +7791,9 @@
      "Whipflare"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "partial"
   },
   {
    "player": "Kai Burnett",
@@ -7869,7 +7921,9 @@
      4,
      "7c709413-dacf-48af-8ac9-8f61b2699bf1",
      "Sphere of the Suns"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -7911,10 +7965,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kenny Oberg",
@@ -8012,7 +8065,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -8069,10 +8124,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Koichi Tanaka",
@@ -8205,7 +8259,9 @@
      2,
      "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
      "Oblivion Ring"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -8257,10 +8313,9 @@
      "Vorapede"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kyle Stoll",
@@ -8353,7 +8408,9 @@
      4,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -8385,10 +8442,9 @@
      "Viridian Corrupter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lucas Terrier",
@@ -8491,7 +8547,9 @@
      4,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -8528,10 +8586,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lukas Blohon",
@@ -8664,7 +8721,9 @@
      2,
      "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
      "Oblivion Ring"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -8721,10 +8780,9 @@
      "Tormentor Exarch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lukas Jaklovsky",
@@ -8827,7 +8885,9 @@
      2,
      "dc5a501c-e16c-4d4b-a510-70a14272473e",
      "Tribute to Hunger"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "d12e5ce0-5705-4c35-9a93-b883db52c80c",
@@ -8884,10 +8944,9 @@
      "Surgical Extraction"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mamoru Nagai",
@@ -9005,7 +9064,9 @@
      4,
      "7c709413-dacf-48af-8ac9-8f61b2699bf1",
      "Sphere of the Suns"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -9057,10 +9118,9 @@
      "Viridian Corrupter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marijn Lybaert",
@@ -9148,7 +9208,9 @@
      2,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "8ba36878-0816-44c7-b543-8ebfc28c2ecd",
@@ -9200,10 +9262,9 @@
      "Ratchet Bomb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Martin Juza",
@@ -9306,7 +9367,9 @@
      1,
      "a6b599db-8d45-4a11-9765-ae7eb235b4b2",
      "Whipflare"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -9353,10 +9416,9 @@
      "Whipflare"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mates Vantuch",
@@ -9489,7 +9551,9 @@
      2,
      "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
      "Oblivion Ring"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -9546,10 +9610,9 @@
      "Tormentor Exarch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matt Sperling",
@@ -9662,7 +9725,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -9724,10 +9789,9 @@
      "Surgical Extraction"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matthew Costa",
@@ -9825,7 +9889,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "311a449d-dc74-46e6-9a47-6a597931f736",
@@ -9877,10 +9943,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Michael Jacob",
@@ -9988,7 +10053,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -10050,10 +10117,9 @@
      "Surgical Extraction"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Naoki Nakada",
@@ -10131,7 +10197,9 @@
      4,
      "fa6e2a47-a8cb-4224-ae3e-f61c90477285",
      "Tragic Slip"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "7bb1b48b-aa6b-4064-9355-c43b0f509388",
@@ -10168,10 +10236,9 @@
      "Swamp"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nikolas Nygaard",
@@ -10259,7 +10326,9 @@
      2,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -10306,10 +10375,9 @@
      "Sword of War and Peace"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Noah Koessel",
@@ -10397,7 +10465,9 @@
      2,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "8ba36878-0816-44c7-b543-8ebfc28c2ecd",
@@ -10449,10 +10519,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Orrin Beasley",
@@ -10565,7 +10634,9 @@
      3,
      "fa6e2a47-a8cb-4224-ae3e-f61c90477285",
      "Tragic Slip"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "bbf9fd47-10e1-4749-b06f-4fe72200afc7",
@@ -10612,10 +10683,9 @@
      "Sword of Feast and Famine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -10718,7 +10788,9 @@
      1,
      "a6b599db-8d45-4a11-9765-ae7eb235b4b2",
      "Whipflare"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -10765,10 +10837,9 @@
      "Whipflare"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Pedro Pereira",
@@ -10856,7 +10927,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -10898,10 +10971,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Raphael Levy",
@@ -11004,7 +11076,9 @@
      4,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -11041,10 +11115,9 @@
      "Unburial Rites"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Raphael Thebault",
@@ -11107,7 +11180,9 @@
      4,
      "d92b9f63-17b6-4ed2-b6ae-083a8161863e",
      "Victim of Night"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "25794033-bd17-4056-b116-68d3acf52569",
@@ -11139,10 +11214,9 @@
      "Tragic Slip"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Reid Duke",
@@ -11290,7 +11364,9 @@
      1,
      "c151e8b7-4b28-4f03-8a81-9bf623f893d7",
      "Sorin Markov"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -11352,10 +11428,9 @@
      "Slagstorm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ricky Sidher",
@@ -11453,7 +11528,9 @@
      4,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -11495,10 +11572,9 @@
      "Thrun, the Last Troll"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Rob Dougherty",
@@ -11586,7 +11662,9 @@
      2,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "8ba36878-0816-44c7-b543-8ebfc28c2ecd",
@@ -11628,10 +11706,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Robert Jurkovic",
@@ -11734,7 +11811,9 @@
      2,
      "dc5a501c-e16c-4d4b-a510-70a14272473e",
      "Tribute to Hunger"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "d12e5ce0-5705-4c35-9a93-b883db52c80c",
@@ -11786,10 +11865,9 @@
      "Surgical Extraction"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Robert van Medevoort",
@@ -11917,7 +11995,9 @@
      3,
      "255d752a-8251-4e4c-99d6-4a1648de1474",
      "Ratchet Bomb"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -11969,10 +12049,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ryan Coyle",
@@ -12080,7 +12159,9 @@
      4,
      "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
      "Slagstorm"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -12117,10 +12198,9 @@
      "Whipflare"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ryan Miller",
@@ -12203,7 +12283,9 @@
      3,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d057289d-5e28-43d5-8ff3-4a1bc723477d",
@@ -12230,10 +12312,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ryoichi Tamada",
@@ -12316,7 +12397,9 @@
      4,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33eefb22-51a6-4630-9bd2-0895997f6f33",
@@ -12358,10 +12441,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Samuel Black",
@@ -12474,7 +12556,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -12536,10 +12620,9 @@
      "Surgical Extraction"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Samuele Estratti",
@@ -12632,7 +12715,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "d057289d-5e28-43d5-8ff3-4a1bc723477d",
@@ -12689,10 +12774,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sergio Ferry",
@@ -12790,7 +12874,9 @@
      1,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "8ba36878-0816-44c7-b543-8ebfc28c2ecd",
@@ -12832,10 +12918,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shouta Yasooka",
@@ -12953,7 +13038,9 @@
      1,
      "0481adcd-b66d-432e-80ba-3a4718bb3a7d",
      "Tumble Magnet"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7194cf15-69fc-46f0-987a-2cea8b498f50",
@@ -12985,10 +13072,9 @@
      "Phyrexian Crusader"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shuhei Nakamura",
@@ -13086,7 +13172,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -13138,10 +13226,9 @@
      "Steel Sabotage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Simon Harnden",
@@ -13259,7 +13346,9 @@
      3,
      "7c709413-dacf-48af-8ac9-8f61b2699bf1",
      "Sphere of the Suns"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -13296,10 +13385,9 @@
      "Viridian Corrupter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Steffen Schmidt",
@@ -13392,7 +13480,9 @@
      4,
      "7c709413-dacf-48af-8ac9-8f61b2699bf1",
      "Sphere of the Suns"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -13429,10 +13519,9 @@
      "Whipflare"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Thoralf Severin",
@@ -13540,7 +13629,9 @@
      2,
      "a6b599db-8d45-4a11-9765-ae7eb235b4b2",
      "Whipflare"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -13582,10 +13673,9 @@
      "Viridian Corrupter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Timothee Simonot",
@@ -13688,7 +13778,9 @@
      4,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -13725,10 +13817,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Todd Anderson",
@@ -13811,7 +13902,9 @@
      4,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6143073f-4110-4a37-bc0c-89fbda2fc839",
@@ -13853,10 +13946,9 @@
      "Viridian Corrupter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tom Martell",
@@ -13969,7 +14061,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -14031,10 +14125,9 @@
      "Surgical Extraction"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tommy Ashton",
@@ -14117,7 +14210,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -14164,10 +14259,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tomo Takebayashi",
@@ -14250,7 +14344,9 @@
      4,
      "a1408bae-ed5f-4837-a1a7-438dc30a2786",
      "Vapor Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
@@ -14287,10 +14383,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Toshiyuki Kadooka",
@@ -14373,7 +14468,9 @@
      3,
      "fa6e2a47-a8cb-4224-ae3e-f61c90477285",
      "Tragic Slip"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "9d7624ea-ffff-470b-928b-bbac66ddbd1c",
@@ -14420,10 +14517,9 @@
      "Tragic Slip"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Vincent Lemoine",
@@ -14511,7 +14607,9 @@
      2,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "8ba36878-0816-44c7-b543-8ebfc28c2ecd",
@@ -14563,10 +14661,9 @@
      "Ratchet Bomb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yusuke Iwasaki",
@@ -14724,7 +14821,9 @@
      3,
      "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
      "Oblivion Ring"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -14766,10 +14865,9 @@
      "Stingerfling Spider"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120215184433/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/stddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   }
  ],
  "unresolved": [],

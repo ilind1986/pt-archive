@@ -2,6 +2,7 @@
  "event_id": "2007-pt-valencia",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
   "articles": [
    "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists"
@@ -13,8 +14,7 @@
   "day2_players": null,
   "rule": "Day 2 decklists",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {
@@ -168,7 +168,9 @@
      1,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d57a8f0b-7989-4db5-8756-6f2690097252",
@@ -235,10 +237,9 @@
      "Yixlid Jailer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Adam Yurchick",
@@ -351,7 +352,9 @@
      2,
      "d41ab41d-07c8-4f6d-be5e-7aec9f5f6365",
      "Solitary Confinement"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "36937483-30cb-449a-8028-75017a124922",
@@ -398,10 +401,9 @@
      "Pyroclasm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andre Muller",
@@ -514,7 +516,9 @@
      3,
      "d41ab41d-07c8-4f6d-be5e-7aec9f5f6365",
      "Solitary Confinement"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "36937483-30cb-449a-8028-75017a124922",
@@ -556,10 +560,9 @@
      "Vindicate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Antoine Ruel",
@@ -682,7 +685,9 @@
      1,
      "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e",
      "Upheaval"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "d57a8f0b-7989-4db5-8756-6f2690097252",
@@ -709,10 +714,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ari Capristani",
@@ -815,7 +819,9 @@
      1,
      "78db3190-59bc-4033-95bc-32d8ed872b6a",
      "Tendrils of Agony"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "2167ac25-d042-4b48-b770-8b94acc1a965",
@@ -867,10 +873,9 @@
      "Tendrils of Agony"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Armin Birner",
@@ -1053,7 +1058,9 @@
      1,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -1120,10 +1127,9 @@
      "Yixlid Jailer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Carlos Santiago",
@@ -1271,7 +1277,9 @@
      2,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -1338,10 +1346,9 @@
      "Yixlid Jailer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Daniel Rodi",
@@ -1434,7 +1441,9 @@
      1,
      "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
      "Tormod's Crypt"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -1466,10 +1475,9 @@
      "Welding Jar"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Besso",
@@ -1622,7 +1630,9 @@
      1,
      "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
      "Tormod's Crypt"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "95fd897e-9086-42c4-8e0d-61bb02333c5f",
@@ -1664,10 +1674,9 @@
      "Vindicate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Derrickson",
@@ -1755,7 +1764,9 @@
      3,
      "8a2e53f9-8100-488f-8504-b59e9bd1cc29",
      "Rite of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -1787,10 +1798,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Emilio Lopez Campos",
@@ -1928,7 +1938,9 @@
      1,
      "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
      "Tormod's Crypt"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -1965,10 +1977,9 @@
      "Venser, Shaper Savant"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Florian Pils",
@@ -2101,7 +2112,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -2143,10 +2156,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gabe Schwartz",
@@ -2249,7 +2261,9 @@
      4,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "f5e3c26c-c28c-455f-a682-2597e4b92d10",
@@ -2281,10 +2295,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Genki Taru",
@@ -2397,7 +2410,9 @@
      4,
      "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
      "Chrome Mox"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -2439,10 +2454,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Geoffrey Siron",
@@ -2560,7 +2574,9 @@
      1,
      "112df1e4-01aa-4e01-b56f-b5ae519c87fd",
      "Take Possession"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "4c68282b-776f-463a-9652-f611538c53ee",
@@ -2607,10 +2623,9 @@
      "Solitary Confinement"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gerry Thompson",
@@ -2728,7 +2743,9 @@
      1,
      "112df1e4-01aa-4e01-b56f-b5ae519c87fd",
      "Take Possession"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "36937483-30cb-449a-8028-75017a124922",
@@ -2770,10 +2787,9 @@
      "Pyroclasm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Giulio Barra",
@@ -2876,7 +2892,9 @@
      4,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "3e39224c-72ce-4ecc-aa17-12c071ea1f3e",
@@ -2908,10 +2926,9 @@
      "Yixlid Jailer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Guillaume Wafo-Tapa",
@@ -3004,7 +3021,9 @@
      2,
      "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
      "Search for Tomorrow"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "464c0150-3dbc-403b-9ada-fef25ab1f29d",
@@ -3061,10 +3080,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "James Pirkey",
@@ -3172,7 +3190,9 @@
      1,
      "78db3190-59bc-4033-95bc-32d8ed872b6a",
      "Tendrils of Agony"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d1b1be96-b2aa-4386-97d2-eb0a8cc47210",
@@ -3224,10 +3244,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jan Doise",
@@ -3315,7 +3334,9 @@
      4,
      "2b8afa9f-4236-4c02-a8d5-3c145caecfd6",
      "Rift Bolt"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -3347,10 +3368,9 @@
      "Yixlid Jailer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jan Pruser",
@@ -3448,7 +3468,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -3475,10 +3497,9 @@
      "Yixlid Jailer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jason Terry",
@@ -3611,7 +3632,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "dc8210b4-8e17-4156-994b-e95e215e3e34",
@@ -3638,10 +3661,9 @@
      "Yixlid Jailer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "John Alesi",
@@ -3819,7 +3841,9 @@
      1,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -3876,10 +3900,9 @@
      "Yixlid Jailer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jon Swearingen",
@@ -3962,7 +3985,9 @@
      4,
      "8a2e53f9-8100-488f-8504-b59e9bd1cc29",
      "Rite of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "b86b1878-65a9-48df-9727-1e80683d7e86",
@@ -4004,10 +4029,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Koutarou Ootsuka",
@@ -4125,7 +4149,9 @@
      4,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "088dfd02-c0e0-41d1-9923-efe023fb2ad1",
@@ -4157,10 +4183,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Laszlo Leka",
@@ -4293,7 +4318,9 @@
      3,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "a5d02339-9f6d-486e-87d8-5ec2274cf680",
@@ -4320,10 +4347,9 @@
      "Yixlid Jailer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Leszek Dutkiewicz",
@@ -4471,7 +4497,9 @@
      1,
      "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
      "Tormod's Crypt"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "d57a8f0b-7989-4db5-8756-6f2690097252",
@@ -4503,10 +4531,9 @@
      "Threads of Disloyalty"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Makihito Mihara",
@@ -4639,7 +4666,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "95fd897e-9086-42c4-8e0d-61bb02333c5f",
@@ -4681,10 +4710,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marijn Lybaert",
@@ -4807,7 +4835,9 @@
      3,
      "382b7873-e78d-473b-8346-d92d16e8f634",
      "Tooth and Nail"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d9517c5d-66d0-4178-96fb-a8c04f311ad8",
@@ -4854,10 +4884,9 @@
      "Yixlid Jailer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mark Herberholz",
@@ -4980,7 +5009,9 @@
      3,
      "348a345e-4639-41ca-b015-a5d43459eb64",
      "Seal of Fire"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -5032,10 +5063,9 @@
      "Seal of Primordium"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Markus Seine",
@@ -5153,7 +5183,9 @@
      3,
      "6257c2fd-005f-41e3-8a72-af76df1eb134",
      "Terminate"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -5180,10 +5212,9 @@
      "Leyline of the Void"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Martins Tony",
@@ -5296,7 +5327,9 @@
      3,
      "fddac567-c42c-453b-9c82-c3140b374a06",
      "Vedalken Shackles"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "27ffa6e9-c161-4f53-8b41-7fae5f199f41",
@@ -5333,10 +5366,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Masahiko Morita",
@@ -5444,7 +5476,9 @@
      2,
      "686cce6e-18ec-45b0-8d2e-74fa353a905e",
      "Tolarian Winds"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
@@ -5486,10 +5520,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matteo Morra",
@@ -5592,7 +5625,9 @@
      3,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "95fd897e-9086-42c4-8e0d-61bb02333c5f",
@@ -5619,10 +5654,9 @@
      "Yixlid Jailer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Melissa DeTora",
@@ -5775,7 +5809,9 @@
      2,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "95fd897e-9086-42c4-8e0d-61bb02333c5f",
@@ -5827,10 +5863,9 @@
      "Yixlid Jailer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nicholas Lovett",
@@ -5988,7 +6023,9 @@
      2,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d57a8f0b-7989-4db5-8756-6f2690097252",
@@ -6055,10 +6092,9 @@
      "Yixlid Jailer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nikolay Potovin",
@@ -6191,7 +6227,9 @@
      2,
      "9d86735c-12e5-457a-beb4-057ab220d18b",
      "Threads of Disloyalty"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "2068185c-1b50-47d0-aa3f-bf505d199428",
@@ -6228,10 +6266,9 @@
      "Venser, Shaper Savant"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Owen Turtenwald",
@@ -6329,7 +6366,9 @@
      4,
      "8a2e53f9-8100-488f-8504-b59e9bd1cc29",
      "Rite of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "cad19ad2-3ea9-43f5-bb5a-b0793402fab0",
@@ -6371,10 +6410,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Oyvind Anderson",
@@ -6502,7 +6540,9 @@
      3,
      "d9abda7e-6ca2-42ea-ab24-c542e57014f1",
      "Steelshaper's Gift"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "3c3067c4-0ae0-4c6a-9174-e3c981a20235",
@@ -6559,10 +6599,9 @@
      "Starlit Sanctum"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Paul Cheon",
@@ -6710,7 +6749,9 @@
      1,
      "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
      "Tormod's Crypt"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "54b5e429-7a44-480d-bea4-4f8eeb7449b5",
@@ -6757,10 +6798,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Per Nystrom",
@@ -6853,7 +6893,9 @@
      4,
      "352b64d2-2ae5-44ee-a64f-94932ef545d3",
      "Dread Return"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -6880,10 +6922,9 @@
      "Ray of Revelation"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Quentin Martin",
@@ -7001,7 +7042,9 @@
      4,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "579cbd92-797f-4cdf-91ed-fca7a523eae5",
@@ -7053,10 +7096,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "partial"
   },
   {
    "player": "Rasmus Sibast",
@@ -7169,7 +7211,9 @@
      4,
      "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
      "Leyline of the Void"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fc2ccab7-cab1-4463-b73d-898070136d74",
@@ -7206,10 +7250,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Remi Fortier",
@@ -7347,7 +7390,9 @@
      2,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -7384,10 +7429,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Richard Parker",
@@ -7480,7 +7524,9 @@
      4,
      "2b8afa9f-4236-4c02-a8d5-3c145caecfd6",
      "Rift Bolt"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -7502,10 +7548,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "partial"
   },
   {
    "player": "Ruud Warmenhoven",
@@ -7628,7 +7673,9 @@
      2,
      "d41ab41d-07c8-4f6d-be5e-7aec9f5f6365",
      "Solitary Confinement"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "36937483-30cb-449a-8028-75017a124922",
@@ -7680,10 +7727,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ryosuke Aoki",
@@ -7786,7 +7832,9 @@
      1,
      "686cce6e-18ec-45b0-8d2e-74fa353a905e",
      "Tolarian Winds"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "107f204c-9fd3-490d-8887-be63d14fc6a4",
@@ -7818,10 +7866,9 @@
      "Zombie Infestation"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sam Stein",
@@ -7914,7 +7961,9 @@
      3,
      "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
      "Tormod's Crypt"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -7946,10 +7995,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Saul Aguado",
@@ -8062,7 +8110,9 @@
      4,
      "13575cf9-65c1-4861-b21e-eb2155e07766",
      "Sensei's Divining Top"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "4c68282b-776f-463a-9652-f611538c53ee",
@@ -8119,7 +8169,6 @@
      "Yixlid Jailer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
    "fidelity": "partial"
@@ -8215,7 +8264,9 @@
      4,
      "8a2e53f9-8100-488f-8504-b59e9bd1cc29",
      "Rite of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "467ea3e3-7767-405a-9d1a-8fa5de696376",
@@ -8247,10 +8298,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shuhei Nakamura",
@@ -8358,7 +8408,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "a3da7d5b-2c2b-45fe-b9c5-413b8c8fc0a2",
@@ -8395,10 +8447,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Simon Goertzen",
@@ -8511,7 +8562,9 @@
      3,
      "d41ab41d-07c8-4f6d-be5e-7aec9f5f6365",
      "Solitary Confinement"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "36937483-30cb-449a-8028-75017a124922",
@@ -8553,10 +8606,9 @@
      "Vindicate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Thomas Refsdal",
@@ -8684,7 +8736,9 @@
      3,
      "d9abda7e-6ca2-42ea-ab24-c542e57014f1",
      "Steelshaper's Gift"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "3c3067c4-0ae0-4c6a-9174-e3c981a20235",
@@ -8741,10 +8795,9 @@
      "Starlit Sanctum"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tine Rus",
@@ -8902,7 +8955,9 @@
      1,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -8969,10 +9024,9 @@
      "Yixlid Jailer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Wesimo Al-Bacha",
@@ -9085,7 +9139,9 @@
      3,
      "d41ab41d-07c8-4f6d-be5e-7aec9f5f6365",
      "Solitary Confinement"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "36937483-30cb-449a-8028-75017a124922",
@@ -9127,10 +9183,9 @@
      "Vindicate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yuuta Takahashi",
@@ -9243,7 +9298,9 @@
      2,
      "8ad4f2fe-6d98-4279-a331-3817d40ae46d",
      "Seismic Assault"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -9295,10 +9352,9 @@
      "Terminate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yuya Watanabe",
@@ -9416,7 +9472,9 @@
      4,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "088dfd02-c0e0-41d1-9923-efe023fb2ad1",
@@ -9448,10 +9506,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Zac Hill",
@@ -9579,7 +9636,9 @@
      3,
      "382b7873-e78d-473b-8346-d92d16e8f634",
      "Tooth and Nail"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d9517c5d-66d0-4178-96fb-a8c04f311ad8",
@@ -9631,10 +9690,9 @@
      "Yixlid Jailer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Zack Hall",
@@ -9757,7 +9815,9 @@
      1,
      "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
      "Tormod's Crypt"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "95fd897e-9086-42c4-8e0d-61bb02333c5f",
@@ -9794,10 +9854,9 @@
      "Triskelion"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "christoffert larsen",
@@ -9890,7 +9949,9 @@
      4,
      "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
      "Chrome Mox"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "cad19ad2-3ea9-43f5-bb5a-b0793402fab0",
@@ -9917,10 +9978,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "frank karsten",
@@ -10043,7 +10103,9 @@
      2,
      "d41ab41d-07c8-4f6d-be5e-7aec9f5f6365",
      "Solitary Confinement"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "36937483-30cb-449a-8028-75017a124922",
@@ -10095,10 +10157,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "gaetan lefebvre",
@@ -10226,7 +10287,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -10253,10 +10316,9 @@
      "Smother"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "kaliuk pavlo",
@@ -10344,7 +10406,9 @@
      4,
      "2b8afa9f-4236-4c02-a8d5-3c145caecfd6",
      "Rift Bolt"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "3e39224c-72ce-4ecc-aa17-12c071ea1f3e",
@@ -10366,10 +10430,9 @@
      "Terminate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "masashiro kuroda",
@@ -10477,7 +10540,9 @@
      3,
      "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
      "Chrome Mox"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -10509,10 +10574,9 @@
      "Oversold Cemetery"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "matt hansen",
@@ -10630,7 +10694,9 @@
      1,
      "112df1e4-01aa-4e01-b56f-b5ae519c87fd",
      "Take Possession"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "36937483-30cb-449a-8028-75017a124922",
@@ -10672,10 +10738,9 @@
      "Simplify"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "rondy krish",
@@ -10778,7 +10843,9 @@
      2,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "1c06c093-18ab-49e6-a82d-38e826d25016",
@@ -10810,10 +10877,9 @@
      "Worship"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "shu komuro",
@@ -10956,7 +11022,9 @@
      2,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "dc8210b4-8e17-4156-994b-e95e215e3e34",
@@ -11013,10 +11081,9 @@
      "Yixlid Jailer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "takayuki koike",
@@ -11134,7 +11201,9 @@
      4,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -11161,10 +11230,9 @@
      "Leyline of the Void"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090439/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptval07/day2decklists",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   }
  ],
  "unresolved": [

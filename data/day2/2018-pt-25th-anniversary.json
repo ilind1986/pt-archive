@@ -2,6 +2,7 @@
  "event_id": "2018-pt-25th-anniversary",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20210207132340/https://magic.wizards.com/en/events/coverage/pt25a/pro-tour-25th-anniversary-legacy-decklists-2018-08-05",
   "articles": [
    "https://web.archive.org/web/20210207132340/https://magic.wizards.com/en/events/coverage/pt25a/pro-tour-25th-anniversary-legacy-decklists-2018-08-05",
@@ -15,8 +16,7 @@
   "day2_players": null,
   "rule": "every decklist (all 165 teams, one page per seat format: Standard, Modern, Legacy)",
   "whole_field": true,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

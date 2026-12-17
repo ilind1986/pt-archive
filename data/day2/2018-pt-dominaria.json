@@ -2,6 +2,7 @@
  "event_id": "2018-pt-dominaria",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20210502224120/https://magic.wizards.com/en/events/coverage/ptdom/20-18-decklists-2018-06-02",
   "articles": [
    "https://web.archive.org/web/20210502224120/https://magic.wizards.com/en/events/coverage/ptdom/20-18-decklists-2018-06-02",
@@ -15,8 +16,7 @@
   "day2_players": null,
   "rule": "18+ points in Standard rounds",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

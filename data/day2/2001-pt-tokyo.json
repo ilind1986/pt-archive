@@ -2,6 +2,7 @@
  "event_id": "2001-pt-tokyo",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20010414042144/http://www.wizards.com:80/sideboard/article.asp?x=PTTOK01/849allthedecks",
   "articles": [
    "https://web.archive.org/web/20010414042144/http://www.wizards.com:80/sideboard/article.asp?x=PTTOK01/849allthedecks"
@@ -13,8 +14,7 @@
   "day2_players": null,
   "rule": "all decklists (whole field)",
   "whole_field": true,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

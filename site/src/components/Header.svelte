@@ -14,6 +14,7 @@
     <a class="brand" href={href('')}>{SITE.first} <b>{SITE.second}</b></a>
     <nav>
       <a href={href('decks')} class:on={route.parts[0] === 'decks'}>Decks</a>
+      <a href={href('almanac')} class:on={route.parts[0] === 'almanac'}>Almanac</a>
     </nav>
     <span class="seg scope" role="radiogroup" aria-label="Which decks to count">
       <button role="radio" aria-checked={!scope.day2} class:on={!scope.day2} onclick={() => setScope(false)}

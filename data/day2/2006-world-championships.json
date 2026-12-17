@@ -2,6 +2,7 @@
  "event_id": "2006-world-championships",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
   "articles": [
    "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
@@ -14,8 +15,7 @@
   "day2_players": null,
   "rule": "5-1 or better in Day 1 Standard; top Extended decks (Day 3)",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {
@@ -164,7 +164,9 @@
      4,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "54b5e429-7a44-480d-bea4-4f8eeb7449b5",
@@ -226,10 +228,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-0-1 Bastien Perez",
@@ -332,7 +333,9 @@
      3,
      "80a49a1b-a202-4c14-b093-dc76eb0f42c7",
      "Sungrass Egg"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -399,10 +402,9 @@
      "Wipe Away"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-0-1 Gabriel Nassif",
@@ -510,7 +512,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "df2738fe-9cd1-4347-8808-105fcfde1190",
@@ -557,10 +561,9 @@
      "Whispers of the Muse"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-0-1 Shaheen Sorani",
@@ -673,7 +676,9 @@
      3,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "a5d02339-9f6d-486e-87d8-5ec2274cf680",
@@ -700,10 +705,9 @@
      "Trickbind"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-0-1 Øyvind Andersen",
@@ -811,7 +815,9 @@
      4,
      "cb5ab978-d9b1-4f2f-bf3a-5e28e96b9e2e",
      "Temporal Isolation"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "2932baae-bdf1-455a-9ac4-23ba1f83e7e1",
@@ -848,10 +854,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Aaron Brackman",
@@ -949,7 +954,9 @@
      1,
      "c4851768-e210-4aaf-935e-715942e198f9",
      "Voidslime"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "447de961-106c-4189-83ce-ca63d487e1cd",
@@ -986,10 +993,9 @@
      "Voidslime"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Alex Sittner",
@@ -1087,7 +1093,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21d700e8-0255-418e-96a0-6fe05b3f836d",
@@ -1119,10 +1127,9 @@
      "Wall of Shards"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Anil Usumezbas",
@@ -1225,7 +1232,9 @@
      3,
      "7b139231-dcd2-4b03-bcf2-fcb040617b69",
      "Sudden Shock"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -1262,10 +1271,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Augustin Serrati",
@@ -1378,7 +1386,9 @@
      3,
      "a3475ca6-d88e-4855-a554-1338624d1635",
      "Sudden Death"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -1405,10 +1415,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Aylon Manor",
@@ -1501,7 +1510,9 @@
      4,
      "98fa5a06-0553-40fd-999c-bc31c9b3f4db",
      "Volcanic Hammer"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "2b2d76f5-4c9b-49dc-b202-68095e2d9b29",
@@ -1523,10 +1534,9 @@
      "Ronom Unicorn"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Benedict Klauser",
@@ -1624,7 +1634,9 @@
      4,
      "05a039ad-1689-4d13-b393-6c1219583b5d",
      "Sleight of Hand"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "314a5c76-1a68-433b-a383-1834400254a8",
@@ -1656,10 +1668,9 @@
      "Trickbind"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Bram Snepvangers",
@@ -1767,7 +1778,9 @@
      4,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -1794,10 +1807,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Chris McDaniel",
@@ -1895,7 +1907,9 @@
      4,
      "cb5ab978-d9b1-4f2f-bf3a-5e28e96b9e2e",
      "Temporal Isolation"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "2932baae-bdf1-455a-9ac4-23ba1f83e7e1",
@@ -1932,10 +1946,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Christian Flaaten",
@@ -2063,7 +2076,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "2068185c-1b50-47d0-aa3f-bf505d199428",
@@ -2090,10 +2105,9 @@
      "Sudden Shock"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Cormac Smith",
@@ -2201,7 +2215,9 @@
      4,
      "7b139231-dcd2-4b03-bcf2-fcb040617b69",
      "Sudden Shock"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "e57d90ad-2f54-46ca-8237-aa383353a0de",
@@ -2238,10 +2254,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Daniel Gulyas",
@@ -2339,7 +2354,9 @@
      4,
      "98fa5a06-0553-40fd-999c-bc31c9b3f4db",
      "Volcanic Hammer"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -2371,10 +2388,9 @@
      "Sunforger"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 David Brucker",
@@ -2482,7 +2498,9 @@
      4,
      "7b139231-dcd2-4b03-bcf2-fcb040617b69",
      "Sudden Shock"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "b373e978-c58b-465a-b68a-9d4acec9dce0",
@@ -2509,10 +2527,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Elton Fior",
@@ -2620,7 +2637,9 @@
      4,
      "7b139231-dcd2-4b03-bcf2-fcb040617b69",
      "Sudden Shock"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -2647,10 +2666,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Emilio Lopez Campos",
@@ -2753,7 +2771,9 @@
      4,
      "8ad4f2fe-6d98-4279-a331-3817d40ae46d",
      "Seismic Assault"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "7975cb9d-d37e-44f8-9614-86d2ad453c35",
@@ -2800,10 +2820,9 @@
      "Shattering Spree"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Evgeny Gordienko",
@@ -2916,7 +2935,9 @@
      4,
      "e9774695-b2f1-4014-8504-04b2339be568",
      "Molten Rain"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -2948,10 +2969,9 @@
      "Sulfuric Vortex"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 G. Ferrari Spampinato",
@@ -3064,7 +3084,9 @@
      2,
      "7b139231-dcd2-4b03-bcf2-fcb040617b69",
      "Sudden Shock"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -3096,10 +3118,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Gareth Middleton",
@@ -3192,7 +3213,9 @@
      4,
      "7b139231-dcd2-4b03-bcf2-fcb040617b69",
      "Sudden Shock"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -3224,10 +3247,9 @@
      "Worship"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Gerardo Godinez Estrada",
@@ -3380,7 +3402,9 @@
      2,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -3447,10 +3471,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Gionata Dal Farra",
@@ -3543,7 +3566,9 @@
      4,
      "35f09a11-1d9b-4dfd-9695-b809c871f10d",
      "Stonewood Invocation"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ee243f81-f51c-4d9a-a396-f7cef84b46c1",
@@ -3575,10 +3600,9 @@
      "Putrefy"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Guilliame Wafo-Tapa",
@@ -3691,7 +3715,9 @@
      4,
      "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
      "Think Twice"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
@@ -3738,10 +3764,9 @@
      "Trickbind"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Helmut Summersberger",
@@ -3849,7 +3874,9 @@
      4,
      "7b139231-dcd2-4b03-bcf2-fcb040617b69",
      "Sudden Shock"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "27ffa6e9-c161-4f53-8b41-7fae5f199f41",
@@ -3881,7 +3908,6 @@
      "Unknown Cards"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
    "fidelity": "partial"
@@ -3997,7 +4023,9 @@
      1,
      "78db3190-59bc-4033-95bc-32d8ed872b6a",
      "Tendrils of Agony"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "2167ac25-d042-4b48-b770-8b94acc1a965",
@@ -4054,10 +4082,9 @@
      "Tendrils of Agony"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Jeroen Remie",
@@ -4175,7 +4202,9 @@
      4,
      "7b139231-dcd2-4b03-bcf2-fcb040617b69",
      "Sudden Shock"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -4202,10 +4231,9 @@
      "Worship"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Johan Dewez",
@@ -4323,7 +4351,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -4360,10 +4390,9 @@
      "Trickbind"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Katsuhiro Mori",
@@ -4491,7 +4520,9 @@
      3,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "5f1f49dd-b7ce-494a-9b4b-ac702d3664c5",
@@ -4543,10 +4574,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Kaupo Iher",
@@ -4664,7 +4694,9 @@
      4,
      "8ad4f2fe-6d98-4279-a331-3817d40ae46d",
      "Seismic Assault"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "18994c4c-9b5d-4b58-a5c3-646fbc92f9c7",
@@ -4716,10 +4748,9 @@
      "Shattering Spree"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Kuniyoshi Ishii",
@@ -4837,7 +4868,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "df2738fe-9cd1-4347-8808-105fcfde1190",
@@ -4874,10 +4907,9 @@
      "Teferi's Response"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Marcio Carvalho",
@@ -5000,7 +5032,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "5f1f49dd-b7ce-494a-9b4b-ac702d3664c5",
@@ -5027,10 +5061,9 @@
      "Trickbind"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Masami Ibamoto",
@@ -5138,7 +5171,9 @@
      2,
      "192f3c8a-1120-4f7f-ae0f-fe9bde59cd08",
      "Telling Time"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "314a5c76-1a68-433b-a383-1834400254a8",
@@ -5175,10 +5210,9 @@
      "Urza's Factory"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Mateusz Kopec",
@@ -5286,7 +5320,9 @@
      3,
      "7b139231-dcd2-4b03-bcf2-fcb040617b69",
      "Sudden Shock"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "b373e978-c58b-465a-b68a-9d4acec9dce0",
@@ -5313,10 +5349,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Matthias Kunzler",
@@ -5404,7 +5439,9 @@
      2,
      "35f09a11-1d9b-4dfd-9695-b809c871f10d",
      "Stonewood Invocation"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "ae033eb6-47ec-4b9e-9cdb-6d023aca07d1",
@@ -5431,10 +5468,9 @@
      "Shadow of Doubt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Michael Nurse",
@@ -5537,7 +5573,9 @@
      3,
      "1a85ba2b-ae10-4917-954a-7709b75a9740",
      "Tainted Pact"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "4c68282b-776f-463a-9652-f611538c53ee",
@@ -5584,10 +5622,9 @@
      "Solitary Confinement"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Miguel Gatica",
@@ -5685,7 +5722,9 @@
      2,
      "7b139231-dcd2-4b03-bcf2-fcb040617b69",
      "Sudden Shock"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -5712,10 +5751,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Mikael Polgary",
@@ -5808,7 +5846,9 @@
      4,
      "192f3c8a-1120-4f7f-ae0f-fe9bde59cd08",
      "Telling Time"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9cc64a91-82d2-4be1-812f-531863e99801",
@@ -5835,10 +5875,9 @@
      "Trickbind"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Min Su Kim",
@@ -5996,7 +6035,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "28a972a6-cf67-4ee3-aa91-f7b2549f6c48",
@@ -6033,10 +6074,9 @@
      "Temporal Isolation"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Morita Masahiko",
@@ -6159,7 +6199,9 @@
      4,
      "bdce1af0-3643-4e77-88f9-320206a191d4",
      "Zombie Infestation"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -6201,10 +6243,9 @@
      "Ray of Revelation"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Paulo Carvalho",
@@ -6297,7 +6338,9 @@
      3,
      "35f09a11-1d9b-4dfd-9695-b809c871f10d",
      "Stonewood Invocation"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ee243f81-f51c-4d9a-a396-f7cef84b46c1",
@@ -6334,10 +6377,9 @@
      "Stone Rain"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Przemek Oberbek",
@@ -6435,7 +6477,9 @@
      3,
      "38877c68-b69b-4ee1-8e8f-5137a184a8f7",
      "Spell Snare"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ad7d854b-d303-40eb-acd6-03a8023e05e7",
@@ -6472,10 +6516,9 @@
      "Trickbind"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Raphael Levy",
@@ -6573,7 +6616,9 @@
      1,
      "78db3190-59bc-4033-95bc-32d8ed872b6a",
      "Tendrils of Agony"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d1b1be96-b2aa-4386-97d2-eb0a8cc47210",
@@ -6615,10 +6660,9 @@
      "Tendrils of Agony"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Roel van Heeswijk",
@@ -6746,7 +6790,9 @@
      4,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "377d31b5-0a48-4d5b-91bd-b5a62d4f7899",
@@ -6808,10 +6854,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Rosario Maij",
@@ -6909,7 +6954,9 @@
      4,
      "35f09a11-1d9b-4dfd-9695-b809c871f10d",
      "Stonewood Invocation"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "c61fe162-2202-4e56-9ba0-393547f9875f",
@@ -6936,10 +6983,9 @@
      "Teferi, Mage of Zhalfir"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Ruud Warmenhoven",
@@ -7027,7 +7073,9 @@
      4,
      "98fa5a06-0553-40fd-999c-bc31c9b3f4db",
      "Volcanic Hammer"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -7054,10 +7102,9 @@
      "Parallectric Feedback"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Sean Inoue",
@@ -7175,7 +7222,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "bbf07bec-9c02-455b-885d-7cb5fc77b5de",
@@ -7217,10 +7266,9 @@
      "Trickbind"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Shuhei Yamamoto",
@@ -7338,7 +7386,9 @@
      3,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "5f1f49dd-b7ce-494a-9b4b-ac702d3664c5",
@@ -7385,10 +7435,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Tim He",
@@ -7526,7 +7575,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "28a972a6-cf67-4ee3-aa91-f7b2549f6c48",
@@ -7558,10 +7609,9 @@
      "Phyrexian Totem"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Tomohiro Saito",
@@ -7654,7 +7704,9 @@
      2,
      "98fa5a06-0553-40fd-999c-bc31c9b3f4db",
      "Volcanic Hammer"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "77c14618-ced1-4a46-a7fd-06cb2f7f38ff",
@@ -7676,10 +7728,9 @@
      "Worship"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Wai Kin Au Yong",
@@ -7772,7 +7823,9 @@
      4,
      "98fa5a06-0553-40fd-999c-bc31c9b3f4db",
      "Volcanic Hammer"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "77c14618-ced1-4a46-a7fd-06cb2f7f38ff",
@@ -7804,10 +7857,9 @@
      "Tin Street Hooligan"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Wesimo Al-Bacha",
@@ -7920,7 +7972,9 @@
      2,
      "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
      "Think Twice"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "cc187110-1148-4090-bbb8-e205694a39f5",
@@ -7952,10 +8006,9 @@
      "Trickbind"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Wessel Oomens",
@@ -8068,7 +8121,9 @@
      4,
      "7b139231-dcd2-4b03-bcf2-fcb040617b69",
      "Sudden Shock"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -8095,10 +8150,9 @@
      "Worship"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Xuan-Ji Wang",
@@ -8211,7 +8265,9 @@
      3,
      "0da68ca2-07fd-4359-95a9-fb2f815e6ed0",
      "Wildfire"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "5f1f49dd-b7ce-494a-9b4b-ac702d3664c5",
@@ -8248,10 +8304,9 @@
      "Volcanic Hammer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "5-1 Yann Hamon",
@@ -8354,7 +8409,9 @@
      2,
      "98fa5a06-0553-40fd-999c-bc31c9b3f4db",
      "Volcanic Hammer"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "f07bd49d-8e71-4d56-be2a-638514011318",
@@ -8386,10 +8443,9 @@
      "Thrill of the Hunt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "6-0 Gabriel Nassif",
@@ -8522,7 +8578,9 @@
      2,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "579cbd92-797f-4cdf-91ed-fca7a523eae5",
@@ -8569,10 +8627,9 @@
      "Pyrite Spellbomb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "6-0 Itaru Ishida",
@@ -8700,7 +8757,9 @@
      3,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "5f1f49dd-b7ce-494a-9b4b-ac702d3664c5",
@@ -8747,10 +8806,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "6-0 Nicholas Lovett",
@@ -8843,7 +8901,9 @@
      4,
      "98fa5a06-0553-40fd-999c-bc31c9b3f4db",
      "Volcanic Hammer"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "77c14618-ced1-4a46-a7fd-06cb2f7f38ff",
@@ -8875,10 +8935,9 @@
      "Stone Rain"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "6-0 Paulo Vitor Damo da Rosa",
@@ -8971,7 +9030,9 @@
      4,
      "98fa5a06-0553-40fd-999c-bc31c9b3f4db",
      "Volcanic Hammer"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "77c14618-ced1-4a46-a7fd-06cb2f7f38ff",
@@ -8998,10 +9059,9 @@
      "Worship"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "6-0 Roy Williams",
@@ -9094,7 +9154,9 @@
      2,
      "64bf8929-f5f2-4d50-8667-13b1d007bcfc",
      "Seething Song"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -9126,10 +9188,9 @@
      "Shattering Spree"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "6-0 Ryo Ogura",
@@ -9257,7 +9318,9 @@
      4,
      "bdce1af0-3643-4e77-88f9-320206a191d4",
      "Zombie Infestation"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -9299,10 +9362,9 @@
      "Ray of Revelation"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "6-0 Stuart Wright",
@@ -9415,7 +9477,9 @@
      3,
      "7b139231-dcd2-4b03-bcf2-fcb040617b69",
      "Sudden Shock"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -9442,10 +9506,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "6-0 Tsuyoshi Fujita",
@@ -9538,7 +9601,9 @@
      4,
      "98fa5a06-0553-40fd-999c-bc31c9b3f4db",
      "Volcanic Hammer"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "4771f50c-0844-4d3a-90ea-406d65ebccfa",
@@ -9565,10 +9630,9 @@
      "Rain of Gore"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "6-0 Vasily Tsapko",
@@ -9681,7 +9745,9 @@
      4,
      "e9774695-b2f1-4014-8504-04b2339be568",
      "Molten Rain"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -9713,10 +9779,9 @@
      "Sulfuric Vortex"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228231126/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/textdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "6-0 Willy Edel",
@@ -9809,7 +9874,9 @@
      4,
      "98fa5a06-0553-40fd-999c-bc31c9b3f4db",
      "Volcanic Hammer"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "77c14618-ced1-4a46-a7fd-06cb2f7f38ff",
@@ -9836,10 +9903,9 @@
      "Worship"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131228230906/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/stdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   }
  ],
  "unresolved": [

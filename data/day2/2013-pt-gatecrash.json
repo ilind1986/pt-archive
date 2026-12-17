@@ -2,6 +2,7 @@
  "event_id": "2013-pt-gatecrash",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
   "articles": [
    "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks"
@@ -13,8 +14,7 @@
   "day2_players": null,
   "rule": "18+ points in the 10 Standard rounds",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {
@@ -148,7 +148,9 @@
      2,
      "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
      "Ultimate Price"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "5d998c09-7d89-4265-ada4-6d80cbf56dae",
@@ -205,10 +207,9 @@
      "Rhox Faithmender"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alexandre Aurejac",
@@ -316,7 +317,9 @@
      2,
      "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
      "Ultimate Price"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
@@ -343,10 +346,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alvin Orri Gislason",
@@ -429,7 +431,9 @@
      2,
      "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
      "Ultimate Price"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "1c747fe2-289e-492a-a846-aa77707e2dc3",
@@ -466,10 +470,9 @@
      "Ultimate Price"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andreas Ganz",
@@ -587,7 +590,9 @@
      2,
      "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
      "Ultimate Price"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "5d998c09-7d89-4265-ada4-6d80cbf56dae",
@@ -634,10 +639,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andreas Nordahl",
@@ -755,7 +759,9 @@
      2,
      "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
      "Ultimate Price"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "5d998c09-7d89-4265-ada4-6d80cbf56dae",
@@ -802,10 +808,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ari Lax",
@@ -908,7 +913,9 @@
      2,
      "aafd44c1-74a9-4aa7-a4a2-67eb39a07478",
      "Searing Spear"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "1c747fe2-289e-492a-a846-aa77707e2dc3",
@@ -950,10 +957,9 @@
      "Wolfir Silverheart"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ben Stark",
@@ -1066,7 +1072,9 @@
      1,
      "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
      "Ultimate Price"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -1113,10 +1121,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Bo Li",
@@ -1194,7 +1201,9 @@
      2,
      "7c60b7bd-06cc-487f-ba42-b382ac429b12",
      "Volcanic Strength"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9d08af23-9f4a-4097-9abc-3b17475ab744",
@@ -1236,10 +1245,9 @@
      "Volcanic Strength"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brian Kibler",
@@ -1342,7 +1350,9 @@
      3,
      "48ddba1e-2ad7-463f-9307-d2379a800e51",
      "Mizzium Mortars"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "0f5a3a09-2f07-4774-9e0f-e99d9a444166",
@@ -1384,10 +1394,9 @@
      "Triumph of Ferocity"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brock Parker",
@@ -1480,7 +1489,9 @@
      4,
      "48ddba1e-2ad7-463f-9307-d2379a800e51",
      "Mizzium Mortars"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "0f5a3a09-2f07-4774-9e0f-e99d9a444166",
@@ -1522,10 +1533,9 @@
      "Triumph of Ferocity"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Christophe Rolin",
@@ -1653,7 +1663,9 @@
      1,
      "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
      "Ultimate Price"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -1695,10 +1707,9 @@
      "Triumph of Ferocity"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Conley Woods",
@@ -1776,7 +1787,9 @@
      4,
      "d92b9f63-17b6-4ed2-b6ae-083a8161863e",
      "Victim of Night"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6c40f825-836e-4b76-8e43-267b4abf013b",
@@ -1823,10 +1836,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Corey Mann",
@@ -1919,7 +1931,9 @@
      2,
      "aafd44c1-74a9-4aa7-a4a2-67eb39a07478",
      "Searing Spear"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "48ddba1e-2ad7-463f-9307-d2379a800e51",
@@ -1946,10 +1960,9 @@
      "Volcanic Strength"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Daniel Royde",
@@ -2067,7 +2080,9 @@
      2,
      "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
      "Ultimate Price"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "5d998c09-7d89-4265-ada4-6d80cbf56dae",
@@ -2114,10 +2129,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Daniel Ruiz Martin",
@@ -2195,7 +2209,9 @@
      4,
      "616c7f45-5295-4b8c-a828-ff3a5ba4d917",
      "Increasing Savagery"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "298a7e1a-b254-442e-bc1d-2a3e5296d849",
@@ -2227,10 +2243,9 @@
      "Volcanic Strength"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Dave Shiels",
@@ -2348,7 +2363,9 @@
      1,
      "837182db-1bf3-4a2c-bd01-1af9d9873561",
      "Unsummon"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6f81bef3-6ca0-4cf4-aa99-7b2813eeef04",
@@ -2395,10 +2412,9 @@
      "Supreme Verdict"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Pargh",
@@ -2506,7 +2522,9 @@
      4,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "1c747fe2-289e-492a-a846-aa77707e2dc3",
@@ -2543,10 +2561,9 @@
      "Rolling Temblor"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Eli Aden",
@@ -2614,7 +2631,9 @@
      4,
      "7c60b7bd-06cc-487f-ba42-b382ac429b12",
      "Volcanic Strength"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
@@ -2641,10 +2660,9 @@
      "Thundermaw Hellkite"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Emanuel Sutor",
@@ -2747,7 +2765,9 @@
      2,
      "aafd44c1-74a9-4aa7-a4a2-67eb39a07478",
      "Searing Spear"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "1c747fe2-289e-492a-a846-aa77707e2dc3",
@@ -2789,10 +2809,9 @@
      "Wolfir Silverheart"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Emir Alimoglu",
@@ -2915,7 +2934,9 @@
      2,
      "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
      "Ultimate Price"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "0a0b376d-7824-4ba5-8bc9-bc0be12800c5",
@@ -2967,10 +2988,9 @@
      "Terminus"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Eric Froehlich",
@@ -3063,7 +3083,9 @@
      4,
      "48ddba1e-2ad7-463f-9307-d2379a800e51",
      "Mizzium Mortars"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "0f5a3a09-2f07-4774-9e0f-e99d9a444166",
@@ -3105,10 +3127,9 @@
      "Triumph of Ferocity"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ethan Foley",
@@ -3206,7 +3227,9 @@
      1,
      "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
      "Oblivion Ring"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "2679d0dd-ba30-4a1c-b6a0-b3ac6c790496",
@@ -3248,10 +3271,9 @@
      "Thundermaw Hellkite"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Felipe Tapia Becerra",
@@ -3349,7 +3371,9 @@
      3,
      "fa6e2a47-a8cb-4224-ae3e-f61c90477285",
      "Tragic Slip"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "1c747fe2-289e-492a-a846-aa77707e2dc3",
@@ -3381,10 +3405,9 @@
      "Vampire Nighthawk"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gaudenis Vidugiris",
@@ -3497,7 +3520,9 @@
      4,
      "26f8626a-ce64-450c-bda5-833df2fbb4fb",
      "Orzhov Charm"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7a2484a9-04fd-41a0-8224-610c1c07ed10",
@@ -3539,10 +3564,9 @@
      "Tragic Slip"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gerry Thompson",
@@ -3665,7 +3689,9 @@
      4,
      "83101ba8-a569-4827-8c53-9ca0dfcd59a7",
      "Thought Scour"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6d7be242-a072-40ce-b540-95880506cccd",
@@ -3707,10 +3733,9 @@
      "Rhox Faithmender"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gianluca Spanu",
@@ -3813,7 +3838,9 @@
      2,
      "fa6e2a47-a8cb-4224-ae3e-f61c90477285",
      "Tragic Slip"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "1c747fe2-289e-492a-a846-aa77707e2dc3",
@@ -3850,10 +3877,9 @@
      "Tribute to Hunger"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Guillaume Garaut-Rousseau",
@@ -3966,7 +3992,9 @@
      2,
      "a1a49639-bcc4-4522-8862-c9fb13d40880",
      "Selesnya Charm"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "0c4a2c42-0874-40b4-8d12-47eeadc3e976",
@@ -4008,10 +4036,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Guillaume Wafo-Tapa",
@@ -4129,7 +4156,9 @@
      2,
      "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
      "Ultimate Price"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "5d998c09-7d89-4265-ada4-6d80cbf56dae",
@@ -4181,10 +4210,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Hiroyuki Shimoya",
@@ -4292,7 +4320,9 @@
      3,
      "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
      "Ultimate Price"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -4329,10 +4359,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Hiyoshi Ishida",
@@ -4420,7 +4449,9 @@
      2,
      "d92b9f63-17b6-4ed2-b6ae-083a8161863e",
      "Victim of Night"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "4ffc16e0-1778-4aba-ade3-58146c800f5f",
@@ -4462,10 +4493,9 @@
      "Victim of Night"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ian Jasheway",
@@ -4588,7 +4618,9 @@
      2,
      "d92b9f63-17b6-4ed2-b6ae-083a8161863e",
      "Victim of Night"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "1c747fe2-289e-492a-a846-aa77707e2dc3",
@@ -4635,10 +4667,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ioannis Dimitrakis",
@@ -4756,7 +4787,9 @@
      1,
      "48d9f488-4ebb-4fdb-a568-6930fc2f5416",
      "Staff of Nin"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6c40f825-836e-4b76-8e43-267b4abf013b",
@@ -4808,10 +4841,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Isaac Egan",
@@ -4924,7 +4956,9 @@
      2,
      "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
      "Oblivion Ring"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "298a7e1a-b254-442e-bc1d-2a3e5296d849",
@@ -4961,10 +4995,9 @@
      "Sigarda, Host of Herons"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "JT Henricks",
@@ -5097,7 +5130,9 @@
      1,
      "d92b9f63-17b6-4ed2-b6ae-083a8161863e",
      "Victim of Night"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "1c747fe2-289e-492a-a846-aa77707e2dc3",
@@ -5149,10 +5184,9 @@
      "Vampire Nighthawk"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jamie Naylor",
@@ -5275,7 +5309,9 @@
      4,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "1c747fe2-289e-492a-a846-aa77707e2dc3",
@@ -5322,10 +5358,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jeremi Ross-Latour",
@@ -5418,7 +5453,9 @@
      4,
      "5c780dda-ee76-482a-a610-53c321c4fdec",
      "Sorin, Lord of Innistrad"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "4ffc16e0-1778-4aba-ade3-58146c800f5f",
@@ -5460,10 +5497,9 @@
      "Sundering Growth"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jesse Hampton",
@@ -5541,7 +5577,9 @@
      2,
      "7c60b7bd-06cc-487f-ba42-b382ac429b12",
      "Volcanic Strength"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7a2484a9-04fd-41a0-8224-610c1c07ed10",
@@ -5573,10 +5611,9 @@
      "Volcanic Strength"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Joe Demestrio",
@@ -5694,7 +5731,9 @@
      2,
      "d92b9f63-17b6-4ed2-b6ae-083a8161863e",
      "Victim of Night"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "9167998d-5cac-47d7-99f2-f38122f7b8e7",
@@ -5746,10 +5785,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Joel Larsson",
@@ -5867,7 +5905,9 @@
      1,
      "837182db-1bf3-4a2c-bd01-1af9d9873561",
      "Unsummon"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "4304035c-c3e4-4a19-aa1f-92a83d8aed1f",
@@ -5909,10 +5949,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "John Malanaphy",
@@ -6040,7 +6079,9 @@
      2,
      "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
      "Ultimate Price"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "1c747fe2-289e-492a-a846-aa77707e2dc3",
@@ -6087,10 +6128,9 @@
      "Vampire Nighthawk"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jon Finkel",
@@ -6198,7 +6238,9 @@
      4,
      "26f8626a-ce64-450c-bda5-833df2fbb4fb",
      "Orzhov Charm"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7a2484a9-04fd-41a0-8224-610c1c07ed10",
@@ -6240,10 +6282,9 @@
      "Tragic Slip"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jon Stern",
@@ -6361,7 +6402,9 @@
      1,
      "d92b9f63-17b6-4ed2-b6ae-083a8161863e",
      "Victim of Night"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "22f1a4a4-c423-4d1c-8775-0ed604a9fa51",
@@ -6413,10 +6456,9 @@
      "Vraska the Unseen"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Josh Utter-Leyton",
@@ -6534,7 +6576,9 @@
      1,
      "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
      "Ultimate Price"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -6581,10 +6625,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Juan Carlos Adebo Diaz",
@@ -6677,7 +6720,9 @@
      4,
      "aafd44c1-74a9-4aa7-a4a2-67eb39a07478",
      "Searing Spear"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "1c747fe2-289e-492a-a846-aa77707e2dc3",
@@ -6714,10 +6759,9 @@
      "Tribute to Hunger"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Justin Cheung",
@@ -6830,7 +6874,9 @@
      1,
      "d92b9f63-17b6-4ed2-b6ae-083a8161863e",
      "Victim of Night"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9167998d-5cac-47d7-99f2-f38122f7b8e7",
@@ -6877,10 +6923,9 @@
      "Slaughter Games"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kamil Napierski",
@@ -7013,7 +7058,9 @@
      1,
      "d92b9f63-17b6-4ed2-b6ae-083a8161863e",
      "Victim of Night"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9167998d-5cac-47d7-99f2-f38122f7b8e7",
@@ -7060,10 +7107,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Karol Nosowicz",
@@ -7186,7 +7232,9 @@
      2,
      "d92b9f63-17b6-4ed2-b6ae-083a8161863e",
      "Victim of Night"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6c40f825-836e-4b76-8e43-267b4abf013b",
@@ -7228,10 +7276,9 @@
      "Vampire Nighthawk"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kenny Oberg",
@@ -7349,7 +7396,9 @@
      1,
      "837182db-1bf3-4a2c-bd01-1af9d9873561",
      "Unsummon"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "8c983da8-1436-4c06-af9c-91b72cab48c1",
@@ -7401,10 +7450,9 @@
      "Thundermaw Hellkite"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Loic Le Briand",
@@ -7512,7 +7560,9 @@
      2,
      "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
      "Think Twice"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "967e8b3f-8266-4d9a-a38b-d0e10184e1e4",
@@ -7554,10 +7604,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Luca Cortesi",
@@ -7670,7 +7719,9 @@
      3,
      "a1a49639-bcc4-4522-8862-c9fb13d40880",
      "Selesnya Charm"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "2679d0dd-ba30-4a1c-b6a0-b3ac6c790496",
@@ -7712,10 +7763,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ludwig Londos",
@@ -7813,7 +7863,9 @@
      3,
      "269208e1-353c-4334-941a-2177f6665fba",
      "Feeling of Dread"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "4304035c-c3e4-4a19-aa1f-92a83d8aed1f",
@@ -7855,10 +7907,9 @@
      "Riders of Gavony"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lukas Tajak",
@@ -7971,7 +8022,9 @@
      3,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -8028,10 +8081,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mateus Martins",
@@ -8124,7 +8176,9 @@
      3,
      "aafd44c1-74a9-4aa7-a4a2-67eb39a07478",
      "Searing Spear"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "79af045e-2c73-4003-8f62-b8611a225f08",
@@ -8176,10 +8230,9 @@
      "Thalia, Guardian of Thraben"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matt Sperling",
@@ -8292,7 +8345,9 @@
      1,
      "fa6e2a47-a8cb-4224-ae3e-f61c90477285",
      "Tragic Slip"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "7a2484a9-04fd-41a0-8224-610c1c07ed10",
@@ -8344,10 +8399,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matteo Orsini-Jones",
@@ -8460,7 +8514,9 @@
      2,
      "837182db-1bf3-4a2c-bd01-1af9d9873561",
      "Unsummon"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "8c983da8-1436-4c06-af9c-91b72cab48c1",
@@ -8507,10 +8563,9 @@
      "Thundermaw Hellkite"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matthew Keene",
@@ -8588,7 +8643,9 @@
      4,
      "aafd44c1-74a9-4aa7-a4a2-67eb39a07478",
      "Searing Spear"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
@@ -8620,10 +8677,9 @@
      "Volcanic Strength"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matthew Pratser",
@@ -8716,7 +8772,9 @@
      4,
      "aafd44c1-74a9-4aa7-a4a2-67eb39a07478",
      "Searing Spear"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "b1804304-fac1-4b19-a48d-6ade9407972a",
@@ -8738,10 +8796,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matthias Hunt",
@@ -8859,7 +8916,9 @@
      4,
      "0230de18-8d15-4cfa-9d42-7ccddd9f9570",
      "Supreme Verdict"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ff435f84-73ab-4a16-8af6-6576af4e4edb",
@@ -8896,10 +8955,9 @@
      "Rest in Peace"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mauto Mathieu",
@@ -9007,7 +9065,9 @@
      4,
      "aafd44c1-74a9-4aa7-a4a2-67eb39a07478",
      "Searing Spear"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -9054,10 +9114,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Melissa DeTora",
@@ -9175,7 +9234,9 @@
      2,
      "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
      "Think Twice"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ff435f84-73ab-4a16-8af6-6576af4e4edb",
@@ -9222,10 +9283,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mike Wetmore",
@@ -9318,7 +9378,9 @@
      4,
      "aafd44c1-74a9-4aa7-a4a2-67eb39a07478",
      "Searing Spear"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "1c747fe2-289e-492a-a846-aa77707e2dc3",
@@ -9370,10 +9432,9 @@
      "Volcanic Strength"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Motoki Abe",
@@ -9496,7 +9557,9 @@
      2,
      "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
      "Ultimate Price"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "13822dcf-0639-4852-9a7f-e1d55719e82c",
@@ -9543,10 +9606,9 @@
      "Ultimate Price"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Owen Turtenwald",
@@ -9664,7 +9726,9 @@
      1,
      "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
      "Ultimate Price"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -9716,10 +9780,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Pat Cox",
@@ -9837,7 +9900,9 @@
      2,
      "d92b9f63-17b6-4ed2-b6ae-083a8161863e",
      "Victim of Night"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "9167998d-5cac-47d7-99f2-f38122f7b8e7",
@@ -9889,10 +9954,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Pawel Pedrakowski",
@@ -10015,7 +10079,9 @@
      2,
      "d92b9f63-17b6-4ed2-b6ae-083a8161863e",
      "Victim of Night"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6c40f825-836e-4b76-8e43-267b4abf013b",
@@ -10057,10 +10123,9 @@
      "Vampire Nighthawk"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Rahman Aryabhina",
@@ -10153,7 +10218,9 @@
      2,
      "d92b9f63-17b6-4ed2-b6ae-083a8161863e",
      "Victim of Night"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "13822dcf-0639-4852-9a7f-e1d55719e82c",
@@ -10190,10 +10257,9 @@
      "Victim of Night"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Raphael Levy",
@@ -10301,7 +10367,9 @@
      2,
      "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
      "Think Twice"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "967e8b3f-8266-4d9a-a38b-d0e10184e1e4",
@@ -10343,10 +10411,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Raymond Veenis",
@@ -10439,7 +10506,9 @@
      2,
      "d685799f-cc1a-40d6-9df6-d05b8b1f5b13",
      "Dreadbore"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d685799f-cc1a-40d6-9df6-d05b8b1f5b13",
@@ -10476,10 +10545,9 @@
      "Vampire Nighthawk"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Reid Duke",
@@ -10597,7 +10665,9 @@
      1,
      "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
      "Ultimate Price"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -10649,10 +10719,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Richmond Tan",
@@ -10770,7 +10839,9 @@
      1,
      "298a7e1a-b254-442e-bc1d-2a3e5296d849",
      "Garruk, Primal Hunter"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "21f45043-5419-4019-8b6c-e5294bd5f549",
@@ -10817,10 +10888,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Robert McFAdden",
@@ -10933,7 +11003,9 @@
      4,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "1c747fe2-289e-492a-a846-aa77707e2dc3",
@@ -10970,10 +11042,9 @@
      "Rolling Temblor"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ryan Cribbs",
@@ -11061,7 +11132,9 @@
      4,
      "aafd44c1-74a9-4aa7-a4a2-67eb39a07478",
      "Searing Spear"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "7a2484a9-04fd-41a0-8224-610c1c07ed10",
@@ -11088,10 +11161,9 @@
      "Volcanic Strength"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ryuchiro Ishida",
@@ -11174,7 +11246,9 @@
      4,
      "aafd44c1-74a9-4aa7-a4a2-67eb39a07478",
      "Searing Spear"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "4ffc16e0-1778-4aba-ade3-58146c800f5f",
@@ -11216,10 +11290,9 @@
      "Thundermaw Hellkite"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ryuji Murae",
@@ -11312,7 +11385,9 @@
      2,
      "60dabe9e-4872-4aec-9e8e-35358b3b7dd5",
      "Riders of Gavony"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "2679d0dd-ba30-4a1c-b6a0-b3ac6c790496",
@@ -11339,10 +11414,9 @@
      "Thalia, Guardian of Thraben"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sam Black",
@@ -11450,7 +11524,9 @@
      4,
      "26f8626a-ce64-450c-bda5-833df2fbb4fb",
      "Orzhov Charm"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "7a2484a9-04fd-41a0-8224-610c1c07ed10",
@@ -11497,10 +11573,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sasha Markovic",
@@ -11623,7 +11698,9 @@
      2,
      "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
      "Ultimate Price"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "4ffc16e0-1778-4aba-ade3-58146c800f5f",
@@ -11650,10 +11727,9 @@
      "Vampire Nighthawk"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Scott Barrantine",
@@ -11771,7 +11847,9 @@
      4,
      "12c03a03-36bf-487e-b8be-e55399525da5",
      "Mulch"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "1c747fe2-289e-492a-a846-aa77707e2dc3",
@@ -11803,10 +11881,9 @@
      "Rolling Temblor"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sean Inoue",
@@ -11924,7 +12001,9 @@
      3,
      "318f7f70-e374-40ef-8afb-3389c10461d8",
      "Syncopate"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "5d998c09-7d89-4265-ada4-6d80cbf56dae",
@@ -11971,10 +12050,9 @@
      "Oblivion Ring"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Selim Creiche",
@@ -12107,7 +12185,9 @@
      1,
      "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
      "Ultimate Price"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9167998d-5cac-47d7-99f2-f38122f7b8e7",
@@ -12154,10 +12234,9 @@
      "Vampire Nighthawk"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shahar Shenhar",
@@ -12235,7 +12314,9 @@
      2,
      "7c60b7bd-06cc-487f-ba42-b382ac429b12",
      "Volcanic Strength"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7a2484a9-04fd-41a0-8224-610c1c07ed10",
@@ -12267,10 +12348,9 @@
      "Volcanic Strength"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shouta Yasooka",
@@ -12378,7 +12458,9 @@
      3,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "ff435f84-73ab-4a16-8af6-6576af4e4edb",
@@ -12410,10 +12492,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Stephen Mann",
@@ -12531,7 +12612,9 @@
      2,
      "d92b9f63-17b6-4ed2-b6ae-083a8161863e",
      "Victim of Night"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "9167998d-5cac-47d7-99f2-f38122f7b8e7",
@@ -12573,10 +12656,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sveinung Bjornerud",
@@ -12694,7 +12776,9 @@
      2,
      "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
      "Ultimate Price"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "5d998c09-7d89-4265-ada4-6d80cbf56dae",
@@ -12741,10 +12825,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tamas Nagy",
@@ -12847,7 +12930,9 @@
      1,
      "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
      "Oblivion Ring"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f4ce6078-8c7b-4f68-b324-13130c63a983",
@@ -12889,10 +12974,9 @@
      "Thalia, Guardian of Thraben"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Thomas Holzinger",
@@ -13000,7 +13084,9 @@
      2,
      "fa6e2a47-a8cb-4224-ae3e-f61c90477285",
      "Tragic Slip"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "1c747fe2-289e-492a-a846-aa77707e2dc3",
@@ -13047,10 +13133,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tobias Rosman",
@@ -13138,7 +13223,9 @@
      4,
      "9d2d6479-531c-4ce1-b52b-00e36fa63b64",
      "Rancor"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "79af045e-2c73-4003-8f62-b8611a225f08",
@@ -13170,10 +13257,9 @@
      "War Priest of Thune"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tom Martell",
@@ -13281,7 +13367,9 @@
      4,
      "26f8626a-ce64-450c-bda5-833df2fbb4fb",
      "Orzhov Charm"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7a2484a9-04fd-41a0-8224-610c1c07ed10",
@@ -13323,10 +13411,9 @@
      "Tragic Slip"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tomasz Pedrakowski",
@@ -13449,7 +13536,9 @@
      2,
      "d92b9f63-17b6-4ed2-b6ae-083a8161863e",
      "Victim of Night"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6c40f825-836e-4b76-8e43-267b4abf013b",
@@ -13491,10 +13580,9 @@
      "Vampire Nighthawk"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tsu Teung Lam",
@@ -13607,7 +13695,9 @@
      4,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "1c747fe2-289e-492a-a846-aa77707e2dc3",
@@ -13644,10 +13734,9 @@
      "Thragtusk"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tyler Woodley",
@@ -13725,7 +13814,9 @@
      2,
      "7c60b7bd-06cc-487f-ba42-b382ac429b12",
      "Volcanic Strength"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7a2484a9-04fd-41a0-8224-610c1c07ed10",
@@ -13752,10 +13843,9 @@
      "Volcanic Strength"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tzu-Ching Kuo",
@@ -13863,7 +13953,9 @@
      4,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "1c747fe2-289e-492a-a846-aa77707e2dc3",
@@ -13895,10 +13987,9 @@
      "Thragtusk"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Vincent Lemoine",
@@ -14016,7 +14107,9 @@
      2,
      "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
      "Ultimate Price"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "5d998c09-7d89-4265-ada4-6d80cbf56dae",
@@ -14063,10 +14156,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Wenze Krautmann",
@@ -14169,7 +14261,9 @@
      1,
      "837182db-1bf3-4a2c-bd01-1af9d9873561",
      "Unsummon"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "8c983da8-1436-4c06-af9c-91b72cab48c1",
@@ -14211,10 +14305,9 @@
      "Wolfir Silverheart"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Willy Edel",
@@ -14307,7 +14400,9 @@
      3,
      "aafd44c1-74a9-4aa7-a4a2-67eb39a07478",
      "Searing Spear"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "79af045e-2c73-4003-8f62-b8611a225f08",
@@ -14364,10 +14459,9 @@
      "Thalia, Guardian of Thraben"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yoshitoki Sakai",
@@ -14480,7 +14574,9 @@
      2,
      "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
      "Ultimate Price"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -14517,10 +14613,9 @@
      "Underworld Connections"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yusuke Sasaki",
@@ -14618,7 +14713,9 @@
      4,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "1c747fe2-289e-492a-a846-aa77707e2dc3",
@@ -14660,10 +14757,9 @@
      "Tragic Slip"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yuuya Watanabe",
@@ -14781,7 +14877,9 @@
      3,
      "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
      "Think Twice"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "0a0b376d-7824-4ba5-8bc9-bc0be12800c5",
@@ -14828,10 +14926,9 @@
      "Supreme Verdict"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Zoltan Tapody",
@@ -14949,7 +15046,9 @@
      1,
      "837182db-1bf3-4a2c-bd01-1af9d9873561",
      "Unsummon"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "4304035c-c3e4-4a19-aa1f-92a83d8aed1f",
@@ -14986,10 +15085,9 @@
      "Supreme Verdict"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Zvi Mowshowitz",
@@ -15102,7 +15200,9 @@
      4,
      "26f8626a-ce64-450c-bda5-833df2fbb4fb",
      "Orzhov Charm"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7a2484a9-04fd-41a0-8224-610c1c07ed10",
@@ -15144,10 +15244,9 @@
      "Tragic Slip"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130220184238/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/Top_Standard_Decks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   }
  ],
  "unresolved": [],

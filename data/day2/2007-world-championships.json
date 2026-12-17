@@ -2,6 +2,7 @@
  "event_id": "2007-world-championships",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
   "articles": [
    "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
@@ -14,8 +15,7 @@
   "day2_players": null,
   "rule": "4-1 or better in the Standard rounds; 4-1 or better in the Legacy rounds",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {
@@ -99,7 +99,9 @@
      2,
      "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
      "Think Twice"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "a1399cb8-f22a-487e-b539-2db47b09a790",
@@ -126,10 +128,9 @@
      "Sower of Temptation"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Aleksa Telarov",
@@ -227,7 +228,9 @@
      3,
      "b3b00911-ece7-4484-bc36-f211ce72b6cc",
      "Stifle"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "f5e3c26c-c28c-455f-a682-2597e4b92d10",
@@ -269,10 +272,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alex Majlaton",
@@ -375,7 +377,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ab0e2aa0-1ddd-4a4c-b7cd-4063caaa8bcd",
@@ -407,10 +411,9 @@
      "Rain of Tears"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alvaro Nicosia",
@@ -508,7 +511,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
@@ -540,10 +545,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Amiel Tenenbaum",
@@ -621,7 +625,9 @@
      1,
      "f07b821c-bbc1-4def-b009-6c03689478d0",
      "Tarfire"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "2c189e3b-90d3-49b4-bebe-a4f14c8a275b",
@@ -653,10 +659,9 @@
      "Wheel of Fate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andre Coimbra",
@@ -769,7 +774,9 @@
      2,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "41b0f347-1398-4778-bf3f-4007d8a77162",
@@ -826,10 +833,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andres Camargo",
@@ -942,7 +948,9 @@
      4,
      "e8863518-0bfa-49c3-8c6e-6c9116a81051",
      "Worldly Tutor"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "6300de53-6e71-4f0e-87e1-b0acd25c59a8",
@@ -979,10 +987,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andrius Jautakis",
@@ -1120,7 +1127,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
@@ -1162,10 +1171,9 @@
      "Riftsweeper"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Anton Lunau",
@@ -1258,7 +1266,9 @@
      4,
      "69d994f2-b8f6-425f-9655-977c2144d40c",
      "Trinisphere"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -1280,10 +1290,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Antonino de Rosa",
@@ -1386,7 +1395,9 @@
      4,
      "b1544f21-7e98-461b-aed5-e748b0168c52",
      "Swords to Plowshares"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "65e1558c-6b09-4ddc-b520-f19f4fb972af",
@@ -1413,10 +1424,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Antti Malin",
@@ -1509,7 +1519,9 @@
      4,
      "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
      "Search for Tomorrow"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "2b80faaf-92fd-4fa0-a3f6-8bb263e7ff1d",
@@ -1556,10 +1568,9 @@
      "Sulfurous Blast"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Armin Birner",
@@ -1667,7 +1678,9 @@
      4,
      "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
      "Search for Tomorrow"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ba5fa5ca-f72d-49dd-9f86-e6e1292f5bf0",
@@ -1704,10 +1717,9 @@
      "Sulfurous Blast"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Bob Maher",
@@ -1800,7 +1812,9 @@
      4,
      "64bf8929-f5f2-4d50-8667-13b1d007bcfc",
      "Seething Song"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "7d937265-02f5-4f2c-9fef-c5930e13b3be",
@@ -1847,10 +1861,9 @@
      "Unmask"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Celso Zampere Junior",
@@ -1943,7 +1956,9 @@
      3,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ab0e2aa0-1ddd-4a4c-b7cd-4063caaa8bcd",
@@ -1985,10 +2000,9 @@
      "Tombstalker"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Chakorn Lapnimitchai",
@@ -2086,7 +2100,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "cf09b0af-3cf1-4486-8f65-8cfd2410314a",
@@ -2113,10 +2129,9 @@
      "Stonewood Invocation"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Charles Lee",
@@ -2219,7 +2234,9 @@
      4,
      "b1544f21-7e98-461b-aed5-e748b0168c52",
      "Swords to Plowshares"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "70a93d0f-9a02-4e60-a2b8-827fd2410604",
@@ -2251,10 +2268,9 @@
      "Stifle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Chris Lachmann",
@@ -2352,7 +2368,9 @@
      4,
      "026318be-e3dd-4d5c-bd77-53ce23a2e7cc",
      "Skred"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "2b80faaf-92fd-4fa0-a3f6-8bb263e7ff1d",
@@ -2374,10 +2392,9 @@
      "Sulfurous Blast"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Christoph Huber",
@@ -2490,7 +2507,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d57a8f0b-7989-4db5-8756-6f2690097252",
@@ -2537,10 +2556,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Conley Woods",
@@ -2658,7 +2676,9 @@
      3,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
@@ -2685,10 +2705,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Cyric Kim",
@@ -2781,7 +2800,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "d57a8f0b-7989-4db5-8756-6f2690097252",
@@ -2818,10 +2839,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Damian Buckley",
@@ -2909,7 +2929,9 @@
      4,
      "69d994f2-b8f6-425f-9655-977c2144d40c",
      "Trinisphere"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "22ba474e-f6e6-450d-a4cf-0739f0b51079",
@@ -2936,10 +2958,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Damien Buckley",
@@ -3047,7 +3068,9 @@
      3,
      "026318be-e3dd-4d5c-bd77-53ce23a2e7cc",
      "Skred"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "2b80faaf-92fd-4fa0-a3f6-8bb263e7ff1d",
@@ -3079,10 +3102,9 @@
      "Sulfurous Blast"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Daniel OMahoney-Schwartz",
@@ -3185,7 +3207,9 @@
      2,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "95fd897e-9086-42c4-8e0d-61bb02333c5f",
@@ -3217,10 +3241,9 @@
      "Threads of Disloyalty"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Hofmeyer",
@@ -3323,7 +3346,9 @@
      4,
      "fc148e1e-dff0-448e-9f16-625341754356",
      "Aether Vial"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
@@ -3355,10 +3380,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Williams",
@@ -3436,7 +3460,9 @@
      2,
      "f07b821c-bbc1-4def-b009-6c03689478d0",
      "Tarfire"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -3468,10 +3494,9 @@
      "Wheel of Fate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Eduard Soto",
@@ -3569,7 +3594,9 @@
      4,
      "b1544f21-7e98-461b-aed5-e748b0168c52",
      "Swords to Plowshares"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "65e1558c-6b09-4ddc-b520-f19f4fb972af",
@@ -3596,10 +3623,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ervin Tormos",
@@ -3697,7 +3723,9 @@
      4,
      "026318be-e3dd-4d5c-bd77-53ce23a2e7cc",
      "Skred"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "2b80faaf-92fd-4fa0-a3f6-8bb263e7ff1d",
@@ -3719,10 +3747,9 @@
      "Sulfurous Blast"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Fried Meulders",
@@ -3835,7 +3862,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "cf09b0af-3cf1-4486-8f65-8cfd2410314a",
@@ -3882,10 +3911,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gabe Walls",
@@ -3973,7 +4001,9 @@
      4,
      "026318be-e3dd-4d5c-bd77-53ce23a2e7cc",
      "Skred"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "967e8b3f-8266-4d9a-a38b-d0e10184e1e4",
@@ -4005,10 +4035,9 @@
      "Sulfurous Blast"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Geoffrey Siron",
@@ -4116,7 +4145,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
@@ -4163,10 +4194,9 @@
      "The Tabernacle at Pendrell Vale"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Georgias Kapalas",
@@ -4264,7 +4294,9 @@
      2,
      "f07b821c-bbc1-4def-b009-6c03689478d0",
      "Tarfire"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "0f1afedd-c60f-454f-b84a-c8117aec0128",
@@ -4291,10 +4323,9 @@
      "Tombstalker"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Georgios Kapalas",
@@ -4392,7 +4423,9 @@
      2,
      "9d86735c-12e5-457a-beb4-057ab220d18b",
      "Threads of Disloyalty"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "7a756cd1-29a8-4edf-bb74-fbb5b4020022",
@@ -4424,10 +4457,9 @@
      "Stifle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gerardo Godinez Estrada",
@@ -4530,7 +4562,9 @@
      4,
      "026318be-e3dd-4d5c-bd77-53ce23a2e7cc",
      "Skred"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "2b80faaf-92fd-4fa0-a3f6-8bb263e7ff1d",
@@ -4562,10 +4596,9 @@
      "Sulfurous Blast"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Grgur Petric Maretic",
@@ -4653,7 +4686,9 @@
      3,
      "b1544f21-7e98-461b-aed5-e748b0168c52",
      "Swords to Plowshares"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "088dfd02-c0e0-41d1-9923-efe023fb2ad1",
@@ -4690,10 +4725,9 @@
      "Swords to Plowshares"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Guillaume Wafo-Tapa",
@@ -4811,7 +4845,9 @@
      2,
      "84ee0da2-d886-4603-9aaa-bc5326a424d7",
      "Tendrils of Corruption"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
@@ -4858,10 +4894,9 @@
      "Terror"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Helmut Summersberger",
@@ -4954,7 +4989,9 @@
      4,
      "49bf3805-cc9e-4550-8a01-171282aa49c9",
      "Rune Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "a1399cb8-f22a-487e-b539-2db47b09a790",
@@ -5006,10 +5043,9 @@
      "Wydwen, the Biting Gale"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Hong Fei Yeung",
@@ -5107,7 +5143,9 @@
      4,
      "49bf3805-cc9e-4550-8a01-171282aa49c9",
      "Rune Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "eaf98e03-729b-4145-b2af-c910c415c15d",
@@ -5139,10 +5177,9 @@
      "Vesuvan Shapeshifter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jan Doise",
@@ -5235,7 +5272,9 @@
      2,
      "6f9ecfc4-85bd-4171-9031-dbe0e39e0135",
      "Profane Command"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "54b5e429-7a44-480d-bea4-4f8eeb7449b5",
@@ -5267,10 +5306,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jan Ruess",
@@ -5368,7 +5406,9 @@
      4,
      "49bf3805-cc9e-4550-8a01-171282aa49c9",
      "Rune Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "071733a2-6dc6-4b6e-8ed6-a130d14657fd",
@@ -5400,10 +5440,9 @@
      "Wydwen, the Biting Gale"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jelger Wiegersma",
@@ -5526,7 +5565,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "69aa1ac7-17da-4fc9-a3dc-df8a52841f4a",
@@ -5578,10 +5619,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jerome Renevier",
@@ -5669,7 +5709,9 @@
      3,
      "f07b821c-bbc1-4def-b009-6c03689478d0",
      "Tarfire"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "cf09b0af-3cf1-4486-8f65-8cfd2410314a",
@@ -5696,10 +5738,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jia Wu",
@@ -5782,7 +5823,9 @@
      4,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "95fd897e-9086-42c4-8e0d-61bb02333c5f",
@@ -5804,10 +5847,9 @@
      "Serum Powder"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "John Sittner",
@@ -5900,7 +5942,9 @@
      4,
      "b1544f21-7e98-461b-aed5-e748b0168c52",
      "Swords to Plowshares"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "65e1558c-6b09-4ddc-b520-f19f4fb972af",
@@ -5937,10 +5981,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jon Finkel",
@@ -6018,7 +6061,9 @@
      2,
      "f07b821c-bbc1-4def-b009-6c03689478d0",
      "Tarfire"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -6050,10 +6095,9 @@
      "Wheel of Fate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jonathan Rispal",
@@ -6181,7 +6225,9 @@
      4,
      "69d994f2-b8f6-425f-9655-977c2144d40c",
      "Trinisphere"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "c9ed8b01-959a-47d6-891e-0abbdccf6e4f",
@@ -6243,10 +6289,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jonathon Sonne",
@@ -6334,7 +6379,9 @@
      4,
      "fc148e1e-dff0-448e-9f16-625341754356",
      "Aether Vial"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "d38ad188-515e-4865-a0ed-5d0fd4c7b453",
@@ -6371,10 +6418,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jose Rodriguez Doy",
@@ -6467,7 +6513,9 @@
      2,
      "6f9ecfc4-85bd-4171-9031-dbe0e39e0135",
      "Profane Command"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
@@ -6494,10 +6542,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Julian Nuijten",
@@ -6595,7 +6642,9 @@
      4,
      "b1544f21-7e98-461b-aed5-e748b0168c52",
      "Swords to Plowshares"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -6617,10 +6666,9 @@
      "Red Elemental Blast"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Junta Hirosawa",
@@ -6728,7 +6776,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "3e39224c-72ce-4ecc-aa17-12c071ea1f3e",
@@ -6770,10 +6820,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kang Jisang",
@@ -6866,7 +6915,9 @@
      4,
      "49bf3805-cc9e-4550-8a01-171282aa49c9",
      "Rune Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "130a8cf5-1354-4d17-91c8-c073642eb3db",
@@ -6903,10 +6954,9 @@
      "Take Possession"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Katsuhiro Mori",
@@ -7024,7 +7074,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ab0e2aa0-1ddd-4a4c-b7cd-4063caaa8bcd",
@@ -7066,10 +7118,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Katsuhiro Mori",
@@ -7197,7 +7248,9 @@
      1,
      "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
      "Tormod's Crypt"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -7244,10 +7297,9 @@
      "Seal of Cleansing"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kazuya Mitamura",
@@ -7345,7 +7397,9 @@
      3,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ab0e2aa0-1ddd-4a4c-b7cd-4063caaa8bcd",
@@ -7382,10 +7436,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Klaus Jons",
@@ -7498,7 +7551,9 @@
      4,
      "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
      "Search for Tomorrow"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "2b80faaf-92fd-4fa0-a3f6-8bb263e7ff1d",
@@ -7535,10 +7590,9 @@
      "Sulfurous Blast"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Leonid Bogachkin",
@@ -7631,7 +7685,9 @@
      3,
      "b13c0f76-fbda-4911-9442-c3d7e97f1aac",
      "Remove Soul"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "ee243f81-f51c-4d9a-a396-f7cef84b46c1",
@@ -7663,10 +7719,9 @@
      "Spectral Force"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Luis Scott-Vargas",
@@ -7794,7 +7849,9 @@
      1,
      "76d6d4cc-607f-4a33-a964-a38b5dbfe710",
      "Words of War"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "057fa60b-10b0-4612-be0d-157076c82241",
@@ -7826,10 +7883,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Makihito Mihara",
@@ -7932,7 +7988,9 @@
      3,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "ab0e2aa0-1ddd-4a4c-b7cd-4063caaa8bcd",
@@ -7984,10 +8042,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Manuel Bucher",
@@ -8080,7 +8137,9 @@
      2,
      "6f9ecfc4-85bd-4171-9031-dbe0e39e0135",
      "Profane Command"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "54b5e429-7a44-480d-bea4-4f8eeb7449b5",
@@ -8107,10 +8166,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marcio Carvalho",
@@ -8203,7 +8261,9 @@
      4,
      "b1544f21-7e98-461b-aed5-e748b0168c52",
      "Swords to Plowshares"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "088dfd02-c0e0-41d1-9923-efe023fb2ad1",
@@ -8235,10 +8295,9 @@
      "Worship"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marco Cammilluzzi",
@@ -8336,7 +8395,9 @@
      4,
      "026318be-e3dd-4d5c-bd77-53ce23a2e7cc",
      "Skred"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ba5fa5ca-f72d-49dd-9f86-e6e1292f5bf0",
@@ -8373,10 +8434,9 @@
      "Sulfurous Blast"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marco Carolliozi",
@@ -8474,7 +8534,9 @@
      2,
      "9d86735c-12e5-457a-beb4-057ab220d18b",
      "Threads of Disloyalty"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "65e1558c-6b09-4ddc-b520-f19f4fb972af",
@@ -8506,10 +8568,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marcos Cardenal",
@@ -8607,7 +8668,9 @@
      4,
      "b1544f21-7e98-461b-aed5-e748b0168c52",
      "Swords to Plowshares"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "65e1558c-6b09-4ddc-b520-f19f4fb972af",
@@ -8639,10 +8702,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marijn Lybaert",
@@ -8755,7 +8817,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "cf09b0af-3cf1-4486-8f65-8cfd2410314a",
@@ -8802,10 +8866,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mark Herberholz",
@@ -8888,7 +8951,9 @@
      2,
      "f07b821c-bbc1-4def-b009-6c03689478d0",
      "Tarfire"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "2b80faaf-92fd-4fa0-a3f6-8bb263e7ff1d",
@@ -8930,10 +8995,9 @@
      "Wild Ricochet"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mark Herrin",
@@ -9036,7 +9100,9 @@
      4,
      "49bf3805-cc9e-4550-8a01-171282aa49c9",
      "Rune Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ab0e2aa0-1ddd-4a4c-b7cd-4063caaa8bcd",
@@ -9063,10 +9129,9 @@
      "Sower of Temptation"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Martin Scheinen",
@@ -9164,7 +9229,9 @@
      4,
      "ee6099b0-fb1f-42f1-b862-7708c6e36d05",
      "Lion's Eye Diamond"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "107f204c-9fd3-490d-8887-be63d14fc6a4",
@@ -9191,10 +9258,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Masaya Kitayama",
@@ -9292,7 +9358,9 @@
      2,
      "6f9ecfc4-85bd-4171-9031-dbe0e39e0135",
      "Profane Command"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d57a8f0b-7989-4db5-8756-6f2690097252",
@@ -9329,10 +9397,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matthew Chaud",
@@ -9435,7 +9502,9 @@
      3,
      "6f9ecfc4-85bd-4171-9031-dbe0e39e0135",
      "Profane Command"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9f3e1eef-31db-4e1a-b5a9-ac835f6a3eab",
@@ -9467,10 +9536,9 @@
      "Tombstalker"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matthias Kunzler",
@@ -9578,7 +9646,9 @@
      1,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f9b02a7c-c122-4282-90e2-81fcfa663193",
@@ -9630,10 +9700,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Michael Bennett",
@@ -9736,7 +9805,9 @@
      4,
      "e9da499c-fa43-4e94-8395-5c030ff39502",
      "Price of Progress"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d236b3fc-0d3f-4d99-875d-e32a33fe5767",
@@ -9768,10 +9839,9 @@
      "Wort, Boggart Auntie"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Miguel Gatica",
@@ -9884,7 +9954,9 @@
      4,
      "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
      "Search for Tomorrow"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "59180e94-ccdf-4d9f-9a4a-fe55497d0d63",
@@ -9911,10 +9983,9 @@
      "Tarmogoyf"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Miguel Gatica",
@@ -10007,7 +10078,9 @@
      4,
      "64bf8929-f5f2-4d50-8667-13b1d007bcfc",
      "Seething Song"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f9b02a7c-c122-4282-90e2-81fcfa663193",
@@ -10044,10 +10117,9 @@
      "Xantid Swarm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mike Hron",
@@ -10135,7 +10207,9 @@
      4,
      "026318be-e3dd-4d5c-bd77-53ce23a2e7cc",
      "Skred"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "2b80faaf-92fd-4fa0-a3f6-8bb263e7ff1d",
@@ -10167,10 +10241,9 @@
      "Spectral Force"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mike Thompson",
@@ -10268,7 +10341,9 @@
      4,
      "b1544f21-7e98-461b-aed5-e748b0168c52",
      "Swords to Plowshares"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "dc8210b4-8e17-4156-994b-e95e215e3e34",
@@ -10295,10 +10370,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mikko Nurmi",
@@ -10391,7 +10465,9 @@
      4,
      "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
      "Search for Tomorrow"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "2b80faaf-92fd-4fa0-a3f6-8bb263e7ff1d",
@@ -10428,10 +10504,9 @@
      "Sulfurous Blast"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Morris Sung",
@@ -10534,7 +10609,9 @@
      3,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "d57a8f0b-7989-4db5-8756-6f2690097252",
@@ -10566,10 +10643,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Naoki Nakada",
@@ -10662,7 +10738,9 @@
      3,
      "d001febc-d511-4e65-a631-91dc9415056b",
      "Pyrokinesis"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
@@ -10689,10 +10767,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nicolas Kohan",
@@ -10790,7 +10867,9 @@
      3,
      "b3b00911-ece7-4484-bc36-f211ce72b6cc",
      "Stifle"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "088dfd02-c0e0-41d1-9923-efe023fb2ad1",
@@ -10832,10 +10911,9 @@
      "Umezawa's Jitte"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nikola Belev",
@@ -10938,7 +11016,9 @@
      3,
      "b3b00911-ece7-4484-bc36-f211ce72b6cc",
      "Stifle"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "3e39224c-72ce-4ecc-aa17-12c071ea1f3e",
@@ -10970,10 +11050,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nikolai Potovin",
@@ -11066,7 +11145,9 @@
      3,
      "b13c0f76-fbda-4911-9442-c3d7e97f1aac",
      "Remove Soul"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "ee243f81-f51c-4d9a-a396-f7cef84b46c1",
@@ -11098,10 +11179,9 @@
      "Spectral Force"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Omar Rohner",
@@ -11179,7 +11259,9 @@
      4,
      "1da10d5c-36a8-473f-a5d4-782ad61d8057",
      "Umezawa's Jitte"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -11211,10 +11293,9 @@
      "Trinisphere"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Osamu Fujita",
@@ -11332,7 +11413,9 @@
      4,
      "69d994f2-b8f6-425f-9655-977c2144d40c",
      "Trinisphere"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "e7faf8eb-e829-4109-8dfe-42865a23ba86",
@@ -11374,10 +11457,9 @@
      "The Tabernacle at Pendrell Vale"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Panaiotis Zacharias",
@@ -11460,7 +11542,9 @@
      3,
      "35f09a11-1d9b-4dfd-9695-b809c871f10d",
      "Stonewood Invocation"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "eaf98e03-729b-4145-b2af-c910c415c15d",
@@ -11487,10 +11571,9 @@
      "Squall Line"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Paul Borocyk",
@@ -11578,7 +11661,9 @@
      4,
      "64bf8929-f5f2-4d50-8667-13b1d007bcfc",
      "Seething Song"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "7d937265-02f5-4f2c-9fef-c5930e13b3be",
@@ -11630,10 +11715,9 @@
      "Xantid Swarm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Paul Cheon",
@@ -11726,7 +11810,9 @@
      4,
      "026318be-e3dd-4d5c-bd77-53ce23a2e7cc",
      "Skred"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "967e8b3f-8266-4d9a-a38b-d0e10184e1e4",
@@ -11763,10 +11849,9 @@
      "Spectral Force"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Paulo Vitor Dama da Rosa",
@@ -11879,7 +11964,9 @@
      4,
      "e8863518-0bfa-49c3-8c6e-6c9116a81051",
      "Worldly Tutor"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "6300de53-6e71-4f0e-87e1-b0acd25c59a8",
@@ -11916,10 +12003,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Peter Steinaa",
@@ -12027,7 +12113,9 @@
      4,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "dc8210b4-8e17-4156-994b-e95e215e3e34",
@@ -12049,10 +12137,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Pi Hsiang Yu",
@@ -12150,7 +12237,9 @@
      4,
      "ee6099b0-fb1f-42f1-b862-7708c6e36d05",
      "Lion's Eye Diamond"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "107f204c-9fd3-490d-8887-be63d14fc6a4",
@@ -12182,10 +12271,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Raphael Gennari",
@@ -12283,7 +12371,9 @@
      4,
      "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
      "Search for Tomorrow"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -12315,10 +12405,9 @@
      "Quagnoth"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Remi Fortier",
@@ -12426,7 +12515,9 @@
      2,
      "32e5339e-9e4f-46f8-b305-f9d6d3ba8bb5",
      "Lotus Petal"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "2167ac25-d042-4b48-b770-8b94acc1a965",
@@ -12458,10 +12549,9 @@
      "Simplify"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Roel van Heeswijk",
@@ -12554,7 +12644,9 @@
      4,
      "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
      "Vindicate"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "dc8210b4-8e17-4156-994b-e95e215e3e34",
@@ -12586,10 +12678,9 @@
      "Swords to Plowshares"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ruud Warmenhoven",
@@ -12702,7 +12793,9 @@
      4,
      "f3c5978a-70fa-431f-933b-b954bd0db0ea",
      "Mox Diamond"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -12744,10 +12837,9 @@
      "The Tabernacle at Pendrell Vale"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ryo Ogura",
@@ -12855,7 +12947,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ab0e2aa0-1ddd-4a4c-b7cd-4063caaa8bcd",
@@ -12902,10 +12996,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sam Stein",
@@ -13013,7 +13106,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "9f3e1eef-31db-4e1a-b5a9-ac835f6a3eab",
@@ -13050,10 +13145,9 @@
      "Sudden Death"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Saul Aguado",
@@ -13146,7 +13240,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d57a8f0b-7989-4db5-8756-6f2690097252",
@@ -13178,10 +13274,9 @@
      "Seal of Primordium"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Saul Alvarado",
@@ -13279,7 +13374,9 @@
      2,
      "6f9ecfc4-85bd-4171-9031-dbe0e39e0135",
      "Profane Command"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
@@ -13311,10 +13408,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sebastian Thaler",
@@ -13407,7 +13503,9 @@
      4,
      "49bf3805-cc9e-4550-8a01-171282aa49c9",
      "Rune Snag"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "a1399cb8-f22a-487e-b539-2db47b09a790",
@@ -13459,10 +13557,9 @@
      "Wydwen, the Biting Gale"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shota Yasooka",
@@ -13565,7 +13662,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "561aed01-322b-4699-b7b0-f4416075aa9b",
@@ -13592,10 +13691,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shu Komuro",
@@ -13703,7 +13801,9 @@
      4,
      "e8863518-0bfa-49c3-8c6e-6c9116a81051",
      "Worldly Tutor"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "6300de53-6e71-4f0e-87e1-b0acd25c59a8",
@@ -13735,10 +13835,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Simon Englund",
@@ -13841,7 +13940,9 @@
      4,
      "3dc8d15a-3ca7-4d1f-a819-c1b7f947a59e",
      "Threaten"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -13873,10 +13974,9 @@
      "Sulfur Elemental"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Stuart Wright",
@@ -13984,7 +14084,9 @@
      3,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "88e5b905-fe52-4fd6-8cdf-b7ede5166ebc",
@@ -14021,10 +14123,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Stuart Wright",
@@ -14157,7 +14258,9 @@
      4,
      "119d719d-e965-45b4-9bc9-ac03211b10c2",
      "Survival of the Fittest"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "018107d1-ebf7-4657-bc91-c8374af55cc5",
@@ -14204,10 +14307,9 @@
      "Wispmare"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tamas Nagy",
@@ -14315,7 +14417,9 @@
      4,
      "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
      "Search for Tomorrow"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "2b80faaf-92fd-4fa0-a3f6-8bb263e7ff1d",
@@ -14347,10 +14451,9 @@
      "Sulfurous Blast"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Terry Soh",
@@ -14448,7 +14551,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ab0e2aa0-1ddd-4a4c-b7cd-4063caaa8bcd",
@@ -14485,10 +14590,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Thomas Drake",
@@ -14571,7 +14675,9 @@
      4,
      "f07b821c-bbc1-4def-b009-6c03689478d0",
      "Tarfire"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "2b80faaf-92fd-4fa0-a3f6-8bb263e7ff1d",
@@ -14598,10 +14704,9 @@
      "Wheel of Fate"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Thomas Preyer",
@@ -14699,7 +14804,9 @@
      4,
      "ee6099b0-fb1f-42f1-b862-7708c6e36d05",
      "Lion's Eye Diamond"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -14741,10 +14848,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Valentin Moskovich",
@@ -14837,7 +14943,9 @@
      2,
      "6f9ecfc4-85bd-4171-9031-dbe0e39e0135",
      "Profane Command"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "54b5e429-7a44-480d-bea4-4f8eeb7449b5",
@@ -14874,10 +14982,9 @@
      "Venser, Shaper Savant"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yoshitaka Nakano",
@@ -14985,7 +15092,9 @@
      3,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ab0e2aa0-1ddd-4a4c-b7cd-4063caaa8bcd",
@@ -15027,10 +15136,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yujian Zhou",
@@ -15118,7 +15226,9 @@
      3,
      "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
      "Think Twice"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "a1399cb8-f22a-487e-b539-2db47b09a790",
@@ -15150,10 +15260,9 @@
      "Sower of Temptation"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yuuta Takahashi",
@@ -15276,7 +15385,9 @@
      4,
      "e8863518-0bfa-49c3-8c6e-6c9116a81051",
      "Worldly Tutor"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "70bb275b-3458-4690-a50f-b231fbf0bccb",
@@ -15313,10 +15424,9 @@
      "Stern Proctor"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Zhang Yu",
@@ -15414,7 +15524,9 @@
      4,
      "ee6099b0-fb1f-42f1-b862-7708c6e36d05",
      "Lion's Eye Diamond"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
@@ -15441,10 +15553,9 @@
      "Unmask"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Zvi Mowshowitz",
@@ -15537,7 +15648,9 @@
      1,
      "b81f041d-98db-4408-9472-c483e4a502bc",
      "Terror"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "2c189e3b-90d3-49b4-bebe-a4f14c8a275b",
@@ -15569,10 +15682,9 @@
      "Terror"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507090652/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/standarddecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Zvi Mowshowitz",
@@ -15685,7 +15797,9 @@
      2,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "e7faf8eb-e829-4109-8dfe-42865a23ba86",
@@ -15742,10 +15856,9 @@
      "Tormod's Crypt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20131017050111/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/legacydecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   }
  ],
  "unresolved": [],

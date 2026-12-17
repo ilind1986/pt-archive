@@ -2,6 +2,7 @@
  "event_id": "2015-world-championship",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20210502015916/https://magic.wizards.com/en/events/coverage/2015wc/modern-decklists-2015-08-27",
   "articles": [
    "https://web.archive.org/web/20210502015916/https://magic.wizards.com/en/events/coverage/2015wc/modern-decklists-2015-08-27",
@@ -14,8 +15,7 @@
   "day2_players": null,
   "rule": "all 24 players (Modern and Standard)",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

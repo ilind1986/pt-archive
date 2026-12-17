@@ -2,6 +2,7 @@
  "event_id": "2017-pt-hour-of-devastation",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20210502131651/https://magic.wizards.com/en/events/coverage/pthou/18-20-point-standard-deck-lists-2017-07-29",
   "articles": [
    "https://web.archive.org/web/20210502131651/https://magic.wizards.com/en/events/coverage/pthou/18-20-point-standard-deck-lists-2017-07-29",
@@ -16,8 +17,7 @@
   "day2_players": null,
   "rule": "18+ points in Standard rounds",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

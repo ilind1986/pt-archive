@@ -2,6 +2,7 @@
  "event_id": "2016-pt-kaladesh",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20200527235340/https://magic.wizards.com/en/events/coverage/ptkld/18-20-point-standard-decklists-2016-10-16",
   "articles": [
    "https://web.archive.org/web/20200527235340/https://magic.wizards.com/en/events/coverage/ptkld/18-20-point-standard-decklists-2016-10-16",
@@ -15,8 +16,7 @@
   "day2_players": null,
   "rule": "18+ points in Standard rounds",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

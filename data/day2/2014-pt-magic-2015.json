@@ -2,6 +2,7 @@
  "event_id": "2014-pt-magic-2015",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20210501221130/https://magic.wizards.com/en/events/coverage/ptm15/topstandarddecks1",
   "articles": [
    "https://web.archive.org/web/20210501221130/https://magic.wizards.com/en/events/coverage/ptm15/topstandarddecks1",
@@ -16,8 +17,7 @@
   "day2_players": null,
   "rule": "18+ points in Standard rounds",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

@@ -2,6 +2,7 @@
  "event_id": "2002-pt-houston",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20021121125904/http://www.wizards.com:80/default.asp?x=sideboard/pthou02/decks1",
   "articles": [
    "https://web.archive.org/web/20021121125904/http://www.wizards.com:80/default.asp?x=sideboard/pthou02/decks1",
@@ -14,8 +15,7 @@
   "day2_players": null,
   "rule": "all decklists",
   "whole_field": true,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

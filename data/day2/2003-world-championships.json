@@ -2,6 +2,7 @@
  "event_id": "2003-world-championships",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20030819151521/http://www.wizards.com:80/default.asp?x=sideboard/worlds03/sttopdecks",
   "articles": [
    "https://web.archive.org/web/20030819151521/http://www.wizards.com:80/default.asp?x=sideboard/worlds03/sttopdecks"
@@ -13,8 +14,7 @@
   "day2_players": null,
   "rule": "6-0 and 5-0-1 Standard decks",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

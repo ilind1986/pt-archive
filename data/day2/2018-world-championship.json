@@ -2,6 +2,7 @@
  "event_id": "2018-world-championship",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20200527202321/https://magic.wizards.com/en/events/coverage/2018wc/2018-world-championship-decklists-2018-09-21",
   "articles": [
    "https://web.archive.org/web/20200527202321/https://magic.wizards.com/en/events/coverage/2018wc/2018-world-championship-decklists-2018-09-21"
@@ -13,8 +14,7 @@
   "day2_players": null,
   "rule": "all 24 players (Standard)",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

@@ -2,6 +2,7 @@
  "event_id": "2011-pt-philadelphia",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
   "articles": [
    "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks"
@@ -13,8 +14,7 @@
   "day2_players": null,
   "rule": "18+ points in the 10 Modern rounds",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {
@@ -128,7 +128,9 @@
      4,
      "2df3187b-4b91-4de9-9b26-d48a30700cec",
      "Splinter Twin"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -175,10 +177,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alex Majlaton",
@@ -291,7 +292,9 @@
      3,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "dc4a4996-108a-4aac-850f-2d9f76403446",
@@ -328,10 +331,9 @@
      "Wipe Away"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alex Sittner",
@@ -444,7 +446,9 @@
      3,
      "67c4b1d5-757c-46cf-8bb1-9889d9ed1a1f",
      "Slaughter Pact"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -481,10 +485,9 @@
      "Summoner's Pact"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andrejs Prost",
@@ -572,7 +575,9 @@
      4,
      "56956afd-db53-4542-816b-490c8b0bbcf7",
      "Serum Visions"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -594,10 +599,9 @@
      "Splinter Twin"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andrew Roystan",
@@ -720,7 +724,9 @@
      1,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -762,10 +768,9 @@
      "Volcanic Fallout"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andrey Yanyuk",
@@ -868,7 +873,9 @@
      3,
      "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
      "Search for Tomorrow"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
@@ -900,10 +907,9 @@
      "Vedalken Plotter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Antonino De Rosa",
@@ -1026,7 +1032,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d57a8f0b-7989-4db5-8756-6f2690097252",
@@ -1063,10 +1071,9 @@
      "Raven's Crime"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Antonio Jesus Fedon Sarmiento",
@@ -1159,7 +1166,9 @@
      4,
      "c207aaee-0b67-4520-ad02-2c289228be2a",
      "Through the Breach"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6d194882-ca37-49bb-ac9f-a751c53850a8",
@@ -1191,10 +1200,9 @@
      "Slagstorm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Atsushi Ito",
@@ -1297,7 +1305,9 @@
      1,
      "ca9f660b-e07d-4f42-a46e-abd0ca72510c",
      "Snow-Covered Mountain"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6d7be242-a072-40ce-b540-95880506cccd",
@@ -1334,10 +1344,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ben Friedman",
@@ -1435,7 +1444,9 @@
      4,
      "05a039ad-1689-4d13-b393-6c1219583b5d",
      "Sleight of Hand"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -1462,10 +1473,9 @@
      "Wipe Away"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brad Nelson",
@@ -1603,7 +1613,9 @@
      4,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d9517c5d-66d0-4178-96fb-a8c04f311ad8",
@@ -1640,10 +1652,9 @@
      "Tectonic Edge"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brad Shepperd",
@@ -1741,7 +1752,9 @@
      2,
      "fddac567-c42c-453b-9c82-c3140b374a06",
      "Vedalken Shackles"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "d9517c5d-66d0-4178-96fb-a8c04f311ad8",
@@ -1788,10 +1801,9 @@
      "Timely Reinforcements"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Bram Snepvangers",
@@ -1879,7 +1891,9 @@
      4,
      "bdeb440d-a714-40e8-9038-f651e6ae45fb",
      "Springleaf Drum"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -1911,10 +1925,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brian Demars",
@@ -2057,7 +2070,9 @@
      3,
      "1890ef1b-38e5-432d-b040-f33cea7814e7",
      "Punishing Fire"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "04b7362d-0490-4cb0-b5d7-2a7732f659ce",
@@ -2099,10 +2114,9 @@
      "Thoughts of Ruin"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brian Kibler",
@@ -2240,7 +2254,9 @@
      4,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d9517c5d-66d0-4178-96fb-a8c04f311ad8",
@@ -2277,10 +2293,9 @@
      "Tectonic Edge"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Bryan Eleyet",
@@ -2378,7 +2393,9 @@
      4,
      "2df3187b-4b91-4de9-9b26-d48a30700cec",
      "Splinter Twin"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -2415,10 +2432,9 @@
      "Wipe Away"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Carlos dos Santos Esteves",
@@ -2551,7 +2567,9 @@
      2,
      "b18e773c-611b-4c18-8b2d-8d3a7e5ddc93",
      "Sacred Ground"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -2598,10 +2616,9 @@
      "Qasali Pridemage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Chikarak Nakajima",
@@ -2694,7 +2711,9 @@
      3,
      "bdeb440d-a714-40e8-9038-f651e6ae45fb",
      "Springleaf Drum"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -2721,10 +2740,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Conley Woods",
@@ -2822,7 +2840,9 @@
      4,
      "64bf8929-f5f2-4d50-8667-13b1d007bcfc",
      "Seething Song"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -2859,10 +2879,9 @@
      "Wipe Away"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Craig Wescoe",
@@ -3015,7 +3034,9 @@
      4,
      "02090581-61aa-4348-ad57-451be8ee91c2",
      "Ponder"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -3067,10 +3088,9 @@
      "Reveillark"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Dan Jordan",
@@ -3208,7 +3228,9 @@
      4,
      "c207aaee-0b67-4520-ad02-2c289228be2a",
      "Through the Breach"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "7735eeba-693b-47e2-bd51-414379cf1016",
@@ -3250,10 +3272,9 @@
      "Terastodon"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Dan Peck",
@@ -3446,7 +3467,9 @@
      3,
      "6789a170-f2c5-4fc0-8a45-2b2361e67410",
      "Chord of Calling"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -3508,10 +3531,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Daniel Bragg",
@@ -3644,7 +3666,9 @@
      4,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -3676,10 +3700,9 @@
      "Kitchen Finks"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Dave Shiels",
@@ -3787,7 +3810,9 @@
      4,
      "c207aaee-0b67-4520-ad02-2c289228be2a",
      "Through the Breach"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "2fb7f844-edaf-43ef-9121-318baf9ec9ce",
@@ -3824,10 +3849,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Dave Yetka",
@@ -3925,7 +3949,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "133c99c0-3652-410f-8100-68015a47af9f",
@@ -3957,10 +3983,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Daniel",
@@ -4058,7 +4083,9 @@
      1,
      "ad9b6737-22c4-45cc-976b-32743ed48462",
      "Wipe Away"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -4100,10 +4127,9 @@
      "Slagstorm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Kaliski",
@@ -4241,7 +4267,9 @@
      4,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f953afdf-96f7-4851-994c-1617e8f5e5c9",
@@ -4273,10 +4301,9 @@
      "Ranger of Eos"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Ochoa",
@@ -4414,7 +4441,9 @@
      4,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d9517c5d-66d0-4178-96fb-a8c04f311ad8",
@@ -4461,10 +4490,9 @@
      "Unified Will"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Egor Khodasevich",
@@ -4582,7 +4610,9 @@
      1,
      "efce3575-66ee-412f-af5b-961fd242bbde",
      "Reap and Sow"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "33eefb22-51a6-4630-9bd2-0895997f6f33",
@@ -4619,10 +4649,9 @@
      "Viridian Shaman"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Eric Froehlich",
@@ -4760,7 +4789,9 @@
      4,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d9517c5d-66d0-4178-96fb-a8c04f311ad8",
@@ -4797,10 +4828,9 @@
      "Tectonic Edge"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Fondas Papadatos",
@@ -4898,7 +4928,9 @@
      4,
      "56956afd-db53-4542-816b-490c8b0bbcf7",
      "Serum Visions"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "ef100544-3e6d-4661-a1d1-8b02e58c059c",
@@ -4920,10 +4952,9 @@
      "Silence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gabor Kocsis",
@@ -5016,7 +5047,9 @@
      4,
      "2df3187b-4b91-4de9-9b26-d48a30700cec",
      "Splinter Twin"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "48712d36-5c13-4ded-87a4-68106da4a5cd",
@@ -5043,10 +5076,9 @@
      "Spreading Seas"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gabriel Wilson",
@@ -5179,7 +5211,9 @@
      2,
      "fddac567-c42c-453b-9c82-c3140b374a06",
      "Vedalken Shackles"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "6d194882-ca37-49bb-ac9f-a751c53850a8",
@@ -5211,10 +5245,9 @@
      "Surgical Extraction"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gerald Camangon",
@@ -5322,7 +5355,9 @@
      2,
      "d64b0848-0193-4025-ba62-63ecd8fb9f50",
      "Spell Pierce"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "10403a8c-2534-421e-8809-5fc019623452",
@@ -5354,10 +5389,9 @@
      "Zur's Weirding"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gregory Hatch",
@@ -5460,7 +5494,9 @@
      4,
      "56956afd-db53-4542-816b-490c8b0bbcf7",
      "Serum Visions"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "ef100544-3e6d-4661-a1d1-8b02e58c059c",
@@ -5482,10 +5518,9 @@
      "Silence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "James Rynkiewicz",
@@ -5598,7 +5633,9 @@
      4,
      "2df3187b-4b91-4de9-9b26-d48a30700cec",
      "Splinter Twin"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -5645,10 +5682,9 @@
      "Spellskite"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jeffrey Chan",
@@ -5761,7 +5797,9 @@
      3,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -5793,10 +5831,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jeremy Neeman",
@@ -5894,7 +5931,9 @@
      4,
      "56956afd-db53-4542-816b-490c8b0bbcf7",
      "Serum Visions"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "2068185c-1b50-47d0-aa3f-bf505d199428",
@@ -5921,10 +5960,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jesse Hampton",
@@ -6042,7 +6080,9 @@
      4,
      "c207aaee-0b67-4520-ad02-2c289228be2a",
      "Through the Breach"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "2fb7f844-edaf-43ef-9121-318baf9ec9ce",
@@ -6079,10 +6119,9 @@
      "Seal of Primordium"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jim Davis",
@@ -6205,7 +6244,9 @@
      2,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -6247,10 +6288,9 @@
      "Twisted Image"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "John Stolzmann",
@@ -6358,7 +6398,9 @@
      1,
      "782dcbc4-5a11-42f5-b8d9-4572e36d45b3",
      "Summoner's Pact"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "1065eceb-9150-4ea4-bd6d-acaabda14e00",
@@ -6400,10 +6442,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "John-Paul Kelly",
@@ -6511,7 +6552,9 @@
      4,
      "56956afd-db53-4542-816b-490c8b0bbcf7",
      "Serum Visions"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "2068185c-1b50-47d0-aa3f-bf505d199428",
@@ -6548,10 +6591,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jon Finkel",
@@ -6644,7 +6686,9 @@
      4,
      "05a039ad-1689-4d13-b393-6c1219583b5d",
      "Sleight of Hand"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "6d7be242-a072-40ce-b540-95880506cccd",
@@ -6681,10 +6725,9 @@
      "Shattering Spree"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Josh Utter-Leyton",
@@ -6822,7 +6865,9 @@
      4,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d9517c5d-66d0-4178-96fb-a8c04f311ad8",
@@ -6864,10 +6909,9 @@
      "Unified Will"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Joshua Hakakian",
@@ -6980,7 +7024,9 @@
      4,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "dc4a4996-108a-4aac-850f-2d9f76403446",
@@ -7027,10 +7073,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Julien Parez",
@@ -7123,7 +7168,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -7155,10 +7202,9 @@
      "Whipflare"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ken Yukihiro",
@@ -7256,7 +7302,9 @@
      4,
      "05a039ad-1689-4d13-b393-6c1219583b5d",
      "Sleight of Hand"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -7288,10 +7336,9 @@
      "Krosan Grip"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kevin OBrien",
@@ -7399,7 +7446,9 @@
      2,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -7426,10 +7475,9 @@
      "Twisted Image"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kitt Holland",
@@ -7552,7 +7600,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "d9517c5d-66d0-4178-96fb-a8c04f311ad8",
@@ -7604,10 +7654,9 @@
      "Sword of Body and Mind"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kyle Stoll",
@@ -7705,7 +7754,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "133c99c0-3652-410f-8100-68015a47af9f",
@@ -7737,10 +7788,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ludvig Londos",
@@ -7853,7 +7903,9 @@
      4,
      "ef86f861-1fdf-4be0-9497-8adc064af3de",
      "Spoils of the Vault"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "cf09b0af-3cf1-4486-8f65-8cfd2410314a",
@@ -7875,10 +7927,9 @@
      "Sylvan Scrying"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Luis Scott-Vargas",
@@ -8016,7 +8067,9 @@
      4,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d9517c5d-66d0-4178-96fb-a8c04f311ad8",
@@ -8063,10 +8116,9 @@
      "Unified Will"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lukas Jaklovsky",
@@ -8219,7 +8271,9 @@
      2,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "e820296a-81b0-401f-959c-7aed8abefce1",
@@ -8276,10 +8330,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mark Tung",
@@ -8382,7 +8435,9 @@
      4,
      "c0f69063-9079-4e7a-98dc-c29da8171d33",
      "Violent Outburst"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "1c4f6893-4e83-4756-b324-1de0d06ea2c4",
@@ -8414,10 +8469,9 @@
      "Shriekmaw"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matt McCullough",
@@ -8525,7 +8579,9 @@
      4,
      "2df3187b-4b91-4de9-9b26-d48a30700cec",
      "Splinter Twin"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6d194882-ca37-49bb-ac9f-a751c53850a8",
@@ -8562,10 +8618,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matt Nass",
@@ -8663,7 +8718,9 @@
      4,
      "64bf8929-f5f2-4d50-8667-13b1d007bcfc",
      "Seething Song"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -8700,10 +8757,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matt Sperling",
@@ -8851,7 +8907,9 @@
      3,
      "1890ef1b-38e5-432d-b040-f33cea7814e7",
      "Punishing Fire"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "0e11792b-7fe5-4208-aa0b-e5d09b2b65fe",
@@ -8903,10 +8961,9 @@
      "Thoughts of Ruin"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Max Sjblom",
@@ -9004,7 +9061,9 @@
      4,
      "8a2e53f9-8100-488f-8504-b59e9bd1cc29",
      "Rite of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -9036,10 +9095,9 @@
      "Wipe Away"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Meng Qiu Zhang",
@@ -9167,7 +9225,9 @@
      4,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -9214,10 +9274,9 @@
      "Rule of Law"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Michael Jacob",
@@ -9360,7 +9419,9 @@
      4,
      "c207aaee-0b67-4520-ad02-2c289228be2a",
      "Through the Breach"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "12326d23-1fb5-4084-a23a-d6e2c90ea36c",
@@ -9407,10 +9468,9 @@
      "Terastodon"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nicolas Ponsot",
@@ -9558,7 +9618,9 @@
      1,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "6d194882-ca37-49bb-ac9f-a751c53850a8",
@@ -9605,10 +9667,9 @@
      "Voidslime"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nikola Vavra",
@@ -9711,7 +9772,9 @@
      2,
      "67c4b1d5-757c-46cf-8bb1-9889d9ed1a1f",
      "Slaughter Pact"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "6d194882-ca37-49bb-ac9f-a751c53850a8",
@@ -9753,10 +9816,9 @@
      "Wipe Away"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Oleksandr Onosov",
@@ -9854,7 +9916,9 @@
      4,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -9881,10 +9945,9 @@
      "Spellskite"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Olle Rade",
@@ -9997,7 +10060,9 @@
      4,
      "ef86f861-1fdf-4be0-9497-8adc064af3de",
      "Spoils of the Vault"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "cf09b0af-3cf1-4486-8f65-8cfd2410314a",
@@ -10019,10 +10084,9 @@
      "Sylvan Scrying"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Owen Turtenwald",
@@ -10160,7 +10224,9 @@
      4,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d9517c5d-66d0-4178-96fb-a8c04f311ad8",
@@ -10207,10 +10273,9 @@
      "Unified Will"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Pascal Maynard",
@@ -10323,7 +10388,9 @@
      4,
      "2df3187b-4b91-4de9-9b26-d48a30700cec",
      "Splinter Twin"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -10360,10 +10427,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Pat Cox",
@@ -10486,7 +10552,9 @@
      4,
      "c82eda61-d195-49c9-8ff0-a78dfa650689",
      "Tribal Flames"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "d9517c5d-66d0-4178-96fb-a8c04f311ad8",
@@ -10538,10 +10606,9 @@
      "Sword of Body and Mind"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Paul Rietzl",
@@ -10659,7 +10726,9 @@
      4,
      "2df3187b-4b91-4de9-9b26-d48a30700cec",
      "Splinter Twin"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -10716,10 +10785,9 @@
      "Teferi, Mage of Zhalfir"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Pawel Pedrakowski",
@@ -10862,7 +10930,9 @@
      4,
      "6789a170-f2c5-4fc0-8a45-2b2361e67410",
      "Chord of Calling"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d9517c5d-66d0-4178-96fb-a8c04f311ad8",
@@ -10914,10 +10984,9 @@
      "Withered Wretch"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Raul Porojan",
@@ -11015,7 +11084,9 @@
      4,
      "ef86f861-1fdf-4be0-9497-8adc064af3de",
      "Spoils of the Vault"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
@@ -11037,10 +11108,9 @@
      "Spellskite"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ricky Sidher",
@@ -11153,7 +11223,9 @@
      4,
      "c235015e-a7a9-4f8d-bf4a-cf68b3847f83",
      "Scapeshift"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7735eeba-693b-47e2-bd51-414379cf1016",
@@ -11185,10 +11257,9 @@
      "Trinisphere"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Robert Anderson",
@@ -11296,7 +11367,9 @@
      4,
      "2df3187b-4b91-4de9-9b26-d48a30700cec",
      "Splinter Twin"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -11333,10 +11406,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Robert van Medevoort",
@@ -11444,7 +11516,9 @@
      2,
      "5b2460a5-6ae5-4cad-ba94-1a9e98e6e4c0",
      "Snow-Covered Island"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -11491,10 +11565,9 @@
      "Splinter Twin"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ronnie Ritner",
@@ -11622,7 +11695,9 @@
      3,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "6d194882-ca37-49bb-ac9f-a751c53850a8",
@@ -11669,10 +11744,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Roy Oever",
@@ -11800,7 +11874,9 @@
      3,
      "c207aaee-0b67-4520-ad02-2c289228be2a",
      "Through the Breach"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "7735eeba-693b-47e2-bd51-414379cf1016",
@@ -11832,10 +11908,9 @@
      "Seal of Primordium"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Samuel Black",
@@ -11938,7 +12013,9 @@
      1,
      "782dcbc4-5a11-42f5-b8d9-4572e36d45b3",
      "Summoner's Pact"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "1065eceb-9150-4ea4-bd6d-acaabda14e00",
@@ -11980,10 +12057,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Samuele Estratti",
@@ -12096,7 +12172,9 @@
      4,
      "2df3187b-4b91-4de9-9b26-d48a30700cec",
      "Splinter Twin"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -12138,10 +12216,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sasaka Thornsen",
@@ -12269,7 +12346,9 @@
      1,
      "2ccdc60a-49a9-44b9-a7af-0ebf18b26785",
      "Sword of Fire and Ice"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "66ca8a60-e028-4a5f-8177-860b888cb9d1",
@@ -12301,10 +12380,9 @@
      "Relic of Progenitus"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sebastian Thaler",
@@ -12407,7 +12485,9 @@
      1,
      "cce9bbff-82dc-4b2f-addd-d6715588de20",
      "Thoughtcast"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -12434,10 +12514,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shouta Yasookay",
@@ -12545,7 +12624,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d9517c5d-66d0-4178-96fb-a8c04f311ad8",
@@ -12577,10 +12658,9 @@
      "Sower of Temptation"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shuuhei Nakamura",
@@ -12723,7 +12803,9 @@
      4,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d9517c5d-66d0-4178-96fb-a8c04f311ad8",
@@ -12765,10 +12847,9 @@
      "Unified Will"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Steven Pinkham",
@@ -12906,7 +12987,9 @@
      4,
      "1890ef1b-38e5-432d-b040-f33cea7814e7",
      "Punishing Fire"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "04b7362d-0490-4cb0-b5d7-2a7732f659ce",
@@ -12938,10 +13021,9 @@
      "Pithing Needle"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sveinung Bjrnerud",
@@ -13059,7 +13141,9 @@
      3,
      "939e6f71-185e-41f2-9d54-72cce06f1dce",
      "Thirst for Knowledge"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "bbf9fd47-10e1-4749-b06f-4fe72200afc7",
@@ -13096,10 +13180,9 @@
      "Spell Snare"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Teddy Tang",
@@ -13222,7 +13305,9 @@
      4,
      "1890ef1b-38e5-432d-b040-f33cea7814e7",
      "Punishing Fire"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "04b7362d-0490-4cb0-b5d7-2a7732f659ce",
@@ -13254,10 +13339,9 @@
      "Qasali Pridemage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Thomas Dixon",
@@ -13355,7 +13439,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -13382,10 +13468,9 @@
      "Sudden Death"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Thomas Holzinger",
@@ -13518,7 +13603,9 @@
      1,
      "2ccdc60a-49a9-44b9-a7af-0ebf18b26785",
      "Sword of Fire and Ice"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -13570,10 +13657,9 @@
      "Sword of Light and Shadow"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Timothe Simonot",
@@ -13696,7 +13782,9 @@
      2,
      "782dcbc4-5a11-42f5-b8d9-4572e36d45b3",
      "Summoner's Pact"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "70bb275b-3458-4690-a50f-b231fbf0bccb",
@@ -13758,10 +13846,9 @@
      "Wren's Run Packmaster"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tomoyuki Honnami",
@@ -13869,7 +13956,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "33528049-6ef7-4ace-89e1-b83993492193",
@@ -13906,10 +13995,9 @@
      "Night of Souls' Betrayal"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tore Hedback",
@@ -14017,7 +14105,9 @@
      4,
      "ef86f861-1fdf-4be0-9497-8adc064af3de",
      "Spoils of the Vault"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "cf09b0af-3cf1-4486-8f65-8cfd2410314a",
@@ -14039,10 +14129,9 @@
      "Sylvan Scrying"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tzu Ching Kuo",
@@ -14130,7 +14219,9 @@
      4,
      "bdeb440d-a714-40e8-9038-f651e6ae45fb",
      "Springleaf Drum"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
@@ -14162,10 +14253,9 @@
      "Torpor Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Vincent Lemoine",
@@ -14283,7 +14373,9 @@
      4,
      "c207aaee-0b67-4520-ad02-2c289228be2a",
      "Through the Breach"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "7735eeba-693b-47e2-bd51-414379cf1016",
@@ -14335,10 +14427,9 @@
      "Spellskite"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yuuya Watanabe",
@@ -14436,7 +14527,9 @@
      4,
      "05a039ad-1689-4d13-b393-6c1219583b5d",
      "Sleight of Hand"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -14468,10 +14561,9 @@
      "Mindbreak Trap"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110930034409/http://www.wizards.com:80/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   }
  ],
  "unresolved": [],

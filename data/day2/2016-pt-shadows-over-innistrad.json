@@ -2,6 +2,7 @@
  "event_id": "2016-pt-shadows-over-innistrad",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20160427053447/http://magic.wizards.com:80/en/events/coverage/ptsoi/18-20-point-standard-decklists-2016-04-24",
   "articles": [
    "https://web.archive.org/web/20160427053447/http://magic.wizards.com:80/en/events/coverage/ptsoi/18-20-point-standard-decklists-2016-04-24",
@@ -15,8 +16,7 @@
   "day2_players": null,
   "rule": "18+ points in Standard rounds",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

@@ -2,6 +2,7 @@
  "event_id": "2015-pt-dragons-of-tarkir",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20210503160820/https://magic.wizards.com/en/events/coverage/ptdtk/18-20-point-standard-decklists-2015-04-12",
   "articles": [
    "https://web.archive.org/web/20210503160820/https://magic.wizards.com/en/events/coverage/ptdtk/18-20-point-standard-decklists-2015-04-12",
@@ -15,8 +16,7 @@
   "day2_players": null,
   "rule": "18+ points in Standard rounds",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

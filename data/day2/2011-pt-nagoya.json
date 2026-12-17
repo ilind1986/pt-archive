@@ -2,6 +2,7 @@
  "event_id": "2011-pt-nagoya",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
   "articles": [
    "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks"
@@ -13,8 +14,7 @@
   "day2_players": null,
   "rule": "18+ points in the 10 Block Constructed rounds",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {
@@ -88,7 +88,9 @@
      2,
      "c57907d1-c5a1-45c7-80a8-38fedf86dd19",
      "Volt Charge"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f1c26b25-371e-4fbf-a43d-7fd59a364d3a",
@@ -130,10 +132,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Akinao Takao",
@@ -211,7 +212,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "231f8edb-4ea1-44be-8794-b76a31462dfc",
@@ -243,10 +246,9 @@
      "Shrine of Loyal Legions"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Bo Li",
@@ -324,7 +326,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -351,10 +355,9 @@
      "Revoke Existence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Chan Jeffrey",
@@ -447,7 +450,9 @@
      2,
      "bda496f9-5362-46f2-ad4f-cd96410c3c61",
      "Volition Reins"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -494,10 +499,9 @@
      "Venser, the Sojourner"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Craig Wescoe",
@@ -585,7 +589,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -622,10 +628,9 @@
      "Revoke Existence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Dalibor Tunka",
@@ -693,7 +698,9 @@
      4,
      "6a555c10-4dc2-455d-87b4-c7fdbf3d29a6",
      "Virulent Wound"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "8253fcac-0c07-41e8-afa4-34021f9ef6f4",
@@ -720,10 +727,9 @@
      "Ratchet Bomb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Daniel Grafensteiner",
@@ -801,7 +807,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ed73de2b-d7f4-48d9-9be2-aa9d111b7aa7",
@@ -843,10 +851,9 @@
      "Sword of Body and Mind"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Sharfman",
@@ -919,7 +926,9 @@
      4,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -956,10 +965,9 @@
      "White Sun's Zenith"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Eli Gammaitomi",
@@ -1037,7 +1045,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -1069,10 +1079,9 @@
      "Revoke Existence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Elie Pichon",
@@ -1150,7 +1159,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "231f8edb-4ea1-44be-8794-b76a31462dfc",
@@ -1182,10 +1193,9 @@
      "Shrine of Loyal Legions"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Eugenio Nesi",
@@ -1258,7 +1268,9 @@
      4,
      "6dd5782d-2d1a-4d6b-8381-e15d0d5be24f",
      "Stoic Rebuttal"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "9d8fe3f8-5027-4f9e-999e-e277caa96478",
@@ -1290,10 +1302,9 @@
      "Sangromancer"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Fabian Thiele",
@@ -1356,7 +1367,9 @@
      4,
      "c57907d1-c5a1-45c7-80a8-38fedf86dd19",
      "Volt Charge"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -1383,10 +1396,9 @@
      "Vulshok Refugee"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Francesco Cipolleschi",
@@ -1469,7 +1481,9 @@
      2,
      "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
      "Slagstorm"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "038c0165-32b6-4e81-8180-604b49905207",
@@ -1511,10 +1525,9 @@
      "Slagstorm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gabe Carleton-Barnes",
@@ -1647,7 +1660,9 @@
      3,
      "0d96b60b-a060-48ee-bb83-93f1c4a10669",
      "Green Sun's Zenith"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "038c0165-32b6-4e81-8180-604b49905207",
@@ -1704,10 +1719,9 @@
      "Thrun, the Last Troll"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gaudenis Vidugiris",
@@ -1775,7 +1789,9 @@
      4,
      "6a555c10-4dc2-455d-87b4-c7fdbf3d29a6",
      "Virulent Wound"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "2f092562-9e17-43cd-aeb8-d0567f99363e",
@@ -1802,10 +1818,9 @@
      "Phyrexian Vatmother"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Greg Hatch",
@@ -1903,7 +1918,9 @@
      4,
      "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
      "Slagstorm"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "bdec14d1-1b38-4223-869e-a0ffc76b2b0c",
@@ -1925,10 +1942,9 @@
      "Sphere of the Suns"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Grzegorz Kowalski",
@@ -2006,7 +2022,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "be2ae8dc-afae-4bcf-8a97-08a2764d1148",
@@ -2038,10 +2056,9 @@
      "Tumble Magnet"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Hao-Shan Huang",
@@ -2129,7 +2146,9 @@
      4,
      "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
      "Slagstorm"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f1c26b25-371e-4fbf-a43d-7fd59a364d3a",
@@ -2171,10 +2190,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ho Shuen Chan",
@@ -2252,7 +2270,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "194166ad-0179-42a3-86b9-ba7f322ec576",
@@ -2294,10 +2314,9 @@
      "Revoke Existence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ivan Floch",
@@ -2370,7 +2389,9 @@
      2,
      "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
      "Slagstorm"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -2402,10 +2423,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jan Van Nieuwenhove",
@@ -2488,7 +2508,9 @@
      2,
      "ea4a9299-c2b3-4092-89dd-28142b203d60",
      "White Sun's Zenith"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -2545,10 +2567,9 @@
      "White Sun's Zenith"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jay Lee",
@@ -2621,7 +2642,9 @@
      4,
      "c57907d1-c5a1-45c7-80a8-38fedf86dd19",
      "Volt Charge"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d12e5ce0-5705-4c35-9a93-b883db52c80c",
@@ -2658,10 +2681,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jeremy Neeman",
@@ -2739,7 +2761,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -2776,10 +2800,9 @@
      "Remember the Fallen"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Joel Larsson",
@@ -2882,7 +2905,9 @@
      2,
      "0481adcd-b66d-432e-80ba-3a4718bb3a7d",
      "Tumble Magnet"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "038c0165-32b6-4e81-8180-604b49905207",
@@ -2924,10 +2949,9 @@
      "Shrine of Limitless Power"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jonaas Kostler",
@@ -3020,7 +3044,9 @@
      2,
      "6dd5782d-2d1a-4d6b-8381-e15d0d5be24f",
      "Stoic Rebuttal"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "c645fab4-51ac-440c-b112-57777c8f4676",
@@ -3077,10 +3103,9 @@
      "Viridian Corrupter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Josh Utter-Leyton",
@@ -3153,7 +3178,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "194166ad-0179-42a3-86b9-ba7f322ec576",
@@ -3190,10 +3217,9 @@
      "Revoke Existence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kai Fiedler",
@@ -3271,7 +3297,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ed73de2b-d7f4-48d9-9be2-aa9d111b7aa7",
@@ -3308,10 +3336,9 @@
      "Revoke Existence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kazuki Kimura",
@@ -3379,7 +3406,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -3416,10 +3445,9 @@
      "True Conviction"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kazuya Mitamura",
@@ -3487,7 +3515,9 @@
      2,
      "82e61db8-4625-488f-8a5f-66ace9bbf34a",
      "Red Sun's Zenith"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "d12e5ce0-5705-4c35-9a93-b883db52c80c",
@@ -3519,10 +3549,9 @@
      "Slagstorm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kenny Oberg",
@@ -3620,7 +3649,9 @@
      1,
      "02f062f5-8012-4440-ac12-49fc49822106",
      "Spine of Ish Sah"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -3652,10 +3683,9 @@
      "Stoic Rebuttal"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kensuke Satou",
@@ -3728,7 +3758,9 @@
      4,
      "4429a30e-17f1-4bcc-92f0-55ab1315adff",
      "Panic Spellbomb"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -3765,10 +3797,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kentaro Ino",
@@ -3856,7 +3887,9 @@
      3,
      "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
      "Slagstorm"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "b13b40f1-1b1f-40e8-989b-ef24dc05007a",
@@ -3898,10 +3931,9 @@
      "Slagstorm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kouei Ito",
@@ -3984,7 +4016,9 @@
      3,
      "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
      "Slagstorm"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "2f092562-9e17-43cd-aeb8-d0567f99363e",
@@ -4016,10 +4050,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Leon Star",
@@ -4117,7 +4150,9 @@
      4,
      "8ab7358e-a0f5-4220-8769-25177237bcdf",
      "Tezzeret, Agent of Bolas"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "311a449d-dc74-46e6-9a47-6a597931f736",
@@ -4159,10 +4194,9 @@
      "Sunblast Angel"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Logan Nettles",
@@ -4235,7 +4269,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -4267,10 +4303,9 @@
      "Revoke Existence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lucas Florent",
@@ -4383,7 +4418,9 @@
      1,
      "bda496f9-5362-46f2-ad4f-cd96410c3c61",
      "Volition Reins"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "038c0165-32b6-4e81-8180-604b49905207",
@@ -4450,10 +4487,9 @@
      "Volition Reins"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Luis Scott-Vargas",
@@ -4526,7 +4562,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ed73de2b-d7f4-48d9-9be2-aa9d111b7aa7",
@@ -4563,10 +4601,9 @@
      "Revoke Existence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lukas Jaklovsky",
@@ -4664,7 +4701,9 @@
      3,
      "0481adcd-b66d-432e-80ba-3a4718bb3a7d",
      "Tumble Magnet"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "038c0165-32b6-4e81-8180-604b49905207",
@@ -4701,10 +4740,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Makihito Mihara",
@@ -4792,7 +4830,9 @@
      2,
      "a8bf8ff8-d924-4fd2-b5ed-05b38f55325a",
      "Venser, the Sojourner"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d12e5ce0-5705-4c35-9a93-b883db52c80c",
@@ -4829,10 +4869,9 @@
      "Volition Reins"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Manuel Godineau",
@@ -4930,7 +4969,9 @@
      2,
      "0481adcd-b66d-432e-80ba-3a4718bb3a7d",
      "Tumble Magnet"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "038c0165-32b6-4e81-8180-604b49905207",
@@ -4992,10 +5033,9 @@
      "Volition Reins"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Martin Juza",
@@ -5068,7 +5108,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ed73de2b-d7f4-48d9-9be2-aa9d111b7aa7",
@@ -5105,10 +5147,9 @@
      "Revoke Existence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mat Marr",
@@ -5206,7 +5247,9 @@
      4,
      "6dd5782d-2d1a-4d6b-8381-e15d0d5be24f",
      "Stoic Rebuttal"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "d12e5ce0-5705-4c35-9a93-b883db52c80c",
@@ -5248,10 +5291,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matthew Nass",
@@ -5324,7 +5366,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "194166ad-0179-42a3-86b9-ba7f322ec576",
@@ -5361,10 +5405,9 @@
      "Revoke Existence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matthias Hunt",
@@ -5462,7 +5505,9 @@
      2,
      "6a555c10-4dc2-455d-87b4-c7fdbf3d29a6",
      "Virulent Wound"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d12e5ce0-5705-4c35-9a93-b883db52c80c",
@@ -5504,10 +5549,9 @@
      "Volition Reins"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Orrin Beasley",
@@ -5580,7 +5624,9 @@
      4,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -5617,10 +5663,9 @@
      "White Sun's Zenith"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Owen Turtenwald",
@@ -5693,7 +5738,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ed73de2b-d7f4-48d9-9be2-aa9d111b7aa7",
@@ -5730,10 +5777,9 @@
      "Revoke Existence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Pat Cox",
@@ -5806,7 +5852,9 @@
      4,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -5843,10 +5891,9 @@
      "White Sun's Zenith"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -5919,7 +5966,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ed73de2b-d7f4-48d9-9be2-aa9d111b7aa7",
@@ -5956,10 +6005,9 @@
      "Revoke Existence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Pierre Dagen",
@@ -6037,7 +6085,9 @@
      2,
      "c57907d1-c5a1-45c7-80a8-38fedf86dd19",
      "Volt Charge"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d12e5ce0-5705-4c35-9a93-b883db52c80c",
@@ -6089,10 +6139,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Raphael Levy",
@@ -6175,7 +6224,9 @@
      4,
      "7c709413-dacf-48af-8ac9-8f61b2699bf1",
      "Sphere of the Suns"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d12e5ce0-5705-4c35-9a93-b883db52c80c",
@@ -6232,10 +6283,9 @@
      "Thopter Assembly"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Robert Dougherty",
@@ -6308,7 +6358,9 @@
      4,
      "e69b8388-1311-427f-9300-42badd5338ff",
      "Sylvok Lifestaff"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "231f8edb-4ea1-44be-8794-b76a31462dfc",
@@ -6355,10 +6407,9 @@
      "Sword of War and Peace"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Robert Jurkovic",
@@ -6456,7 +6507,9 @@
      3,
      "0481adcd-b66d-432e-80ba-3a4718bb3a7d",
      "Tumble Magnet"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "038c0165-32b6-4e81-8180-604b49905207",
@@ -6493,10 +6546,9 @@
      "Volition Reins"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Robert Rovny",
@@ -6574,7 +6626,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -6611,10 +6665,9 @@
      "Revoke Existence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Roy Van der Oever",
@@ -6707,7 +6760,9 @@
      4,
      "8ab7358e-a0f5-4220-8769-25177237bcdf",
      "Tezzeret, Agent of Bolas"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "231f8edb-4ea1-44be-8794-b76a31462dfc",
@@ -6754,10 +6809,9 @@
      "White Sun's Zenith"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ryan Overturf",
@@ -6855,7 +6909,9 @@
      2,
      "6a555c10-4dc2-455d-87b4-c7fdbf3d29a6",
      "Virulent Wound"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d12e5ce0-5705-4c35-9a93-b883db52c80c",
@@ -6897,10 +6953,9 @@
      "Volition Reins"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ryan Reynolds",
@@ -6983,7 +7038,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "454a8902-8120-4373-96ee-bbf352b04e8d",
@@ -7010,10 +7067,9 @@
      "Shrine of Loyal Legions"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ryo Tasaki",
@@ -7136,7 +7192,9 @@
      3,
      "289e1a7c-b301-4395-baf8-e9a1c6d38aab",
      "Revoke Existence"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "311a449d-dc74-46e6-9a47-6a597931f736",
@@ -7178,10 +7236,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ryou Shiraishi",
@@ -7254,7 +7311,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -7281,10 +7340,9 @@
      "Revoke Existence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sami Tuomi",
@@ -7362,7 +7420,9 @@
      4,
      "0e71fc56-0332-4e5e-8658-9257cc0d8a1d",
      "Steel Sabotage"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "038c0165-32b6-4e81-8180-604b49905207",
@@ -7394,10 +7454,9 @@
      "Shrine of Limitless Power"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shou Yoshimori",
@@ -7480,7 +7539,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -7507,10 +7568,9 @@
      "Revoke Existence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shouta Yasooka",
@@ -7623,7 +7683,9 @@
      4,
      "8ab7358e-a0f5-4220-8769-25177237bcdf",
      "Tezzeret, Agent of Bolas"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "7735eeba-693b-47e2-bd51-414379cf1016",
@@ -7675,10 +7737,9 @@
      "Thrun, the Last Troll"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Stefan Stradner",
@@ -7781,7 +7842,9 @@
      4,
      "8ab7358e-a0f5-4220-8769-25177237bcdf",
      "Tezzeret, Agent of Bolas"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "311a449d-dc74-46e6-9a47-6a597931f736",
@@ -7818,10 +7881,9 @@
      "Volition Reins"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sveinung Bjrnerud",
@@ -7894,7 +7956,9 @@
      4,
      "6dd5782d-2d1a-4d6b-8381-e15d0d5be24f",
      "Stoic Rebuttal"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7735eeba-693b-47e2-bd51-414379cf1016",
@@ -7926,10 +7990,9 @@
      "Volition Reins"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Takeshi Takagi",
@@ -8017,7 +8080,9 @@
      4,
      "6dd5782d-2d1a-4d6b-8381-e15d0d5be24f",
      "Stoic Rebuttal"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "038c0165-32b6-4e81-8180-604b49905207",
@@ -8064,10 +8129,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Till Riffert",
@@ -8145,7 +8209,9 @@
      4,
      "e220138c-5fc6-487d-9fa9-f21b2fb1f12c",
      "Tempered Steel"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ed73de2b-d7f4-48d9-9be2-aa9d111b7aa7",
@@ -8182,10 +8248,9 @@
      "Revoke Existence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tobias Grafensteiner",
@@ -8273,7 +8338,9 @@
      2,
      "a96d0065-b8c1-4843-8752-dce60bf83545",
      "Slice in Twain"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "9d7624ea-ffff-470b-928b-bbac66ddbd1c",
@@ -8310,10 +8377,9 @@
      "Wurmcoil Engine"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tom Keren",
@@ -8411,7 +8477,9 @@
      2,
      "0481adcd-b66d-432e-80ba-3a4718bb3a7d",
      "Tumble Magnet"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "038c0165-32b6-4e81-8180-604b49905207",
@@ -8473,10 +8541,9 @@
      "Volition Reins"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Toshiyuki Kadooka",
@@ -8549,7 +8616,9 @@
      4,
      "4429a30e-17f1-4bcc-92f0-55ab1315adff",
      "Panic Spellbomb"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -8586,10 +8655,9 @@
      "Slagstorm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tsuyoshi Fujita",
@@ -8702,7 +8770,9 @@
      4,
      "8ab7358e-a0f5-4220-8769-25177237bcdf",
      "Tezzeret, Agent of Bolas"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "7735eeba-693b-47e2-bd51-414379cf1016",
@@ -8754,10 +8824,9 @@
      "Thrun, the Last Troll"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "William Postlethwait",
@@ -8830,7 +8899,9 @@
      4,
      "b10ad415-0aae-4d70-82e6-a4055a40cbe4",
      "Sword of War and Peace"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -8867,10 +8938,9 @@
      "White Sun's Zenith"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yoel Izsak",
@@ -8938,7 +9008,9 @@
      4,
      "c57907d1-c5a1-45c7-80a8-38fedf86dd19",
      "Volt Charge"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -8960,10 +9032,9 @@
      "Oxidda Scrapmelter"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yong Han Choo",
@@ -9066,7 +9137,9 @@
      4,
      "6dd5782d-2d1a-4d6b-8381-e15d0d5be24f",
      "Stoic Rebuttal"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "613a41b8-0b4f-4995-bf1e-ca41f96e6438",
@@ -9113,10 +9186,9 @@
      "White Sun's Zenith"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yoshihiko Ikawa",
@@ -9189,7 +9261,9 @@
      4,
      "4429a30e-17f1-4bcc-92f0-55ab1315adff",
      "Panic Spellbomb"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "fd74f8eb-0253-42dd-8277-186d4934da38",
@@ -9226,10 +9300,9 @@
      "Slagstorm"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Zach Krizan",
@@ -9312,7 +9385,9 @@
      3,
      "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
      "Slagstorm"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "d14a8d90-13c0-4eb0-ab7b-86edb2c7fb96",
@@ -9354,10 +9429,9 @@
      "Urabrask the Hidden"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20110616093507/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/topblockdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   }
  ],
  "unresolved": [],

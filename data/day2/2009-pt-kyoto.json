@@ -2,6 +2,7 @@
  "event_id": "2009-pt-kyoto",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
   "articles": [
    "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
@@ -14,8 +15,7 @@
   "day2_players": null,
   "rule": "15+ points in the 8 Standard rounds; Day 2 Japanese players (published separately)",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {
@@ -119,7 +119,9 @@
      4,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "70bb275b-3458-4690-a50f-b231fbf0bccb",
@@ -156,10 +158,9 @@
      "Volcanic Fallout"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Aaron Nicastri",
@@ -242,7 +243,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "70bb275b-3458-4690-a50f-b231fbf0bccb",
@@ -269,10 +272,9 @@
      "Unmake"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Adam Koska",
@@ -370,7 +372,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "5eff8a06-e0d6-435a-a7c0-db9f9d98636a",
@@ -402,10 +406,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Adi Bodner",
@@ -503,7 +506,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "70bb275b-3458-4690-a50f-b231fbf0bccb",
@@ -530,10 +535,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Akimasa Yamamoto",
@@ -631,7 +635,9 @@
      2,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "5eff8a06-e0d6-435a-a7c0-db9f9d98636a",
@@ -668,10 +674,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Andrew Vargas",
@@ -804,7 +809,9 @@
      3,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -851,10 +858,9 @@
      "Volcanic Fallout"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Antoine Ruel",
@@ -972,7 +978,9 @@
      4,
      "bd6ce147-c991-40ac-b276-65b630fad8b6",
      "Volcanic Fallout"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -1009,10 +1017,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Antti Malin",
@@ -1120,7 +1127,9 @@
      1,
      "bd6ce147-c991-40ac-b276-65b630fad8b6",
      "Volcanic Fallout"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f953afdf-96f7-4851-994c-1617e8f5e5c9",
@@ -1157,10 +1166,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ari Lax",
@@ -1253,7 +1261,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "d6850616-7db5-4141-9ab0-ae8d1f08114f",
@@ -1285,10 +1295,9 @@
      "Sower of Temptation"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Arnost Zidek",
@@ -1386,7 +1395,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "dfb5f660-fd8b-4b7b-934c-6a71cd182f15",
@@ -1418,10 +1429,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Arved Bartuska",
@@ -1519,7 +1529,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "5eff8a06-e0d6-435a-a7c0-db9f9d98636a",
@@ -1551,10 +1563,9 @@
      "Volcanic Fallout"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ben Lundquist",
@@ -1652,7 +1663,9 @@
      3,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "eaf98e03-729b-4145-b2af-c910c415c15d",
@@ -1694,10 +1707,9 @@
      "Sower of Temptation"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Bram Snepvangers",
@@ -1800,7 +1812,9 @@
      2,
      "bd6ce147-c991-40ac-b276-65b630fad8b6",
      "Volcanic Fallout"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -1837,10 +1851,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brandon Scheel",
@@ -1958,7 +1971,9 @@
      3,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "eaf98e03-729b-4145-b2af-c910c415c15d",
@@ -1995,10 +2010,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brian Kowal",
@@ -2091,7 +2105,9 @@
      3,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "5eff8a06-e0d6-435a-a7c0-db9f9d98636a",
@@ -2123,10 +2139,9 @@
      "Reveillark"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brian Robinson",
@@ -2249,7 +2264,9 @@
      2,
      "d683d985-9888-4d21-8b5f-69e69ce4a03b",
      "Path to Exile"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "9fb80575-9c8e-4745-9a8f-d48cdcbbb868",
@@ -2281,10 +2298,9 @@
      "Terror"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Carlos Martinez",
@@ -2382,7 +2398,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "dfb5f660-fd8b-4b7b-934c-6a71cd182f15",
@@ -2414,10 +2432,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Cedric Phillips",
@@ -2500,7 +2517,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "5eff8a06-e0d6-435a-a7c0-db9f9d98636a",
@@ -2527,10 +2546,9 @@
      "Reveillark"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Chijimi Kenichi",
@@ -2747,7 +2765,9 @@
      4,
      "bd6ce147-c991-40ac-b276-65b630fad8b6",
      "Volcanic Fallout"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "09cc8709-fe10-472a-b05c-e89f3523018d",
@@ -2774,10 +2794,9 @@
      "Wall of Reverence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Daisuke Murata",
@@ -2875,7 +2894,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "eab0d8b9-c66f-402f-b259-f46f15cefd78",
@@ -2907,10 +2928,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Daniel Sanchez",
@@ -3048,7 +3068,9 @@
      3,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -3090,10 +3112,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "David Reitbauer",
@@ -3191,7 +3212,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "dfb5f660-fd8b-4b7b-934c-6a71cd182f15",
@@ -3228,10 +3251,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Denis Sinner",
@@ -3329,7 +3351,9 @@
      3,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -3376,10 +3400,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Emanuelle Giusti",
@@ -3472,7 +3495,9 @@
      2,
      "c551ba63-2a74-439d-8996-d566e2efbd5f",
      "Unmake"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "dfb5f660-fd8b-4b7b-934c-6a71cd182f15",
@@ -3514,10 +3539,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Fabien Deamzeau",
@@ -3630,7 +3654,9 @@
      3,
      "bd6ce147-c991-40ac-b276-65b630fad8b6",
      "Volcanic Fallout"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "5eff8a06-e0d6-435a-a7c0-db9f9d98636a",
@@ -3672,10 +3698,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Frank Karsten",
@@ -3788,7 +3813,9 @@
      3,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "27b047e3-0d41-45e2-98e9-9391d7923a1e",
@@ -3855,10 +3882,9 @@
      "Vendilion Clique"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Fujimoto Taichi",
@@ -4110,7 +4136,9 @@
      4,
      "bd6ce147-c991-40ac-b276-65b630fad8b6",
      "Volcanic Fallout"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -4152,10 +4180,9 @@
      "Wydwen, the Biting Gale"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gael Bailly-Maitre",
@@ -4258,7 +4285,9 @@
      3,
      "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7",
      "Oblivion Ring"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "70bb275b-3458-4690-a50f-b231fbf0bccb",
@@ -4290,10 +4319,9 @@
      "Wall of Reverence"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gerard Fabiano",
@@ -4431,7 +4459,9 @@
      3,
      "bd6ce147-c991-40ac-b276-65b630fad8b6",
      "Volcanic Fallout"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -4473,10 +4503,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Habing Hu",
@@ -4579,7 +4608,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "dfb5f660-fd8b-4b7b-934c-6a71cd182f15",
@@ -4611,10 +4642,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Hajime Nakamura",
@@ -4692,7 +4722,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "70bb275b-3458-4690-a50f-b231fbf0bccb",
@@ -4724,10 +4756,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "partial"
   },
   {
    "player": "Hannes Kerem",
@@ -4820,7 +4851,9 @@
      3,
      "b81f041d-98db-4408-9472-c483e4a502bc",
      "Terror"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "70bb275b-3458-4690-a50f-b231fbf0bccb",
@@ -4842,10 +4875,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Hirabayashi Kazuya",
@@ -5072,7 +5104,9 @@
      4,
      "f07b821c-bbc1-4def-b009-6c03689478d0",
      "Tarfire"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "a6496440-dc0c-4d9b-bf37-f537b6f0187b",
@@ -5094,10 +5128,9 @@
      "Volcanic Fallout"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Honnami Tomoyuki",
@@ -5458,7 +5491,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "70bb275b-3458-4690-a50f-b231fbf0bccb",
@@ -5485,10 +5520,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ikeshita Tooru",
@@ -6256,7 +6290,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "5eff8a06-e0d6-435a-a7c0-db9f9d98636a",
@@ -6288,10 +6324,9 @@
      "Stillmoon Cavalier"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jens Erickson",
@@ -6394,7 +6429,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "5eff8a06-e0d6-435a-a7c0-db9f9d98636a",
@@ -6436,10 +6473,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Joffrey Patriarca",
@@ -6532,7 +6568,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "dfb5f660-fd8b-4b7b-934c-6a71cd182f15",
@@ -6569,10 +6607,9 @@
      "Unmake"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Johan Verhulst",
@@ -6705,7 +6742,9 @@
      3,
      "c551ba63-2a74-439d-8996-d566e2efbd5f",
      "Unmake"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -6742,10 +6781,9 @@
      "Volcanic Fallout"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jose Manuel Cabezas Munoz",
@@ -6843,7 +6881,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "5eff8a06-e0d6-435a-a7c0-db9f9d98636a",
@@ -6880,10 +6920,9 @@
      "Stillmoon Cavalier"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Joshua Ravitz",
@@ -6971,7 +7010,9 @@
      3,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "377c217b-ddad-4e1a-9122-f347113d3dfa",
@@ -7018,10 +7059,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Julian de los Santos",
@@ -7124,7 +7164,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f953afdf-96f7-4851-994c-1617e8f5e5c9",
@@ -7156,10 +7198,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Julio Bernabe",
@@ -7297,7 +7338,9 @@
      3,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f953afdf-96f7-4851-994c-1617e8f5e5c9",
@@ -7339,10 +7382,9 @@
      "Vexing Shusher"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Junya Iyanaga",
@@ -7440,7 +7482,9 @@
      3,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "eaf98e03-729b-4145-b2af-c910c415c15d",
@@ -7477,10 +7521,9 @@
      "Shriekmaw"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kai Tsubasa",
@@ -7687,7 +7730,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "dfb5f660-fd8b-4b7b-934c-6a71cd182f15",
@@ -7714,10 +7759,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kashiwa Tatsuya",
@@ -7959,7 +8003,9 @@
      2,
      "b13c0f76-fbda-4911-9442-c3d7e97f1aac",
      "Remove Soul"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -7986,10 +8032,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kishimoto Yuuichi",
@@ -8861,7 +8906,9 @@
      3,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f953afdf-96f7-4851-994c-1617e8f5e5c9",
@@ -8898,10 +8945,9 @@
      "Volcanic Fallout"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lee Shi Tian",
@@ -8994,7 +9040,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "dfb5f660-fd8b-4b7b-934c-6a71cd182f15",
@@ -9026,10 +9074,9 @@
      "Stillmoon Cavalier"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Luca Bruno",
@@ -9112,7 +9159,9 @@
      2,
      "c551ba63-2a74-439d-8996-d566e2efbd5f",
      "Unmake"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f953afdf-96f7-4851-994c-1617e8f5e5c9",
@@ -9154,10 +9203,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lucas Siow",
@@ -9270,7 +9318,9 @@
      2,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "377c217b-ddad-4e1a-9122-f347113d3dfa",
@@ -9312,10 +9362,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Luis Scott-Vargas",
@@ -9408,7 +9457,9 @@
      4,
      "b81f041d-98db-4408-9472-c483e4a502bc",
      "Terror"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "dfb5f660-fd8b-4b7b-934c-6a71cd182f15",
@@ -9450,10 +9501,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marcio Carvalho",
@@ -9571,7 +9621,9 @@
      3,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f953afdf-96f7-4851-994c-1617e8f5e5c9",
@@ -9608,10 +9660,9 @@
      "Volcanic Fallout"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marijn Lybaert",
@@ -9704,7 +9755,9 @@
      3,
      "bd6ce147-c991-40ac-b276-65b630fad8b6",
      "Volcanic Fallout"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "5eff8a06-e0d6-435a-a7c0-db9f9d98636a",
@@ -9741,10 +9794,9 @@
      "Wild Ricochet"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mark Herberholz",
@@ -9827,7 +9879,9 @@
      4,
      "bd6ce147-c991-40ac-b276-65b630fad8b6",
      "Volcanic Fallout"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "eaedc09f-43b8-42db-a645-0ac3baf1de12",
@@ -9864,10 +9918,9 @@
      "Vithian Stinger"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Martin Arndt",
@@ -9970,7 +10023,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "5eff8a06-e0d6-435a-a7c0-db9f9d98636a",
@@ -10012,10 +10067,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Martin Juza",
@@ -10108,7 +10162,9 @@
      3,
      "b81f041d-98db-4408-9472-c483e4a502bc",
      "Terror"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "70bb275b-3458-4690-a50f-b231fbf0bccb",
@@ -10130,10 +10186,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Masahiko Morita",
@@ -10221,7 +10276,9 @@
      2,
      "c551ba63-2a74-439d-8996-d566e2efbd5f",
      "Unmake"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "dfb5f660-fd8b-4b7b-934c-6a71cd182f15",
@@ -10253,10 +10310,9 @@
      "Stillmoon Cavalier"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Masashiro Kuroda",
@@ -10339,7 +10395,9 @@
      2,
      "c551ba63-2a74-439d-8996-d566e2efbd5f",
      "Unmake"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "70bb275b-3458-4690-a50f-b231fbf0bccb",
@@ -10376,10 +10434,9 @@
      "Stillmoon Cavalier"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Masayasu Tanahashi",
@@ -10482,7 +10539,9 @@
      3,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "eaf98e03-729b-4145-b2af-c910c415c15d",
@@ -10514,10 +10573,9 @@
      "Shriekmaw"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Masayo Ishikawa",
@@ -10605,7 +10663,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "5eff8a06-e0d6-435a-a7c0-db9f9d98636a",
@@ -10637,10 +10697,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matteo Orsini Jones",
@@ -10738,7 +10797,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "dfb5f660-fd8b-4b7b-934c-6a71cd182f15",
@@ -10775,10 +10836,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mattias Anderson",
@@ -10886,7 +10946,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "70bb275b-3458-4690-a50f-b231fbf0bccb",
@@ -10918,10 +10980,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mi Tsai",
@@ -11034,7 +11095,9 @@
      2,
      "bd6ce147-c991-40ac-b276-65b630fad8b6",
      "Volcanic Fallout"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "3c59ab03-8744-4148-be06-eb1b0147f2cc",
@@ -11071,10 +11134,9 @@
      "Wickerbough Elder"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mitamura Kazuya",
@@ -11301,7 +11363,9 @@
      3,
      "c551ba63-2a74-439d-8996-d566e2efbd5f",
      "Unmake"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "dfb5f660-fd8b-4b7b-934c-6a71cd182f15",
@@ -11333,10 +11397,9 @@
      "Stillmoon Cavalier"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Morita Masahiko",
@@ -12476,7 +12539,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "dfb5f660-fd8b-4b7b-934c-6a71cd182f15",
@@ -12508,10 +12573,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nicholas Lynn",
@@ -12609,7 +12673,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "5eff8a06-e0d6-435a-a7c0-db9f9d98636a",
@@ -12646,10 +12712,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nico Bohny",
@@ -12772,7 +12837,9 @@
      4,
      "bd6ce147-c991-40ac-b276-65b630fad8b6",
      "Volcanic Fallout"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "5eff8a06-e0d6-435a-a7c0-db9f9d98636a",
@@ -12809,10 +12876,9 @@
      "Wydwen, the Biting Gale"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Niels Narlander",
@@ -12915,7 +12981,9 @@
      2,
      "bd6ce147-c991-40ac-b276-65b630fad8b6",
      "Volcanic Fallout"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -12952,10 +13020,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nikolay Potovin",
@@ -13048,7 +13115,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6df620b8-1e54-4f63-8556-12c75e5679af",
@@ -13085,10 +13154,9 @@
      "Sower of Temptation"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Olivier Ruel",
@@ -13206,7 +13274,9 @@
      4,
      "bd6ce147-c991-40ac-b276-65b630fad8b6",
      "Volcanic Fallout"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "ec1f6188-2516-46ac-8a03-7b7285b23a62",
@@ -13243,10 +13313,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ootsuka Koutarou",
@@ -13473,7 +13542,9 @@
      4,
      "fe16f1ab-58b4-4452-abe4-cbd9addd348f",
      "Magma Spray"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "5eff8a06-e0d6-435a-a7c0-db9f9d98636a",
@@ -13500,10 +13571,9 @@
      "Volcanic Fallout"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Paolo Bini",
@@ -13586,7 +13656,9 @@
      2,
      "c551ba63-2a74-439d-8996-d566e2efbd5f",
      "Unmake"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "70bb275b-3458-4690-a50f-b231fbf0bccb",
@@ -13638,10 +13710,9 @@
      "Wispmare"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Paulo Ricardo Cortez",
@@ -13759,7 +13830,9 @@
      3,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f953afdf-96f7-4851-994c-1617e8f5e5c9",
@@ -13796,10 +13869,9 @@
      "Volcanic Fallout"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Peter Ingram",
@@ -13902,7 +13974,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "dfb5f660-fd8b-4b7b-934c-6a71cd182f15",
@@ -13934,10 +14008,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Raphael Levy",
@@ -14030,7 +14103,9 @@
      3,
      "b81f041d-98db-4408-9472-c483e4a502bc",
      "Terror"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "70bb275b-3458-4690-a50f-b231fbf0bccb",
@@ -14052,10 +14127,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Saito Tomoharu",
@@ -14292,7 +14366,9 @@
      2,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "6df620b8-1e54-4f63-8556-12c75e5679af",
@@ -14334,10 +14410,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sebastian Thaler",
@@ -14430,7 +14505,9 @@
      3,
      "374f550a-a761-4994-a4aa-b05a2ec415de",
      "Sage's Dousing"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "70bb275b-3458-4690-a50f-b231fbf0bccb",
@@ -14472,10 +14549,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shiota Yuuma",
@@ -14752,7 +14828,9 @@
      2,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "d6850616-7db5-4141-9ab0-ae8d1f08114f",
@@ -14789,10 +14867,9 @@
      "Twincast"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shu Komuro",
@@ -14875,7 +14952,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "70bb275b-3458-4690-a50f-b231fbf0bccb",
@@ -14907,10 +14986,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shuhei Nakamura",
@@ -15018,7 +15096,9 @@
      3,
      "bd6ce147-c991-40ac-b276-65b630fad8b6",
      "Volcanic Fallout"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "5eff8a06-e0d6-435a-a7c0-db9f9d98636a",
@@ -15065,10 +15145,9 @@
      "Volcanic Fallout"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Stefan Heigerer",
@@ -15151,7 +15230,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "70bb275b-3458-4690-a50f-b231fbf0bccb",
@@ -15183,10 +15264,9 @@
      "Stillmoon Cavalier"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Stefan Vesely",
@@ -15269,7 +15349,9 @@
      4,
      "bd6ce147-c991-40ac-b276-65b630fad8b6",
      "Volcanic Fallout"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "fb868840-09fa-49b1-85cb-b08ad065e972",
@@ -15291,10 +15373,9 @@
      "Terror"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Taichi Fujimoto",
@@ -15392,7 +15473,9 @@
      3,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "186b4def-4fff-4a2b-bcbf-5318b0ac5fa9",
@@ -15424,10 +15507,9 @@
      "Thoughtseize"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Takayuki Nagaoka",
@@ -15525,7 +15607,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "7b8f1458-c638-4907-9363-f7cc22d04605",
@@ -15567,10 +15651,9 @@
      "Shriekmaw"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Takeda Hiroki",
@@ -15916,7 +15999,9 @@
      4,
      "bd6ce147-c991-40ac-b276-65b630fad8b6",
      "Volcanic Fallout"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "b816b3cc-ae4b-4fb7-8b1a-e01ab83459a3",
@@ -15948,10 +16033,9 @@
      "Reveillark"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tommi Lindgren",
@@ -16039,7 +16123,9 @@
      1,
      "03a0f7ac-de8a-43cf-be15-07d31e9d6188",
      "Unwilling Recruit"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "9fb80575-9c8e-4745-9a8f-d48cdcbbb868",
@@ -16066,10 +16152,9 @@
      "Wild Ricochet"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tomoharu Saito",
@@ -16162,7 +16247,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "dfb5f660-fd8b-4b7b-934c-6a71cd182f15",
@@ -16199,10 +16286,9 @@
      "Wrath of God"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tomoyuki Honnami",
@@ -16300,7 +16386,9 @@
      4,
      "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
      "Thoughtseize"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ab0e2aa0-1ddd-4a4c-b7cd-4063caaa8bcd",
@@ -16332,10 +16420,9 @@
      "Shriekmaw"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tyler Sage",
@@ -16483,7 +16570,9 @@
      2,
      "34515b16-c9a4-4f98-8c77-416a7a523407",
      "Wrath of God"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "5eff8a06-e0d6-435a-a7c0-db9f9d98636a",
@@ -16545,10 +16634,9 @@
      "Wild Ricochet"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Wakayama Shirou",
@@ -16919,7 +17007,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "dfb5f660-fd8b-4b7b-934c-6a71cd182f15",
@@ -16976,10 +17066,9 @@
      "Unmake"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yasooka Shota",
@@ -17221,7 +17310,9 @@
      2,
      "c551ba63-2a74-439d-8996-d566e2efbd5f",
      "Unmake"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "dfb5f660-fd8b-4b7b-934c-6a71cd182f15",
@@ -17258,10 +17349,9 @@
      "Stillmoon Cavalier"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yukihiro Ken",
@@ -17503,7 +17593,9 @@
      4,
      "376271a6-80f0-47a6-990a-5ec5517aae42",
      "Spectral Procession"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "f953afdf-96f7-4851-994c-1617e8f5e5c9",
@@ -17545,10 +17637,9 @@
      "Reveillark"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20130507100427/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptkyo09/topslist",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yuuta Takahashi",

@@ -2,6 +2,7 @@
  "event_id": "2014-pt-journey-into-nyx",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20210429123135/https://magic.wizards.com/en/events/coverage/ptjin14/top-block-constructed-decklists-2014-05-18",
   "articles": [
    "https://web.archive.org/web/20210429123135/https://magic.wizards.com/en/events/coverage/ptjin14/top-block-constructed-decklists-2014-05-18"
@@ -13,8 +14,7 @@
   "day2_players": null,
   "rule": "18+ points in Block Constructed rounds",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {

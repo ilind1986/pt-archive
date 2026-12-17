@@ -2,6 +2,7 @@
  "event_id": "2012-pt-avacyn-restored",
  "coverage": {
   "source": "Wizards coverage (archived)",
+  "collector": "archive",
   "event_page": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
   "articles": [
    "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks"
@@ -13,8 +14,7 @@
   "day2_players": null,
   "rule": "18+ points in the 10 Block Constructed rounds",
   "whole_field": false,
-  "short_pages": [],
-  "collector": "archive"
+  "short_pages": []
  },
  "decks": [
   {
@@ -113,7 +113,9 @@
      4,
      "8031285b-2add-42da-aa97-03c3f2fff226",
      "Vessel of Endless Rest"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -155,10 +157,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alessandro Portaro",
@@ -246,7 +247,9 @@
      4,
      "d127d1e6-f3a6-4f68-bea5-d7b4123476e5",
      "Spectral Flight"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ab5ebae2-cd77-4a7d-a93b-8042cd486429",
@@ -293,10 +296,9 @@
      "Tree of Redemption"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alex Majlaton",
@@ -384,7 +386,9 @@
      3,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "a6898364-c29e-4b97-a500-344efa3ec24a",
@@ -426,10 +430,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Alexander Hayne",
@@ -497,7 +500,9 @@
      4,
      "83101ba8-a569-4827-8c53-9ca0dfcd59a7",
      "Thought Scour"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "6b232bb7-d372-4174-a049-5f8d620810e6",
@@ -529,10 +534,9 @@
      "Snapcaster Mage"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ali Aintrazi",
@@ -630,7 +634,9 @@
      4,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
      "Garruk Relentless // Garruk, the Veil-Cursed"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "cb9d557a-fc06-428c-8be6-7d28add33028",
@@ -687,10 +693,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Antonino De Rosa",
@@ -793,7 +798,9 @@
      4,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
      "Garruk Relentless // Garruk, the Veil-Cursed"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "cb9d557a-fc06-428c-8be6-7d28add33028",
@@ -830,10 +837,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ari Lax",
@@ -921,7 +927,9 @@
      3,
      "6879f5ce-7a1b-4606-bad1-885779b0d456",
      "Cloudshift"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "36c2fc4c-7d8b-47c2-91c3-e356df60b219",
@@ -973,10 +981,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ben Friedman",
@@ -1069,7 +1076,9 @@
      4,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
      "Garruk Relentless // Garruk, the Veil-Cursed"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "13822dcf-0639-4852-9a7f-e1d55719e82c",
@@ -1106,10 +1115,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Brad Nelson",
@@ -1207,7 +1215,9 @@
      4,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
      "Garruk Relentless // Garruk, the Veil-Cursed"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "d12e374d-ed09-4d5e-bb7a-6c7d9ea80a1e",
@@ -1244,10 +1254,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Bryan Hawley",
@@ -1340,7 +1349,9 @@
      3,
      "b9019332-2f02-48d9-be0a-a2b41b79e136",
      "Sever the Bloodline"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "4ffc16e0-1778-4aba-ade3-58146c800f5f",
@@ -1377,10 +1388,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Carlos Moral",
@@ -1463,7 +1473,9 @@
      2,
      "dd3cc9e5-b99a-429c-baeb-663a7af70081",
      "Faith's Shield"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "13822dcf-0639-4852-9a7f-e1d55719e82c",
@@ -1495,10 +1507,9 @@
      "Slayers' Stronghold"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Chao Lu",
@@ -1576,7 +1587,9 @@
      4,
      "ff45677d-977e-4ef5-859c-52393ed71a6c",
      "Gather the Townsfolk"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fe4a9464-1581-40a3-a50f-fc4df8f91444",
@@ -1623,10 +1636,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Charles Gindy",
@@ -1724,7 +1736,9 @@
      4,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
      "Garruk Relentless // Garruk, the Veil-Cursed"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fe4a9464-1581-40a3-a50f-fc4df8f91444",
@@ -1761,10 +1775,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Chi-Hoi Yim",
@@ -1872,7 +1885,9 @@
      4,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -1929,10 +1944,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Constantine Vernikos",
@@ -2030,7 +2044,9 @@
      2,
      "8031285b-2add-42da-aa97-03c3f2fff226",
      "Vessel of Endless Rest"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "a0a706b2-b237-4183-82fa-2140a23b89e3",
@@ -2072,10 +2088,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Dan Unwin",
@@ -2173,7 +2188,9 @@
      4,
      "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
      "Think Twice"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -2220,10 +2237,9 @@
      "Tree of Redemption"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Daniel Grafensteiner",
@@ -2316,7 +2332,9 @@
      4,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
@@ -2358,10 +2376,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Daniel Mulato",
@@ -2464,7 +2481,9 @@
      4,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
      "Garruk Relentless // Garruk, the Veil-Cursed"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec22386d-42fd-40f9-b800-a043e80faabe",
@@ -2501,10 +2520,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Daniel Royde",
@@ -2597,7 +2615,9 @@
      4,
      "fa6e2a47-a8cb-4224-ae3e-f61c90477285",
      "Tragic Slip"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "96e25887-e556-423a-8a69-0cd148216f6a",
@@ -2639,10 +2659,9 @@
      "Wolfir Avenger"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Denniz Rachid",
@@ -2730,7 +2749,9 @@
      4,
      "ff45677d-977e-4ef5-859c-52393ed71a6c",
      "Gather the Townsfolk"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "aebe0ba5-70b2-406b-b53b-03b12a95c2c2",
@@ -2792,10 +2813,9 @@
      "Wolfir Silverheart"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Eduardo Borges",
@@ -2888,7 +2908,9 @@
      2,
      "83101ba8-a569-4827-8c53-9ca0dfcd59a7",
      "Thought Scour"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "7a2484a9-04fd-41a0-8224-610c1c07ed10",
@@ -2930,10 +2952,9 @@
      "Think Twice"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Elias Watsfeldt",
@@ -3036,7 +3057,9 @@
      3,
      "d92b9f63-17b6-4ed2-b6ae-083a8161863e",
      "Victim of Night"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "434e82b5-abd4-41ac-a5b1-2dd01c667374",
@@ -3078,10 +3101,9 @@
      "Unburial Rites"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ferenc Nagy",
@@ -3184,7 +3206,9 @@
      4,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "79af045e-2c73-4003-8f62-b8611a225f08",
@@ -3231,10 +3255,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Florian Pils",
@@ -3317,7 +3340,9 @@
      4,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ee9f0b29-8a54-4cb8-8e2c-7bd67c2184ba",
@@ -3364,10 +3389,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Francesco Cipolleschi",
@@ -3465,7 +3489,9 @@
      4,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
      "Garruk Relentless // Garruk, the Veil-Cursed"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec22386d-42fd-40f9-b800-a043e80faabe",
@@ -3512,10 +3538,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gabriel Nassif",
@@ -3638,7 +3663,9 @@
      2,
      "8031285b-2add-42da-aa97-03c3f2fff226",
      "Vessel of Endless Rest"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -3705,10 +3732,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gaudenis Vidugiris",
@@ -3796,7 +3822,9 @@
      4,
      "d127d1e6-f3a6-4f68-bea5-d7b4123476e5",
      "Spectral Flight"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
@@ -3828,10 +3856,9 @@
      "Wolfir Avenger"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gerard Fabiano",
@@ -3939,7 +3966,9 @@
      4,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
      "Garruk Relentless // Garruk, the Veil-Cursed"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7a2484a9-04fd-41a0-8224-610c1c07ed10",
@@ -3981,10 +4010,9 @@
      "Triumph of Ferocity"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Gregory Hatch",
@@ -4092,7 +4120,9 @@
      1,
      "ee9f0b29-8a54-4cb8-8e2c-7bd67c2184ba",
      "Devil's Play"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "13822dcf-0639-4852-9a7f-e1d55719e82c",
@@ -4134,10 +4164,9 @@
      "Tree of Redemption"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Guido Sondag",
@@ -4240,7 +4269,9 @@
      3,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "13822dcf-0639-4852-9a7f-e1d55719e82c",
@@ -4302,10 +4333,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Heiner Kolp",
@@ -4388,7 +4418,9 @@
      4,
      "ff45677d-977e-4ef5-859c-52393ed71a6c",
      "Gather the Townsfolk"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "ee9f0b29-8a54-4cb8-8e2c-7bd67c2184ba",
@@ -4420,10 +4452,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Humberto Patarca",
@@ -4506,7 +4537,9 @@
      4,
      "ff45677d-977e-4ef5-859c-52393ed71a6c",
      "Gather the Townsfolk"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "13822dcf-0639-4852-9a7f-e1d55719e82c",
@@ -4538,10 +4571,9 @@
      "Slayers' Stronghold"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "partial"
   },
   {
    "player": "Iain Bartolomei",
@@ -4649,7 +4681,9 @@
      1,
      "ee9f0b29-8a54-4cb8-8e2c-7bd67c2184ba",
      "Devil's Play"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "13822dcf-0639-4852-9a7f-e1d55719e82c",
@@ -4691,10 +4725,9 @@
      "Tree of Redemption"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ilkka-Aleksi Ylioja",
@@ -4797,7 +4830,9 @@
      4,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "13822dcf-0639-4852-9a7f-e1d55719e82c",
@@ -4839,10 +4874,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ivan Floch",
@@ -4950,7 +4984,9 @@
      4,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -4992,10 +5028,9 @@
      "Sigarda, Host of Herons"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jacob Toth",
@@ -5078,7 +5113,9 @@
      4,
      "ff45677d-977e-4ef5-859c-52393ed71a6c",
      "Gather the Townsfolk"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "cb9d557a-fc06-428c-8be6-7d28add33028",
@@ -5110,10 +5147,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "James Zornes",
@@ -5196,7 +5232,9 @@
      4,
      "ff45677d-977e-4ef5-859c-52393ed71a6c",
      "Gather the Townsfolk"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "c6a606af-ea08-4cd9-bfd9-60d76e232e85",
@@ -5233,10 +5271,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jason Chung",
@@ -5334,7 +5371,9 @@
      4,
      "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
      "Think Twice"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -5381,10 +5420,9 @@
      "Tree of Redemption"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jelger Wiegersma",
@@ -5472,7 +5510,9 @@
      4,
      "d127d1e6-f3a6-4f68-bea5-d7b4123476e5",
      "Spectral Flight"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
@@ -5504,10 +5544,9 @@
      "Wolfir Avenger"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jon Finkel",
@@ -5595,7 +5634,9 @@
      4,
      "d127d1e6-f3a6-4f68-bea5-d7b4123476e5",
      "Spectral Flight"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
@@ -5627,10 +5668,9 @@
      "Wolfir Avenger"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jonas Koestler",
@@ -5713,7 +5753,9 @@
      4,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
@@ -5750,10 +5792,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Jorg Unfried",
@@ -5846,7 +5887,9 @@
      4,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d12e374d-ed09-4d5e-bb7a-6c7d9ea80a1e",
@@ -5908,10 +5951,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Josh Cho",
@@ -6009,7 +6051,9 @@
      4,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
      "Garruk Relentless // Garruk, the Veil-Cursed"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "d12e374d-ed09-4d5e-bb7a-6c7d9ea80a1e",
@@ -6051,10 +6095,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Josh McClain",
@@ -6137,7 +6180,9 @@
      3,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ee9f0b29-8a54-4cb8-8e2c-7bd67c2184ba",
@@ -6169,10 +6214,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Justin Plocher",
@@ -6235,7 +6279,9 @@
      4,
      "b3c12848-528d-4005-878f-4f950a07240a",
      "Prey Upon"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "cd3d1e5d-db12-4878-92a2-23eb8d23eaf3",
@@ -6262,10 +6308,9 @@
      "Nightshade Peddler"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ken Yukuhiro",
@@ -6363,7 +6408,9 @@
      4,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "7a2484a9-04fd-41a0-8224-610c1c07ed10",
@@ -6395,10 +6442,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Kyle Stoll",
@@ -6476,7 +6522,9 @@
      3,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ee9f0b29-8a54-4cb8-8e2c-7bd67c2184ba",
@@ -6508,10 +6556,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lukas Blohon",
@@ -6604,7 +6651,9 @@
      3,
      "b9019332-2f02-48d9-be0a-a2b41b79e136",
      "Sever the Bloodline"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "13822dcf-0639-4852-9a7f-e1d55719e82c",
@@ -6651,10 +6700,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Lukas Parson",
@@ -6762,7 +6810,9 @@
      4,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "7a2484a9-04fd-41a0-8224-610c1c07ed10",
@@ -6819,10 +6869,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Makihito Mahara",
@@ -6925,7 +6974,9 @@
      4,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "4ffc16e0-1778-4aba-ade3-58146c800f5f",
@@ -6962,10 +7013,9 @@
      "Thraben Heretic"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marc Lalague",
@@ -7043,7 +7093,9 @@
      4,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "a0a706b2-b237-4183-82fa-2140a23b89e3",
@@ -7090,10 +7142,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Marcello Calvetto",
@@ -7191,7 +7242,9 @@
      4,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
      "Garruk Relentless // Garruk, the Veil-Cursed"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "ec22386d-42fd-40f9-b800-a043e80faabe",
@@ -7238,10 +7291,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Martin Scheinin",
@@ -7359,7 +7411,9 @@
      4,
      "8031285b-2add-42da-aa97-03c3f2fff226",
      "Vessel of Endless Rest"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "4ffc16e0-1778-4aba-ade3-58146c800f5f",
@@ -7396,10 +7450,9 @@
      "Unburial Rites"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mateusz Kopec",
@@ -7497,7 +7550,9 @@
      4,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "79af045e-2c73-4003-8f62-b8611a225f08",
@@ -7544,10 +7599,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Matthias Hunt",
@@ -7625,7 +7679,9 @@
      3,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ee9f0b29-8a54-4cb8-8e2c-7bd67c2184ba",
@@ -7657,10 +7713,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Max Sjoblom",
@@ -7763,7 +7818,9 @@
      4,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "13822dcf-0639-4852-9a7f-e1d55719e82c",
@@ -7805,10 +7862,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Maxim Zrelov",
@@ -7906,7 +7962,9 @@
      3,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "c8e9bec0-43e5-4e84-9e0e-5f3db362f1e4",
@@ -7948,10 +8006,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Michael Jacob",
@@ -8049,7 +8106,9 @@
      4,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
      "Garruk Relentless // Garruk, the Veil-Cursed"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "d12e374d-ed09-4d5e-bb7a-6c7d9ea80a1e",
@@ -8101,10 +8160,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mike Hofmann",
@@ -8197,7 +8255,9 @@
      4,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "c6a606af-ea08-4cd9-bfd9-60d76e232e85",
@@ -8244,10 +8304,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Mikk Kaasik",
@@ -8345,7 +8404,9 @@
      3,
      "83101ba8-a569-4827-8c53-9ca0dfcd59a7",
      "Thought Scour"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7a2484a9-04fd-41a0-8224-610c1c07ed10",
@@ -8382,10 +8443,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Naoki Shimizu",
@@ -8478,7 +8538,9 @@
      3,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "13822dcf-0639-4852-9a7f-e1d55719e82c",
@@ -8525,10 +8587,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nick Carter",
@@ -8626,7 +8687,9 @@
      4,
      "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
      "Think Twice"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -8673,10 +8736,9 @@
      "Tree of Redemption"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nick Gold",
@@ -8784,7 +8846,9 @@
      2,
      "78260893-c443-44c8-ab45-ce86ef347d98",
      "Thunderous Wrath"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "7a2484a9-04fd-41a0-8224-610c1c07ed10",
@@ -8821,10 +8885,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Nico Bohny",
@@ -8902,7 +8965,9 @@
      4,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
      "Garruk Relentless // Garruk, the Veil-Cursed"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fe4a9464-1581-40a3-a50f-fc4df8f91444",
@@ -8944,10 +9009,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Oliver Oks",
@@ -9045,7 +9109,9 @@
      4,
      "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
      "Think Twice"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -9097,10 +9163,9 @@
      "Tree of Redemption"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Olle Rade",
@@ -9193,7 +9258,9 @@
      4,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "aebe0ba5-70b2-406b-b53b-03b12a95c2c2",
@@ -9225,10 +9292,9 @@
      "Thalia, Guardian of Thraben"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Osyp Lebedowicz",
@@ -9321,7 +9387,9 @@
      4,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
      "Garruk Relentless // Garruk, the Veil-Cursed"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "13822dcf-0639-4852-9a7f-e1d55719e82c",
@@ -9358,10 +9426,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Paul Rietzl",
@@ -9444,7 +9511,9 @@
      3,
      "a79e21fc-89bd-4547-8bef-5510554e1431",
      "Midnight Haunting"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ec22386d-42fd-40f9-b800-a043e80faabe",
@@ -9506,10 +9575,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -9597,7 +9665,9 @@
      2,
      "dd3cc9e5-b99a-429c-baeb-663a7af70081",
      "Faith's Shield"
-    ],
+    ]
+   ],
+   "side": [
     [
      4,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
@@ -9629,10 +9699,9 @@
      "Slayer of the Wicked"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Pedro Martinho",
@@ -9735,7 +9804,9 @@
      4,
      "b9019332-2f02-48d9-be0a-a2b41b79e136",
      "Sever the Bloodline"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -9782,10 +9853,9 @@
      "Predator Ooze"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Peter Keseloo",
@@ -9888,7 +9958,9 @@
      3,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "13822dcf-0639-4852-9a7f-e1d55719e82c",
@@ -9950,10 +10022,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Phillip Jell",
@@ -10041,7 +10112,9 @@
      4,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
@@ -10083,10 +10156,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Phillip Summers",
@@ -10164,7 +10236,9 @@
      4,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "a0a706b2-b237-4183-82fa-2140a23b89e3",
@@ -10211,10 +10285,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Pierre Sommen",
@@ -10317,7 +10390,9 @@
      1,
      "fe4a9464-1581-40a3-a50f-fc4df8f91444",
      "Divine Deflection"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -10369,10 +10444,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Raphael Levy",
@@ -10490,7 +10564,9 @@
      3,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "a6898364-c29e-4b97-a500-344efa3ec24a",
@@ -10532,10 +10608,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Reid Duke",
@@ -10658,7 +10733,9 @@
      2,
      "8031285b-2add-42da-aa97-03c3f2fff226",
      "Vessel of Endless Rest"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fc734a75-93bf-448b-b347-810ae835fe49",
@@ -10720,10 +10797,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Richard Parker",
@@ -10811,7 +10887,9 @@
      4,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "a6898364-c29e-4b97-a500-344efa3ec24a",
@@ -10853,10 +10931,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Rob Dougherty",
@@ -10949,7 +11026,9 @@
      2,
      "6292edfc-d75b-465e-9e10-9d259551b1a5",
      "Revenge of the Hunted"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "13822dcf-0639-4852-9a7f-e1d55719e82c",
@@ -11001,10 +11080,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Robert Jurkovic",
@@ -11112,7 +11190,9 @@
      4,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "4ffc16e0-1778-4aba-ade3-58146c800f5f",
@@ -11154,10 +11234,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ruizi Lin",
@@ -11270,7 +11349,9 @@
      1,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
      "Garruk Relentless // Garruk, the Veil-Cursed"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "13822dcf-0639-4852-9a7f-e1d55719e82c",
@@ -11322,10 +11403,9 @@
      "Tree of Redemption"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Ryota Endo",
@@ -11418,7 +11498,9 @@
      3,
      "c41641f0-1abf-4776-9dec-1882f2d9badd",
      "Silent Departure"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fe4a9464-1581-40a3-a50f-fc4df8f91444",
@@ -11455,10 +11537,9 @@
      "Thunderbolt"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sam Black",
@@ -11546,7 +11627,9 @@
      4,
      "d127d1e6-f3a6-4f68-bea5-d7b4123476e5",
      "Spectral Flight"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
@@ -11578,10 +11661,9 @@
      "Wolfir Avenger"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shahar Shenhar",
@@ -11664,7 +11746,9 @@
      2,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "ee9f0b29-8a54-4cb8-8e2c-7bd67c2184ba",
@@ -11691,10 +11775,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shota Yasooka",
@@ -11797,7 +11880,9 @@
      4,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
@@ -11839,10 +11924,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Shuhei Nakamura",
@@ -11925,7 +12009,9 @@
      2,
      "dd3cc9e5-b99a-429c-baeb-663a7af70081",
      "Faith's Shield"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
@@ -11957,10 +12043,9 @@
      "Slayer of the Wicked"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Song-Wang Yoon",
@@ -12063,7 +12148,9 @@
      3,
      "b9019332-2f02-48d9-be0a-a2b41b79e136",
      "Sever the Bloodline"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "4ffc16e0-1778-4aba-ade3-58146c800f5f",
@@ -12115,10 +12202,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Stanislav Cifka",
@@ -12231,7 +12317,9 @@
      4,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      3,
      "4ffc16e0-1778-4aba-ade3-58146c800f5f",
@@ -12278,10 +12366,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Steffan Van de Veen",
@@ -12384,7 +12471,9 @@
      3,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "13822dcf-0639-4852-9a7f-e1d55719e82c",
@@ -12446,10 +12535,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Stephen Neal",
@@ -12542,7 +12630,9 @@
      4,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "7a2484a9-04fd-41a0-8224-610c1c07ed10",
@@ -12589,10 +12679,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Stuart Wright",
@@ -12685,7 +12774,9 @@
      4,
      "fa6e2a47-a8cb-4224-ae3e-f61c90477285",
      "Tragic Slip"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "96e25887-e556-423a-8a69-0cd148216f6a",
@@ -12727,10 +12818,9 @@
      "Wolfir Avenger"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Sutti Lee",
@@ -12843,7 +12933,9 @@
      2,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
      "Garruk Relentless // Garruk, the Veil-Cursed"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fe4a9464-1581-40a3-a50f-fc4df8f91444",
@@ -12895,10 +12987,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tamas Nagy",
@@ -13001,7 +13092,9 @@
      4,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "79af045e-2c73-4003-8f62-b8611a225f08",
@@ -13048,10 +13141,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Thomas Harle",
@@ -13144,7 +13236,9 @@
      4,
      "fa6e2a47-a8cb-4224-ae3e-f61c90477285",
      "Tragic Slip"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "96e25887-e556-423a-8a69-0cd148216f6a",
@@ -13186,10 +13280,9 @@
      "Wolfir Avenger"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Thomas Holzinger",
@@ -13282,7 +13375,9 @@
      4,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "13822dcf-0639-4852-9a7f-e1d55719e82c",
@@ -13339,10 +13434,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Todd Anderson",
@@ -13440,7 +13534,9 @@
      4,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
      "Garruk Relentless // Garruk, the Veil-Cursed"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "fe4a9464-1581-40a3-a50f-fc4df8f91444",
@@ -13477,10 +13573,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tomasz Pedrakowski",
@@ -13573,7 +13668,9 @@
      4,
      "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
      "Think Twice"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "306593b0-6ea8-476f-a3f2-e17876c1bab4",
@@ -13630,10 +13727,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tomoya Fujimoto",
@@ -13716,7 +13812,9 @@
      4,
      "fa6e2a47-a8cb-4224-ae3e-f61c90477285",
      "Tragic Slip"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "7a2484a9-04fd-41a0-8224-610c1c07ed10",
@@ -13758,10 +13856,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tomoyuki Honnami",
@@ -13859,7 +13956,9 @@
      3,
      "468cfc88-a493-44dc-9d0a-63d9cc89c114",
      "Pillar of Flame"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "13822dcf-0639-4852-9a7f-e1d55719e82c",
@@ -13906,10 +14005,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Tzu Ching Kuo",
@@ -13997,7 +14095,9 @@
      1,
      "6292edfc-d75b-465e-9e10-9d259551b1a5",
      "Revenge of the Hunted"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8",
@@ -14044,10 +14144,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Vincent Lemoine",
@@ -14165,7 +14264,9 @@
      3,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "a6898364-c29e-4b97-a500-344efa3ec24a",
@@ -14207,10 +14308,9 @@
      "Witchbane Orb"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Willy Edel",
@@ -14303,7 +14403,9 @@
      4,
      "d12e374d-ed09-4d5e-bb7a-6c7d9ea80a1e",
      "Brimstone Volley"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "a6898364-c29e-4b97-a500-344efa3ec24a",
@@ -14365,10 +14467,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Yuuta Takahashi",
@@ -14466,7 +14567,9 @@
      4,
      "d48e1545-7997-45ed-83a1-aee45b3d3d20",
      "Unburial Rites"
-    ],
+    ]
+   ],
+   "side": [
     [
      2,
      "4ffc16e0-1778-4aba-ade3-58146c800f5f",
@@ -14503,10 +14606,9 @@
      "Sigarda, Host of Herons"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   },
   {
    "player": "Zac Elsik",
@@ -14604,7 +14706,9 @@
      3,
      "3dd196b6-a85a-4e3e-bb57-ec34241f8117",
      "Terminus"
-    ],
+    ]
+   ],
+   "side": [
     [
      1,
      "13822dcf-0639-4852-9a7f-e1d55719e82c",
@@ -14666,10 +14770,9 @@
      "Zealous Conscripts"
     ]
    ],
-   "side": [],
    "source_url": "https://web.archive.org/web/20120519023609/http://www.wizards.com:80/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/topdecks",
    "source": "Wizards coverage (archived)",
-   "fidelity": "maindeck-only"
+   "fidelity": "complete"
   }
  ],
  "unresolved": [],
