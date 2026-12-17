@@ -66,7 +66,7 @@
             {/each}
           </span>
         {:else}<span class="fmt">{d.format}</span>{/if}
-        {#if d.family}<span class="fam" class:guess={d.family_source === 'inferred'} title={famWhy}><i class="dot fam-{d.family}"></i>{d.family}{#if d.family_source === 'inferred'}<span class="muted"> · inferred</span>{/if}</span>{/if}
+        {#if d.family}<span class="fam" class:guess={d.family_source === 'inferred'} title={famWhy}><i class="dot fam-{d.family}"></i>{d.family}{#if d.family_source === 'inferred'}<span class="muted"> · inferred</span>{/if}</span>{:else}<span class="fam guess" title="Not enough named decks like this one to place it in a family."><i class="dot fam-unclassified"></i>unclassified</span>{/if}
       </p>
       {#if d.player_id}<a href={href('player/' + d.player_id)}>{d.player}</a>{:else}<span class="pname">{d.player}</span>{/if}
     </div>

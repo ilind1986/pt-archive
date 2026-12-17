@@ -41,7 +41,7 @@
   });
   const d2s = new Sort();
   const d2Rows = $derived(d2 ? [...d2.decks].sort(d2Sort === 'deck'
-    ? (a, b) => (a.archetype ?? '~').localeCompare(b.archetype ?? '~') || (a.place ?? 9999) - (b.place ?? 9999)
+    ? (a, b) => deckName(a).localeCompare(deckName(b)) || (a.place ?? 9999) - (b.place ?? 9999) || a.player.localeCompare(b.player)
     : (a, b) => (a.place ?? 9999) - (b.place ?? 9999) || (b.points ?? -1) - (a.points ?? -1) || a.player.localeCompare(b.player)) : []);
 
   // playoff decks first, then what the player ran in the Swiss rounds

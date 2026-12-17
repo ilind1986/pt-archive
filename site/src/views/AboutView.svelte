@@ -15,7 +15,7 @@
     <div class="cards">
       <a class="card kofi" href={KOFI} target="_blank" rel="noopener">
         <b>Support the project</b>
-        <span>If this archive is useful to you, you can tip me on Ko-fi. It keeps the data growing.</span>
+        <span>If this archive is useful to you, you can tip me on Ko-fi. Thank you!</span>
         <span class="go">Buy me a coffee →</span>
       </a>
       <a class="card" href={LINKTREE} target="_blank" rel="noopener">

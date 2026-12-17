@@ -51,6 +51,51 @@ def undouble(rows, cards):
     return out
 
 
+PARTICLES = {"van", "von", "der", "den", "de", "da", "das", "do", "dos", "du", "di", "del", "della", "la", "le", "ter", "ten"}
+
+
+def badly_cased(n):
+    """all lower case, all upper case, or a surname in capitals ("Julien BERTEAUX")"""
+    letters = [c for c in n if c.isalpha()]
+    return bool(letters) and (n == n.lower() or n == n.upper() or any(len(w) > 3 and w.isupper() for w in n.split()))
+
+
+def title_word(w, first):
+    lw = w.lower()
+    if not first and lw in PARTICLES:
+        return lw
+    out = "-".join(p[:1].upper() + p[1:] for p in lw.split("-"))
+    out = re.sub(r"^(O'|D')(\w)", lambda m: m.group(1).upper() + m.group(2).upper(), out)
+    out = re.sub(r"^Mc(\w)", lambda m: "Mc" + m.group(1).upper(), out)
+    return out
+
+
+def nice_name(n, known):
+    """Fix a badly cased name: the archive's own well-cased spelling of it if there is one, else careful title case."""
+    if not badly_cased(n):
+        return n
+    if n.lower() in known:
+        return known[n.lower()]
+    return " ".join(title_word(w, i == 0) for i, w in enumerate(n.split()))
+
+
+def split_deck(d, event_name):
+    """Some coverage pages title a list "Player: Deck", "Player -- Deck" or "Player's Deck": keep the player, and the
+    deck as its name unless the source already gave one (the event's own name doesn't count)."""
+    n, arch = d["player"], d.get("archetype")
+    if arch and arch.strip().lower() == (event_name or "").strip().lower():
+        arch = None
+    n = re.sub(r"^([^\W\d]+) - (?=[^\W\d])", r"\1 ", n)  # "Lucas - Berthoud"
+    n = re.sub(r"(?<=\w) -(?=[^\W\d])", " -- ", n)  # "Ryo Ogura -Sexy Boy"
+    m = (re.match(r"^(.+?)\s*(?:--|–|—|:|(?<=\w)-\s)\s*(.*)$", n)
+         or re.match(r"^(.+?)'s\s+(?:.+'s\s+)?(.+)$", n))
+    if m and 1 <= len(m.group(1).split()) <= 5:
+        deck = m.group(2).strip().strip('"\' ') or None
+        n = m.group(1).strip()
+        arch = arch or (deck if deck and not re.match(r"^by\b", deck) else None)
+    return n, arch
+
+
 def main():
     cards = json.load(open(D("build", "cards.json")))
     resolver = Resolver()
@@ -64,6 +109,12 @@ def main():
         rec = json.load(open(f))
         top8[rec["event_id"]] = rec["decks"]
     recs = [json.load(open(f)) for f in sorted(glob.glob(D("data", "day2", "*.json")))]
+    ev_names = {e["id"]: e["name"] for e in json.load(open(D("data", "events.json")))}
+    known = {}  # lower-cased name -> a well-cased spelling of it, from Top 8 data, aliases and Day 2 lists
+    for n in ([d["player"] for v in top8.values() for d in v] + list(canon) + list(canon.values())
+              + [d["player"] for r in recs for d in r["decks"]]):
+        if n and not badly_cased(n):
+            known.setdefault(n.lower(), n)
     for rec in recs:
         for d in rec["decks"]:
             d["main"] = undouble(d["main"], cards)
@@ -90,6 +141,8 @@ def main():
         out = []
         for d in rec["decks"]:
             d = dict(d)
+            d["player"], d["archetype"] = split_deck(d, ev_names.get(eid))
+            d["player"] = nice_name(d["player"], known)
             d["main"] = fix_rows(eid, d["player"], d["main"], resolver)
             d["side"] = fix_rows(eid, d["player"], d["side"], resolver)
             d["top8"] = any(same_player(x["player"], d["player"])
