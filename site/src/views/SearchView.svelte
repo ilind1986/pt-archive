@@ -3,13 +3,14 @@
   import { fmtDate } from '../lib/data.js';
   import CardName from '../components/CardName.svelte';
   import DeckRows from '../components/DeckRows.svelte';
+  import { scopedDecks, scopedCardDecks } from '../lib/scope.svelte.js';
   let { ix, q } = $props();
   const s = $derived(q.toLowerCase().trim());
   const has = (t) => (t ?? '').toLowerCase().includes(s);
-  const cards = $derived(Object.entries(ix.cards).filter(([, c]) => has(c.n)).sort((a, b) => (ix.cardDecks[b[0]]?.length ?? 0) - (ix.cardDecks[a[0]]?.length ?? 0)).slice(0, 30));
+  const cards = $derived(Object.entries(ix.cards).filter(([, c]) => has(c.n)).sort((a, b) => (scopedCardDecks(ix)[b[0]]?.length ?? 0) - (scopedCardDecks(ix)[a[0]]?.length ?? 0)).slice(0, 30));
   const players = $derived(ix.players.filter((p) => has(p.name) || p.aliases.some(has)).slice(0, 30));
   const events = $derived(ix.events.filter((e) => has(e.name) || has(e.location) || String(e.year) === s));
-  const decks = $derived(ix.decks.filter((d) => has(d.a)).slice(0, 50));
+  const decks = $derived(scopedDecks(ix).filter((d) => has(d.a)).slice(0, 50));
 </script>
 
 <h1>“{q}”</h1>
@@ -20,7 +21,7 @@
 <div class="grid2">
   {#if cards.length}
     <div class="panel"><h2>Cards</h2>
-      <ul>{#each cards as [oid, c] (oid)}<li><CardName {ix} {oid} name={c.n} /><span class="muted small">{ix.cardDecks[oid]?.length ?? 0} decks</span></li>{/each}</ul>
+      <ul>{#each cards as [oid, c] (oid)}<li><CardName {ix} {oid} name={c.n} /><span class="muted small">{scopedCardDecks(ix)[oid]?.length ?? 0} decks</span></li>{/each}</ul>
     </div>
   {/if}
   {#if players.length}

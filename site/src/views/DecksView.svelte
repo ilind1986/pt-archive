@@ -3,6 +3,7 @@
   import { route, go } from '../lib/router.svelte.js';
   import { FAMILIES, TYPES } from '../lib/data.js';
   import DeckRows from '../components/DeckRows.svelte';
+  import { scopedDecks, isDay2 } from '../lib/scope.svelte.js';
   let { ix } = $props();
   const q = $derived(route.query);
   const years = ix.years.filter((y) => ix.decks.some((d) => d.y === y));
@@ -25,18 +26,19 @@
   const matches = $derived(cardText.length > 1 && !ix.oidByName[cardText]
     ? Object.entries(ix.cards).filter(([, c]) => c.n.toLowerCase().includes(cardText.toLowerCase())).slice(0, 8) : []);
 
-  const rows = $derived(ix.decks.filter((d) =>
+  const all = $derived(scopedDecks(ix));
+  const rows = $derived(all.filter((d) =>
     d.y >= from && d.y <= to &&
     (!types.length || types.includes(d.t)) &&
     (!fams.length || fams.includes(d.f ?? 'none')) &&
     (!card || d.c.includes(card) || d.s.includes(card)) &&
-    (!place || (place === 'win' ? d.pl === 1 : d.pl <= +place)) &&
-    (!stage || (stage === 'swiss' ? d.sw : !d.sw))
-  ).sort((a, b) => a.y - b.y || a.e.localeCompare(b.e) || a.pl - b.pl));
+    (!place || (!d.d2 && (place === 'win' ? d.pl === 1 : d.pl <= +place))) &&
+    (!stage || (stage === 'swiss' ? d.sw : stage === 'day2' ? d.d2 : !d.sw && !d.d2))
+  ).sort((a, b) => a.y - b.y || a.e.localeCompare(b.e) || !!a.d2 - !!b.d2 || (a.pl ?? 9999) - (b.pl ?? 9999)));
 </script>
 
 <h1>Decks</h1>
-<p class="muted">{rows.length} of {ix.decks.length} decks played by Top 8 finishers</p>
+<p class="muted">{rows.length.toLocaleString()} of {all.length.toLocaleString()} decks {isDay2() ? 'played by Day 2 players, where the lists were published' : 'played by Top 8 finishers'}</p>
 
 <div class="layout">
   <aside class="panel filters">
@@ -48,7 +50,7 @@
       </span>
     </label>
     <fieldset><legend>Format</legend>
-      {#each Object.entries(TYPES).filter(([k]) => ix.decks.some((d) => d.t === k)) as [k, l] (k)}
+      {#each Object.entries(TYPES).filter(([k]) => all.some((d) => d.t === k)) as [k, l] (k)}
         <button class="chip" class:on={types.includes(k)} onclick={() => toggle('type', types, k)}>{l}</button>
       {/each}
     </fieldset>
@@ -58,12 +60,12 @@
       {/each}
     </fieldset>
     <fieldset><legend>Played in</legend>
-      {#each [['', 'Any round'], ['top8', 'Top 8'], ['swiss', 'Swiss']] as [v, l] (v)}
-        <button class="chip" class:on={stage === v} onclick={() => set('stage', v)} title={v === 'swiss' ? 'Other formats Top 8 players played during the Swiss rounds of mixed-format events' : undefined}>{l}</button>
+      {#each [['', 'Any round'], ['top8', 'Top 8'], ['swiss', 'Swiss'], ...(isDay2() ? [['day2', 'Day 2 only']] : [])] as [v, l] (v)}
+        <button class="chip" class:on={stage === v} onclick={() => set('stage', v)} title={v === 'swiss' ? 'Other formats Top 8 players played during the Swiss rounds of mixed-format events' : v === 'day2' ? 'Decks of Day 2 players who missed the Top 8' : undefined}>{l}</button>
       {/each}
     </fieldset>
     <fieldset><legend>Finish</legend>
-      {#each [['', 'Top 8'], ['4', 'Top 4'], ['2', 'Finals'], ['win', 'Winners']] as [v, l] (v)}
+      {#each [['', 'Any'], ...(isDay2() ? [['8', 'Top 8']] : []), ['4', 'Top 4'], ['2', 'Finals'], ['win', 'Winners']] as [v, l] (v)}
         <button class="chip" class:on={place === v} onclick={() => set('place', v)}>{l}</button>
       {/each}
     </fieldset>

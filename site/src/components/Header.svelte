@@ -1,6 +1,7 @@
 <script>
   import { go, href, route } from '../lib/router.svelte.js';
   import { SITE, KOFI } from '../lib/site.js';
+  import { scope, setScope } from '../lib/scope.svelte.js';
   let q = $state(route.query.get('q') || '');
   function submit(e) {
     e.preventDefault();
@@ -14,6 +15,12 @@
     <nav>
       <a href={href('decks')} class:on={route.parts[0] === 'decks'}>Decks</a>
     </nav>
+    <span class="seg scope" role="radiogroup" aria-label="Which decks to count">
+      <button role="radio" aria-checked={!scope.day2} class:on={!scope.day2} onclick={() => setScope(false)}
+        title="Count the Top 8 decks only">Top 8</button>
+      <button role="radio" aria-checked={scope.day2} class:on={scope.day2} onclick={() => setScope(true)}
+        title="Count every published deck from players who made Day 2 (where the lists exist)">All Day 2{#if scope.loading}…{/if}</button>
+    </span>
     <form onsubmit={submit} role="search">
       <input type="search" bind:value={q} placeholder="Search a card, player, deck or event" aria-label="Search" />
     </form>
@@ -31,6 +38,7 @@
   .brand b { font-weight: 700; }
   nav a { text-decoration: none; color: var(--muted); padding: 6px 2px; }
   nav a.on, nav a:hover { color: var(--ink); box-shadow: inset 0 -2px var(--accent); }
+  .scope button { font-size: 13px; white-space: nowrap; }
   form { margin-left: auto; flex: 1 1 260px; max-width: 420px; }
   .kofi {
     display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px; border-radius: 99px;

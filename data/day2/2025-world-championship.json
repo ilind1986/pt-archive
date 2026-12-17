@@ -1,0 +1,9909 @@
+{
+ "event_id": "2025-world-championship",
+ "coverage": {
+  "source": "magic.gg",
+  "event_page": "https://magic.gg/events/magic-world-championship-31",
+  "articles": [
+   "https://magic.gg/news/magic-world-championship-31-standard-decklists"
+  ],
+  "standings": "https://magic.gg/news/magic-world-championship-31-final-standings",
+  "published": 126,
+  "cut_round": 8,
+  "cut_known": true,
+  "day2_players": 61,
+  "rule": "players paired in round 8, the first round after the Day 2 cut"
+ },
+ "decks": [
+  {
+   "player": "Seth Manfield",
+   "place": 1,
+   "points": 36,
+   "archetype": "Izzet Lessons",
+   "format": "Standard",
+   "main": [
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "0259a9ed-0558-4183-b737-871ed5573c32",
+     "Gran-Gran"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     3,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     1,
+     "22d0a848-2126-48f0-9050-38daaf93b1d0",
+     "Agna Qel'a"
+    ],
+    [
+     4,
+     "522a04ff-cbfe-47b0-bd29-ef6fc27a6905",
+     "Combustion Technique"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "a9282f91-638e-414b-8b3d-9a99e30aec96",
+     "Firebending Lesson"
+    ],
+    [
+     4,
+     "e69e8de4-b521-4888-8074-17f1efe2f345",
+     "Monument to Endurance"
+    ],
+    [
+     4,
+     "a63eb744-71c4-447d-9372-c3a734f022c5",
+     "Accumulate Wisdom"
+    ],
+    [
+     3,
+     "82333385-631f-4abf-b159-bb367f1c6fd9",
+     "Abandon Attachments"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     1,
+     "cb184995-700f-4900-994a-4ce7fd12f942",
+     "It'll Quench Ya!"
+    ],
+    [
+     4,
+     "ea734863-5793-49d6-b10e-109432aec0a3",
+     "Artist's Talent"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     1,
+     "82333385-631f-4abf-b159-bb367f1c6fd9",
+     "Abandon Attachments"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     2,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "cb184995-700f-4900-994a-4ce7fd12f942",
+     "It'll Quench Ya!"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "dbf9feb3-0751-47bd-a8dc-ed1c076cf8c7",
+     "Broadside Barrage"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Akira Shibata",
+   "place": 2,
+   "points": 30,
+   "archetype": "Izzet Lessons",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     1,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     1,
+     "22d0a848-2126-48f0-9050-38daaf93b1d0",
+     "Agna Qel'a"
+    ],
+    [
+     1,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     4,
+     "522a04ff-cbfe-47b0-bd29-ef6fc27a6905",
+     "Combustion Technique"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     3,
+     "a9282f91-638e-414b-8b3d-9a99e30aec96",
+     "Firebending Lesson"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "e69e8de4-b521-4888-8074-17f1efe2f345",
+     "Monument to Endurance"
+    ],
+    [
+     2,
+     "82333385-631f-4abf-b159-bb367f1c6fd9",
+     "Abandon Attachments"
+    ],
+    [
+     4,
+     "a63eb744-71c4-447d-9372-c3a734f022c5",
+     "Accumulate Wisdom"
+    ],
+    [
+     2,
+     "cb184995-700f-4900-994a-4ce7fd12f942",
+     "It'll Quench Ya!"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "ea734863-5793-49d6-b10e-109432aec0a3",
+     "Artist's Talent"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     3,
+     "0259a9ed-0558-4183-b737-871ed5573c32",
+     "Gran-Gran"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "201b8936-18f4-4881-a1d4-c308cf3832bf",
+     "The Legend of Kuruk // Avatar Kuruk"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "3c970f43-17da-4187-a084-efd53b579067",
+     "Ral, Crackling Wit"
+    ],
+    [
+     2,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Shaun Henry",
+   "place": 3,
+   "points": 33,
+   "archetype": "Temur Otters",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "c52eaa87-9251-4a47-83fd-04e582ade612",
+     "Willowrush Verge"
+    ],
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "c61374e5-a7f6-455e-a40b-a481751b536b",
+     "Bushwhack"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     2,
+     "3c970f43-17da-4187-a084-efd53b579067",
+     "Ral, Crackling Wit"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     2,
+     "ec7d550b-9e13-4249-89c7-6ad43f71ea11",
+     "Analyze the Pollen"
+    ],
+    [
+     2,
+     "5f4d0c87-7d59-41d5-9910-86765a0c144b",
+     "Song of Totentanz"
+    ],
+    [
+     3,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     2,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     3,
+     "d0be5969-0442-4557-a5fc-bee56e1835c2",
+     "Thundertrap Trainer"
+    ],
+    [
+     4,
+     "3577c47e-76d3-4659-b922-31c4b74be3a0",
+     "Enduring Vitality"
+    ],
+    [
+     4,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     2,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     2,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     1,
+     "e7af31ff-fa1b-4225-b3bc-fde80ac72d0a",
+     "Frostcliff Siege"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     1,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     3,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Derrick Davis",
+   "place": 4,
+   "points": 30,
+   "archetype": "Izzet Lessons",
+   "format": "Standard",
+   "main": [
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "0259a9ed-0558-4183-b737-871ed5573c32",
+     "Gran-Gran"
+    ],
+    [
+     2,
+     "3c345e24-1726-45ac-91ca-e348d1e7acfe",
+     "Eddymurk Crab"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     2,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     4,
+     "522a04ff-cbfe-47b0-bd29-ef6fc27a6905",
+     "Combustion Technique"
+    ],
+    [
+     1,
+     "6badc583-fabb-4d63-b70c-e7380acafc23",
+     "Roiling Dragonstorm"
+    ],
+    [
+     2,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "a9282f91-638e-414b-8b3d-9a99e30aec96",
+     "Firebending Lesson"
+    ],
+    [
+     4,
+     "a63eb744-71c4-447d-9372-c3a734f022c5",
+     "Accumulate Wisdom"
+    ],
+    [
+     4,
+     "82333385-631f-4abf-b159-bb367f1c6fd9",
+     "Abandon Attachments"
+    ],
+    [
+     2,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     3,
+     "cb184995-700f-4900-994a-4ce7fd12f942",
+     "It'll Quench Ya!"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     2,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     1,
+     "6badc583-fabb-4d63-b70c-e7380acafc23",
+     "Roiling Dragonstorm"
+    ],
+    [
+     1,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     2,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Sam Pardee",
+   "place": 5,
+   "points": 39,
+   "archetype": "Izzet Lessons",
+   "format": "Standard",
+   "main": [
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "0259a9ed-0558-4183-b737-871ed5573c32",
+     "Gran-Gran"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     1,
+     "22d0a848-2126-48f0-9050-38daaf93b1d0",
+     "Agna Qel'a"
+    ],
+    [
+     4,
+     "522a04ff-cbfe-47b0-bd29-ef6fc27a6905",
+     "Combustion Technique"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "a9282f91-638e-414b-8b3d-9a99e30aec96",
+     "Firebending Lesson"
+    ],
+    [
+     4,
+     "e69e8de4-b521-4888-8074-17f1efe2f345",
+     "Monument to Endurance"
+    ],
+    [
+     4,
+     "a63eb744-71c4-447d-9372-c3a734f022c5",
+     "Accumulate Wisdom"
+    ],
+    [
+     3,
+     "82333385-631f-4abf-b159-bb367f1c6fd9",
+     "Abandon Attachments"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "ea734863-5793-49d6-b10e-109432aec0a3",
+     "Artist's Talent"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "5e6faa98-cf55-430d-87ce-8085f68aa20a",
+     "Price of Freedom"
+    ],
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     1,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     3,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "dbf9feb3-0751-47bd-a8dc-ed1c076cf8c7",
+     "Broadside Barrage"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jean-Emmanuel Depraz",
+   "place": 6,
+   "points": 36,
+   "archetype": "Izzet Looting",
+   "format": "Standard",
+   "main": [
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "e7af31ff-fa1b-4225-b3bc-fde80ac72d0a",
+     "Frostcliff Siege"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     2,
+     "68f84643-c0f9-4d31-ba2e-38b65ab45d04",
+     "Tiger-Seal"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     3,
+     "d64687e4-ec37-4db2-9e60-4626c7a3b011",
+     "Winternight Stories"
+    ],
+    [
+     2,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "ff78f166-cca2-44bc-abe3-3a338bf543be",
+     "Duelist of the Mind"
+    ],
+    [
+     2,
+     "8cb36a67-9206-4665-a03f-64f52ba559c4",
+     "Into the Flood Maw"
+    ],
+    [
+     4,
+     "236ce592-1321-4a7c-b695-fd84496f8924",
+     "Fear of Missing Out"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     4,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "a93a8edf-2879-4cae-b3b9-b46298270823",
+     "Hydro-Man, Fluid Felon"
+    ],
+    [
+     2,
+     "b2f3c27e-b646-4449-901a-8b809cdfa84e",
+     "Get Out"
+    ],
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     1,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "5020628c-5e47-4a83-89c3-7bf5726e69ad",
+     "Ruinous Rampage"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     2,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Arne Huschenbeth",
+   "place": 7,
+   "points": 33,
+   "archetype": "Temur Otters",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     3,
+     "5f4d0c87-7d59-41d5-9910-86765a0c144b",
+     "Song of Totentanz"
+    ],
+    [
+     4,
+     "c61374e5-a7f6-455e-a40b-a481751b536b",
+     "Bushwhack"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     2,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     3,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     1,
+     "ec7d550b-9e13-4249-89c7-6ad43f71ea11",
+     "Analyze the Pollen"
+    ],
+    [
+     4,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     3,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "3577c47e-76d3-4659-b922-31c4b74be3a0",
+     "Enduring Vitality"
+    ],
+    [
+     2,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     4,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     2,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     2,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     1,
+     "201b8936-18f4-4881-a1d4-c308cf3832bf",
+     "The Legend of Kuruk // Avatar Kuruk"
+    ],
+    [
+     1,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "106e9c0d-67a2-4db7-97d9-03e1ea1b40b5",
+     "Cryogen Relic"
+    ],
+    [
+     1,
+     "be922360-ee9f-4cfb-bf10-d481c5de5cb1",
+     "The Unagi of Kyoshi Island"
+    ],
+    [
+     1,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "201b8936-18f4-4881-a1d4-c308cf3832bf",
+     "The Legend of Kuruk // Avatar Kuruk"
+    ],
+    [
+     2,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ken Yukuhiro",
+   "place": 8,
+   "points": 33,
+   "archetype": "Sultai Reanimator",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "c52eaa87-9251-4a47-83fd-04e582ade612",
+     "Willowrush Verge"
+    ],
+    [
+     2,
+     "840119bf-e60f-4ff7-9c9b-d420d09df545",
+     "Underground Mortuary"
+    ],
+    [
+     1,
+     "ca4b6689-04ee-4227-9bdc-cb5a9590c745",
+     "Hedge Maze"
+    ],
+    [
+     2,
+     "a0d3bb63-2977-41b2-bcc3-2488e6696cb8",
+     "Harvester of Misery"
+    ],
+    [
+     4,
+     "5f694917-f434-4459-bc86-caf9ac1c80e7",
+     "Awaken the Honored Dead"
+    ],
+    [
+     4,
+     "0fb9a8a2-4331-4259-9460-a37397554962",
+     "Bringer of the Last Gift"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "c6e0574c-3e2b-4c40-b17a-05bce3d49309",
+     "Wastewood Verge"
+    ],
+    [
+     1,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     3,
+     "66fa2326-1b5d-41fb-b919-83bf9f383577",
+     "Blooming Marsh"
+    ],
+    [
+     3,
+     "9ae13026-960a-4d31-b775-d47209a1e313",
+     "Ardyn, the Usurper"
+    ],
+    [
+     4,
+     "636cc915-9d1b-4ffe-9e74-795b78663911",
+     "Superior Spider-Man"
+    ],
+    [
+     4,
+     "776341cb-d2ec-423f-9250-92dc8bd8d503",
+     "Bitter Triumph"
+    ],
+    [
+     4,
+     "ad50214c-4d0e-4f95-9098-fd7d64dbf7f4",
+     "Broodspinner"
+    ],
+    [
+     1,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     1,
+     "08d80efc-9542-4ba2-824c-c8615d8d07f2",
+     "Undercity Sewers"
+    ],
+    [
+     3,
+     "ec7d550b-9e13-4249-89c7-6ad43f71ea11",
+     "Analyze the Pollen"
+    ],
+    [
+     4,
+     "300fd0a2-23e6-4da9-bfaa-ad626097d5b5",
+     "Oblivious Bookworm"
+    ],
+    [
+     3,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     1,
+     "f8e17f4f-080d-4bba-bd05-ca27e94ccecc",
+     "Terror of the Peaks"
+    ],
+    [
+     4,
+     "652e87af-7cf0-407f-9fb7-1a630fb8dd47",
+     "Overlord of the Balemurk"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "48a1d55e-0b71-4724-ab2a-6d2c87e86b5b",
+     "Webstrike Elite"
+    ],
+    [
+     3,
+     "e46f6644-6bf1-47b1-817c-906bd3eca99f",
+     "Deep-Cavern Bat"
+    ],
+    [
+     4,
+     "121bd1af-da21-4937-a911-377c5b430796",
+     "Intimidation Tactics"
+    ],
+    [
+     1,
+     "378a6203-0d47-4165-bdc2-43dfdfb4d15d",
+     "Urgent Necropsy"
+    ],
+    [
+     2,
+     "df9409e6-bd6d-4b5b-b807-fcf347ee940a",
+     "Glarb, Calamity's Augur"
+    ],
+    [
+     1,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     1,
+     "ec74ae5d-1284-443c-9842-18954f8cf5a8",
+     "Disruptive Stormbrood // Petty Revenge"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Michael Plummer",
+   "place": 9,
+   "points": 30,
+   "archetype": "Izzet Prowess",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "d2bcff58-7a8a-46ef-b6b3-39501d4c8e6e",
+     "Thundering Falls"
+    ],
+    [
+     3,
+     "b2f3c27e-b646-4449-901a-8b809cdfa84e",
+     "Get Out"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     1,
+     "ac2086fe-98ee-4280-9c7c-c5c2d6548a8b",
+     "Burst Lightning"
+    ],
+    [
+     1,
+     "3c970f43-17da-4187-a084-efd53b579067",
+     "Ral, Crackling Wit"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     3,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "d0be5969-0442-4557-a5fc-bee56e1835c2",
+     "Thundertrap Trainer"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     1,
+     "57fe941c-a830-4570-afe2-18f93c7a7b84",
+     "Obliterating Bolt"
+    ],
+    [
+     2,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "29b537f5-4d9f-40ed-b38b-e8faa2b5af7d",
+     "Splash Portal"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ],
+    [
+     4,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
+     "Slagstorm"
+    ],
+    [
+     1,
+     "2993dc7d-723d-4a9b-94bd-4bb02a9f7243",
+     "Tishana's Tidebinder"
+    ],
+    [
+     1,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     1,
+     "be922360-ee9f-4cfb-bf10-d481c5de5cb1",
+     "The Unagi of Kyoshi Island"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     2,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "dbf9feb3-0751-47bd-a8dc-ed1c076cf8c7",
+     "Broadside Barrage"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Matthew Nass",
+   "place": 10,
+   "points": 30,
+   "archetype": "Izzet Lessons",
+   "format": "Standard",
+   "main": [
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "0259a9ed-0558-4183-b737-871ed5573c32",
+     "Gran-Gran"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     1,
+     "22d0a848-2126-48f0-9050-38daaf93b1d0",
+     "Agna Qel'a"
+    ],
+    [
+     4,
+     "522a04ff-cbfe-47b0-bd29-ef6fc27a6905",
+     "Combustion Technique"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "a9282f91-638e-414b-8b3d-9a99e30aec96",
+     "Firebending Lesson"
+    ],
+    [
+     4,
+     "e69e8de4-b521-4888-8074-17f1efe2f345",
+     "Monument to Endurance"
+    ],
+    [
+     4,
+     "a63eb744-71c4-447d-9372-c3a734f022c5",
+     "Accumulate Wisdom"
+    ],
+    [
+     3,
+     "82333385-631f-4abf-b159-bb367f1c6fd9",
+     "Abandon Attachments"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "ea734863-5793-49d6-b10e-109432aec0a3",
+     "Artist's Talent"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     1,
+     "77f1734d-ea0b-4344-8a9e-9d1a34eb6164",
+     "Fresh Start"
+    ],
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     1,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     3,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "dbf9feb3-0751-47bd-a8dc-ed1c076cf8c7",
+     "Broadside Barrage"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Kenta Masukado",
+   "place": 11,
+   "points": 28,
+   "archetype": "Dimir Midrange",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "b4ee6843-bb79-4665-9763-83f656863dc5",
+     "Stab"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "43c69d19-c06c-470a-bdba-a0335ff2d655",
+     "Floodpits Drowner"
+    ],
+    [
+     3,
+     "fa43077b-5d8b-4fb1-8dda-2a9185e6715e",
+     "Kaito, Bane of Nightmares"
+    ],
+    [
+     2,
+     "0db20037-35b3-4b1f-8dd6-3ee797c421ca",
+     "Phantom Interference"
+    ],
+    [
+     2,
+     "121bd1af-da21-4937-a911-377c5b430796",
+     "Intimidation Tactics"
+    ],
+    [
+     2,
+     "df20f85b-5f81-4ee4-8487-55d90109ac36",
+     "Restless Reef"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     1,
+     "da82ca96-a613-4d00-9e6b-1fece4fc23d0",
+     "Nowhere to Run"
+    ],
+    [
+     1,
+     "776341cb-d2ec-423f-9250-92dc8bd8d503",
+     "Bitter Triumph"
+    ],
+    [
+     4,
+     "9d2460c3-8eeb-4f35-b6f6-748c478664c7",
+     "Enduring Curiosity"
+    ],
+    [
+     3,
+     "2038138e-2e52-41e4-90fc-443fa054c5c0",
+     "Shoot the Sheriff"
+    ],
+    [
+     2,
+     "e5e19326-3e90-439c-a3b2-749d43a1af0c",
+     "Tragic Trajectory"
+    ],
+    [
+     4,
+     "4ec9d9eb-14e2-47ea-88a2-d2394e363784",
+     "Spyglass Siren"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     3,
+     "3c0f99b8-0222-4fac-932a-eb5d77826564",
+     "Soulstone Sanctuary"
+    ],
+    [
+     4,
+     "74947e47-c4ff-4f47-9845-befa7403cbde",
+     "Preacher of the Schism"
+    ],
+    [
+     4,
+     "e46f6644-6bf1-47b1-817c-906bd3eca99f",
+     "Deep-Cavern Bat"
+    ],
+    [
+     4,
+     "d71bda4c-3dee-4398-8fd0-f77d8743b887",
+     "Gloomlake Verge"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "fa43077b-5d8b-4fb1-8dda-2a9185e6715e",
+     "Kaito, Bane of Nightmares"
+    ],
+    [
+     2,
+     "1216900e-93e3-41a4-b354-9c81938639c2",
+     "Vren, the Relentless"
+    ],
+    [
+     2,
+     "2993dc7d-723d-4a9b-94bd-4bb02a9f7243",
+     "Tishana's Tidebinder"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "e5e19326-3e90-439c-a3b2-749d43a1af0c",
+     "Tragic Trajectory"
+    ],
+    [
+     4,
+     "dc857129-533c-41d1-8e8b-1c0443030d69",
+     "Day of Black Sun"
+    ],
+    [
+     2,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     1,
+     "b4ee6843-bb79-4665-9763-83f656863dc5",
+     "Stab"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Mitchell Tamblyn",
+   "place": 12,
+   "points": 28,
+   "archetype": "Jeskai Control",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "dd3a4b64-0987-4e9b-a18d-c54365438857",
+     "Dispelling Exhale"
+    ],
+    [
+     2,
+     "d2bcff58-7a8a-46ef-b6b3-39501d4c8e6e",
+     "Thundering Falls"
+    ],
+    [
+     2,
+     "282dfeaa-6243-4f92-838a-5cb54fa85184",
+     "Three Steps Ahead"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     4,
+     "e921839f-9d91-41a9-bc89-016af3c757aa",
+     "Consult the Star Charts"
+    ],
+    [
+     4,
+     "dfd5939e-a71a-4e16-9b93-752162be4ccd",
+     "Seam Rip"
+    ],
+    [
+     4,
+     "f1e9abfb-c3c8-483e-b446-5c2afc9f6394",
+     "Floodfarm Verge"
+    ],
+    [
+     4,
+     "522dd417-364b-44ab-8ca9-fb55db5f26a6",
+     "Get Lost"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "d3bdd3f2-9e38-436a-93a3-f87d9f4d4f86",
+     "Shiko, Paragon of the Way"
+    ],
+    [
+     2,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     3,
+     "020de6d7-f5a2-4036-ad25-451e5977b4d4",
+     "Beza, the Bounding Spring"
+    ],
+    [
+     2,
+     "099b8d2c-b482-48dd-b6bc-dedf546d66c5",
+     "Marang River Regent // Coil and Catch // Marang River Regent"
+    ],
+    [
+     1,
+     "be922360-ee9f-4cfb-bf10-d481c5de5cb1",
+     "The Unagi of Kyoshi Island"
+    ],
+    [
+     1,
+     "680a8e14-053f-4cde-a060-e1b36873cf14",
+     "Rediscover the Way"
+    ],
+    [
+     4,
+     "ccfb8b4d-651c-418a-aa19-cb23105b3f2f",
+     "Meticulous Archive"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     4,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     2,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "a202276b-1f1b-4277-95ee-26877a204f5e",
+     "Sunbillow Verge"
+    ],
+    [
+     2,
+     "10e0b563-4dfc-4530-a010-0ba40bdf02ac",
+     "Pinnacle Starcage"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "c9a45c28-826e-4e6e-8adc-1368ea1af11a",
+     "Ultima"
+    ],
+    [
+     3,
+     "ba557e19-a409-4c02-a9ac-a8fb77762e43",
+     "Kutzil's Flanker"
+    ],
+    [
+     1,
+     "be922360-ee9f-4cfb-bf10-d481c5de5cb1",
+     "The Unagi of Kyoshi Island"
+    ],
+    [
+     3,
+     "d924c13e-f266-47b0-9711-ba9a9b9df1cb",
+     "Stoic Sphinx"
+    ],
+    [
+     3,
+     "2993dc7d-723d-4a9b-94bd-4bb02a9f7243",
+     "Tishana's Tidebinder"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     2,
+     "f1266a1b-bae6-4ded-b4d5-7586a5b6c5d0",
+     "Clarion Conqueror"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Max Dore",
+   "place": 13,
+   "points": 27,
+   "archetype": "Izzet Lessons",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "0259a9ed-0558-4183-b737-871ed5573c32",
+     "Gran-Gran"
+    ],
+    [
+     2,
+     "282dfeaa-6243-4f92-838a-5cb54fa85184",
+     "Three Steps Ahead"
+    ],
+    [
+     1,
+     "22d0a848-2126-48f0-9050-38daaf93b1d0",
+     "Agna Qel'a"
+    ],
+    [
+     4,
+     "522a04ff-cbfe-47b0-bd29-ef6fc27a6905",
+     "Combustion Technique"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "a9282f91-638e-414b-8b3d-9a99e30aec96",
+     "Firebending Lesson"
+    ],
+    [
+     4,
+     "e69e8de4-b521-4888-8074-17f1efe2f345",
+     "Monument to Endurance"
+    ],
+    [
+     1,
+     "8cb36a67-9206-4665-a03f-64f52ba559c4",
+     "Into the Flood Maw"
+    ],
+    [
+     4,
+     "a63eb744-71c4-447d-9372-c3a734f022c5",
+     "Accumulate Wisdom"
+    ],
+    [
+     4,
+     "82333385-631f-4abf-b159-bb367f1c6fd9",
+     "Abandon Attachments"
+    ],
+    [
+     3,
+     "cb184995-700f-4900-994a-4ce7fd12f942",
+     "It'll Quench Ya!"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "ea734863-5793-49d6-b10e-109432aec0a3",
+     "Artist's Talent"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     3,
+     "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
+     "Slagstorm"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     2,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Toni Portolan",
+   "place": 14,
+   "points": 27,
+   "archetype": "Temur Otters",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "43c69d19-c06c-470a-bdba-a0335ff2d655",
+     "Floodpits Drowner"
+    ],
+    [
+     3,
+     "5f4d0c87-7d59-41d5-9910-86765a0c144b",
+     "Song of Totentanz"
+    ],
+    [
+     2,
+     "c61374e5-a7f6-455e-a40b-a481751b536b",
+     "Bushwhack"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     3,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     3,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     2,
+     "d87be8c6-7a1f-4db8-ada1-b1a030f03877",
+     "Rakshasa's Bargain"
+    ],
+    [
+     4,
+     "d0be5969-0442-4557-a5fc-bee56e1835c2",
+     "Thundertrap Trainer"
+    ],
+    [
+     4,
+     "3577c47e-76d3-4659-b922-31c4b74be3a0",
+     "Enduring Vitality"
+    ],
+    [
+     1,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     4,
+     "ec7d550b-9e13-4249-89c7-6ad43f71ea11",
+     "Analyze the Pollen"
+    ],
+    [
+     4,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     2,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     1,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     1,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     2,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     1,
+     "57fe941c-a830-4570-afe2-18f93c7a7b84",
+     "Obliterating Bolt"
+    ],
+    [
+     1,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     2,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     2,
+     "3c970f43-17da-4187-a084-efd53b579067",
+     "Ral, Crackling Wit"
+    ],
+    [
+     2,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     3,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Javier Dominguez",
+   "place": 15,
+   "points": 27,
+   "archetype": "Bant Airbending",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "cbf09050-39d0-463b-96db-9e22011ae0d8",
+     "Aang, Swift Savior // Aang and La, Ocean's Fury"
+    ],
+    [
+     4,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     1,
+     "d31fd12f-b4dd-4bc3-ace4-703dabd0f607",
+     "Aven Interrupter"
+    ],
+    [
+     3,
+     "dfd5939e-a71a-4e16-9b93-752162be4ccd",
+     "Seam Rip"
+    ],
+    [
+     4,
+     "f1e9abfb-c3c8-483e-b446-5c2afc9f6394",
+     "Floodfarm Verge"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     3,
+     "0a356d04-2e86-435b-9766-27b93b468a61",
+     "Gene Pollinator"
+    ],
+    [
+     1,
+     "d64687e4-ec37-4db2-9e60-4626c7a3b011",
+     "Winternight Stories"
+    ],
+    [
+     3,
+     "96e5d4a1-e59f-4140-823f-a17e15ee5d8d",
+     "Aang, at the Crossroads // Aang, Destined Savior"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     3,
+     "0259f063-3e3f-4e07-9066-f748d4819829",
+     "Nature's Rhythm"
+    ],
+    [
+     4,
+     "68f36dfa-bbd2-4860-b09b-37e35136be72",
+     "Bramble Familiar // Fetch Quest"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "cce328b9-6100-417e-9ddf-808bbe3e3bc5",
+     "Hushwood Verge"
+    ],
+    [
+     4,
+     "3ca32660-bf5f-4398-bef6-a0ec8bc767cf",
+     "Doc Aurlock, Grizzled Genius"
+    ],
+    [
+     2,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     4,
+     "03c141ca-11e4-4927-a6bd-980ee1203c73",
+     "Appa, Steadfast Guardian"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "dfd5939e-a71a-4e16-9b93-752162be4ccd",
+     "Seam Rip"
+    ],
+    [
+     1,
+     "b1a0e129-27f0-4a09-b00d-497e18777306",
+     "Abhorrent Oculus"
+    ],
+    [
+     1,
+     "d31fd12f-b4dd-4bc3-ace4-703dabd0f607",
+     "Aven Interrupter"
+    ],
+    [
+     2,
+     "d64687e4-ec37-4db2-9e60-4626c7a3b011",
+     "Winternight Stories"
+    ],
+    [
+     2,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     1,
+     "d4fddf20-6b3a-42c3-a245-002dacbb4725",
+     "Absolute Virtue"
+    ],
+    [
+     1,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     1,
+     "e3431dae-969c-4896-9f9e-a80e7bec4bdf",
+     "Avatar's Wrath"
+    ],
+    [
+     2,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     3,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Masataka Hori",
+   "place": 16,
+   "points": 27,
+   "archetype": "Temur Otters",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     4,
+     "c61374e5-a7f6-455e-a40b-a481751b536b",
+     "Bushwhack"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     1,
+     "ec7d550b-9e13-4249-89c7-6ad43f71ea11",
+     "Analyze the Pollen"
+    ],
+    [
+     4,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     2,
+     "5f4d0c87-7d59-41d5-9910-86765a0c144b",
+     "Song of Totentanz"
+    ],
+    [
+     1,
+     "0259f063-3e3f-4e07-9066-f748d4819829",
+     "Nature's Rhythm"
+    ],
+    [
+     3,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "d0be5969-0442-4557-a5fc-bee56e1835c2",
+     "Thundertrap Trainer"
+    ],
+    [
+     1,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "3577c47e-76d3-4659-b922-31c4b74be3a0",
+     "Enduring Vitality"
+    ],
+    [
+     2,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     2,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     1,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ],
+    [
+     2,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     1,
+     "8cb36a67-9206-4665-a03f-64f52ba559c4",
+     "Into the Flood Maw"
+    ],
+    [
+     1,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     1,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     2,
+     "3c970f43-17da-4187-a084-efd53b579067",
+     "Ral, Crackling Wit"
+    ],
+    [
+     2,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ],
+    [
+     2,
+     "09955b4b-6052-4c27-8b63-9548482b3c5c",
+     "Heritage Reclamation"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Shuhei Nakamura",
+   "place": 17,
+   "points": 27,
+   "archetype": "Sultai Reanimator",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "c52eaa87-9251-4a47-83fd-04e582ade612",
+     "Willowrush Verge"
+    ],
+    [
+     2,
+     "840119bf-e60f-4ff7-9c9b-d420d09df545",
+     "Underground Mortuary"
+    ],
+    [
+     1,
+     "ca4b6689-04ee-4227-9bdc-cb5a9590c745",
+     "Hedge Maze"
+    ],
+    [
+     2,
+     "a0d3bb63-2977-41b2-bcc3-2488e6696cb8",
+     "Harvester of Misery"
+    ],
+    [
+     4,
+     "0fb9a8a2-4331-4259-9460-a37397554962",
+     "Bringer of the Last Gift"
+    ],
+    [
+     4,
+     "5f694917-f434-4459-bc86-caf9ac1c80e7",
+     "Awaken the Honored Dead"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     3,
+     "9ae13026-960a-4d31-b775-d47209a1e313",
+     "Ardyn, the Usurper"
+    ],
+    [
+     4,
+     "636cc915-9d1b-4ffe-9e74-795b78663911",
+     "Superior Spider-Man"
+    ],
+    [
+     4,
+     "776341cb-d2ec-423f-9250-92dc8bd8d503",
+     "Bitter Triumph"
+    ],
+    [
+     4,
+     "66fa2326-1b5d-41fb-b919-83bf9f383577",
+     "Blooming Marsh"
+    ],
+    [
+     4,
+     "ad50214c-4d0e-4f95-9098-fd7d64dbf7f4",
+     "Broodspinner"
+    ],
+    [
+     1,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     1,
+     "08d80efc-9542-4ba2-824c-c8615d8d07f2",
+     "Undercity Sewers"
+    ],
+    [
+     2,
+     "c6e0574c-3e2b-4c40-b17a-05bce3d49309",
+     "Wastewood Verge"
+    ],
+    [
+     3,
+     "ec7d550b-9e13-4249-89c7-6ad43f71ea11",
+     "Analyze the Pollen"
+    ],
+    [
+     4,
+     "300fd0a2-23e6-4da9-bfaa-ad626097d5b5",
+     "Oblivious Bookworm"
+    ],
+    [
+     3,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     1,
+     "f8e17f4f-080d-4bba-bd05-ca27e94ccecc",
+     "Terror of the Peaks"
+    ],
+    [
+     4,
+     "652e87af-7cf0-407f-9fb7-1a630fb8dd47",
+     "Overlord of the Balemurk"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "48a1d55e-0b71-4724-ab2a-6d2c87e86b5b",
+     "Webstrike Elite"
+    ],
+    [
+     3,
+     "e46f6644-6bf1-47b1-817c-906bd3eca99f",
+     "Deep-Cavern Bat"
+    ],
+    [
+     4,
+     "121bd1af-da21-4937-a911-377c5b430796",
+     "Intimidation Tactics"
+    ],
+    [
+     1,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     1,
+     "378a6203-0d47-4165-bdc2-43dfdfb4d15d",
+     "Urgent Necropsy"
+    ],
+    [
+     2,
+     "df9409e6-bd6d-4b5b-b807-fcf347ee940a",
+     "Glarb, Calamity's Augur"
+    ],
+    [
+     1,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "ec74ae5d-1284-443c-9842-18954f8cf5a8",
+     "Disruptive Stormbrood // Petty Revenge"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Chris Botelho",
+   "place": 18,
+   "points": 27,
+   "archetype": "Jeskai Control",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "646f9ad8-9d18-4b42-954a-e21a62e9f0e8",
+     "Aang's Iceberg"
+    ],
+    [
+     2,
+     "d2bcff58-7a8a-46ef-b6b3-39501d4c8e6e",
+     "Thundering Falls"
+    ],
+    [
+     3,
+     "282dfeaa-6243-4f92-838a-5cb54fa85184",
+     "Three Steps Ahead"
+    ],
+    [
+     3,
+     "e921839f-9d91-41a9-bc89-016af3c757aa",
+     "Consult the Star Charts"
+    ],
+    [
+     4,
+     "f1e9abfb-c3c8-483e-b446-5c2afc9f6394",
+     "Floodfarm Verge"
+    ],
+    [
+     2,
+     "61b6b1d1-4350-41c1-ac47-835b2831f24a",
+     "Jeskai Revelation"
+    ],
+    [
+     3,
+     "522dd417-364b-44ab-8ca9-fb55db5f26a6",
+     "Get Lost"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "d057289d-5e28-43d5-8ff3-4a1bc723477d",
+     "Day of Judgment"
+    ],
+    [
+     1,
+     "9adc3750-0ddb-4f2c-a0e7-131e59d4cba5",
+     "Cursed Recording"
+    ],
+    [
+     3,
+     "ead1ee6a-e0da-46d5-89e8-31e8c0270bc2",
+     "No More Lies"
+    ],
+    [
+     2,
+     "099b8d2c-b482-48dd-b6bc-dedf546d66c5",
+     "Marang River Regent // Coil and Catch // Marang River Regent"
+    ],
+    [
+     3,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ],
+    [
+     4,
+     "ccfb8b4d-651c-418a-aa19-cb23105b3f2f",
+     "Meticulous Archive"
+    ],
+    [
+     3,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     3,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     3,
+     "7e64b1dc-a238-4bff-98ff-2bea44340568",
+     "Overlord of the Mistmoors"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     3,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     4,
+     "a202276b-1f1b-4277-95ee-26877a204f5e",
+     "Sunbillow Verge"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     1,
+     "9adc3750-0ddb-4f2c-a0e7-131e59d4cba5",
+     "Cursed Recording"
+    ],
+    [
+     2,
+     "be922360-ee9f-4cfb-bf10-d481c5de5cb1",
+     "The Unagi of Kyoshi Island"
+    ],
+    [
+     3,
+     "020de6d7-f5a2-4036-ad25-451e5977b4d4",
+     "Beza, the Bounding Spring"
+    ],
+    [
+     2,
+     "3f404fe4-4335-4dcc-ba90-78246c4b880b",
+     "Elspeth's Smite"
+    ],
+    [
+     1,
+     "7e64b1dc-a238-4bff-98ff-2bea44340568",
+     "Overlord of the Mistmoors"
+    ],
+    [
+     2,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Roberto Soto",
+   "place": 19,
+   "points": 27,
+   "archetype": "Simic Ouroboroid",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     4,
+     "c52eaa87-9251-4a47-83fd-04e582ade612",
+     "Willowrush Verge"
+    ],
+    [
+     2,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     2,
+     "b9df2cdf-397c-458d-89cf-911568737ffa",
+     "Mockingbird"
+    ],
+    [
+     1,
+     "0935faa2-fb90-48db-8a92-906ba0f374c7",
+     "Restless Vinestalk"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "5998f07e-01f9-4d02-94dd-867c7166463f",
+     "Jackal, Genius Geneticist"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "915b75d1-b5e3-4aca-a54c-beaccef0a2e4",
+     "Innkeeper's Talent"
+    ],
+    [
+     4,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     4,
+     "0a356d04-2e86-435b-9766-27b93b468a61",
+     "Gene Pollinator"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     2,
+     "0259f063-3e3f-4e07-9066-f748d4819829",
+     "Nature's Rhythm"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     2,
+     "2993dc7d-723d-4a9b-94bd-4bb02a9f7243",
+     "Tishana's Tidebinder"
+    ],
+    [
+     4,
+     "50ab0194-c7dc-4f11-abc0-1a82393cc42e",
+     "Pawpatch Recruit"
+    ],
+    [
+     2,
+     "5a242eab-204c-4411-860f-c0f3582a8f38",
+     "Tyvar, the Pummeler"
+    ],
+    [
+     4,
+     "50d6fd91-23d3-4d32-804f-6233e4386904",
+     "Ouroboroid"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     3,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     1,
+     "2993dc7d-723d-4a9b-94bd-4bb02a9f7243",
+     "Tishana's Tidebinder"
+    ],
+    [
+     2,
+     "46ce3698-e4e6-44e9-8b99-2b12a703e91e",
+     "Keen-Eyed Curator"
+    ],
+    [
+     2,
+     "07e15387-f346-4fa0-b556-d1c52d4acc07",
+     "Sab-Sunen, Luxa Embodied"
+    ],
+    [
+     2,
+     "8cb36a67-9206-4665-a03f-64f52ba559c4",
+     "Into the Flood Maw"
+    ],
+    [
+     1,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     1,
+     "0a8d0217-ff24-4177-b6be-707eb2b6b9e9",
+     "Insidious Fungus"
+    ],
+    [
+     1,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ben Stark",
+   "place": 20,
+   "points": 27,
+   "archetype": "Golgari Dragons",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "da1e019c-2ffb-412d-90d7-f2e5e5c44c4b",
+     "Bloomvine Regent // Claim Territory // Bloomvine Regent"
+    ],
+    [
+     1,
+     "62511d43-8eaf-405a-9c81-7bd593d3a01e",
+     "Ygra, Eater of All"
+    ],
+    [
+     4,
+     "7e16595f-bdeb-422e-b99a-bfc0ed52e9f8",
+     "Restless Cottage"
+    ],
+    [
+     4,
+     "9e0fd3bf-f47a-4f06-8ff1-73f6bf5d1e03",
+     "Shared Roots"
+    ],
+    [
+     1,
+     "92cfba68-12f6-4f97-9187-0f6a39656a0f",
+     "The Soul Stone"
+    ],
+    [
+     2,
+     "840119bf-e60f-4ff7-9c9b-d420d09df545",
+     "Underground Mortuary"
+    ],
+    [
+     4,
+     "7e97a242-0bac-4f18-9228-e98ecca36254",
+     "Scavenger Regent // Exude Toxin"
+    ],
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "109cdefd-e8cc-4ac7-b6ba-2cfdef8d780f",
+     "Icetill Explorer"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "378a6203-0d47-4165-bdc2-43dfdfb4d15d",
+     "Urgent Necropsy"
+    ],
+    [
+     2,
+     "776341cb-d2ec-423f-9250-92dc8bd8d503",
+     "Bitter Triumph"
+    ],
+    [
+     2,
+     "c6e0574c-3e2b-4c40-b17a-05bce3d49309",
+     "Wastewood Verge"
+    ],
+    [
+     2,
+     "de1ae205-ca5b-4d26-8194-ca85f1406e53",
+     "Ba Sing Se"
+    ],
+    [
+     4,
+     "947b40a2-e272-4ef6-85fb-3d767a21bc7a",
+     "Esper Origins // Summon: Esper Maduin"
+    ],
+    [
+     2,
+     "ec74ae5d-1284-443c-9842-18954f8cf5a8",
+     "Disruptive Stormbrood // Petty Revenge"
+    ],
+    [
+     2,
+     "3c0f99b8-0222-4fac-932a-eb5d77826564",
+     "Soulstone Sanctuary"
+    ],
+    [
+     4,
+     "c4023e1f-26e3-4225-98d0-3d33f6654616",
+     "Caustic Exhale"
+    ],
+    [
+     3,
+     "652e87af-7cf0-407f-9fb7-1a630fb8dd47",
+     "Overlord of the Balemurk"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "032ec6e2-6cc3-4a97-9cc7-3233f5e11904",
+     "Reclamation Sage"
+    ],
+    [
+     3,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     3,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     3,
+     "dc857129-533c-41d1-8e8b-1c0443030d69",
+     "Day of Black Sun"
+    ],
+    [
+     1,
+     "62511d43-8eaf-405a-9c81-7bd593d3a01e",
+     "Ygra, Eater of All"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Tomoaki Ogasawara",
+   "place": 21,
+   "points": 27,
+   "archetype": "Sultai Reanimator",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "c52eaa87-9251-4a47-83fd-04e582ade612",
+     "Willowrush Verge"
+    ],
+    [
+     1,
+     "ca4b6689-04ee-4227-9bdc-cb5a9590c745",
+     "Hedge Maze"
+    ],
+    [
+     2,
+     "840119bf-e60f-4ff7-9c9b-d420d09df545",
+     "Underground Mortuary"
+    ],
+    [
+     2,
+     "a0d3bb63-2977-41b2-bcc3-2488e6696cb8",
+     "Harvester of Misery"
+    ],
+    [
+     4,
+     "5f694917-f434-4459-bc86-caf9ac1c80e7",
+     "Awaken the Honored Dead"
+    ],
+    [
+     4,
+     "0fb9a8a2-4331-4259-9460-a37397554962",
+     "Bringer of the Last Gift"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     4,
+     "636cc915-9d1b-4ffe-9e74-795b78663911",
+     "Superior Spider-Man"
+    ],
+    [
+     3,
+     "9ae13026-960a-4d31-b775-d47209a1e313",
+     "Ardyn, the Usurper"
+    ],
+    [
+     4,
+     "776341cb-d2ec-423f-9250-92dc8bd8d503",
+     "Bitter Triumph"
+    ],
+    [
+     4,
+     "ad50214c-4d0e-4f95-9098-fd7d64dbf7f4",
+     "Broodspinner"
+    ],
+    [
+     4,
+     "66fa2326-1b5d-41fb-b919-83bf9f383577",
+     "Blooming Marsh"
+    ],
+    [
+     1,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     1,
+     "08d80efc-9542-4ba2-824c-c8615d8d07f2",
+     "Undercity Sewers"
+    ],
+    [
+     2,
+     "c6e0574c-3e2b-4c40-b17a-05bce3d49309",
+     "Wastewood Verge"
+    ],
+    [
+     3,
+     "ec7d550b-9e13-4249-89c7-6ad43f71ea11",
+     "Analyze the Pollen"
+    ],
+    [
+     4,
+     "300fd0a2-23e6-4da9-bfaa-ad626097d5b5",
+     "Oblivious Bookworm"
+    ],
+    [
+     3,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     1,
+     "f8e17f4f-080d-4bba-bd05-ca27e94ccecc",
+     "Terror of the Peaks"
+    ],
+    [
+     4,
+     "652e87af-7cf0-407f-9fb7-1a630fb8dd47",
+     "Overlord of the Balemurk"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "48a1d55e-0b71-4724-ab2a-6d2c87e86b5b",
+     "Webstrike Elite"
+    ],
+    [
+     3,
+     "e46f6644-6bf1-47b1-817c-906bd3eca99f",
+     "Deep-Cavern Bat"
+    ],
+    [
+     4,
+     "121bd1af-da21-4937-a911-377c5b430796",
+     "Intimidation Tactics"
+    ],
+    [
+     1,
+     "378a6203-0d47-4165-bdc2-43dfdfb4d15d",
+     "Urgent Necropsy"
+    ],
+    [
+     2,
+     "df9409e6-bd6d-4b5b-b807-fcf347ee940a",
+     "Glarb, Calamity's Augur"
+    ],
+    [
+     1,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     1,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "ec74ae5d-1284-443c-9842-18954f8cf5a8",
+     "Disruptive Stormbrood // Petty Revenge"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Alex Rohan",
+   "place": 22,
+   "points": 25,
+   "archetype": "Temur Otters",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "c61374e5-a7f6-455e-a40b-a481751b536b",
+     "Bushwhack"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     4,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     2,
+     "5f4d0c87-7d59-41d5-9910-86765a0c144b",
+     "Song of Totentanz"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     2,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     2,
+     "0259f063-3e3f-4e07-9066-f748d4819829",
+     "Nature's Rhythm"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "d0be5969-0442-4557-a5fc-bee56e1835c2",
+     "Thundertrap Trainer"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "3577c47e-76d3-4659-b922-31c4b74be3a0",
+     "Enduring Vitality"
+    ],
+    [
+     3,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     2,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     1,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     2,
+     "106e9c0d-67a2-4db7-97d9-03e1ea1b40b5",
+     "Cryogen Relic"
+    ],
+    [
+     3,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     2,
+     "3c970f43-17da-4187-a084-efd53b579067",
+     "Ral, Crackling Wit"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     2,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Rei Zhang",
+   "place": 23,
+   "points": 25,
+   "archetype": "Temur Otters",
+   "format": "Standard",
+   "main": [
+    [
+     3,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     3,
+     "5f4d0c87-7d59-41d5-9910-86765a0c144b",
+     "Song of Totentanz"
+    ],
+    [
+     2,
+     "c61374e5-a7f6-455e-a40b-a481751b536b",
+     "Bushwhack"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     1,
+     "3c970f43-17da-4187-a084-efd53b579067",
+     "Ral, Crackling Wit"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     3,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     1,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     2,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     1,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     3,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     4,
+     "d0be5969-0442-4557-a5fc-bee56e1835c2",
+     "Thundertrap Trainer"
+    ],
+    [
+     2,
+     "d87be8c6-7a1f-4db8-ada1-b1a030f03877",
+     "Rakshasa's Bargain"
+    ],
+    [
+     4,
+     "3577c47e-76d3-4659-b922-31c4b74be3a0",
+     "Enduring Vitality"
+    ],
+    [
+     1,
+     "8cb36a67-9206-4665-a03f-64f52ba559c4",
+     "Into the Flood Maw"
+    ],
+    [
+     1,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     3,
+     "ec7d550b-9e13-4249-89c7-6ad43f71ea11",
+     "Analyze the Pollen"
+    ],
+    [
+     4,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     2,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     1,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     1,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "623c1873-cd83-4a5f-b391-fd0d2bb89061",
+     "Thunder Magic"
+    ],
+    [
+     1,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     1,
+     "57fe941c-a830-4570-afe2-18f93c7a7b84",
+     "Obliterating Bolt"
+    ],
+    [
+     2,
+     "b6b2d63f-5b8c-47ee-8712-58596e0e9e94",
+     "Dreamdew Entrancer"
+    ],
+    [
+     1,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     2,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     2,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Yoshihiko Ikawa",
+   "place": 24,
+   "points": 25,
+   "archetype": "Jeskai Control",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "dd3a4b64-0987-4e9b-a18d-c54365438857",
+     "Dispelling Exhale"
+    ],
+    [
+     1,
+     "35c60b66-8c85-432e-90fe-99c19d21ed15",
+     "Cori Mountain Monastery"
+    ],
+    [
+     2,
+     "9ea747cf-5d04-4aa7-bdc3-8145860cd1ba",
+     "Elegant Parlor"
+    ],
+    [
+     2,
+     "d2bcff58-7a8a-46ef-b6b3-39501d4c8e6e",
+     "Thundering Falls"
+    ],
+    [
+     1,
+     "339f5334-b65a-445a-a016-20e997e0b4bb",
+     "Mistrise Village"
+    ],
+    [
+     1,
+     "367bb252-41e1-4f98-9d22-442dd332cccf",
+     "Parting Gust"
+    ],
+    [
+     4,
+     "f1e9abfb-c3c8-483e-b446-5c2afc9f6394",
+     "Floodfarm Verge"
+    ],
+    [
+     1,
+     "dfd5939e-a71a-4e16-9b93-752162be4ccd",
+     "Seam Rip"
+    ],
+    [
+     2,
+     "61b6b1d1-4350-41c1-ac47-835b2831f24a",
+     "Jeskai Revelation"
+    ],
+    [
+     4,
+     "522dd417-364b-44ab-8ca9-fb55db5f26a6",
+     "Get Lost"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "d3bdd3f2-9e38-436a-93a3-f87d9f4d4f86",
+     "Shiko, Paragon of the Way"
+    ],
+    [
+     3,
+     "d057289d-5e28-43d5-8ff3-4a1bc723477d",
+     "Day of Judgment"
+    ],
+    [
+     1,
+     "ead1ee6a-e0da-46d5-89e8-31e8c0270bc2",
+     "No More Lies"
+    ],
+    [
+     1,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     3,
+     "680a8e14-053f-4cde-a060-e1b36873cf14",
+     "Rediscover the Way"
+    ],
+    [
+     4,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     4,
+     "ccfb8b4d-651c-418a-aa19-cb23105b3f2f",
+     "Meticulous Archive"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     4,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     3,
+     "099b8d2c-b482-48dd-b6bc-dedf546d66c5",
+     "Marang River Regent // Coil and Catch // Marang River Regent"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     1,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     2,
+     "a202276b-1f1b-4277-95ee-26877a204f5e",
+     "Sunbillow Verge"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "58916455-844c-4d97-908f-8205bdc117c0",
+     "Exorcise"
+    ],
+    [
+     1,
+     "ba557e19-a409-4c02-a9ac-a8fb77762e43",
+     "Kutzil's Flanker"
+    ],
+    [
+     1,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     1,
+     "57fe941c-a830-4570-afe2-18f93c7a7b84",
+     "Obliterating Bolt"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     2,
+     "7e64b1dc-a238-4bff-98ff-2bea44340568",
+     "Overlord of the Mistmoors"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     3,
+     "b12cbda1-ac09-49eb-96b3-a4df27bc37ea",
+     "Voice of Victory"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Marc Tobiasch",
+   "place": 25,
+   "points": 25,
+   "archetype": "Simic Otters",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "c52eaa87-9251-4a47-83fd-04e582ade612",
+     "Willowrush Verge"
+    ],
+    [
+     2,
+     "54175132-2c44-4749-8dfd-d08dcc63e4b3",
+     "Elusive Otter // Grove's Bounty"
+    ],
+    [
+     3,
+     "b2f3c27e-b646-4449-901a-8b809cdfa84e",
+     "Get Out"
+    ],
+    [
+     4,
+     "c61374e5-a7f6-455e-a40b-a481751b536b",
+     "Bushwhack"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     3,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "d0be5969-0442-4557-a5fc-bee56e1835c2",
+     "Thundertrap Trainer"
+    ],
+    [
+     3,
+     "3577c47e-76d3-4659-b922-31c4b74be3a0",
+     "Enduring Vitality"
+    ],
+    [
+     1,
+     "8cb36a67-9206-4665-a03f-64f52ba559c4",
+     "Into the Flood Maw"
+    ],
+    [
+     1,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     4,
+     "29b537f5-4d9f-40ed-b38b-e8faa2b5af7d",
+     "Splash Portal"
+    ],
+    [
+     4,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "b2f3c27e-b646-4449-901a-8b809cdfa84e",
+     "Get Out"
+    ],
+    [
+     2,
+     "2993dc7d-723d-4a9b-94bd-4bb02a9f7243",
+     "Tishana's Tidebinder"
+    ],
+    [
+     2,
+     "7bb51602-60e8-4730-b11c-2870d6b42e20",
+     "Azure Beastbinder"
+    ],
+    [
+     3,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     2,
+     "09955b4b-6052-4c27-8b63-9548482b3c5c",
+     "Heritage Reclamation"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "6fec368d-374d-4318-861b-ff478ba51a3c",
+     "Octopus Form"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "James Dimitrov",
+   "place": 26,
+   "points": 25,
+   "archetype": "Izzet Prowess",
+   "format": "Standard",
+   "main": [
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     4,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "d0be5969-0442-4557-a5fc-bee56e1835c2",
+     "Thundertrap Trainer"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "4dcd0583-cee0-46a6-ba43-93bca5eb0428",
+     "Astrologian's Planisphere"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "29b537f5-4d9f-40ed-b38b-e8faa2b5af7d",
+     "Splash Portal"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     2,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ],
+    [
+     4,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "e7af31ff-fa1b-4225-b3bc-fde80ac72d0a",
+     "Frostcliff Siege"
+    ],
+    [
+     2,
+     "b2f3c27e-b646-4449-901a-8b809cdfa84e",
+     "Get Out"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "3c970f43-17da-4187-a084-efd53b579067",
+     "Ral, Crackling Wit"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Kenta Harane",
+   "place": 27,
+   "points": 24,
+   "archetype": "Sultai Reanimator",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "c52eaa87-9251-4a47-83fd-04e582ade612",
+     "Willowrush Verge"
+    ],
+    [
+     2,
+     "840119bf-e60f-4ff7-9c9b-d420d09df545",
+     "Underground Mortuary"
+    ],
+    [
+     1,
+     "ca4b6689-04ee-4227-9bdc-cb5a9590c745",
+     "Hedge Maze"
+    ],
+    [
+     2,
+     "a0d3bb63-2977-41b2-bcc3-2488e6696cb8",
+     "Harvester of Misery"
+    ],
+    [
+     4,
+     "5f694917-f434-4459-bc86-caf9ac1c80e7",
+     "Awaken the Honored Dead"
+    ],
+    [
+     4,
+     "0fb9a8a2-4331-4259-9460-a37397554962",
+     "Bringer of the Last Gift"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     4,
+     "636cc915-9d1b-4ffe-9e74-795b78663911",
+     "Superior Spider-Man"
+    ],
+    [
+     3,
+     "9ae13026-960a-4d31-b775-d47209a1e313",
+     "Ardyn, the Usurper"
+    ],
+    [
+     4,
+     "776341cb-d2ec-423f-9250-92dc8bd8d503",
+     "Bitter Triumph"
+    ],
+    [
+     4,
+     "66fa2326-1b5d-41fb-b919-83bf9f383577",
+     "Blooming Marsh"
+    ],
+    [
+     4,
+     "ad50214c-4d0e-4f95-9098-fd7d64dbf7f4",
+     "Broodspinner"
+    ],
+    [
+     1,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     1,
+     "08d80efc-9542-4ba2-824c-c8615d8d07f2",
+     "Undercity Sewers"
+    ],
+    [
+     2,
+     "c6e0574c-3e2b-4c40-b17a-05bce3d49309",
+     "Wastewood Verge"
+    ],
+    [
+     3,
+     "ec7d550b-9e13-4249-89c7-6ad43f71ea11",
+     "Analyze the Pollen"
+    ],
+    [
+     4,
+     "300fd0a2-23e6-4da9-bfaa-ad626097d5b5",
+     "Oblivious Bookworm"
+    ],
+    [
+     3,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     1,
+     "f8e17f4f-080d-4bba-bd05-ca27e94ccecc",
+     "Terror of the Peaks"
+    ],
+    [
+     4,
+     "652e87af-7cf0-407f-9fb7-1a630fb8dd47",
+     "Overlord of the Balemurk"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "48a1d55e-0b71-4724-ab2a-6d2c87e86b5b",
+     "Webstrike Elite"
+    ],
+    [
+     3,
+     "e46f6644-6bf1-47b1-817c-906bd3eca99f",
+     "Deep-Cavern Bat"
+    ],
+    [
+     4,
+     "121bd1af-da21-4937-a911-377c5b430796",
+     "Intimidation Tactics"
+    ],
+    [
+     1,
+     "378a6203-0d47-4165-bdc2-43dfdfb4d15d",
+     "Urgent Necropsy"
+    ],
+    [
+     2,
+     "df9409e6-bd6d-4b5b-b807-fcf347ee940a",
+     "Glarb, Calamity's Augur"
+    ],
+    [
+     1,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     1,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "ec74ae5d-1284-443c-9842-18954f8cf5a8",
+     "Disruptive Stormbrood // Petty Revenge"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Karl Sarap",
+   "place": 28,
+   "points": 24,
+   "archetype": "Golgari Ouroboroid",
+   "format": "Standard",
+   "main": [
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "0b23d9aa-d4ed-4ccf-8810-4a4d11d6fb9c",
+     "Lively Dirge"
+    ],
+    [
+     2,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     1,
+     "46ce3698-e4e6-44e9-8b99-2b12a703e91e",
+     "Keen-Eyed Curator"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     1,
+     "2bbb33e3-7d03-457c-92bb-b0c943615fa1",
+     "Koh, the Face Stealer"
+    ],
+    [
+     4,
+     "0a356d04-2e86-435b-9766-27b93b468a61",
+     "Gene Pollinator"
+    ],
+    [
+     1,
+     "c0f9e604-a8bf-4c7d-8480-487e8076e1d8",
+     "Damage Control Crew"
+    ],
+    [
+     4,
+     "0259f063-3e3f-4e07-9066-f748d4819829",
+     "Nature's Rhythm"
+    ],
+    [
+     4,
+     "66fa2326-1b5d-41fb-b919-83bf9f383577",
+     "Blooming Marsh"
+    ],
+    [
+     4,
+     "c6e0574c-3e2b-4c40-b17a-05bce3d49309",
+     "Wastewood Verge"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     3,
+     "2038138e-2e52-41e4-90fc-443fa054c5c0",
+     "Shoot the Sheriff"
+    ],
+    [
+     1,
+     "b707c131-de13-4d4d-839d-b9f47d62f090",
+     "Faunsbane Troll"
+    ],
+    [
+     3,
+     "8281f2b9-e81b-48da-812a-8713b2adf8ab",
+     "Spider Manifestation"
+    ],
+    [
+     1,
+     "5a242eab-204c-4411-860f-c0f3582a8f38",
+     "Tyvar, the Pummeler"
+    ],
+    [
+     2,
+     "e46f6644-6bf1-47b1-817c-906bd3eca99f",
+     "Deep-Cavern Bat"
+    ],
+    [
+     4,
+     "50d6fd91-23d3-4d32-804f-6233e4386904",
+     "Ouroboroid"
+    ],
+    [
+     3,
+     "652e87af-7cf0-407f-9fb7-1a630fb8dd47",
+     "Overlord of the Balemurk"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3509171e-8d7d-4e9e-97a1-58e6c7d225ed",
+     "Summon: Fenrir"
+    ],
+    [
+     2,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     3,
+     "121bd1af-da21-4937-a911-377c5b430796",
+     "Intimidation Tactics"
+    ],
+    [
+     1,
+     "652e87af-7cf0-407f-9fb7-1a630fb8dd47",
+     "Overlord of the Balemurk"
+    ],
+    [
+     1,
+     "f5cdb413-2b72-4dc6-b93d-2532ac2ae568",
+     "Black Cat, Cunning Thief"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     1,
+     "de1ae205-ca5b-4d26-8194-ca85f1406e53",
+     "Ba Sing Se"
+    ],
+    [
+     1,
+     "0eaea4fd-a377-4541-9bdd-14921034a975",
+     "Doorkeeper Thrull"
+    ],
+    [
+     1,
+     "26c09127-8225-4ba2-9f97-f5558b1c41b5",
+     "Gastal Raider"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Masahide Moriyama",
+   "place": 29,
+   "points": 24,
+   "archetype": "Simic Ouroboroid",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     4,
+     "c52eaa87-9251-4a47-83fd-04e582ade612",
+     "Willowrush Verge"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     3,
+     "b9df2cdf-397c-458d-89cf-911568737ffa",
+     "Mockingbird"
+    ],
+    [
+     1,
+     "7bb51602-60e8-4730-b11c-2870d6b42e20",
+     "Azure Beastbinder"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     2,
+     "611bfaa6-b098-48d9-9e49-1e7dc8687f15",
+     "Repulsive Mutation"
+    ],
+    [
+     3,
+     "5998f07e-01f9-4d02-94dd-867c7166463f",
+     "Jackal, Genius Geneticist"
+    ],
+    [
+     4,
+     "915b75d1-b5e3-4aca-a54c-beaccef0a2e4",
+     "Innkeeper's Talent"
+    ],
+    [
+     4,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     4,
+     "0a356d04-2e86-435b-9766-27b93b468a61",
+     "Gene Pollinator"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     2,
+     "0259f063-3e3f-4e07-9066-f748d4819829",
+     "Nature's Rhythm"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     2,
+     "2993dc7d-723d-4a9b-94bd-4bb02a9f7243",
+     "Tishana's Tidebinder"
+    ],
+    [
+     4,
+     "50ab0194-c7dc-4f11-abc0-1a82393cc42e",
+     "Pawpatch Recruit"
+    ],
+    [
+     1,
+     "5a242eab-204c-4411-860f-c0f3582a8f38",
+     "Tyvar, the Pummeler"
+    ],
+    [
+     4,
+     "50d6fd91-23d3-4d32-804f-6233e4386904",
+     "Ouroboroid"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     1,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     2,
+     "9d2460c3-8eeb-4f35-b6f6-748c478664c7",
+     "Enduring Curiosity"
+    ],
+    [
+     2,
+     "07e15387-f346-4fa0-b556-d1c52d4acc07",
+     "Sab-Sunen, Luxa Embodied"
+    ],
+    [
+     2,
+     "a1bd1e83-40ac-449f-838c-ef308f275a5d",
+     "Kitnap"
+    ],
+    [
+     2,
+     "3d240726-5214-4493-8537-29bf65db1e4b",
+     "Unable to Scream"
+    ],
+    [
+     2,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Charles Wong",
+   "place": 30,
+   "points": 24,
+   "archetype": "Golgari Ouroboroid",
+   "format": "Standard",
+   "main": [
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "0b23d9aa-d4ed-4ccf-8810-4a4d11d6fb9c",
+     "Lively Dirge"
+    ],
+    [
+     2,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     1,
+     "46ce3698-e4e6-44e9-8b99-2b12a703e91e",
+     "Keen-Eyed Curator"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     1,
+     "2bbb33e3-7d03-457c-92bb-b0c943615fa1",
+     "Koh, the Face Stealer"
+    ],
+    [
+     4,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     4,
+     "0a356d04-2e86-435b-9766-27b93b468a61",
+     "Gene Pollinator"
+    ],
+    [
+     1,
+     "c0f9e604-a8bf-4c7d-8480-487e8076e1d8",
+     "Damage Control Crew"
+    ],
+    [
+     4,
+     "0259f063-3e3f-4e07-9066-f748d4819829",
+     "Nature's Rhythm"
+    ],
+    [
+     4,
+     "66fa2326-1b5d-41fb-b919-83bf9f383577",
+     "Blooming Marsh"
+    ],
+    [
+     4,
+     "c6e0574c-3e2b-4c40-b17a-05bce3d49309",
+     "Wastewood Verge"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     3,
+     "2038138e-2e52-41e4-90fc-443fa054c5c0",
+     "Shoot the Sheriff"
+    ],
+    [
+     1,
+     "b707c131-de13-4d4d-839d-b9f47d62f090",
+     "Faunsbane Troll"
+    ],
+    [
+     3,
+     "8281f2b9-e81b-48da-812a-8713b2adf8ab",
+     "Spider Manifestation"
+    ],
+    [
+     1,
+     "5a242eab-204c-4411-860f-c0f3582a8f38",
+     "Tyvar, the Pummeler"
+    ],
+    [
+     2,
+     "e46f6644-6bf1-47b1-817c-906bd3eca99f",
+     "Deep-Cavern Bat"
+    ],
+    [
+     4,
+     "50d6fd91-23d3-4d32-804f-6233e4386904",
+     "Ouroboroid"
+    ],
+    [
+     3,
+     "652e87af-7cf0-407f-9fb7-1a630fb8dd47",
+     "Overlord of the Balemurk"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3509171e-8d7d-4e9e-97a1-58e6c7d225ed",
+     "Summon: Fenrir"
+    ],
+    [
+     2,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     3,
+     "121bd1af-da21-4937-a911-377c5b430796",
+     "Intimidation Tactics"
+    ],
+    [
+     1,
+     "652e87af-7cf0-407f-9fb7-1a630fb8dd47",
+     "Overlord of the Balemurk"
+    ],
+    [
+     1,
+     "f5cdb413-2b72-4dc6-b93d-2532ac2ae568",
+     "Black Cat, Cunning Thief"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     1,
+     "de1ae205-ca5b-4d26-8194-ca85f1406e53",
+     "Ba Sing Se"
+    ],
+    [
+     1,
+     "0eaea4fd-a377-4541-9bdd-14921034a975",
+     "Doorkeeper Thrull"
+    ],
+    [
+     1,
+     "26c09127-8225-4ba2-9f97-f5558b1c41b5",
+     "Gastal Raider"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Max Rappaport",
+   "place": 31,
+   "points": 24,
+   "archetype": "Dimir Midrange",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "b4ee6843-bb79-4665-9763-83f656863dc5",
+     "Stab"
+    ],
+    [
+     4,
+     "43c69d19-c06c-470a-bdba-a0335ff2d655",
+     "Floodpits Drowner"
+    ],
+    [
+     4,
+     "fa43077b-5d8b-4fb1-8dda-2a9185e6715e",
+     "Kaito, Bane of Nightmares"
+    ],
+    [
+     2,
+     "74947e47-c4ff-4f47-9845-befa7403cbde",
+     "Preacher of the Schism"
+    ],
+    [
+     2,
+     "e4719557-d94e-490f-8a56-c1867a01d2ef",
+     "Cecil, Dark Knight // Cecil, Redeemed Paladin"
+    ],
+    [
+     2,
+     "df20f85b-5f81-4ee4-8487-55d90109ac36",
+     "Restless Reef"
+    ],
+    [
+     5,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     4,
+     "9d2460c3-8eeb-4f35-b6f6-748c478664c7",
+     "Enduring Curiosity"
+    ],
+    [
+     2,
+     "776341cb-d2ec-423f-9250-92dc8bd8d503",
+     "Bitter Triumph"
+    ],
+    [
+     3,
+     "2038138e-2e52-41e4-90fc-443fa054c5c0",
+     "Shoot the Sheriff"
+    ],
+    [
+     2,
+     "e5e19326-3e90-439c-a3b2-749d43a1af0c",
+     "Tragic Trajectory"
+    ],
+    [
+     4,
+     "4ec9d9eb-14e2-47ea-88a2-d2394e363784",
+     "Spyglass Siren"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     2,
+     "2993dc7d-723d-4a9b-94bd-4bb02a9f7243",
+     "Tishana's Tidebinder"
+    ],
+    [
+     3,
+     "3c0f99b8-0222-4fac-932a-eb5d77826564",
+     "Soulstone Sanctuary"
+    ],
+    [
+     4,
+     "e46f6644-6bf1-47b1-817c-906bd3eca99f",
+     "Deep-Cavern Bat"
+    ],
+    [
+     4,
+     "d71bda4c-3dee-4398-8fd0-f77d8743b887",
+     "Gloomlake Verge"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "903d114b-1899-4e67-bee3-af0673850388",
+     "Faebloom Trick"
+    ],
+    [
+     1,
+     "74947e47-c4ff-4f47-9845-befa7403cbde",
+     "Preacher of the Schism"
+    ],
+    [
+     2,
+     "1216900e-93e3-41a4-b354-9c81938639c2",
+     "Vren, the Relentless"
+    ],
+    [
+     2,
+     "2993dc7d-723d-4a9b-94bd-4bb02a9f7243",
+     "Tishana's Tidebinder"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "be922360-ee9f-4cfb-bf10-d481c5de5cb1",
+     "The Unagi of Kyoshi Island"
+    ],
+    [
+     3,
+     "dc857129-533c-41d1-8e8b-1c0443030d69",
+     "Day of Black Sun"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Andrei Klepatch",
+   "place": 32,
+   "points": 24,
+   "archetype": "Temur Otters",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "c52eaa87-9251-4a47-83fd-04e582ade612",
+     "Willowrush Verge"
+    ],
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     3,
+     "5f4d0c87-7d59-41d5-9910-86765a0c144b",
+     "Song of Totentanz"
+    ],
+    [
+     2,
+     "c61374e5-a7f6-455e-a40b-a481751b536b",
+     "Bushwhack"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     1,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     2,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     1,
+     "ec7d550b-9e13-4249-89c7-6ad43f71ea11",
+     "Analyze the Pollen"
+    ],
+    [
+     4,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     2,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "d0be5969-0442-4557-a5fc-bee56e1835c2",
+     "Thundertrap Trainer"
+    ],
+    [
+     4,
+     "3577c47e-76d3-4659-b922-31c4b74be3a0",
+     "Enduring Vitality"
+    ],
+    [
+     4,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     2,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     2,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     1,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     1,
+     "05a039ad-1689-4d13-b393-6c1219583b5d",
+     "Sleight of Hand"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     2,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     1,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     2,
+     "3c970f43-17da-4187-a084-efd53b579067",
+     "Ral, Crackling Wit"
+    ],
+    [
+     1,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     2,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     1,
+     "e93782e3-1b93-459a-a7de-06c3b6591e6f",
+     "Turtle-Duck"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Christopher Leonard Huu Nguyen",
+   "place": 33,
+   "points": 24,
+   "archetype": "Dimir Bounce",
+   "format": "Standard",
+   "main": [
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     3,
+     "121bd1af-da21-4937-a911-377c5b430796",
+     "Intimidation Tactics"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     1,
+     "df20f85b-5f81-4ee4-8487-55d90109ac36",
+     "Restless Reef"
+    ],
+    [
+     2,
+     "b2f3c27e-b646-4449-901a-8b809cdfa84e",
+     "Get Out"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "431d6a2b-e22c-4921-a5f1-dd672f764f78",
+     "Grim Bauble"
+    ],
+    [
+     3,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "0ee28549-5909-4372-8376-34010b7b6654",
+     "Fear of Isolation"
+    ],
+    [
+     1,
+     "2038138e-2e52-41e4-90fc-443fa054c5c0",
+     "Shoot the Sheriff"
+    ],
+    [
+     1,
+     "3d2bd4f6-174d-411a-b930-9161aeefd33a",
+     "Tinybones Joins Up"
+    ],
+    [
+     2,
+     "e5e19326-3e90-439c-a3b2-749d43a1af0c",
+     "Tragic Trajectory"
+    ],
+    [
+     4,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     1,
+     "b9ac4856-5cdb-479f-b0f5-7fa0b232a5ff",
+     "Bottomless Pool // Locker Room"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     4,
+     "d71bda4c-3dee-4398-8fd0-f77d8743b887",
+     "Gloomlake Verge"
+    ],
+    [
+     4,
+     "201b8936-18f4-4881-a1d4-c308cf3832bf",
+     "The Legend of Kuruk // Avatar Kuruk"
+    ],
+    [
+     4,
+     "da82ca96-a613-4d00-9e6b-1fece4fc23d0",
+     "Nowhere to Run"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "0127c13f-7b0f-44c3-8b35-97f306c5f239",
+     "Strategic Betrayal"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "e5e19326-3e90-439c-a3b2-749d43a1af0c",
+     "Tragic Trajectory"
+    ],
+    [
+     1,
+     "dc857129-533c-41d1-8e8b-1c0443030d69",
+     "Day of Black Sun"
+    ],
+    [
+     2,
+     "04e2afbe-0c08-42bc-93e6-662066a958bf",
+     "Deadly Cover-Up"
+    ],
+    [
+     3,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jennifer-Rose Holloway",
+   "place": 34,
+   "points": 24,
+   "archetype": "Jeskai Control",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "35c60b66-8c85-432e-90fe-99c19d21ed15",
+     "Cori Mountain Monastery"
+    ],
+    [
+     3,
+     "d2bcff58-7a8a-46ef-b6b3-39501d4c8e6e",
+     "Thundering Falls"
+    ],
+    [
+     2,
+     "91320daf-f69c-4350-b0fc-4bb37a6904b1",
+     "Restless Anchorage"
+    ],
+    [
+     2,
+     "cbf09050-39d0-463b-96db-9e22011ae0d8",
+     "Aang, Swift Savior // Aang and La, Ocean's Fury"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "646f9ad8-9d18-4b42-954a-e21a62e9f0e8",
+     "Aang's Iceberg"
+    ],
+    [
+     1,
+     "93953926-a644-49bb-9b5a-4c8f19114c7e",
+     "Demolition Field"
+    ],
+    [
+     4,
+     "f1e9abfb-c3c8-483e-b446-5c2afc9f6394",
+     "Floodfarm Verge"
+    ],
+    [
+     3,
+     "522dd417-364b-44ab-8ca9-fb55db5f26a6",
+     "Get Lost"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "d3bdd3f2-9e38-436a-93a3-f87d9f4d4f86",
+     "Shiko, Paragon of the Way"
+    ],
+    [
+     2,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     3,
+     "ead1ee6a-e0da-46d5-89e8-31e8c0270bc2",
+     "No More Lies"
+    ],
+    [
+     2,
+     "d057289d-5e28-43d5-8ff3-4a1bc723477d",
+     "Day of Judgment"
+    ],
+    [
+     4,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     2,
+     "ccfb8b4d-651c-418a-aa19-cb23105b3f2f",
+     "Meticulous Archive"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     4,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     3,
+     "5f143d87-35fb-40e3-94ae-f85cfff9adb5",
+     "Gwen Stacy // Ghost-Spider"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     1,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     4,
+     "201b8936-18f4-4881-a1d4-c308cf3832bf",
+     "The Legend of Kuruk // Avatar Kuruk"
+    ],
+    [
+     2,
+     "c9a45c28-826e-4e6e-8adc-1368ea1af11a",
+     "Ultima"
+    ],
+    [
+     3,
+     "a202276b-1f1b-4277-95ee-26877a204f5e",
+     "Sunbillow Verge"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     2,
+     "646f9ad8-9d18-4b42-954a-e21a62e9f0e8",
+     "Aang's Iceberg"
+    ],
+    [
+     2,
+     "2993dc7d-723d-4a9b-94bd-4bb02a9f7243",
+     "Tishana's Tidebinder"
+    ],
+    [
+     1,
+     "3d240726-5214-4493-8537-29bf65db1e4b",
+     "Unable to Scream"
+    ],
+    [
+     1,
+     "9d2460c3-8eeb-4f35-b6f6-748c478664c7",
+     "Enduring Curiosity"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     4,
+     "b12cbda1-ac09-49eb-96b3-a4df27bc37ea",
+     "Voice of Victory"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Vinícius Karam",
+   "place": 35,
+   "points": 24,
+   "archetype": "Bant Airbending",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "cbf09050-39d0-463b-96db-9e22011ae0d8",
+     "Aang, Swift Savior // Aang and La, Ocean's Fury"
+    ],
+    [
+     4,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     1,
+     "d31fd12f-b4dd-4bc3-ace4-703dabd0f607",
+     "Aven Interrupter"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     3,
+     "f1e9abfb-c3c8-483e-b446-5c2afc9f6394",
+     "Floodfarm Verge"
+    ],
+    [
+     4,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     4,
+     "0a356d04-2e86-435b-9766-27b93b468a61",
+     "Gene Pollinator"
+    ],
+    [
+     4,
+     "96e5d4a1-e59f-4140-823f-a17e15ee5d8d",
+     "Aang, at the Crossroads // Aang, Destined Savior"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "68f36dfa-bbd2-4860-b09b-37e35136be72",
+     "Bramble Familiar // Fetch Quest"
+    ],
+    [
+     2,
+     "0259f063-3e3f-4e07-9066-f748d4819829",
+     "Nature's Rhythm"
+    ],
+    [
+     2,
+     "c4d2fdf9-637d-4e97-ae33-45f2d27bf8cd",
+     "Airbender Ascension"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "cce328b9-6100-417e-9ddf-808bbe3e3bc5",
+     "Hushwood Verge"
+    ],
+    [
+     4,
+     "3ca32660-bf5f-4398-bef6-a0ec8bc767cf",
+     "Doc Aurlock, Grizzled Genius"
+    ],
+    [
+     1,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     4,
+     "03c141ca-11e4-4927-a6bd-980ee1203c73",
+     "Appa, Steadfast Guardian"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "d31fd12f-b4dd-4bc3-ace4-703dabd0f607",
+     "Aven Interrupter"
+    ],
+    [
+     4,
+     "dfd5939e-a71a-4e16-9b93-752162be4ccd",
+     "Seam Rip"
+    ],
+    [
+     2,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     1,
+     "e3431dae-969c-4896-9f9e-a80e7bec4bdf",
+     "Avatar's Wrath"
+    ],
+    [
+     3,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     3,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Cory Lack",
+   "place": 36,
+   "points": 24,
+   "archetype": "Izzet Lessons",
+   "format": "Standard",
+   "main": [
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "0259a9ed-0558-4183-b737-871ed5573c32",
+     "Gran-Gran"
+    ],
+    [
+     1,
+     "282dfeaa-6243-4f92-838a-5cb54fa85184",
+     "Three Steps Ahead"
+    ],
+    [
+     2,
+     "22d0a848-2126-48f0-9050-38daaf93b1d0",
+     "Agna Qel'a"
+    ],
+    [
+     4,
+     "522a04ff-cbfe-47b0-bd29-ef6fc27a6905",
+     "Combustion Technique"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "a9282f91-638e-414b-8b3d-9a99e30aec96",
+     "Firebending Lesson"
+    ],
+    [
+     4,
+     "e69e8de4-b521-4888-8074-17f1efe2f345",
+     "Monument to Endurance"
+    ],
+    [
+     2,
+     "8cb36a67-9206-4665-a03f-64f52ba559c4",
+     "Into the Flood Maw"
+    ],
+    [
+     4,
+     "a63eb744-71c4-447d-9372-c3a734f022c5",
+     "Accumulate Wisdom"
+    ],
+    [
+     4,
+     "82333385-631f-4abf-b159-bb367f1c6fd9",
+     "Abandon Attachments"
+    ],
+    [
+     3,
+     "cb184995-700f-4900-994a-4ce7fd12f942",
+     "It'll Quench Ya!"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "ea734863-5793-49d6-b10e-109432aec0a3",
+     "Artist's Talent"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     3,
+     "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
+     "Slagstorm"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     2,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Justin Schabel",
+   "place": 37,
+   "points": 24,
+   "archetype": "Izzet Lessons",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     1,
+     "d2bcff58-7a8a-46ef-b6b3-39501d4c8e6e",
+     "Thundering Falls"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "0259a9ed-0558-4183-b737-871ed5573c32",
+     "Gran-Gran"
+    ],
+    [
+     1,
+     "e7af31ff-fa1b-4225-b3bc-fde80ac72d0a",
+     "Frostcliff Siege"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     2,
+     "3c970f43-17da-4187-a084-efd53b579067",
+     "Ral, Crackling Wit"
+    ],
+    [
+     1,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     2,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     4,
+     "522a04ff-cbfe-47b0-bd29-ef6fc27a6905",
+     "Combustion Technique"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "a9282f91-638e-414b-8b3d-9a99e30aec96",
+     "Firebending Lesson"
+    ],
+    [
+     4,
+     "a63eb744-71c4-447d-9372-c3a734f022c5",
+     "Accumulate Wisdom"
+    ],
+    [
+     3,
+     "82333385-631f-4abf-b159-bb367f1c6fd9",
+     "Abandon Attachments"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     1,
+     "cb184995-700f-4900-994a-4ce7fd12f942",
+     "It'll Quench Ya!"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     2,
+     "a62e6cf4-1adb-4c28-b24b-91287bb23e96",
+     "Geralf, the Fleshwright"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "b2f3c27e-b646-4449-901a-8b809cdfa84e",
+     "Get Out"
+    ],
+    [
+     2,
+     "2ed1879a-83b8-48df-a6d2-fe28e912b4c5",
+     "Slagstorm"
+    ],
+    [
+     2,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     1,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Gabriel Nassif",
+   "place": 38,
+   "points": 24,
+   "archetype": "Izzet Lessons",
+   "format": "Standard",
+   "main": [
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "0259a9ed-0558-4183-b737-871ed5573c32",
+     "Gran-Gran"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     1,
+     "22d0a848-2126-48f0-9050-38daaf93b1d0",
+     "Agna Qel'a"
+    ],
+    [
+     4,
+     "522a04ff-cbfe-47b0-bd29-ef6fc27a6905",
+     "Combustion Technique"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "a9282f91-638e-414b-8b3d-9a99e30aec96",
+     "Firebending Lesson"
+    ],
+    [
+     4,
+     "e69e8de4-b521-4888-8074-17f1efe2f345",
+     "Monument to Endurance"
+    ],
+    [
+     4,
+     "a63eb744-71c4-447d-9372-c3a734f022c5",
+     "Accumulate Wisdom"
+    ],
+    [
+     3,
+     "82333385-631f-4abf-b159-bb367f1c6fd9",
+     "Abandon Attachments"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     1,
+     "cb184995-700f-4900-994a-4ce7fd12f942",
+     "It'll Quench Ya!"
+    ],
+    [
+     4,
+     "ea734863-5793-49d6-b10e-109432aec0a3",
+     "Artist's Talent"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "5e6faa98-cf55-430d-87ce-8085f68aa20a",
+     "Price of Freedom"
+    ],
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     1,
+     "82333385-631f-4abf-b159-bb367f1c6fd9",
+     "Abandon Attachments"
+    ],
+    [
+     1,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     3,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "cb184995-700f-4900-994a-4ce7fd12f942",
+     "It'll Quench Ya!"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Connor Mackenzie",
+   "place": 39,
+   "points": 24,
+   "archetype": "Izzet Looting",
+   "format": "Standard",
+   "main": [
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "e7af31ff-fa1b-4225-b3bc-fde80ac72d0a",
+     "Frostcliff Siege"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "68f84643-c0f9-4d31-ba2e-38b65ab45d04",
+     "Tiger-Seal"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     3,
+     "d64687e4-ec37-4db2-9e60-4626c7a3b011",
+     "Winternight Stories"
+    ],
+    [
+     2,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "ff78f166-cca2-44bc-abe3-3a338bf543be",
+     "Duelist of the Mind"
+    ],
+    [
+     2,
+     "8cb36a67-9206-4665-a03f-64f52ba559c4",
+     "Into the Flood Maw"
+    ],
+    [
+     4,
+     "236ce592-1321-4a7c-b695-fd84496f8924",
+     "Fear of Missing Out"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     4,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "a93a8edf-2879-4cae-b3b9-b46298270823",
+     "Hydro-Man, Fluid Felon"
+    ],
+    [
+     2,
+     "b2f3c27e-b646-4449-901a-8b809cdfa84e",
+     "Get Out"
+    ],
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     1,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "5020628c-5e47-4a83-89c3-7bf5726e69ad",
+     "Ruinous Rampage"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     2,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Andy Garcia-Romo",
+   "place": 40,
+   "points": 22,
+   "archetype": "Jeskai Control",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "d2bcff58-7a8a-46ef-b6b3-39501d4c8e6e",
+     "Thundering Falls"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "646f9ad8-9d18-4b42-954a-e21a62e9f0e8",
+     "Aang's Iceberg"
+    ],
+    [
+     4,
+     "f1e9abfb-c3c8-483e-b446-5c2afc9f6394",
+     "Floodfarm Verge"
+    ],
+    [
+     2,
+     "dfd5939e-a71a-4e16-9b93-752162be4ccd",
+     "Seam Rip"
+    ],
+    [
+     3,
+     "522dd417-364b-44ab-8ca9-fb55db5f26a6",
+     "Get Lost"
+    ],
+    [
+     4,
+     "d3bdd3f2-9e38-436a-93a3-f87d9f4d4f86",
+     "Shiko, Paragon of the Way"
+    ],
+    [
+     2,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     1,
+     "03c141ca-11e4-4927-a6bd-980ee1203c73",
+     "Appa, Steadfast Guardian"
+    ],
+    [
+     4,
+     "ead1ee6a-e0da-46d5-89e8-31e8c0270bc2",
+     "No More Lies"
+    ],
+    [
+     4,
+     "680a8e14-053f-4cde-a060-e1b36873cf14",
+     "Rediscover the Way"
+    ],
+    [
+     2,
+     "d057289d-5e28-43d5-8ff3-4a1bc723477d",
+     "Day of Judgment"
+    ],
+    [
+     4,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     4,
+     "ccfb8b4d-651c-418a-aa19-cb23105b3f2f",
+     "Meticulous Archive"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     1,
+     "2e82520a-9da3-49ae-b5c8-37e7ac8853fe",
+     "Split Up"
+    ],
+    [
+     4,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     1,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     2,
+     "a202276b-1f1b-4277-95ee-26877a204f5e",
+     "Sunbillow Verge"
+    ],
+    [
+     2,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     2,
+     "2993dc7d-723d-4a9b-94bd-4bb02a9f7243",
+     "Tishana's Tidebinder"
+    ],
+    [
+     1,
+     "58916455-844c-4d97-908f-8205bdc117c0",
+     "Exorcise"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     3,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     2,
+     "7e64b1dc-a238-4bff-98ff-2bea44340568",
+     "Overlord of the Mistmoors"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ],
+    [
+     2,
+     "71c714a2-baa9-4082-bc8e-ceadbea231e0",
+     "Riverchurn Monument"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Arch Dota",
+   "place": 41,
+   "points": 22,
+   "archetype": "Izzet Lessons",
+   "format": "Standard",
+   "main": [
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "0259a9ed-0558-4183-b737-871ed5573c32",
+     "Gran-Gran"
+    ],
+    [
+     2,
+     "3c345e24-1726-45ac-91ca-e348d1e7acfe",
+     "Eddymurk Crab"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     2,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     4,
+     "522a04ff-cbfe-47b0-bd29-ef6fc27a6905",
+     "Combustion Technique"
+    ],
+    [
+     1,
+     "6badc583-fabb-4d63-b70c-e7380acafc23",
+     "Roiling Dragonstorm"
+    ],
+    [
+     2,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "a9282f91-638e-414b-8b3d-9a99e30aec96",
+     "Firebending Lesson"
+    ],
+    [
+     4,
+     "a63eb744-71c4-447d-9372-c3a734f022c5",
+     "Accumulate Wisdom"
+    ],
+    [
+     4,
+     "82333385-631f-4abf-b159-bb367f1c6fd9",
+     "Abandon Attachments"
+    ],
+    [
+     2,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     3,
+     "cb184995-700f-4900-994a-4ce7fd12f942",
+     "It'll Quench Ya!"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     1,
+     "6badc583-fabb-4d63-b70c-e7380acafc23",
+     "Roiling Dragonstorm"
+    ],
+    [
+     1,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     1,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     2,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Reid Duke",
+   "place": 42,
+   "points": 21,
+   "archetype": "Izzet Lessons",
+   "format": "Standard",
+   "main": [
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "0259a9ed-0558-4183-b737-871ed5573c32",
+     "Gran-Gran"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     1,
+     "22d0a848-2126-48f0-9050-38daaf93b1d0",
+     "Agna Qel'a"
+    ],
+    [
+     4,
+     "522a04ff-cbfe-47b0-bd29-ef6fc27a6905",
+     "Combustion Technique"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "a9282f91-638e-414b-8b3d-9a99e30aec96",
+     "Firebending Lesson"
+    ],
+    [
+     4,
+     "e69e8de4-b521-4888-8074-17f1efe2f345",
+     "Monument to Endurance"
+    ],
+    [
+     4,
+     "a63eb744-71c4-447d-9372-c3a734f022c5",
+     "Accumulate Wisdom"
+    ],
+    [
+     3,
+     "82333385-631f-4abf-b159-bb367f1c6fd9",
+     "Abandon Attachments"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "ea734863-5793-49d6-b10e-109432aec0a3",
+     "Artist's Talent"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     3,
+     "5e6faa98-cf55-430d-87ce-8085f68aa20a",
+     "Price of Freedom"
+    ],
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     3,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Samuel Chang",
+   "place": 43,
+   "points": 21,
+   "archetype": "Bant Airbending",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "cbf09050-39d0-463b-96db-9e22011ae0d8",
+     "Aang, Swift Savior // Aang and La, Ocean's Fury"
+    ],
+    [
+     3,
+     "c61374e5-a7f6-455e-a40b-a481751b536b",
+     "Bushwhack"
+    ],
+    [
+     4,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     1,
+     "f1e9abfb-c3c8-483e-b446-5c2afc9f6394",
+     "Floodfarm Verge"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     1,
+     "0259f063-3e3f-4e07-9066-f748d4819829",
+     "Nature's Rhythm"
+    ],
+    [
+     3,
+     "96e5d4a1-e59f-4140-823f-a17e15ee5d8d",
+     "Aang, at the Crossroads // Aang, Destined Savior"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "68f36dfa-bbd2-4860-b09b-37e35136be72",
+     "Bramble Familiar // Fetch Quest"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     3,
+     "c4d2fdf9-637d-4e97-ae33-45f2d27bf8cd",
+     "Airbender Ascension"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "cce328b9-6100-417e-9ddf-808bbe3e3bc5",
+     "Hushwood Verge"
+    ],
+    [
+     4,
+     "3ca32660-bf5f-4398-bef6-a0ec8bc767cf",
+     "Doc Aurlock, Grizzled Genius"
+    ],
+    [
+     1,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "50d6fd91-23d3-4d32-804f-6233e4386904",
+     "Ouroboroid"
+    ],
+    [
+     4,
+     "03c141ca-11e4-4927-a6bd-980ee1203c73",
+     "Appa, Steadfast Guardian"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "646f9ad8-9d18-4b42-954a-e21a62e9f0e8",
+     "Aang's Iceberg"
+    ],
+    [
+     1,
+     "2993dc7d-723d-4a9b-94bd-4bb02a9f7243",
+     "Tishana's Tidebinder"
+    ],
+    [
+     3,
+     "d31fd12f-b4dd-4bc3-ace4-703dabd0f607",
+     "Aven Interrupter"
+    ],
+    [
+     2,
+     "522dd417-364b-44ab-8ca9-fb55db5f26a6",
+     "Get Lost"
+    ],
+    [
+     4,
+     "dfd5939e-a71a-4e16-9b93-752162be4ccd",
+     "Seam Rip"
+    ],
+    [
+     1,
+     "e3431dae-969c-4896-9f9e-a80e7bec4bdf",
+     "Avatar's Wrath"
+    ],
+    [
+     2,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     1,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Albert Cordobés",
+   "place": 44,
+   "points": 21,
+   "archetype": "Temur Otters",
+   "format": "Standard",
+   "main": [
+    [
+     3,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "c61374e5-a7f6-455e-a40b-a481751b536b",
+     "Bushwhack"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     1,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     2,
+     "5f4d0c87-7d59-41d5-9910-86765a0c144b",
+     "Song of Totentanz"
+    ],
+    [
+     4,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     2,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     2,
+     "0259f063-3e3f-4e07-9066-f748d4819829",
+     "Nature's Rhythm"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "d0be5969-0442-4557-a5fc-bee56e1835c2",
+     "Thundertrap Trainer"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "3577c47e-76d3-4659-b922-31c4b74be3a0",
+     "Enduring Vitality"
+    ],
+    [
+     3,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     2,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     1,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     1,
+     "106e9c0d-67a2-4db7-97d9-03e1ea1b40b5",
+     "Cryogen Relic"
+    ],
+    [
+     1,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     1,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     3,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     2,
+     "3c970f43-17da-4187-a084-efd53b579067",
+     "Ral, Crackling Wit"
+    ],
+    [
+     2,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Marco Del Pivo",
+   "place": 45,
+   "points": 21,
+   "archetype": "Izzet Prowess",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "d2bcff58-7a8a-46ef-b6b3-39501d4c8e6e",
+     "Thundering Falls"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "b2f3c27e-b646-4449-901a-8b809cdfa84e",
+     "Get Out"
+    ],
+    [
+     1,
+     "ac2086fe-98ee-4280-9c7c-c5c2d6548a8b",
+     "Burst Lightning"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     1,
+     "3c970f43-17da-4187-a084-efd53b579067",
+     "Ral, Crackling Wit"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     1,
+     "22d0a848-2126-48f0-9050-38daaf93b1d0",
+     "Agna Qel'a"
+    ],
+    [
+     3,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     4,
+     "d0be5969-0442-4557-a5fc-bee56e1835c2",
+     "Thundertrap Trainer"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     1,
+     "8cb36a67-9206-4665-a03f-64f52ba559c4",
+     "Into the Flood Maw"
+    ],
+    [
+     3,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "29b537f5-4d9f-40ed-b38b-e8faa2b5af7d",
+     "Splash Portal"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     4,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     2,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "3c970f43-17da-4187-a084-efd53b579067",
+     "Ral, Crackling Wit"
+    ],
+    [
+     1,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Márcio Carvalho",
+   "place": 46,
+   "points": 21,
+   "archetype": "Izzet Prowess",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "d2bcff58-7a8a-46ef-b6b3-39501d4c8e6e",
+     "Thundering Falls"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "3c970f43-17da-4187-a084-efd53b579067",
+     "Ral, Crackling Wit"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     2,
+     "b2f3c27e-b646-4449-901a-8b809cdfa84e",
+     "Get Out"
+    ],
+    [
+     3,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "d0be5969-0442-4557-a5fc-bee56e1835c2",
+     "Thundertrap Trainer"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     1,
+     "8cb36a67-9206-4665-a03f-64f52ba559c4",
+     "Into the Flood Maw"
+    ],
+    [
+     3,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "29b537f5-4d9f-40ed-b38b-e8faa2b5af7d",
+     "Splash Portal"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ],
+    [
+     4,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     1,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "cf3234f2-09d7-4d8b-b871-3bf0fcb75b6d",
+     "Cut Propulsion"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Shih Feng Lin",
+   "place": 47,
+   "points": 21,
+   "archetype": "Sultai Reanimator",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "cae3ec72-436d-4086-9dcb-17b3d92ad5c4",
+     "Valgavoth, Terror Eater"
+    ],
+    [
+     1,
+     "f034e8a3-82f7-4c70-93ea-0bf2688f66e1",
+     "Zuko's Conviction"
+    ],
+    [
+     3,
+     "c52eaa87-9251-4a47-83fd-04e582ade612",
+     "Willowrush Verge"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "840119bf-e60f-4ff7-9c9b-d420d09df545",
+     "Underground Mortuary"
+    ],
+    [
+     2,
+     "a0d3bb63-2977-41b2-bcc3-2488e6696cb8",
+     "Harvester of Misery"
+    ],
+    [
+     4,
+     "0fb9a8a2-4331-4259-9460-a37397554962",
+     "Bringer of the Last Gift"
+    ],
+    [
+     4,
+     "5f694917-f434-4459-bc86-caf9ac1c80e7",
+     "Awaken the Honored Dead"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "9ae13026-960a-4d31-b775-d47209a1e313",
+     "Ardyn, the Usurper"
+    ],
+    [
+     3,
+     "66fa2326-1b5d-41fb-b919-83bf9f383577",
+     "Blooming Marsh"
+    ],
+    [
+     1,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     4,
+     "636cc915-9d1b-4ffe-9e74-795b78663911",
+     "Superior Spider-Man"
+    ],
+    [
+     4,
+     "776341cb-d2ec-423f-9250-92dc8bd8d503",
+     "Bitter Triumph"
+    ],
+    [
+     1,
+     "08d80efc-9542-4ba2-824c-c8615d8d07f2",
+     "Undercity Sewers"
+    ],
+    [
+     3,
+     "ec7d550b-9e13-4249-89c7-6ad43f71ea11",
+     "Analyze the Pollen"
+    ],
+    [
+     4,
+     "300fd0a2-23e6-4da9-bfaa-ad626097d5b5",
+     "Oblivious Bookworm"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     2,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ],
+    [
+     2,
+     "0259a9ed-0558-4183-b737-871ed5573c32",
+     "Gran-Gran"
+    ],
+    [
+     3,
+     "d71bda4c-3dee-4398-8fd0-f77d8743b887",
+     "Gloomlake Verge"
+    ],
+    [
+     4,
+     "652e87af-7cf0-407f-9fb7-1a630fb8dd47",
+     "Overlord of the Balemurk"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3ca32660-bf5f-4398-bef6-a0ec8bc767cf",
+     "Doc Aurlock, Grizzled Genius"
+    ],
+    [
+     3,
+     "121bd1af-da21-4937-a911-377c5b430796",
+     "Intimidation Tactics"
+    ],
+    [
+     1,
+     "5ac65688-0a74-4dc4-b6cb-12bdf8aed01e",
+     "Myojin of Night's Reach"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "df9409e6-bd6d-4b5b-b807-fcf347ee940a",
+     "Glarb, Calamity's Augur"
+    ],
+    [
+     2,
+     "ec74ae5d-1284-443c-9842-18954f8cf5a8",
+     "Disruptive Stormbrood // Petty Revenge"
+    ],
+    [
+     1,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     1,
+     "201b8936-18f4-4881-a1d4-c308cf3832bf",
+     "The Legend of Kuruk // Avatar Kuruk"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jelco Bodewes",
+   "place": 48,
+   "points": 21,
+   "archetype": "Izzet Looting",
+   "format": "Standard",
+   "main": [
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "e7af31ff-fa1b-4225-b3bc-fde80ac72d0a",
+     "Frostcliff Siege"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     3,
+     "68f84643-c0f9-4d31-ba2e-38b65ab45d04",
+     "Tiger-Seal"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     4,
+     "d64687e4-ec37-4db2-9e60-4626c7a3b011",
+     "Winternight Stories"
+    ],
+    [
+     2,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "ff78f166-cca2-44bc-abe3-3a338bf543be",
+     "Duelist of the Mind"
+    ],
+    [
+     3,
+     "e349be42-5f14-44a9-9608-281985c10e2d",
+     "Marauding Mako"
+    ],
+    [
+     4,
+     "236ce592-1321-4a7c-b695-fd84496f8924",
+     "Fear of Missing Out"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     4,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     1,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     1,
+     "30bb01c1-9253-4251-80e7-fb8236b3d858",
+     "Chandra, Spark Hunter"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "cf3234f2-09d7-4d8b-b871-3bf0fcb75b6d",
+     "Cut Propulsion"
+    ],
+    [
+     2,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     3,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Nam Dang",
+   "place": 49,
+   "points": 21,
+   "archetype": "Izzet Lessons",
+   "format": "Standard",
+   "main": [
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "0259a9ed-0558-4183-b737-871ed5573c32",
+     "Gran-Gran"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     1,
+     "22d0a848-2126-48f0-9050-38daaf93b1d0",
+     "Agna Qel'a"
+    ],
+    [
+     4,
+     "522a04ff-cbfe-47b0-bd29-ef6fc27a6905",
+     "Combustion Technique"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "a9282f91-638e-414b-8b3d-9a99e30aec96",
+     "Firebending Lesson"
+    ],
+    [
+     4,
+     "e69e8de4-b521-4888-8074-17f1efe2f345",
+     "Monument to Endurance"
+    ],
+    [
+     4,
+     "a63eb744-71c4-447d-9372-c3a734f022c5",
+     "Accumulate Wisdom"
+    ],
+    [
+     4,
+     "82333385-631f-4abf-b159-bb367f1c6fd9",
+     "Abandon Attachments"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     1,
+     "cb184995-700f-4900-994a-4ce7fd12f942",
+     "It'll Quench Ya!"
+    ],
+    [
+     4,
+     "ea734863-5793-49d6-b10e-109432aec0a3",
+     "Artist's Talent"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "77f1734d-ea0b-4344-8a9e-9d1a34eb6164",
+     "Fresh Start"
+    ],
+    [
+     1,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     1,
+     "282dfeaa-6243-4f92-838a-5cb54fa85184",
+     "Three Steps Ahead"
+    ],
+    [
+     2,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     3,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "cb184995-700f-4900-994a-4ce7fd12f942",
+     "It'll Quench Ya!"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Guillermo Sulimovich",
+   "place": 50,
+   "points": 21,
+   "archetype": "Bant Airbending",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "cbf09050-39d0-463b-96db-9e22011ae0d8",
+     "Aang, Swift Savior // Aang and La, Ocean's Fury"
+    ],
+    [
+     4,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     1,
+     "d31fd12f-b4dd-4bc3-ace4-703dabd0f607",
+     "Aven Interrupter"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     3,
+     "f1e9abfb-c3c8-483e-b446-5c2afc9f6394",
+     "Floodfarm Verge"
+    ],
+    [
+     4,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     4,
+     "0a356d04-2e86-435b-9766-27b93b468a61",
+     "Gene Pollinator"
+    ],
+    [
+     4,
+     "96e5d4a1-e59f-4140-823f-a17e15ee5d8d",
+     "Aang, at the Crossroads // Aang, Destined Savior"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "68f36dfa-bbd2-4860-b09b-37e35136be72",
+     "Bramble Familiar // Fetch Quest"
+    ],
+    [
+     2,
+     "0259f063-3e3f-4e07-9066-f748d4819829",
+     "Nature's Rhythm"
+    ],
+    [
+     2,
+     "c4d2fdf9-637d-4e97-ae33-45f2d27bf8cd",
+     "Airbender Ascension"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "cce328b9-6100-417e-9ddf-808bbe3e3bc5",
+     "Hushwood Verge"
+    ],
+    [
+     4,
+     "3ca32660-bf5f-4398-bef6-a0ec8bc767cf",
+     "Doc Aurlock, Grizzled Genius"
+    ],
+    [
+     1,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     4,
+     "03c141ca-11e4-4927-a6bd-980ee1203c73",
+     "Appa, Steadfast Guardian"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "d31fd12f-b4dd-4bc3-ace4-703dabd0f607",
+     "Aven Interrupter"
+    ],
+    [
+     4,
+     "dfd5939e-a71a-4e16-9b93-752162be4ccd",
+     "Seam Rip"
+    ],
+    [
+     2,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     1,
+     "e3431dae-969c-4896-9f9e-a80e7bec4bdf",
+     "Avatar's Wrath"
+    ],
+    [
+     3,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     3,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Eli Kassis",
+   "place": 51,
+   "points": 21,
+   "archetype": "Temur Otters",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     3,
+     "5f4d0c87-7d59-41d5-9910-86765a0c144b",
+     "Song of Totentanz"
+    ],
+    [
+     4,
+     "c61374e5-a7f6-455e-a40b-a481751b536b",
+     "Bushwhack"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     2,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     1,
+     "ec7d550b-9e13-4249-89c7-6ad43f71ea11",
+     "Analyze the Pollen"
+    ],
+    [
+     4,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     3,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "3577c47e-76d3-4659-b922-31c4b74be3a0",
+     "Enduring Vitality"
+    ],
+    [
+     2,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     4,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     2,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     2,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     1,
+     "201b8936-18f4-4881-a1d4-c308cf3832bf",
+     "The Legend of Kuruk // Avatar Kuruk"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "106e9c0d-67a2-4db7-97d9-03e1ea1b40b5",
+     "Cryogen Relic"
+    ],
+    [
+     1,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     1,
+     "be922360-ee9f-4cfb-bf10-d481c5de5cb1",
+     "The Unagi of Kyoshi Island"
+    ],
+    [
+     1,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "201b8936-18f4-4881-a1d4-c308cf3832bf",
+     "The Legend of Kuruk // Avatar Kuruk"
+    ],
+    [
+     2,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Adam Brace",
+   "place": 52,
+   "points": 21,
+   "archetype": "Jeskai Control",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "d2bcff58-7a8a-46ef-b6b3-39501d4c8e6e",
+     "Thundering Falls"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "646f9ad8-9d18-4b42-954a-e21a62e9f0e8",
+     "Aang's Iceberg"
+    ],
+    [
+     4,
+     "f1e9abfb-c3c8-483e-b446-5c2afc9f6394",
+     "Floodfarm Verge"
+    ],
+    [
+     2,
+     "dfd5939e-a71a-4e16-9b93-752162be4ccd",
+     "Seam Rip"
+    ],
+    [
+     3,
+     "522dd417-364b-44ab-8ca9-fb55db5f26a6",
+     "Get Lost"
+    ],
+    [
+     4,
+     "d3bdd3f2-9e38-436a-93a3-f87d9f4d4f86",
+     "Shiko, Paragon of the Way"
+    ],
+    [
+     1,
+     "03c141ca-11e4-4927-a6bd-980ee1203c73",
+     "Appa, Steadfast Guardian"
+    ],
+    [
+     2,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "ead1ee6a-e0da-46d5-89e8-31e8c0270bc2",
+     "No More Lies"
+    ],
+    [
+     4,
+     "680a8e14-053f-4cde-a060-e1b36873cf14",
+     "Rediscover the Way"
+    ],
+    [
+     2,
+     "d057289d-5e28-43d5-8ff3-4a1bc723477d",
+     "Day of Judgment"
+    ],
+    [
+     4,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     4,
+     "ccfb8b4d-651c-418a-aa19-cb23105b3f2f",
+     "Meticulous Archive"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     1,
+     "2e82520a-9da3-49ae-b5c8-37e7ac8853fe",
+     "Split Up"
+    ],
+    [
+     4,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     1,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     2,
+     "a202276b-1f1b-4277-95ee-26877a204f5e",
+     "Sunbillow Verge"
+    ],
+    [
+     2,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     2,
+     "2993dc7d-723d-4a9b-94bd-4bb02a9f7243",
+     "Tishana's Tidebinder"
+    ],
+    [
+     1,
+     "58916455-844c-4d97-908f-8205bdc117c0",
+     "Exorcise"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     3,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     2,
+     "7e64b1dc-a238-4bff-98ff-2bea44340568",
+     "Overlord of the Mistmoors"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ],
+    [
+     2,
+     "71c714a2-baa9-4082-bc8e-ceadbea231e0",
+     "Riverchurn Monument"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Tom Bot",
+   "place": 53,
+   "points": 19,
+   "archetype": "Temur Otters",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "c52eaa87-9251-4a47-83fd-04e582ade612",
+     "Willowrush Verge"
+    ],
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "c61374e5-a7f6-455e-a40b-a481751b536b",
+     "Bushwhack"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     2,
+     "3c970f43-17da-4187-a084-efd53b579067",
+     "Ral, Crackling Wit"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     2,
+     "ec7d550b-9e13-4249-89c7-6ad43f71ea11",
+     "Analyze the Pollen"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     2,
+     "5f4d0c87-7d59-41d5-9910-86765a0c144b",
+     "Song of Totentanz"
+    ],
+    [
+     3,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     2,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     3,
+     "d0be5969-0442-4557-a5fc-bee56e1835c2",
+     "Thundertrap Trainer"
+    ],
+    [
+     4,
+     "3577c47e-76d3-4659-b922-31c4b74be3a0",
+     "Enduring Vitality"
+    ],
+    [
+     4,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     2,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     2,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "b2f3c27e-b646-4449-901a-8b809cdfa84e",
+     "Get Out"
+    ],
+    [
+     1,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     1,
+     "e7af31ff-fa1b-4225-b3bc-fde80ac72d0a",
+     "Frostcliff Siege"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     1,
+     "57fe941c-a830-4570-afe2-18f93c7a7b84",
+     "Obliterating Bolt"
+    ],
+    [
+     3,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     1,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Mikko Airaksinen",
+   "place": 54,
+   "points": 18,
+   "archetype": "Temur Otters",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     3,
+     "5f4d0c87-7d59-41d5-9910-86765a0c144b",
+     "Song of Totentanz"
+    ],
+    [
+     4,
+     "c61374e5-a7f6-455e-a40b-a481751b536b",
+     "Bushwhack"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     2,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     3,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     1,
+     "ec7d550b-9e13-4249-89c7-6ad43f71ea11",
+     "Analyze the Pollen"
+    ],
+    [
+     4,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     3,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "3577c47e-76d3-4659-b922-31c4b74be3a0",
+     "Enduring Vitality"
+    ],
+    [
+     2,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     4,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     2,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     2,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     1,
+     "201b8936-18f4-4881-a1d4-c308cf3832bf",
+     "The Legend of Kuruk // Avatar Kuruk"
+    ],
+    [
+     1,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "106e9c0d-67a2-4db7-97d9-03e1ea1b40b5",
+     "Cryogen Relic"
+    ],
+    [
+     1,
+     "be922360-ee9f-4cfb-bf10-d481c5de5cb1",
+     "The Unagi of Kyoshi Island"
+    ],
+    [
+     1,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "201b8936-18f4-4881-a1d4-c308cf3832bf",
+     "The Legend of Kuruk // Avatar Kuruk"
+    ],
+    [
+     2,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Tatsuro Asano",
+   "place": 55,
+   "points": 18,
+   "archetype": "Izzet Lessons",
+   "format": "Standard",
+   "main": [
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     2,
+     "3c970f43-17da-4187-a084-efd53b579067",
+     "Ral, Crackling Wit"
+    ],
+    [
+     1,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     1,
+     "22d0a848-2126-48f0-9050-38daaf93b1d0",
+     "Agna Qel'a"
+    ],
+    [
+     2,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     4,
+     "522a04ff-cbfe-47b0-bd29-ef6fc27a6905",
+     "Combustion Technique"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "a9282f91-638e-414b-8b3d-9a99e30aec96",
+     "Firebending Lesson"
+    ],
+    [
+     2,
+     "82333385-631f-4abf-b159-bb367f1c6fd9",
+     "Abandon Attachments"
+    ],
+    [
+     2,
+     "4dcd0583-cee0-46a6-ba43-93bca5eb0428",
+     "Astrologian's Planisphere"
+    ],
+    [
+     4,
+     "a63eb744-71c4-447d-9372-c3a734f022c5",
+     "Accumulate Wisdom"
+    ],
+    [
+     2,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     2,
+     "cb184995-700f-4900-994a-4ce7fd12f942",
+     "It'll Quench Ya!"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     3,
+     "0259a9ed-0558-4183-b737-871ed5573c32",
+     "Gran-Gran"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     1,
+     "be922360-ee9f-4cfb-bf10-d481c5de5cb1",
+     "The Unagi of Kyoshi Island"
+    ],
+    [
+     1,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     3,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     2,
+     "201b8936-18f4-4881-a1d4-c308cf3832bf",
+     "The Legend of Kuruk // Avatar Kuruk"
+    ],
+    [
+     2,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Edgar Magalhaes",
+   "place": 56,
+   "points": 18,
+   "archetype": "Izzet Lessons",
+   "format": "Standard",
+   "main": [
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "0259a9ed-0558-4183-b737-871ed5573c32",
+     "Gran-Gran"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     1,
+     "22d0a848-2126-48f0-9050-38daaf93b1d0",
+     "Agna Qel'a"
+    ],
+    [
+     4,
+     "522a04ff-cbfe-47b0-bd29-ef6fc27a6905",
+     "Combustion Technique"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "a9282f91-638e-414b-8b3d-9a99e30aec96",
+     "Firebending Lesson"
+    ],
+    [
+     4,
+     "e69e8de4-b521-4888-8074-17f1efe2f345",
+     "Monument to Endurance"
+    ],
+    [
+     4,
+     "a63eb744-71c4-447d-9372-c3a734f022c5",
+     "Accumulate Wisdom"
+    ],
+    [
+     4,
+     "82333385-631f-4abf-b159-bb367f1c6fd9",
+     "Abandon Attachments"
+    ],
+    [
+     4,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     1,
+     "cb184995-700f-4900-994a-4ce7fd12f942",
+     "It'll Quench Ya!"
+    ],
+    [
+     4,
+     "ea734863-5793-49d6-b10e-109432aec0a3",
+     "Artist's Talent"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "5e6faa98-cf55-430d-87ce-8085f68aa20a",
+     "Price of Freedom"
+    ],
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     2,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     1,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     1,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     3,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Yasutaka Nagao",
+   "place": 57,
+   "points": 18,
+   "archetype": "Jeskai Artifacts",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "eb7a1f21-a66d-415b-8520-710b44890bb6",
+     "Simulacrum Synthesizer"
+    ],
+    [
+     2,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     3,
+     "cff7499a-44b0-4a2a-b96c-ed2cafb1a90d",
+     "Perilous Snare"
+    ],
+    [
+     4,
+     "f1e9abfb-c3c8-483e-b446-5c2afc9f6394",
+     "Floodfarm Verge"
+    ],
+    [
+     1,
+     "94e8b0a9-44a1-4dce-8d44-78681ae638a1",
+     "Fountainport"
+    ],
+    [
+     2,
+     "106e9c0d-67a2-4db7-97d9-03e1ea1b40b5",
+     "Cryogen Relic"
+    ],
+    [
+     3,
+     "1787ac2f-762d-4f3a-b7e5-12db6d3d470d",
+     "Repurposing Bay"
+    ],
+    [
+     3,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     1,
+     "57276db8-9d8d-4587-ae88-dfdc44343f17",
+     "The Fire Crystal"
+    ],
+    [
+     4,
+     "ccfb8b4d-651c-418a-aa19-cb23105b3f2f",
+     "Meticulous Archive"
+    ],
+    [
+     3,
+     "2e82520a-9da3-49ae-b5c8-37e7ac8853fe",
+     "Split Up"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     4,
+     "892a83a0-a3cb-4cfb-9106-4008e4e75c0f",
+     "United Battlefront"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "fa1ed9fa-5f77-4f7d-bab0-47c719cdc5bc",
+     "Spring-Loaded Sawblades // Bladewheel Chariot"
+    ],
+    [
+     4,
+     "55f3c721-e13a-406e-bc8e-d6cdc91ac477",
+     "Authority of the Consuls"
+    ],
+    [
+     3,
+     "e48a8160-cffe-4e00-a3e9-a59d7fc7b3a2",
+     "Weapons Manufacturing"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     2,
+     "10e0b563-4dfc-4530-a010-0ba40bdf02ac",
+     "Pinnacle Starcage"
+    ],
+    [
+     4,
+     "a202276b-1f1b-4277-95ee-26877a204f5e",
+     "Sunbillow Verge"
+    ],
+    [
+     4,
+     "c77dc11e-d95d-4e7e-bb24-d971c179e9b0",
+     "Legion Extruder"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     1,
+     "2e82520a-9da3-49ae-b5c8-37e7ac8853fe",
+     "Split Up"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     2,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     1,
+     "10e0b563-4dfc-4530-a010-0ba40bdf02ac",
+     "Pinnacle Starcage"
+    ],
+    [
+     4,
+     "b12cbda1-ac09-49eb-96b3-a4df27bc37ea",
+     "Voice of Victory"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Noé Offman",
+   "place": 58,
+   "points": 18,
+   "archetype": "Bant Airbending",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "cbf09050-39d0-463b-96db-9e22011ae0d8",
+     "Aang, Swift Savior // Aang and La, Ocean's Fury"
+    ],
+    [
+     4,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     1,
+     "d31fd12f-b4dd-4bc3-ace4-703dabd0f607",
+     "Aven Interrupter"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     3,
+     "f1e9abfb-c3c8-483e-b446-5c2afc9f6394",
+     "Floodfarm Verge"
+    ],
+    [
+     4,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     4,
+     "0a356d04-2e86-435b-9766-27b93b468a61",
+     "Gene Pollinator"
+    ],
+    [
+     4,
+     "96e5d4a1-e59f-4140-823f-a17e15ee5d8d",
+     "Aang, at the Crossroads // Aang, Destined Savior"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "68f36dfa-bbd2-4860-b09b-37e35136be72",
+     "Bramble Familiar // Fetch Quest"
+    ],
+    [
+     2,
+     "0259f063-3e3f-4e07-9066-f748d4819829",
+     "Nature's Rhythm"
+    ],
+    [
+     2,
+     "c4d2fdf9-637d-4e97-ae33-45f2d27bf8cd",
+     "Airbender Ascension"
+    ],
+    [
+     4,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     4,
+     "cce328b9-6100-417e-9ddf-808bbe3e3bc5",
+     "Hushwood Verge"
+    ],
+    [
+     4,
+     "3ca32660-bf5f-4398-bef6-a0ec8bc767cf",
+     "Doc Aurlock, Grizzled Genius"
+    ],
+    [
+     1,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     4,
+     "03c141ca-11e4-4927-a6bd-980ee1203c73",
+     "Appa, Steadfast Guardian"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "d31fd12f-b4dd-4bc3-ace4-703dabd0f607",
+     "Aven Interrupter"
+    ],
+    [
+     4,
+     "dfd5939e-a71a-4e16-9b93-752162be4ccd",
+     "Seam Rip"
+    ],
+    [
+     2,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     1,
+     "e3431dae-969c-4896-9f9e-a80e7bec4bdf",
+     "Avatar's Wrath"
+    ],
+    [
+     3,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     3,
+     "58582fac-4c42-4a1c-9ab1-4a892b500da4",
+     "Quantum Riddler"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Alex Friedrichsen",
+   "place": 59,
+   "points": 18,
+   "archetype": "Temur Otters",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     3,
+     "5f4d0c87-7d59-41d5-9910-86765a0c144b",
+     "Song of Totentanz"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "c61374e5-a7f6-455e-a40b-a481751b536b",
+     "Bushwhack"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     2,
+     "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+     "Starting Town"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     3,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     1,
+     "ec7d550b-9e13-4249-89c7-6ad43f71ea11",
+     "Analyze the Pollen"
+    ],
+    [
+     4,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     3,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "3577c47e-76d3-4659-b922-31c4b74be3a0",
+     "Enduring Vitality"
+    ],
+    [
+     2,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     4,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     2,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     2,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ],
+    [
+     1,
+     "201b8936-18f4-4881-a1d4-c308cf3832bf",
+     "The Legend of Kuruk // Avatar Kuruk"
+    ],
+    [
+     1,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "106e9c0d-67a2-4db7-97d9-03e1ea1b40b5",
+     "Cryogen Relic"
+    ],
+    [
+     1,
+     "be922360-ee9f-4cfb-bf10-d481c5de5cb1",
+     "The Unagi of Kyoshi Island"
+    ],
+    [
+     1,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "c4485bf9-e7ff-48b5-a983-02900939ee9d",
+     "Spider-Sense"
+    ],
+    [
+     1,
+     "201b8936-18f4-4881-a1d4-c308cf3832bf",
+     "The Legend of Kuruk // Avatar Kuruk"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     2,
+     "46665089-aa3d-44c3-964d-6638dfbb5782",
+     "Essence Scatter"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Quinn Tonole",
+   "place": 60,
+   "points": 18,
+   "archetype": "Mono-Red Aggro",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "f34b9bc4-7bfe-47fd-ba23-4eeeb46026eb",
+     "Lightning Strike"
+    ],
+    [
+     4,
+     "a78f981a-bf8a-42a4-b171-d655cc2cc1a2",
+     "Razorkin Needlehead"
+    ],
+    [
+     2,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     4,
+     "1b122fbb-c2e1-42d1-bfc5-fcacacdfa0bc",
+     "Burnout Bashtronaut"
+    ],
+    [
+     4,
+     "5b4b21ed-c24e-4038-83fb-bd7f3c3426cd",
+     "Emberheart Challenger"
+    ],
+    [
+     4,
+     "ac2086fe-98ee-4280-9c7c-c5c2d6548a8b",
+     "Burst Lightning"
+    ],
+    [
+     4,
+     "7e103748-3f76-42ce-a063-d0256b2dce2b",
+     "Rockface Village"
+    ],
+    [
+     19,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "d3b7b541-6f05-46c1-8031-c848c4bd4635",
+     "Ojer Axonil, Deepest Might // Temple of Power"
+    ],
+    [
+     4,
+     "031cfc7d-8bda-454b-b88a-15d3f5fe47e2",
+     "Hired Claw"
+    ],
+    [
+     1,
+     "e8fd428f-7521-4e6a-86b7-835f20ee3c5c",
+     "Kellan, Planar Trailblazer"
+    ],
+    [
+     4,
+     "4b96d003-d3b4-4181-9f50-06a3e6eb1916",
+     "Full Bore"
+    ],
+    [
+     4,
+     "9635d79e-62ec-4d80-ae37-2793489cc13b",
+     "Nova Hellkite"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "0c38f159-367b-4e4b-94cd-bf1b0721c3a8",
+     "Magebane Lizard"
+    ],
+    [
+     2,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     2,
+     "a5ae75de-0dff-44bf-9dc6-5895ab3ae731",
+     "Twisted Fealty"
+    ],
+    [
+     4,
+     "479adf64-f42c-4cb6-bf25-648c044bca8b",
+     "Sunspine Lynx"
+    ],
+    [
+     1,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     2,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "James Moore",
+   "place": 61,
+   "points": 15,
+   "archetype": "Temur Otters",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "c52eaa87-9251-4a47-83fd-04e582ade612",
+     "Willowrush Verge"
+    ],
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "c61374e5-a7f6-455e-a40b-a481751b536b",
+     "Bushwhack"
+    ],
+    [
+     4,
+     "00c1788d-c52f-4839-9cd8-11fb86c418b6",
+     "Stormchaser's Talent"
+    ],
+    [
+     2,
+     "3c970f43-17da-4187-a084-efd53b579067",
+     "Ral, Crackling Wit"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "10d33e95-3e5d-447e-ba4a-acd3c33b4045",
+     "Torch the Tower"
+    ],
+    [
+     4,
+     "acd881eb-f3b4-4174-9fc2-e3c7c213886b",
+     "Boomerang Basics"
+    ],
+    [
+     2,
+     "ec7d550b-9e13-4249-89c7-6ad43f71ea11",
+     "Analyze the Pollen"
+    ],
+    [
+     2,
+     "5f4d0c87-7d59-41d5-9910-86765a0c144b",
+     "Song of Totentanz"
+    ],
+    [
+     3,
+     "2b0afb89-0944-4861-b9c3-e909e2ac215e",
+     "Badgermole Cub"
+    ],
+    [
+     2,
+     "d5f31713-d380-42ba-8052-4b8d9beb3958",
+     "Roaring Furnace // Steaming Sauna"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "17770eeb-ecbf-4510-af2d-acececfbe146",
+     "Multiversal Passage"
+    ],
+    [
+     3,
+     "d0be5969-0442-4557-a5fc-bee56e1835c2",
+     "Thundertrap Trainer"
+    ],
+    [
+     4,
+     "3577c47e-76d3-4659-b922-31c4b74be3a0",
+     "Enduring Vitality"
+    ],
+    [
+     4,
+     "2251e34e-4ce8-4452-9dc6-d8cce8583996",
+     "Stock Up"
+    ],
+    [
+     2,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     2,
+     "510a6ac5-f098-4145-ac07-771b1b6f7cdf",
+     "Riverpyre Verge"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "97326cad-b13c-4e52-82ce-850a39e5ff08",
+     "Torpor Orb"
+    ],
+    [
+     1,
+     "e7af31ff-fa1b-4225-b3bc-fde80ac72d0a",
+     "Frostcliff Siege"
+    ],
+    [
+     2,
+     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd",
+     "Ghost Vacuum"
+    ],
+    [
+     1,
+     "8dd2e73a-d1b4-4d26-857f-9eb8e384c8ff",
+     "Iroh's Demonstration"
+    ],
+    [
+     1,
+     "4879c8f0-8832-4290-bc71-9838940f75cd",
+     "Valley Floodcaller"
+    ],
+    [
+     3,
+     "fa99cf82-ebf1-4526-ab9c-b24eb2970f2a",
+     "Pawpatch Formation"
+    ],
+    [
+     2,
+     "e4bcd4ea-e7cd-4471-8f3b-18bb51d3d70c",
+     "Pyroclasm"
+    ],
+    [
+     1,
+     "c87db803-3490-41bc-af7a-78f99bcd77c8",
+     "Fire Magic"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-31",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  }
+ ],
+ "unresolved": [],
+ "fuzzy": {}
+}

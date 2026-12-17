@@ -155,6 +155,9 @@ def main():
     brackets = {b["event_id"]: b["matches"] for b in json.load(open(D("data", "brackets.json")))}
     players = json.load(open(D("data", "players.json")))
     used, deck_index, ev_index = set(), [], []
+    used2, day2_index = set(), []  # Day 2 decks beyond the Top 8: a separate index the site loads on demand
+    for f in glob.glob(os.path.join(OUT, "events", "*.day2.json")):
+        os.remove(f)
     shutil.rmtree(os.path.join(OUT, "pools"), ignore_errors=True)  # rebuilt below; indices are remapped in place
     pool_cards = {}  # oid -> index into pool-cards.json, shared by every event's pool file
 
@@ -244,6 +247,38 @@ def main():
         if pool_parts:
             dump({"event_id": e["id"], "parts": pool_parts}, "pools", e["id"] + ".json")
         rec["has_pool"] = bool(pool_parts)
+        d2_path = D("build", "day2", e["id"] + ".json")
+        if os.path.exists(d2_path) and not upcoming:
+            d2 = json.load(open(d2_path))
+            extra = []
+            for d in d2["decks"]:
+                if d["top8"]:
+                    continue
+                for q, oid, _ in d["main"] + d["side"]:
+                    if oid:
+                        used2.add(oid)
+                part = part_for({**d, "limited": False}, specs.get(e["id"], [])) or {}
+                j = len(extra)
+                extra.append({"i": j, "player": d["player"], "player_id": d.get("player_id"), "place": d.get("place"),
+                              "points": d.get("points"), "archetype": d.get("archetype"), "family": d.get("family"),
+                              "family_source": d.get("family_source"), "family_conf": d.get("family_conf"),
+                              "family_like": d.get("family_like"), "format": format_name({**d, "limited": False}, part, e),
+                              "type": part.get("type"), "limited": False, "fidelity": d["fidelity"],
+                              "source_url": d["source_url"], "main": d["main"], "side": d["side"],
+                              "curve": d.get("curve"), "colors": d.get("colors"), "lands": d.get("lands"),
+                              "creatures": d.get("creatures"), "spells": d.get("spells"), "c": deck_colors(d, cards), "stage": "day2"})
+                day2_index.append({"e": e["id"], "y": int(e["date"][:4]), "t": part.get("type"), "i": j, "p": d["player"],
+                                   "pid": d.get("player_id"), "pl": d.get("place"), "k": deck_colors(d, cards),
+                                   "a": d.get("archetype"), "f": d.get("family"), "lim": False, "sw": 0, "d2": 1,
+                                   "c": sorted({oid for _, oid, _ in d["main"] if oid}),
+                                   "s": sorted({oid for _, oid, _ in d["side"] if oid})})
+            cov = d2["coverage"]
+            rec["day2"] = {"decks": len(extra), "field": d2["field"], "rule": cov.get("rule"),
+                           "players": cov.get("day2_players"), "cut_known": cov.get("cut_known", True), "published": cov.get("published"),
+                           "source": cov.get("source"), "url": cov.get("event_page"), "families": d2["families"]}
+            dump({"event_id": e["id"], "coverage": cov, "decks": extra, "metagame": d2["metagame"],
+                  "families": d2["families"], "top_cards": d2["top_cards"], "field": d2["field"]},
+                 "events", e["id"] + ".day2.json")
         dump({**rec, "formats": parts, "standings": dk["standings"], "bracket": [] if upcoming else brackets.get(e["id"], []),
               "decks": decks, "metagame": stats.get("metagame"), "top_cards": stats.get("top_cards")},
              "events", e["id"] + ".json")
@@ -272,11 +307,22 @@ def main():
           "events": ev_index,
           "players": [{"id": p["id"], "name": p["name"], "aliases": p["aliases"], "top8s": p["top8s"]} for p in players],
           "decks": deck_index, "cards": card_rows}, "index.json")
-    dump({o: cards[o]["text"] for o in ids}, "cards-text.json")
+    # Day 2 index: cards the Top 8 index lacks are appended after its rows, so positions run on from there
+    extra_ids = sorted(used2 - set(ids), key=lambda o: cards[o]["name"])
+    pos2 = {**pos, **{o: len(ids) + i for i, o in enumerate(extra_ids)}}
+    for d in day2_index:
+        d["c"] = [pos2[o] for o in d["c"]]
+        d["s"] = [pos2[o] for o in d["s"]]
+    dump({"cards": [[o, cards[o]["name"], cards[o]["mana"], cards[o]["cmc"], cards[o]["type"], cards[o]["pt"],
+                     "".join(cards[o]["colors"]), (cards[o]["img"] or "").removeprefix(IMG),
+                     cards[o]["printings"][0][1] if cards[o]["printings"] else None] for o in extra_ids],
+          "decks": day2_index}, "day2-index.json")
+    dump({o: cards[o]["text"] for o in list(ids) + extra_ids}, "cards-text.json")
     card_out = card_rows
     size = os.path.getsize(os.path.join(OUT, "index.json")) // 1024
     print(f"exported {sum(1 for e in ev_index if e.get('covered'))} events, {len(deck_index)} decks, "
-          f"{len(card_out)} cards; index.json {size} KB")
+          f"{len(card_out)} cards; index.json {size} KB; Day 2: {len(day2_index)} more decks, "
+          f"{os.path.getsize(os.path.join(OUT, 'day2-index.json')) // 1024} KB")
 
 
 if __name__ == "__main__":

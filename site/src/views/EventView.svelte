@@ -1,6 +1,7 @@
 <script>
   import FormatLabel from '../components/FormatLabel.svelte';
-  import { loadEvent, fmtDate, ordinal, TYPES } from '../lib/data.js';
+  import { loadEvent, loadEventDay2, fmtDate, ordinal, TYPES } from '../lib/data.js';
+  import { scope, isDay2, ensureDay2 } from '../lib/scope.svelte.js';
   import { href, go } from '../lib/router.svelte.js';
   import FamilyBar from '../components/FamilyBar.svelte';
   import Bracket from '../components/Bracket.svelte';
@@ -9,13 +10,28 @@
   import PoolView from '../components/PoolView.svelte';
   import Mana from '../components/Mana.svelte';
   import { cost, colorName } from '../lib/colors.js';
-  let { ix, id, deck = null, tab: page = 'top8' } = $props();
+  let { ix, id, deck = null, day2Deck = null, tab: page = 'top8' } = $props();
 
   let ev = $state.raw(null), err = $state(null);
   $effect(() => {
     ev = null; err = null;
     loadEvent(id).then((d) => (ev = d)).catch((e) => (err = e.message));
   });
+  // Day 2 decks beyond the Top 8: fetched when the Day 2 view is on, or when one of them is opened by link
+  const hasDay2 = $derived(!!ix.eventById[id]?.day2);
+  const wantDay2 = $derived(hasDay2 && (scope.day2 || day2Deck !== null));
+  let d2 = $state.raw(null);
+  $effect(() => {
+    const k = id;
+    d2 = null;
+    if (wantDay2) loadEventDay2(k).then((x) => { if (k === id) d2 = x; });
+  });
+  $effect(() => { if (day2Deck !== null) ensureDay2(); });
+  const day2On = $derived(isDay2() && !!d2);
+  let d2Sort = $state('place');
+  const d2Rows = $derived(d2 ? [...d2.decks].sort(d2Sort === 'deck'
+    ? (a, b) => (a.archetype ?? '~').localeCompare(b.archetype ?? '~') || (a.place ?? 9999) - (b.place ?? 9999)
+    : (a, b) => (a.place ?? 9999) - (b.place ?? 9999) || a.player.localeCompare(b.player)) : []);
 
   // playoff decks first, then what the player ran in the Swiss rounds
   const decksByPlace = $derived(ev ? Object.groupBy([...ev.decks].sort((a, b) => (a.stage === 'swiss') - (b.stage === 'swiss')), (d) => d.placing) : {});
@@ -52,20 +68,22 @@
     // the playoff format first (it's the default), then the Swiss formats in the order they appear
     const playoff = (k) => ev.decks.some((d) => fmtOf(d) === k && d.stage !== 'swiss');
     const order = Object.keys(TYPES);  // standard, extended, modern, pioneer, legacy, vintage, block, limited
-    const keys = [...new Set(ev.decks.map(fmtOf))].sort((a, b) => playoff(b) - playoff(a) || order.indexOf(a) - order.indexOf(b));
+    const keys = [...new Set(statDecks.map(fmtOf))].sort((a, b) => playoff(b) - playoff(a) || order.indexOf(a) - order.indexOf(b));
     const constructed = keys.filter((k) => k !== 'limited');
     return keys.map((k) => [k, k === 'limited' ? 'Limited' : constructed.length === 1 ? 'Constructed' : TYPES[k] ?? k]);
   });
   const activeFmt = $derived(formats.some(([k]) => k === fmt) ? fmt : formats[0]?.[0]);
   const BASIC = /^Basic/;
+  // the decks the stats count: the Top 8's, plus everyone else's from Day 2 when that view is on
+  const statDecks = $derived(ev ? (day2On ? ev.decks.concat(d2.decks) : ev.decks) : []);
   const topCards = $derived.by(() => {
     if (!ev || !activeFmt) return null;
-    const ds = ev.decks.filter((d) => fmtOf(d) === activeFmt);
+    const ds = statDecks.filter((d) => fmtOf(d) === activeFmt);
     const rows = new Map();
     for (const d of ds) for (const [q, oid, name] of d.main) {
       if (!oid) continue;
       const r = rows.get(oid) ?? rows.set(oid, { oid, name, copies: 0, decks: new Set() }).get(oid);
-      r.copies += q; r.decks.add(d.i);
+      r.copies += q; r.decks.add(d);
     }
     const list = [...rows.values()].map((r) => ({ ...r, share: r.decks.size / ds.length, t: ix.cards[r.oid]?.t ?? '' }))
       .sort((a, b) => b.decks.size - a.decks.size || b.copies - a.copies || a.name.localeCompare(b.name));
@@ -105,6 +123,9 @@
       <div class="panel">
         <h2>Top {ev.cut || 8}</h2>
         {#if ev.families?.length}<div class="fam"><FamilyBar families={ev.families} /></div>{/if}
+        {#if scope.day2 && !ev.upcoming && !hasDay2}
+          <p class="note small muted">Only the Top {ev.cut || 8}'s decklists are archived for this event, so the Day 2 view shows the same decks.</p>
+        {/if}
         {#if ev.upcoming}
           <p class="note small">{ev.name.replace(/^\d{4} /, '')} hasn't been played yet. It starts on {fmtDate(ev.date)}, and its Top {ev.cut || 8} will be added once the decklists are published. The Card pool tab shows what's legal as things stand.</p>
         {:else if ev.playoff_unpublished}
@@ -197,7 +218,7 @@
               {/each}
             </tbody>
           </table>
-          <p class="small muted">Main decks of the {topCards.n} {activeFmt === 'limited' ? 'draft' : formats.length > 1 && formats.find(([k]) => k === activeFmt)?.[1] !== 'Constructed' ? TYPES[activeFmt] ?? '' : 'Constructed'} {topCards.n === 1 ? 'list' : 'lists'} played by this event's Top {ev.cut || 8}.</p>
+          <p class="small muted">Main decks of the {topCards.n} {activeFmt === 'limited' ? 'draft' : formats.length > 1 && formats.find(([k]) => k === activeFmt)?.[1] !== 'Constructed' ? TYPES[activeFmt] ?? '' : 'Constructed'} {topCards.n === 1 ? 'list' : 'lists'} played by this event's {day2On ? 'Day 2 players' : `Top ${ev.cut || 8}`}.</p>
         </div>
       {/if}
     </aside>
@@ -205,11 +226,50 @@
   {#if ev.bracket.length}
     <section class="panel bracket"><h2>Bracket</h2><div class="mt"><Bracket matches={ev.bracket} {deckOf} /></div></section>
   {/if}
+  {#if day2On}
+    {@const info = ix.eventById[id].day2}
+    <section class="panel bracket" aria-labelledby="d2h">
+      <div class="ph">
+        <h2 id="d2h">Day 2</h2>
+        <div class="seg" role="tablist" aria-label="Order">
+          {#each [['place', 'By finish'], ['deck', 'By deck']] as [k, l] (k)}
+            <button role="tab" aria-selected={d2Sort === k} class:on={d2Sort === k} onclick={() => (d2Sort = k)}>{l}</button>
+          {/each}
+        </div>
+      </div>
+      {#if d2.families?.length}<div class="fam"><FamilyBar families={d2.families} /></div>{/if}
+      <p class="small muted">
+        {#if info.players}{info.players} players made Day 2{:else if info.cut_known === false}The round pairings weren't published, so every published list is included{:else}No Day 2 cut: every player's list counts{/if}.
+        {d2.field} of their {d2.field === 1 ? 'list is' : 'lists are'} archived: the Top {ev.cut || 8} above and {d2.decks.length} more below{#if info.published && info.players && info.published > info.players}, out of {info.published} published for the whole field{/if}.
+        <a href={d2.coverage.event_page} target="_blank" rel="noopener">Source: {d2.coverage.source} ↗</a>
+      </p>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Place</th><th>Player</th><th>Deck</th><th class="hide-sm">Points</th></tr></thead>
+          <tbody>
+            {#each d2Rows as d (d.i)}
+              <tr class="link" onclick={() => go(`event/${id}/day2/${d.i}`)}>
+                <td>{d.place ? ordinal(d.place) : '—'}</td>
+                <td>{#if d.player_id}<a href={href('player/' + d.player_id)} onclick={(e) => e.stopPropagation()}>{d.player}</a>{:else}{d.player}{/if}</td>
+                <td><a class="name" href={href(`event/${id}/day2/${d.i}`)} onclick={(e) => e.stopPropagation()}><i class="dot fam-{d.family}"></i> {deckName(d)}</a>
+                  {#if multiFmt || new Set(d2.decks.map((x) => x.format)).size > 1}<span class="small muted">{d.format}</span>{/if}</td>
+                <td class="hide-sm">{d.points ?? ''}</td>
+              </tr>
+            {/each}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  {:else if scope.day2 && hasDay2 && !ev.upcoming && page !== 'pool'}
+    <p class="muted mt">Loading Day 2 decks…</p>
+  {/if}
 
   {/if}
 
   {#if deck !== null && ev.decks[deck]}
     <DeckDrawer {ix} {ev} d={ev.decks[deck]} />
+  {:else if day2Deck !== null && d2?.decks[day2Deck]}
+    <DeckDrawer {ix} {ev} d={d2.decks[day2Deck]} />
   {/if}
 {/if}
 

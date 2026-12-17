@@ -41,7 +41,7 @@
   <Timeline {ix} selected={year} />
   <main class="wrap">
     {#if view === 'year'}<YearView {ix} year={+route.parts[1]} />
-    {:else if view === 'event'}<EventView {ix} id={route.parts[1]} deck={route.parts[2] === 'deck' ? +route.parts[3] : null} tab={route.parts[2] === 'pool' ? 'pool' : 'top8'} />
+    {:else if view === 'event'}<EventView {ix} id={route.parts[1]} deck={route.parts[2] === 'deck' ? +route.parts[3] : null} day2Deck={route.parts[2] === 'day2' ? +route.parts[3] : null} tab={route.parts[2] === 'pool' ? 'pool' : 'top8'} />
     {:else if view === 'player'}<PlayerView {ix} id={route.parts[1]} />
     {:else if view === 'card'}<CardView {ix} id={route.parts[1]} />
     {:else if view === 'decks'}<DecksView {ix} />

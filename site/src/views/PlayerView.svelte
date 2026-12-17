@@ -2,13 +2,15 @@
   import { href } from '../lib/router.svelte.js';
   import { ordinal } from '../lib/data.js';
   import DeckRows from '../components/DeckRows.svelte';
+  import { scopedDecks } from '../lib/scope.svelte.js';
   let { ix, id } = $props();
   const p = $derived(ix.playerById[id]);
-  const rows = $derived(ix.decks.filter((d) => d.pid === id).sort((a, b) => a.y - b.y));
+  // their Top 8 decks, plus (in the Day 2 view) the Day 2 decks they played at other events
+  const rows = $derived(scopedDecks(ix).filter((d) => d.pid === id).sort((a, b) => a.y - b.y || !!a.d2 - !!b.d2));
   // signature card: the non-land main-deck card in most of the player's Top 8 decks; ties go to the rarer card overall
   const sig = $derived.by(() => {
     const n = {};
-    for (const d of rows) for (const c of d.c) if (!/Land/.test(ix.cards[c]?.t ?? 'Land')) n[c] = (n[c] ?? 0) + 1;
+    for (const d of rows) if (!d.d2) for (const c of d.c) if (!/Land/.test(ix.cards[c]?.t ?? 'Land')) n[c] = (n[c] ?? 0) + 1;
     const best = Object.keys(n).sort((a, b) => n[b] - n[a] || ix.cardDecks[a].length - ix.cardDecks[b].length)[0];
     const c = best && ix.cards[best];
     return c?.img ? { oid: best, name: c.n, art: c.img.replace('/normal/', '/art_crop/'), n: n[best] } : null;

@@ -1,0 +1,2519 @@
+{
+ "event_id": "2021-world-championship",
+ "coverage": {
+  "source": "magic.gg",
+  "event_page": "https://magic.gg/events/magic-world-championship-xxvii",
+  "articles": [
+   "https://magic.gg/decklists/magic-world-championship-xxvii-standard-decklists"
+  ],
+  "standings": null,
+  "published": 16,
+  "cut_round": null,
+  "cut_known": true,
+  "day2_players": null,
+  "rule": "no Day 2 cut in the pairings: every published list"
+ },
+ "decks": [
+  {
+   "player": "Arne Huschenbeth",
+   "place": null,
+   "points": null,
+   "archetype": "Izzet Epiphany",
+   "format": "Standard",
+   "main": [
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "941a4b14-ea2a-4bd0-8cc2-d609f80df32c",
+     "Jwari Disruption // Jwari Ruins"
+    ],
+    [
+     2,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     2,
+     "087c8c0e-a91c-4e3c-8387-9312db01f343",
+     "Hall of Storm Giants"
+    ],
+    [
+     3,
+     "c7aecca5-2f67-4245-ab2d-e723d8b23a67",
+     "Expressive Iteration"
+    ],
+    [
+     4,
+     "7b1c1a0c-f443-4eb5-a430-9eea886361ca",
+     "Divide by Zero"
+    ],
+    [
+     2,
+     "f825c98f-a327-440b-8c0d-ebe02e23bfb7",
+     "Field of Ruin"
+    ],
+    [
+     2,
+     "51a0d1c2-ff29-4ac9-84a2-ad4f566fee8d",
+     "Burning Hands"
+    ],
+    [
+     3,
+     "e6fd55f2-7e26-469c-a44a-ea2eb90e19a9",
+     "Memory Deluge"
+    ],
+    [
+     3,
+     "c51ed6e3-813b-49c4-b1de-7f92a77f8f6e",
+     "Galvanic Iteration"
+    ],
+    [
+     3,
+     "64883ef2-c536-42e2-b52f-cfd1984fcdfd",
+     "Fading Hope"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     1,
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
+    ],
+    [
+     3,
+     "7137aae6-260d-41de-8b4e-42a8cf752697",
+     "Frostboil Snarl"
+    ],
+    [
+     4,
+     "bc842838-1993-4480-b8fe-f9d9f2dee7a4",
+     "Alrund's Epiphany"
+    ],
+    [
+     1,
+     "6e786f0b-e2cb-40ee-96bc-81945a0b35a3",
+     "Demon Bolt"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "d808262d-43ca-46f8-ab8b-b584773f9c58",
+     "Test of Talents"
+    ],
+    [
+     3,
+     "0ec54683-a65c-461d-862e-585b6499d6a5",
+     "Burn Down the House"
+    ],
+    [
+     3,
+     "498c10c9-253d-4b15-b48c-1509381b17e8",
+     "Unexpected Windfall"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "7493d78c-26c4-402e-bec5-6449773d0344",
+     "Smoldering Egg // Ashmouth Dragon"
+    ],
+    [
+     2,
+     "716b3ea2-45b7-4a8f-af72-de7f4e510eff",
+     "Goldspan Dragon"
+    ],
+    [
+     1,
+     "6e786f0b-e2cb-40ee-96bc-81945a0b35a3",
+     "Demon Bolt"
+    ],
+    [
+     1,
+     "d808262d-43ca-46f8-ab8b-b584773f9c58",
+     "Test of Talents"
+    ],
+    [
+     1,
+     "6ac3abba-cf55-4d97-a253-bce45972b050",
+     "Teachings of the Archaics"
+    ],
+    [
+     1,
+     "51a0d1c2-ff29-4ac9-84a2-ad4f566fee8d",
+     "Burning Hands"
+    ],
+    [
+     1,
+     "a1ea2cba-f184-4a27-9971-3a56b0a0e390",
+     "Mascot Exhibition"
+    ],
+    [
+     2,
+     "51233ade-70cd-4539-9f41-5ffab761da54",
+     "Malevolent Hermit // Benevolent Geist"
+    ],
+    [
+     1,
+     "d7b49bee-2cb0-48e1-91c1-1e150a0da6ed",
+     "Cinderclasm"
+    ],
+    [
+     1,
+     "bb4d9770-f230-4413-a7a4-bb1f1303661a",
+     "Thundering Rebuke"
+    ],
+    [
+     1,
+     "2f889671-a1d6-4034-881b-58c93897d707",
+     "Environmental Sciences"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-xxvii",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Eli Kassis",
+   "place": null,
+   "points": null,
+   "archetype": "Grixis Epiphany",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     3,
+     "e6fd55f2-7e26-469c-a44a-ea2eb90e19a9",
+     "Memory Deluge"
+    ],
+    [
+     3,
+     "c0ad2b5f-066b-424b-bddf-d3014731e599",
+     "The Celestus"
+    ],
+    [
+     1,
+     "7493d78c-26c4-402e-bec5-6449773d0344",
+     "Smoldering Egg // Ashmouth Dragon"
+    ],
+    [
+     4,
+     "bc842838-1993-4480-b8fe-f9d9f2dee7a4",
+     "Alrund's Epiphany"
+    ],
+    [
+     1,
+     "fa3e28b1-131c-4223-81e0-18dfbab22c26",
+     "Prismari Command"
+    ],
+    [
+     3,
+     "f224db3d-cdd2-43f2-b625-4b861efa6449",
+     "Lier, Disciple of the Drowned"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     1,
+     "6e786f0b-e2cb-40ee-96bc-81945a0b35a3",
+     "Demon Bolt"
+    ],
+    [
+     4,
+     "64883ef2-c536-42e2-b52f-cfd1984fcdfd",
+     "Fading Hope"
+    ],
+    [
+     4,
+     "e580a229-e800-4746-9d37-c32fcef8de28",
+     "Blightstep Pathway // Searstep Pathway"
+    ],
+    [
+     4,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     1,
+     "0ec54683-a65c-461d-862e-585b6499d6a5",
+     "Burn Down the House"
+    ],
+    [
+     2,
+     "c51ed6e3-813b-49c4-b1de-7f92a77f8f6e",
+     "Galvanic Iteration"
+    ],
+    [
+     2,
+     "941a4b14-ea2a-4bd0-8cc2-d609f80df32c",
+     "Jwari Disruption // Jwari Ruins"
+    ],
+    [
+     1,
+     "f7e55117-69fb-412e-b16e-d92e0f95f629",
+     "Cathartic Pyre"
+    ],
+    [
+     2,
+     "087c8c0e-a91c-4e3c-8387-9312db01f343",
+     "Hall of Storm Giants"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "5f42b67f-87fd-4f98-a0e8-0c8313f4bbc8",
+     "Shipwreck Marsh"
+    ],
+    [
+     4,
+     "c7aecca5-2f67-4245-ab2d-e723d8b23a67",
+     "Expressive Iteration"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     3,
+     "144119bc-7fd1-45c5-9e29-f742e7c255ac",
+     "Clearwater Pathway // Murkwater Pathway"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "d7b49bee-2cb0-48e1-91c1-1e150a0da6ed",
+     "Cinderclasm"
+    ],
+    [
+     1,
+     "ea935885-acbc-450d-a3ad-f80c09e12ce7",
+     "Power Word Kill"
+    ],
+    [
+     1,
+     "4236851b-5366-43a1-bde4-f525b4fbcbce",
+     "Bloodchief's Thirst"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "51233ade-70cd-4539-9f41-5ffab761da54",
+     "Malevolent Hermit // Benevolent Geist"
+    ],
+    [
+     1,
+     "498c10c9-253d-4b15-b48c-1509381b17e8",
+     "Unexpected Windfall"
+    ],
+    [
+     2,
+     "8dd473c7-afd9-40f1-bb8e-0a00f4687318",
+     "Mind Flayer"
+    ],
+    [
+     3,
+     "2088e791-9ce5-4e97-a4ce-f51adaa3f42b",
+     "Cyclone Summoner"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "ea935885-acbc-450d-a3ad-f80c09e12ce7",
+     "Power Word Kill"
+    ],
+    [
+     2,
+     "60186579-285b-4034-a782-431f79df5b07",
+     "Go Blank"
+    ],
+    [
+     1,
+     "615927c2-3fb0-4e64-a1a7-55fb56de1423",
+     "Soul Shatter"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-xxvii",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Gabriel Nassif",
+   "place": null,
+   "points": null,
+   "archetype": "Grixis Epiphany",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     4,
+     "64883ef2-c536-42e2-b52f-cfd1984fcdfd",
+     "Fading Hope"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "c0ad2b5f-066b-424b-bddf-d3014731e599",
+     "The Celestus"
+    ],
+    [
+     2,
+     "941a4b14-ea2a-4bd0-8cc2-d609f80df32c",
+     "Jwari Disruption // Jwari Ruins"
+    ],
+    [
+     3,
+     "e6fd55f2-7e26-469c-a44a-ea2eb90e19a9",
+     "Memory Deluge"
+    ],
+    [
+     3,
+     "f224db3d-cdd2-43f2-b625-4b861efa6449",
+     "Lier, Disciple of the Drowned"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     1,
+     "d7b49bee-2cb0-48e1-91c1-1e150a0da6ed",
+     "Cinderclasm"
+    ],
+    [
+     4,
+     "e580a229-e800-4746-9d37-c32fcef8de28",
+     "Blightstep Pathway // Searstep Pathway"
+    ],
+    [
+     4,
+     "c7aecca5-2f67-4245-ab2d-e723d8b23a67",
+     "Expressive Iteration"
+    ],
+    [
+     2,
+     "c51ed6e3-813b-49c4-b1de-7f92a77f8f6e",
+     "Galvanic Iteration"
+    ],
+    [
+     1,
+     "fa3e28b1-131c-4223-81e0-18dfbab22c26",
+     "Prismari Command"
+    ],
+    [
+     1,
+     "6e786f0b-e2cb-40ee-96bc-81945a0b35a3",
+     "Demon Bolt"
+    ],
+    [
+     3,
+     "5f42b67f-87fd-4f98-a0e8-0c8313f4bbc8",
+     "Shipwreck Marsh"
+    ],
+    [
+     1,
+     "7493d78c-26c4-402e-bec5-6449773d0344",
+     "Smoldering Egg // Ashmouth Dragon"
+    ],
+    [
+     4,
+     "bc842838-1993-4480-b8fe-f9d9f2dee7a4",
+     "Alrund's Epiphany"
+    ],
+    [
+     1,
+     "0ec54683-a65c-461d-862e-585b6499d6a5",
+     "Burn Down the House"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "144119bc-7fd1-45c5-9e29-f742e7c255ac",
+     "Clearwater Pathway // Murkwater Pathway"
+    ],
+    [
+     2,
+     "087c8c0e-a91c-4e3c-8387-9312db01f343",
+     "Hall of Storm Giants"
+    ],
+    [
+     4,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "f7e55117-69fb-412e-b16e-d92e0f95f629",
+     "Cathartic Pyre"
+    ],
+    [
+     1,
+     "ea935885-acbc-450d-a3ad-f80c09e12ce7",
+     "Power Word Kill"
+    ],
+    [
+     1,
+     "4236851b-5366-43a1-bde4-f525b4fbcbce",
+     "Bloodchief's Thirst"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "8dd473c7-afd9-40f1-bb8e-0a00f4687318",
+     "Mind Flayer"
+    ],
+    [
+     1,
+     "498c10c9-253d-4b15-b48c-1509381b17e8",
+     "Unexpected Windfall"
+    ],
+    [
+     4,
+     "51233ade-70cd-4539-9f41-5ffab761da54",
+     "Malevolent Hermit // Benevolent Geist"
+    ],
+    [
+     3,
+     "2088e791-9ce5-4e97-a4ce-f51adaa3f42b",
+     "Cyclone Summoner"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "615927c2-3fb0-4e64-a1a7-55fb56de1423",
+     "Soul Shatter"
+    ],
+    [
+     1,
+     "ea935885-acbc-450d-a3ad-f80c09e12ce7",
+     "Power Word Kill"
+    ],
+    [
+     2,
+     "60186579-285b-4034-a782-431f79df5b07",
+     "Go Blank"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-xxvii",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jan Merkel",
+   "place": null,
+   "points": null,
+   "archetype": "Grixis Epiphany",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "d7b49bee-2cb0-48e1-91c1-1e150a0da6ed",
+     "Cinderclasm"
+    ],
+    [
+     3,
+     "e6fd55f2-7e26-469c-a44a-ea2eb90e19a9",
+     "Memory Deluge"
+    ],
+    [
+     4,
+     "c7aecca5-2f67-4245-ab2d-e723d8b23a67",
+     "Expressive Iteration"
+    ],
+    [
+     1,
+     "7493d78c-26c4-402e-bec5-6449773d0344",
+     "Smoldering Egg // Ashmouth Dragon"
+    ],
+    [
+     3,
+     "c0ad2b5f-066b-424b-bddf-d3014731e599",
+     "The Celestus"
+    ],
+    [
+     2,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     3,
+     "f224db3d-cdd2-43f2-b625-4b861efa6449",
+     "Lier, Disciple of the Drowned"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "c51ed6e3-813b-49c4-b1de-7f92a77f8f6e",
+     "Galvanic Iteration"
+    ],
+    [
+     4,
+     "64883ef2-c536-42e2-b52f-cfd1984fcdfd",
+     "Fading Hope"
+    ],
+    [
+     1,
+     "6e786f0b-e2cb-40ee-96bc-81945a0b35a3",
+     "Demon Bolt"
+    ],
+    [
+     3,
+     "144119bc-7fd1-45c5-9e29-f742e7c255ac",
+     "Clearwater Pathway // Murkwater Pathway"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     2,
+     "087c8c0e-a91c-4e3c-8387-9312db01f343",
+     "Hall of Storm Giants"
+    ],
+    [
+     3,
+     "5f42b67f-87fd-4f98-a0e8-0c8313f4bbc8",
+     "Shipwreck Marsh"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "e580a229-e800-4746-9d37-c32fcef8de28",
+     "Blightstep Pathway // Searstep Pathway"
+    ],
+    [
+     1,
+     "0ec54683-a65c-461d-862e-585b6499d6a5",
+     "Burn Down the House"
+    ],
+    [
+     2,
+     "941a4b14-ea2a-4bd0-8cc2-d609f80df32c",
+     "Jwari Disruption // Jwari Ruins"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "fa3e28b1-131c-4223-81e0-18dfbab22c26",
+     "Prismari Command"
+    ],
+    [
+     4,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     4,
+     "bc842838-1993-4480-b8fe-f9d9f2dee7a4",
+     "Alrund's Epiphany"
+    ],
+    [
+     1,
+     "4236851b-5366-43a1-bde4-f525b4fbcbce",
+     "Bloodchief's Thirst"
+    ],
+    [
+     1,
+     "ea935885-acbc-450d-a3ad-f80c09e12ce7",
+     "Power Word Kill"
+    ],
+    [
+     1,
+     "f7e55117-69fb-412e-b16e-d92e0f95f629",
+     "Cathartic Pyre"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "498c10c9-253d-4b15-b48c-1509381b17e8",
+     "Unexpected Windfall"
+    ],
+    [
+     2,
+     "8dd473c7-afd9-40f1-bb8e-0a00f4687318",
+     "Mind Flayer"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     3,
+     "2088e791-9ce5-4e97-a4ce-f51adaa3f42b",
+     "Cyclone Summoner"
+    ],
+    [
+     4,
+     "51233ade-70cd-4539-9f41-5ffab761da54",
+     "Malevolent Hermit // Benevolent Geist"
+    ],
+    [
+     2,
+     "60186579-285b-4034-a782-431f79df5b07",
+     "Go Blank"
+    ],
+    [
+     1,
+     "ea935885-acbc-450d-a3ad-f80c09e12ce7",
+     "Power Word Kill"
+    ],
+    [
+     1,
+     "615927c2-3fb0-4e64-a1a7-55fb56de1423",
+     "Soul Shatter"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-xxvii",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jean-Emmanuel Depraz",
+   "place": null,
+   "points": null,
+   "archetype": "Temur Treasures",
+   "format": "Standard",
+   "main": [
+    [
+     3,
+     "7237d607-2613-4786-96d6-55792c2e02b9",
+     "Dragon's Fire"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     4,
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     4,
+     "8e7b079d-9ede-421c-bd2b-f9a5126a8e6f",
+     "Esika's Chariot"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "716b3ea2-45b7-4a8f-af72-de7f4e510eff",
+     "Goldspan Dragon"
+    ],
+    [
+     4,
+     "3d268e48-3004-4384-bf52-e63243fb5e02",
+     "Magda, Brazen Outlaw"
+    ],
+    [
+     2,
+     "126e9140-2c05-4c00-8b01-5653456c736a",
+     "Lair of the Hydra"
+    ],
+    [
+     4,
+     "727ca426-f4cc-4218-8ae5-8c427af2e816",
+     "Cragcrown Pathway // Timbercrown Pathway"
+    ],
+    [
+     3,
+     "61c2a2cb-6424-4a20-81fb-f8e15a8f95ce",
+     "Moonveil Regent"
+    ],
+    [
+     4,
+     "59d22de5-e310-44d7-89cf-ef3529e40cef",
+     "Barkchannel Pathway // Tidechannel Pathway"
+    ],
+    [
+     2,
+     "f451b8f0-1ff5-4e8d-9f30-9352d83ed687",
+     "Den of the Bugbear"
+    ],
+    [
+     4,
+     "d1586808-efc2-469a-8384-ba4acf231e69",
+     "Ranger Class"
+    ],
+    [
+     4,
+     "e2f98813-4f39-4135-b05b-407e9eb797f6",
+     "Jaspera Sentinel"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "da785227-cf8a-4d44-9e7c-fc909ea868f2",
+     "Prosperous Innkeeper"
+    ],
+    [
+     2,
+     "ea5fd21a-c23a-49ee-aab8-0a9618d65c11",
+     "Reckless Stormseeker // Storm-Charged Slasher"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "75effdde-0427-4e5a-bd6d-c3118f301520",
+     "Tangletrap"
+    ],
+    [
+     4,
+     "51a0d1c2-ff29-4ac9-84a2-ad4f566fee8d",
+     "Burning Hands"
+    ],
+    [
+     2,
+     "ea5fd21a-c23a-49ee-aab8-0a9618d65c11",
+     "Reckless Stormseeker // Storm-Charged Slasher"
+    ],
+    [
+     2,
+     "8fe6e954-f19b-4d11-83d3-74c634d51bad",
+     "Briarbridge Tracker"
+    ],
+    [
+     2,
+     "54f8acb1-58f3-49d1-bff8-c1b578245936",
+     "Kessig Naturalist // Lord of the Ulvenwald"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-xxvii",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Keisuke Sato",
+   "place": null,
+   "points": null,
+   "archetype": "Izzet Epiphany",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "941a4b14-ea2a-4bd0-8cc2-d609f80df32c",
+     "Jwari Disruption // Jwari Ruins"
+    ],
+    [
+     4,
+     "7493d78c-26c4-402e-bec5-6449773d0344",
+     "Smoldering Egg // Ashmouth Dragon"
+    ],
+    [
+     1,
+     "f825c98f-a327-440b-8c0d-ebe02e23bfb7",
+     "Field of Ruin"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "c51ed6e3-813b-49c4-b1de-7f92a77f8f6e",
+     "Galvanic Iteration"
+    ],
+    [
+     5,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "0ec54683-a65c-461d-862e-585b6499d6a5",
+     "Burn Down the House"
+    ],
+    [
+     3,
+     "7b1c1a0c-f443-4eb5-a430-9eea886361ca",
+     "Divide by Zero"
+    ],
+    [
+     2,
+     "64883ef2-c536-42e2-b52f-cfd1984fcdfd",
+     "Fading Hope"
+    ],
+    [
+     2,
+     "51a0d1c2-ff29-4ac9-84a2-ad4f566fee8d",
+     "Burning Hands"
+    ],
+    [
+     1,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     1,
+     "90edaf33-d0ab-47e0-8f6a-6fba38286e6e",
+     "Saw It Coming"
+    ],
+    [
+     1,
+     "7137aae6-260d-41de-8b4e-42a8cf752697",
+     "Frostboil Snarl"
+    ],
+    [
+     4,
+     "bc842838-1993-4480-b8fe-f9d9f2dee7a4",
+     "Alrund's Epiphany"
+    ],
+    [
+     2,
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
+    ],
+    [
+     4,
+     "c7aecca5-2f67-4245-ab2d-e723d8b23a67",
+     "Expressive Iteration"
+    ],
+    [
+     1,
+     "6e786f0b-e2cb-40ee-96bc-81945a0b35a3",
+     "Demon Bolt"
+    ],
+    [
+     2,
+     "e6fd55f2-7e26-469c-a44a-ea2eb90e19a9",
+     "Memory Deluge"
+    ],
+    [
+     3,
+     "087c8c0e-a91c-4e3c-8387-9312db01f343",
+     "Hall of Storm Giants"
+    ],
+    [
+     1,
+     "c2898bbd-82a4-4d26-b6ee-169b0ebe71b4",
+     "Into the Roil"
+    ],
+    [
+     1,
+     "d7d2f701-77df-4169-bf98-0d51d6886e9b",
+     "Behold the Multiverse"
+    ],
+    [
+     1,
+     "fa3e28b1-131c-4223-81e0-18dfbab22c26",
+     "Prismari Command"
+    ],
+    [
+     2,
+     "f7e55117-69fb-412e-b16e-d92e0f95f629",
+     "Cathartic Pyre"
+    ],
+    [
+     1,
+     "f451b8f0-1ff5-4e8d-9f30-9352d83ed687",
+     "Den of the Bugbear"
+    ],
+    [
+     1,
+     "3a3a1b35-ae4d-49d5-ae09-5a1693ad53ce",
+     "Prismari Campus"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "51233ade-70cd-4539-9f41-5ffab761da54",
+     "Malevolent Hermit // Benevolent Geist"
+    ],
+    [
+     2,
+     "d7b49bee-2cb0-48e1-91c1-1e150a0da6ed",
+     "Cinderclasm"
+    ],
+    [
+     2,
+     "51a0d1c2-ff29-4ac9-84a2-ad4f566fee8d",
+     "Burning Hands"
+    ],
+    [
+     1,
+     "e6fd55f2-7e26-469c-a44a-ea2eb90e19a9",
+     "Memory Deluge"
+    ],
+    [
+     1,
+     "dd06c11c-c4fd-414e-ac63-5556f31491f5",
+     "Rowan, Scholar of Sparks // Will, Scholar of Frost"
+    ],
+    [
+     1,
+     "2088e791-9ce5-4e97-a4ce-f51adaa3f42b",
+     "Cyclone Summoner"
+    ],
+    [
+     1,
+     "2f889671-a1d6-4034-881b-58c93897d707",
+     "Environmental Sciences"
+    ],
+    [
+     2,
+     "d808262d-43ca-46f8-ab8b-b584773f9c58",
+     "Test of Talents"
+    ],
+    [
+     1,
+     "6ac3abba-cf55-4d97-a253-bce45972b050",
+     "Teachings of the Archaics"
+    ],
+    [
+     1,
+     "a1ea2cba-f184-4a27-9971-3a56b0a0e390",
+     "Mascot Exhibition"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-xxvii",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Matt Sperling",
+   "place": null,
+   "points": null,
+   "archetype": "Grixis Epiphany",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     3,
+     "f224db3d-cdd2-43f2-b625-4b861efa6449",
+     "Lier, Disciple of the Drowned"
+    ],
+    [
+     1,
+     "0ec54683-a65c-461d-862e-585b6499d6a5",
+     "Burn Down the House"
+    ],
+    [
+     3,
+     "144119bc-7fd1-45c5-9e29-f742e7c255ac",
+     "Clearwater Pathway // Murkwater Pathway"
+    ],
+    [
+     1,
+     "d7b49bee-2cb0-48e1-91c1-1e150a0da6ed",
+     "Cinderclasm"
+    ],
+    [
+     4,
+     "c7aecca5-2f67-4245-ab2d-e723d8b23a67",
+     "Expressive Iteration"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "f7e55117-69fb-412e-b16e-d92e0f95f629",
+     "Cathartic Pyre"
+    ],
+    [
+     3,
+     "c0ad2b5f-066b-424b-bddf-d3014731e599",
+     "The Celestus"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "087c8c0e-a91c-4e3c-8387-9312db01f343",
+     "Hall of Storm Giants"
+    ],
+    [
+     4,
+     "bc842838-1993-4480-b8fe-f9d9f2dee7a4",
+     "Alrund's Epiphany"
+    ],
+    [
+     1,
+     "6e786f0b-e2cb-40ee-96bc-81945a0b35a3",
+     "Demon Bolt"
+    ],
+    [
+     2,
+     "941a4b14-ea2a-4bd0-8cc2-d609f80df32c",
+     "Jwari Disruption // Jwari Ruins"
+    ],
+    [
+     4,
+     "64883ef2-c536-42e2-b52f-cfd1984fcdfd",
+     "Fading Hope"
+    ],
+    [
+     3,
+     "5f42b67f-87fd-4f98-a0e8-0c8313f4bbc8",
+     "Shipwreck Marsh"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     3,
+     "e6fd55f2-7e26-469c-a44a-ea2eb90e19a9",
+     "Memory Deluge"
+    ],
+    [
+     1,
+     "7493d78c-26c4-402e-bec5-6449773d0344",
+     "Smoldering Egg // Ashmouth Dragon"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "c51ed6e3-813b-49c4-b1de-7f92a77f8f6e",
+     "Galvanic Iteration"
+    ],
+    [
+     4,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     1,
+     "fa3e28b1-131c-4223-81e0-18dfbab22c26",
+     "Prismari Command"
+    ],
+    [
+     1,
+     "4236851b-5366-43a1-bde4-f525b4fbcbce",
+     "Bloodchief's Thirst"
+    ],
+    [
+     1,
+     "ea935885-acbc-450d-a3ad-f80c09e12ce7",
+     "Power Word Kill"
+    ],
+    [
+     4,
+     "e580a229-e800-4746-9d37-c32fcef8de28",
+     "Blightstep Pathway // Searstep Pathway"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "8dd473c7-afd9-40f1-bb8e-0a00f4687318",
+     "Mind Flayer"
+    ],
+    [
+     4,
+     "51233ade-70cd-4539-9f41-5ffab761da54",
+     "Malevolent Hermit // Benevolent Geist"
+    ],
+    [
+     1,
+     "498c10c9-253d-4b15-b48c-1509381b17e8",
+     "Unexpected Windfall"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     3,
+     "2088e791-9ce5-4e97-a4ce-f51adaa3f42b",
+     "Cyclone Summoner"
+    ],
+    [
+     1,
+     "ea935885-acbc-450d-a3ad-f80c09e12ce7",
+     "Power Word Kill"
+    ],
+    [
+     2,
+     "60186579-285b-4034-a782-431f79df5b07",
+     "Go Blank"
+    ],
+    [
+     1,
+     "615927c2-3fb0-4e64-a1a7-55fb56de1423",
+     "Soul Shatter"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-xxvii",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Noriyuki Mori",
+   "place": null,
+   "points": null,
+   "archetype": "Azorius Tempo",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "64883ef2-c536-42e2-b52f-cfd1984fcdfd",
+     "Fading Hope"
+    ],
+    [
+     2,
+     "941a4b14-ea2a-4bd0-8cc2-d609f80df32c",
+     "Jwari Disruption // Jwari Ruins"
+    ],
+    [
+     4,
+     "cb9994b9-924b-4e10-9075-9cfbec88f2bf",
+     "Luminarch Aspirant"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "8c4d7cbc-9cfc-4f0a-8844-e458ab806056",
+     "Elite Spellbinder"
+    ],
+    [
+     2,
+     "51233ade-70cd-4539-9f41-5ffab761da54",
+     "Malevolent Hermit // Benevolent Geist"
+    ],
+    [
+     1,
+     "35bba442-1aec-4d33-b502-4c580d61644b",
+     "Fateful Absence"
+    ],
+    [
+     3,
+     "35ae7b25-6d0f-49f8-a40d-dd2cf88e6f44",
+     "Reidane, God of the Worthy // Valkmira, Protector's Shield"
+    ],
+    [
+     3,
+     "1e4146d2-cfa0-4f5e-9761-3c83519b90c3",
+     "Cave of the Frost Dragon"
+    ],
+    [
+     1,
+     "bc842838-1993-4480-b8fe-f9d9f2dee7a4",
+     "Alrund's Epiphany"
+    ],
+    [
+     1,
+     "087c8c0e-a91c-4e3c-8387-9312db01f343",
+     "Hall of Storm Giants"
+    ],
+    [
+     2,
+     "f0ec8681-da50-466b-8cdd-1dc710deccd9",
+     "Deserted Beach"
+    ],
+    [
+     1,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ],
+    [
+     4,
+     "461b3f2f-fcee-4160-abfa-061f8b6a784f",
+     "Hengegate Pathway // Mistgate Pathway"
+    ],
+    [
+     2,
+     "843c9962-dee1-449d-8106-6383df32bcf6",
+     "Legion Angel"
+    ],
+    [
+     1,
+     "cc6a83c7-e645-4a53-9550-be79b42cd851",
+     "Loyal Warhound"
+    ],
+    [
+     4,
+     "0de4171e-5908-408e-9852-25f148d0fb47",
+     "Spectral Adversary"
+    ],
+    [
+     4,
+     "b72fde5e-862a-45e8-9880-f2c16975a9ac",
+     "Intrepid Adversary"
+    ],
+    [
+     5,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "77f02ae6-2411-4378-b5e0-cc1cf5964458",
+     "Concerted Defense"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     1,
+     "3de32046-454b-40be-b522-a3d1d5302b10",
+     "Ray of Frost"
+    ],
+    [
+     2,
+     "51233ade-70cd-4539-9f41-5ffab761da54",
+     "Malevolent Hermit // Benevolent Geist"
+    ],
+    [
+     2,
+     "35bba442-1aec-4d33-b502-4c580d61644b",
+     "Fateful Absence"
+    ],
+    [
+     1,
+     "bc842838-1993-4480-b8fe-f9d9f2dee7a4",
+     "Alrund's Epiphany"
+    ],
+    [
+     1,
+     "77f02ae6-2411-4378-b5e0-cc1cf5964458",
+     "Concerted Defense"
+    ],
+    [
+     2,
+     "843c9962-dee1-449d-8106-6383df32bcf6",
+     "Legion Angel"
+    ],
+    [
+     2,
+     "cc6a83c7-e645-4a53-9550-be79b42cd851",
+     "Loyal Warhound"
+    ],
+    [
+     3,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-xxvii",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ondřej Stráský",
+   "place": null,
+   "points": null,
+   "archetype": "Izzet Epiphany",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     3,
+     "64883ef2-c536-42e2-b52f-cfd1984fcdfd",
+     "Fading Hope"
+    ],
+    [
+     4,
+     "498c10c9-253d-4b15-b48c-1509381b17e8",
+     "Unexpected Windfall"
+    ],
+    [
+     4,
+     "7b1c1a0c-f443-4eb5-a430-9eea886361ca",
+     "Divide by Zero"
+    ],
+    [
+     2,
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
+    ],
+    [
+     2,
+     "e6fd55f2-7e26-469c-a44a-ea2eb90e19a9",
+     "Memory Deluge"
+    ],
+    [
+     3,
+     "c7aecca5-2f67-4245-ab2d-e723d8b23a67",
+     "Expressive Iteration"
+    ],
+    [
+     3,
+     "941a4b14-ea2a-4bd0-8cc2-d609f80df32c",
+     "Jwari Disruption // Jwari Ruins"
+    ],
+    [
+     2,
+     "d808262d-43ca-46f8-ab8b-b584773f9c58",
+     "Test of Talents"
+    ],
+    [
+     2,
+     "f825c98f-a327-440b-8c0d-ebe02e23bfb7",
+     "Field of Ruin"
+    ],
+    [
+     2,
+     "087c8c0e-a91c-4e3c-8387-9312db01f343",
+     "Hall of Storm Giants"
+    ],
+    [
+     2,
+     "6e786f0b-e2cb-40ee-96bc-81945a0b35a3",
+     "Demon Bolt"
+    ],
+    [
+     3,
+     "7137aae6-260d-41de-8b4e-42a8cf752697",
+     "Frostboil Snarl"
+    ],
+    [
+     4,
+     "c51ed6e3-813b-49c4-b1de-7f92a77f8f6e",
+     "Galvanic Iteration"
+    ],
+    [
+     4,
+     "bc842838-1993-4480-b8fe-f9d9f2dee7a4",
+     "Alrund's Epiphany"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "0ec54683-a65c-461d-862e-585b6499d6a5",
+     "Burn Down the House"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "716b3ea2-45b7-4a8f-af72-de7f4e510eff",
+     "Goldspan Dragon"
+    ],
+    [
+     1,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     3,
+     "51a0d1c2-ff29-4ac9-84a2-ad4f566fee8d",
+     "Burning Hands"
+    ],
+    [
+     3,
+     "7493d78c-26c4-402e-bec5-6449773d0344",
+     "Smoldering Egg // Ashmouth Dragon"
+    ],
+    [
+     2,
+     "51233ade-70cd-4539-9f41-5ffab761da54",
+     "Malevolent Hermit // Benevolent Geist"
+    ],
+    [
+     1,
+     "6ac3abba-cf55-4d97-a253-bce45972b050",
+     "Teachings of the Archaics"
+    ],
+    [
+     1,
+     "d808262d-43ca-46f8-ab8b-b584773f9c58",
+     "Test of Talents"
+    ],
+    [
+     1,
+     "2f889671-a1d6-4034-881b-58c93897d707",
+     "Environmental Sciences"
+    ],
+    [
+     1,
+     "a1ea2cba-f184-4a27-9971-3a56b0a0e390",
+     "Mascot Exhibition"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-xxvii",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Paulo Vitor Damo da Rosa",
+   "place": null,
+   "points": null,
+   "archetype": "Mono-Green Aggro",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "11e3f1d3-9d78-4c00-b965-e14407fd5210",
+     "Old-Growth Troll"
+    ],
+    [
+     19,
+     "5f0d3be8-e63e-4ade-ae58-6b0c14f2ce6d",
+     "Snow-Covered Forest"
+    ],
+    [
+     4,
+     "25a0fe3b-59c8-496a-a8d6-fca966ca6602",
+     "Blizzard Brawl"
+    ],
+    [
+     3,
+     "a5e28749-18ea-4a2b-b7d9-905cf2913d4e",
+     "Inscription of Abundance"
+    ],
+    [
+     1,
+     "1e6a24be-8281-41c1-a5ba-b68f0ef1d7b8",
+     "Snakeskin Veil"
+    ],
+    [
+     4,
+     "2ac1c95c-2a9d-40bc-9cad-9cadfa3f19f7",
+     "Kazandu Mammoth // Kazandu Valley"
+    ],
+    [
+     1,
+     "087d6330-c9de-42b7-a804-1202bc6aa682",
+     "Primal Adversary"
+    ],
+    [
+     2,
+     "53542c79-a62a-4d6a-97db-5296e9c68302",
+     "Tangled Florahedron // Tangled Vale"
+    ],
+    [
+     4,
+     "f74107d5-fb4a-464b-9251-42b84d91775d",
+     "Faceless Haven"
+    ],
+    [
+     4,
+     "086a911f-9ed4-4260-ae46-58c9333b95f5",
+     "Werewolf Pack Leader"
+    ],
+    [
+     4,
+     "73109353-51fa-43a1-93e0-b74536f372a5",
+     "Sculptor of Winter"
+    ],
+    [
+     2,
+     "63a509ea-cedc-40e9-b4e8-0ff4fc356485",
+     "Wrenn and Seven"
+    ],
+    [
+     4,
+     "d1586808-efc2-469a-8384-ba4acf231e69",
+     "Ranger Class"
+    ],
+    [
+     4,
+     "8e7b079d-9ede-421c-bd2b-f9a5126a8e6f",
+     "Esika's Chariot"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "1e6a24be-8281-41c1-a5ba-b68f0ef1d7b8",
+     "Snakeskin Veil"
+    ],
+    [
+     1,
+     "c0112586-3826-452e-9e44-7e6edd197f78",
+     "Devouring Tendrils"
+    ],
+    [
+     1,
+     "18563bc9-6090-4629-b304-89a67d93f635",
+     "Tovolar's Huntmaster // Tovolar's Packleader"
+    ],
+    [
+     2,
+     "debbbdd8-c8e2-4384-bcac-dbdfb18b54fa",
+     "Tajuru Blightblade"
+    ],
+    [
+     3,
+     "66e66543-1f56-4e62-9183-3804843db101",
+     "Froghemoth"
+    ],
+    [
+     2,
+     "9545f126-062f-4410-a362-e16255a128d6",
+     "Outland Liberator // Frenzied Trapbreaker"
+    ],
+    [
+     1,
+     "63a509ea-cedc-40e9-b4e8-0ff4fc356485",
+     "Wrenn and Seven"
+    ],
+    [
+     1,
+     "a5e28749-18ea-4a2b-b7d9-905cf2913d4e",
+     "Inscription of Abundance"
+    ],
+    [
+     1,
+     "a3acb58d-3fb1-4602-8575-d78b716b0ea5",
+     "Choose Your Weapon"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-xxvii",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Rei Sato",
+   "place": null,
+   "points": null,
+   "archetype": "Mono-White Aggro",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     4,
+     "8c4d7cbc-9cfc-4f0a-8844-e458ab806056",
+     "Elite Spellbinder"
+    ],
+    [
+     3,
+     "35ae7b25-6d0f-49f8-a40d-dd2cf88e6f44",
+     "Reidane, God of the Worthy // Valkmira, Protector's Shield"
+    ],
+    [
+     4,
+     "f74107d5-fb4a-464b-9251-42b84d91775d",
+     "Faceless Haven"
+    ],
+    [
+     3,
+     "87266dec-ac03-4f21-b235-67c14c3024db",
+     "Stonebinder's Familiar"
+    ],
+    [
+     1,
+     "1e4146d2-cfa0-4f5e-9761-3c83519b90c3",
+     "Cave of the Frost Dragon"
+    ],
+    [
+     4,
+     "a6eb06dc-a62d-4fdb-b336-e304d8d68c92",
+     "Usher of the Fallen"
+    ],
+    [
+     3,
+     "35bba442-1aec-4d33-b502-4c580d61644b",
+     "Fateful Absence"
+    ],
+    [
+     4,
+     "410f5067-3380-4afb-9881-4b3bf0268493",
+     "Sungold Sentinel"
+    ],
+    [
+     4,
+     "cb9994b9-924b-4e10-9075-9cfbec88f2bf",
+     "Luminarch Aspirant"
+    ],
+    [
+     19,
+     "ac8cc74d-e43b-4118-bba0-dfa8b9c04d45",
+     "Snow-Covered Plains"
+    ],
+    [
+     3,
+     "38515f89-348b-4cf3-b7bd-1f6fe4ce2fba",
+     "Adeline, Resplendent Cathar"
+    ],
+    [
+     4,
+     "b72fde5e-862a-45e8-9880-f2c16975a9ac",
+     "Intrepid Adversary"
+    ],
+    [
+     2,
+     "088a1f56-198c-41a1-b244-ec1c7a771041",
+     "Maul of the Skyclaves"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     1,
+     "35bba442-1aec-4d33-b502-4c580d61644b",
+     "Fateful Absence"
+    ],
+    [
+     2,
+     "934ef52e-3e97-418a-bbcf-114badbb2c8a",
+     "You're Ambushed on the Road"
+    ],
+    [
+     2,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ],
+    [
+     4,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     3,
+     "8e04a5e0-e22c-430b-a39a-c9f38e16ea86",
+     "Guardian of Faith"
+    ],
+    [
+     2,
+     "36e267c5-ea98-4e26-b2b4-3faa05493eb4",
+     "Curse of Silence"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-xxvii",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Sam Pardee",
+   "place": null,
+   "points": null,
+   "archetype": "Mono-Green Aggro",
+   "format": "Standard",
+   "main": [
+    [
+     19,
+     "5f0d3be8-e63e-4ade-ae58-6b0c14f2ce6d",
+     "Snow-Covered Forest"
+    ],
+    [
+     1,
+     "1e6a24be-8281-41c1-a5ba-b68f0ef1d7b8",
+     "Snakeskin Veil"
+    ],
+    [
+     4,
+     "11e3f1d3-9d78-4c00-b965-e14407fd5210",
+     "Old-Growth Troll"
+    ],
+    [
+     1,
+     "087d6330-c9de-42b7-a804-1202bc6aa682",
+     "Primal Adversary"
+    ],
+    [
+     4,
+     "8e7b079d-9ede-421c-bd2b-f9a5126a8e6f",
+     "Esika's Chariot"
+    ],
+    [
+     4,
+     "25a0fe3b-59c8-496a-a8d6-fca966ca6602",
+     "Blizzard Brawl"
+    ],
+    [
+     2,
+     "53542c79-a62a-4d6a-97db-5296e9c68302",
+     "Tangled Florahedron // Tangled Vale"
+    ],
+    [
+     4,
+     "086a911f-9ed4-4260-ae46-58c9333b95f5",
+     "Werewolf Pack Leader"
+    ],
+    [
+     4,
+     "f74107d5-fb4a-464b-9251-42b84d91775d",
+     "Faceless Haven"
+    ],
+    [
+     4,
+     "73109353-51fa-43a1-93e0-b74536f372a5",
+     "Sculptor of Winter"
+    ],
+    [
+     2,
+     "63a509ea-cedc-40e9-b4e8-0ff4fc356485",
+     "Wrenn and Seven"
+    ],
+    [
+     4,
+     "d1586808-efc2-469a-8384-ba4acf231e69",
+     "Ranger Class"
+    ],
+    [
+     4,
+     "2ac1c95c-2a9d-40bc-9cad-9cadfa3f19f7",
+     "Kazandu Mammoth // Kazandu Valley"
+    ],
+    [
+     3,
+     "a5e28749-18ea-4a2b-b7d9-905cf2913d4e",
+     "Inscription of Abundance"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "18563bc9-6090-4629-b304-89a67d93f635",
+     "Tovolar's Huntmaster // Tovolar's Packleader"
+    ],
+    [
+     1,
+     "a5e28749-18ea-4a2b-b7d9-905cf2913d4e",
+     "Inscription of Abundance"
+    ],
+    [
+     3,
+     "66e66543-1f56-4e62-9183-3804843db101",
+     "Froghemoth"
+    ],
+    [
+     2,
+     "debbbdd8-c8e2-4384-bcac-dbdfb18b54fa",
+     "Tajuru Blightblade"
+    ],
+    [
+     3,
+     "1e6a24be-8281-41c1-a5ba-b68f0ef1d7b8",
+     "Snakeskin Veil"
+    ],
+    [
+     1,
+     "63a509ea-cedc-40e9-b4e8-0ff4fc356485",
+     "Wrenn and Seven"
+    ],
+    [
+     1,
+     "c0112586-3826-452e-9e44-7e6edd197f78",
+     "Devouring Tendrils"
+    ],
+    [
+     2,
+     "9545f126-062f-4410-a362-e16255a128d6",
+     "Outland Liberator // Frenzied Trapbreaker"
+    ],
+    [
+     1,
+     "a3acb58d-3fb1-4602-8575-d78b716b0ea5",
+     "Choose Your Weapon"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-xxvii",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Seth Manfield",
+   "place": null,
+   "points": null,
+   "archetype": "Mono-Green Aggro",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "11e3f1d3-9d78-4c00-b965-e14407fd5210",
+     "Old-Growth Troll"
+    ],
+    [
+     19,
+     "5f0d3be8-e63e-4ade-ae58-6b0c14f2ce6d",
+     "Snow-Covered Forest"
+    ],
+    [
+     2,
+     "53542c79-a62a-4d6a-97db-5296e9c68302",
+     "Tangled Florahedron // Tangled Vale"
+    ],
+    [
+     4,
+     "8e7b079d-9ede-421c-bd2b-f9a5126a8e6f",
+     "Esika's Chariot"
+    ],
+    [
+     4,
+     "086a911f-9ed4-4260-ae46-58c9333b95f5",
+     "Werewolf Pack Leader"
+    ],
+    [
+     4,
+     "2ac1c95c-2a9d-40bc-9cad-9cadfa3f19f7",
+     "Kazandu Mammoth // Kazandu Valley"
+    ],
+    [
+     4,
+     "25a0fe3b-59c8-496a-a8d6-fca966ca6602",
+     "Blizzard Brawl"
+    ],
+    [
+     2,
+     "a5e28749-18ea-4a2b-b7d9-905cf2913d4e",
+     "Inscription of Abundance"
+    ],
+    [
+     3,
+     "63a509ea-cedc-40e9-b4e8-0ff4fc356485",
+     "Wrenn and Seven"
+    ],
+    [
+     2,
+     "126e9140-2c05-4c00-8b01-5653456c736a",
+     "Lair of the Hydra"
+    ],
+    [
+     4,
+     "d1586808-efc2-469a-8384-ba4acf231e69",
+     "Ranger Class"
+    ],
+    [
+     4,
+     "8ad91f64-ccab-4edc-bd54-b2ee9267d614",
+     "Lotus Cobra"
+    ],
+    [
+     2,
+     "f74107d5-fb4a-464b-9251-42b84d91775d",
+     "Faceless Haven"
+    ],
+    [
+     1,
+     "7324abaa-48da-439d-9339-b0ea5eea612e",
+     "Unnatural Growth"
+    ],
+    [
+     1,
+     "8fe6e954-f19b-4d11-83d3-74c634d51bad",
+     "Briarbridge Tracker"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "c0112586-3826-452e-9e44-7e6edd197f78",
+     "Devouring Tendrils"
+    ],
+    [
+     2,
+     "1e6a24be-8281-41c1-a5ba-b68f0ef1d7b8",
+     "Snakeskin Veil"
+    ],
+    [
+     1,
+     "a5e28749-18ea-4a2b-b7d9-905cf2913d4e",
+     "Inscription of Abundance"
+    ],
+    [
+     2,
+     "9545f126-062f-4410-a362-e16255a128d6",
+     "Outland Liberator // Frenzied Trapbreaker"
+    ],
+    [
+     2,
+     "debbbdd8-c8e2-4384-bcac-dbdfb18b54fa",
+     "Tajuru Blightblade"
+    ],
+    [
+     3,
+     "a8e707ec-ce77-4bc5-8c76-5ea3e81e8c7f",
+     "Toski, Bearer of Secrets"
+    ],
+    [
+     3,
+     "75effdde-0427-4e5a-bd6d-c3118f301520",
+     "Tangletrap"
+    ],
+    [
+     1,
+     "162572f2-1757-42e9-bd97-e6bd9a762c0e",
+     "Ashaya, Soul of the Wild"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-xxvii",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Stanislav Cifka",
+   "place": null,
+   "points": null,
+   "archetype": "Izzet Epiphany",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "f825c98f-a327-440b-8c0d-ebe02e23bfb7",
+     "Field of Ruin"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "7b1c1a0c-f443-4eb5-a430-9eea886361ca",
+     "Divide by Zero"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
+    ],
+    [
+     4,
+     "bc842838-1993-4480-b8fe-f9d9f2dee7a4",
+     "Alrund's Epiphany"
+    ],
+    [
+     2,
+     "e6fd55f2-7e26-469c-a44a-ea2eb90e19a9",
+     "Memory Deluge"
+    ],
+    [
+     2,
+     "087c8c0e-a91c-4e3c-8387-9312db01f343",
+     "Hall of Storm Giants"
+    ],
+    [
+     2,
+     "6e786f0b-e2cb-40ee-96bc-81945a0b35a3",
+     "Demon Bolt"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     1,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     3,
+     "0ec54683-a65c-461d-862e-585b6499d6a5",
+     "Burn Down the House"
+    ],
+    [
+     3,
+     "7137aae6-260d-41de-8b4e-42a8cf752697",
+     "Frostboil Snarl"
+    ],
+    [
+     3,
+     "941a4b14-ea2a-4bd0-8cc2-d609f80df32c",
+     "Jwari Disruption // Jwari Ruins"
+    ],
+    [
+     4,
+     "c51ed6e3-813b-49c4-b1de-7f92a77f8f6e",
+     "Galvanic Iteration"
+    ],
+    [
+     4,
+     "498c10c9-253d-4b15-b48c-1509381b17e8",
+     "Unexpected Windfall"
+    ],
+    [
+     2,
+     "d808262d-43ca-46f8-ab8b-b584773f9c58",
+     "Test of Talents"
+    ],
+    [
+     3,
+     "64883ef2-c536-42e2-b52f-cfd1984fcdfd",
+     "Fading Hope"
+    ],
+    [
+     3,
+     "c7aecca5-2f67-4245-ab2d-e723d8b23a67",
+     "Expressive Iteration"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "7493d78c-26c4-402e-bec5-6449773d0344",
+     "Smoldering Egg // Ashmouth Dragon"
+    ],
+    [
+     2,
+     "51233ade-70cd-4539-9f41-5ffab761da54",
+     "Malevolent Hermit // Benevolent Geist"
+    ],
+    [
+     1,
+     "2f889671-a1d6-4034-881b-58c93897d707",
+     "Environmental Sciences"
+    ],
+    [
+     1,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     2,
+     "716b3ea2-45b7-4a8f-af72-de7f4e510eff",
+     "Goldspan Dragon"
+    ],
+    [
+     1,
+     "d808262d-43ca-46f8-ab8b-b584773f9c58",
+     "Test of Talents"
+    ],
+    [
+     1,
+     "a1ea2cba-f184-4a27-9971-3a56b0a0e390",
+     "Mascot Exhibition"
+    ],
+    [
+     1,
+     "6ac3abba-cf55-4d97-a253-bce45972b050",
+     "Teachings of the Archaics"
+    ],
+    [
+     3,
+     "51a0d1c2-ff29-4ac9-84a2-ad4f566fee8d",
+     "Burning Hands"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-xxvii",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Yoshihiko Ikawa",
+   "place": null,
+   "points": null,
+   "archetype": "Mono-White Aggro",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "8c4d7cbc-9cfc-4f0a-8844-e458ab806056",
+     "Elite Spellbinder"
+    ],
+    [
+     2,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     1,
+     "1e4146d2-cfa0-4f5e-9761-3c83519b90c3",
+     "Cave of the Frost Dragon"
+    ],
+    [
+     3,
+     "35bba442-1aec-4d33-b502-4c580d61644b",
+     "Fateful Absence"
+    ],
+    [
+     3,
+     "87266dec-ac03-4f21-b235-67c14c3024db",
+     "Stonebinder's Familiar"
+    ],
+    [
+     3,
+     "35ae7b25-6d0f-49f8-a40d-dd2cf88e6f44",
+     "Reidane, God of the Worthy // Valkmira, Protector's Shield"
+    ],
+    [
+     4,
+     "cb9994b9-924b-4e10-9075-9cfbec88f2bf",
+     "Luminarch Aspirant"
+    ],
+    [
+     4,
+     "f74107d5-fb4a-464b-9251-42b84d91775d",
+     "Faceless Haven"
+    ],
+    [
+     4,
+     "a6eb06dc-a62d-4fdb-b336-e304d8d68c92",
+     "Usher of the Fallen"
+    ],
+    [
+     4,
+     "b72fde5e-862a-45e8-9880-f2c16975a9ac",
+     "Intrepid Adversary"
+    ],
+    [
+     4,
+     "410f5067-3380-4afb-9881-4b3bf0268493",
+     "Sungold Sentinel"
+    ],
+    [
+     3,
+     "38515f89-348b-4cf3-b7bd-1f6fe4ce2fba",
+     "Adeline, Resplendent Cathar"
+    ],
+    [
+     19,
+     "ac8cc74d-e43b-4118-bba0-dfa8b9c04d45",
+     "Snow-Covered Plains"
+    ],
+    [
+     2,
+     "088a1f56-198c-41a1-b244-ec1c7a771041",
+     "Maul of the Skyclaves"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     1,
+     "35bba442-1aec-4d33-b502-4c580d61644b",
+     "Fateful Absence"
+    ],
+    [
+     2,
+     "934ef52e-3e97-418a-bbcf-114badbb2c8a",
+     "You're Ambushed on the Road"
+    ],
+    [
+     2,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ],
+    [
+     2,
+     "36e267c5-ea98-4e26-b2b4-3faa05493eb4",
+     "Curse of Silence"
+    ],
+    [
+     4,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     3,
+     "8e04a5e0-e22c-430b-a39a-c9f38e16ea86",
+     "Guardian of Faith"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-xxvii",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Yuta Takahashi",
+   "place": null,
+   "points": null,
+   "archetype": "Izzet Dragons",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     4,
+     "7237d607-2613-4786-96d6-55792c2e02b9",
+     "Dragon's Fire"
+    ],
+    [
+     4,
+     "e6fd55f2-7e26-469c-a44a-ea2eb90e19a9",
+     "Memory Deluge"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "7b1c1a0c-f443-4eb5-a430-9eea886361ca",
+     "Divide by Zero"
+    ],
+    [
+     4,
+     "c7aecca5-2f67-4245-ab2d-e723d8b23a67",
+     "Expressive Iteration"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     1,
+     "fa3e28b1-131c-4223-81e0-18dfbab22c26",
+     "Prismari Command"
+    ],
+    [
+     3,
+     "7137aae6-260d-41de-8b4e-42a8cf752697",
+     "Frostboil Snarl"
+    ],
+    [
+     4,
+     "716b3ea2-45b7-4a8f-af72-de7f4e510eff",
+     "Goldspan Dragon"
+    ],
+    [
+     1,
+     "64883ef2-c536-42e2-b52f-cfd1984fcdfd",
+     "Fading Hope"
+    ],
+    [
+     3,
+     "bc842838-1993-4480-b8fe-f9d9f2dee7a4",
+     "Alrund's Epiphany"
+    ],
+    [
+     4,
+     "7493d78c-26c4-402e-bec5-6449773d0344",
+     "Smoldering Egg // Ashmouth Dragon"
+    ],
+    [
+     2,
+     "087c8c0e-a91c-4e3c-8387-9312db01f343",
+     "Hall of Storm Giants"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
+    ],
+    [
+     1,
+     "4b2e9aa9-6f91-41de-84b6-e9a89be06a53",
+     "Dissipate"
+    ],
+    [
+     2,
+     "bb4d9770-f230-4413-a7a4-bb1f1303661a",
+     "Thundering Rebuke"
+    ],
+    [
+     3,
+     "941a4b14-ea2a-4bd0-8cc2-d609f80df32c",
+     "Jwari Disruption // Jwari Ruins"
+    ],
+    [
+     1,
+     "90edaf33-d0ab-47e0-8f6a-6fba38286e6e",
+     "Saw It Coming"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "64883ef2-c536-42e2-b52f-cfd1984fcdfd",
+     "Fading Hope"
+    ],
+    [
+     1,
+     "2f889671-a1d6-4034-881b-58c93897d707",
+     "Environmental Sciences"
+    ],
+    [
+     4,
+     "51233ade-70cd-4539-9f41-5ffab761da54",
+     "Malevolent Hermit // Benevolent Geist"
+    ],
+    [
+     1,
+     "06c3e85c-17d8-44e1-a0f8-07ef3f1624cb",
+     "Heated Debate"
+    ],
+    [
+     3,
+     "51a0d1c2-ff29-4ac9-84a2-ad4f566fee8d",
+     "Burning Hands"
+    ],
+    [
+     2,
+     "d7b49bee-2cb0-48e1-91c1-1e150a0da6ed",
+     "Cinderclasm"
+    ],
+    [
+     1,
+     "fa3e28b1-131c-4223-81e0-18dfbab22c26",
+     "Prismari Command"
+    ],
+    [
+     1,
+     "a1ea2cba-f184-4a27-9971-3a56b0a0e390",
+     "Mascot Exhibition"
+    ],
+    [
+     1,
+     "d808262d-43ca-46f8-ab8b-b584773f9c58",
+     "Test of Talents"
+    ]
+   ],
+   "source_url": "https://magic.gg/events/magic-world-championship-xxvii",
+   "source": "magic.gg",
+   "fidelity": "complete"
+  }
+ ],
+ "unresolved": [],
+ "fuzzy": {}
+}

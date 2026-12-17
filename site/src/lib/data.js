@@ -68,6 +68,7 @@ export function loadCardText() {
 function prepare(ix) {
   // cards arrive as rows; decks refer to cards by row position
   const rows = ix.cards;
+  ix._rows = rows;
   ix.cards = {};
   for (const [oid, n, m, c, t, pt, col, img, first] of rows) {
     ix.cards[oid] = { n, m, c, t, pt, col: col.split(''), img: img ? IMG + img : null, first };
@@ -88,6 +89,40 @@ function prepare(ix) {
   }
   return ix;
 }
+
+// Day 2 decks beyond the Top 8: their own card rows continue the index's numbering.
+let day2Promise;
+export function loadDay2() {
+  day2Promise ??= Promise.all([loadIndex(), json('./data/day2-index.json')]).then(([ix, d2]) => {
+    const rows = ix._rows.concat(d2.cards);
+    for (const [oid, n, m, c, t, pt, col, img, first] of d2.cards) {
+      ix.cards[oid] = { n, m, c, t, pt, col: col.split(''), img: img ? IMG + img : null, first };
+      ix.oidByName[n] = oid;
+    }
+    for (const d of d2.decks) {
+      d.c = d.c.map((i) => rows[i][0]);
+      d.s = d.s.map((i) => rows[i][0]);
+    }
+    ix.day2Decks = d2.decks;
+    ix.allDecks = ix.decks.concat(d2.decks);
+    ix.cardDecksAll = Object.fromEntries(Object.entries(ix.cardDecks).map(([k, v]) => [k, [...v]]));
+    for (const d of d2.decks) {
+      for (const c of d.c) (ix.cardDecksAll[c] ??= []).push({ d, side: false });
+      for (const c of d.s) if (!d.c.includes(c)) (ix.cardDecksAll[c] ??= []).push({ d, side: true });
+    }
+    return ix;
+  });
+  return day2Promise;
+}
+
+const day2EventCache = new Map();
+export function loadEventDay2(id) {
+  if (!day2EventCache.has(id)) day2EventCache.set(id, json(`./data/events/${encodeURIComponent(id)}.day2.json`));
+  return day2EventCache.get(id);
+}
+
+// a deck-index row's page: Top 8 decks by position in the event file, Day 2 decks in the event's Day 2 file
+export const deckPath = (r) => `event/${r.e}/${r.d2 ? 'day2' : 'deck'}/${r.i}`;
 
 export const FAMILIES = ['aggro', 'tempo', 'midrange', 'control', 'ramp', 'combo', 'prison'];
 export const TYPES = { standard: 'Standard', extended: 'Extended', modern: 'Modern', pioneer: 'Pioneer', legacy: 'Legacy', vintage: 'Vintage', block: 'Block', limited: 'Limited', arena: 'Arena' };

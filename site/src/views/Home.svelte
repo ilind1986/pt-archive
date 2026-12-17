@@ -1,6 +1,7 @@
 <script>
   import { href, go } from '../lib/router.svelte.js';
-  import { fmtDate } from '../lib/data.js';
+  import { fmtDate, deckPath } from '../lib/data.js';
+  import { scopedDecks, scopedCardDecks, isDay2 } from '../lib/scope.svelte.js';
   import CardName from '../components/CardName.svelte';
   let { ix } = $props();
   const covered = ix.events.filter((e) => e.n_decks > 0);
@@ -10,22 +11,22 @@
   const eras = Object.entries(Object.groupBy(ix.events, (e) => e.year)).sort((a, b) => a[0] - b[0]);
   const topPlayers = [...ix.players].sort((a, b) => b.top8s.length - a.top8s.length).slice(0, 8);
   function randomDeck() {
-    const d = ix.decks[Math.floor(Math.random() * ix.decks.length)];
-    go(`event/${d.e}/deck/${d.i}`);
+    const all = scopedDecks(ix);
+    go(deckPath(all[Math.floor(Math.random() * all.length)]));
   }
   const SPIKE_WEAVER = '7776b2dd-5795-458d-81da-54fed22d5ee2';
   const weaver = ix.cards[SPIKE_WEAVER];
   let mode = $state('constructed');
-  const topCards = $derived(Object.entries(ix.cardDecks)
+  const topCards = $derived(Object.entries(scopedCardDecks(ix))
     .map(([oid, ds]) => ({ oid, n: ds.filter((x) => !x.side && x.d.lim === (mode === 'limited')).length }))
     .filter((c) => c.n && !ix.cards[c.oid].t.startsWith('Basic'))
     .sort((a, b) => b.n - a.n).slice(0, 8));
-  const figures = [
+  const figures = $derived([
     [covered.length, 'events with decklists', `of ${played.length} played since 1996`],
-    [ix.decks.length, 'decklists', 'played by Top 8 finishers, each linked to its source'],
+    [scopedDecks(ix).length, 'decklists', isDay2() ? 'played by Day 2 players, each linked to its source' : 'played by Top 8 finishers, each linked to its source'],
     [ix.players.length, 'Top 8 players', ''],
-    [Object.keys(ix.cards).length, 'different cards played', ''],
-  ];
+    [new Set(scopedDecks(ix).flatMap((d) => [...d.c, ...d.s])).size, 'different cards played', ''],
+  ]);
 </script>
 
 <section class="hero">
@@ -59,7 +60,7 @@
   </div>
   <div class="panel">
     <div class="ph">
-      <h2>Most-played cards by Top 8 players</h2>
+      <h2>Most-played cards by {isDay2() ? 'Day 2' : 'Top 8'} players</h2>
       <div class="seg" role="tablist" aria-label="Deck type">
         {#each [['constructed', 'Constructed'], ['limited', 'Limited']] as [k, l] (k)}
           <button role="tab" aria-selected={mode === k} class:on={mode === k} onclick={() => (mode = k)}>{l}</button>
