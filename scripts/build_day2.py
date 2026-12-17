@@ -143,6 +143,7 @@ def main():
             d = dict(d)
             d["player"], d["archetype"] = split_deck(d, ev_names.get(eid))
             d["player"] = nice_name(d["player"], known)
+            d["player"] = canon.get(d["player"], d["player"])  # one spelling per player (data/player_aliases.json)
             d["main"] = fix_rows(eid, d["player"], d["main"], resolver)
             d["side"] = fix_rows(eid, d["player"], d["side"], resolver)
             d["top8"] = any(same_player(x["player"], d["player"])
