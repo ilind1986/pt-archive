@@ -3,50 +3,42 @@
  "standings": [
   {
    "place": 1,
-   "player": "David Price",
-   "archetype": "align=center|$25,000"
+   "player": "David Price"
   },
   {
    "place": 2,
-   "player": "Ben Rubin",
-   "archetype": "align=center|$15,000"
+   "player": "Ben Rubin"
   },
   {
    "place": 3,
-   "player": "David Bachmann",
-   "archetype": "align=center|$10,000"
+   "player": "David Bachmann"
   },
   {
    "place": 4,
-   "player": "Adam Katz",
-   "archetype": "align=center|$8,000"
+   "player": "Adam Katz"
   },
   {
    "place": 5,
-   "player": "Kyle Rose",
-   "archetype": "align=center|$6,500"
+   "player": "Kyle Rose"
   },
   {
    "place": 6,
-   "player": "Jakub Šlemr",
-   "archetype": "align=center|$5,500"
+   "player": "Jakub Šlemr"
   },
   {
    "place": 7,
-   "player": "Svend Geertsen",
-   "archetype": "align=center|$4,800"
+   "player": "Svend Geertsen"
   },
   {
    "place": 8,
-   "player": "Andrew Wolf",
-   "archetype": "align=center|$4,300"
+   "player": "Andrew Wolf"
   }
  ],
  "decks": [
   {
    "player": "David Price",
    "placing": 1,
-   "archetype": "align=center|$25,000",
+   "archetype": "Deadguy Red",
    "format": "Block constructed decks",
    "title": "Dave Price's ''Deadguy Red'' deck",
    "main": [
@@ -160,18 +152,12 @@
    "fidelity": "complete",
    "player_id": "dave-price",
    "family": "aggro",
-   "family_source": "inferred",
-   "family_conf": 1.0,
-   "family_like": [
-    "Zoo",
-    "Domain Zoo",
-    "Five-Colour Zoo"
-   ]
+   "family_source": "name"
   },
   {
    "player": "Ben Rubin",
    "placing": 2,
-   "archetype": "align=center|$15,000",
+   "archetype": "Corpse Dance",
    "format": "Block constructed decks",
    "title": "Ben Rubin's Corpse Dance deck",
    "main": [
@@ -321,7 +307,7 @@
   {
    "player": "David Bachmann",
    "placing": 3,
-   "archetype": "align=center|$10,000",
+   "archetype": "White Weenie",
    "format": "Block constructed decks",
    "title": "David Bachmann's White Weenie deck",
    "main": [
@@ -425,18 +411,12 @@
    "fidelity": "complete",
    "player_id": "david-bachmann",
    "family": "aggro",
-   "family_source": "inferred",
-   "family_conf": 0.77,
-   "family_like": [
-    "Red Deck Wins",
-    "Mardu Knight",
-    "Boros Aggro"
-   ]
+   "family_source": "name"
   },
   {
    "player": "Adam Katz",
    "placing": 4,
-   "archetype": "align=center|$8,000",
+   "archetype": "Corpse Dance",
    "format": "Block constructed decks",
    "title": "Adam Katz's Corpse Dance deck",
    "main": [
@@ -551,7 +531,7 @@
   {
    "player": "Kyle Rose",
    "placing": 5,
-   "archetype": "align=center|$6,500",
+   "archetype": "Sligh",
    "format": "Block constructed decks",
    "title": "Kyle Rose's Sligh deck",
    "main": [
@@ -675,18 +655,12 @@
    "fidelity": "complete",
    "player_id": "kyle-rose",
    "family": "aggro",
-   "family_source": "inferred",
-   "family_conf": 1.0,
-   "family_like": [
-    "Zoo",
-    "Boros",
-    "Boros Deck Wins"
-   ]
+   "family_source": "name"
   },
   {
    "player": "Jakub Šlemr",
    "placing": 6,
-   "archetype": "align=center|$5,500",
+   "archetype": "Sligh",
    "format": "Block constructed decks",
    "title": "Jakub Šlemr's Sligh deck",
    "main": [
@@ -800,18 +774,12 @@
    "fidelity": "complete",
    "player_id": "jakub-slemr",
    "family": "aggro",
-   "family_source": "inferred",
-   "family_conf": 1.0,
-   "family_like": [
-    "Domain Zoo",
-    "Boros Deck Wins",
-    "Sligh"
-   ]
+   "family_source": "name"
   },
   {
    "player": "Svend Geertsen",
    "placing": 7,
-   "archetype": "align=center|$4,800",
+   "archetype": "Sligh",
    "format": "Block constructed decks",
    "title": "Svend Geertsen's Sligh deck",
    "main": [
@@ -925,18 +893,12 @@
    "fidelity": "complete",
    "player_id": "svend-geertsen",
    "family": "aggro",
-   "family_source": "inferred",
-   "family_conf": 1.0,
-   "family_like": [
-    "Domain Zoo",
-    "Boros Deck Wins",
-    "Sligh"
-   ]
+   "family_source": "name"
   },
   {
    "player": "Andrew Wolf",
    "placing": 8,
-   "archetype": "align=center|$4,300",
+   "archetype": null,
    "format": "Block constructed decks",
    "title": "Andrew Wolf's deck",
    "main": [

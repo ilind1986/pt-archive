@@ -1,0 +1,8096 @@
+{
+ "event_id": "2016-world-championship",
+ "coverage": {
+  "source": "Wizards coverage (archived)",
+  "event_page": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+  "articles": [
+   "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01"
+  ],
+  "standings": null,
+  "published": 48,
+  "cut_round": null,
+  "cut_known": false,
+  "day2_players": null,
+  "rule": "all 24 players (Modern and Standard)",
+  "whole_field": false,
+  "short_pages": [],
+  "collector": "archive"
+ },
+ "decks": [
+  {
+   "player": "Andrea Mengucci: Abzan",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     4,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     4,
+     "2068185c-1b50-47d0-aa3f-bf505d199428",
+     "Dark Confidant"
+    ],
+    [
+     3,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     1,
+     "837e3fde-241f-4826-ad04-f146fdcf2278",
+     "Tasigur, the Golden Fang"
+    ],
+    [
+     2,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     4,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     4,
+     "0b8c3337-04dd-4798-8203-6d8b8cfb936b",
+     "Lingering Souls"
+    ],
+    [
+     2,
+     "95ce305f-34bc-4d6d-b7ba-ffd4b2a25336",
+     "Maelstrom Pulse"
+    ],
+    [
+     2,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "1c747fe2-289e-492a-a846-aa77707e2dc3",
+     "Abrupt Decay"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     3,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ],
+    [
+     2,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "4725abd4-06bc-464a-bc5b-c9e0f71ec079",
+     "Shambling Vent"
+    ],
+    [
+     1,
+     "e900f211-dc8b-40f7-a217-1b1462b15c26",
+     "Stirring Wildwood"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     2,
+     "db623754-e078-4030-ba07-818803c348a8",
+     "Twilight Mire"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     2,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ],
+    [
+     1,
+     "c9fe1383-1331-4a58-a45a-3320250221a9",
+     "Woodland Cemetery"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     3,
+     "5470dcfa-4eff-43da-abf7-19922841f719",
+     "Kitchen Finks"
+    ],
+    [
+     1,
+     "1149e5ac-554a-41b1-84ae-bac42579c1aa",
+     "Thrun, the Last Troll"
+    ],
+    [
+     1,
+     "4137a22c-f793-4e27-a9b2-72740a6e2121",
+     "Abzan Charm"
+    ],
+    [
+     1,
+     "ec1f6188-2516-46ac-8a03-7b7285b23a62",
+     "Celestial Purge"
+    ],
+    [
+     2,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     2,
+     "b713e49f-1b13-42d1-91f2-cc7a579e7614",
+     "Nihil Spellbomb"
+    ],
+    [
+     1,
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
+    ],
+    [
+     2,
+     "12c63a45-7eb2-4262-b571-3358182f5610",
+     "Stony Silence"
+    ],
+    [
+     1,
+     "1f938353-9081-4dc1-b8e7-d18ece038bd4",
+     "Valorous Stance"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Andrea Mengucci: Bant Company",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     3,
+     "87c43776-dd98-4e12-9b95-82d2b8f4f1ab",
+     "Duskwatch Recruiter // Krallenhorde Howler"
+    ],
+    [
+     3,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     2,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     4,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     2,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     4,
+     "135135f2-1643-40db-91f2-bb7b956d212c",
+     "Spell Queller"
+    ],
+    [
+     4,
+     "beaf7a85-426a-4a33-80c8-33ad01614ad3",
+     "Sylvan Advocate"
+    ],
+    [
+     4,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     2,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     2,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     1,
+     "c1fafe93-8fd2-44c1-a4a0-5c9ecee550cc",
+     "Ojutai's Command"
+    ],
+    [
+     3,
+     "dcb7e046-f01b-497c-88e5-57794eb30ce5",
+     "Canopy Vista"
+    ],
+    [
+     4,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "c2878f4e-3044-4d60-8ec1-b325edfca397",
+     "Lumbering Falls"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "5330e24a-8568-446e-840a-594cd08bd1bc",
+     "Prairie Stream"
+    ],
+    [
+     3,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     1,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     1,
+     "9cf99129-f51a-4418-a8cc-8ca2992b17fa",
+     "Tamiyo, Field Researcher"
+    ],
+    [
+     3,
+     "fb1d521f-cb64-4b87-b3f4-a74e91a60349",
+     "Noose Constrictor"
+    ],
+    [
+     2,
+     "56aec5bd-a8e8-403f-b339-0fc817426428",
+     "Clash of Wills"
+    ],
+    [
+     2,
+     "810a6cf5-e9f4-48e1-8e06-3e0af85633ce",
+     "Day's Undoing"
+    ],
+    [
+     2,
+     "f325fd7a-dcae-4892-adf5-de9893a23ac5",
+     "Learn from the Past"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "8a29bd35-33ef-4317-9fe5-8aaff5d7d64d",
+     "Tragic Arrogance"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Brad Nelson: Bant Humans",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "9cf99129-f51a-4418-a8cc-8ca2992b17fa",
+     "Tamiyo, Field Researcher"
+    ],
+    [
+     2,
+     "87c43776-dd98-4e12-9b95-82d2b8f4f1ab",
+     "Duskwatch Recruiter // Krallenhorde Howler"
+    ],
+    [
+     2,
+     "7d0efc64-151f-45b4-8c0b-c32609f9d862",
+     "Knight of the White Orchid"
+    ],
+    [
+     4,
+     "e7d6ef32-616f-4c21-bcdd-467ce8296c31",
+     "Lambholt Pacifist // Lambholt Butcher"
+    ],
+    [
+     4,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     4,
+     "91508175-fa1d-4c51-99d4-036a2de6abb0",
+     "Thalia's Lieutenant"
+    ],
+    [
+     3,
+     "13be47e4-9da2-4f9e-baf0-db96f7777ccb",
+     "Thalia, Heretic Cathar"
+    ],
+    [
+     3,
+     "caa02547-66e3-4e27-a2d3-5e94f3e7a069",
+     "Thraben Inspector"
+    ],
+    [
+     4,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     4,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     2,
+     "dcb7e046-f01b-497c-88e5-57794eb30ce5",
+     "Canopy Vista"
+    ],
+    [
+     4,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "56f1a16a-9f41-41fb-b580-c200bca27cd6",
+     "Fortified Village"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "5330e24a-8568-446e-840a-594cd08bd1bc",
+     "Prairie Stream"
+    ],
+    [
+     2,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "9cf99129-f51a-4418-a8cc-8ca2992b17fa",
+     "Tamiyo, Field Researcher"
+    ],
+    [
+     1,
+     "7d0efc64-151f-45b4-8c0b-c32609f9d862",
+     "Knight of the White Orchid"
+    ],
+    [
+     3,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     2,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     2,
+     "810a6cf5-e9f4-48e1-8e06-3e0af85633ce",
+     "Day's Undoing"
+    ],
+    [
+     2,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "8a29bd35-33ef-4317-9fe5-8aaff5d7d64d",
+     "Tragic Arrogance"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Brad Nelson: Jund",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     3,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     2,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     4,
+     "2068185c-1b50-47d0-aa3f-bf505d199428",
+     "Dark Confidant"
+    ],
+    [
+     4,
+     "21254bdb-7b1f-4ac6-8fdd-f0ac2c35f47d",
+     "Grim Flayer"
+    ],
+    [
+     1,
+     "37445e06-88a1-4e2e-a432-383736c9b977",
+     "Grim Lavamancer"
+    ],
+    [
+     2,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     4,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     1,
+     "95ce305f-34bc-4d6d-b7ba-ffd4b2a25336",
+     "Maelstrom Pulse"
+    ],
+    [
+     2,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     3,
+     "1c747fe2-289e-492a-a846-aa77707e2dc3",
+     "Abrupt Decay"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     3,
+     "6257c2fd-005f-41e3-8a72-af76df1eb134",
+     "Terminate"
+    ],
+    [
+     4,
+     "5ad94412-6f79-4c5d-bbd4-4ef5779a7b6d",
+     "Blackcleave Cliffs"
+    ],
+    [
+     1,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     3,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     3,
+     "8d38194e-b607-4ff4-9c19-0e8636d463bf",
+     "Raging Ravine"
+    ],
+    [
+     1,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "db623754-e078-4030-ba07-818803c348a8",
+     "Twilight Mire"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     1,
+     "6587a463-a108-4854-b6d1-944e89b8c8a4",
+     "Wooded Foothills"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     1,
+     "37445e06-88a1-4e2e-a432-383736c9b977",
+     "Grim Lavamancer"
+    ],
+    [
+     1,
+     "95ce305f-34bc-4d6d-b7ba-ffd4b2a25336",
+     "Maelstrom Pulse"
+    ],
+    [
+     1,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     1,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     1,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     1,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     1,
+     "6caafe5a-884d-49e8-a62a-7bf609f0ce53",
+     "Kozilek's Return"
+    ],
+    [
+     2,
+     "b713e49f-1b13-42d1-91f2-cc7a579e7614",
+     "Nihil Spellbomb"
+    ],
+    [
+     1,
+     "67c4b1d5-757c-46cf-8bb1-9889d9ed1a1f",
+     "Slaughter Pact"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Brian Braun-Duin: Bant Eldrazi",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     3,
+     "2b3f2e85-5ea4-44d6-86e8-e8ce6d4f98c0",
+     "Drowner of Hope"
+    ],
+    [
+     4,
+     "9b1f552a-bddc-4fcb-ac67-b4a65b2f48ba",
+     "Eldrazi Displacer"
+    ],
+    [
+     2,
+     "b5661289-a03c-40fc-a1e4-f602adb56f81",
+     "Eldrazi Skyspawner"
+    ],
+    [
+     3,
+     "38538aff-b6f9-4c30-992e-7fd78da3c44a",
+     "Matter Reshaper"
+    ],
+    [
+     4,
+     "98aa9424-5912-4bd6-9300-b3972a31d8af",
+     "Noble Hierarch"
+    ],
+    [
+     4,
+     "17c651c7-da4e-45e9-9a64-fad3e873123d",
+     "Reality Smasher"
+    ],
+    [
+     1,
+     "e0aa6ce0-ca31-433b-ac6c-32b8675cdb71",
+     "Spellskite"
+    ],
+    [
+     4,
+     "cef7396d-2168-4282-bf38-670ca9eebd91",
+     "Thought-Knot Seer"
+    ],
+    [
+     4,
+     "82f18e7d-5c42-47c4-8e74-3fccc9b7b1f0",
+     "Ancient Stirrings"
+    ],
+    [
+     2,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     1,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     3,
+     "5eb8b497-ec9a-4a89-ad29-1ec3ca82da7c",
+     "Brushland"
+    ],
+    [
+     4,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     4,
+     "7fab8d65-af51-47d3-8f10-2676bf6e8ba3",
+     "Eldrazi Temple"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     4,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ],
+    [
+     3,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     2,
+     "05e6b243-48a6-4a42-bc5f-413441de9c33",
+     "Elspeth, Sun's Champion"
+    ],
+    [
+     4,
+     "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
+     "Chalice of the Void"
+    ],
+    [
+     2,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     1,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     3,
+     "12c63a45-7eb2-4262-b571-3358182f5610",
+     "Stony Silence"
+    ],
+    [
+     1,
+     "99f9a4c8-b59f-4a41-8577-6c1e4684b240",
+     "Worship"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Brian Braun-Duin: Bant Humans",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "9cf99129-f51a-4418-a8cc-8ca2992b17fa",
+     "Tamiyo, Field Researcher"
+    ],
+    [
+     1,
+     "87c43776-dd98-4e12-9b95-82d2b8f4f1ab",
+     "Duskwatch Recruiter // Krallenhorde Howler"
+    ],
+    [
+     2,
+     "7d0efc64-151f-45b4-8c0b-c32609f9d862",
+     "Knight of the White Orchid"
+    ],
+    [
+     4,
+     "e7d6ef32-616f-4c21-bcdd-467ce8296c31",
+     "Lambholt Pacifist // Lambholt Butcher"
+    ],
+    [
+     4,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     4,
+     "91508175-fa1d-4c51-99d4-036a2de6abb0",
+     "Thalia's Lieutenant"
+    ],
+    [
+     3,
+     "13be47e4-9da2-4f9e-baf0-db96f7777ccb",
+     "Thalia, Heretic Cathar"
+    ],
+    [
+     3,
+     "caa02547-66e3-4e27-a2d3-5e94f3e7a069",
+     "Thraben Inspector"
+    ],
+    [
+     4,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     4,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     2,
+     "dcb7e046-f01b-497c-88e5-57794eb30ce5",
+     "Canopy Vista"
+    ],
+    [
+     4,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "56f1a16a-9f41-41fb-b580-c200bca27cd6",
+     "Fortified Village"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "5330e24a-8568-446e-840a-594cd08bd1bc",
+     "Prairie Stream"
+    ],
+    [
+     2,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "87c43776-dd98-4e12-9b95-82d2b8f4f1ab",
+     "Duskwatch Recruiter // Krallenhorde Howler"
+    ],
+    [
+     1,
+     "7d0efc64-151f-45b4-8c0b-c32609f9d862",
+     "Knight of the White Orchid"
+    ],
+    [
+     3,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     2,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     2,
+     "810a6cf5-e9f4-48e1-8e06-3e0af85633ce",
+     "Day's Undoing"
+    ],
+    [
+     2,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "8a29bd35-33ef-4317-9fe5-8aaff5d7d64d",
+     "Tragic Arrogance"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Damo da Rosa: Abzan",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     4,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     1,
+     "ebfafabc-5255-4024-be59-7403bdb16ee4",
+     "Anafenza, the Foremost"
+    ],
+    [
+     4,
+     "21254bdb-7b1f-4ac6-8fdd-f0ac2c35f47d",
+     "Grim Flayer"
+    ],
+    [
+     3,
+     "98aa9424-5912-4bd6-9300-b3972a31d8af",
+     "Noble Hierarch"
+    ],
+    [
+     2,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     1,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     3,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     4,
+     "0b8c3337-04dd-4798-8203-6d8b8cfb936b",
+     "Lingering Souls"
+    ],
+    [
+     3,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "1c747fe2-289e-492a-a846-aa77707e2dc3",
+     "Abrupt Decay"
+    ],
+    [
+     1,
+     "c0ce7d5a-68fd-41f3-b5ba-a1a178cee9ec",
+     "Murderous Cut"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     2,
+     "63afc3d1-7653-476e-838f-fc18d4a62a21",
+     "Mishra's Bauble"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     3,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ],
+    [
+     2,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "4725abd4-06bc-464a-bc5b-c9e0f71ec079",
+     "Shambling Vent"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     2,
+     "db623754-e078-4030-ba07-818803c348a8",
+     "Twilight Mire"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     3,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     2,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     1,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     3,
+     "bd4c46a3-b723-4b35-9061-9a1dee7cc9d8",
+     "Fulminator Mage"
+    ],
+    [
+     1,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     1,
+     "95ce305f-34bc-4d6d-b7ba-ffd4b2a25336",
+     "Maelstrom Pulse"
+    ],
+    [
+     2,
+     "12c63a45-7eb2-4262-b571-3358182f5610",
+     "Stony Silence"
+    ],
+    [
+     2,
+     "3bfa088c-9a47-4123-aee5-4de44e355bef",
+     "Surgical Extraction"
+    ],
+    [
+     1,
+     "ccf8d919-1399-4bef-94ac-04c67f122828",
+     "Zealous Persecution"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Damo da Rosa: Temur Emerge",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "0b829189-ff9d-4f6c-9a2a-fdb4a9bfeeb6",
+     "Kiora, Master of the Depths"
+    ],
+    [
+     4,
+     "4eafe717-4ba4-4901-8c67-11757230eb54",
+     "Elder Deep-Fiend"
+    ],
+    [
+     1,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     2,
+     "e823639f-1308-47f6-9b51-8fd9a682489a",
+     "Gnarlwood Dryad"
+    ],
+    [
+     2,
+     "6f4861f4-1b3b-4dbc-b55b-196075d0a693",
+     "Ishkanah, Grafwidow"
+    ],
+    [
+     4,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     1,
+     "a7dd75bf-ecda-406c-baa2-8c051f138809",
+     "Lashweed Lurker"
+    ],
+    [
+     2,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     4,
+     "66155010-cc2c-449a-85d5-92c95aade514",
+     "Pilgrim's Eye"
+    ],
+    [
+     3,
+     "8f31d870-872d-4671-80d1-8d2ecd2c38d2",
+     "Gather the Pack"
+    ],
+    [
+     3,
+     "c9dd2bf5-32e0-47f7-9a49-501c262d745b",
+     "Traverse the Ulvenwald"
+    ],
+    [
+     4,
+     "d14c633d-977a-4f78-85c2-88582b3c3670",
+     "Grapple with the Past"
+    ],
+    [
+     4,
+     "6caafe5a-884d-49e8-a62a-7bf609f0ce53",
+     "Kozilek's Return"
+    ],
+    [
+     2,
+     "e33dec01-c114-436a-befc-dab4e806c10b",
+     "Vessel of Nascency"
+    ],
+    [
+     1,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "c2878f4e-3044-4d60-8ec1-b325edfca397",
+     "Lumbering Falls"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "72cb5dcd-9b24-435c-921a-3766108374c4",
+     "Sanctum of Ugin"
+    ],
+    [
+     4,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     1,
+     "e823639f-1308-47f6-9b51-8fd9a682489a",
+     "Gnarlwood Dryad"
+    ],
+    [
+     1,
+     "72cb5dcd-9b24-435c-921a-3766108374c4",
+     "Sanctum of Ugin"
+    ],
+    [
+     2,
+     "d09402cb-cf64-493e-a82d-244b31700710",
+     "Eldrazi Obligator"
+    ],
+    [
+     2,
+     "17c651c7-da4e-45e9-9a64-fad3e873123d",
+     "Reality Smasher"
+    ],
+    [
+     2,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "f325fd7a-dcae-4892-adf5-de9893a23ac5",
+     "Learn from the Past"
+    ],
+    [
+     2,
+     "d5b446a4-a761-42f0-acf0-ea0a1a9538d6",
+     "Pulse of Murasa"
+    ],
+    [
+     2,
+     "cfc8372f-13b6-4628-84c7-066881b287f5",
+     "Radiant Flames"
+    ],
+    [
+     1,
+     "b011d6b2-8930-4192-aa94-82869faa991b",
+     "Titan's Presence"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jiachen Tao: Black-Green Delirium",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     1,
+     "59324efc-65b7-4b31-89c5-17aed5c7eeb1",
+     "Den Protector"
+    ],
+    [
+     1,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     2,
+     "6f4861f4-1b3b-4dbc-b55b-196075d0a693",
+     "Ishkanah, Grafwidow"
+    ],
+    [
+     1,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     2,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     4,
+     "beaf7a85-426a-4a33-80c8-33ad01614ad3",
+     "Sylvan Advocate"
+    ],
+    [
+     3,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     2,
+     "ef1a83f2-6707-41a2-b5ed-861c8e45ae07",
+     "Languish"
+    ],
+    [
+     3,
+     "7b4aa101-3c8a-44b3-9d87-91a4fe4fbae4",
+     "Ruinous Path"
+    ],
+    [
+     2,
+     "9a9bc316-9652-46d9-9448-57b8902f5d6f",
+     "Transgress the Mind"
+    ],
+    [
+     3,
+     "c9dd2bf5-32e0-47f7-9a49-501c262d745b",
+     "Traverse the Ulvenwald"
+    ],
+    [
+     4,
+     "494c819d-7d73-432b-8c96-4cb9dcd31094",
+     "Grasp of Darkness"
+    ],
+    [
+     1,
+     "518cf9ce-14aa-4f51-81bf-f8c2692a4244",
+     "To the Slaughter"
+    ],
+    [
+     1,
+     "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
+     "Ultimate Price"
+    ],
+    [
+     2,
+     "e33dec01-c114-436a-befc-dab4e806c10b",
+     "Vessel of Nascency"
+    ],
+    [
+     4,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "7fff5224-c002-4a32-86fe-9a4b18d78b50",
+     "Hissing Quagmire"
+    ],
+    [
+     4,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     2,
+     "ef1a83f2-6707-41a2-b5ed-861c8e45ae07",
+     "Languish"
+    ],
+    [
+     2,
+     "9a9bc316-9652-46d9-9448-57b8902f5d6f",
+     "Transgress the Mind"
+    ],
+    [
+     2,
+     "65481ae1-54b2-44d2-91e1-20cd486386da",
+     "Ob Nixilis Reignited"
+    ],
+    [
+     1,
+     "fb1d521f-cb64-4b87-b3f4-a74e91a60349",
+     "Noose Constrictor"
+    ],
+    [
+     1,
+     "8e90300b-c0da-4484-b065-e2fafa4e1b15",
+     "Call the Bloodline"
+    ],
+    [
+     1,
+     "b1804304-fac1-4b19-a48d-6ade9407972a",
+     "Dead Weight"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     3,
+     "3bea62dc-14cd-4cbc-b55d-3791c444bdc7",
+     "Infinite Obliteration"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jiachen Tao: White-Black Tokens",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     1,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     4,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     2,
+     "1f1f1ae7-dd00-4825-832e-3a049cf8ce73",
+     "Sorin, Solemn Visitor"
+    ],
+    [
+     2,
+     "e0aa6ce0-ca31-433b-ac6c-32b8675cdb71",
+     "Spellskite"
+    ],
+    [
+     1,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     4,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     4,
+     "0b8c3337-04dd-4798-8203-6d8b8cfb936b",
+     "Lingering Souls"
+    ],
+    [
+     2,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     1,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     1,
+     "c0ce7d5a-68fd-41f3-b5ba-a1a178cee9ec",
+     "Murderous Cut"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     2,
+     "ccf8d919-1399-4bef-94ac-04c67f122828",
+     "Zealous Persecution"
+    ],
+    [
+     4,
+     "fb868840-09fa-49b1-85cb-b08ad065e972",
+     "Bitterblossom"
+    ],
+    [
+     4,
+     "d21c3c8f-d105-4ba9-bf69-e5f26f0f8ec5",
+     "Intangible Virtue"
+    ],
+    [
+     2,
+     "2ec4288e-34c6-4831-a2c0-ba1ca1d9d1dc",
+     "Ghost Quarter"
+    ],
+    [
+     4,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     2,
+     "7e5d9efe-48a9-434b-bb09-056e0e09cc9a",
+     "Isolated Chapel"
+    ],
+    [
+     4,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "eeaac65a-3480-475a-bb28-e6375d53f487",
+     "Vault of the Archangel"
+    ],
+    [
+     2,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     4,
+     "870deab4-8570-40e9-aeda-ac3726cebb84",
+     "Asylum Visitor"
+    ],
+    [
+     1,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "2f092562-9e17-43cd-aeb8-d0567f99363e",
+     "Go for the Throat"
+    ],
+    [
+     3,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     1,
+     "b2347910-d6c6-4681-8316-7ef27056485c",
+     "Secure the Wastes"
+    ],
+    [
+     2,
+     "64f4f0ed-e924-459e-86a4-8202fae6ef3e",
+     "Timely Reinforcements"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Joel Larsson: Bant Humans",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "9cf99129-f51a-4418-a8cc-8ca2992b17fa",
+     "Tamiyo, Field Researcher"
+    ],
+    [
+     1,
+     "87c43776-dd98-4e12-9b95-82d2b8f4f1ab",
+     "Duskwatch Recruiter // Krallenhorde Howler"
+    ],
+    [
+     2,
+     "7d0efc64-151f-45b4-8c0b-c32609f9d862",
+     "Knight of the White Orchid"
+    ],
+    [
+     4,
+     "e7d6ef32-616f-4c21-bcdd-467ce8296c31",
+     "Lambholt Pacifist // Lambholt Butcher"
+    ],
+    [
+     4,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     4,
+     "91508175-fa1d-4c51-99d4-036a2de6abb0",
+     "Thalia's Lieutenant"
+    ],
+    [
+     3,
+     "13be47e4-9da2-4f9e-baf0-db96f7777ccb",
+     "Thalia, Heretic Cathar"
+    ],
+    [
+     3,
+     "caa02547-66e3-4e27-a2d3-5e94f3e7a069",
+     "Thraben Inspector"
+    ],
+    [
+     4,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     4,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     2,
+     "dcb7e046-f01b-497c-88e5-57794eb30ce5",
+     "Canopy Vista"
+    ],
+    [
+     4,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "56f1a16a-9f41-41fb-b580-c200bca27cd6",
+     "Fortified Village"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "5330e24a-8568-446e-840a-594cd08bd1bc",
+     "Prairie Stream"
+    ],
+    [
+     2,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "87c43776-dd98-4e12-9b95-82d2b8f4f1ab",
+     "Duskwatch Recruiter // Krallenhorde Howler"
+    ],
+    [
+     1,
+     "7d0efc64-151f-45b4-8c0b-c32609f9d862",
+     "Knight of the White Orchid"
+    ],
+    [
+     3,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     2,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     2,
+     "810a6cf5-e9f4-48e1-8e06-3e0af85633ce",
+     "Day's Undoing"
+    ],
+    [
+     2,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "8a29bd35-33ef-4317-9fe5-8aaff5d7d64d",
+     "Tragic Arrogance"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Joel Larsson: Living End",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     4,
+     "79d290ea-c095-4135-9711-f3ce089dae43",
+     "Architects of Will"
+    ],
+    [
+     4,
+     "3992369a-2158-4cf8-b7e5-be517b91c1f5",
+     "Deadshot Minotaur"
+    ],
+    [
+     4,
+     "bd4c46a3-b723-4b35-9061-9a1dee7cc9d8",
+     "Fulminator Mage"
+    ],
+    [
+     3,
+     "a585186c-d7c2-4f8b-acdc-c5f9ab950398",
+     "Jungle Weaver"
+    ],
+    [
+     4,
+     "2e29025e-6954-4fbd-933f-81c2309c704e",
+     "Monstrous Carabid"
+    ],
+    [
+     2,
+     "717bbb9d-0a5b-4979-a24b-9d54aac7657a",
+     "Shriekmaw"
+    ],
+    [
+     3,
+     "44e0ffa3-8915-4c1f-8f1a-4aeea1365f07",
+     "Simian Spirit Guide"
+    ],
+    [
+     4,
+     "bd7867f4-4f58-49c2-9c24-a124dfdb506d",
+     "Street Wraith"
+    ],
+    [
+     4,
+     "b090f1e5-1f7e-4492-9928-c5911a8ef95b",
+     "Demonic Dread"
+    ],
+    [
+     3,
+     "3939fbe0-3be4-41ef-828d-c93f2cb33b4f",
+     "Living End"
+    ],
+    [
+     2,
+     "7735eeba-693b-47e2-bd51-414379cf1016",
+     "Beast Within"
+    ],
+    [
+     4,
+     "c0f69063-9079-4e7a-98dc-c29da8171d33",
+     "Violent Outburst"
+    ],
+    [
+     4,
+     "5ad94412-6f79-4c5d-bbd4-4ef5779a7b6d",
+     "Blackcleave Cliffs"
+    ],
+    [
+     1,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     1,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     1,
+     "a05f641c-15c9-43dc-ae0d-1ea372fd33d5",
+     "Copperline Gorge"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "d33c3fbb-8306-4c2d-b0dd-88f12639da94",
+     "Grove of the Burnwillows"
+    ],
+    [
+     1,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "717bbb9d-0a5b-4979-a24b-9d54aac7657a",
+     "Shriekmaw"
+    ],
+    [
+     4,
+     "c7d8beb6-472c-4758-9876-e8cbf98f4f72",
+     "Faerie Macabre"
+    ],
+    [
+     4,
+     "127795e6-3f0e-4318-95ad-ccb1912580ac",
+     "Ingot Chewer"
+    ],
+    [
+     3,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     3,
+     "c38c7899-b774-489b-9eb7-084522635a3f",
+     "Slaughter Games"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Kazuyuki Takimura: Dredge",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     4,
+     "e97f9c2b-b41e-4f36-9245-77c0ac125647",
+     "Bloodghast"
+    ],
+    [
+     4,
+     "686f4a37-b5e4-46d4-9e0e-11794b2d12cd",
+     "Golgari Grave-Troll"
+    ],
+    [
+     1,
+     "03259490-a789-4f96-8c5b-b410425bdd02",
+     "Haunted Dead"
+    ],
+    [
+     4,
+     "a9a1d92d-150b-48e1-b41b-dd746b7c1626",
+     "Insolent Neonate"
+    ],
+    [
+     4,
+     "dc65bb62-4ba2-4ec1-b3b9-9c51e64cbfc8",
+     "Narcomoeba"
+    ],
+    [
+     4,
+     "8499b3ec-9a61-47a4-a880-e8230b41c81b",
+     "Prized Amalgam"
+    ],
+    [
+     4,
+     "e005bc76-4985-4ec6-b9f6-cf6d0d9f5df4",
+     "Stinkweed Imp"
+    ],
+    [
+     1,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     3,
+     "0de0bc10-9699-47f9-bb98-b5bac2063756",
+     "Conflagrate"
+    ],
+    [
+     4,
+     "3d6fa57a-aa53-4b5c-b8af-a7612c823117",
+     "Faithless Looting"
+    ],
+    [
+     3,
+     "ac8fba34-512c-4f24-999a-ab72f1ce4acb",
+     "Life from the Loam"
+    ],
+    [
+     2,
+     "f307b5b4-e949-4f69-8dc7-856e33a45a16",
+     "Tormenting Voice"
+    ],
+    [
+     2,
+     "571c1923-790f-48b7-86d2-70c3e79fdba3",
+     "Shriekhorn"
+    ],
+    [
+     2,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     4,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     3,
+     "a05f641c-15c9-43dc-ae0d-1ea372fd33d5",
+     "Copperline Gorge"
+    ],
+    [
+     2,
+     "cdc4048a-73ec-4ec1-a179-2b36c397bf1a",
+     "Dakmor Salvage"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ],
+    [
+     1,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     2,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     1,
+     "7e465cfe-d2ee-4420-87f4-945728f58f87",
+     "Vengeful Pharaoh"
+    ],
+    [
+     1,
+     "1c747fe2-289e-492a-a846-aa77707e2dc3",
+     "Abrupt Decay"
+    ],
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     3,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     1,
+     "7b92ac54-3883-48cf-b01e-be9797dc1649",
+     "Gnaw to the Bone"
+    ],
+    [
+     4,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     2,
+     "6d4e558e-9109-4918-a082-fdcbaffd516b",
+     "Nature's Claim"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Kazuyuki Takimura: Jund Delirium",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     3,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     1,
+     "36d32194-d547-4e2d-894f-f4bf13cf7da6",
+     "Distended Mindbender"
+    ],
+    [
+     1,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     2,
+     "bab0ab8d-74d2-49a3-b258-b93d19925d99",
+     "Goblin Dark-Dwellers"
+    ],
+    [
+     2,
+     "6f4861f4-1b3b-4dbc-b55b-196075d0a693",
+     "Ishkanah, Grafwidow"
+    ],
+    [
+     2,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     2,
+     "66155010-cc2c-449a-85d5-92c95aade514",
+     "Pilgrim's Eye"
+    ],
+    [
+     2,
+     "beaf7a85-426a-4a33-80c8-33ad01614ad3",
+     "Sylvan Advocate"
+    ],
+    [
+     2,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     2,
+     "ef1a83f2-6707-41a2-b5ed-861c8e45ae07",
+     "Languish"
+    ],
+    [
+     4,
+     "c9dd2bf5-32e0-47f7-9a49-501c262d745b",
+     "Traverse the Ulvenwald"
+    ],
+    [
+     4,
+     "27c84ad1-1491-459b-bf8a-0146062084dc",
+     "Fiery Impulse"
+    ],
+    [
+     3,
+     "d14c633d-977a-4f78-85c2-88582b3c3670",
+     "Grapple with the Past"
+    ],
+    [
+     2,
+     "6caafe5a-884d-49e8-a62a-7bf609f0ce53",
+     "Kozilek's Return"
+    ],
+    [
+     2,
+     "518cf9ce-14aa-4f51-81bf-f8c2692a4244",
+     "To the Slaughter"
+    ],
+    [
+     2,
+     "e33dec01-c114-436a-befc-dab4e806c10b",
+     "Vessel of Nascency"
+    ],
+    [
+     3,
+     "dfac0258-e148-4d7d-8ded-fc2466d9caa6",
+     "Cinder Glade"
+    ],
+    [
+     4,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "7fff5224-c002-4a32-86fe-9a4b18d78b50",
+     "Hissing Quagmire"
+    ],
+    [
+     1,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "390f1b56-264e-4336-83be-dc1fe79bfdcf",
+     "Smoldering Marsh"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "36d32194-d547-4e2d-894f-f4bf13cf7da6",
+     "Distended Mindbender"
+    ],
+    [
+     1,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     1,
+     "ef1a83f2-6707-41a2-b5ed-861c8e45ae07",
+     "Languish"
+    ],
+    [
+     1,
+     "518cf9ce-14aa-4f51-81bf-f8c2692a4244",
+     "To the Slaughter"
+    ],
+    [
+     1,
+     "0c2a9131-f3d7-4f71-8bcc-3c169574b2e3",
+     "Chandra, Flamecaller"
+    ],
+    [
+     1,
+     "45d35128-76e6-43f9-8d23-41f7506c3a71",
+     "Caustic Caterpillar"
+    ],
+    [
+     1,
+     "59324efc-65b7-4b31-89c5-17aed5c7eeb1",
+     "Den Protector"
+    ],
+    [
+     1,
+     "b6fb79c3-cd32-4045-8177-e52841eea65b",
+     "Dragonmaster Outcast"
+    ],
+    [
+     2,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     1,
+     "3bea62dc-14cd-4cbc-b55d-3791c444bdc7",
+     "Infinite Obliteration"
+    ],
+    [
+     1,
+     "bef3fca4-7290-416c-a100-1b7abbe7886e",
+     "Pick the Brain"
+    ],
+    [
+     1,
+     "d5b446a4-a761-42f0-acf0-ea0a1a9538d6",
+     "Pulse of Murasa"
+    ],
+    [
+     2,
+     "9a9bc316-9652-46d9-9448-57b8902f5d6f",
+     "Transgress the Mind"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Luis Scott-Vargas: Abzan",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     4,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     1,
+     "ebfafabc-5255-4024-be59-7403bdb16ee4",
+     "Anafenza, the Foremost"
+    ],
+    [
+     4,
+     "21254bdb-7b1f-4ac6-8fdd-f0ac2c35f47d",
+     "Grim Flayer"
+    ],
+    [
+     3,
+     "98aa9424-5912-4bd6-9300-b3972a31d8af",
+     "Noble Hierarch"
+    ],
+    [
+     2,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     1,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     3,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     4,
+     "0b8c3337-04dd-4798-8203-6d8b8cfb936b",
+     "Lingering Souls"
+    ],
+    [
+     3,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "1c747fe2-289e-492a-a846-aa77707e2dc3",
+     "Abrupt Decay"
+    ],
+    [
+     1,
+     "c0ce7d5a-68fd-41f3-b5ba-a1a178cee9ec",
+     "Murderous Cut"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     2,
+     "63afc3d1-7653-476e-838f-fc18d4a62a21",
+     "Mishra's Bauble"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     3,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ],
+    [
+     2,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "4725abd4-06bc-464a-bc5b-c9e0f71ec079",
+     "Shambling Vent"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     2,
+     "db623754-e078-4030-ba07-818803c348a8",
+     "Twilight Mire"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     3,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     2,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     1,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     3,
+     "bd4c46a3-b723-4b35-9061-9a1dee7cc9d8",
+     "Fulminator Mage"
+    ],
+    [
+     1,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     1,
+     "95ce305f-34bc-4d6d-b7ba-ffd4b2a25336",
+     "Maelstrom Pulse"
+    ],
+    [
+     2,
+     "12c63a45-7eb2-4262-b571-3358182f5610",
+     "Stony Silence"
+    ],
+    [
+     2,
+     "3bfa088c-9a47-4123-aee5-4de44e355bef",
+     "Surgical Extraction"
+    ],
+    [
+     1,
+     "ccf8d919-1399-4bef-94ac-04c67f122828",
+     "Zealous Persecution"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Luis Scott-Vargas: Temur Emerge",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "0b829189-ff9d-4f6c-9a2a-fdb4a9bfeeb6",
+     "Kiora, Master of the Depths"
+    ],
+    [
+     4,
+     "4eafe717-4ba4-4901-8c67-11757230eb54",
+     "Elder Deep-Fiend"
+    ],
+    [
+     1,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     2,
+     "e823639f-1308-47f6-9b51-8fd9a682489a",
+     "Gnarlwood Dryad"
+    ],
+    [
+     2,
+     "6f4861f4-1b3b-4dbc-b55b-196075d0a693",
+     "Ishkanah, Grafwidow"
+    ],
+    [
+     4,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     1,
+     "a7dd75bf-ecda-406c-baa2-8c051f138809",
+     "Lashweed Lurker"
+    ],
+    [
+     2,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     4,
+     "66155010-cc2c-449a-85d5-92c95aade514",
+     "Pilgrim's Eye"
+    ],
+    [
+     3,
+     "8f31d870-872d-4671-80d1-8d2ecd2c38d2",
+     "Gather the Pack"
+    ],
+    [
+     3,
+     "c9dd2bf5-32e0-47f7-9a49-501c262d745b",
+     "Traverse the Ulvenwald"
+    ],
+    [
+     4,
+     "d14c633d-977a-4f78-85c2-88582b3c3670",
+     "Grapple with the Past"
+    ],
+    [
+     4,
+     "6caafe5a-884d-49e8-a62a-7bf609f0ce53",
+     "Kozilek's Return"
+    ],
+    [
+     2,
+     "e33dec01-c114-436a-befc-dab4e806c10b",
+     "Vessel of Nascency"
+    ],
+    [
+     1,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "c2878f4e-3044-4d60-8ec1-b325edfca397",
+     "Lumbering Falls"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "72cb5dcd-9b24-435c-921a-3766108374c4",
+     "Sanctum of Ugin"
+    ],
+    [
+     4,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     1,
+     "e823639f-1308-47f6-9b51-8fd9a682489a",
+     "Gnarlwood Dryad"
+    ],
+    [
+     1,
+     "72cb5dcd-9b24-435c-921a-3766108374c4",
+     "Sanctum of Ugin"
+    ],
+    [
+     2,
+     "d09402cb-cf64-493e-a82d-244b31700710",
+     "Eldrazi Obligator"
+    ],
+    [
+     2,
+     "17c651c7-da4e-45e9-9a64-fad3e873123d",
+     "Reality Smasher"
+    ],
+    [
+     2,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "f325fd7a-dcae-4892-adf5-de9893a23ac5",
+     "Learn from the Past"
+    ],
+    [
+     2,
+     "d5b446a4-a761-42f0-acf0-ea0a1a9538d6",
+     "Pulse of Murasa"
+    ],
+    [
+     2,
+     "cfc8372f-13b6-4628-84c7-066881b287f5",
+     "Radiant Flames"
+    ],
+    [
+     1,
+     "b011d6b2-8930-4192-aa94-82869faa991b",
+     "Titan's Presence"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Lukas Blohon: Jund Delirium",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     3,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     2,
+     "36d32194-d547-4e2d-894f-f4bf13cf7da6",
+     "Distended Mindbender"
+    ],
+    [
+     1,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     3,
+     "6f4861f4-1b3b-4dbc-b55b-196075d0a693",
+     "Ishkanah, Grafwidow"
+    ],
+    [
+     2,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     3,
+     "66155010-cc2c-449a-85d5-92c95aade514",
+     "Pilgrim's Eye"
+    ],
+    [
+     3,
+     "ef1a83f2-6707-41a2-b5ed-861c8e45ae07",
+     "Languish"
+    ],
+    [
+     2,
+     "9a9bc316-9652-46d9-9448-57b8902f5d6f",
+     "Transgress the Mind"
+    ],
+    [
+     3,
+     "c9dd2bf5-32e0-47f7-9a49-501c262d745b",
+     "Traverse the Ulvenwald"
+    ],
+    [
+     3,
+     "27c84ad1-1491-459b-bf8a-0146062084dc",
+     "Fiery Impulse"
+    ],
+    [
+     4,
+     "d14c633d-977a-4f78-85c2-88582b3c3670",
+     "Grapple with the Past"
+    ],
+    [
+     3,
+     "6caafe5a-884d-49e8-a62a-7bf609f0ce53",
+     "Kozilek's Return"
+    ],
+    [
+     4,
+     "e33dec01-c114-436a-befc-dab4e806c10b",
+     "Vessel of Nascency"
+    ],
+    [
+     1,
+     "dfac0258-e148-4d7d-8ded-fc2466d9caa6",
+     "Cinder Glade"
+    ],
+    [
+     4,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "32116127-cf96-4a1b-8896-a1ebc087b597",
+     "Llanowar Wastes"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "390f1b56-264e-4336-83be-dc1fe79bfdcf",
+     "Smoldering Marsh"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     1,
+     "ef1a83f2-6707-41a2-b5ed-861c8e45ae07",
+     "Languish"
+    ],
+    [
+     1,
+     "9a9bc316-9652-46d9-9448-57b8902f5d6f",
+     "Transgress the Mind"
+    ],
+    [
+     1,
+     "45d35128-76e6-43f9-8d23-41f7506c3a71",
+     "Caustic Caterpillar"
+    ],
+    [
+     2,
+     "59324efc-65b7-4b31-89c5-17aed5c7eeb1",
+     "Den Protector"
+    ],
+    [
+     1,
+     "b6fb79c3-cd32-4045-8177-e52841eea65b",
+     "Dragonmaster Outcast"
+    ],
+    [
+     2,
+     "8e90300b-c0da-4484-b065-e2fafa4e1b15",
+     "Call the Bloodline"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "bef3fca4-7290-416c-a100-1b7abbe7886e",
+     "Pick the Brain"
+    ],
+    [
+     2,
+     "518cf9ce-14aa-4f51-81bf-f8c2692a4244",
+     "To the Slaughter"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Lukas Blohon: Scapeshift",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     4,
+     "e3afc704-220f-498f-9eaa-0821b17dc24c",
+     "Sakura-Tribe Elder"
+    ],
+    [
+     1,
+     "2bb2eda7-3b38-4c56-870f-c3218a1056f5",
+     "Snapcaster Mage"
+    ],
+    [
+     4,
+     "67183256-23cc-4af5-991e-d7148e942c63",
+     "Bring to Light"
+    ],
+    [
+     1,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     2,
+     "495e52e6-4c2b-4574-9474-eadbdcc8b4ac",
+     "Farseek"
+    ],
+    [
+     1,
+     "1593ea18-2f2f-4ab4-83fb-6ccc0bec8a90",
+     "Kodama's Reach"
+    ],
+    [
+     3,
+     "c235015e-a7a9-4f8d-bf4a-cf68b3847f83",
+     "Scapeshift"
+    ],
+    [
+     4,
+     "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
+     "Search for Tomorrow"
+    ],
+    [
+     4,
+     "a3e51a35-09df-4189-b131-08a21e6a557d",
+     "Cryptic Command"
+    ],
+    [
+     3,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "d71cd08e-3e84-41ff-b9db-9e343c0af6b4",
+     "Remand"
+    ],
+    [
+     2,
+     "b1f2b26c-91b2-4f3c-9f48-6429ec3fde48",
+     "Repeal"
+    ],
+    [
+     1,
+     "079b1f07-6910-491b-83ba-5ec41260f32d",
+     "Worldly Counsel"
+    ],
+    [
+     2,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     1,
+     "dfac0258-e148-4d7d-8ded-fc2466d9caa6",
+     "Cinder Glade"
+    ],
+    [
+     1,
+     "dc974eb4-72b9-4213-887b-8ee684b93420",
+     "Flooded Grove"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "1bc44216-4e06-4f66-89b7-5c327004604e",
+     "Valakut, the Molten Pinnacle"
+    ],
+    [
+     1,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "5f3f68b5-8c6a-4181-bb8a-9c73967d198a",
+     "Glen Elendra Archmage"
+    ],
+    [
+     1,
+     "d63adbed-07d3-44e4-83f8-1cbdfc186df4",
+     "Izzet Staticaster"
+    ],
+    [
+     3,
+     "ee2ab1ab-be1e-4e56-99f2-7784f7350b41",
+     "Obstinate Baloth"
+    ],
+    [
+     1,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     1,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     1,
+     "33eefb22-51a6-4630-9bd2-0895997f6f33",
+     "Creeping Corrosion"
+    ],
+    [
+     1,
+     "c13da0f4-917f-4e07-b484-21cb4bec4da6",
+     "Crumble to Dust"
+    ],
+    [
+     2,
+     "6d7be242-a072-40ce-b540-95880506cccd",
+     "Dispel"
+    ],
+    [
+     2,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "c38c7899-b774-489b-9eb7-084522635a3f",
+     "Slaughter Games"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Marcio Carvalho: Abzan",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     3,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     1,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     3,
+     "21254bdb-7b1f-4ac6-8fdd-f0ac2c35f47d",
+     "Grim Flayer"
+    ],
+    [
+     3,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     2,
+     "837e3fde-241f-4826-ad04-f146fdcf2278",
+     "Tasigur, the Golden Fang"
+    ],
+    [
+     2,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     3,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     4,
+     "0b8c3337-04dd-4798-8203-6d8b8cfb936b",
+     "Lingering Souls"
+    ],
+    [
+     1,
+     "95ce305f-34bc-4d6d-b7ba-ffd4b2a25336",
+     "Maelstrom Pulse"
+    ],
+    [
+     3,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "1c747fe2-289e-492a-a846-aa77707e2dc3",
+     "Abrupt Decay"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "8a44e4e7-dfa2-427b-bbff-11c398fa60bb",
+     "Gavony Township"
+    ],
+    [
+     1,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     4,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ],
+    [
+     2,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "4725abd4-06bc-464a-bc5b-c9e0f71ec079",
+     "Shambling Vent"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     2,
+     "db623754-e078-4030-ba07-818803c348a8",
+     "Twilight Mire"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     2,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     1,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     1,
+     "95ce305f-34bc-4d6d-b7ba-ffd4b2a25336",
+     "Maelstrom Pulse"
+    ],
+    [
+     1,
+     "05e6b243-48a6-4a42-bc5f-413441de9c33",
+     "Elspeth, Sun's Champion"
+    ],
+    [
+     1,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     2,
+     "bd4c46a3-b723-4b35-9061-9a1dee7cc9d8",
+     "Fulminator Mage"
+    ],
+    [
+     3,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     2,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     1,
+     "12c63a45-7eb2-4262-b571-3358182f5610",
+     "Stony Silence"
+    ],
+    [
+     2,
+     "3bfa088c-9a47-4123-aee5-4de44e355bef",
+     "Surgical Extraction"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Marcio Carvalho: Bant Company",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "9cf99129-f51a-4418-a8cc-8ca2992b17fa",
+     "Tamiyo, Field Researcher"
+    ],
+    [
+     1,
+     "432b37a5-d32a-4b78-91ab-860aa026b7cc",
+     "Archangel Avacyn // Avacyn, the Purifier"
+    ],
+    [
+     4,
+     "87c43776-dd98-4e12-9b95-82d2b8f4f1ab",
+     "Duskwatch Recruiter // Krallenhorde Howler"
+    ],
+    [
+     2,
+     "4eafe717-4ba4-4901-8c67-11757230eb54",
+     "Elder Deep-Fiend"
+    ],
+    [
+     1,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     2,
+     "fb1d521f-cb64-4b87-b3f4-a74e91a60349",
+     "Noose Constrictor"
+    ],
+    [
+     4,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     2,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     4,
+     "135135f2-1643-40db-91f2-bb7b956d212c",
+     "Spell Queller"
+    ],
+    [
+     4,
+     "beaf7a85-426a-4a33-80c8-33ad01614ad3",
+     "Sylvan Advocate"
+    ],
+    [
+     3,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     1,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     4,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "56f1a16a-9f41-41fb-b580-c200bca27cd6",
+     "Fortified Village"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "c2878f4e-3044-4d60-8ec1-b325edfca397",
+     "Lumbering Falls"
+    ],
+    [
+     5,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "5330e24a-8568-446e-840a-594cd08bd1bc",
+     "Prairie Stream"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     2,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     3,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     2,
+     "13be47e4-9da2-4f9e-baf0-db96f7777ccb",
+     "Thalia, Heretic Cathar"
+    ],
+    [
+     1,
+     "56aec5bd-a8e8-403f-b339-0fc817426428",
+     "Clash of Wills"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "f69d65e0-4d8a-4e27-b4dd-dd8c50acb8eb",
+     "Summary Dismissal"
+    ],
+    [
+     2,
+     "8a29bd35-33ef-4317-9fe5-8aaff5d7d64d",
+     "Tragic Arrogance"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Martin Müller: Bant Humans",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "9cf99129-f51a-4418-a8cc-8ca2992b17fa",
+     "Tamiyo, Field Researcher"
+    ],
+    [
+     1,
+     "87c43776-dd98-4e12-9b95-82d2b8f4f1ab",
+     "Duskwatch Recruiter // Krallenhorde Howler"
+    ],
+    [
+     2,
+     "7d0efc64-151f-45b4-8c0b-c32609f9d862",
+     "Knight of the White Orchid"
+    ],
+    [
+     4,
+     "e7d6ef32-616f-4c21-bcdd-467ce8296c31",
+     "Lambholt Pacifist // Lambholt Butcher"
+    ],
+    [
+     4,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     4,
+     "91508175-fa1d-4c51-99d4-036a2de6abb0",
+     "Thalia's Lieutenant"
+    ],
+    [
+     3,
+     "13be47e4-9da2-4f9e-baf0-db96f7777ccb",
+     "Thalia, Heretic Cathar"
+    ],
+    [
+     3,
+     "caa02547-66e3-4e27-a2d3-5e94f3e7a069",
+     "Thraben Inspector"
+    ],
+    [
+     4,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     4,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     2,
+     "dcb7e046-f01b-497c-88e5-57794eb30ce5",
+     "Canopy Vista"
+    ],
+    [
+     4,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "56f1a16a-9f41-41fb-b580-c200bca27cd6",
+     "Fortified Village"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "5330e24a-8568-446e-840a-594cd08bd1bc",
+     "Prairie Stream"
+    ],
+    [
+     2,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "87c43776-dd98-4e12-9b95-82d2b8f4f1ab",
+     "Duskwatch Recruiter // Krallenhorde Howler"
+    ],
+    [
+     1,
+     "7d0efc64-151f-45b4-8c0b-c32609f9d862",
+     "Knight of the White Orchid"
+    ],
+    [
+     3,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     2,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     2,
+     "810a6cf5-e9f4-48e1-8e06-3e0af85633ce",
+     "Day's Undoing"
+    ],
+    [
+     2,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "8a29bd35-33ef-4317-9fe5-8aaff5d7d64d",
+     "Tragic Arrogance"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Martin Müller: Living End",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     4,
+     "79d290ea-c095-4135-9711-f3ce089dae43",
+     "Architects of Will"
+    ],
+    [
+     4,
+     "3992369a-2158-4cf8-b7e5-be517b91c1f5",
+     "Deadshot Minotaur"
+    ],
+    [
+     4,
+     "bd4c46a3-b723-4b35-9061-9a1dee7cc9d8",
+     "Fulminator Mage"
+    ],
+    [
+     3,
+     "a585186c-d7c2-4f8b-acdc-c5f9ab950398",
+     "Jungle Weaver"
+    ],
+    [
+     4,
+     "2e29025e-6954-4fbd-933f-81c2309c704e",
+     "Monstrous Carabid"
+    ],
+    [
+     2,
+     "717bbb9d-0a5b-4979-a24b-9d54aac7657a",
+     "Shriekmaw"
+    ],
+    [
+     3,
+     "44e0ffa3-8915-4c1f-8f1a-4aeea1365f07",
+     "Simian Spirit Guide"
+    ],
+    [
+     4,
+     "bd7867f4-4f58-49c2-9c24-a124dfdb506d",
+     "Street Wraith"
+    ],
+    [
+     4,
+     "b090f1e5-1f7e-4492-9928-c5911a8ef95b",
+     "Demonic Dread"
+    ],
+    [
+     3,
+     "3939fbe0-3be4-41ef-828d-c93f2cb33b4f",
+     "Living End"
+    ],
+    [
+     2,
+     "7735eeba-693b-47e2-bd51-414379cf1016",
+     "Beast Within"
+    ],
+    [
+     4,
+     "c0f69063-9079-4e7a-98dc-c29da8171d33",
+     "Violent Outburst"
+    ],
+    [
+     4,
+     "5ad94412-6f79-4c5d-bbd4-4ef5779a7b6d",
+     "Blackcleave Cliffs"
+    ],
+    [
+     1,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     1,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     1,
+     "a05f641c-15c9-43dc-ae0d-1ea372fd33d5",
+     "Copperline Gorge"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "d33c3fbb-8306-4c2d-b0dd-88f12639da94",
+     "Grove of the Burnwillows"
+    ],
+    [
+     1,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "717bbb9d-0a5b-4979-a24b-9d54aac7657a",
+     "Shriekmaw"
+    ],
+    [
+     4,
+     "c7d8beb6-472c-4758-9876-e8cbf98f4f72",
+     "Faerie Macabre"
+    ],
+    [
+     4,
+     "127795e6-3f0e-4318-95ad-ccb1912580ac",
+     "Ingot Chewer"
+    ],
+    [
+     3,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     3,
+     "c38c7899-b774-489b-9eb7-084522635a3f",
+     "Slaughter Games"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Mike Sigrist: Abzan",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     4,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     1,
+     "ebfafabc-5255-4024-be59-7403bdb16ee4",
+     "Anafenza, the Foremost"
+    ],
+    [
+     4,
+     "21254bdb-7b1f-4ac6-8fdd-f0ac2c35f47d",
+     "Grim Flayer"
+    ],
+    [
+     3,
+     "98aa9424-5912-4bd6-9300-b3972a31d8af",
+     "Noble Hierarch"
+    ],
+    [
+     2,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     1,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     3,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     4,
+     "0b8c3337-04dd-4798-8203-6d8b8cfb936b",
+     "Lingering Souls"
+    ],
+    [
+     3,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "1c747fe2-289e-492a-a846-aa77707e2dc3",
+     "Abrupt Decay"
+    ],
+    [
+     1,
+     "c0ce7d5a-68fd-41f3-b5ba-a1a178cee9ec",
+     "Murderous Cut"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     2,
+     "63afc3d1-7653-476e-838f-fc18d4a62a21",
+     "Mishra's Bauble"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     3,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ],
+    [
+     2,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "4725abd4-06bc-464a-bc5b-c9e0f71ec079",
+     "Shambling Vent"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     2,
+     "db623754-e078-4030-ba07-818803c348a8",
+     "Twilight Mire"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     3,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     2,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     1,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     3,
+     "bd4c46a3-b723-4b35-9061-9a1dee7cc9d8",
+     "Fulminator Mage"
+    ],
+    [
+     1,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     1,
+     "95ce305f-34bc-4d6d-b7ba-ffd4b2a25336",
+     "Maelstrom Pulse"
+    ],
+    [
+     2,
+     "12c63a45-7eb2-4262-b571-3358182f5610",
+     "Stony Silence"
+    ],
+    [
+     2,
+     "3bfa088c-9a47-4123-aee5-4de44e355bef",
+     "Surgical Extraction"
+    ],
+    [
+     1,
+     "ccf8d919-1399-4bef-94ac-04c67f122828",
+     "Zealous Persecution"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Mike Sigrist: Temur Emerge",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "0b829189-ff9d-4f6c-9a2a-fdb4a9bfeeb6",
+     "Kiora, Master of the Depths"
+    ],
+    [
+     4,
+     "4eafe717-4ba4-4901-8c67-11757230eb54",
+     "Elder Deep-Fiend"
+    ],
+    [
+     1,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     2,
+     "e823639f-1308-47f6-9b51-8fd9a682489a",
+     "Gnarlwood Dryad"
+    ],
+    [
+     2,
+     "6f4861f4-1b3b-4dbc-b55b-196075d0a693",
+     "Ishkanah, Grafwidow"
+    ],
+    [
+     4,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     1,
+     "a7dd75bf-ecda-406c-baa2-8c051f138809",
+     "Lashweed Lurker"
+    ],
+    [
+     2,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     4,
+     "66155010-cc2c-449a-85d5-92c95aade514",
+     "Pilgrim's Eye"
+    ],
+    [
+     3,
+     "8f31d870-872d-4671-80d1-8d2ecd2c38d2",
+     "Gather the Pack"
+    ],
+    [
+     3,
+     "c9dd2bf5-32e0-47f7-9a49-501c262d745b",
+     "Traverse the Ulvenwald"
+    ],
+    [
+     4,
+     "d14c633d-977a-4f78-85c2-88582b3c3670",
+     "Grapple with the Past"
+    ],
+    [
+     4,
+     "6caafe5a-884d-49e8-a62a-7bf609f0ce53",
+     "Kozilek's Return"
+    ],
+    [
+     2,
+     "e33dec01-c114-436a-befc-dab4e806c10b",
+     "Vessel of Nascency"
+    ],
+    [
+     1,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "c2878f4e-3044-4d60-8ec1-b325edfca397",
+     "Lumbering Falls"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "72cb5dcd-9b24-435c-921a-3766108374c4",
+     "Sanctum of Ugin"
+    ],
+    [
+     4,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     1,
+     "e823639f-1308-47f6-9b51-8fd9a682489a",
+     "Gnarlwood Dryad"
+    ],
+    [
+     1,
+     "72cb5dcd-9b24-435c-921a-3766108374c4",
+     "Sanctum of Ugin"
+    ],
+    [
+     2,
+     "d09402cb-cf64-493e-a82d-244b31700710",
+     "Eldrazi Obligator"
+    ],
+    [
+     2,
+     "17c651c7-da4e-45e9-9a64-fad3e873123d",
+     "Reality Smasher"
+    ],
+    [
+     2,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "f325fd7a-dcae-4892-adf5-de9893a23ac5",
+     "Learn from the Past"
+    ],
+    [
+     2,
+     "d5b446a4-a761-42f0-acf0-ea0a1a9538d6",
+     "Pulse of Murasa"
+    ],
+    [
+     2,
+     "cfc8372f-13b6-4628-84c7-066881b287f5",
+     "Radiant Flames"
+    ],
+    [
+     1,
+     "b011d6b2-8930-4192-aa94-82869faa991b",
+     "Titan's Presence"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Niels Noorlander: Affinity",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     4,
+     "62e7e7b1-9887-4d15-b0e5-a8ddc711bd88",
+     "Arcbound Ravager"
+    ],
+    [
+     2,
+     "7cd7102d-6413-4f46-9434-9130aefa2f88",
+     "Etched Champion"
+    ],
+    [
+     2,
+     "181e6b3e-c33e-49e7-acb8-67473289a856",
+     "Master of Etherium"
+    ],
+    [
+     3,
+     "7663ac7c-1de3-4250-b96a-fae9dbd66a27",
+     "Memnite"
+    ],
+    [
+     4,
+     "a3a98bc9-caa0-49b7-951c-fe4e4f54e4ba",
+     "Ornithopter"
+    ],
+    [
+     4,
+     "724f3d2f-0513-4efd-961f-56a7ea7b5731",
+     "Signal Pest"
+    ],
+    [
+     4,
+     "986ae327-f433-4c58-93dc-afc544b9bfcb",
+     "Steel Overseer"
+    ],
+    [
+     4,
+     "64cf5d59-7bcd-4b0b-a160-c8468d4c0f60",
+     "Vault Skirge"
+    ],
+    [
+     3,
+     "d211c03a-03cd-40c5-b7c8-ada352fd01a6",
+     "Galvanic Blast"
+    ],
+    [
+     4,
+     "75564721-e4e9-463a-b49e-f0c7cd6f53a7",
+     "Cranial Plating"
+    ],
+    [
+     4,
+     "de2440de-e948-4811-903c-0bbe376ff64d",
+     "Mox Opal"
+    ],
+    [
+     4,
+     "bdeb440d-a714-40e8-9038-f651e6ae45fb",
+     "Springleaf Drum"
+    ],
+    [
+     1,
+     "e4a6c421-bef1-4360-a2dc-ae9c61d86b2f",
+     "Welding Jar"
+    ],
+    [
+     4,
+     "40d45c02-6416-4e19-8fe3-0ddadf5ba627",
+     "Blinkmoth Nexus"
+    ],
+    [
+     4,
+     "8dc067bf-f78f-4ac4-b6e7-b305c42cf0bc",
+     "Darksteel Citadel"
+    ],
+    [
+     3,
+     "b92e9854-4527-4133-8615-e282a213e7e3",
+     "Glimmervoid"
+    ],
+    [
+     4,
+     "675281ff-b81f-4e5e-9f85-9f8cd202b50b",
+     "Inkmoth Nexus"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "7cd7102d-6413-4f46-9434-9130aefa2f88",
+     "Etched Champion"
+    ],
+    [
+     1,
+     "e0aa6ce0-ca31-433b-ac6c-32b8675cdb71",
+     "Spellskite"
+    ],
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     1,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     2,
+     "05d75b10-4f20-4083-af27-f85c6e207fd0",
+     "Ghirapur Aether Grid"
+    ],
+    [
+     2,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "3adc3af3-5086-4d61-b38c-c1dddeaeebe6",
+     "Stubborn Denial"
+    ],
+    [
+     1,
+     "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
+     "Tormod's Crypt"
+    ],
+    [
+     1,
+     "a6b599db-8d45-4a11-9765-ae7eb235b4b2",
+     "Whipflare"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Niels Noorlander: Bant Company",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "87c43776-dd98-4e12-9b95-82d2b8f4f1ab",
+     "Duskwatch Recruiter // Krallenhorde Howler"
+    ],
+    [
+     2,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     2,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     4,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     3,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     3,
+     "135135f2-1643-40db-91f2-bb7b956d212c",
+     "Spell Queller"
+    ],
+    [
+     4,
+     "beaf7a85-426a-4a33-80c8-33ad01614ad3",
+     "Sylvan Advocate"
+    ],
+    [
+     3,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     2,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     2,
+     "c1fafe93-8fd2-44c1-a4a0-5c9ecee550cc",
+     "Ojutai's Command"
+    ],
+    [
+     4,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "56f1a16a-9f41-41fb-b580-c200bca27cd6",
+     "Fortified Village"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "c2878f4e-3044-4d60-8ec1-b325edfca397",
+     "Lumbering Falls"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "5330e24a-8568-446e-840a-594cd08bd1bc",
+     "Prairie Stream"
+    ],
+    [
+     3,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     1,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     1,
+     "135135f2-1643-40db-91f2-bb7b956d212c",
+     "Spell Queller"
+    ],
+    [
+     1,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     2,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     2,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     1,
+     "13be47e4-9da2-4f9e-baf0-db96f7777ccb",
+     "Thalia, Heretic Cathar"
+    ],
+    [
+     2,
+     "56aec5bd-a8e8-403f-b339-0fc817426428",
+     "Clash of Wills"
+    ],
+    [
+     2,
+     "f69d65e0-4d8a-4e27-b4dd-dd8c50acb8eb",
+     "Summary Dismissal"
+    ],
+    [
+     2,
+     "8a29bd35-33ef-4317-9fe5-8aaff5d7d64d",
+     "Tragic Arrogance"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Oliver Tiu: TitanShift",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     4,
+     "ae83ef2c-960f-4c5b-97cc-52465c687c18",
+     "Primeval Titan"
+    ],
+    [
+     4,
+     "e3afc704-220f-498f-9eaa-0821b17dc24c",
+     "Sakura-Tribe Elder"
+    ],
+    [
+     2,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     4,
+     "b8f566ea-8283-4afa-9ac8-737e26419283",
+     "Explore"
+    ],
+    [
+     2,
+     "495e52e6-4c2b-4574-9474-eadbdcc8b4ac",
+     "Farseek"
+    ],
+    [
+     4,
+     "c235015e-a7a9-4f8d-bf4a-cf68b3847f83",
+     "Scapeshift"
+    ],
+    [
+     4,
+     "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
+     "Search for Tomorrow"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     2,
+     "782dcbc4-5a11-42f5-b8d9-4572e36d45b3",
+     "Summoner's Pact"
+    ],
+    [
+     3,
+     "be6155de-c5b2-415c-ad83-142f9926462a",
+     "Khalni Heart Expedition"
+    ],
+    [
+     4,
+     "dfac0258-e148-4d7d-8ded-fc2466d9caa6",
+     "Cinder Glade"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "1bc44216-4e06-4f66-89b7-5c327004604e",
+     "Valakut, the Molten Pinnacle"
+    ],
+    [
+     3,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ],
+    [
+     4,
+     "6587a463-a108-4854-b6d1-944e89b8c8a4",
+     "Wooded Foothills"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     3,
+     "ee2ab1ab-be1e-4e56-99f2-7784f7350b41",
+     "Obstinate Baloth"
+    ],
+    [
+     1,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     2,
+     "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
+     "Chalice of the Void"
+    ],
+    [
+     3,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     2,
+     "6d4e558e-9109-4918-a082-fdcbaffd516b",
+     "Nature's Claim"
+    ],
+    [
+     2,
+     "7b139231-dcd2-4b03-bcf2-fcb040617b69",
+     "Sudden Shock"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Oliver Tiu: Turbo Emrakul",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     3,
+     "4eafe717-4ba4-4901-8c67-11757230eb54",
+     "Elder Deep-Fiend"
+    ],
+    [
+     3,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     2,
+     "6f4861f4-1b3b-4dbc-b55b-196075d0a693",
+     "Ishkanah, Grafwidow"
+    ],
+    [
+     2,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     1,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     2,
+     "66155010-cc2c-449a-85d5-92c95aade514",
+     "Pilgrim's Eye"
+    ],
+    [
+     3,
+     "d031d7d2-1e41-4201-9073-c4c1be182ba4",
+     "Primal Druid"
+    ],
+    [
+     2,
+     "83d0c4bc-aab9-4c14-a7dc-a344fcce4fea",
+     "Wretched Gryff"
+    ],
+    [
+     2,
+     "8f31d870-872d-4671-80d1-8d2ecd2c38d2",
+     "Gather the Pack"
+    ],
+    [
+     3,
+     "e83236f8-1c45-4d31-8937-1c76db549955",
+     "Nissa's Pilgrimage"
+    ],
+    [
+     3,
+     "c9dd2bf5-32e0-47f7-9a49-501c262d745b",
+     "Traverse the Ulvenwald"
+    ],
+    [
+     4,
+     "d14c633d-977a-4f78-85c2-88582b3c3670",
+     "Grapple with the Past"
+    ],
+    [
+     4,
+     "6caafe5a-884d-49e8-a62a-7bf609f0ce53",
+     "Kozilek's Return"
+    ],
+    [
+     4,
+     "e33dec01-c114-436a-befc-dab4e806c10b",
+     "Vessel of Nascency"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     2,
+     "8ea46945-d5ab-4209-b473-4769e7b8b962",
+     "Shrine of the Forsaken Gods"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "6f4861f4-1b3b-4dbc-b55b-196075d0a693",
+     "Ishkanah, Grafwidow"
+    ],
+    [
+     1,
+     "0b829189-ff9d-4f6c-9a2a-fdb4a9bfeeb6",
+     "Kiora, Master of the Depths"
+    ],
+    [
+     2,
+     "e823639f-1308-47f6-9b51-8fd9a682489a",
+     "Gnarlwood Dryad"
+    ],
+    [
+     1,
+     "a7dd75bf-ecda-406c-baa2-8c051f138809",
+     "Lashweed Lurker"
+    ],
+    [
+     2,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "0bfa4512-e35a-4c93-b324-80ec659f5a97",
+     "Ulamog, the Ceaseless Hunger"
+    ],
+    [
+     1,
+     "63488c95-c249-40d8-a579-3ca311ed57ca",
+     "Coax from the Blind Eternities"
+    ],
+    [
+     3,
+     "6d7be242-a072-40ce-b540-95880506cccd",
+     "Dispel"
+    ],
+    [
+     1,
+     "a0abd957-01a0-4aa9-8fc8-0e6840d21606",
+     "Explosive Vegetation"
+    ],
+    [
+     2,
+     "545f56c6-b10f-4868-8aa8-ea3154980854",
+     "Invasive Surgery"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ondrej Stráský: TitanShift",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     4,
+     "ae83ef2c-960f-4c5b-97cc-52465c687c18",
+     "Primeval Titan"
+    ],
+    [
+     4,
+     "e3afc704-220f-498f-9eaa-0821b17dc24c",
+     "Sakura-Tribe Elder"
+    ],
+    [
+     2,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     4,
+     "b8f566ea-8283-4afa-9ac8-737e26419283",
+     "Explore"
+    ],
+    [
+     2,
+     "495e52e6-4c2b-4574-9474-eadbdcc8b4ac",
+     "Farseek"
+    ],
+    [
+     4,
+     "c235015e-a7a9-4f8d-bf4a-cf68b3847f83",
+     "Scapeshift"
+    ],
+    [
+     4,
+     "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
+     "Search for Tomorrow"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     2,
+     "782dcbc4-5a11-42f5-b8d9-4572e36d45b3",
+     "Summoner's Pact"
+    ],
+    [
+     3,
+     "be6155de-c5b2-415c-ad83-142f9926462a",
+     "Khalni Heart Expedition"
+    ],
+    [
+     4,
+     "dfac0258-e148-4d7d-8ded-fc2466d9caa6",
+     "Cinder Glade"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "1bc44216-4e06-4f66-89b7-5c327004604e",
+     "Valakut, the Molten Pinnacle"
+    ],
+    [
+     3,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ],
+    [
+     4,
+     "6587a463-a108-4854-b6d1-944e89b8c8a4",
+     "Wooded Foothills"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     3,
+     "ee2ab1ab-be1e-4e56-99f2-7784f7350b41",
+     "Obstinate Baloth"
+    ],
+    [
+     1,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     2,
+     "74027ba4-a6ba-4696-baf1-60ef0b27ee0a",
+     "Chalice of the Void"
+    ],
+    [
+     3,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     2,
+     "6d4e558e-9109-4918-a082-fdcbaffd516b",
+     "Nature's Claim"
+    ],
+    [
+     2,
+     "7b139231-dcd2-4b03-bcf2-fcb040617b69",
+     "Sudden Shock"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ondrej Stráský: Turbo Emrakul",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     3,
+     "4eafe717-4ba4-4901-8c67-11757230eb54",
+     "Elder Deep-Fiend"
+    ],
+    [
+     3,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     2,
+     "6f4861f4-1b3b-4dbc-b55b-196075d0a693",
+     "Ishkanah, Grafwidow"
+    ],
+    [
+     2,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     1,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     2,
+     "66155010-cc2c-449a-85d5-92c95aade514",
+     "Pilgrim's Eye"
+    ],
+    [
+     3,
+     "d031d7d2-1e41-4201-9073-c4c1be182ba4",
+     "Primal Druid"
+    ],
+    [
+     2,
+     "83d0c4bc-aab9-4c14-a7dc-a344fcce4fea",
+     "Wretched Gryff"
+    ],
+    [
+     2,
+     "8f31d870-872d-4671-80d1-8d2ecd2c38d2",
+     "Gather the Pack"
+    ],
+    [
+     3,
+     "e83236f8-1c45-4d31-8937-1c76db549955",
+     "Nissa's Pilgrimage"
+    ],
+    [
+     3,
+     "c9dd2bf5-32e0-47f7-9a49-501c262d745b",
+     "Traverse the Ulvenwald"
+    ],
+    [
+     4,
+     "d14c633d-977a-4f78-85c2-88582b3c3670",
+     "Grapple with the Past"
+    ],
+    [
+     4,
+     "6caafe5a-884d-49e8-a62a-7bf609f0ce53",
+     "Kozilek's Return"
+    ],
+    [
+     4,
+     "e33dec01-c114-436a-befc-dab4e806c10b",
+     "Vessel of Nascency"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     2,
+     "8ea46945-d5ab-4209-b473-4769e7b8b962",
+     "Shrine of the Forsaken Gods"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "6f4861f4-1b3b-4dbc-b55b-196075d0a693",
+     "Ishkanah, Grafwidow"
+    ],
+    [
+     1,
+     "0b829189-ff9d-4f6c-9a2a-fdb4a9bfeeb6",
+     "Kiora, Master of the Depths"
+    ],
+    [
+     2,
+     "e823639f-1308-47f6-9b51-8fd9a682489a",
+     "Gnarlwood Dryad"
+    ],
+    [
+     1,
+     "a7dd75bf-ecda-406c-baa2-8c051f138809",
+     "Lashweed Lurker"
+    ],
+    [
+     2,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "0bfa4512-e35a-4c93-b324-80ec659f5a97",
+     "Ulamog, the Ceaseless Hunger"
+    ],
+    [
+     1,
+     "63488c95-c249-40d8-a579-3ca311ed57ca",
+     "Coax from the Blind Eternities"
+    ],
+    [
+     3,
+     "6d7be242-a072-40ce-b540-95880506cccd",
+     "Dispel"
+    ],
+    [
+     1,
+     "a0abd957-01a0-4aa9-8fc8-0e6840d21606",
+     "Explosive Vegetation"
+    ],
+    [
+     2,
+     "545f56c6-b10f-4868-8aa8-ea3154980854",
+     "Invasive Surgery"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Owen Turtenwald: Bant Company",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     3,
+     "87c43776-dd98-4e12-9b95-82d2b8f4f1ab",
+     "Duskwatch Recruiter // Krallenhorde Howler"
+    ],
+    [
+     2,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     3,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     4,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     3,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     4,
+     "135135f2-1643-40db-91f2-bb7b956d212c",
+     "Spell Queller"
+    ],
+    [
+     4,
+     "beaf7a85-426a-4a33-80c8-33ad01614ad3",
+     "Sylvan Advocate"
+    ],
+    [
+     1,
+     "13be47e4-9da2-4f9e-baf0-db96f7777ccb",
+     "Thalia, Heretic Cathar"
+    ],
+    [
+     4,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     2,
+     "c1fafe93-8fd2-44c1-a4a0-5c9ecee550cc",
+     "Ojutai's Command"
+    ],
+    [
+     4,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "c2878f4e-3044-4d60-8ec1-b325edfca397",
+     "Lumbering Falls"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "5330e24a-8568-446e-840a-594cd08bd1bc",
+     "Prairie Stream"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     1,
+     "13be47e4-9da2-4f9e-baf0-db96f7777ccb",
+     "Thalia, Heretic Cathar"
+    ],
+    [
+     2,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     2,
+     "9cf99129-f51a-4418-a8cc-8ca2992b17fa",
+     "Tamiyo, Field Researcher"
+    ],
+    [
+     1,
+     "4eafe717-4ba4-4901-8c67-11757230eb54",
+     "Elder Deep-Fiend"
+    ],
+    [
+     2,
+     "56aec5bd-a8e8-403f-b339-0fc817426428",
+     "Clash of Wills"
+    ],
+    [
+     1,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     2,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "8a29bd35-33ef-4317-9fe5-8aaff5d7d64d",
+     "Tragic Arrogance"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Owen Turtenwald: Infect",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     4,
+     "e48ea9ea-64bc-4f1c-a424-592d48569244",
+     "Blighted Agent"
+    ],
+    [
+     4,
+     "9d95d173-5c7f-4e0c-bcdc-9b90fcd7339b",
+     "Glistener Elf"
+    ],
+    [
+     4,
+     "98aa9424-5912-4bd6-9300-b3972a31d8af",
+     "Noble Hierarch"
+    ],
+    [
+     1,
+     "4c7f3fbf-6b68-492f-893d-853c73cfa463",
+     "Distortion Strike"
+    ],
+    [
+     4,
+     "1d67f5ff-1fce-45e5-b6a1-416c569351e2",
+     "Gitaxian Probe"
+    ],
+    [
+     2,
+     "ea393815-0202-4edc-aa1e-6885fe9b20ab",
+     "Apostle's Blessing"
+    ],
+    [
+     4,
+     "40e5b83e-5f53-4b15-8bfd-c0c0b8355a6f",
+     "Become Immense"
+    ],
+    [
+     1,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     1,
+     "ddbacb74-1f98-4607-a92e-d14973b9d0ef",
+     "Groundswell"
+    ],
+    [
+     4,
+     "b50a6db0-16ce-4e98-afbd-ec37e1653e7c",
+     "Might of Old Krosa"
+    ],
+    [
+     4,
+     "c17b9e5b-58b6-4ccf-8283-945ba77429e7",
+     "Mutagenic Growth"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "4a40cee1-fc09-4f97-aef8-440778d8c0ca",
+     "Twisted Image"
+    ],
+    [
+     4,
+     "8998d211-5ca6-41d2-bc64-f51f70bd41e5",
+     "Vines of Vastwood"
+    ],
+    [
+     1,
+     "e996cd67-739c-40f4-b276-0042acf26c71",
+     "Dryad Arbor"
+    ],
+    [
+     2,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "675281ff-b81f-4e5e-9f85-9f8cd202b50b",
+     "Inkmoth Nexus"
+    ],
+    [
+     2,
+     "09dd85aa-47bc-4713-a9b9-8b52ff2285ed",
+     "Misty Rainforest"
+    ],
+    [
+     2,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     2,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     3,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ],
+    [
+     2,
+     "6587a463-a108-4854-b6d1-944e89b8c8a4",
+     "Wooded Foothills"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     1,
+     "4c7f3fbf-6b68-492f-893d-853c73cfa463",
+     "Distortion Strike"
+    ],
+    [
+     3,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     1,
+     "4a40cee1-fc09-4f97-aef8-440778d8c0ca",
+     "Twisted Image"
+    ],
+    [
+     3,
+     "5470dcfa-4eff-43da-abf7-19922841f719",
+     "Kitchen Finks"
+    ],
+    [
+     1,
+     "8ba5e97b-3eac-4291-8674-4b402a5554bc",
+     "Viridian Corrupter"
+    ],
+    [
+     2,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     2,
+     "6d4e558e-9109-4918-a082-fdcbaffd516b",
+     "Nature's Claim"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Reid Duke: Jund",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     4,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     4,
+     "2068185c-1b50-47d0-aa3f-bf505d199428",
+     "Dark Confidant"
+    ],
+    [
+     1,
+     "582328cd-660d-47a4-bb23-e91e80b9a907",
+     "Huntmaster of the Fells // Ravager of the Fells"
+    ],
+    [
+     1,
+     "5470dcfa-4eff-43da-abf7-19922841f719",
+     "Kitchen Finks"
+    ],
+    [
+     3,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     1,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     4,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     2,
+     "95ce305f-34bc-4d6d-b7ba-ffd4b2a25336",
+     "Maelstrom Pulse"
+    ],
+    [
+     2,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "1c747fe2-289e-492a-a846-aa77707e2dc3",
+     "Abrupt Decay"
+    ],
+    [
+     1,
+     "45f1e957-09f0-4d46-8e32-238f26060a87",
+     "Kolaghan's Command"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     1,
+     "67c4b1d5-757c-46cf-8bb1-9889d9ed1a1f",
+     "Slaughter Pact"
+    ],
+    [
+     2,
+     "6257c2fd-005f-41e3-8a72-af76df1eb134",
+     "Terminate"
+    ],
+    [
+     4,
+     "5ad94412-6f79-4c5d-bbd4-4ef5779a7b6d",
+     "Blackcleave Cliffs"
+    ],
+    [
+     1,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     3,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     3,
+     "8d38194e-b607-4ff4-9c19-0e8636d463bf",
+     "Raging Ravine"
+    ],
+    [
+     1,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "b53f216d-1592-4eee-b204-502a805fbc8c",
+     "Treetop Village"
+    ],
+    [
+     1,
+     "db623754-e078-4030-ba07-818803c348a8",
+     "Twilight Mire"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     1,
+     "6587a463-a108-4854-b6d1-944e89b8c8a4",
+     "Wooded Foothills"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "5470dcfa-4eff-43da-abf7-19922841f719",
+     "Kitchen Finks"
+    ],
+    [
+     1,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     2,
+     "bd4c46a3-b723-4b35-9061-9a1dee7cc9d8",
+     "Fulminator Mage"
+    ],
+    [
+     1,
+     "37445e06-88a1-4e2e-a432-383736c9b977",
+     "Grim Lavamancer"
+    ],
+    [
+     1,
+     "dd27d0f2-fe1e-4b63-9ba0-6264ca3c70f8",
+     "Olivia Voldaren"
+    ],
+    [
+     1,
+     "717bbb9d-0a5b-4979-a24b-9d54aac7657a",
+     "Shriekmaw"
+    ],
+    [
+     1,
+     "0dd0e91a-d16b-4718-8d11-1a3fcf8e0753",
+     "Thragtusk"
+    ],
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     1,
+     "f0ab7166-9fcf-46e5-af2c-b7f628db4789",
+     "Golgari Charm"
+    ],
+    [
+     1,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     1,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     1,
+     "96ce2403-4607-440a-92ae-80aceb458c5d",
+     "Shatterstorm"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Reid Duke: Turbo Emrakul",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     3,
+     "4eafe717-4ba4-4901-8c67-11757230eb54",
+     "Elder Deep-Fiend"
+    ],
+    [
+     2,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     2,
+     "6f4861f4-1b3b-4dbc-b55b-196075d0a693",
+     "Ishkanah, Grafwidow"
+    ],
+    [
+     1,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     3,
+     "66155010-cc2c-449a-85d5-92c95aade514",
+     "Pilgrim's Eye"
+    ],
+    [
+     3,
+     "d031d7d2-1e41-4201-9073-c4c1be182ba4",
+     "Primal Druid"
+    ],
+    [
+     2,
+     "83d0c4bc-aab9-4c14-a7dc-a344fcce4fea",
+     "Wretched Gryff"
+    ],
+    [
+     3,
+     "8f31d870-872d-4671-80d1-8d2ecd2c38d2",
+     "Gather the Pack"
+    ],
+    [
+     4,
+     "e83236f8-1c45-4d31-8937-1c76db549955",
+     "Nissa's Pilgrimage"
+    ],
+    [
+     2,
+     "c9dd2bf5-32e0-47f7-9a49-501c262d745b",
+     "Traverse the Ulvenwald"
+    ],
+    [
+     4,
+     "d14c633d-977a-4f78-85c2-88582b3c3670",
+     "Grapple with the Past"
+    ],
+    [
+     4,
+     "6caafe5a-884d-49e8-a62a-7bf609f0ce53",
+     "Kozilek's Return"
+    ],
+    [
+     4,
+     "e33dec01-c114-436a-befc-dab4e806c10b",
+     "Vessel of Nascency"
+    ],
+    [
+     2,
+     "dfac0258-e148-4d7d-8ded-fc2466d9caa6",
+     "Cinder Glade"
+    ],
+    [
+     1,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     1,
+     "8ea46945-d5ab-4209-b473-4769e7b8b962",
+     "Shrine of the Forsaken Gods"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     2,
+     "1d37b453-f10c-42f2-8390-626a8a8eb27c",
+     "Sarkhan Unbroken"
+    ],
+    [
+     1,
+     "daff70a4-a990-47c9-b6ef-2c379272c8a3",
+     "Dragonlord Atarka"
+    ],
+    [
+     1,
+     "e823639f-1308-47f6-9b51-8fd9a682489a",
+     "Gnarlwood Dryad"
+    ],
+    [
+     1,
+     "2facb1b3-4522-4610-a0ab-29ac53ca7fcd",
+     "Greenwarden of Murasa"
+    ],
+    [
+     2,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "0bfa4512-e35a-4c93-b324-80ec659f5a97",
+     "Ulamog, the Ceaseless Hunger"
+    ],
+    [
+     1,
+     "6d7be242-a072-40ce-b540-95880506cccd",
+     "Dispel"
+    ],
+    [
+     3,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "cfc8372f-13b6-4628-84c7-066881b287f5",
+     "Radiant Flames"
+    ],
+    [
+     1,
+     "f69d65e0-4d8a-4e27-b4dd-dd8c50acb8eb",
+     "Summary Dismissal"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ryoichi Tamada: Bant Company",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "87c43776-dd98-4e12-9b95-82d2b8f4f1ab",
+     "Duskwatch Recruiter // Krallenhorde Howler"
+    ],
+    [
+     4,
+     "4eafe717-4ba4-4901-8c67-11757230eb54",
+     "Elder Deep-Fiend"
+    ],
+    [
+     4,
+     "034c2b40-6bcc-4bb5-be94-4602496ddcc6",
+     "Foul Emissary"
+    ],
+    [
+     3,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     3,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     4,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     4,
+     "beaf7a85-426a-4a33-80c8-33ad01614ad3",
+     "Sylvan Advocate"
+    ],
+    [
+     4,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     3,
+     "dcb7e046-f01b-497c-88e5-57794eb30ce5",
+     "Canopy Vista"
+    ],
+    [
+     4,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "5330e24a-8568-446e-840a-594cd08bd1bc",
+     "Prairie Stream"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "432b37a5-d32a-4b78-91ab-860aa026b7cc",
+     "Archangel Avacyn // Avacyn, the Purifier"
+    ],
+    [
+     4,
+     "fb1d521f-cb64-4b87-b3f4-a74e91a60349",
+     "Noose Constrictor"
+    ],
+    [
+     4,
+     "135135f2-1643-40db-91f2-bb7b956d212c",
+     "Spell Queller"
+    ],
+    [
+     4,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ryoichi Tamada: Thing Ascension",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     4,
+     "f2c10591-4c0c-4286-af91-e8d8d10a4c9d",
+     "Thing in the Ice // Awoken Horror"
+    ],
+    [
+     3,
+     "3d6fa57a-aa53-4b5c-b8af-a7612c823117",
+     "Faithless Looting"
+    ],
+    [
+     4,
+     "1d67f5ff-1fce-45e5-b6a1-416c569351e2",
+     "Gitaxian Probe"
+    ],
+    [
+     4,
+     "56956afd-db53-4542-816b-490c8b0bbcf7",
+     "Serum Visions"
+    ],
+    [
+     4,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     4,
+     "89c83a6d-f6c8-4984-a888-0db62dfb93b1",
+     "Manamorphose"
+    ],
+    [
+     3,
+     "d71cd08e-3e84-41ff-b9db-9e343c0af6b4",
+     "Remand"
+    ],
+    [
+     4,
+     "83101ba8-a569-4827-8c53-9ca0dfcd59a7",
+     "Thought Scour"
+    ],
+    [
+     4,
+     "c68964df-51ae-43b0-abea-74735016c13f",
+     "Visions of Beyond"
+    ],
+    [
+     4,
+     "85845b6c-abb5-4591-b987-a375972cf25b",
+     "Pyromancer Ascension"
+    ],
+    [
+     4,
+     "f3c7af78-a77d-4134-82a2-a5ce84285a84",
+     "Flooded Strand"
+    ],
+    [
+     1,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     2,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     4,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ],
+    [
+     1,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     1,
+     "6a6c5e17-6465-4a1f-9d63-8a3ce2edc522",
+     "Sulfur Falls"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     3,
+     "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
+     "Blood Moon"
+    ],
+    [
+     2,
+     "6d7be242-a072-40ce-b540-95880506cccd",
+     "Dispel"
+    ],
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     3,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     2,
+     "c7f08962-6c54-4fd5-a55e-7513e758af32",
+     "Rest for the Weary"
+    ],
+    [
+     1,
+     "8ddfc283-c9b4-41a5-af88-cf0068e986cc",
+     "Swan Song"
+    ],
+    [
+     1,
+     "9842734c-1eac-4509-a731-4c22017ae586",
+     "Wear // Tear"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Samuel Pardee: Abzan",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     4,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     1,
+     "ebfafabc-5255-4024-be59-7403bdb16ee4",
+     "Anafenza, the Foremost"
+    ],
+    [
+     4,
+     "21254bdb-7b1f-4ac6-8fdd-f0ac2c35f47d",
+     "Grim Flayer"
+    ],
+    [
+     3,
+     "98aa9424-5912-4bd6-9300-b3972a31d8af",
+     "Noble Hierarch"
+    ],
+    [
+     2,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     1,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     3,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     4,
+     "0b8c3337-04dd-4798-8203-6d8b8cfb936b",
+     "Lingering Souls"
+    ],
+    [
+     3,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "1c747fe2-289e-492a-a846-aa77707e2dc3",
+     "Abrupt Decay"
+    ],
+    [
+     1,
+     "c0ce7d5a-68fd-41f3-b5ba-a1a178cee9ec",
+     "Murderous Cut"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     2,
+     "63afc3d1-7653-476e-838f-fc18d4a62a21",
+     "Mishra's Bauble"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     3,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ],
+    [
+     2,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "4725abd4-06bc-464a-bc5b-c9e0f71ec079",
+     "Shambling Vent"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     2,
+     "db623754-e078-4030-ba07-818803c348a8",
+     "Twilight Mire"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     3,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     2,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     1,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     3,
+     "bd4c46a3-b723-4b35-9061-9a1dee7cc9d8",
+     "Fulminator Mage"
+    ],
+    [
+     1,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     1,
+     "95ce305f-34bc-4d6d-b7ba-ffd4b2a25336",
+     "Maelstrom Pulse"
+    ],
+    [
+     2,
+     "12c63a45-7eb2-4262-b571-3358182f5610",
+     "Stony Silence"
+    ],
+    [
+     2,
+     "3bfa088c-9a47-4123-aee5-4de44e355bef",
+     "Surgical Extraction"
+    ],
+    [
+     1,
+     "ccf8d919-1399-4bef-94ac-04c67f122828",
+     "Zealous Persecution"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Samuel Pardee: Temur Emerge",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "0b829189-ff9d-4f6c-9a2a-fdb4a9bfeeb6",
+     "Kiora, Master of the Depths"
+    ],
+    [
+     4,
+     "4eafe717-4ba4-4901-8c67-11757230eb54",
+     "Elder Deep-Fiend"
+    ],
+    [
+     1,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     2,
+     "e823639f-1308-47f6-9b51-8fd9a682489a",
+     "Gnarlwood Dryad"
+    ],
+    [
+     2,
+     "6f4861f4-1b3b-4dbc-b55b-196075d0a693",
+     "Ishkanah, Grafwidow"
+    ],
+    [
+     4,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     1,
+     "a7dd75bf-ecda-406c-baa2-8c051f138809",
+     "Lashweed Lurker"
+    ],
+    [
+     2,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     4,
+     "66155010-cc2c-449a-85d5-92c95aade514",
+     "Pilgrim's Eye"
+    ],
+    [
+     3,
+     "8f31d870-872d-4671-80d1-8d2ecd2c38d2",
+     "Gather the Pack"
+    ],
+    [
+     3,
+     "c9dd2bf5-32e0-47f7-9a49-501c262d745b",
+     "Traverse the Ulvenwald"
+    ],
+    [
+     4,
+     "d14c633d-977a-4f78-85c2-88582b3c3670",
+     "Grapple with the Past"
+    ],
+    [
+     4,
+     "6caafe5a-884d-49e8-a62a-7bf609f0ce53",
+     "Kozilek's Return"
+    ],
+    [
+     2,
+     "e33dec01-c114-436a-befc-dab4e806c10b",
+     "Vessel of Nascency"
+    ],
+    [
+     1,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "c2878f4e-3044-4d60-8ec1-b325edfca397",
+     "Lumbering Falls"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "72cb5dcd-9b24-435c-921a-3766108374c4",
+     "Sanctum of Ugin"
+    ],
+    [
+     4,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     1,
+     "e823639f-1308-47f6-9b51-8fd9a682489a",
+     "Gnarlwood Dryad"
+    ],
+    [
+     1,
+     "72cb5dcd-9b24-435c-921a-3766108374c4",
+     "Sanctum of Ugin"
+    ],
+    [
+     2,
+     "d09402cb-cf64-493e-a82d-244b31700710",
+     "Eldrazi Obligator"
+    ],
+    [
+     2,
+     "17c651c7-da4e-45e9-9a64-fad3e873123d",
+     "Reality Smasher"
+    ],
+    [
+     2,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "f325fd7a-dcae-4892-adf5-de9893a23ac5",
+     "Learn from the Past"
+    ],
+    [
+     2,
+     "d5b446a4-a761-42f0-acf0-ea0a1a9538d6",
+     "Pulse of Murasa"
+    ],
+    [
+     2,
+     "cfc8372f-13b6-4628-84c7-066881b287f5",
+     "Radiant Flames"
+    ],
+    [
+     1,
+     "b011d6b2-8930-4192-aa94-82869faa991b",
+     "Titan's Presence"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Seth Manfield: Abzan",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     3,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     2,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     4,
+     "98aa9424-5912-4bd6-9300-b3972a31d8af",
+     "Noble Hierarch"
+    ],
+    [
+     2,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     3,
+     "e1087ce2-e3c2-4ab1-bd08-1dc9ab70f12f",
+     "Siege Rhino"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     1,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     3,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     4,
+     "0b8c3337-04dd-4798-8203-6d8b8cfb936b",
+     "Lingering Souls"
+    ],
+    [
+     1,
+     "95ce305f-34bc-4d6d-b7ba-ffd4b2a25336",
+     "Maelstrom Pulse"
+    ],
+    [
+     1,
+     "58a2d15f-1b4b-4303-b524-8cc0d1b3e7d2",
+     "Painful Truths"
+    ],
+    [
+     1,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     3,
+     "1c747fe2-289e-492a-a846-aa77707e2dc3",
+     "Abrupt Decay"
+    ],
+    [
+     1,
+     "c0ce7d5a-68fd-41f3-b5ba-a1a178cee9ec",
+     "Murderous Cut"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     4,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "4725abd4-06bc-464a-bc5b-c9e0f71ec079",
+     "Shambling Vent"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     1,
+     "db623754-e078-4030-ba07-818803c348a8",
+     "Twilight Mire"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     2,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "58a2d15f-1b4b-4303-b524-8cc0d1b3e7d2",
+     "Painful Truths"
+    ],
+    [
+     2,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     1,
+     "e55104e2-4900-48de-b288-d3e6abd5e09e",
+     "Sigarda, Host of Herons"
+    ],
+    [
+     1,
+     "33eefb22-51a6-4630-9bd2-0895997f6f33",
+     "Creeping Corrosion"
+    ],
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     3,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     1,
+     "67c4b1d5-757c-46cf-8bb1-9889d9ed1a1f",
+     "Slaughter Pact"
+    ],
+    [
+     3,
+     "12c63a45-7eb2-4262-b571-3358182f5610",
+     "Stony Silence"
+    ],
+    [
+     2,
+     "99f9a4c8-b59f-4a41-8577-6c1e4684b240",
+     "Worship"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Seth Manfield: Bant Spirits",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "f7fa6ac0-70db-4586-b881-5a19db644dfb",
+     "Anafenza, Kin-Tree Spirit"
+    ],
+    [
+     2,
+     "432b37a5-d32a-4b78-91ab-860aa026b7cc",
+     "Archangel Avacyn // Avacyn, the Purifier"
+    ],
+    [
+     4,
+     "1803850e-9499-4bf7-a4d9-6bf655cbe87d",
+     "Mausoleum Wanderer"
+    ],
+    [
+     4,
+     "cf336e4c-a0d3-43aa-ad23-b98effb2b751",
+     "Nebelgast Herald"
+    ],
+    [
+     4,
+     "ee2ca311-7639-436d-8ecb-d2aad075f25f",
+     "Rattlechains"
+    ],
+    [
+     4,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     4,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     4,
+     "135135f2-1643-40db-91f2-bb7b956d212c",
+     "Spell Queller"
+    ],
+    [
+     2,
+     "56aec5bd-a8e8-403f-b339-0fc817426428",
+     "Clash of Wills"
+    ],
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     2,
+     "c1fafe93-8fd2-44c1-a4a0-5c9ecee550cc",
+     "Ojutai's Command"
+    ],
+    [
+     4,
+     "dcb7e046-f01b-497c-88e5-57794eb30ce5",
+     "Canopy Vista"
+    ],
+    [
+     4,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "458d2b12-f578-4392-98d3-c3bc83f316c4",
+     "Port Town"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "56aec5bd-a8e8-403f-b339-0fc817426428",
+     "Clash of Wills"
+    ],
+    [
+     3,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     2,
+     "9cf99129-f51a-4418-a8cc-8ca2992b17fa",
+     "Tamiyo, Field Researcher"
+    ],
+    [
+     1,
+     "d28b7c07-ef65-4187-a15e-2180bdc593d1",
+     "Spectral Shepherd"
+    ],
+    [
+     1,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     1,
+     "64824ae5-efab-4b55-9d3c-b9c690bad857",
+     "Essence Flux"
+    ],
+    [
+     1,
+     "f325fd7a-dcae-4892-adf5-de9893a23ac5",
+     "Learn from the Past"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "909becbc-1d84-4e94-b589-e58438569403",
+     "Silkwrap"
+    ],
+    [
+     2,
+     "f69d65e0-4d8a-4e27-b4dd-dd8c50acb8eb",
+     "Summary Dismissal"
+    ],
+    [
+     1,
+     "8a29bd35-33ef-4317-9fe5-8aaff5d7d64d",
+     "Tragic Arrogance"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Shota Yasooka: Abzan Company",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     1,
+     "f7fa6ac0-70db-4586-b881-5a19db644dfb",
+     "Anafenza, Kin-Tree Spirit"
+    ],
+    [
+     2,
+     "ebfafabc-5255-4024-be59-7403bdb16ee4",
+     "Anafenza, the Foremost"
+    ],
+    [
+     4,
+     "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+     "Birds of Paradise"
+    ],
+    [
+     3,
+     "30b24e8e-3b0e-4d8e-90f3-f66eb7c1858c",
+     "Eternal Witness"
+    ],
+    [
+     4,
+     "5470dcfa-4eff-43da-abf7-19922841f719",
+     "Kitchen Finks"
+    ],
+    [
+     3,
+     "a6f72f15-d103-49fb-a808-054b278d00a8",
+     "Melira, Sylvok Outcast"
+    ],
+    [
+     1,
+     "a498bc70-36e7-4454-bc44-906893df38b8",
+     "Murderous Redcap"
+    ],
+    [
+     4,
+     "98aa9424-5912-4bd6-9300-b3972a31d8af",
+     "Noble Hierarch"
+    ],
+    [
+     1,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     1,
+     "e0aa6ce0-ca31-433b-ac6c-32b8675cdb71",
+     "Spellskite"
+    ],
+    [
+     3,
+     "f82a4e85-526d-4456-b700-7760043a31be",
+     "Viscera Seer"
+    ],
+    [
+     2,
+     "3a21a6ae-b2f2-4f0c-acfd-5f3e8d63fd2f",
+     "Wall of Roots"
+    ],
+    [
+     4,
+     "6789a170-f2c5-4fc0-8a45-2b2361e67410",
+     "Chord of Calling"
+    ],
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "8a44e4e7-dfa2-427b-bbff-11c398fa60bb",
+     "Gavony Township"
+    ],
+    [
+     1,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     2,
+     "262a5d83-506c-4781-9bc9-1a2b5d83955c",
+     "Horizon Canopy"
+    ],
+    [
+     2,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "94f6c407-e665-4032-be13-a01e40c1f306",
+     "Razorverge Thicket"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     4,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ebfafabc-5255-4024-be59-7403bdb16ee4",
+     "Anafenza, the Foremost"
+    ],
+    [
+     2,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     2,
+     "36d32194-d547-4e2d-894f-f4bf13cf7da6",
+     "Distended Mindbender"
+    ],
+    [
+     1,
+     "10821e37-8a83-4d8e-a12f-249a10933a22",
+     "Qasali Pridemage"
+    ],
+    [
+     2,
+     "1c747fe2-289e-492a-a846-aa77707e2dc3",
+     "Abrupt Decay"
+    ],
+    [
+     3,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Shota Yasooka: Bant Company",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     3,
+     "87c43776-dd98-4e12-9b95-82d2b8f4f1ab",
+     "Duskwatch Recruiter // Krallenhorde Howler"
+    ],
+    [
+     4,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     2,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     4,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     2,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     2,
+     "135135f2-1643-40db-91f2-bb7b956d212c",
+     "Spell Queller"
+    ],
+    [
+     4,
+     "beaf7a85-426a-4a33-80c8-33ad01614ad3",
+     "Sylvan Advocate"
+    ],
+    [
+     4,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     2,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     2,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     1,
+     "c1fafe93-8fd2-44c1-a4a0-5c9ecee550cc",
+     "Ojutai's Command"
+    ],
+    [
+     3,
+     "dcb7e046-f01b-497c-88e5-57794eb30ce5",
+     "Canopy Vista"
+    ],
+    [
+     4,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "c2878f4e-3044-4d60-8ec1-b325edfca397",
+     "Lumbering Falls"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "5330e24a-8568-446e-840a-594cd08bd1bc",
+     "Prairie Stream"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     2,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     1,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     1,
+     "9cf99129-f51a-4418-a8cc-8ca2992b17fa",
+     "Tamiyo, Field Researcher"
+    ],
+    [
+     2,
+     "432b37a5-d32a-4b78-91ab-860aa026b7cc",
+     "Archangel Avacyn // Avacyn, the Purifier"
+    ],
+    [
+     2,
+     "4eafe717-4ba4-4901-8c67-11757230eb54",
+     "Elder Deep-Fiend"
+    ],
+    [
+     1,
+     "13be47e4-9da2-4f9e-baf0-db96f7777ccb",
+     "Thalia, Heretic Cathar"
+    ],
+    [
+     2,
+     "f325fd7a-dcae-4892-adf5-de9893a23ac5",
+     "Learn from the Past"
+    ],
+    [
+     3,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Steve Rubin: Bant Eldrazi",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     4,
+     "2b3f2e85-5ea4-44d6-86e8-e8ce6d4f98c0",
+     "Drowner of Hope"
+    ],
+    [
+     4,
+     "9b1f552a-bddc-4fcb-ac67-b4a65b2f48ba",
+     "Eldrazi Displacer"
+    ],
+    [
+     2,
+     "b5661289-a03c-40fc-a1e4-f602adb56f81",
+     "Eldrazi Skyspawner"
+    ],
+    [
+     1,
+     "30b24e8e-3b0e-4d8e-90f3-f66eb7c1858c",
+     "Eternal Witness"
+    ],
+    [
+     2,
+     "38538aff-b6f9-4c30-992e-7fd78da3c44a",
+     "Matter Reshaper"
+    ],
+    [
+     4,
+     "98aa9424-5912-4bd6-9300-b3972a31d8af",
+     "Noble Hierarch"
+    ],
+    [
+     4,
+     "17c651c7-da4e-45e9-9a64-fad3e873123d",
+     "Reality Smasher"
+    ],
+    [
+     1,
+     "e0aa6ce0-ca31-433b-ac6c-32b8675cdb71",
+     "Spellskite"
+    ],
+    [
+     4,
+     "cef7396d-2168-4282-bf38-670ca9eebd91",
+     "Thought-Knot Seer"
+    ],
+    [
+     4,
+     "82f18e7d-5c42-47c4-8e74-3fccc9b7b1f0",
+     "Ancient Stirrings"
+    ],
+    [
+     1,
+     "fd74f8eb-0253-42dd-8277-186d4934da38",
+     "Dismember"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     1,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     3,
+     "5eb8b497-ec9a-4a89-ad29-1ec3ca82da7c",
+     "Brushland"
+    ],
+    [
+     4,
+     "89ca686a-7c72-4d8f-9290-e89635624a83",
+     "Cavern of Souls"
+    ],
+    [
+     4,
+     "7fab8d65-af51-47d3-8f10-2676bf6e8ba3",
+     "Eldrazi Temple"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     4,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ],
+    [
+     3,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     1,
+     "deeb7e22-b207-42de-b9d4-f790403d52a9",
+     "World Breaker"
+    ],
+    [
+     2,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     1,
+     "f500f4cc-d5ee-4995-b7b5-96a5f63dfb47",
+     "Natural State"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     3,
+     "12c63a45-7eb2-4262-b571-3358182f5610",
+     "Stony Silence"
+    ],
+    [
+     1,
+     "3adc3af3-5086-4d61-b38c-c1dddeaeebe6",
+     "Stubborn Denial"
+    ],
+    [
+     1,
+     "99f9a4c8-b59f-4a41-8577-6c1e4684b240",
+     "Worship"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Steve Rubin: Blue-Green Crush",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "ac29873e-28c3-4933-b427-61d34ff0afcd",
+     "Jace, Unraveler of Secrets"
+    ],
+    [
+     3,
+     "59324efc-65b7-4b31-89c5-17aed5c7eeb1",
+     "Den Protector"
+    ],
+    [
+     1,
+     "4e7a8817-1a66-45c3-ade9-eac79b40b89f",
+     "Emrakul, the Promised End"
+    ],
+    [
+     1,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     3,
+     "beaf7a85-426a-4a33-80c8-33ad01614ad3",
+     "Sylvan Advocate"
+    ],
+    [
+     3,
+     "4ede153c-89cb-4121-bf23-a1d213d6f238",
+     "Crush of Tentacles"
+    ],
+    [
+     4,
+     "a0abd957-01a0-4aa9-8fc8-0e6840d21606",
+     "Explosive Vegetation"
+    ],
+    [
+     4,
+     "e83236f8-1c45-4d31-8937-1c76db549955",
+     "Nissa's Pilgrimage"
+    ],
+    [
+     2,
+     "6a6e0f0b-af11-40a5-b454-0aea2d1b99cf",
+     "Nissa's Renewal"
+    ],
+    [
+     4,
+     "54dd35ee-6f89-460d-9370-72bc3fa6840a",
+     "Part the Waterveil"
+    ],
+    [
+     4,
+     "7b599b4d-95bc-4ed2-a167-84a697944747",
+     "Pieces of the Puzzle"
+    ],
+    [
+     1,
+     "c9dd2bf5-32e0-47f7-9a49-501c262d745b",
+     "Traverse the Ulvenwald"
+    ],
+    [
+     4,
+     "a97da5a9-17fc-4367-81e1-17ff81601a63",
+     "Anticipate"
+    ],
+    [
+     1,
+     "32263baa-d3f0-463f-92b3-4e9938476add",
+     "Hedron Archive"
+    ],
+    [
+     1,
+     "02679a2e-303d-412f-87d8-0a37a8ca259c",
+     "Blighted Woodland"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "c2878f4e-3044-4d60-8ec1-b325edfca397",
+     "Lumbering Falls"
+    ],
+    [
+     2,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "e823639f-1308-47f6-9b51-8fd9a682489a",
+     "Gnarlwood Dryad"
+    ],
+    [
+     1,
+     "d4246e4d-390d-4925-a5a8-89cd096a237c",
+     "Sphinx of the Final Word"
+    ],
+    [
+     1,
+     "0bfa4512-e35a-4c93-b324-80ec659f5a97",
+     "Ulamog, the Ceaseless Hunger"
+    ],
+    [
+     1,
+     "ab855992-34da-42a2-b7c7-dec4db849159",
+     "Aerial Volley"
+    ],
+    [
+     2,
+     "6d7be242-a072-40ce-b540-95880506cccd",
+     "Dispel"
+    ],
+    [
+     1,
+     "c420d9c8-dc54-46b8-bd22-39c21019c3d7",
+     "Orbs of Warding"
+    ],
+    [
+     2,
+     "3f8e5ff1-af89-427e-924c-19a44f9a3788",
+     "Retreat to Kazandu"
+    ],
+    [
+     2,
+     "bfaf376f-90f9-45d9-bfbe-dd84a2a4688b",
+     "Spell Shrivel"
+    ],
+    [
+     2,
+     "f69d65e0-4d8a-4e27-b4dd-dd8c50acb8eb",
+     "Summary Dismissal"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Thiago Saporito: Abzan",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     3,
+     "0ba134d8-ee7d-48ec-8dc6-57942b8e9261",
+     "Liliana of the Veil"
+    ],
+    [
+     1,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     3,
+     "21254bdb-7b1f-4ac6-8fdd-f0ac2c35f47d",
+     "Grim Flayer"
+    ],
+    [
+     3,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     4,
+     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd",
+     "Tarmogoyf"
+    ],
+    [
+     2,
+     "837e3fde-241f-4826-ad04-f146fdcf2278",
+     "Tasigur, the Golden Fang"
+    ],
+    [
+     2,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     3,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     4,
+     "0b8c3337-04dd-4798-8203-6d8b8cfb936b",
+     "Lingering Souls"
+    ],
+    [
+     1,
+     "95ce305f-34bc-4d6d-b7ba-ffd4b2a25336",
+     "Maelstrom Pulse"
+    ],
+    [
+     3,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "1c747fe2-289e-492a-a846-aa77707e2dc3",
+     "Abrupt Decay"
+    ],
+    [
+     4,
+     "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+     "Path to Exile"
+    ],
+    [
+     1,
+     "95fd897e-9086-42c4-8e0d-61bb02333c5f",
+     "Engineered Explosives"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "8a44e4e7-dfa2-427b-bbff-11c398fa60bb",
+     "Gavony Township"
+    ],
+    [
+     1,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     4,
+     "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+     "Marsh Flats"
+    ],
+    [
+     2,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "4725abd4-06bc-464a-bc5b-c9e0f71ec079",
+     "Shambling Vent"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     2,
+     "db623754-e078-4030-ba07-818803c348a8",
+     "Twilight Mire"
+    ],
+    [
+     4,
+     "67d60b24-d429-4ded-90d9-06e49f28c396",
+     "Verdant Catacombs"
+    ],
+    [
+     2,
+     "29737a60-3ebd-40d9-b935-c4f54b90d45d",
+     "Windswept Heath"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     1,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     1,
+     "95ce305f-34bc-4d6d-b7ba-ffd4b2a25336",
+     "Maelstrom Pulse"
+    ],
+    [
+     1,
+     "05e6b243-48a6-4a42-bc5f-413441de9c33",
+     "Elspeth, Sun's Champion"
+    ],
+    [
+     1,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     2,
+     "bd4c46a3-b723-4b35-9061-9a1dee7cc9d8",
+     "Fulminator Mage"
+    ],
+    [
+     3,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     2,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     1,
+     "12c63a45-7eb2-4262-b571-3358182f5610",
+     "Stony Silence"
+    ],
+    [
+     2,
+     "3bfa088c-9a47-4123-aee5-4de44e355bef",
+     "Surgical Extraction"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Thiago Saporito: Bant Company",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "9cf99129-f51a-4418-a8cc-8ca2992b17fa",
+     "Tamiyo, Field Researcher"
+    ],
+    [
+     1,
+     "432b37a5-d32a-4b78-91ab-860aa026b7cc",
+     "Archangel Avacyn // Avacyn, the Purifier"
+    ],
+    [
+     4,
+     "87c43776-dd98-4e12-9b95-82d2b8f4f1ab",
+     "Duskwatch Recruiter // Krallenhorde Howler"
+    ],
+    [
+     2,
+     "4eafe717-4ba4-4901-8c67-11757230eb54",
+     "Elder Deep-Fiend"
+    ],
+    [
+     1,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     1,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     1,
+     "fb1d521f-cb64-4b87-b3f4-a74e91a60349",
+     "Noose Constrictor"
+    ],
+    [
+     4,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     2,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     4,
+     "135135f2-1643-40db-91f2-bb7b956d212c",
+     "Spell Queller"
+    ],
+    [
+     4,
+     "beaf7a85-426a-4a33-80c8-33ad01614ad3",
+     "Sylvan Advocate"
+    ],
+    [
+     3,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     1,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     4,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "56f1a16a-9f41-41fb-b580-c200bca27cd6",
+     "Fortified Village"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "c2878f4e-3044-4d60-8ec1-b325edfca397",
+     "Lumbering Falls"
+    ],
+    [
+     5,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "5330e24a-8568-446e-840a-594cd08bd1bc",
+     "Prairie Stream"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     1,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     2,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     3,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     2,
+     "13be47e4-9da2-4f9e-baf0-db96f7777ccb",
+     "Thalia, Heretic Cathar"
+    ],
+    [
+     1,
+     "56aec5bd-a8e8-403f-b339-0fc817426428",
+     "Clash of Wills"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "c1fafe93-8fd2-44c1-a4a0-5c9ecee550cc",
+     "Ojutai's Command"
+    ],
+    [
+     2,
+     "f69d65e0-4d8a-4e27-b4dd-dd8c50acb8eb",
+     "Summary Dismissal"
+    ],
+    [
+     1,
+     "8a29bd35-33ef-4317-9fe5-8aaff5d7d64d",
+     "Tragic Arrogance"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Yuuya Watanabe: Bant Humans",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     1,
+     "9cf99129-f51a-4418-a8cc-8ca2992b17fa",
+     "Tamiyo, Field Researcher"
+    ],
+    [
+     2,
+     "87c43776-dd98-4e12-9b95-82d2b8f4f1ab",
+     "Duskwatch Recruiter // Krallenhorde Howler"
+    ],
+    [
+     2,
+     "7d0efc64-151f-45b4-8c0b-c32609f9d862",
+     "Knight of the White Orchid"
+    ],
+    [
+     4,
+     "e7d6ef32-616f-4c21-bcdd-467ce8296c31",
+     "Lambholt Pacifist // Lambholt Butcher"
+    ],
+    [
+     4,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     4,
+     "91508175-fa1d-4c51-99d4-036a2de6abb0",
+     "Thalia's Lieutenant"
+    ],
+    [
+     2,
+     "13be47e4-9da2-4f9e-baf0-db96f7777ccb",
+     "Thalia, Heretic Cathar"
+    ],
+    [
+     3,
+     "caa02547-66e3-4e27-a2d3-5e94f3e7a069",
+     "Thraben Inspector"
+    ],
+    [
+     4,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     4,
+     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8",
+     "Dromoka's Command"
+    ],
+    [
+     2,
+     "dcb7e046-f01b-497c-88e5-57794eb30ce5",
+     "Canopy Vista"
+    ],
+    [
+     4,
+     "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+     "Evolving Wilds"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "56f1a16a-9f41-41fb-b580-c200bca27cd6",
+     "Fortified Village"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "5330e24a-8568-446e-840a-594cd08bd1bc",
+     "Prairie Stream"
+    ],
+    [
+     2,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     1,
+     "7d0efc64-151f-45b4-8c0b-c32609f9d862",
+     "Knight of the White Orchid"
+    ],
+    [
+     1,
+     "86b5a853-9035-4490-9d0f-7c719bedfd58",
+     "Heron's Grace Champion"
+    ],
+    [
+     2,
+     "35754a21-9fba-4370-a254-292918a777ba",
+     "Nissa, Vastwood Seer // Nissa, Sage Animist"
+    ],
+    [
+     2,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     1,
+     "f325fd7a-dcae-4892-adf5-de9893a23ac5",
+     "Learn from the Past"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "c1fafe93-8fd2-44c1-a4a0-5c9ecee550cc",
+     "Ojutai's Command"
+    ],
+    [
+     2,
+     "8a29bd35-33ef-4317-9fe5-8aaff5d7d64d",
+     "Tragic Arrogance"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200528000414/https://magic.wizards.com/en/events/coverage/2016wc/standard-decklists-2016-09-01",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Yuuya Watanabe: Goryo's Vengeance",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Modern",
+   "main": [
+    [
+     4,
+     "900ca697-ad38-4b2b-bc74-2ff7eb6ea951",
+     "Emrakul, the Aeons Torn"
+    ],
+    [
+     4,
+     "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+     "Griselbrand"
+    ],
+    [
+     4,
+     "44e0ffa3-8915-4c1f-8f1a-4aeea1365f07",
+     "Simian Spirit Guide"
+    ],
+    [
+     2,
+     "22a78443-db21-4656-b38a-e3e3186fd94b",
+     "Collective Brutality"
+    ],
+    [
+     4,
+     "3d6fa57a-aa53-4b5c-b8af-a7612c823117",
+     "Faithless Looting"
+    ],
+    [
+     4,
+     "56956afd-db53-4542-816b-490c8b0bbcf7",
+     "Serum Visions"
+    ],
+    [
+     4,
+     "05a039ad-1689-4d13-b393-6c1219583b5d",
+     "Sleight of Hand"
+    ],
+    [
+     4,
+     "3ea3c681-f0ad-45a2-bc25-2813efd8d560",
+     "Goryo's Vengeance"
+    ],
+    [
+     4,
+     "a07698f6-5ad5-49a3-9da2-f82d407f5cd7",
+     "Izzet Charm"
+    ],
+    [
+     2,
+     "4457ed35-7c10-48c8-9776-456485fdf070",
+     "Lightning Bolt"
+    ],
+    [
+     4,
+     "c207aaee-0b67-4520-ad02-2c289228be2a",
+     "Through the Breach"
+    ],
+    [
+     1,
+     "5ad94412-6f79-4c5d-bbd4-4ef5779a7b6d",
+     "Blackcleave Cliffs"
+    ],
+    [
+     1,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     1,
+     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+     "Bloodstained Mire"
+    ],
+    [
+     2,
+     "250cb58b-2924-4dff-92fe-ac0ebbbeb218",
+     "Creeping Tar Pit"
+    ],
+    [
+     1,
+     "a2b48695-f7d7-42ce-a8a0-2a723428542a",
+     "Darkslick Shores"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "ef86989d-ce80-4e55-aece-7d11710eeffa",
+     "Polluted Delta"
+    ],
+    [
+     4,
+     "cb027150-848c-4a66-88ad-e20222304dd8",
+     "Scalding Tarn"
+    ],
+    [
+     2,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     4,
+     "492e0e6c-8c27-4376-938b-f8a8b6205810",
+     "Leyline of Sanctity"
+    ],
+    [
+     1,
+     "c0ce7d5a-68fd-41f3-b5ba-a1a178cee9ec",
+     "Murderous Cut"
+    ],
+    [
+     2,
+     "e1096a98-a631-43f5-97d8-325001d608b3",
+     "Quicksilver Amulet"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     1,
+     "3567c3c8-b3c7-45b7-935b-b1fdbc973720",
+     "Vandalblast"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200526023738/https://magic.wizards.com/en/events/coverage/2016wc/modern-decklists-2016-09-03",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  }
+ ],
+ "unresolved": [],
+ "fuzzy": {}
+}

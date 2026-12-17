@@ -1,0 +1,6940 @@
+{
+ "event_id": "2007-pt-yokohama",
+ "coverage": {
+  "source": "Wizards coverage (archived)",
+  "event_page": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+  "articles": [
+   "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks"
+  ],
+  "standings": null,
+  "published": 50,
+  "cut_round": null,
+  "cut_known": false,
+  "day2_players": null,
+  "rule": "Top 50 decks",
+  "whole_field": false,
+  "short_pages": [],
+  "collector": "archive"
+ },
+ "decks": [
+  {
+   "player": "Aaron Brackman",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     3,
+     "6f18ea44-3efa-4a45-abc6-86a0627e40f2",
+     "Fungal Reaches"
+    ],
+    [
+     20,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "67fba605-9cfa-499c-83e0-4fbd023bcfa0",
+     "Blood Knight"
+    ],
+    [
+     4,
+     "406b4b1d-756b-4062-897d-3693832086a0",
+     "Greater Gargadon"
+    ],
+    [
+     3,
+     "cbbad3da-695e-4527-9678-0942f3751287",
+     "Jaya Ballard, Task Mage"
+    ],
+    [
+     4,
+     "992df446-75a1-4174-9fde-9a912d332172",
+     "Magus of the Scroll"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     4,
+     "e7436973-9ac8-45b2-9d79-769bfacef4b9",
+     "Thick-Skinned Goblin"
+    ],
+    [
+     3,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     3,
+     "92d6af2f-728e-4e41-87cb-5c90878a2f2f",
+     "Disintegrate"
+    ],
+    [
+     4,
+     "f07bd49d-8e71-4d56-be2a-638514011318",
+     "Fiery Temper"
+    ],
+    [
+     4,
+     "2b8afa9f-4236-4c02-a8d5-3c145caecfd6",
+     "Rift Bolt"
+    ],
+    [
+     1,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     1,
+     "92d6af2f-728e-4e41-87cb-5c90878a2f2f",
+     "Disintegrate"
+    ],
+    [
+     4,
+     "3a59c882-8bb8-49ba-862f-125020dd5bec",
+     "Empty the Warrens"
+    ],
+    [
+     1,
+     "860add4f-8fe4-4441-b394-f3a48d610b90",
+     "Fortune Thief"
+    ],
+    [
+     1,
+     "6f18ea44-3efa-4a45-abc6-86a0627e40f2",
+     "Fungal Reaches"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     1,
+     "78f50668-36fc-4911-84f7-93667436b0c7",
+     "Stormbind"
+    ],
+    [
+     4,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Adam Barnett",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "33587cb2-0fd3-4e4c-bc5e-e7299cc9dab5",
+     "Molten Slagheap"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     4,
+     "2b80faaf-92fd-4fa0-a3f6-8bb263e7ff1d",
+     "Akroma, Angel of Fury"
+    ],
+    [
+     4,
+     "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
+     "Bogardan Hellkite"
+    ],
+    [
+     3,
+     "61d94fe7-b559-4bd4-94a7-f4ed4c853b4b",
+     "Radha, Heir to Keld"
+    ],
+    [
+     4,
+     "3a21a6ae-b2f2-4f0c-acfd-5f3e8d63fd2f",
+     "Wall of Roots"
+    ],
+    [
+     2,
+     "d74c3871-018a-4450-a613-f67703bb0d72",
+     "Dragonstorm"
+    ],
+    [
+     4,
+     "7eff84f1-f772-497a-b350-bbc93d0230f7",
+     "Harmonize"
+    ],
+    [
+     4,
+     "04cf02dc-f053-414e-87d8-1537f25bcbf4",
+     "Lotus Bloom"
+    ],
+    [
+     4,
+     "53fb8118-f332-407b-add8-1b329e420226",
+     "Mwonvuli Acid-Moss"
+    ],
+    [
+     4,
+     "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
+     "Search for Tomorrow"
+    ],
+    [
+     3,
+     "fdb28fd3-70fb-43c3-b367-9cf0d2c46e06",
+     "Void"
+    ],
+    [
+     1,
+     "5d19c68d-6eb8-4b34-9f31-c26931e59670",
+     "Weatherseed Totem"
+    ],
+    [
+     3,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     2,
+     "c0adbddc-b070-4c5f-afe0-0474c72a9251",
+     "Gemstone Caverns"
+    ],
+    [
+     1,
+     "9518ffbc-bb3d-4f48-a900-f5bad8302a87",
+     "Intet, the Dreamer"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "6c9d3ad0-1ede-41de-a1b4-15de9c728216",
+     "Strangling Soot"
+    ],
+    [
+     4,
+     "917652c7-ac12-4cd7-ab2d-f2260a620d02",
+     "Utopia Vow"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Akira Asahara",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     3,
+     "130a8cf5-1354-4d17-91c8-c073642eb3db",
+     "Dreadship Reef"
+    ],
+    [
+     10,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     2,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     4,
+     "0e7b02fd-f2a3-493c-939b-ff9bca337774",
+     "Brine Elemental"
+    ],
+    [
+     3,
+     "ee042d57-dfca-4639-aa3f-7c7c9336ff57",
+     "Fathom Seer"
+    ],
+    [
+     2,
+     "ae2e6ffd-fb93-4c47-88e7-e84460eefbe5",
+     "Riftwing Cloudskate"
+    ],
+    [
+     4,
+     "3a6f886b-2043-47e9-9c0f-f7913a6fa67d",
+     "Shadowmage Infiltrator"
+    ],
+    [
+     4,
+     "ec577886-fb25-455b-9c3d-5fd610959436",
+     "Vesuvan Shapeshifter"
+    ],
+    [
+     3,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     3,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     3,
+     "65afedc9-9446-4417-8576-807279061342",
+     "Phyrexian Totem"
+    ],
+    [
+     4,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     4,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     1,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     1,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     1,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     2,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     1,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     1,
+     "b9a0977a-6364-4358-bab1-112898a1b942",
+     "Haunting Hymn"
+    ],
+    [
+     1,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     2,
+     "ae2e6ffd-fb93-4c47-88e7-e84460eefbe5",
+     "Riftwing Cloudskate"
+    ],
+    [
+     2,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     2,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Amiel Tenenbaum",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     2,
+     "2031bc31-81cc-407a-8615-29832f586bbc",
+     "Calciform Pools"
+    ],
+    [
+     4,
+     "130a8cf5-1354-4d17-91c8-c073642eb3db",
+     "Dreadship Reef"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     3,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     2,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     2,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     2,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     2,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     4,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     2,
+     "2b34b361-7b0e-4464-874c-ceb501bc5ecc",
+     "Careful Consideration"
+    ],
+    [
+     4,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "1feeb881-ebe6-4afb-ba31-3d116d8ab7a1",
+     "Dismal Failure"
+    ],
+    [
+     1,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     1,
+     "b9a0977a-6364-4358-bab1-112898a1b942",
+     "Haunting Hymn"
+    ],
+    [
+     3,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     4,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     1,
+     "2903bd66-6948-445b-a18a-12e2ce1a86c3",
+     "Pull from Eternity"
+    ],
+    [
+     2,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     1,
+     "cb5ab978-d9b1-4f2f-bf3a-5e28e96b9e2e",
+     "Temporal Isolation"
+    ],
+    [
+     2,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ],
+    [
+     2,
+     "2b34b361-7b0e-4464-874c-ceb501bc5ecc",
+     "Careful Consideration"
+    ],
+    [
+     2,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "2903bd66-6948-445b-a18a-12e2ce1a86c3",
+     "Pull from Eternity"
+    ],
+    [
+     1,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     2,
+     "dafd319e-1d4a-4e08-9167-a82ad8670f6f",
+     "Teferi's Moat"
+    ],
+    [
+     2,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ],
+    [
+     2,
+     null,
+     "Unknown Cards"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "partial"
+  },
+  {
+   "player": "Antonino De Rosa",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     1,
+     "79638767-fbc7-451a-b29f-d93f2ac6f102",
+     "Kher Keep"
+    ],
+    [
+     21,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     4,
+     "67fba605-9cfa-499c-83e0-4fbd023bcfa0",
+     "Blood Knight"
+    ],
+    [
+     3,
+     "705a1985-ed39-4a4b-812e-a677170b596e",
+     "Dragon Whelp"
+    ],
+    [
+     4,
+     "406b4b1d-756b-4062-897d-3693832086a0",
+     "Greater Gargadon"
+    ],
+    [
+     4,
+     "e05b850f-24cd-42b9-bc4f-0f05f9aea679",
+     "Keldon Marauders"
+    ],
+    [
+     4,
+     "7b8f4879-578e-40e4-863a-41d0c32c6bdd",
+     "Mogg War Marshal"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     2,
+     "f348b326-8a73-4df9-8faf-e271a36ce373",
+     "Suq'Ata Lancer"
+    ],
+    [
+     3,
+     "9880ba09-d5b8-4675-bfb4-2161d86d2d41",
+     "Brute Force"
+    ],
+    [
+     2,
+     "332ccaac-e3f2-4c49-824b-ebbef8a81447",
+     "Fatal Frenzy"
+    ],
+    [
+     2,
+     "f07bd49d-8e71-4d56-be2a-638514011318",
+     "Fiery Temper"
+    ],
+    [
+     2,
+     "2b8afa9f-4236-4c02-a8d5-3c145caecfd6",
+     "Rift Bolt"
+    ],
+    [
+     1,
+     "7b139231-dcd2-4b03-bcf2-fcb040617b69",
+     "Sudden Shock"
+    ],
+    [
+     2,
+     "b80d2841-03b0-42d3-ac9b-51e793b1dc24",
+     "Word of Seizing"
+    ],
+    [
+     2,
+     "c9048d35-aff7-45ae-ae97-db89397b3e74",
+     "Avalanche Riders"
+    ],
+    [
+     4,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     1,
+     "332ccaac-e3f2-4c49-824b-ebbef8a81447",
+     "Fatal Frenzy"
+    ],
+    [
+     2,
+     "073551ca-2e84-4d49-8484-9890718cc483",
+     "Pandemonium"
+    ],
+    [
+     1,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     2,
+     "4001b868-ada1-43f4-92e2-27ab0e80c913",
+     "Vesuva"
+    ],
+    [
+     2,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ],
+    [
+     1,
+     "b80d2841-03b0-42d3-ac9b-51e793b1dc24",
+     "Word of Seizing"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Antti Malin",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     1,
+     "f73979bb-91a5-4388-b70b-0cd7a4e14291",
+     "Flagstones of Trokair"
+    ],
+    [
+     22,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "0bf619f9-4b19-404c-995f-f23a4b859dd4",
+     "Benalish Cavalry"
+    ],
+    [
+     3,
+     "329d53eb-d443-4376-ae5a-4be7dfb1fc91",
+     "Calciderm"
+    ],
+    [
+     4,
+     "26112ba7-2859-4af3-93c3-e62c31177216",
+     "Icatian Javelineers"
+    ],
+    [
+     4,
+     "4e92c705-19c2-42df-ad12-808d272c505e",
+     "Knight of the Holy Nimbus"
+    ],
+    [
+     4,
+     "b91b65b3-b35c-460e-a49b-333000a9a519",
+     "Serra Avenger"
+    ],
+    [
+     4,
+     "61834b70-1b3e-49e6-aaf4-ee7d72155e51",
+     "Shade of Trokair"
+    ],
+    [
+     4,
+     "f8c9cb9f-3a37-4004-9cde-f51ca5579e1a",
+     "Soltari Priest"
+    ],
+    [
+     3,
+     "b2d597f4-162f-4adc-9dc9-6d44815b7a68",
+     "Stonecloaker"
+    ],
+    [
+     4,
+     "c5323a43-82de-4340-8578-b3ffcc66f8fa",
+     "Griffin Guide"
+    ],
+    [
+     3,
+     "948217ac-289e-455f-8c7c-519aa75fa345",
+     "Mana Tithe"
+    ],
+    [
+     2,
+     "cb5ab978-d9b1-4f2f-bf3a-5e28e96b9e2e",
+     "Temporal Isolation"
+    ],
+    [
+     2,
+     "4771f50c-0844-4d3a-90ea-406d65ebccfa",
+     "Cloudchaser Kestrel"
+    ],
+    [
+     1,
+     "a8f5cfa7-4956-4182-8e44-acf3493239f0",
+     "Dawn Charm"
+    ],
+    [
+     3,
+     "b7c2c174-668d-4094-9aef-8b60c504b9b4",
+     "Opal Guardian"
+    ],
+    [
+     3,
+     "2903bd66-6948-445b-a18a-12e2ce1a86c3",
+     "Pull from Eternity"
+    ],
+    [
+     2,
+     "8776d14f-a5a2-4ef3-98d0-e1148e579e4d",
+     "Sacred Mesa"
+    ],
+    [
+     3,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     1,
+     "cb5ab978-d9b1-4f2f-bf3a-5e28e96b9e2e",
+     "Temporal Isolation"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Ben Rubin",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     1,
+     "79638767-fbc7-451a-b29f-d93f2ac6f102",
+     "Kher Keep"
+    ],
+    [
+     21,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     4,
+     "67fba605-9cfa-499c-83e0-4fbd023bcfa0",
+     "Blood Knight"
+    ],
+    [
+     3,
+     "705a1985-ed39-4a4b-812e-a677170b596e",
+     "Dragon Whelp"
+    ],
+    [
+     4,
+     "406b4b1d-756b-4062-897d-3693832086a0",
+     "Greater Gargadon"
+    ],
+    [
+     4,
+     "e05b850f-24cd-42b9-bc4f-0f05f9aea679",
+     "Keldon Marauders"
+    ],
+    [
+     4,
+     "7b8f4879-578e-40e4-863a-41d0c32c6bdd",
+     "Mogg War Marshal"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     2,
+     "f348b326-8a73-4df9-8faf-e271a36ce373",
+     "Suq'Ata Lancer"
+    ],
+    [
+     3,
+     "9880ba09-d5b8-4675-bfb4-2161d86d2d41",
+     "Brute Force"
+    ],
+    [
+     2,
+     "332ccaac-e3f2-4c49-824b-ebbef8a81447",
+     "Fatal Frenzy"
+    ],
+    [
+     2,
+     "f07bd49d-8e71-4d56-be2a-638514011318",
+     "Fiery Temper"
+    ],
+    [
+     2,
+     "2b8afa9f-4236-4c02-a8d5-3c145caecfd6",
+     "Rift Bolt"
+    ],
+    [
+     1,
+     "7b139231-dcd2-4b03-bcf2-fcb040617b69",
+     "Sudden Shock"
+    ],
+    [
+     2,
+     "b80d2841-03b0-42d3-ac9b-51e793b1dc24",
+     "Word of Seizing"
+    ],
+    [
+     2,
+     "c9048d35-aff7-45ae-ae97-db89397b3e74",
+     "Avalanche Riders"
+    ],
+    [
+     4,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     1,
+     "332ccaac-e3f2-4c49-824b-ebbef8a81447",
+     "Fatal Frenzy"
+    ],
+    [
+     2,
+     "073551ca-2e84-4d49-8484-9890718cc483",
+     "Pandemonium"
+    ],
+    [
+     1,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     2,
+     "4001b868-ada1-43f4-92e2-27ab0e80c913",
+     "Vesuva"
+    ],
+    [
+     2,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ],
+    [
+     1,
+     "b80d2841-03b0-42d3-ac9b-51e793b1dc24",
+     "Word of Seizing"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Benjamin Page",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     11,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     10,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     2,
+     "2b80faaf-92fd-4fa0-a3f6-8bb263e7ff1d",
+     "Akroma, Angel of Fury"
+    ],
+    [
+     2,
+     "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
+     "Bogardan Hellkite"
+    ],
+    [
+     3,
+     "406b4b1d-756b-4062-897d-3693832086a0",
+     "Greater Gargadon"
+    ],
+    [
+     3,
+     "61d94fe7-b559-4bd4-94a7-f4ed4c853b4b",
+     "Radha, Heir to Keld"
+    ],
+    [
+     3,
+     "d1961110-575b-4a1b-9cee-db0e1f0fdbc1",
+     "Scryb Ranger"
+    ],
+    [
+     4,
+     "271bfde0-6a6f-4bc8-ac0e-d2eff6784463",
+     "Spectral Force"
+    ],
+    [
+     4,
+     "3a21a6ae-b2f2-4f0c-acfd-5f3e8d63fd2f",
+     "Wall of Roots"
+    ],
+    [
+     4,
+     "ee243f81-f51c-4d9a-a396-f7cef84b46c1",
+     "Call of the Herd"
+    ],
+    [
+     3,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     4,
+     "7eff84f1-f772-497a-b350-bbc93d0230f7",
+     "Harmonize"
+    ],
+    [
+     4,
+     "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
+     "Search for Tomorrow"
+    ],
+    [
+     2,
+     "b80d2841-03b0-42d3-ac9b-51e793b1dc24",
+     "Word of Seizing"
+    ],
+    [
+     4,
+     "97e7778f-971c-4425-8f6d-f4ff3fae000f",
+     "Aether Web"
+    ],
+    [
+     2,
+     "67fba605-9cfa-499c-83e0-4fbd023bcfa0",
+     "Blood Knight"
+    ],
+    [
+     1,
+     "c0adbddc-b070-4c5f-afe0-0474c72a9251",
+     "Gemstone Caverns"
+    ],
+    [
+     3,
+     "3e39224c-72ce-4ecc-aa17-12c071ea1f3e",
+     "Krosan Grip"
+    ],
+    [
+     3,
+     "78f50668-36fc-4911-84f7-93667436b0c7",
+     "Stormbind"
+    ],
+    [
+     2,
+     "b80d2841-03b0-42d3-ac9b-51e793b1dc24",
+     "Word of Seizing"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Carlos Romao",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     3,
+     "130a8cf5-1354-4d17-91c8-c073642eb3db",
+     "Dreadship Reef"
+    ],
+    [
+     11,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     3,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     3,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     2,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     4,
+     "3a6f886b-2043-47e9-9c0f-f7913a6fa67d",
+     "Shadowmage Infiltrator"
+    ],
+    [
+     1,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     4,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     4,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     1,
+     "1feeb881-ebe6-4afb-ba31-3d116d8ab7a1",
+     "Dismal Failure"
+    ],
+    [
+     3,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     4,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     1,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     3,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     1,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ],
+    [
+     3,
+     "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
+     "Think Twice"
+    ],
+    [
+     1,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     1,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     1,
+     "b9a0977a-6364-4358-bab1-112898a1b942",
+     "Haunting Hymn"
+    ],
+    [
+     3,
+     "ee10dc06-26e1-4f50-a0a6-6d039e71b75f",
+     "Plague Sliver"
+    ],
+    [
+     1,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     1,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     2,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     2,
+     "ec577886-fb25-455b-9c3d-5fd610959436",
+     "Vesuvan Shapeshifter"
+    ],
+    [
+     2,
+     "ad9b6737-22c4-45cc-976b-32743ed48462",
+     "Wipe Away"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Christian Flaaten",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     3,
+     "130a8cf5-1354-4d17-91c8-c073642eb3db",
+     "Dreadship Reef"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     10,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     2,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     3,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     4,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     1,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     3,
+     "139af10d-a3e5-4ade-b876-87324e6c8017",
+     "Twisted Abomination"
+    ],
+    [
+     4,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     3,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     2,
+     "65afedc9-9446-4417-8576-807279061342",
+     "Phyrexian Totem"
+    ],
+    [
+     4,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     3,
+     "0ac7bacd-944d-44f4-927b-28e8c0a4371d",
+     "Psychotic Episode"
+    ],
+    [
+     1,
+     "2903bd66-6948-445b-a18a-12e2ce1a86c3",
+     "Pull from Eternity"
+    ],
+    [
+     1,
+     "141d9b88-5326-4e3d-8f16-5293246fab88",
+     "Spell Burst"
+    ],
+    [
+     4,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     3,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ],
+    [
+     1,
+     "336cc3ab-c1c7-4bf1-b1d7-dfc9f3c556ab",
+     "Venarian Glimmer"
+    ],
+    [
+     3,
+     "879ba7c4-4557-4166-adb0-b52454816e5a",
+     "Enslave"
+    ],
+    [
+     1,
+     "b9a0977a-6364-4358-bab1-112898a1b942",
+     "Haunting Hymn"
+    ],
+    [
+     1,
+     "30ec73ad-c7a1-4527-8dc6-44bdd65b9ba6",
+     "Imp's Mischief"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "ee10dc06-26e1-4f50-a0a6-6d039e71b75f",
+     "Plague Sliver"
+    ],
+    [
+     1,
+     "0ac7bacd-944d-44f4-927b-28e8c0a4371d",
+     "Psychotic Episode"
+    ],
+    [
+     3,
+     "2efdfcae-c3ad-4c6b-8a60-45a203bd14c6",
+     "Sengir Nosferatu"
+    ],
+    [
+     1,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Daisuke Hirose",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     2,
+     "130a8cf5-1354-4d17-91c8-c073642eb3db",
+     "Dreadship Reef"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "79638767-fbc7-451a-b29f-d93f2ac6f102",
+     "Kher Keep"
+    ],
+    [
+     3,
+     "33587cb2-0fd3-4e4c-bc5e-e7299cc9dab5",
+     "Molten Slagheap"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     1,
+     "4001b868-ada1-43f4-92e2-27ab0e80c913",
+     "Vesuva"
+    ],
+    [
+     3,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     2,
+     "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
+     "Bogardan Hellkite"
+    ],
+    [
+     4,
+     "3a6f886b-2043-47e9-9c0f-f7913a6fa67d",
+     "Shadowmage Infiltrator"
+    ],
+    [
+     2,
+     "139af10d-a3e5-4ade-b876-87324e6c8017",
+     "Twisted Abomination"
+    ],
+    [
+     4,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     3,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     1,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     1,
+     "b9a0977a-6364-4358-bab1-112898a1b942",
+     "Haunting Hymn"
+    ],
+    [
+     3,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     3,
+     "65afedc9-9446-4417-8576-807279061342",
+     "Phyrexian Totem"
+    ],
+    [
+     4,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     2,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     3,
+     "fdb28fd3-70fb-43c3-b367-9cf0d2c46e06",
+     "Void"
+    ],
+    [
+     1,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     3,
+     "2b80faaf-92fd-4fa0-a3f6-8bb263e7ff1d",
+     "Akroma, Angel of Fury"
+    ],
+    [
+     1,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     2,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     1,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     2,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     1,
+     "f2b4f37b-270b-4746-83b3-51ff88ee3491",
+     "Sulfurous Blast"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Dane Young",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     3,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     2,
+     "9518ffbc-bb3d-4f48-a900-f5bad8302a87",
+     "Intet, the Dreamer"
+    ],
+    [
+     4,
+     "271bfde0-6a6f-4bc8-ac0e-d2eff6784463",
+     "Spectral Force"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     4,
+     "ec577886-fb25-455b-9c3d-5fd610959436",
+     "Vesuvan Shapeshifter"
+    ],
+    [
+     4,
+     "3a21a6ae-b2f2-4f0c-acfd-5f3e8d63fd2f",
+     "Wall of Roots"
+    ],
+    [
+     3,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     4,
+     "7eff84f1-f772-497a-b350-bbc93d0230f7",
+     "Harmonize"
+    ],
+    [
+     4,
+     "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
+     "Search for Tomorrow"
+    ],
+    [
+     4,
+     "78f50668-36fc-4911-84f7-93667436b0c7",
+     "Stormbind"
+    ],
+    [
+     4,
+     "c9048d35-aff7-45ae-ae97-db89397b3e74",
+     "Avalanche Riders"
+    ],
+    [
+     2,
+     "ee243f81-f51c-4d9a-a396-f7cef84b46c1",
+     "Call of the Herd"
+    ],
+    [
+     1,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     4,
+     "3e39224c-72ce-4ecc-aa17-12c071ea1f3e",
+     "Krosan Grip"
+    ],
+    [
+     4,
+     "53fb8118-f332-407b-add8-1b329e420226",
+     "Mwonvuli Acid-Moss"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Frank Karsten",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     2,
+     "130a8cf5-1354-4d17-91c8-c073642eb3db",
+     "Dreadship Reef"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "33587cb2-0fd3-4e4c-bc5e-e7299cc9dab5",
+     "Molten Slagheap"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     10,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     2,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     2,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     4,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     2,
+     "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
+     "Bogardan Hellkite"
+    ],
+    [
+     2,
+     "ee10dc06-26e1-4f50-a0a6-6d039e71b75f",
+     "Plague Sliver"
+    ],
+    [
+     4,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     4,
+     "65afedc9-9446-4417-8576-807279061342",
+     "Phyrexian Totem"
+    ],
+    [
+     4,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     4,
+     "c19e3560-d304-4d91-aa2a-463d7dbb35bb",
+     "Stupor"
+    ],
+    [
+     4,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     2,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ],
+    [
+     4,
+     "fdb28fd3-70fb-43c3-b367-9cf0d2c46e06",
+     "Void"
+    ],
+    [
+     2,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     1,
+     "ba5fa5ca-f72d-49dd-9f86-e6e1292f5bf0",
+     "Detritivore"
+    ],
+    [
+     1,
+     "879ba7c4-4557-4166-adb0-b52454816e5a",
+     "Enslave"
+    ],
+    [
+     2,
+     "338c06ec-47b5-47e7-9fe1-39ff381b36a5",
+     "Mindstab"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "ee10dc06-26e1-4f50-a0a6-6d039e71b75f",
+     "Plague Sliver"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     2,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Gabriel Nassif",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     2,
+     "2031bc31-81cc-407a-8615-29832f586bbc",
+     "Calciform Pools"
+    ],
+    [
+     4,
+     "130a8cf5-1354-4d17-91c8-c073642eb3db",
+     "Dreadship Reef"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     3,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     2,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     2,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     2,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     2,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     4,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     2,
+     "2b34b361-7b0e-4464-874c-ceb501bc5ecc",
+     "Careful Consideration"
+    ],
+    [
+     4,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     1,
+     "b9a0977a-6364-4358-bab1-112898a1b942",
+     "Haunting Hymn"
+    ],
+    [
+     4,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     4,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     1,
+     "2903bd66-6948-445b-a18a-12e2ce1a86c3",
+     "Pull from Eternity"
+    ],
+    [
+     2,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     1,
+     "dafd319e-1d4a-4e08-9167-a82ad8670f6f",
+     "Teferi's Moat"
+    ],
+    [
+     1,
+     "cb5ab978-d9b1-4f2f-bf3a-5e28e96b9e2e",
+     "Temporal Isolation"
+    ],
+    [
+     2,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ],
+    [
+     2,
+     "2b34b361-7b0e-4464-874c-ceb501bc5ecc",
+     "Careful Consideration"
+    ],
+    [
+     2,
+     "ba5fa5ca-f72d-49dd-9f86-e6e1292f5bf0",
+     "Detritivore"
+    ],
+    [
+     1,
+     "1feeb881-ebe6-4afb-ba31-3d116d8ab7a1",
+     "Dismal Failure"
+    ],
+    [
+     1,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "2903bd66-6948-445b-a18a-12e2ce1a86c3",
+     "Pull from Eternity"
+    ],
+    [
+     1,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     2,
+     "dafd319e-1d4a-4e08-9167-a82ad8670f6f",
+     "Teferi's Moat"
+    ],
+    [
+     2,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Guillaume Wafo-Tapa",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     1,
+     "a3da7d5b-2c2b-45fe-b9c5-413b8c8fc0a2",
+     "Academy Ruins"
+    ],
+    [
+     4,
+     "130a8cf5-1354-4d17-91c8-c073642eb3db",
+     "Dreadship Reef"
+    ],
+    [
+     10,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "33587cb2-0fd3-4e4c-bc5e-e7299cc9dab5",
+     "Molten Slagheap"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     4,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     2,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     2,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     2,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     1,
+     "e958f7bf-3011-4175-b467-ca225a9b7ad2",
+     "Triskelavus"
+    ],
+    [
+     4,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     4,
+     "2b34b361-7b0e-4464-874c-ceb501bc5ecc",
+     "Careful Consideration"
+    ],
+    [
+     4,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     1,
+     "b9a0977a-6364-4358-bab1-112898a1b942",
+     "Haunting Hymn"
+    ],
+    [
+     3,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     4,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     1,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     2,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     2,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ],
+    [
+     2,
+     "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
+     "Think Twice"
+    ],
+    [
+     3,
+     "ba5fa5ca-f72d-49dd-9f86-e6e1292f5bf0",
+     "Detritivore"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     1,
+     "860add4f-8fe4-4441-b394-f3a48d610b90",
+     "Fortune Thief"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "78d47e49-42bf-404d-b47b-3fbea765ca9a",
+     "Premature Burial"
+    ],
+    [
+     2,
+     "2903bd66-6948-445b-a18a-12e2ce1a86c3",
+     "Pull from Eternity"
+    ],
+    [
+     1,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     1,
+     "cb5ab978-d9b1-4f2f-bf3a-5e28e96b9e2e",
+     "Temporal Isolation"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Haruki Nakatani",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     3,
+     "195107ad-879d-4b02-a44a-a3ba70fedf88",
+     "Desert"
+    ],
+    [
+     1,
+     "79638767-fbc7-451a-b29f-d93f2ac6f102",
+     "Kher Keep"
+    ],
+    [
+     19,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "67fba605-9cfa-499c-83e0-4fbd023bcfa0",
+     "Blood Knight"
+    ],
+    [
+     1,
+     "860add4f-8fe4-4441-b394-f3a48d610b90",
+     "Fortune Thief"
+    ],
+    [
+     3,
+     "cbbad3da-695e-4527-9678-0942f3751287",
+     "Jaya Ballard, Task Mage"
+    ],
+    [
+     4,
+     "e05b850f-24cd-42b9-bc4f-0f05f9aea679",
+     "Keldon Marauders"
+    ],
+    [
+     4,
+     "992df446-75a1-4174-9fde-9a912d332172",
+     "Magus of the Scroll"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     2,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ],
+    [
+     3,
+     "92d6af2f-728e-4e41-87cb-5c90878a2f2f",
+     "Disintegrate"
+    ],
+    [
+     4,
+     "f07bd49d-8e71-4d56-be2a-638514011318",
+     "Fiery Temper"
+    ],
+    [
+     4,
+     "2b8afa9f-4236-4c02-a8d5-3c145caecfd6",
+     "Rift Bolt"
+    ],
+    [
+     4,
+     "7b139231-dcd2-4b03-bcf2-fcb040617b69",
+     "Sudden Shock"
+    ],
+    [
+     4,
+     "c9048d35-aff7-45ae-ae97-db89397b3e74",
+     "Avalanche Riders"
+    ],
+    [
+     3,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     1,
+     "c0adbddc-b070-4c5f-afe0-0474c72a9251",
+     "Gemstone Caverns"
+    ],
+    [
+     3,
+     "406b4b1d-756b-4062-897d-3693832086a0",
+     "Greater Gargadon"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     2,
+     "b80d2841-03b0-42d3-ac9b-51e793b1dc24",
+     "Word of Seizing"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Helmut Summersberger",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     11,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "33587cb2-0fd3-4e4c-bc5e-e7299cc9dab5",
+     "Molten Slagheap"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     3,
+     "c9048d35-aff7-45ae-ae97-db89397b3e74",
+     "Avalanche Riders"
+    ],
+    [
+     4,
+     "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
+     "Bogardan Hellkite"
+    ],
+    [
+     3,
+     "271bfde0-6a6f-4bc8-ac0e-d2eff6784463",
+     "Spectral Force"
+    ],
+    [
+     4,
+     "3a21a6ae-b2f2-4f0c-acfd-5f3e8d63fd2f",
+     "Wall of Roots"
+    ],
+    [
+     3,
+     "92d6af2f-728e-4e41-87cb-5c90878a2f2f",
+     "Disintegrate"
+    ],
+    [
+     4,
+     "7eff84f1-f772-497a-b350-bbc93d0230f7",
+     "Harmonize"
+    ],
+    [
+     4,
+     "53fb8118-f332-407b-add8-1b329e420226",
+     "Mwonvuli Acid-Moss"
+    ],
+    [
+     2,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     4,
+     "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
+     "Search for Tomorrow"
+    ],
+    [
+     1,
+     "6c9d3ad0-1ede-41de-a1b4-15de9c728216",
+     "Strangling Soot"
+    ],
+    [
+     3,
+     "fdb28fd3-70fb-43c3-b367-9cf0d2c46e06",
+     "Void"
+    ],
+    [
+     1,
+     "5d19c68d-6eb8-4b34-9f31-c26931e59670",
+     "Weatherseed Totem"
+    ],
+    [
+     4,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     1,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     4,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     2,
+     "5b147eab-39dd-4c2a-8f59-d778037788aa",
+     "Spike Feeder"
+    ],
+    [
+     1,
+     "6c9d3ad0-1ede-41de-a1b4-15de9c728216",
+     "Strangling Soot"
+    ],
+    [
+     1,
+     "fdb28fd3-70fb-43c3-b367-9cf0d2c46e06",
+     "Void"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Hiroto Yasutomi",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     15,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     4,
+     "67fba605-9cfa-499c-83e0-4fbd023bcfa0",
+     "Blood Knight"
+    ],
+    [
+     4,
+     "992df446-75a1-4174-9fde-9a912d332172",
+     "Magus of the Scroll"
+    ],
+    [
+     4,
+     "7b8f4879-578e-40e4-863a-41d0c32c6bdd",
+     "Mogg War Marshal"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     4,
+     "8e25e4f5-5676-480f-a52b-43ebb6f31537",
+     "Timbermare"
+    ],
+    [
+     3,
+     "fcdeb83f-531c-4087-9254-7f19eb065f00",
+     "Assault // Battery"
+    ],
+    [
+     4,
+     "f07bd49d-8e71-4d56-be2a-638514011318",
+     "Fiery Temper"
+    ],
+    [
+     4,
+     "2b8afa9f-4236-4c02-a8d5-3c145caecfd6",
+     "Rift Bolt"
+    ],
+    [
+     4,
+     "78f50668-36fc-4911-84f7-93667436b0c7",
+     "Stormbind"
+    ],
+    [
+     4,
+     "11cd0c42-4148-4d82-9172-b1a1967fe319",
+     "Browbeat"
+    ],
+    [
+     4,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     3,
+     "917652c7-ac12-4cd7-ab2d-f2260a620d02",
+     "Utopia Vow"
+    ],
+    [
+     4,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Itaru Ishida",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     13,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     4,
+     "67fba605-9cfa-499c-83e0-4fbd023bcfa0",
+     "Blood Knight"
+    ],
+    [
+     2,
+     "860add4f-8fe4-4441-b394-f3a48d610b90",
+     "Fortune Thief"
+    ],
+    [
+     4,
+     "406b4b1d-756b-4062-897d-3693832086a0",
+     "Greater Gargadon"
+    ],
+    [
+     2,
+     "cbbad3da-695e-4527-9678-0942f3751287",
+     "Jaya Ballard, Task Mage"
+    ],
+    [
+     2,
+     "992df446-75a1-4174-9fde-9a912d332172",
+     "Magus of the Scroll"
+    ],
+    [
+     4,
+     "61d94fe7-b559-4bd4-94a7-f4ed4c853b4b",
+     "Radha, Heir to Keld"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     4,
+     "ee243f81-f51c-4d9a-a396-f7cef84b46c1",
+     "Call of the Herd"
+    ],
+    [
+     3,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     3,
+     "f07bd49d-8e71-4d56-be2a-638514011318",
+     "Fiery Temper"
+    ],
+    [
+     3,
+     "78f50668-36fc-4911-84f7-93667436b0c7",
+     "Stormbind"
+    ],
+    [
+     2,
+     "7b139231-dcd2-4b03-bcf2-fcb040617b69",
+     "Sudden Shock"
+    ],
+    [
+     4,
+     "c9048d35-aff7-45ae-ae97-db89397b3e74",
+     "Avalanche Riders"
+    ],
+    [
+     3,
+     "9880ba09-d5b8-4675-bfb4-2161d86d2d41",
+     "Brute Force"
+    ],
+    [
+     2,
+     "860add4f-8fe4-4441-b394-f3a48d610b90",
+     "Fortune Thief"
+    ],
+    [
+     2,
+     "35f09a11-1d9b-4dfd-9695-b809c871f10d",
+     "Stonewood Invocation"
+    ],
+    [
+     2,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ],
+    [
+     2,
+     "b80d2841-03b0-42d3-ac9b-51e793b1dc24",
+     "Word of Seizing"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Jan Kortla",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     23,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "0bf619f9-4b19-404c-995f-f23a4b859dd4",
+     "Benalish Cavalry"
+    ],
+    [
+     4,
+     "329d53eb-d443-4376-ae5a-4be7dfb1fc91",
+     "Calciderm"
+    ],
+    [
+     4,
+     "26112ba7-2859-4af3-93c3-e62c31177216",
+     "Icatian Javelineers"
+    ],
+    [
+     4,
+     "4e92c705-19c2-42df-ad12-808d272c505e",
+     "Knight of the Holy Nimbus"
+    ],
+    [
+     4,
+     "b91b65b3-b35c-460e-a49b-333000a9a519",
+     "Serra Avenger"
+    ],
+    [
+     4,
+     "61834b70-1b3e-49e6-aaf4-ee7d72155e51",
+     "Shade of Trokair"
+    ],
+    [
+     4,
+     "f8c9cb9f-3a37-4004-9cde-f51ca5579e1a",
+     "Soltari Priest"
+    ],
+    [
+     4,
+     "c5323a43-82de-4340-8578-b3ffcc66f8fa",
+     "Griffin Guide"
+    ],
+    [
+     2,
+     "b7c2c174-668d-4094-9aef-8b60c504b9b4",
+     "Opal Guardian"
+    ],
+    [
+     1,
+     "8776d14f-a5a2-4ef3-98d0-e1148e579e4d",
+     "Sacred Mesa"
+    ],
+    [
+     4,
+     "cb5ab978-d9b1-4f2f-bf3a-5e28e96b9e2e",
+     "Temporal Isolation"
+    ],
+    [
+     4,
+     "4771f50c-0844-4d3a-90ea-406d65ebccfa",
+     "Cloudchaser Kestrel"
+    ],
+    [
+     2,
+     "66805334-1015-4b41-ba9b-116de94b0744",
+     "Honorable Passage"
+    ],
+    [
+     2,
+     "b7c2c174-668d-4094-9aef-8b60c504b9b4",
+     "Opal Guardian"
+    ],
+    [
+     3,
+     "8776d14f-a5a2-4ef3-98d0-e1148e579e4d",
+     "Sacred Mesa"
+    ],
+    [
+     4,
+     "3c8cc7e2-7bff-46e0-bb5b-1e721a56a3ef",
+     "Sunlance"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "John Alesi-Mullen",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     2,
+     "2031bc31-81cc-407a-8615-29832f586bbc",
+     "Calciform Pools"
+    ],
+    [
+     4,
+     "130a8cf5-1354-4d17-91c8-c073642eb3db",
+     "Dreadship Reef"
+    ],
+    [
+     10,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     3,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     1,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     1,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     4,
+     "3a6f886b-2043-47e9-9c0f-f7913a6fa67d",
+     "Shadowmage Infiltrator"
+    ],
+    [
+     3,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     2,
+     "ec577886-fb25-455b-9c3d-5fd610959436",
+     "Vesuvan Shapeshifter"
+    ],
+    [
+     4,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     1,
+     "2b34b361-7b0e-4464-874c-ceb501bc5ecc",
+     "Careful Consideration"
+    ],
+    [
+     4,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     1,
+     "1feeb881-ebe6-4afb-ba31-3d116d8ab7a1",
+     "Dismal Failure"
+    ],
+    [
+     3,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     4,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     1,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     2,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     2,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ],
+    [
+     2,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     1,
+     "b9a0977a-6364-4358-bab1-112898a1b942",
+     "Haunting Hymn"
+    ],
+    [
+     4,
+     "ee10dc06-26e1-4f50-a0a6-6d039e71b75f",
+     "Plague Sliver"
+    ],
+    [
+     3,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     1,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     2,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "John Moore",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     1,
+     "2031bc31-81cc-407a-8615-29832f586bbc",
+     "Calciform Pools"
+    ],
+    [
+     4,
+     "130a8cf5-1354-4d17-91c8-c073642eb3db",
+     "Dreadship Reef"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     4,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     2,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     1,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     4,
+     "3a6f886b-2043-47e9-9c0f-f7913a6fa67d",
+     "Shadowmage Infiltrator"
+    ],
+    [
+     3,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     4,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     4,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     1,
+     "1feeb881-ebe6-4afb-ba31-3d116d8ab7a1",
+     "Dismal Failure"
+    ],
+    [
+     1,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     1,
+     "b9a0977a-6364-4358-bab1-112898a1b942",
+     "Haunting Hymn"
+    ],
+    [
+     3,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     4,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     1,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     1,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     3,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ],
+    [
+     2,
+     "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
+     "Think Twice"
+    ],
+    [
+     1,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     4,
+     "ee10dc06-26e1-4f50-a0a6-6d039e71b75f",
+     "Plague Sliver"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "2903bd66-6948-445b-a18a-12e2ce1a86c3",
+     "Pull from Eternity"
+    ],
+    [
+     2,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     2,
+     "bb77b63f-e679-463c-b983-4f2a4ef7bafe",
+     "Stronghold Overseer"
+    ],
+    [
+     2,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     1,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "John Pelcak",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     1,
+     "c0adbddc-b070-4c5f-afe0-0474c72a9251",
+     "Gemstone Caverns"
+    ],
+    [
+     23,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "67fba605-9cfa-499c-83e0-4fbd023bcfa0",
+     "Blood Knight"
+    ],
+    [
+     4,
+     "e05b850f-24cd-42b9-bc4f-0f05f9aea679",
+     "Keldon Marauders"
+    ],
+    [
+     4,
+     "992df446-75a1-4174-9fde-9a912d332172",
+     "Magus of the Scroll"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     2,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ],
+    [
+     4,
+     "11cd0c42-4148-4d82-9172-b1a1967fe319",
+     "Browbeat"
+    ],
+    [
+     2,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     4,
+     "92d6af2f-728e-4e41-87cb-5c90878a2f2f",
+     "Disintegrate"
+    ],
+    [
+     4,
+     "f07bd49d-8e71-4d56-be2a-638514011318",
+     "Fiery Temper"
+    ],
+    [
+     4,
+     "2b8afa9f-4236-4c02-a8d5-3c145caecfd6",
+     "Rift Bolt"
+    ],
+    [
+     4,
+     "c9048d35-aff7-45ae-ae97-db89397b3e74",
+     "Avalanche Riders"
+    ],
+    [
+     1,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     2,
+     "cabcc2b7-0cdb-4ec2-b6a3-47644335abff",
+     "Eron the Relentless"
+    ],
+    [
+     4,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     2,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ],
+    [
+     2,
+     "b80d2841-03b0-42d3-ac9b-51e793b1dc24",
+     "Word of Seizing"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Jonathan Pearlman",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     4,
+     "130a8cf5-1354-4d17-91c8-c073642eb3db",
+     "Dreadship Reef"
+    ],
+    [
+     10,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     5,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     4,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     2,
+     "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
+     "Bogardan Hellkite"
+    ],
+    [
+     1,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     3,
+     "860add4f-8fe4-4441-b394-f3a48d610b90",
+     "Fortune Thief"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     3,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     2,
+     "ec577886-fb25-455b-9c3d-5fd610959436",
+     "Vesuvan Shapeshifter"
+    ],
+    [
+     4,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     1,
+     "2b34b361-7b0e-4464-874c-ceb501bc5ecc",
+     "Careful Consideration"
+    ],
+    [
+     1,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     1,
+     "81b90905-fbc0-426a-a084-c3300533abb4",
+     "Lightning Axe"
+    ],
+    [
+     3,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     4,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     1,
+     "7f221ad6-7ec4-483d-a6b5-1456c95c1cad",
+     "Psionic Blast"
+    ],
+    [
+     1,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     1,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     2,
+     "0e7b02fd-f2a3-493c-939b-ff9bca337774",
+     "Brine Elemental"
+    ],
+    [
+     2,
+     "ba5fa5ca-f72d-49dd-9f86-e6e1292f5bf0",
+     "Detritivore"
+    ],
+    [
+     2,
+     "1feeb881-ebe6-4afb-ba31-3d116d8ab7a1",
+     "Dismal Failure"
+    ],
+    [
+     1,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     1,
+     "860add4f-8fe4-4441-b394-f3a48d610b90",
+     "Fortune Thief"
+    ],
+    [
+     1,
+     "7f221ad6-7ec4-483d-a6b5-1456c95c1cad",
+     "Psionic Blast"
+    ],
+    [
+     1,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     1,
+     "141d9b88-5326-4e3d-8f16-5293246fab88",
+     "Spell Burst"
+    ],
+    [
+     1,
+     "f2b4f37b-270b-4746-83b3-51ff88ee3491",
+     "Sulfurous Blast"
+    ],
+    [
+     2,
+     "ec577886-fb25-455b-9c3d-5fd610959436",
+     "Vesuvan Shapeshifter"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Jonathan Rispal",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     1,
+     "a3da7d5b-2c2b-45fe-b9c5-413b8c8fc0a2",
+     "Academy Ruins"
+    ],
+    [
+     4,
+     "130a8cf5-1354-4d17-91c8-c073642eb3db",
+     "Dreadship Reef"
+    ],
+    [
+     10,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "33587cb2-0fd3-4e4c-bc5e-e7299cc9dab5",
+     "Molten Slagheap"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     4,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     2,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     1,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     3,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     1,
+     "e958f7bf-3011-4175-b467-ca225a9b7ad2",
+     "Triskelavus"
+    ],
+    [
+     4,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     4,
+     "2b34b361-7b0e-4464-874c-ceb501bc5ecc",
+     "Careful Consideration"
+    ],
+    [
+     4,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     1,
+     "1feeb881-ebe6-4afb-ba31-3d116d8ab7a1",
+     "Dismal Failure"
+    ],
+    [
+     1,
+     "b9a0977a-6364-4358-bab1-112898a1b942",
+     "Haunting Hymn"
+    ],
+    [
+     3,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     4,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     2,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     2,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     2,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ],
+    [
+     3,
+     "ba5fa5ca-f72d-49dd-9f86-e6e1292f5bf0",
+     "Detritivore"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     1,
+     "860add4f-8fe4-4441-b394-f3a48d610b90",
+     "Fortune Thief"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "2903bd66-6948-445b-a18a-12e2ce1a86c3",
+     "Pull from Eternity"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     1,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     1,
+     "cb5ab978-d9b1-4f2f-bf3a-5e28e96b9e2e",
+     "Temporal Isolation"
+    ],
+    [
+     1,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Jose L. Echeverria Paredes",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     3,
+     null,
+     "Unknown Cards"
+    ],
+    [
+     2,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     1,
+     "895527a6-e3b2-454d-a3be-c0036630ec73",
+     "Body Double"
+    ],
+    [
+     1,
+     "0e7b02fd-f2a3-493c-939b-ff9bca337774",
+     "Brine Elemental"
+    ],
+    [
+     1,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     4,
+     "3a6f886b-2043-47e9-9c0f-f7913a6fa67d",
+     "Shadowmage Infiltrator"
+    ],
+    [
+     1,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     2,
+     "ec577886-fb25-455b-9c3d-5fd610959436",
+     "Vesuvan Shapeshifter"
+    ],
+    [
+     4,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     4,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     3,
+     "1feeb881-ebe6-4afb-ba31-3d116d8ab7a1",
+     "Dismal Failure"
+    ],
+    [
+     3,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     1,
+     "65afedc9-9446-4417-8576-807279061342",
+     "Phyrexian Totem"
+    ],
+    [
+     4,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     1,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     1,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     2,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ],
+    [
+     3,
+     "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
+     "Think Twice"
+    ],
+    [
+     3,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     1,
+     "65afedc9-9446-4417-8576-807279061342",
+     "Phyrexian Totem"
+    ],
+    [
+     3,
+     "ee10dc06-26e1-4f50-a0a6-6d039e71b75f",
+     "Plague Sliver"
+    ],
+    [
+     1,
+     "2efdfcae-c3ad-4c6b-8a60-45a203bd14c6",
+     "Sengir Nosferatu"
+    ],
+    [
+     3,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     1,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     1,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     1,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "partial"
+  },
+  {
+   "player": "Kazuya Mitamura",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     4,
+     "130a8cf5-1354-4d17-91c8-c073642eb3db",
+     "Dreadship Reef"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     5,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     2,
+     "0e7b02fd-f2a3-493c-939b-ff9bca337774",
+     "Brine Elemental"
+    ],
+    [
+     2,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     4,
+     "3a6f886b-2043-47e9-9c0f-f7913a6fa67d",
+     "Shadowmage Infiltrator"
+    ],
+    [
+     2,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     4,
+     "ec577886-fb25-455b-9c3d-5fd610959436",
+     "Vesuvan Shapeshifter"
+    ],
+    [
+     4,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     4,
+     "2b34b361-7b0e-4464-874c-ceb501bc5ecc",
+     "Careful Consideration"
+    ],
+    [
+     4,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     2,
+     "65afedc9-9446-4417-8576-807279061342",
+     "Phyrexian Totem"
+    ],
+    [
+     4,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     2,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     2,
+     "6c9d3ad0-1ede-41de-a1b4-15de9c728216",
+     "Strangling Soot"
+    ],
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     2,
+     "0e7b02fd-f2a3-493c-939b-ff9bca337774",
+     "Brine Elemental"
+    ],
+    [
+     1,
+     "1feeb881-ebe6-4afb-ba31-3d116d8ab7a1",
+     "Dismal Failure"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     1,
+     "6c9d3ad0-1ede-41de-a1b4-15de9c728216",
+     "Strangling Soot"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     2,
+     "0aae277e-e58e-4115-b5fd-0459451e17ec",
+     "Willbender"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Kenny Oberg",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     3,
+     "130a8cf5-1354-4d17-91c8-c073642eb3db",
+     "Dreadship Reef"
+    ],
+    [
+     11,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     5,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     3,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     4,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     2,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     4,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     4,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     2,
+     "1feeb881-ebe6-4afb-ba31-3d116d8ab7a1",
+     "Dismal Failure"
+    ],
+    [
+     1,
+     "b9a0977a-6364-4358-bab1-112898a1b942",
+     "Haunting Hymn"
+    ],
+    [
+     3,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     4,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     1,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     4,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     1,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ],
+    [
+     3,
+     "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
+     "Think Twice"
+    ],
+    [
+     1,
+     "1feeb881-ebe6-4afb-ba31-3d116d8ab7a1",
+     "Dismal Failure"
+    ],
+    [
+     2,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     1,
+     "3e39224c-72ce-4ecc-aa17-12c071ea1f3e",
+     "Krosan Grip"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "2903bd66-6948-445b-a18a-12e2ce1a86c3",
+     "Pull from Eternity"
+    ],
+    [
+     2,
+     "3a6f886b-2043-47e9-9c0f-f7913a6fa67d",
+     "Shadowmage Infiltrator"
+    ],
+    [
+     1,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     3,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Luis Scott-Vargas",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     4,
+     "130a8cf5-1354-4d17-91c8-c073642eb3db",
+     "Dreadship Reef"
+    ],
+    [
+     10,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     5,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     4,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     2,
+     "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
+     "Bogardan Hellkite"
+    ],
+    [
+     1,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     3,
+     "860add4f-8fe4-4441-b394-f3a48d610b90",
+     "Fortune Thief"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     3,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     2,
+     "ec577886-fb25-455b-9c3d-5fd610959436",
+     "Vesuvan Shapeshifter"
+    ],
+    [
+     4,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     1,
+     "2b34b361-7b0e-4464-874c-ceb501bc5ecc",
+     "Careful Consideration"
+    ],
+    [
+     1,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     1,
+     "81b90905-fbc0-426a-a084-c3300533abb4",
+     "Lightning Axe"
+    ],
+    [
+     3,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     4,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     1,
+     "7f221ad6-7ec4-483d-a6b5-1456c95c1cad",
+     "Psionic Blast"
+    ],
+    [
+     1,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     1,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     2,
+     "0e7b02fd-f2a3-493c-939b-ff9bca337774",
+     "Brine Elemental"
+    ],
+    [
+     2,
+     "ba5fa5ca-f72d-49dd-9f86-e6e1292f5bf0",
+     "Detritivore"
+    ],
+    [
+     2,
+     "1feeb881-ebe6-4afb-ba31-3d116d8ab7a1",
+     "Dismal Failure"
+    ],
+    [
+     1,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     1,
+     "860add4f-8fe4-4441-b394-f3a48d610b90",
+     "Fortune Thief"
+    ],
+    [
+     1,
+     "7f221ad6-7ec4-483d-a6b5-1456c95c1cad",
+     "Psionic Blast"
+    ],
+    [
+     1,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     1,
+     "141d9b88-5326-4e3d-8f16-5293246fab88",
+     "Spell Burst"
+    ],
+    [
+     1,
+     "6c9d3ad0-1ede-41de-a1b4-15de9c728216",
+     "Strangling Soot"
+    ],
+    [
+     2,
+     "ec577886-fb25-455b-9c3d-5fd610959436",
+     "Vesuvan Shapeshifter"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Mamoru Yamanishi",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "0c828f10-4775-492f-9224-1e2814ad2cad",
+     "Gemstone Mine"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     2,
+     "18e7ba0d-88a5-466b-9228-d3f5aae8f83e",
+     "Basal Sliver"
+    ],
+    [
+     3,
+     "88e5b905-fe52-4fd6-8cdf-b7ede5166ebc",
+     "Darkheart Sliver"
+    ],
+    [
+     4,
+     "2bc3d5b2-076f-4e01-87be-28d7eb70a2db",
+     "Dormant Sliver"
+    ],
+    [
+     4,
+     "2c09ca09-8e62-4fe3-9b3d-61573dd2ffbc",
+     "Gemhide Sliver"
+    ],
+    [
+     2,
+     "9655569d-bfa5-4665-9371-9f275b8d223e",
+     "Necrotic Sliver"
+    ],
+    [
+     1,
+     "f578465d-f3a5-48da-bcab-cffbbdd88be8",
+     "Pulmonic Sliver"
+    ],
+    [
+     1,
+     "80e4e857-3f7e-4344-bf41-64d3b32f328f",
+     "Reflex Sliver"
+    ],
+    [
+     1,
+     "027b0223-173f-4f8b-a38c-59bab391f472",
+     "Sedge Sliver"
+    ],
+    [
+     4,
+     "3a21a6ae-b2f2-4f0c-acfd-5f3e8d63fd2f",
+     "Wall of Roots"
+    ],
+    [
+     1,
+     "e8d6084b-9b72-438e-a30a-851b888f3e4d",
+     "Whitemane Lion"
+    ],
+    [
+     2,
+     "5f73fd4e-0d24-4daa-8d82-73c0cf7f801d",
+     "Evolution Charm"
+    ],
+    [
+     2,
+     "7eff84f1-f772-497a-b350-bbc93d0230f7",
+     "Harmonize"
+    ],
+    [
+     4,
+     "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
+     "Search for Tomorrow"
+    ],
+    [
+     4,
+     "4fdde84f-4103-4209-a296-60d1bf94af65",
+     "Wild Pair"
+    ],
+    [
+     3,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     4,
+     "1f35f5e3-ddd1-4293-96f8-1181bbda77eb",
+     "Essence Sliver"
+    ],
+    [
+     2,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     1,
+     "f578465d-f3a5-48da-bcab-cffbbdd88be8",
+     "Pulmonic Sliver"
+    ],
+    [
+     4,
+     "78f50668-36fc-4911-84f7-93667436b0c7",
+     "Stormbind"
+    ],
+    [
+     1,
+     "dce202c7-fe8e-462a-858e-7a5a69bd5b6b",
+     "Sudden Spoiling"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Marijn Lybaert",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     4,
+     "195107ad-879d-4b02-a44a-a3ba70fedf88",
+     "Desert"
+    ],
+    [
+     19,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     4,
+     "67fba605-9cfa-499c-83e0-4fbd023bcfa0",
+     "Blood Knight"
+    ],
+    [
+     4,
+     "406b4b1d-756b-4062-897d-3693832086a0",
+     "Greater Gargadon"
+    ],
+    [
+     2,
+     "cbbad3da-695e-4527-9678-0942f3751287",
+     "Jaya Ballard, Task Mage"
+    ],
+    [
+     4,
+     "e05b850f-24cd-42b9-bc4f-0f05f9aea679",
+     "Keldon Marauders"
+    ],
+    [
+     4,
+     "992df446-75a1-4174-9fde-9a912d332172",
+     "Magus of the Scroll"
+    ],
+    [
+     3,
+     "7b8f4879-578e-40e4-863a-41d0c32c6bdd",
+     "Mogg War Marshal"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     3,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     4,
+     "92d6af2f-728e-4e41-87cb-5c90878a2f2f",
+     "Disintegrate"
+    ],
+    [
+     4,
+     "2b8afa9f-4236-4c02-a8d5-3c145caecfd6",
+     "Rift Bolt"
+    ],
+    [
+     4,
+     "c9048d35-aff7-45ae-ae97-db89397b3e74",
+     "Avalanche Riders"
+    ],
+    [
+     1,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     4,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     3,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ],
+    [
+     3,
+     "b80d2841-03b0-42d3-ac9b-51e793b1dc24",
+     "Word of Seizing"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Mario Tominaga",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     3,
+     "130a8cf5-1354-4d17-91c8-c073642eb3db",
+     "Dreadship Reef"
+    ],
+    [
+     10,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     2,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     1,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     1,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     3,
+     "3a6f886b-2043-47e9-9c0f-f7913a6fa67d",
+     "Shadowmage Infiltrator"
+    ],
+    [
+     3,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     3,
+     "ec577886-fb25-455b-9c3d-5fd610959436",
+     "Vesuvan Shapeshifter"
+    ],
+    [
+     4,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     1,
+     "2b34b361-7b0e-4464-874c-ceb501bc5ecc",
+     "Careful Consideration"
+    ],
+    [
+     4,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     1,
+     "b9a0977a-6364-4358-bab1-112898a1b942",
+     "Haunting Hymn"
+    ],
+    [
+     2,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     2,
+     "65afedc9-9446-4417-8576-807279061342",
+     "Phyrexian Totem"
+    ],
+    [
+     4,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     1,
+     "141d9b88-5326-4e3d-8f16-5293246fab88",
+     "Spell Burst"
+    ],
+    [
+     1,
+     "6c9d3ad0-1ede-41de-a1b4-15de9c728216",
+     "Strangling Soot"
+    ],
+    [
+     3,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     2,
+     "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
+     "Think Twice"
+    ],
+    [
+     2,
+     "1feeb881-ebe6-4afb-ba31-3d116d8ab7a1",
+     "Dismal Failure"
+    ],
+    [
+     2,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     2,
+     "ee10dc06-26e1-4f50-a0a6-6d039e71b75f",
+     "Plague Sliver"
+    ],
+    [
+     3,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     1,
+     "6c9d3ad0-1ede-41de-a1b4-15de9c728216",
+     "Strangling Soot"
+    ],
+    [
+     1,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     2,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     1,
+     "ad9b6737-22c4-45cc-976b-32743ed48462",
+     "Wipe Away"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Mark Herberholz",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     2,
+     "2031bc31-81cc-407a-8615-29832f586bbc",
+     "Calciform Pools"
+    ],
+    [
+     4,
+     "130a8cf5-1354-4d17-91c8-c073642eb3db",
+     "Dreadship Reef"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     3,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     2,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     2,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     2,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     1,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     4,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     3,
+     "2b34b361-7b0e-4464-874c-ceb501bc5ecc",
+     "Careful Consideration"
+    ],
+    [
+     4,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     1,
+     "b9a0977a-6364-4358-bab1-112898a1b942",
+     "Haunting Hymn"
+    ],
+    [
+     3,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     4,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     1,
+     "2903bd66-6948-445b-a18a-12e2ce1a86c3",
+     "Pull from Eternity"
+    ],
+    [
+     2,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     1,
+     "dafd319e-1d4a-4e08-9167-a82ad8670f6f",
+     "Teferi's Moat"
+    ],
+    [
+     1,
+     "cb5ab978-d9b1-4f2f-bf3a-5e28e96b9e2e",
+     "Temporal Isolation"
+    ],
+    [
+     2,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ],
+    [
+     1,
+     "2b34b361-7b0e-4464-874c-ceb501bc5ecc",
+     "Careful Consideration"
+    ],
+    [
+     2,
+     "ba5fa5ca-f72d-49dd-9f86-e6e1292f5bf0",
+     "Detritivore"
+    ],
+    [
+     1,
+     "1feeb881-ebe6-4afb-ba31-3d116d8ab7a1",
+     "Dismal Failure"
+    ],
+    [
+     2,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     2,
+     "8ab4d31e-7187-4ba1-97cb-1a0a11ab28bf",
+     "Magus of the Tabernacle"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     1,
+     "2903bd66-6948-445b-a18a-12e2ce1a86c3",
+     "Pull from Eternity"
+    ],
+    [
+     1,
+     "dafd319e-1d4a-4e08-9167-a82ad8670f6f",
+     "Teferi's Moat"
+    ],
+    [
+     2,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Masahiko Morita",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     1,
+     "a3da7d5b-2c2b-45fe-b9c5-413b8c8fc0a2",
+     "Academy Ruins"
+    ],
+    [
+     4,
+     "195107ad-879d-4b02-a44a-a3ba70fedf88",
+     "Desert"
+    ],
+    [
+     22,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     2,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     1,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     4,
+     "ae2e6ffd-fb93-4c47-88e7-e84460eefbe5",
+     "Riftwing Cloudskate"
+    ],
+    [
+     3,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     3,
+     "ec577886-fb25-455b-9c3d-5fd610959436",
+     "Vesuvan Shapeshifter"
+    ],
+    [
+     4,
+     "9728dec9-d482-4c7a-8cdc-44d010dc878d",
+     "Ancestral Vision"
+    ],
+    [
+     4,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     4,
+     "1feeb881-ebe6-4afb-ba31-3d116d8ab7a1",
+     "Dismal Failure"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     4,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     1,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     2,
+     "0e7b02fd-f2a3-493c-939b-ff9bca337774",
+     "Brine Elemental"
+    ],
+    [
+     2,
+     "ee042d57-dfca-4639-aa3f-7c7c9336ff57",
+     "Fathom Seer"
+    ],
+    [
+     1,
+     "7f221ad6-7ec4-483d-a6b5-1456c95c1cad",
+     "Psionic Blast"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     1,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     3,
+     "0c2abd2a-ca98-45d2-8dd1-984d2c0c266a",
+     "Trickbind"
+    ],
+    [
+     1,
+     "ec577886-fb25-455b-9c3d-5fd610959436",
+     "Vesuvan Shapeshifter"
+    ],
+    [
+     2,
+     "0aae277e-e58e-4115-b5fd-0459451e17ec",
+     "Willbender"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Masashi Oiso",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     11,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     2,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     2,
+     "c9048d35-aff7-45ae-ae97-db89397b3e74",
+     "Avalanche Riders"
+    ],
+    [
+     3,
+     "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
+     "Bogardan Hellkite"
+    ],
+    [
+     4,
+     "271bfde0-6a6f-4bc8-ac0e-d2eff6784463",
+     "Spectral Force"
+    ],
+    [
+     4,
+     "3a21a6ae-b2f2-4f0c-acfd-5f3e8d63fd2f",
+     "Wall of Roots"
+    ],
+    [
+     3,
+     "ee243f81-f51c-4d9a-a396-f7cef84b46c1",
+     "Call of the Herd"
+    ],
+    [
+     4,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     3,
+     "92d6af2f-728e-4e41-87cb-5c90878a2f2f",
+     "Disintegrate"
+    ],
+    [
+     4,
+     "7eff84f1-f772-497a-b350-bbc93d0230f7",
+     "Harmonize"
+    ],
+    [
+     4,
+     "53fb8118-f332-407b-add8-1b329e420226",
+     "Mwonvuli Acid-Moss"
+    ],
+    [
+     2,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     4,
+     "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
+     "Search for Tomorrow"
+    ],
+    [
+     2,
+     "c9048d35-aff7-45ae-ae97-db89397b3e74",
+     "Avalanche Riders"
+    ],
+    [
+     2,
+     "ba5fa5ca-f72d-49dd-9f86-e6e1292f5bf0",
+     "Detritivore"
+    ],
+    [
+     2,
+     "406b4b1d-756b-4062-897d-3693832086a0",
+     "Greater Gargadon"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     3,
+     "f2b4f37b-270b-4746-83b3-51ff88ee3491",
+     "Sulfurous Blast"
+    ],
+    [
+     4,
+     "917652c7-ac12-4cd7-ab2d-f2260a620d02",
+     "Utopia Vow"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Matthias Kunzler",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "0c828f10-4775-492f-9224-1e2814ad2cad",
+     "Gemstone Mine"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     4,
+     "c9048d35-aff7-45ae-ae97-db89397b3e74",
+     "Avalanche Riders"
+    ],
+    [
+     1,
+     "c065a7c0-272b-4b7e-a41c-7164352cd189",
+     "Jedit Ojanen of Efrava"
+    ],
+    [
+     3,
+     "61d94fe7-b559-4bd4-94a7-f4ed4c853b4b",
+     "Radha, Heir to Keld"
+    ],
+    [
+     4,
+     "d1961110-575b-4a1b-9cee-db0e1f0fdbc1",
+     "Scryb Ranger"
+    ],
+    [
+     4,
+     "271bfde0-6a6f-4bc8-ac0e-d2eff6784463",
+     "Spectral Force"
+    ],
+    [
+     4,
+     "3a21a6ae-b2f2-4f0c-acfd-5f3e8d63fd2f",
+     "Wall of Roots"
+    ],
+    [
+     3,
+     "514fdac0-95f4-4034-b891-283fe0fb6da6",
+     "Boom // Bust"
+    ],
+    [
+     3,
+     "ee243f81-f51c-4d9a-a396-f7cef84b46c1",
+     "Call of the Herd"
+    ],
+    [
+     2,
+     "92d6af2f-728e-4e41-87cb-5c90878a2f2f",
+     "Disintegrate"
+    ],
+    [
+     2,
+     "7eff84f1-f772-497a-b350-bbc93d0230f7",
+     "Harmonize"
+    ],
+    [
+     4,
+     "53fb8118-f332-407b-add8-1b329e420226",
+     "Mwonvuli Acid-Moss"
+    ],
+    [
+     3,
+     "78f50668-36fc-4911-84f7-93667436b0c7",
+     "Stormbind"
+    ],
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     4,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     2,
+     "f14dbb39-c9f9-4f64-b22a-38dba28f5b1e",
+     "Seal of Primordium"
+    ],
+    [
+     3,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Olivier Ruel",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     2,
+     "130a8cf5-1354-4d17-91c8-c073642eb3db",
+     "Dreadship Reef"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "33587cb2-0fd3-4e4c-bc5e-e7299cc9dab5",
+     "Molten Slagheap"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     3,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     2,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     1,
+     "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
+     "Bogardan Hellkite"
+    ],
+    [
+     2,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     2,
+     "2b34b361-7b0e-4464-874c-ceb501bc5ecc",
+     "Careful Consideration"
+    ],
+    [
+     4,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     1,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     2,
+     "92d6af2f-728e-4e41-87cb-5c90878a2f2f",
+     "Disintegrate"
+    ],
+    [
+     1,
+     "1feeb881-ebe6-4afb-ba31-3d116d8ab7a1",
+     "Dismal Failure"
+    ],
+    [
+     1,
+     "b9a0977a-6364-4358-bab1-112898a1b942",
+     "Haunting Hymn"
+    ],
+    [
+     3,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     4,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     3,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     1,
+     "a3475ca6-d88e-4855-a554-1338624d1635",
+     "Sudden Death"
+    ],
+    [
+     1,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ],
+    [
+     3,
+     "fa85c5a2-8e83-4624-a35a-a0bbf17ecbb4",
+     "Think Twice"
+    ],
+    [
+     2,
+     "fdb28fd3-70fb-43c3-b367-9cf0d2c46e06",
+     "Void"
+    ],
+    [
+     2,
+     "ba5fa5ca-f72d-49dd-9f86-e6e1292f5bf0",
+     "Detritivore"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "fa857e9d-dfe4-4348-9c1f-16aa240d69cd",
+     "Extirpate"
+    ],
+    [
+     2,
+     "860add4f-8fe4-4441-b394-f3a48d610b90",
+     "Fortune Thief"
+    ],
+    [
+     2,
+     "66805334-1015-4b41-ba9b-116de94b0744",
+     "Honorable Passage"
+    ],
+    [
+     1,
+     "2903bd66-6948-445b-a18a-12e2ce1a86c3",
+     "Pull from Eternity"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     1,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     1,
+     "84ee0da2-d886-4603-9aaa-bc5326a424d7",
+     "Tendrils of Corruption"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Osamu Fujita",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     4,
+     "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
+     "Bogardan Hellkite"
+    ],
+    [
+     4,
+     "61d94fe7-b559-4bd4-94a7-f4ed4c853b4b",
+     "Radha, Heir to Keld"
+    ],
+    [
+     4,
+     "3a21a6ae-b2f2-4f0c-acfd-5f3e8d63fd2f",
+     "Wall of Roots"
+    ],
+    [
+     4,
+     "ee243f81-f51c-4d9a-a396-f7cef84b46c1",
+     "Call of the Herd"
+    ],
+    [
+     4,
+     "7eff84f1-f772-497a-b350-bbc93d0230f7",
+     "Harmonize"
+    ],
+    [
+     4,
+     "53fb8118-f332-407b-add8-1b329e420226",
+     "Mwonvuli Acid-Moss"
+    ],
+    [
+     4,
+     "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
+     "Search for Tomorrow"
+    ],
+    [
+     4,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     4,
+     "78f50668-36fc-4911-84f7-93667436b0c7",
+     "Stormbind"
+    ],
+    [
+     1,
+     "2b80faaf-92fd-4fa0-a3f6-8bb263e7ff1d",
+     "Akroma, Angel of Fury"
+    ],
+    [
+     4,
+     "860add4f-8fe4-4441-b394-f3a48d610b90",
+     "Fortune Thief"
+    ],
+    [
+     2,
+     "f14dbb39-c9f9-4f64-b22a-38dba28f5b1e",
+     "Seal of Primordium"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     4,
+     "917652c7-ac12-4cd7-ab2d-f2260a620d02",
+     "Utopia Vow"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Paulo Carvalho",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "6f18ea44-3efa-4a45-abc6-86a0627e40f2",
+     "Fungal Reaches"
+    ],
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     2,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     2,
+     "2b80faaf-92fd-4fa0-a3f6-8bb263e7ff1d",
+     "Akroma, Angel of Fury"
+    ],
+    [
+     4,
+     "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
+     "Bogardan Hellkite"
+    ],
+    [
+     3,
+     "61d94fe7-b559-4bd4-94a7-f4ed4c853b4b",
+     "Radha, Heir to Keld"
+    ],
+    [
+     3,
+     "d1961110-575b-4a1b-9cee-db0e1f0fdbc1",
+     "Scryb Ranger"
+    ],
+    [
+     4,
+     "271bfde0-6a6f-4bc8-ac0e-d2eff6784463",
+     "Spectral Force"
+    ],
+    [
+     4,
+     "3a21a6ae-b2f2-4f0c-acfd-5f3e8d63fd2f",
+     "Wall of Roots"
+    ],
+    [
+     3,
+     "7eff84f1-f772-497a-b350-bbc93d0230f7",
+     "Harmonize"
+    ],
+    [
+     4,
+     "04cf02dc-f053-414e-87d8-1537f25bcbf4",
+     "Lotus Bloom"
+    ],
+    [
+     4,
+     "53fb8118-f332-407b-add8-1b329e420226",
+     "Mwonvuli Acid-Moss"
+    ],
+    [
+     4,
+     "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
+     "Search for Tomorrow"
+    ],
+    [
+     3,
+     "78f50668-36fc-4911-84f7-93667436b0c7",
+     "Stormbind"
+    ],
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     3,
+     "860add4f-8fe4-4441-b394-f3a48d610b90",
+     "Fortune Thief"
+    ],
+    [
+     2,
+     "3e39224c-72ce-4ecc-aa17-12c071ea1f3e",
+     "Krosan Grip"
+    ],
+    [
+     4,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Phil Cape",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     4,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     2,
+     "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
+     "Bogardan Hellkite"
+    ],
+    [
+     3,
+     "61d94fe7-b559-4bd4-94a7-f4ed4c853b4b",
+     "Radha, Heir to Keld"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     4,
+     "3a21a6ae-b2f2-4f0c-acfd-5f3e8d63fd2f",
+     "Wall of Roots"
+    ],
+    [
+     4,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     2,
+     "92d6af2f-728e-4e41-87cb-5c90878a2f2f",
+     "Disintegrate"
+    ],
+    [
+     4,
+     "7eff84f1-f772-497a-b350-bbc93d0230f7",
+     "Harmonize"
+    ],
+    [
+     4,
+     "53fb8118-f332-407b-add8-1b329e420226",
+     "Mwonvuli Acid-Moss"
+    ],
+    [
+     4,
+     "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
+     "Search for Tomorrow"
+    ],
+    [
+     3,
+     "78f50668-36fc-4911-84f7-93667436b0c7",
+     "Stormbind"
+    ],
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     4,
+     "c9048d35-aff7-45ae-ae97-db89397b3e74",
+     "Avalanche Riders"
+    ],
+    [
+     3,
+     "3e39224c-72ce-4ecc-aa17-12c071ea1f3e",
+     "Krosan Grip"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     2,
+     "8d4d6806-cb01-49e3-91cc-fb0e7f7a8684",
+     "Thornscape Battlemage"
+    ],
+    [
+     2,
+     "b80d2841-03b0-42d3-ac9b-51e793b1dc24",
+     "Word of Seizing"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Pierre Canali",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     4,
+     "6f18ea44-3efa-4a45-abc6-86a0627e40f2",
+     "Fungal Reaches"
+    ],
+    [
+     19,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "67fba605-9cfa-499c-83e0-4fbd023bcfa0",
+     "Blood Knight"
+    ],
+    [
+     4,
+     "406b4b1d-756b-4062-897d-3693832086a0",
+     "Greater Gargadon"
+    ],
+    [
+     3,
+     "cbbad3da-695e-4527-9678-0942f3751287",
+     "Jaya Ballard, Task Mage"
+    ],
+    [
+     3,
+     "e05b850f-24cd-42b9-bc4f-0f05f9aea679",
+     "Keldon Marauders"
+    ],
+    [
+     3,
+     "992df446-75a1-4174-9fde-9a912d332172",
+     "Magus of the Scroll"
+    ],
+    [
+     3,
+     "7b8f4879-578e-40e4-863a-41d0c32c6bdd",
+     "Mogg War Marshal"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     1,
+     "e7436973-9ac8-45b2-9d79-769bfacef4b9",
+     "Thick-Skinned Goblin"
+    ],
+    [
+     2,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     3,
+     "92d6af2f-728e-4e41-87cb-5c90878a2f2f",
+     "Disintegrate"
+    ],
+    [
+     1,
+     "332ccaac-e3f2-4c49-824b-ebbef8a81447",
+     "Fatal Frenzy"
+    ],
+    [
+     4,
+     "2b8afa9f-4236-4c02-a8d5-3c145caecfd6",
+     "Rift Bolt"
+    ],
+    [
+     2,
+     "b80d2841-03b0-42d3-ac9b-51e793b1dc24",
+     "Word of Seizing"
+    ],
+    [
+     1,
+     "92d6af2f-728e-4e41-87cb-5c90878a2f2f",
+     "Disintegrate"
+    ],
+    [
+     1,
+     "332ccaac-e3f2-4c49-824b-ebbef8a81447",
+     "Fatal Frenzy"
+    ],
+    [
+     1,
+     "79638767-fbc7-451a-b29f-d93f2ac6f102",
+     "Kher Keep"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     3,
+     "3e8d1051-1739-4a10-9cef-78f7333b4979",
+     "Stingscourger"
+    ],
+    [
+     1,
+     "7b139231-dcd2-4b03-bcf2-fcb040617b69",
+     "Sudden Shock"
+    ],
+    [
+     2,
+     "e7436973-9ac8-45b2-9d79-769bfacef4b9",
+     "Thick-Skinned Goblin"
+    ],
+    [
+     3,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ],
+    [
+     1,
+     "b80d2841-03b0-42d3-ac9b-51e793b1dc24",
+     "Word of Seizing"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Raphael Levy",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     2,
+     "6f18ea44-3efa-4a45-abc6-86a0627e40f2",
+     "Fungal Reaches"
+    ],
+    [
+     1,
+     "33587cb2-0fd3-4e4c-bc5e-e7299cc9dab5",
+     "Molten Slagheap"
+    ],
+    [
+     21,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "67fba605-9cfa-499c-83e0-4fbd023bcfa0",
+     "Blood Knight"
+    ],
+    [
+     4,
+     "e05b850f-24cd-42b9-bc4f-0f05f9aea679",
+     "Keldon Marauders"
+    ],
+    [
+     4,
+     "992df446-75a1-4174-9fde-9a912d332172",
+     "Magus of the Scroll"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     2,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ],
+    [
+     4,
+     "11cd0c42-4148-4d82-9172-b1a1967fe319",
+     "Browbeat"
+    ],
+    [
+     4,
+     "92d6af2f-728e-4e41-87cb-5c90878a2f2f",
+     "Disintegrate"
+    ],
+    [
+     4,
+     "f07bd49d-8e71-4d56-be2a-638514011318",
+     "Fiery Temper"
+    ],
+    [
+     4,
+     "2b8afa9f-4236-4c02-a8d5-3c145caecfd6",
+     "Rift Bolt"
+    ],
+    [
+     2,
+     "7b139231-dcd2-4b03-bcf2-fcb040617b69",
+     "Sudden Shock"
+    ],
+    [
+     3,
+     "c9048d35-aff7-45ae-ae97-db89397b3e74",
+     "Avalanche Riders"
+    ],
+    [
+     1,
+     "cabcc2b7-0cdb-4ec2-b6a3-47644335abff",
+     "Eron the Relentless"
+    ],
+    [
+     3,
+     "406b4b1d-756b-4062-897d-3693832086a0",
+     "Greater Gargadon"
+    ],
+    [
+     4,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     2,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ],
+    [
+     2,
+     "b80d2841-03b0-42d3-ac9b-51e793b1dc24",
+     "Word of Seizing"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Ryuichi Arita",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     4,
+     "130a8cf5-1354-4d17-91c8-c073642eb3db",
+     "Dreadship Reef"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     5,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     2,
+     "0e7b02fd-f2a3-493c-939b-ff9bca337774",
+     "Brine Elemental"
+    ],
+    [
+     2,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     4,
+     "3a6f886b-2043-47e9-9c0f-f7913a6fa67d",
+     "Shadowmage Infiltrator"
+    ],
+    [
+     2,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     4,
+     "ec577886-fb25-455b-9c3d-5fd610959436",
+     "Vesuvan Shapeshifter"
+    ],
+    [
+     4,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     4,
+     "2b34b361-7b0e-4464-874c-ceb501bc5ecc",
+     "Careful Consideration"
+    ],
+    [
+     4,
+     "d57a8f0b-7989-4db5-8756-6f2690097252",
+     "Damnation"
+    ],
+    [
+     2,
+     "65afedc9-9446-4417-8576-807279061342",
+     "Phyrexian Totem"
+    ],
+    [
+     4,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     2,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     2,
+     "6c9d3ad0-1ede-41de-a1b4-15de9c728216",
+     "Strangling Soot"
+    ],
+    [
+     2,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     2,
+     "0e7b02fd-f2a3-493c-939b-ff9bca337774",
+     "Brine Elemental"
+    ],
+    [
+     1,
+     "1feeb881-ebe6-4afb-ba31-3d116d8ab7a1",
+     "Dismal Failure"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     1,
+     "6c9d3ad0-1ede-41de-a1b4-15de9c728216",
+     "Strangling Soot"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     2,
+     "0aae277e-e58e-4115-b5fd-0459451e17ec",
+     "Willbender"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Sebastian Thaler",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     11,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "33587cb2-0fd3-4e4c-bc5e-e7299cc9dab5",
+     "Molten Slagheap"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     1,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     3,
+     "c9048d35-aff7-45ae-ae97-db89397b3e74",
+     "Avalanche Riders"
+    ],
+    [
+     4,
+     "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
+     "Bogardan Hellkite"
+    ],
+    [
+     3,
+     "271bfde0-6a6f-4bc8-ac0e-d2eff6784463",
+     "Spectral Force"
+    ],
+    [
+     4,
+     "3a21a6ae-b2f2-4f0c-acfd-5f3e8d63fd2f",
+     "Wall of Roots"
+    ],
+    [
+     3,
+     "92d6af2f-728e-4e41-87cb-5c90878a2f2f",
+     "Disintegrate"
+    ],
+    [
+     4,
+     "7eff84f1-f772-497a-b350-bbc93d0230f7",
+     "Harmonize"
+    ],
+    [
+     4,
+     "53fb8118-f332-407b-add8-1b329e420226",
+     "Mwonvuli Acid-Moss"
+    ],
+    [
+     2,
+     "e3056f28-868b-401a-a528-7528d639bdeb",
+     "Prismatic Lens"
+    ],
+    [
+     4,
+     "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
+     "Search for Tomorrow"
+    ],
+    [
+     1,
+     "6c9d3ad0-1ede-41de-a1b4-15de9c728216",
+     "Strangling Soot"
+    ],
+    [
+     3,
+     "fdb28fd3-70fb-43c3-b367-9cf0d2c46e06",
+     "Void"
+    ],
+    [
+     1,
+     "5d19c68d-6eb8-4b34-9f31-c26931e59670",
+     "Weatherseed Totem"
+    ],
+    [
+     4,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     1,
+     "306593b0-6ea8-476f-a3f2-e17876c1bab4",
+     "Ancient Grudge"
+    ],
+    [
+     4,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     2,
+     "5b147eab-39dd-4c2a-8f59-d778037788aa",
+     "Spike Feeder"
+    ],
+    [
+     1,
+     "6c9d3ad0-1ede-41de-a1b4-15de9c728216",
+     "Strangling Soot"
+    ],
+    [
+     1,
+     "fdb28fd3-70fb-43c3-b367-9cf0d2c46e06",
+     "Void"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Shohei Yamamoto",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     4,
+     "2bc3d5b2-076f-4e01-87be-28d7eb70a2db",
+     "Dormant Sliver"
+    ],
+    [
+     1,
+     "b5a3c09d-e822-4e26-b569-7f5830a39e6a",
+     "Firewake Sliver"
+    ],
+    [
+     3,
+     "b1af4207-e546-4bde-950b-3234dfffe278",
+     "Frenetic Sliver"
+    ],
+    [
+     4,
+     "2c09ca09-8e62-4fe3-9b3d-61573dd2ffbc",
+     "Gemhide Sliver"
+    ],
+    [
+     1,
+     "92f5f80c-de1a-44e8-93f1-e405241c1e82",
+     "Might Sliver"
+    ],
+    [
+     1,
+     "ea79d4ee-c7b5-4687-9e33-22f98e46e8ec",
+     "Psionic Sliver"
+    ],
+    [
+     1,
+     "80e4e857-3f7e-4344-bf41-64d3b32f328f",
+     "Reflex Sliver"
+    ],
+    [
+     4,
+     "31ec6a73-f742-4dc6-809d-28d3c461c2a0",
+     "Telekinetic Sliver"
+    ],
+    [
+     1,
+     "e958f7bf-3011-4175-b467-ca225a9b7ad2",
+     "Triskelavus"
+    ],
+    [
+     4,
+     "ec577886-fb25-455b-9c3d-5fd610959436",
+     "Vesuvan Shapeshifter"
+    ],
+    [
+     4,
+     "3a21a6ae-b2f2-4f0c-acfd-5f3e8d63fd2f",
+     "Wall of Roots"
+    ],
+    [
+     4,
+     "5f73fd4e-0d24-4daa-8d82-73c0cf7f801d",
+     "Evolution Charm"
+    ],
+    [
+     4,
+     "4fdde84f-4103-4209-a296-60d1bf94af65",
+     "Wild Pair"
+    ],
+    [
+     3,
+     "92f5f80c-de1a-44e8-93f1-e405241c1e82",
+     "Might Sliver"
+    ],
+    [
+     4,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     4,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     4,
+     "78f50668-36fc-4911-84f7-93667436b0c7",
+     "Stormbind"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Stuart Shinkins",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "79638767-fbc7-451a-b29f-d93f2ac6f102",
+     "Kher Keep"
+    ],
+    [
+     14,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     4,
+     "67fba605-9cfa-499c-83e0-4fbd023bcfa0",
+     "Blood Knight"
+    ],
+    [
+     3,
+     "406b4b1d-756b-4062-897d-3693832086a0",
+     "Greater Gargadon"
+    ],
+    [
+     3,
+     "cbbad3da-695e-4527-9678-0942f3751287",
+     "Jaya Ballard, Task Mage"
+    ],
+    [
+     4,
+     "e05b850f-24cd-42b9-bc4f-0f05f9aea679",
+     "Keldon Marauders"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     4,
+     "ec577886-fb25-455b-9c3d-5fd610959436",
+     "Vesuvan Shapeshifter"
+    ],
+    [
+     4,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     4,
+     "f07bd49d-8e71-4d56-be2a-638514011318",
+     "Fiery Temper"
+    ],
+    [
+     4,
+     "7f221ad6-7ec4-483d-a6b5-1456c95c1cad",
+     "Psionic Blast"
+    ],
+    [
+     2,
+     "b80d2841-03b0-42d3-ac9b-51e793b1dc24",
+     "Word of Seizing"
+    ],
+    [
+     1,
+     "9880ba09-d5b8-4675-bfb4-2161d86d2d41",
+     "Brute Force"
+    ],
+    [
+     2,
+     "705a1985-ed39-4a4b-812e-a677170b596e",
+     "Dragon Whelp"
+    ],
+    [
+     1,
+     "332ccaac-e3f2-4c49-824b-ebbef8a81447",
+     "Fatal Frenzy"
+    ],
+    [
+     1,
+     "406b4b1d-756b-4062-897d-3693832086a0",
+     "Greater Gargadon"
+    ],
+    [
+     1,
+     "81d72511-88b4-45ec-a5a9-e722caf55577",
+     "Mystical Teachings"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     2,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     3,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ],
+    [
+     1,
+     "0aae277e-e58e-4115-b5fd-0459451e17ec",
+     "Willbender"
+    ],
+    [
+     1,
+     "b80d2841-03b0-42d3-ac9b-51e793b1dc24",
+     "Word of Seizing"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Tomoharu Saito",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     15,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     4,
+     "67fba605-9cfa-499c-83e0-4fbd023bcfa0",
+     "Blood Knight"
+    ],
+    [
+     4,
+     "992df446-75a1-4174-9fde-9a912d332172",
+     "Magus of the Scroll"
+    ],
+    [
+     4,
+     "7b8f4879-578e-40e4-863a-41d0c32c6bdd",
+     "Mogg War Marshal"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     4,
+     "8e25e4f5-5676-480f-a52b-43ebb6f31537",
+     "Timbermare"
+    ],
+    [
+     3,
+     "fcdeb83f-531c-4087-9254-7f19eb065f00",
+     "Assault // Battery"
+    ],
+    [
+     4,
+     "f07bd49d-8e71-4d56-be2a-638514011318",
+     "Fiery Temper"
+    ],
+    [
+     4,
+     "2b8afa9f-4236-4c02-a8d5-3c145caecfd6",
+     "Rift Bolt"
+    ],
+    [
+     4,
+     "78f50668-36fc-4911-84f7-93667436b0c7",
+     "Stormbind"
+    ],
+    [
+     4,
+     "11cd0c42-4148-4d82-9172-b1a1967fe319",
+     "Browbeat"
+    ],
+    [
+     4,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     3,
+     "917652c7-ac12-4cd7-ab2d-f2260a620d02",
+     "Utopia Vow"
+    ],
+    [
+     4,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Tsubasa Tomii",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "0c828f10-4775-492f-9224-1e2814ad2cad",
+     "Gemstone Mine"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "f70e72e1-9abe-485b-9fea-e8b35352f5b3",
+     "Pendelhaven"
+    ],
+    [
+     3,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     2,
+     "2b80faaf-92fd-4fa0-a3f6-8bb263e7ff1d",
+     "Akroma, Angel of Fury"
+    ],
+    [
+     2,
+     "cbbad3da-695e-4527-9678-0942f3751287",
+     "Jaya Ballard, Task Mage"
+    ],
+    [
+     3,
+     "61d94fe7-b559-4bd4-94a7-f4ed4c853b4b",
+     "Radha, Heir to Keld"
+    ],
+    [
+     4,
+     "d1961110-575b-4a1b-9cee-db0e1f0fdbc1",
+     "Scryb Ranger"
+    ],
+    [
+     4,
+     "271bfde0-6a6f-4bc8-ac0e-d2eff6784463",
+     "Spectral Force"
+    ],
+    [
+     3,
+     "dd840d84-bc4a-4420-b8ac-99093a5aa253",
+     "Sporesower Thallid"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     4,
+     "3a21a6ae-b2f2-4f0c-acfd-5f3e8d63fd2f",
+     "Wall of Roots"
+    ],
+    [
+     2,
+     "514fdac0-95f4-4034-b891-283fe0fb6da6",
+     "Boom // Bust"
+    ],
+    [
+     4,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     3,
+     "7eff84f1-f772-497a-b350-bbc93d0230f7",
+     "Harmonize"
+    ],
+    [
+     1,
+     "35f09a11-1d9b-4dfd-9695-b809c871f10d",
+     "Stonewood Invocation"
+    ],
+    [
+     1,
+     "78f50668-36fc-4911-84f7-93667436b0c7",
+     "Stormbind"
+    ],
+    [
+     2,
+     "97e7778f-971c-4425-8f6d-f4ff3fae000f",
+     "Aether Web"
+    ],
+    [
+     4,
+     "ee243f81-f51c-4d9a-a396-f7cef84b46c1",
+     "Call of the Herd"
+    ],
+    [
+     2,
+     "c065a7c0-272b-4b7e-a41c-7164352cd189",
+     "Jedit Ojanen of Efrava"
+    ],
+    [
+     2,
+     "3e39224c-72ce-4ecc-aa17-12c071ea1f3e",
+     "Krosan Grip"
+    ],
+    [
+     1,
+     "35f09a11-1d9b-4dfd-9695-b809c871f10d",
+     "Stonewood Invocation"
+    ],
+    [
+     1,
+     "78f50668-36fc-4911-84f7-93667436b0c7",
+     "Stormbind"
+    ],
+    [
+     3,
+     "8fb44b03-017f-4cf3-a79b-8f6cc33570ca",
+     "Wildfire Emissary"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Tsuyoshi Fujita",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     1,
+     "a3da7d5b-2c2b-45fe-b9c5-413b8c8fc0a2",
+     "Academy Ruins"
+    ],
+    [
+     4,
+     "195107ad-879d-4b02-a44a-a3ba70fedf88",
+     "Desert"
+    ],
+    [
+     22,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "5a620d20-f14e-43d0-8e57-c2a197e2ec51",
+     "Urza's Factory"
+    ],
+    [
+     2,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     1,
+     "8ce7f05c-6352-49e8-95b3-8ab87106b75e",
+     "Draining Whelk"
+    ],
+    [
+     4,
+     "ae2e6ffd-fb93-4c47-88e7-e84460eefbe5",
+     "Riftwing Cloudskate"
+    ],
+    [
+     3,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     3,
+     "ec577886-fb25-455b-9c3d-5fd610959436",
+     "Vesuvan Shapeshifter"
+    ],
+    [
+     4,
+     "9728dec9-d482-4c7a-8cdc-44d010dc878d",
+     "Ancestral Vision"
+    ],
+    [
+     4,
+     "7d00fb28-ea6c-49a9-b4af-ffb38860a9a7",
+     "Cancel"
+    ],
+    [
+     4,
+     "1feeb881-ebe6-4afb-ba31-3d116d8ab7a1",
+     "Dismal Failure"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     4,
+     "e88de17c-086d-4e2a-b5b2-2f9f57ca7c0f",
+     "Snapback"
+    ],
+    [
+     1,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     2,
+     "0e7b02fd-f2a3-493c-939b-ff9bca337774",
+     "Brine Elemental"
+    ],
+    [
+     2,
+     "ee042d57-dfca-4639-aa3f-7c7c9336ff57",
+     "Fathom Seer"
+    ],
+    [
+     1,
+     "7f221ad6-7ec4-483d-a6b5-1456c95c1cad",
+     "Psionic Blast"
+    ],
+    [
+     2,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     1,
+     "2b6cbd55-5adc-4a34-ac45-8531705a7ee1",
+     "Teferi, Mage of Zhalfir"
+    ],
+    [
+     3,
+     "0c2abd2a-ca98-45d2-8dd1-984d2c0c266a",
+     "Trickbind"
+    ],
+    [
+     1,
+     "ec577886-fb25-455b-9c3d-5fd610959436",
+     "Vesuvan Shapeshifter"
+    ],
+    [
+     2,
+     "0aae277e-e58e-4115-b5fd-0459451e17ec",
+     "Willbender"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  },
+  {
+   "player": "Zack Hall",
+   "place": null,
+   "points": null,
+   "archetype": null,
+   "format": "Block Constructed",
+   "main": [
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "1bd3e453-aa21-4ee6-95c2-d6d920ee8e7a",
+     "Terramorphic Expanse"
+    ],
+    [
+     3,
+     "a1399cb8-f22a-487e-b539-2db47b09a790",
+     "Aeon Chronicler"
+    ],
+    [
+     2,
+     "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
+     "Bogardan Hellkite"
+    ],
+    [
+     3,
+     "61d94fe7-b559-4bd4-94a7-f4ed4c853b4b",
+     "Radha, Heir to Keld"
+    ],
+    [
+     3,
+     "271bfde0-6a6f-4bc8-ac0e-d2eff6784463",
+     "Spectral Force"
+    ],
+    [
+     4,
+     "60e6a140-c7fb-4fbe-bd74-6bbb925080e7",
+     "Sulfur Elemental"
+    ],
+    [
+     2,
+     "ec577886-fb25-455b-9c3d-5fd610959436",
+     "Vesuvan Shapeshifter"
+    ],
+    [
+     4,
+     "3a21a6ae-b2f2-4f0c-acfd-5f3e8d63fd2f",
+     "Wall of Roots"
+    ],
+    [
+     4,
+     "86790a10-c564-44b7-a177-1e66ab9afe77",
+     "Dead // Gone"
+    ],
+    [
+     2,
+     "92d6af2f-728e-4e41-87cb-5c90878a2f2f",
+     "Disintegrate"
+    ],
+    [
+     4,
+     "7eff84f1-f772-497a-b350-bbc93d0230f7",
+     "Harmonize"
+    ],
+    [
+     4,
+     "9cdc9f99-c6fa-40cd-90b0-e47d43a8cc3c",
+     "Search for Tomorrow"
+    ],
+    [
+     3,
+     "78f50668-36fc-4911-84f7-93667436b0c7",
+     "Stormbind"
+    ],
+    [
+     4,
+     "860add4f-8fe4-4441-b394-f3a48d610b90",
+     "Fortune Thief"
+    ],
+    [
+     4,
+     "53fb8118-f332-407b-add8-1b329e420226",
+     "Mwonvuli Acid-Moss"
+    ],
+    [
+     4,
+     "5fa4607a-6731-4599-80f3-19d6097b4b28",
+     "Serrated Arrows"
+    ],
+    [
+     3,
+     "35f09a11-1d9b-4dfd-9695-b809c871f10d",
+     "Stonewood Invocation"
+    ]
+   ],
+   "side": [],
+   "source_url": "https://web.archive.org/web/20130507082535/http://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/ptyok07/t50decks",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "maindeck-only"
+  }
+ ],
+ "unresolved": [
+  "Unknown Cards"
+ ],
+ "fuzzy": {}
+}

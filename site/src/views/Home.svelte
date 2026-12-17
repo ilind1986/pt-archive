@@ -21,10 +21,23 @@
     .map(([oid, ds]) => ({ oid, n: ds.filter((x) => !x.side && x.d.lim === (mode === 'limited')).length }))
     .filter((c) => c.n && !ix.cards[c.oid].t.startsWith('Basic'))
     .sort((a, b) => b.n - a.n).slice(0, 8));
+  // one person however their name is spelled across events: the player page id when there is one, else the name
+  // folded to plain lowercase letters ("Gaëtan Bossy" = "Gaetan Bossy"; team rows "A; B; C" count each member)
+  const fold = (n) => n.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z]+/g, ' ').trim();
+  function day2Players(rows) {
+    const seen = new Set();
+    for (const r of rows) {
+      if (r.pid) seen.add('#' + r.pid);
+      else for (const n of String(r.p || '').split(/;|\s&\s/)) if (fold(n)) seen.add(fold(n));
+    }
+    return seen.size;
+  }
   const figures = $derived([
     [covered.length, 'events with decklists', `of ${played.length} played since 1996`],
     [scopedDecks(ix).length, 'decklists', isDay2() ? 'played by Day 2 players, each linked to its source' : 'played by Top 8 finishers, each linked to its source'],
-    [ix.players.length, 'Top 8 players', ''],
+    isDay2()
+      ? [day2Players(scopedDecks(ix)), 'Day 2 players', 'with at least one published list']
+      : [ix.players.length, 'Top 8 players', ''],
     [new Set(scopedDecks(ix).flatMap((d) => [...d.c, ...d.s])).size, 'different cards played', ''],
   ]);
 </script>

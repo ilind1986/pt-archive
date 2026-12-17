@@ -1,0 +1,130 @@
+{
+ "_doc": "Day 2 decklist pages on Wizards' old coverage site (read from the Internet Archive) by event. covers: which players' lists the pages hold, shown on the site. pairings: a magic.gg event slug whose round pairings give the Day 2 cut (else every list on the pages is kept). Collected by scripts/fetch_day2_wizards.py.",
+ "2020-players-tour-online-1-series-2": {
+  "pages": [
+   "https://magic.wizards.com/en/events/coverage/players-tour-online-1-decklists-1",
+   "https://magic.wizards.com/en/events/coverage/players-tour-online-1-decklists-2",
+   "https://magic.wizards.com/en/events/coverage/players-tour-online-1-decklists-3",
+   "https://magic.wizards.com/en/events/coverage/players-tour-online-1-decklists-4"
+  ],
+  "format": "Standard",
+  "covers": "every registered list",
+  "pairings": "players-tour-online-1"
+ },
+ "2020-players-tour-online-2-series-2": {
+  "pages": [
+   "https://magic.wizards.com/en/events/coverage/players-tour-online-2-decklists-1"
+  ],
+  "format": "Standard",
+  "covers": "the first of four alphabetical pages (the other three were taken down before the Internet Archive kept them)",
+  "pairings": "players-tour-online-2"
+ },
+ "2020-players-tour-online-3-series-2": {
+  "pages": [
+   "https://magic.wizards.com/en/events/coverage/players-tour-online-3-decklists-1"
+  ],
+  "format": "Standard",
+  "covers": "the first of three alphabetical pages (the other two were taken down before the Internet Archive kept them)",
+  "pairings": "players-tour-online-3"
+ },
+ "2019-mythic-championship-i": {
+  "pages": [
+   "https://magic.wizards.com/en/events/coverage/2019MC1/7-30-and-24-26-match-point-decklists-2019-02-24",
+   "https://magic.wizards.com/en/events/coverage/2019MC1/21-23-match-point-decklists-2019-02-24",
+   "https://magic.wizards.com/en/events/coverage/2019MC1/18-20-match-point-decklists-2019-02-24"
+  ],
+  "format": "Standard",
+  "covers": "players who finished with 18 or more match points"
+ },
+ "2019-mythic-championship-ii": {
+  "pages": [
+   "https://magic.wizards.com/en/events/coverage/2019MC2/18-20-modern-match-point-decklists-2019-04-28",
+   "https://magic.wizards.com/en/events/coverage/2019MC2/21-23-modern-match-point-decklists-2019-04-28",
+   "https://magic.wizards.com/en/events/coverage/2019MC2/24-27-modern-match-point-decklists-2019-04-28"
+  ],
+  "format": "Modern",
+  "covers": "players with 18 or more match points in the Modern rounds"
+ },
+ "2019-mythic-championship-iii": {
+  "pages": [
+   "https://magic.wizards.com/en/events/coverage/2019MC3/all-mythic-championship-iii-standard-decklists"
+  ],
+  "format": "Standard",
+  "covers": "every registered list"
+ },
+ "2019-mythic-championship-v": {
+  "pages": [
+   "https://magic.wizards.com/en/events/coverage/2019MC5/all-mythic-championship-v-standard-decklists"
+  ],
+  "format": "Standard",
+  "covers": "every registered list"
+ },
+ "2019-mythic-championship-vi": {
+  "pages": [
+   "https://magic.wizards.com/en/events/coverage/2019MC6/mythic-championship-vi-decklists-a-d",
+   "https://magic.wizards.com/en/events/coverage/2019MC6/mythic-championship-vi-decklists-e-k",
+   "https://magic.wizards.com/en/events/coverage/2019MC6/mythic-championship-vi-decklists-l-o",
+   "https://magic.wizards.com/en/events/coverage/2019MC6/mythic-championship-vi-decklists-p-so",
+   "https://magic.wizards.com/en/events/coverage/2019MC6/mythic-championship-vi-decklists-sp-z"
+  ],
+  "format": "Standard",
+  "covers": "every registered list",
+  "pairings": "mythic-championship-vi"
+ },
+ "2022-neon-dynasty-championship": {
+  "pages": [
+   "https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-2",
+   "https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-3",
+   "https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-4",
+   "https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-2",
+   "https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-3",
+   "https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-4"
+  ],
+  "format_by_url": {
+   "alchemy": "Alchemy",
+   "historic": "Historic"
+  },
+  "covers": "every registered list",
+  "pairings": "neon-dynasty-championship"
+ },
+ "2019-mythic-championship-iv": {
+  "pages": [
+   "https://magic.wizards.com/en/events/coverage/2019MC4/18-20-modern-match-point-decklists-2019-07-28",
+   "https://magic.wizards.com/en/events/coverage/2019MC4/21-23-modern-match-point-decklists-2019-07-28",
+   "https://magic.wizards.com/en/events/coverage/2019MC4/24-27-modern-match-point-decklists-2019-07-28"
+  ],
+  "format": "Modern",
+  "covers": "players with 18 or more match points in the Modern rounds"
+ },
+ "2020-players-tour-europe-series-1": {
+  "pages": [
+   "https://magic.wizards.com/en/events/coverage/players-tour-brussels-2020-top-decklists-1",
+   "https://magic.wizards.com/en/events/coverage/players-tour-brussels-2020-top-decklists-2",
+   "https://magic.wizards.com/en/events/coverage/players-tour-brussels-2020-top-decklists-3"
+  ],
+  "format": "Pioneer",
+  "covers": "the top Pioneer records, from 18 match points (six wins and a draw in the ten Pioneer rounds)"
+ },
+ "2020-players-tour-asia-pacific-series-1": {
+  "pages": [
+   "https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-1",
+   "https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-2",
+   "https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-3"
+  ],
+  "format": "Pioneer",
+  "covers": "the top Pioneer records, from 15 match points"
+ },
+ "2020-players-tour-americas-series-1": {
+  "pages": [
+   "https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-1",
+   "https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-2",
+   "https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-3",
+   "https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-4",
+   "https://magic.wizards.com/en/events/coverage/players-tour-phoenix-2020-decklists-5"
+  ],
+  "format": "Pioneer",
+  "covers": "the whole field A-Z; the archived copies of these pages stop after the first 13 or so decks each, so most lists are lost"
+ }
+}

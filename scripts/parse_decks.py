@@ -49,7 +49,8 @@ def _rows(tbl):
     for r in re.split(r"\n\|-[^\n]*", tbl)[1:]:
         r = re.sub(r"\n\|\}\s*$", "", r).strip()
         cells = re.split(r"\n[!|]\s?|\|\||!!", "\n" + r)
-        cells = [re.sub(r'^\s*(?:align|style|rowspan|colspan)\s*=\s*"?[^|"]*"?\s*\|', "", c).strip().lstrip("|").strip()
+        attr = r'^\s*(?:align|style|rowspan|colspan)\s*=\s*"?[^|"]*"?\s*\|'
+        cells = [re.sub(attr, "", re.sub(attr, "", c).strip().lstrip("|").strip()).strip()
                  for c in cells if c.strip() != ""]
         if len(cells) < 2:
             continue
@@ -70,7 +71,8 @@ def _rows(tbl):
         for i, h in enumerate(hdrs[: len(cells)]):
             if ("player" in h or "team" in h) and "player" not in rec and "#" not in cells[i]:
                 rec["player"] = re.sub(r"\s*<br\s*/?>\s*", "; ", strip_links(cells[i]))
-            elif ("deck" in h or "archetype" in h) and "archetype" not in rec and not re.match(r"^[|$\d]", cells[i]):
+            elif ("deck" in h or "archetype" in h) and "archetype" not in rec and not re.match(r"^[|$\d]", cells[i]) \
+                    and not re.match(r"(?i)^(align|style)\s*=|^\$", strip_links(cells[i])):
                 rec["archetype"] = strip_links(cells[i])
         if "player" in rec:
             rows.append(rec)

@@ -1,0 +1,6099 @@
+{
+ "event_id": "2020-players-tour-asia-pacific-series-1",
+ "coverage": {
+  "source": "Wizards coverage (archived)",
+  "event_page": "https://web.archive.org/web/20200527192153/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-1",
+  "articles": [
+   "https://web.archive.org/web/20200527192153/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-1",
+   "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-2",
+   "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-3"
+  ],
+  "standings": null,
+  "published": 40,
+  "cut_round": null,
+  "cut_known": false,
+  "day2_players": null,
+  "rule": "the top Pioneer records, from 15 match points",
+  "covers": "the top Pioneer records, from 15 match points",
+  "partial": false
+ },
+ "decks": [
+  {
+   "player": "Akira Asahara",
+   "place": null,
+   "points": null,
+   "archetype": "Dimir Inverter",
+   "format": "Pioneer",
+   "main": [
+    [
+     3,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     1,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     4,
+     "941350ba-30e2-4549-865f-ca1bd7626782",
+     "Inverter of Truth"
+    ],
+    [
+     4,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "3a42558c-7432-4c05-9599-95343eb09be1",
+     "Censor"
+    ],
+    [
+     4,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     3,
+     "afb278f1-0e21-4f6d-96bb-c34aa3ef96b0",
+     "Tyrant's Scorn"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     1,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "32b03b48-06da-4a74-a7ac-e5ae39a4f428",
+     "Fetid Pools"
+    ],
+    [
+     2,
+     "33b9b3bd-33ca-46f3-b8bb-a978bc3d1085",
+     "Temple of Deceit"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     1,
+     "c75e55f2-fd6c-4816-9d96-21eeb8369aff",
+     "The Scarab God"
+    ],
+    [
+     1,
+     "be2a4bc4-8af6-48c5-9421-32d26272e71a",
+     "Arguel's Blood Fast // Temple of Aclazotz"
+    ],
+    [
+     1,
+     "cdaab6b0-1a2d-4809-8e6b-56013acd8f78",
+     "Cast Down"
+    ],
+    [
+     1,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
+     "Ultimate Price"
+    ],
+    [
+     2,
+     "b6f52260-9ad5-4024-acf9-d77f3c08c872",
+     "Ashiok, Nightmare Weaver"
+    ],
+    [
+     1,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     1,
+     "5f089ac6-9e92-4ec2-bf46-a0b08d1e2979",
+     "Thought Distortion"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-2",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Alexander Hayne",
+   "place": null,
+   "points": null,
+   "archetype": "Dimir Inverter",
+   "format": "Pioneer",
+   "main": [
+    [
+     3,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     4,
+     "941350ba-30e2-4549-865f-ca1bd7626782",
+     "Inverter of Truth"
+    ],
+    [
+     4,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     3,
+     "3a42558c-7432-4c05-9599-95343eb09be1",
+     "Censor"
+    ],
+    [
+     3,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     1,
+     "0f264e5b-264e-4e97-9a8d-8ae1d6a286ce",
+     "Drown in the Loch"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     1,
+     "afb278f1-0e21-4f6d-96bb-c34aa3ef96b0",
+     "Tyrant's Scorn"
+    ],
+    [
+     4,
+     "41960d32-ddb5-42be-94b2-3a2e77ca148d",
+     "Omen of the Sea"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "d473b507-8c33-4118-bc10-b0a268776074",
+     "Choked Estuary"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "32b03b48-06da-4a74-a7ac-e5ae39a4f428",
+     "Fetid Pools"
+    ],
+    [
+     1,
+     "c17d799f-adc9-4c41-87cf-b243b5ea3be1",
+     "Ipnu Rivulet"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "0f264e5b-264e-4e97-9a8d-8ae1d6a286ce",
+     "Drown in the Loch"
+    ],
+    [
+     2,
+     "0b55eac6-a745-4bf4-8926-5ce83bc38d7d",
+     "Treasure Map // Treasure Cove"
+    ],
+    [
+     2,
+     "494c819d-7d73-432b-8c96-4cb9dcd31094",
+     "Grasp of Darkness"
+    ],
+    [
+     1,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     1,
+     "63488c95-c249-40d8-a579-3ca311ed57ca",
+     "Coax from the Blind Eternities"
+    ],
+    [
+     1,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "ef1a83f2-6707-41a2-b5ed-861c8e45ae07",
+     "Languish"
+    ],
+    [
+     1,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-2",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Atsushi Nakamura",
+   "place": null,
+   "points": null,
+   "archetype": "Mono-Black Aggro",
+   "format": "Pioneer",
+   "main": [
+    [
+     4,
+     "cad09970-14c8-4d80-82fe-6c855efb0191",
+     "Bloodsoaked Champion"
+    ],
+    [
+     2,
+     "88154d64-221f-4742-bccb-b1b61a2e8bf0",
+     "Dread Wanderer"
+    ],
+    [
+     2,
+     "76ae3779-c821-4cd3-8d0f-8c42d1206ce4",
+     "Gutterbones"
+    ],
+    [
+     4,
+     "3b4eaa50-dff6-4825-97da-42b2f5554218",
+     "Knight of the Ebon Legion"
+    ],
+    [
+     4,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     3,
+     "b8619990-9dc2-4fcc-bc7e-457b77cd2a8e",
+     "Rankle, Master of Pranks"
+    ],
+    [
+     2,
+     "6a290adf-7b75-451e-bb79-9c13e10b38aa",
+     "Spawn of Mayhem"
+    ],
+    [
+     4,
+     "d309e1e9-26e6-4a10-a3f4-352c7ba3f2ff",
+     "Scrapheap Scrounger"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     1,
+     "cdaab6b0-1a2d-4809-8e6b-56013acd8f78",
+     "Cast Down"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     1,
+     "494c819d-7d73-432b-8c96-4cb9dcd31094",
+     "Grasp of Darkness"
+    ],
+    [
+     1,
+     "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
+     "Ultimate Price"
+    ],
+    [
+     14,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     4,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     2,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     2,
+     "7b3e74ad-0179-480b-871c-9e3bc30a43ff",
+     "Aethersphere Harvester"
+    ],
+    [
+     3,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     2,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     3,
+     "0dbd6e47-a8b4-4268-ba44-8924cd4963a6",
+     "Drill Bit"
+    ],
+    [
+     3,
+     "28956db0-985c-402d-abae-1075c68b97e7",
+     "Self-Inflicted Wound"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-3",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Christian Calcano",
+   "place": null,
+   "points": null,
+   "archetype": "Dimir Inverter",
+   "format": "Pioneer",
+   "main": [
+    [
+     3,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     4,
+     "941350ba-30e2-4549-865f-ca1bd7626782",
+     "Inverter of Truth"
+    ],
+    [
+     4,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     3,
+     "3a42558c-7432-4c05-9599-95343eb09be1",
+     "Censor"
+    ],
+    [
+     3,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     1,
+     "0f264e5b-264e-4e97-9a8d-8ae1d6a286ce",
+     "Drown in the Loch"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     1,
+     "afb278f1-0e21-4f6d-96bb-c34aa3ef96b0",
+     "Tyrant's Scorn"
+    ],
+    [
+     4,
+     "41960d32-ddb5-42be-94b2-3a2e77ca148d",
+     "Omen of the Sea"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "d473b507-8c33-4118-bc10-b0a268776074",
+     "Choked Estuary"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "32b03b48-06da-4a74-a7ac-e5ae39a4f428",
+     "Fetid Pools"
+    ],
+    [
+     1,
+     "c17d799f-adc9-4c41-87cf-b243b5ea3be1",
+     "Ipnu Rivulet"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "0f264e5b-264e-4e97-9a8d-8ae1d6a286ce",
+     "Drown in the Loch"
+    ],
+    [
+     2,
+     "0b55eac6-a745-4bf4-8926-5ce83bc38d7d",
+     "Treasure Map // Treasure Cove"
+    ],
+    [
+     2,
+     "494c819d-7d73-432b-8c96-4cb9dcd31094",
+     "Grasp of Darkness"
+    ],
+    [
+     1,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     1,
+     "63488c95-c249-40d8-a579-3ca311ed57ca",
+     "Coax from the Blind Eternities"
+    ],
+    [
+     1,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "ef1a83f2-6707-41a2-b5ed-861c8e45ae07",
+     "Languish"
+    ],
+    [
+     1,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-2",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Damon Meredith",
+   "place": null,
+   "points": null,
+   "archetype": "White-Blue Spirits",
+   "format": "Pioneer",
+   "main": [
+    [
+     3,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     3,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "1803850e-9499-4bf7-a4d9-6bf655cbe87d",
+     "Mausoleum Wanderer"
+    ],
+    [
+     4,
+     "ee2ca311-7639-436d-8ecb-d2aad075f25f",
+     "Rattlechains"
+    ],
+    [
+     4,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     4,
+     "a8fdbcdf-479d-4582-9ad5-9fbd4c740c29",
+     "Spectral Sailor"
+    ],
+    [
+     4,
+     "135135f2-1643-40db-91f2-bb7b956d212c",
+     "Spell Queller"
+    ],
+    [
+     4,
+     "9c5f4d02-eedb-4c6c-9f13-1b7a45382483",
+     "Supreme Phantom"
+    ],
+    [
+     4,
+     "22a23706-a5fe-46f3-b845-6f58d558c723",
+     "Curious Obsession"
+    ],
+    [
+     2,
+     "09071f5f-c9cb-43a9-b41d-faf6caf3beff",
+     "Staggering Insight"
+    ],
+    [
+     11,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "458d2b12-f578-4392-98d3-c3bc83f316c4",
+     "Port Town"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "c40bc9f6-2b72-4ae1-b912-50075af59628",
+     "Remorseful Cleric"
+    ],
+    [
+     2,
+     "c8909015-ea49-47cb-8d37-653904f965bb",
+     "Seal Away"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "c1fafe93-8fd2-44c1-a4a0-5c9ecee550cc",
+     "Ojutai's Command"
+    ],
+    [
+     1,
+     "2a2ea189-b663-4f4a-bb23-ff7a4af25f71",
+     "Settle the Wreckage"
+    ],
+    [
+     2,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192153/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Dmitriy Butakov",
+   "place": null,
+   "points": null,
+   "archetype": "Mono-Black Vampires",
+   "format": "Pioneer",
+   "main": [
+    [
+     4,
+     "fee680c6-afe2-4321-9d8a-8f81a612a53b",
+     "Sorin, Imperious Bloodlord"
+    ],
+    [
+     4,
+     "5f7f0a38-fb7e-4ee8-a712-9aa911f17dae",
+     "Champion of Dusk"
+    ],
+    [
+     4,
+     "ea2dce18-195e-4681-a687-f9819edaf9fc",
+     "Dusk Legion Zealot"
+    ],
+    [
+     4,
+     "0c6a6587-2b3f-40d1-a5f2-06128da0d52e",
+     "Gifted Aetherborn"
+    ],
+    [
+     2,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     4,
+     "3b4eaa50-dff6-4825-97da-42b2f5554218",
+     "Knight of the Ebon Legion"
+    ],
+    [
+     3,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     2,
+     "494c819d-7d73-432b-8c96-4cb9dcd31094",
+     "Grasp of Darkness"
+    ],
+    [
+     14,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     4,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     1,
+     "84dc18f0-8225-4b40-a165-b10321e41769",
+     "Nykthos, Shrine to Nyx"
+    ],
+    [
+     2,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     1,
+     "494c819d-7d73-432b-8c96-4cb9dcd31094",
+     "Grasp of Darkness"
+    ],
+    [
+     2,
+     "b4cd7e4e-4b63-41a1-bfad-2840a96f84bb",
+     "Blightbeetle"
+    ],
+    [
+     2,
+     "b8619990-9dc2-4fcc-bc7e-457b77cd2a8e",
+     "Rankle, Master of Pranks"
+    ],
+    [
+     1,
+     "746dc1d8-f245-47be-abd5-50ca6ac0d1af",
+     "Drag to the Underworld"
+    ],
+    [
+     2,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     2,
+     "0dbd6e47-a8b4-4268-ba44-8924cd4963a6",
+     "Drill Bit"
+    ],
+    [
+     1,
+     "ed5d6aba-0b8d-48b3-a84c-618f45fb67b1",
+     "Epic Downfall"
+    ],
+    [
+     3,
+     "532f3f03-37af-46b6-bafb-031e9a3df056",
+     "Lost Legacy"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-3",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Eiji Takahashi",
+   "place": null,
+   "points": null,
+   "archetype": "Izzet Ensoul",
+   "format": "Pioneer",
+   "main": [
+    [
+     1,
+     "060209fa-4b7d-4e08-bf8b-8759bba5641b",
+     "Karn, Scion of Urza"
+    ],
+    [
+     2,
+     "da3e7d3d-2ca0-40c3-9602-fca37c92f507",
+     "Emry, Lurker of the Loch"
+    ],
+    [
+     4,
+     "6e51a0b2-e07f-4c9d-b055-dd1dcd2e29d4",
+     "Skilled Animator"
+    ],
+    [
+     2,
+     "a88f3881-4f43-4473-965f-f5c24ae5752f",
+     "Bomat Courier"
+    ],
+    [
+     3,
+     "10b8d4c7-7553-4d76-b643-d98b80701e13",
+     "Gingerbrute"
+    ],
+    [
+     2,
+     "dde55256-5259-44e7-a267-fca45a7f0d04",
+     "Hangarback Walker"
+    ],
+    [
+     1,
+     "1a20e805-c80b-4710-917b-706d29ec395e",
+     "Hope of Ghirapur"
+    ],
+    [
+     4,
+     "78124cd1-2658-43f3-a339-0755d84154d2",
+     "Stonecoil Serpent"
+    ],
+    [
+     2,
+     "2f990b54-fbf3-4949-85bb-9ba39710e72a",
+     "Dive Down"
+    ],
+    [
+     4,
+     "d3c623f3-c7c9-47c0-8096-6dee3267baff",
+     "Shrapnel Blast"
+    ],
+    [
+     2,
+     "3adc3af3-5086-4d61-b38c-c1dddeaeebe6",
+     "Stubborn Denial"
+    ],
+    [
+     1,
+     "7b3e74ad-0179-480b-871c-9e3bc30a43ff",
+     "Aethersphere Harvester"
+    ],
+    [
+     4,
+     "093b1d8d-c836-4e9b-855b-4020361aa6ac",
+     "Ghostfire Blade"
+    ],
+    [
+     1,
+     "8b27326f-e7b8-4a4d-b589-df459246d19a",
+     "Shadowspear"
+    ],
+    [
+     4,
+     "02628058-c9d8-4265-afd1-3fb697ec89f7",
+     "Ensoul Artifact"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     4,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     4,
+     "55a519b4-61cb-448a-875b-4d6dbe00580f",
+     "Spire of Industry"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     3,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "8dc067bf-f78f-4ac4-b6e7-b305c42cf0bc",
+     "Darksteel Citadel"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "2f990b54-fbf3-4949-85bb-9ba39710e72a",
+     "Dive Down"
+    ],
+    [
+     1,
+     "060209fa-4b7d-4e08-bf8b-8759bba5641b",
+     "Karn, Scion of Urza"
+    ],
+    [
+     1,
+     "fd50d76c-7654-47b9-a5b6-d075874e4357",
+     "Damping Sphere"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "fe16f1ab-58b4-4452-abe4-cbd9addd348f",
+     "Magma Spray"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-2",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Hayato Takano",
+   "place": null,
+   "points": null,
+   "archetype": "Dimir Inverter",
+   "format": "Pioneer",
+   "main": [
+    [
+     2,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     1,
+     "315772f2-abd2-4681-b8c8-1db4b0ccbbcd",
+     "Gurmag Angler"
+    ],
+    [
+     4,
+     "941350ba-30e2-4549-865f-ca1bd7626782",
+     "Inverter of Truth"
+    ],
+    [
+     2,
+     "837e3fde-241f-4826-ad04-f146fdcf2278",
+     "Tasigur, the Golden Fang"
+    ],
+    [
+     3,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     3,
+     "02b5acf3-47cb-4d39-9307-e02656f1879b",
+     "Strategic Planning"
+    ],
+    [
+     1,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     3,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     3,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     2,
+     "3adc3af3-5086-4d61-b38c-c1dddeaeebe6",
+     "Stubborn Denial"
+    ],
+    [
+     1,
+     "afb278f1-0e21-4f6d-96bb-c34aa3ef96b0",
+     "Tyrant's Scorn"
+    ],
+    [
+     1,
+     "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
+     "Ultimate Price"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "33b9b3bd-33ca-46f3-b8bb-a978bc3d1085",
+     "Temple of Deceit"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "e078585e-7058-4746-a884-3c9a14630a1b",
+     "Erebos's Intervention"
+    ],
+    [
+     1,
+     "93723b12-db34-4047-885e-8606415b1553",
+     "Ashiok, Dream Render"
+    ],
+    [
+     1,
+     "b6f52260-9ad5-4024-acf9-d77f3c08c872",
+     "Ashiok, Nightmare Weaver"
+    ],
+    [
+     1,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     1,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "67ee7c8b-afcc-4f09-a184-3db01f2ab175",
+     "Enter the God-Eternals"
+    ],
+    [
+     1,
+     "ef1a83f2-6707-41a2-b5ed-861c8e45ae07",
+     "Languish"
+    ],
+    [
+     2,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-3",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Hideki Yakushi",
+   "place": null,
+   "points": null,
+   "archetype": "Dimir Inverter",
+   "format": "Pioneer",
+   "main": [
+    [
+     3,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     4,
+     "941350ba-30e2-4549-865f-ca1bd7626782",
+     "Inverter of Truth"
+    ],
+    [
+     4,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     2,
+     "b13b40f1-1b1f-40e8-989b-ef24dc05007a",
+     "Despise"
+    ],
+    [
+     2,
+     "8f1c1bd6-8420-4de2-81f4-5faa419da301",
+     "Discovery // Dispersal"
+    ],
+    [
+     1,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     3,
+     "0f264e5b-264e-4e97-9a8d-8ae1d6a286ce",
+     "Drown in the Loch"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     2,
+     "d473b507-8c33-4118-bc10-b0a268776074",
+     "Choked Estuary"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "32b03b48-06da-4a74-a7ac-e5ae39a4f428",
+     "Fetid Pools"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "b6f52260-9ad5-4024-acf9-d77f3c08c872",
+     "Ashiok, Nightmare Weaver"
+    ],
+    [
+     1,
+     "c010d833-1873-4132-b4ff-8d78b3d7c2d7",
+     "Bontu's Last Reckoning"
+    ],
+    [
+     2,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     1,
+     "fd50d76c-7654-47b9-a5b6-d075874e4357",
+     "Damping Sphere"
+    ],
+    [
+     1,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     4,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-2",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Hiroki Takeda",
+   "place": null,
+   "points": null,
+   "archetype": "Aura Hexproof",
+   "format": "Pioneer",
+   "main": [
+    [
+     4,
+     "91c380f6-2c41-48b7-9f07-104e8659e397",
+     "Adanto Vanguard"
+    ],
+    [
+     4,
+     "39daa265-8d02-4449-9c45-ae8ec2b13e5b",
+     "Bassara Tower Archer"
+    ],
+    [
+     4,
+     "385c1208-bfea-44e2-b236-4f38bc90db9f",
+     "Gladecover Scout"
+    ],
+    [
+     2,
+     "a5d3af88-2ca6-4e3d-8b6e-67482136a5c9",
+     "Witchstalker"
+    ],
+    [
+     4,
+     "a4d751e0-41c1-4e90-853d-512f385acd81",
+     "All That Glitters"
+    ],
+    [
+     2,
+     "b9176173-c4a1-45ae-8f34-bd6b31c141fe",
+     "Cartouche of Solidarity"
+    ],
+    [
+     4,
+     "dbba75f5-2404-4bd5-982b-f6c4effa5316",
+     "Ethereal Armor"
+    ],
+    [
+     2,
+     "dcb6d317-5c55-4973-8e3d-2e98211dc30e",
+     "Gift of Orzhova"
+    ],
+    [
+     4,
+     "f62f3f4e-d506-43a9-91d8-bbc86e0a9167",
+     "Gryff's Boon"
+    ],
+    [
+     2,
+     "3f4e300a-ec5c-42f3-a97b-d58e62abe22b",
+     "Season of Growth"
+    ],
+    [
+     4,
+     "0a7d6489-b239-4ce8-aea3-7b5d0e436f70",
+     "Sentinel's Eyes"
+    ],
+    [
+     4,
+     "0e969a27-1609-4ab4-b0db-46b1af8066a9",
+     "Unflinching Courage"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "56f1a16a-9f41-41fb-b580-c200bca27cd6",
+     "Fortified Village"
+    ],
+    [
+     4,
+     "402ec768-76fb-474e-ae74-babc90d833c4",
+     "Sunpetal Grove"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "c4212ba4-8c43-40ca-aa36-b3b535659fa8",
+     "Knight of Autumn"
+    ],
+    [
+     2,
+     "fd50d76c-7654-47b9-a5b6-d075874e4357",
+     "Damping Sphere"
+    ],
+    [
+     1,
+     "ae0701c1-7a99-46fe-bcb1-ea33ad2a0fc9",
+     "Mastery of the Unseen"
+    ],
+    [
+     2,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     3,
+     "4a58954a-1d20-48b8-847c-3615de67e122",
+     "Warbriar Blessing"
+    ],
+    [
+     3,
+     "551ac58e-3a27-4ee3-ac91-16873562c0bc",
+     "Sheltering Light"
+    ],
+    [
+     2,
+     "a9bbaad7-c016-4908-a6a7-2c26112a6bf6",
+     "Gideon of the Trials"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192153/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "James Wilks",
+   "place": null,
+   "points": null,
+   "archetype": "Dimir Inverter",
+   "format": "Pioneer",
+   "main": [
+    [
+     3,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     1,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     4,
+     "941350ba-30e2-4549-865f-ca1bd7626782",
+     "Inverter of Truth"
+    ],
+    [
+     4,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     3,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "3a42558c-7432-4c05-9599-95343eb09be1",
+     "Censor"
+    ],
+    [
+     4,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     1,
+     "0f264e5b-264e-4e97-9a8d-8ae1d6a286ce",
+     "Drown in the Loch"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     3,
+     "32b03b48-06da-4a74-a7ac-e5ae39a4f428",
+     "Fetid Pools"
+    ],
+    [
+     1,
+     "33b9b3bd-33ca-46f3-b8bb-a978bc3d1085",
+     "Temple of Deceit"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     1,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     1,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     1,
+     "cdaab6b0-1a2d-4809-8e6b-56013acd8f78",
+     "Cast Down"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     1,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     2,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     1,
+     "29e9cf1c-a6bd-4bee-9000-ac1b4e19d6b0",
+     "Ritual of Soot"
+    ],
+    [
+     2,
+     "1206b672-e075-45ba-97d4-7c3012be062d",
+     "Unmoored Ego"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-2",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jose Gabriel Hilario",
+   "place": null,
+   "points": null,
+   "archetype": "Izzet Ensoul",
+   "format": "Pioneer",
+   "main": [
+    [
+     2,
+     "da3e7d3d-2ca0-40c3-9602-fca37c92f507",
+     "Emry, Lurker of the Loch"
+    ],
+    [
+     4,
+     "6e51a0b2-e07f-4c9d-b055-dd1dcd2e29d4",
+     "Skilled Animator"
+    ],
+    [
+     4,
+     "a88f3881-4f43-4473-965f-f5c24ae5752f",
+     "Bomat Courier"
+    ],
+    [
+     4,
+     "10b8d4c7-7553-4d76-b643-d98b80701e13",
+     "Gingerbrute"
+    ],
+    [
+     2,
+     "1a20e805-c80b-4710-917b-706d29ec395e",
+     "Hope of Ghirapur"
+    ],
+    [
+     4,
+     "78124cd1-2658-43f3-a339-0755d84154d2",
+     "Stonecoil Serpent"
+    ],
+    [
+     2,
+     "c4920e95-a6fc-4373-a0d6-244f51851364",
+     "Metallic Rebuke"
+    ],
+    [
+     3,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     4,
+     "d3c623f3-c7c9-47c0-8096-6dee3267baff",
+     "Shrapnel Blast"
+    ],
+    [
+     1,
+     "7b3e74ad-0179-480b-871c-9e3bc30a43ff",
+     "Aethersphere Harvester"
+    ],
+    [
+     4,
+     "093b1d8d-c836-4e9b-855b-4020361aa6ac",
+     "Ghostfire Blade"
+    ],
+    [
+     4,
+     "02628058-c9d8-4265-afd1-3fb697ec89f7",
+     "Ensoul Artifact"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     4,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     3,
+     "55a519b4-61cb-448a-875b-4d6dbe00580f",
+     "Spire of Industry"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     2,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "8dc067bf-f78f-4ac4-b6e7-b305c42cf0bc",
+     "Darksteel Citadel"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "7b3e74ad-0179-480b-871c-9e3bc30a43ff",
+     "Aethersphere Harvester"
+    ],
+    [
+     1,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     2,
+     "dde55256-5259-44e7-a267-fca45a7f0d04",
+     "Hangarback Walker"
+    ],
+    [
+     1,
+     "8b27326f-e7b8-4a4d-b589-df459246d19a",
+     "Shadowspear"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "2f990b54-fbf3-4949-85bb-9ba39710e72a",
+     "Dive Down"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "060209fa-4b7d-4e08-bf8b-8759bba5641b",
+     "Karn, Scion of Urza"
+    ],
+    [
+     1,
+     "48ddba1e-2ad7-463f-9307-d2379a800e51",
+     "Mizzium Mortars"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192153/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "KENICHIRO OMORI",
+   "place": null,
+   "points": null,
+   "archetype": "Niv to Light",
+   "format": "Pioneer",
+   "main": [
+    [
+     1,
+     "d492eb9a-1f3b-4bf2-9a5d-0f4a4433f33f",
+     "Nahiri, the Harbinger"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     3,
+     "10764b35-5c6c-4161-8579-1124d5963a0e",
+     "Niv-Mizzet Reborn"
+    ],
+    [
+     3,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     2,
+     "e1087ce2-e3c2-4ab1-bd08-1dc9ab70f12f",
+     "Siege Rhino"
+    ],
+    [
+     4,
+     "13d4c46b-c2d6-44cc-a252-4a991d471854",
+     "Sylvan Caryatid"
+    ],
+    [
+     3,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     4,
+     "67183256-23cc-4af5-991e-d7148e942c63",
+     "Bring to Light"
+    ],
+    [
+     1,
+     "98a5bf1a-1088-4339-9a9b-6ee5e4956cf1",
+     "Cut // Ribbons"
+    ],
+    [
+     1,
+     "d685799f-cc1a-40d6-9df6-d05b8b1f5b13",
+     "Dreadbore"
+    ],
+    [
+     1,
+     "0230de18-8d15-4cfa-9d42-7ccddd9f9570",
+     "Supreme Verdict"
+    ],
+    [
+     2,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ],
+    [
+     1,
+     "1206b672-e075-45ba-97d4-7c3012be062d",
+     "Unmoored Ego"
+    ],
+    [
+     2,
+     "1c747fe2-289e-492a-a846-aa77707e2dc3",
+     "Abrupt Decay"
+    ],
+    [
+     1,
+     "cba94732-1f1f-4ffd-9aba-45db990043fa",
+     "Utter End"
+    ],
+    [
+     1,
+     "8b3febb9-0597-46af-b005-982f1a31c83e",
+     "Oath of Kaya"
+    ],
+    [
+     1,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     2,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     1,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "e4cf6c2f-0f1e-4980-9ef9-e4eabcae42a9",
+     "Frontier Bivouac"
+    ],
+    [
+     1,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "d0ee5bdc-2b69-4b73-9a20-ffcc18783b29",
+     "Mana Confluence"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "834b8f71-9a45-42ae-9e99-e749fa6fb45e",
+     "Mystic Monastery"
+    ],
+    [
+     1,
+     "f9e7e855-1e3b-42d3-91b0-64ba8b5b8982",
+     "Opulent Palace"
+    ],
+    [
+     1,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "544dbabd-cbfc-40da-a5ba-2fea9cddb453",
+     "Sandsteppe Citadel"
+    ],
+    [
+     1,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     2,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "326adf88-3f6d-4bc2-aafa-dd55c6c95784",
+     "Blood Baron of Vizkopa"
+    ],
+    [
+     1,
+     "c9bbebbd-9f2d-499c-adb1-8d3170c3fd0d",
+     "Deafening Clarion"
+    ],
+    [
+     1,
+     "661b2159-4040-4a44-b182-46085416ebd9",
+     "Dream Trawler"
+    ],
+    [
+     3,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "52d1d575-3e7f-4df1-8c89-aee0cac03aca",
+     "Rakdos's Return"
+    ],
+    [
+     1,
+     "c38c7899-b774-489b-9eb7-084522635a3f",
+     "Slaughter Games"
+    ],
+    [
+     3,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192153/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Keita Niwa",
+   "place": null,
+   "points": null,
+   "archetype": "Mono-Black Aggro",
+   "format": "Pioneer",
+   "main": [
+    [
+     4,
+     "cad09970-14c8-4d80-82fe-6c855efb0191",
+     "Bloodsoaked Champion"
+    ],
+    [
+     4,
+     "76ae3779-c821-4cd3-8d0f-8c42d1206ce4",
+     "Gutterbones"
+    ],
+    [
+     4,
+     "3b4eaa50-dff6-4825-97da-42b2f5554218",
+     "Knight of the Ebon Legion"
+    ],
+    [
+     4,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     3,
+     "b8619990-9dc2-4fcc-bc7e-457b77cd2a8e",
+     "Rankle, Master of Pranks"
+    ],
+    [
+     2,
+     "6a290adf-7b75-451e-bb79-9c13e10b38aa",
+     "Spawn of Mayhem"
+    ],
+    [
+     4,
+     "d309e1e9-26e6-4a10-a3f4-352c7ba3f2ff",
+     "Scrapheap Scrounger"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     2,
+     "494c819d-7d73-432b-8c96-4cb9dcd31094",
+     "Grasp of Darkness"
+    ],
+    [
+     1,
+     "8b27326f-e7b8-4a4d-b589-df459246d19a",
+     "Shadowspear"
+    ],
+    [
+     14,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     4,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     2,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     2,
+     "7b3e74ad-0179-480b-871c-9e3bc30a43ff",
+     "Aethersphere Harvester"
+    ],
+    [
+     3,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     2,
+     "cdaab6b0-1a2d-4809-8e6b-56013acd8f78",
+     "Cast Down"
+    ],
+    [
+     3,
+     "0dbd6e47-a8b4-4268-ba44-8924cd4963a6",
+     "Drill Bit"
+    ],
+    [
+     3,
+     "28956db0-985c-402d-abae-1075c68b97e7",
+     "Self-Inflicted Wound"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-2",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Kelvin Chew",
+   "place": null,
+   "points": null,
+   "archetype": "Mono-White Devotion",
+   "format": "Pioneer",
+   "main": [
+    [
+     1,
+     "faf296b0-59e5-4ec9-9912-e5e21c0ce9f5",
+     "Elspeth, Sun's Nemesis"
+    ],
+    [
+     3,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     2,
+     "f7fa6ac0-70db-4586-b881-5a19db644dfb",
+     "Anafenza, Kin-Tree Spirit"
+    ],
+    [
+     3,
+     "7d0efc64-151f-45b4-8c0b-c32609f9d862",
+     "Knight of the White Orchid"
+    ],
+    [
+     4,
+     "caa02547-66e3-4e27-a2d3-5e94f3e7a069",
+     "Thraben Inspector"
+    ],
+    [
+     1,
+     "9895a33f-9bbd-4440-8c1a-0d401431b77f",
+     "Tomik, Distinguished Advokist"
+    ],
+    [
+     4,
+     "4bd38337-fb79-4809-848a-308c682825d1",
+     "Arcanist's Owl"
+    ],
+    [
+     4,
+     "4b515bb0-f275-4400-8032-3173b799ab40",
+     "Walking Ballista"
+    ],
+    [
+     2,
+     "9d3c7c96-056f-408e-a834-fa45a430d3d4",
+     "Daxos, Blessed by the Sun"
+    ],
+    [
+     4,
+     "63e596a2-9126-4af6-8782-c38687d664ad",
+     "Heliod, Sun-Crowned"
+    ],
+    [
+     2,
+     "40c88392-2aa7-4e12-86a4-8d680219e670",
+     "Elspeth Conquers Death"
+    ],
+    [
+     4,
+     "6a83768e-672e-4fec-8931-853f5e96d43d",
+     "Stasis Snare"
+    ],
+    [
+     18,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "f8f4fc60-725d-46d8-8e8f-e68e00d20589",
+     "Castle Ardenvale"
+    ],
+    [
+     2,
+     "23d349a0-e441-40b8-b634-13e61440a7c8",
+     "Idyllic Grange"
+    ],
+    [
+     3,
+     "84dc18f0-8225-4b40-a165-b10321e41769",
+     "Nykthos, Shrine to Nyx"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "9895a33f-9bbd-4440-8c1a-0d401431b77f",
+     "Tomik, Distinguished Advokist"
+    ],
+    [
+     1,
+     "faf296b0-59e5-4ec9-9912-e5e21c0ce9f5",
+     "Elspeth, Sun's Nemesis"
+    ],
+    [
+     4,
+     "03c35670-84ac-4825-b395-cefb76ceb89a",
+     "Baffling End"
+    ],
+    [
+     2,
+     "f8b07b1a-f9fb-427d-a5c8-b65a01f7b079",
+     "Quarantine Field"
+    ],
+    [
+     3,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     2,
+     "a9bbaad7-c016-4908-a6a7-2c26112a6bf6",
+     "Gideon of the Trials"
+    ],
+    [
+     2,
+     "6e127e6e-b292-4398-b3fa-8b520a7d26a3",
+     "Glare of Heresy"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192153/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ken Yukuhiro",
+   "place": null,
+   "points": null,
+   "archetype": "Sram Auras",
+   "format": "Pioneer",
+   "main": [
+    [
+     2,
+     "145a15f9-89a9-4eb7-9924-e768f17e7e68",
+     "Favored Hoplite"
+    ],
+    [
+     4,
+     "7e00b0cd-d212-4604-ba07-da21f4fe00b0",
+     "Sram, Senior Edificer"
+    ],
+    [
+     4,
+     "d371031e-78be-4964-b521-b1eaa22a5480",
+     "Alseid of Life's Bounty"
+    ],
+    [
+     3,
+     "820dab0f-3b6b-437c-ba4b-2311437709c3",
+     "Aphemia, the Cacophony"
+    ],
+    [
+     4,
+     "a3b39590-34b7-4fd0-877f-748e6df30e88",
+     "Hateful Eidolon"
+    ],
+    [
+     4,
+     "d553ae4d-b2a9-47eb-8c2e-ffab8cc31b26",
+     "Karametra's Blessing"
+    ],
+    [
+     4,
+     "a4d751e0-41c1-4e90-853d-512f385acd81",
+     "All That Glitters"
+    ],
+    [
+     4,
+     "b9176173-c4a1-45ae-8f34-bd6b31c141fe",
+     "Cartouche of Solidarity"
+    ],
+    [
+     4,
+     "dbba75f5-2404-4bd5-982b-f6c4effa5316",
+     "Ethereal Armor"
+    ],
+    [
+     3,
+     "f62f3f4e-d506-43a9-91d8-bbc86e0a9167",
+     "Gryff's Boon"
+    ],
+    [
+     4,
+     "0a7d6489-b239-4ce8-aea3-7b5d0e436f70",
+     "Sentinel's Eyes"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "33de01e9-ce5a-42d4-afcb-343cd54a6d80",
+     "Caves of Koilos"
+    ],
+    [
+     4,
+     "2d899466-b1eb-4901-b626-1f2fb09b786d",
+     "Concealed Courtyard"
+    ],
+    [
+     4,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     1,
+     "d0ee5bdc-2b69-4b73-9a20-ffcc18783b29",
+     "Mana Confluence"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "0b49dbdc-4f1d-4895-b263-a48c7b7e6b44",
+     "Apostle of Purifying Light"
+    ],
+    [
+     1,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     2,
+     "03c35670-84ac-4825-b395-cefb76ceb89a",
+     "Baffling End"
+    ],
+    [
+     3,
+     "419b5b4f-cac7-44bf-b1e2-655b5a5d37b1",
+     "Brain Maggot"
+    ],
+    [
+     2,
+     "b1804304-fac1-4b19-a48d-6ade9407972a",
+     "Dead Weight"
+    ],
+    [
+     2,
+     "a9bbaad7-c016-4908-a6a7-2c26112a6bf6",
+     "Gideon of the Trials"
+    ],
+    [
+     2,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-2",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Kensuke Kato",
+   "place": null,
+   "points": null,
+   "archetype": "Izzet Ensoul",
+   "format": "Pioneer",
+   "main": [
+    [
+     2,
+     "da3e7d3d-2ca0-40c3-9602-fca37c92f507",
+     "Emry, Lurker of the Loch"
+    ],
+    [
+     4,
+     "6e51a0b2-e07f-4c9d-b055-dd1dcd2e29d4",
+     "Skilled Animator"
+    ],
+    [
+     4,
+     "a88f3881-4f43-4473-965f-f5c24ae5752f",
+     "Bomat Courier"
+    ],
+    [
+     4,
+     "10b8d4c7-7553-4d76-b643-d98b80701e13",
+     "Gingerbrute"
+    ],
+    [
+     2,
+     "1a20e805-c80b-4710-917b-706d29ec395e",
+     "Hope of Ghirapur"
+    ],
+    [
+     4,
+     "78124cd1-2658-43f3-a339-0755d84154d2",
+     "Stonecoil Serpent"
+    ],
+    [
+     4,
+     "d3c623f3-c7c9-47c0-8096-6dee3267baff",
+     "Shrapnel Blast"
+    ],
+    [
+     2,
+     "3adc3af3-5086-4d61-b38c-c1dddeaeebe6",
+     "Stubborn Denial"
+    ],
+    [
+     3,
+     "f76a0e5b-74c1-4ee8-b502-e8b988086de4",
+     "Wild Slash"
+    ],
+    [
+     4,
+     "093b1d8d-c836-4e9b-855b-4020361aa6ac",
+     "Ghostfire Blade"
+    ],
+    [
+     1,
+     "8b27326f-e7b8-4a4d-b589-df459246d19a",
+     "Shadowspear"
+    ],
+    [
+     4,
+     "02628058-c9d8-4265-afd1-3fb697ec89f7",
+     "Ensoul Artifact"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     4,
+     "0fe16212-66c3-4e45-a641-7391e9b2e304",
+     "Shivan Reef"
+    ],
+    [
+     2,
+     "55a519b4-61cb-448a-875b-4d6dbe00580f",
+     "Spire of Industry"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     3,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "8dc067bf-f78f-4ac4-b6e7-b305c42cf0bc",
+     "Darksteel Citadel"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "8b27326f-e7b8-4a4d-b589-df459246d19a",
+     "Shadowspear"
+    ],
+    [
+     2,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     1,
+     "2c6934b6-67c4-457a-ae8f-59914fd8f256",
+     "Hazoret the Fervent"
+    ],
+    [
+     1,
+     "7b3e74ad-0179-480b-871c-9e3bc30a43ff",
+     "Aethersphere Harvester"
+    ],
+    [
+     2,
+     "dde55256-5259-44e7-a267-fca45a7f0d04",
+     "Hangarback Walker"
+    ],
+    [
+     2,
+     "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
+     "Tormod's Crypt"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "2f990b54-fbf3-4949-85bb-9ba39710e72a",
+     "Dive Down"
+    ],
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-3",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Kenta Harane",
+   "place": null,
+   "points": null,
+   "archetype": "Bant Spirits",
+   "format": "Pioneer",
+   "main": [
+    [
+     2,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "270d14b2-07bc-46bc-918f-658102265ccf",
+     "Empyrean Eagle"
+    ],
+    [
+     4,
+     "1803850e-9499-4bf7-a4d9-6bf655cbe87d",
+     "Mausoleum Wanderer"
+    ],
+    [
+     4,
+     "cf336e4c-a0d3-43aa-ad23-b98effb2b751",
+     "Nebelgast Herald"
+    ],
+    [
+     4,
+     "ee2ca311-7639-436d-8ecb-d2aad075f25f",
+     "Rattlechains"
+    ],
+    [
+     4,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     2,
+     "a8fdbcdf-479d-4582-9ad5-9fbd4c740c29",
+     "Spectral Sailor"
+    ],
+    [
+     4,
+     "135135f2-1643-40db-91f2-bb7b956d212c",
+     "Spell Queller"
+    ],
+    [
+     4,
+     "9c5f4d02-eedb-4c6c-9f13-1b7a45382483",
+     "Supreme Phantom"
+    ],
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "432b37a5-d32a-4b78-91ab-860aa026b7cc",
+     "Archangel Avacyn // Avacyn, the Purifier"
+    ],
+    [
+     4,
+     "0e4150db-ac43-48b4-9791-0d874906acf5",
+     "Deputy of Detention"
+    ],
+    [
+     2,
+     "5e719329-612e-4ad5-ac95-6eb5328738ab",
+     "Permeating Mass"
+    ],
+    [
+     2,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "2a2ea189-b663-4f4a-bb23-ff7a4af25f71",
+     "Settle the Wreckage"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-3",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Lee Shi Tian",
+   "place": null,
+   "points": null,
+   "archetype": "Dimir Inverter",
+   "format": "Pioneer",
+   "main": [
+    [
+     3,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     4,
+     "941350ba-30e2-4549-865f-ca1bd7626782",
+     "Inverter of Truth"
+    ],
+    [
+     4,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     1,
+     "ef1a83f2-6707-41a2-b5ed-861c8e45ae07",
+     "Languish"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     3,
+     "3a42558c-7432-4c05-9599-95343eb09be1",
+     "Censor"
+    ],
+    [
+     2,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     2,
+     "afb278f1-0e21-4f6d-96bb-c34aa3ef96b0",
+     "Tyrant's Scorn"
+    ],
+    [
+     4,
+     "41960d32-ddb5-42be-94b2-3a2e77ca148d",
+     "Omen of the Sea"
+    ],
+    [
+     5,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "d473b507-8c33-4118-bc10-b0a268776074",
+     "Choked Estuary"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     4,
+     "32b03b48-06da-4a74-a7ac-e5ae39a4f428",
+     "Fetid Pools"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     2,
+     "fd50d76c-7654-47b9-a5b6-d075874e4357",
+     "Damping Sphere"
+    ],
+    [
+     2,
+     "0b55eac6-a745-4bf4-8926-5ce83bc38d7d",
+     "Treasure Map // Treasure Cove"
+    ],
+    [
+     1,
+     "0f264e5b-264e-4e97-9a8d-8ae1d6a286ce",
+     "Drown in the Loch"
+    ],
+    [
+     2,
+     "494c819d-7d73-432b-8c96-4cb9dcd31094",
+     "Grasp of Darkness"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     1,
+     "63488c95-c249-40d8-a579-3ca311ed57ca",
+     "Coax from the Blind Eternities"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-3",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Lexter Abella",
+   "place": null,
+   "points": null,
+   "archetype": "Big Red",
+   "format": "Pioneer",
+   "main": [
+    [
+     4,
+     "09be0f69-9c7f-491f-964d-bfbbc2d4251f",
+     "Abbot of Keral Keep"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "0342b085-be20-475a-bc38-59b9cb6012e8",
+     "Goblin Chainwhirler"
+    ],
+    [
+     2,
+     "786baa29-afd4-40f0-95c8-920a972b9175",
+     "Kari Zev, Skyship Raider"
+    ],
+    [
+     4,
+     "dafd2713-d1bc-474b-b390-d2ff20b5375e",
+     "Monastery Swiftspear"
+    ],
+    [
+     4,
+     "009240f3-b7f8-4cbe-a3e9-974da66fb62c",
+     "Soul-Scar Mage"
+    ],
+    [
+     4,
+     "8c3495bf-02e7-4ad9-949d-92eb3d2b662a",
+     "Torbran, Thane of Red Fell"
+    ],
+    [
+     4,
+     "f34b9bc4-7bfe-47fd-ba23-4eeeb46026eb",
+     "Lightning Strike"
+    ],
+    [
+     2,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     4,
+     "f76a0e5b-74c1-4ee8-b502-e8b988086de4",
+     "Wild Slash"
+    ],
+    [
+     17,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "91fbb25b-8521-483f-88b0-77778d25f7fd",
+     "Castle Embereth"
+    ],
+    [
+     1,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     4,
+     "d0d35864-1edc-4af1-9b89-3d7e94908011",
+     "Ramunap Ruins"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "f34be4b8-126d-4b5c-8ebb-23b5e5370012",
+     "Rekindling Phoenix"
+    ],
+    [
+     3,
+     "d4f659ba-c277-47a2-8b95-ce81ddac34fb",
+     "Scab-Clan Berserker"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "a57ad23b-cff3-45e5-98b3-1b20224aaa19",
+     "Chandra's Defeat"
+    ],
+    [
+     2,
+     "3a747893-a514-4689-8486-ecccf654fecb",
+     "Fry"
+    ],
+    [
+     2,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     2,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192153/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Masahito Masuda",
+   "place": null,
+   "points": null,
+   "archetype": "Lotus Breach Combo",
+   "format": "Pioneer",
+   "main": [
+    [
+     1,
+     "d18a0815-59d3-4667-b52b-9acda741215e",
+     "Arboreal Grazer"
+    ],
+    [
+     3,
+     "c0abbed2-d213-47ef-8d6c-4a21efb9a55f",
+     "Fae of Wishes // Granted"
+    ],
+    [
+     1,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     4,
+     "699fc7cf-1ad3-4c32-b3e4-49f9a2da4b26",
+     "Vizier of Tumbling Sands"
+    ],
+    [
+     4,
+     "a50737d7-dd2d-40da-817c-f913f76b5011",
+     "Hidden Strings"
+    ],
+    [
+     4,
+     "55fe5ec3-1c81-4e9d-9e4c-f68ce6d7c2de",
+     "Pore Over the Pages"
+    ],
+    [
+     4,
+     "02b5acf3-47cb-4d39-9307-e02656f1879b",
+     "Strategic Planning"
+    ],
+    [
+     4,
+     "ee24bf27-484d-4e1c-998e-6a74e3d3f6c4",
+     "Sylvan Scrying"
+    ],
+    [
+     3,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     1,
+     "1b73639b-2b07-4e82-b990-ca7721074e43",
+     "Dissenter's Deliverance"
+    ],
+    [
+     3,
+     "474db5db-914e-474d-b0c2-7987d5986dc3",
+     "Chronic Flooding"
+    ],
+    [
+     3,
+     "27e0948b-9916-473b-8d8c-a51bdfbc7457",
+     "Underworld Breach"
+    ],
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "134d5b82-7940-4b33-a922-7f9d1f403e50",
+     "Lotus Field"
+    ],
+    [
+     4,
+     "d0ee5bdc-2b69-4b73-9a20-ffcc18783b29",
+     "Mana Confluence"
+    ],
+    [
+     1,
+     "db8d8643-3d0b-4f20-bf53-f4cd26a0e8df",
+     "Sheltered Thicket"
+    ],
+    [
+     4,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     4,
+     "b01e698b-608a-4fc7-8073-b01d044743ec",
+     "Thespian's Stage"
+    ],
+    [
+     2,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "27e0948b-9916-473b-8d8c-a51bdfbc7457",
+     "Underworld Breach"
+    ],
+    [
+     3,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     1,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     1,
+     "51acd176-e84d-42c2-acb2-cceeb28a9fec",
+     "Blink of an Eye"
+    ],
+    [
+     1,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "f500f4cc-d5ee-4995-b7b5-96a5f63dfb47",
+     "Natural State"
+    ],
+    [
+     1,
+     "0230de18-8d15-4cfa-9d42-7ccddd9f9570",
+     "Supreme Verdict"
+    ],
+    [
+     1,
+     "5f089ac6-9e92-4ec2-bf46-a0b08d1e2979",
+     "Thought Distortion"
+    ],
+    [
+     1,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-2",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Masashiro Kuroda",
+   "place": null,
+   "points": null,
+   "archetype": "Niv to Light",
+   "format": "Pioneer",
+   "main": [
+    [
+     1,
+     "d492eb9a-1f3b-4bf2-9a5d-0f4a4433f33f",
+     "Nahiri, the Harbinger"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     1,
+     "c5c2d209-e3ef-4b0d-85f5-e7402dcf09eb",
+     "Hostage Taker"
+    ],
+    [
+     4,
+     "10764b35-5c6c-4161-8579-1124d5963a0e",
+     "Niv-Mizzet Reborn"
+    ],
+    [
+     4,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     1,
+     "b685757b-521e-4353-a233-97052359723d",
+     "Questing Beast"
+    ],
+    [
+     1,
+     "e1087ce2-e3c2-4ab1-bd08-1dc9ab70f12f",
+     "Siege Rhino"
+    ],
+    [
+     4,
+     "13d4c46b-c2d6-44cc-a252-4a991d471854",
+     "Sylvan Caryatid"
+    ],
+    [
+     3,
+     "ee302659-59ed-4eef-babe-451b9ccf7f14",
+     "Uro, Titan of Nature's Wrath"
+    ],
+    [
+     4,
+     "67183256-23cc-4af5-991e-d7148e942c63",
+     "Bring to Light"
+    ],
+    [
+     1,
+     "98a5bf1a-1088-4339-9a9b-6ee5e4956cf1",
+     "Cut // Ribbons"
+    ],
+    [
+     1,
+     "d685799f-cc1a-40d6-9df6-d05b8b1f5b13",
+     "Dreadbore"
+    ],
+    [
+     1,
+     "0230de18-8d15-4cfa-9d42-7ccddd9f9570",
+     "Supreme Verdict"
+    ],
+    [
+     1,
+     "1206b672-e075-45ba-97d4-7c3012be062d",
+     "Unmoored Ego"
+    ],
+    [
+     2,
+     "1c747fe2-289e-492a-a846-aa77707e2dc3",
+     "Abrupt Decay"
+    ],
+    [
+     1,
+     "cba94732-1f1f-4ffd-9aba-45db990043fa",
+     "Utter End"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     1,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     2,
+     "d0ee5bdc-2b69-4b73-9a20-ffcc18783b29",
+     "Mana Confluence"
+    ],
+    [
+     2,
+     "f9e7e855-1e3b-42d3-91b0-64ba8b5b8982",
+     "Opulent Palace"
+    ],
+    [
+     1,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     2,
+     "544dbabd-cbfc-40da-a5ba-2fea9cddb453",
+     "Sandsteppe Citadel"
+    ],
+    [
+     2,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     2,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     2,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "661b2159-4040-4a44-b182-46085416ebd9",
+     "Dream Trawler"
+    ],
+    [
+     1,
+     "e6555cca-e608-4c87-b835-9cd47fd1f543",
+     "Tireless Tracker"
+    ],
+    [
+     2,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     2,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "c9bbebbd-9f2d-499c-adb1-8d3170c3fd0d",
+     "Deafening Clarion"
+    ],
+    [
+     1,
+     "52d1d575-3e7f-4df1-8c89-aee0cac03aca",
+     "Rakdos's Return"
+    ],
+    [
+     1,
+     "c38c7899-b774-489b-9eb7-084522635a3f",
+     "Slaughter Games"
+    ],
+    [
+     2,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-2",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Matthew Nicholson",
+   "place": null,
+   "points": null,
+   "archetype": "White-Blue Spirits",
+   "format": "Pioneer",
+   "main": [
+    [
+     4,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "270d14b2-07bc-46bc-918f-658102265ccf",
+     "Empyrean Eagle"
+    ],
+    [
+     4,
+     "1803850e-9499-4bf7-a4d9-6bf655cbe87d",
+     "Mausoleum Wanderer"
+    ],
+    [
+     4,
+     "ee2ca311-7639-436d-8ecb-d2aad075f25f",
+     "Rattlechains"
+    ],
+    [
+     3,
+     "5398362d-c45e-4d56-a622-8be1124730b9",
+     "Reflector Mage"
+    ],
+    [
+     4,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     4,
+     "135135f2-1643-40db-91f2-bb7b956d212c",
+     "Spell Queller"
+    ],
+    [
+     4,
+     "9c5f4d02-eedb-4c6c-9f13-1b7a45382483",
+     "Supreme Phantom"
+    ],
+    [
+     4,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     2,
+     "2a2ea189-b663-4f4a-bb23-ff7a4af25f71",
+     "Settle the Wreckage"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     1,
+     "d0ee5bdc-2b69-4b73-9a20-ffcc18783b29",
+     "Mana Confluence"
+    ],
+    [
+     1,
+     "8305715e-f711-47d6-8efe-d0efe4ced418",
+     "Shefet Dunes"
+    ],
+    [
+     4,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "2a2ea189-b663-4f4a-bb23-ff7a4af25f71",
+     "Settle the Wreckage"
+    ],
+    [
+     3,
+     "0e4150db-ac43-48b4-9791-0d874906acf5",
+     "Deputy of Detention"
+    ],
+    [
+     1,
+     "032ec6e2-6cc3-4a97-9cc7-3233f5e11904",
+     "Reclamation Sage"
+    ],
+    [
+     2,
+     "7b3e74ad-0179-480b-871c-9e3bc30a43ff",
+     "Aethersphere Harvester"
+    ],
+    [
+     3,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-2",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Michael Collins",
+   "place": null,
+   "points": null,
+   "archetype": "Lotus Breach Combo",
+   "format": "Pioneer",
+   "main": [
+    [
+     4,
+     "d18a0815-59d3-4667-b52b-9acda741215e",
+     "Arboreal Grazer"
+    ],
+    [
+     2,
+     "c0abbed2-d213-47ef-8d6c-4a21efb9a55f",
+     "Fae of Wishes // Granted"
+    ],
+    [
+     1,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     3,
+     "699fc7cf-1ad3-4c32-b3e4-49f9a2da4b26",
+     "Vizier of Tumbling Sands"
+    ],
+    [
+     4,
+     "a50737d7-dd2d-40da-817c-f913f76b5011",
+     "Hidden Strings"
+    ],
+    [
+     4,
+     "55fe5ec3-1c81-4e9d-9e4c-f68ce6d7c2de",
+     "Pore Over the Pages"
+    ],
+    [
+     3,
+     "02b5acf3-47cb-4d39-9307-e02656f1879b",
+     "Strategic Planning"
+    ],
+    [
+     4,
+     "ee24bf27-484d-4e1c-998e-6a74e3d3f6c4",
+     "Sylvan Scrying"
+    ],
+    [
+     3,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     4,
+     "474db5db-914e-474d-b0c2-7987d5986dc3",
+     "Chronic Flooding"
+    ],
+    [
+     4,
+     "27e0948b-9916-473b-8d8c-a51bdfbc7457",
+     "Underworld Breach"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     4,
+     "88f8f683-738e-48f3-afff-c8f73f1033a2",
+     "Botanical Sanctum"
+    ],
+    [
+     4,
+     "134d5b82-7940-4b33-a922-7f9d1f403e50",
+     "Lotus Field"
+    ],
+    [
+     1,
+     "c2878f4e-3044-4d60-8ec1-b325edfca397",
+     "Lumbering Falls"
+    ],
+    [
+     4,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     4,
+     "b01e698b-608a-4fc7-8073-b01d044743ec",
+     "Thespian's Stage"
+    ],
+    [
+     4,
+     "40b36bc6-c185-4bda-99e7-0118953c2c97",
+     "Yavimaya Coast"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "51acd176-e84d-42c2-acb2-cceeb28a9fec",
+     "Blink of an Eye"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "ebc9ff52-c914-4c48-9d35-0e4cd07741cb",
+     "Ashiok, Nightmare Muse"
+    ],
+    [
+     1,
+     "05e6b243-48a6-4a42-bc5f-413441de9c33",
+     "Elspeth, Sun's Champion"
+    ],
+    [
+     1,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     2,
+     "eecb3047-a563-441a-9175-200421981ac3",
+     "Ugin, the Spirit Dragon"
+    ],
+    [
+     1,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     1,
+     "9cbf95f4-3510-420b-9355-645450f4493d",
+     "Descend upon the Sinful"
+    ],
+    [
+     2,
+     "5f089ac6-9e92-4ec2-bf46-a0b08d1e2979",
+     "Thought Distortion"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192153/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Mingyang Chen",
+   "place": null,
+   "points": null,
+   "archetype": "White-Blue Spirits",
+   "format": "Pioneer",
+   "main": [
+    [
+     4,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "270d14b2-07bc-46bc-918f-658102265ccf",
+     "Empyrean Eagle"
+    ],
+    [
+     4,
+     "1803850e-9499-4bf7-a4d9-6bf655cbe87d",
+     "Mausoleum Wanderer"
+    ],
+    [
+     3,
+     "cf336e4c-a0d3-43aa-ad23-b98effb2b751",
+     "Nebelgast Herald"
+    ],
+    [
+     4,
+     "ee2ca311-7639-436d-8ecb-d2aad075f25f",
+     "Rattlechains"
+    ],
+    [
+     4,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     4,
+     "a8fdbcdf-479d-4582-9ad5-9fbd4c740c29",
+     "Spectral Sailor"
+    ],
+    [
+     4,
+     "135135f2-1643-40db-91f2-bb7b956d212c",
+     "Spell Queller"
+    ],
+    [
+     4,
+     "9c5f4d02-eedb-4c6c-9f13-1b7a45382483",
+     "Supreme Phantom"
+    ],
+    [
+     3,
+     "22a23706-a5fe-46f3-b845-6f58d558c723",
+     "Curious Obsession"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     1,
+     "d0ee5bdc-2b69-4b73-9a20-ffcc18783b29",
+     "Mana Confluence"
+    ],
+    [
+     2,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     2,
+     "458d2b12-f578-4392-98d3-c3bc83f316c4",
+     "Port Town"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "0a0b376d-7824-4ba5-8bc9-bc0be12800c5",
+     "Detention Sphere"
+    ],
+    [
+     3,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     2,
+     "6a83768e-672e-4fec-8931-853f5e96d43d",
+     "Stasis Snare"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "f42d4556-5be2-4861-9f88-1b630b43eff2",
+     "Isolate"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "2a2ea189-b663-4f4a-bb23-ff7a4af25f71",
+     "Settle the Wreckage"
+    ],
+    [
+     1,
+     "faf296b0-59e5-4ec9-9912-e5e21c0ce9f5",
+     "Elspeth, Sun's Nemesis"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-3",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Nicolas Messel",
+   "place": null,
+   "points": null,
+   "archetype": "Mono-Red Aggro",
+   "format": "Pioneer",
+   "main": [
+    [
+     4,
+     "09be0f69-9c7f-491f-964d-bfbbc2d4251f",
+     "Abbot of Keral Keep"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "24661b81-6bee-4ad8-b3ab-53cb65005c51",
+     "Goblin Rabblemaster"
+    ],
+    [
+     4,
+     "dafd2713-d1bc-474b-b390-d2ff20b5375e",
+     "Monastery Swiftspear"
+    ],
+    [
+     4,
+     "24db950b-e4fe-42d0-977b-4957eb8229d9",
+     "Rimrock Knight // Boulder Rush"
+    ],
+    [
+     4,
+     "009240f3-b7f8-4cbe-a3e9-974da66fb62c",
+     "Soul-Scar Mage"
+    ],
+    [
+     4,
+     "a88f3881-4f43-4473-965f-f5c24ae5752f",
+     "Bomat Courier"
+    ],
+    [
+     3,
+     "f34b9bc4-7bfe-47fd-ba23-4eeeb46026eb",
+     "Lightning Strike"
+    ],
+    [
+     4,
+     "f76a0e5b-74c1-4ee8-b502-e8b988086de4",
+     "Wild Slash"
+    ],
+    [
+     2,
+     "4d6120d6-fcce-40bc-9fc6-e1f5beb6c728",
+     "Embercleave"
+    ],
+    [
+     15,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "91fbb25b-8521-483f-88b0-77778d25f7fd",
+     "Castle Embereth"
+    ],
+    [
+     3,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     4,
+     "d0d35864-1edc-4af1-9b89-3d7e94908011",
+     "Ramunap Ruins"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "5b3ef91a-5804-43cc-a947-f25f33b7b88c",
+     "Ahn-Crop Crasher"
+    ],
+    [
+     1,
+     "f34be4b8-126d-4b5c-8ebb-23b5e5370012",
+     "Rekindling Phoenix"
+    ],
+    [
+     3,
+     "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
+     "Tormod's Crypt"
+    ],
+    [
+     4,
+     "2fd7018e-1c36-4d7f-8f72-22f2f7f60c60",
+     "Eidolon of the Great Revel"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "3a747893-a514-4689-8486-ecccf654fecb",
+     "Fry"
+    ],
+    [
+     1,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-2",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Santi Delgado",
+   "place": null,
+   "points": null,
+   "archetype": "Mono-Black Aggro",
+   "format": "Pioneer",
+   "main": [
+    [
+     4,
+     "cad09970-14c8-4d80-82fe-6c855efb0191",
+     "Bloodsoaked Champion"
+    ],
+    [
+     4,
+     "76ae3779-c821-4cd3-8d0f-8c42d1206ce4",
+     "Gutterbones"
+    ],
+    [
+     4,
+     "3b4eaa50-dff6-4825-97da-42b2f5554218",
+     "Knight of the Ebon Legion"
+    ],
+    [
+     4,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     3,
+     "b8619990-9dc2-4fcc-bc7e-457b77cd2a8e",
+     "Rankle, Master of Pranks"
+    ],
+    [
+     3,
+     "6a290adf-7b75-451e-bb79-9c13e10b38aa",
+     "Spawn of Mayhem"
+    ],
+    [
+     4,
+     "d309e1e9-26e6-4a10-a3f4-352c7ba3f2ff",
+     "Scrapheap Scrounger"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     2,
+     "494c819d-7d73-432b-8c96-4cb9dcd31094",
+     "Grasp of Darkness"
+    ],
+    [
+     15,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     4,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     2,
+     "7b3e74ad-0179-480b-871c-9e3bc30a43ff",
+     "Aethersphere Harvester"
+    ],
+    [
+     3,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     3,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192153/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Shintaro Ishimura",
+   "place": null,
+   "points": null,
+   "archetype": "Dimir Inverter",
+   "format": "Pioneer",
+   "main": [
+    [
+     3,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     4,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "c7530ecd-e22f-41e7-a76b-de32809901c8",
+     "Gadwick, the Wizened"
+    ],
+    [
+     4,
+     "9f5277e8-1cbe-478c-a8bc-ac028f13305e",
+     "Harbinger of the Tides"
+    ],
+    [
+     4,
+     "941350ba-30e2-4549-865f-ca1bd7626782",
+     "Inverter of Truth"
+    ],
+    [
+     4,
+     "f712aed5-d6e0-45d3-ae20-518b765ce9da",
+     "Merfolk Trickster"
+    ],
+    [
+     4,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     2,
+     "b828251c-86a9-454f-9852-d0876d0f5153",
+     "Wizard's Retort"
+    ],
+    [
+     4,
+     "9dc65ffe-17fc-4280-b4bd-78073ac7e12b",
+     "Leyline of Anticipation"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     4,
+     "32b03b48-06da-4a74-a7ac-e5ae39a4f428",
+     "Fetid Pools"
+    ],
+    [
+     4,
+     "84dc18f0-8225-4b40-a165-b10321e41769",
+     "Nykthos, Shrine to Nyx"
+    ],
+    [
+     2,
+     "33b9b3bd-33ca-46f3-b8bb-a978bc3d1085",
+     "Temple of Deceit"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     2,
+     "255d752a-8251-4e4c-99d6-4a1648de1474",
+     "Ratchet Bomb"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     1,
+     "6d7be242-a072-40ce-b540-95880506cccd",
+     "Dispel"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "f9f82958-a7c6-4161-b0d8-fdbf7a3dd911",
+     "Entrancing Melody"
+    ],
+    [
+     2,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     1,
+     "1206b672-e075-45ba-97d4-7c3012be062d",
+     "Unmoored Ego"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-3",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Shota Yasooka",
+   "place": null,
+   "points": null,
+   "archetype": "Dimir Inverter",
+   "format": "Pioneer",
+   "main": [
+    [
+     1,
+     "ebc9ff52-c914-4c48-9d35-0e4cd07741cb",
+     "Ashiok, Nightmare Muse"
+    ],
+    [
+     3,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     4,
+     "941350ba-30e2-4549-865f-ca1bd7626782",
+     "Inverter of Truth"
+    ],
+    [
+     2,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     1,
+     "c75e55f2-fd6c-4816-9d96-21eeb8369aff",
+     "The Scarab God"
+    ],
+    [
+     1,
+     "ef1a83f2-6707-41a2-b5ed-861c8e45ae07",
+     "Languish"
+    ],
+    [
+     1,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     3,
+     "3a42558c-7432-4c05-9599-95343eb09be1",
+     "Censor"
+    ],
+    [
+     3,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     1,
+     "0f264e5b-264e-4e97-9a8d-8ae1d6a286ce",
+     "Drown in the Loch"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     1,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ],
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     1,
+     "973fd4d4-9255-4825-85b7-503606c4e932",
+     "Sinister Sabotage"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     1,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     3,
+     "32b03b48-06da-4a74-a7ac-e5ae39a4f428",
+     "Fetid Pools"
+    ],
+    [
+     2,
+     "f825c98f-a327-440b-8c0d-ebe02e23bfb7",
+     "Field of Ruin"
+    ],
+    [
+     2,
+     "33b9b3bd-33ca-46f3-b8bb-a978bc3d1085",
+     "Temple of Deceit"
+    ],
+    [
+     3,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     2,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     2,
+     "59e7f2ae-4535-4191-98be-3e65b6b2befa",
+     "Doom Blade"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "93723b12-db34-4047-885e-8606415b1553",
+     "Ashiok, Dream Render"
+    ],
+    [
+     1,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     2,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-3",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Sosuke Nishimoto",
+   "place": null,
+   "points": null,
+   "archetype": "Mono-Black Aggro",
+   "format": "Pioneer",
+   "main": [
+    [
+     4,
+     "cad09970-14c8-4d80-82fe-6c855efb0191",
+     "Bloodsoaked Champion"
+    ],
+    [
+     4,
+     "88154d64-221f-4742-bccb-b1b61a2e8bf0",
+     "Dread Wanderer"
+    ],
+    [
+     4,
+     "3b4eaa50-dff6-4825-97da-42b2f5554218",
+     "Knight of the Ebon Legion"
+    ],
+    [
+     4,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     3,
+     "b8619990-9dc2-4fcc-bc7e-457b77cd2a8e",
+     "Rankle, Master of Pranks"
+    ],
+    [
+     2,
+     "6a290adf-7b75-451e-bb79-9c13e10b38aa",
+     "Spawn of Mayhem"
+    ],
+    [
+     4,
+     "d309e1e9-26e6-4a10-a3f4-352c7ba3f2ff",
+     "Scrapheap Scrounger"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     2,
+     "494c819d-7d73-432b-8c96-4cb9dcd31094",
+     "Grasp of Darkness"
+    ],
+    [
+     1,
+     "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
+     "Ultimate Price"
+    ],
+    [
+     15,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     4,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     1,
+     "db6174d7-211d-4817-b8e4-8384594c83f9",
+     "Urborg, Tomb of Yawgmoth"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     2,
+     "5b31ac7b-7901-484c-b59f-556284fd562c",
+     "Lifebane Zombie"
+    ],
+    [
+     2,
+     "7b3e74ad-0179-480b-871c-9e3bc30a43ff",
+     "Aethersphere Harvester"
+    ],
+    [
+     3,
+     "f4e32fc1-1b8d-441e-8e76-71f19f98e925",
+     "Leyline of the Void"
+    ],
+    [
+     2,
+     "c2e68ac5-cfff-4b76-8062-25a82fdf9a5c",
+     "Liliana's Triumph"
+    ],
+    [
+     2,
+     "1267dfda-eb1a-4963-9fe3-fa619d924d7a",
+     "Agonizing Remorse"
+    ],
+    [
+     1,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     1,
+     "532f3f03-37af-46b6-bafb-031e9a3df056",
+     "Lost Legacy"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-3",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Teruya Kakumae",
+   "place": null,
+   "points": null,
+   "archetype": "Dimir Inverter",
+   "format": "Pioneer",
+   "main": [
+    [
+     3,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     4,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     1,
+     "f667b4b6-c97f-47fa-9146-c5c1f3f47e92",
+     "Frostburn Weird"
+    ],
+    [
+     4,
+     "c7530ecd-e22f-41e7-a76b-de32809901c8",
+     "Gadwick, the Wizened"
+    ],
+    [
+     4,
+     "9f5277e8-1cbe-478c-a8bc-ac028f13305e",
+     "Harbinger of the Tides"
+    ],
+    [
+     4,
+     "941350ba-30e2-4549-865f-ca1bd7626782",
+     "Inverter of Truth"
+    ],
+    [
+     4,
+     "f712aed5-d6e0-45d3-ae20-518b765ce9da",
+     "Merfolk Trickster"
+    ],
+    [
+     4,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     2,
+     "b828251c-86a9-454f-9852-d0876d0f5153",
+     "Wizard's Retort"
+    ],
+    [
+     4,
+     "9dc65ffe-17fc-4280-b4bd-78073ac7e12b",
+     "Leyline of Anticipation"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     4,
+     "32b03b48-06da-4a74-a7ac-e5ae39a4f428",
+     "Fetid Pools"
+    ],
+    [
+     4,
+     "84dc18f0-8225-4b40-a165-b10321e41769",
+     "Nykthos, Shrine to Nyx"
+    ],
+    [
+     2,
+     "33b9b3bd-33ca-46f3-b8bb-a978bc3d1085",
+     "Temple of Deceit"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     2,
+     "255d752a-8251-4e4c-99d6-4a1648de1474",
+     "Ratchet Bomb"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     2,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     3,
+     "1206b672-e075-45ba-97d4-7c3012be062d",
+     "Unmoored Ego"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192153/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Tetsu Kawaguchi",
+   "place": null,
+   "points": null,
+   "archetype": "Dimir Inverter",
+   "format": "Pioneer",
+   "main": [
+    [
+     3,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     4,
+     "941350ba-30e2-4549-865f-ca1bd7626782",
+     "Inverter of Truth"
+    ],
+    [
+     4,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     3,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "3a42558c-7432-4c05-9599-95343eb09be1",
+     "Censor"
+    ],
+    [
+     4,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     1,
+     "0f264e5b-264e-4e97-9a8d-8ae1d6a286ce",
+     "Drown in the Loch"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     1,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ],
+    [
+     1,
+     "c0ce7d5a-68fd-41f3-b5ba-a1a178cee9ec",
+     "Murderous Cut"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "d473b507-8c33-4118-bc10-b0a268776074",
+     "Choked Estuary"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "32b03b48-06da-4a74-a7ac-e5ae39a4f428",
+     "Fetid Pools"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     1,
+     "c75e55f2-fd6c-4816-9d96-21eeb8369aff",
+     "The Scarab God"
+    ],
+    [
+     1,
+     "68b51d58-7566-4a26-8c31-8da32799bea7",
+     "Thief of Sanity"
+    ],
+    [
+     1,
+     "fd50d76c-7654-47b9-a5b6-d075874e4357",
+     "Damping Sphere"
+    ],
+    [
+     1,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
+     "Ultimate Price"
+    ],
+    [
+     1,
+     "b6f52260-9ad5-4024-acf9-d77f3c08c872",
+     "Ashiok, Nightmare Weaver"
+    ],
+    [
+     1,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     2,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192153/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Toru Inoue",
+   "place": null,
+   "points": null,
+   "archetype": "White-Blue Control",
+   "format": "Pioneer",
+   "main": [
+    [
+     2,
+     "05e6b243-48a6-4a42-bc5f-413441de9c33",
+     "Elspeth, Sun's Champion"
+    ],
+    [
+     3,
+     "f2f165b6-ef0a-42ad-9352-ba68be8248b0",
+     "Teferi, Hero of Dominaria"
+    ],
+    [
+     2,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     4,
+     "0230de18-8d15-4cfa-9d42-7ccddd9f9570",
+     "Supreme Verdict"
+    ],
+    [
+     4,
+     "132ca99a-a3c7-4ed6-b4d0-0edcd7140ca2",
+     "Absorb"
+    ],
+    [
+     3,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     1,
+     "2a2ea189-b663-4f4a-bb23-ff7a4af25f71",
+     "Settle the Wreckage"
+    ],
+    [
+     2,
+     "318f7f70-e374-40ef-8afb-3389c10461d8",
+     "Syncopate"
+    ],
+    [
+     4,
+     "70e58068-90d2-4720-a11c-5d243046b4a3",
+     "Thirst for Meaning"
+    ],
+    [
+     3,
+     "03c35670-84ac-4825-b395-cefb76ceb89a",
+     "Baffling End"
+    ],
+    [
+     2,
+     "f90b00f6-36e0-4988-9409-57297483a952",
+     "Cast Out"
+    ],
+    [
+     4,
+     "c8909015-ea49-47cb-8d37-653904f965bb",
+     "Seal Away"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "f8f4fc60-725d-46d8-8e8f-e68e00d20589",
+     "Castle Ardenvale"
+    ],
+    [
+     1,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     1,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "f825c98f-a327-440b-8c0d-ebe02e23bfb7",
+     "Field of Ruin"
+    ],
+    [
+     4,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     3,
+     "406eabe2-df62-49e2-bb39-c0227509d875",
+     "Irrigated Farmland"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "03c35670-84ac-4825-b395-cefb76ceb89a",
+     "Baffling End"
+    ],
+    [
+     1,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     2,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     1,
+     "0a0b376d-7824-4ba5-8bc9-bc0be12800c5",
+     "Detention Sphere"
+    ],
+    [
+     2,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "f69d65e0-4d8a-4e27-b4dd-dd8c50acb8eb",
+     "Summary Dismissal"
+    ],
+    [
+     2,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     1,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192153/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Toshihide Fujita",
+   "place": null,
+   "points": null,
+   "archetype": "White-Blue Spirits",
+   "format": "Pioneer",
+   "main": [
+    [
+     4,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "1803850e-9499-4bf7-a4d9-6bf655cbe87d",
+     "Mausoleum Wanderer"
+    ],
+    [
+     4,
+     "ee2ca311-7639-436d-8ecb-d2aad075f25f",
+     "Rattlechains"
+    ],
+    [
+     2,
+     "59c7496b-19a2-478b-b28f-6f153c2458ae",
+     "Siren Stormtamer"
+    ],
+    [
+     4,
+     "a8fdbcdf-479d-4582-9ad5-9fbd4c740c29",
+     "Spectral Sailor"
+    ],
+    [
+     4,
+     "135135f2-1643-40db-91f2-bb7b956d212c",
+     "Spell Queller"
+    ],
+    [
+     4,
+     "9c5f4d02-eedb-4c6c-9f13-1b7a45382483",
+     "Supreme Phantom"
+    ],
+    [
+     3,
+     "2f990b54-fbf3-4949-85bb-9ba39710e72a",
+     "Dive Down"
+    ],
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     4,
+     "22a23706-a5fe-46f3-b845-6f58d558c723",
+     "Curious Obsession"
+    ],
+    [
+     3,
+     "09071f5f-c9cb-43a9-b41d-faf6caf3beff",
+     "Staggering Insight"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "458d2b12-f578-4392-98d3-c3bc83f316c4",
+     "Port Town"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     1,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     2,
+     "f42d4556-5be2-4861-9f88-1b630b43eff2",
+     "Isolate"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "2a2ea189-b663-4f4a-bb23-ff7a4af25f71",
+     "Settle the Wreckage"
+    ],
+    [
+     1,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-3",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Tzu-Ching Kuo",
+   "place": null,
+   "points": null,
+   "archetype": "Mono-White Devotion",
+   "format": "Pioneer",
+   "main": [
+    [
+     1,
+     "faf296b0-59e5-4ec9-9912-e5e21c0ce9f5",
+     "Elspeth, Sun's Nemesis"
+    ],
+    [
+     3,
+     "51eae7ff-fed9-4afe-8053-7690379449dd",
+     "Gideon, Ally of Zendikar"
+    ],
+    [
+     2,
+     "f7fa6ac0-70db-4586-b881-5a19db644dfb",
+     "Anafenza, Kin-Tree Spirit"
+    ],
+    [
+     3,
+     "7d0efc64-151f-45b4-8c0b-c32609f9d862",
+     "Knight of the White Orchid"
+    ],
+    [
+     4,
+     "caa02547-66e3-4e27-a2d3-5e94f3e7a069",
+     "Thraben Inspector"
+    ],
+    [
+     1,
+     "9895a33f-9bbd-4440-8c1a-0d401431b77f",
+     "Tomik, Distinguished Advokist"
+    ],
+    [
+     4,
+     "4bd38337-fb79-4809-848a-308c682825d1",
+     "Arcanist's Owl"
+    ],
+    [
+     4,
+     "4b515bb0-f275-4400-8032-3173b799ab40",
+     "Walking Ballista"
+    ],
+    [
+     2,
+     "9d3c7c96-056f-408e-a834-fa45a430d3d4",
+     "Daxos, Blessed by the Sun"
+    ],
+    [
+     4,
+     "63e596a2-9126-4af6-8782-c38687d664ad",
+     "Heliod, Sun-Crowned"
+    ],
+    [
+     2,
+     "40c88392-2aa7-4e12-86a4-8d680219e670",
+     "Elspeth Conquers Death"
+    ],
+    [
+     4,
+     "6a83768e-672e-4fec-8931-853f5e96d43d",
+     "Stasis Snare"
+    ],
+    [
+     18,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "f8f4fc60-725d-46d8-8e8f-e68e00d20589",
+     "Castle Ardenvale"
+    ],
+    [
+     2,
+     "23d349a0-e441-40b8-b634-13e61440a7c8",
+     "Idyllic Grange"
+    ],
+    [
+     3,
+     "84dc18f0-8225-4b40-a165-b10321e41769",
+     "Nykthos, Shrine to Nyx"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "9895a33f-9bbd-4440-8c1a-0d401431b77f",
+     "Tomik, Distinguished Advokist"
+    ],
+    [
+     1,
+     "faf296b0-59e5-4ec9-9912-e5e21c0ce9f5",
+     "Elspeth, Sun's Nemesis"
+    ],
+    [
+     4,
+     "03c35670-84ac-4825-b395-cefb76ceb89a",
+     "Baffling End"
+    ],
+    [
+     2,
+     "f8b07b1a-f9fb-427d-a5c8-b65a01f7b079",
+     "Quarantine Field"
+    ],
+    [
+     3,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     2,
+     "a9bbaad7-c016-4908-a6a7-2c26112a6bf6",
+     "Gideon of the Trials"
+    ],
+    [
+     2,
+     "6e127e6e-b292-4398-b3fa-8b520a7d26a3",
+     "Glare of Heresy"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-3",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Xiao Han",
+   "place": null,
+   "points": null,
+   "archetype": "Dimir Inverter",
+   "format": "Pioneer",
+   "main": [
+    [
+     3,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     4,
+     "941350ba-30e2-4549-865f-ca1bd7626782",
+     "Inverter of Truth"
+    ],
+    [
+     4,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     3,
+     "02b5acf3-47cb-4d39-9307-e02656f1879b",
+     "Strategic Planning"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "3a42558c-7432-4c05-9599-95343eb09be1",
+     "Censor"
+    ],
+    [
+     4,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     2,
+     "0f264e5b-264e-4e97-9a8d-8ae1d6a286ce",
+     "Drown in the Loch"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     1,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     1,
+     "d473b507-8c33-4118-bc10-b0a268776074",
+     "Choked Estuary"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     1,
+     "32b03b48-06da-4a74-a7ac-e5ae39a4f428",
+     "Fetid Pools"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "33b9b3bd-33ca-46f3-b8bb-a978bc3d1085",
+     "Temple of Deceit"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     1,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     1,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     1,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     2,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     3,
+     "5632c2df-71e6-41b7-b8f5-c683812cc0e2",
+     "Pack Rat"
+    ],
+    [
+     1,
+     "c75e55f2-fd6c-4816-9d96-21eeb8369aff",
+     "The Scarab God"
+    ],
+    [
+     1,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ],
+    [
+     1,
+     "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
+     "Ultimate Price"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-2",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Yang Chen",
+   "place": null,
+   "points": null,
+   "archetype": "Dimir Inverter",
+   "format": "Pioneer",
+   "main": [
+    [
+     3,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     4,
+     "941350ba-30e2-4549-865f-ca1bd7626782",
+     "Inverter of Truth"
+    ],
+    [
+     4,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     2,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "3a42558c-7432-4c05-9599-95343eb09be1",
+     "Censor"
+    ],
+    [
+     4,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     2,
+     "0f264e5b-264e-4e97-9a8d-8ae1d6a286ce",
+     "Drown in the Loch"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     2,
+     "41960d32-ddb5-42be-94b2-3a2e77ca148d",
+     "Omen of the Sea"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "d473b507-8c33-4118-bc10-b0a268776074",
+     "Choked Estuary"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "32b03b48-06da-4a74-a7ac-e5ae39a4f428",
+     "Fetid Pools"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     1,
+     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71",
+     "Kalitas, Traitor of Ghet"
+    ],
+    [
+     1,
+     "837e3fde-241f-4826-ad04-f146fdcf2278",
+     "Tasigur, the Golden Fang"
+    ],
+    [
+     1,
+     "68b51d58-7566-4a26-8c31-8da32799bea7",
+     "Thief of Sanity"
+    ],
+    [
+     1,
+     "fd50d76c-7654-47b9-a5b6-d075874e4357",
+     "Damping Sphere"
+    ],
+    [
+     1,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     1,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
+     "Ultimate Price"
+    ],
+    [
+     1,
+     "b6f52260-9ad5-4024-acf9-d77f3c08c872",
+     "Ashiok, Nightmare Weaver"
+    ],
+    [
+     2,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     1,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192153/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Yung-Ming Huang",
+   "place": null,
+   "points": null,
+   "archetype": "Dimir Inverter",
+   "format": "Pioneer",
+   "main": [
+    [
+     3,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     4,
+     "941350ba-30e2-4549-865f-ca1bd7626782",
+     "Inverter of Truth"
+    ],
+    [
+     4,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     3,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "3a42558c-7432-4c05-9599-95343eb09be1",
+     "Censor"
+    ],
+    [
+     4,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     1,
+     "0f264e5b-264e-4e97-9a8d-8ae1d6a286ce",
+     "Drown in the Loch"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     1,
+     "03df6a57-37c9-46d3-83b3-4a6240100714",
+     "Hero's Downfall"
+    ],
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "d473b507-8c33-4118-bc10-b0a268776074",
+     "Choked Estuary"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "32b03b48-06da-4a74-a7ac-e5ae39a4f428",
+     "Fetid Pools"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     1,
+     "5632c2df-71e6-41b7-b8f5-c683812cc0e2",
+     "Pack Rat"
+    ],
+    [
+     1,
+     "837e3fde-241f-4826-ad04-f146fdcf2278",
+     "Tasigur, the Golden Fang"
+    ],
+    [
+     1,
+     "c75e55f2-fd6c-4816-9d96-21eeb8369aff",
+     "The Scarab God"
+    ],
+    [
+     1,
+     "68b51d58-7566-4a26-8c31-8da32799bea7",
+     "Thief of Sanity"
+    ],
+    [
+     1,
+     "fd50d76c-7654-47b9-a5b6-d075874e4357",
+     "Damping Sphere"
+    ],
+    [
+     1,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     1,
+     "cdaab6b0-1a2d-4809-8e6b-56013acd8f78",
+     "Cast Down"
+    ],
+    [
+     1,
+     "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
+     "Ultimate Price"
+    ],
+    [
+     1,
+     "b6f52260-9ad5-4024-acf9-d77f3c08c872",
+     "Ashiok, Nightmare Weaver"
+    ],
+    [
+     2,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192153/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Yuta Takahashi",
+   "place": null,
+   "points": null,
+   "archetype": "Dimir Inverter",
+   "format": "Pioneer",
+   "main": [
+    [
+     3,
+     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be",
+     "Jace, Wielder of Mysteries"
+    ],
+    [
+     4,
+     "941350ba-30e2-4549-865f-ca1bd7626782",
+     "Inverter of Truth"
+    ],
+    [
+     4,
+     "1de1b591-a73f-4974-b507-8c63e07a0868",
+     "Thassa's Oracle"
+    ],
+    [
+     2,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "3a42558c-7432-4c05-9599-95343eb09be1",
+     "Censor"
+    ],
+    [
+     4,
+     "f8b17b89-26ce-4208-874a-9e1d66514640",
+     "Dig Through Time"
+    ],
+    [
+     2,
+     "0f264e5b-264e-4e97-9a8d-8ae1d6a286ce",
+     "Drown in the Loch"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     2,
+     "41960d32-ddb5-42be-94b2-3a2e77ca148d",
+     "Omen of the Sea"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "d473b507-8c33-4118-bc10-b0a268776074",
+     "Choked Estuary"
+    ],
+    [
+     4,
+     "819fc966-434e-470f-91e9-a38df974ad17",
+     "Drowned Catacomb"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "32b03b48-06da-4a74-a7ac-e5ae39a4f428",
+     "Fetid Pools"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "594f6881-c059-46f8-aa4e-7151d502de73",
+     "Jace, Vryn's Prodigy // Jace, Telepath Unbound"
+    ],
+    [
+     1,
+     "68b51d58-7566-4a26-8c31-8da32799bea7",
+     "Thief of Sanity"
+    ],
+    [
+     1,
+     "fd50d76c-7654-47b9-a5b6-d075874e4357",
+     "Damping Sphere"
+    ],
+    [
+     1,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     1,
+     "cdaab6b0-1a2d-4809-8e6b-56013acd8f78",
+     "Cast Down"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "d740453b-d8f8-48d0-8c50-72a7cdb791b5",
+     "Ultimate Price"
+    ],
+    [
+     2,
+     "ebc9ff52-c914-4c48-9d35-0e4cd07741cb",
+     "Ashiok, Nightmare Muse"
+    ],
+    [
+     1,
+     "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+     "Liliana, the Last Hope"
+    ],
+    [
+     2,
+     "ef1a83f2-6707-41a2-b5ed-861c8e45ae07",
+     "Languish"
+    ],
+    [
+     1,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-3",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Yuuta Iwazaki",
+   "place": null,
+   "points": null,
+   "archetype": "White-Blue Spirits",
+   "format": "Pioneer",
+   "main": [
+    [
+     3,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "270d14b2-07bc-46bc-918f-658102265ccf",
+     "Empyrean Eagle"
+    ],
+    [
+     4,
+     "1803850e-9499-4bf7-a4d9-6bf655cbe87d",
+     "Mausoleum Wanderer"
+    ],
+    [
+     3,
+     "cf336e4c-a0d3-43aa-ad23-b98effb2b751",
+     "Nebelgast Herald"
+    ],
+    [
+     4,
+     "ee2ca311-7639-436d-8ecb-d2aad075f25f",
+     "Rattlechains"
+    ],
+    [
+     3,
+     "71d785a9-ddc8-472e-a778-a551b444a4bd",
+     "Selfless Spirit"
+    ],
+    [
+     4,
+     "a8fdbcdf-479d-4582-9ad5-9fbd4c740c29",
+     "Spectral Sailor"
+    ],
+    [
+     4,
+     "135135f2-1643-40db-91f2-bb7b956d212c",
+     "Spell Queller"
+    ],
+    [
+     4,
+     "9c5f4d02-eedb-4c6c-9f13-1b7a45382483",
+     "Supreme Phantom"
+    ],
+    [
+     1,
+     "984336a7-85bd-4549-9771-03a0c2367db0",
+     "Rally of Wings"
+    ],
+    [
+     3,
+     "22a23706-a5fe-46f3-b845-6f58d558c723",
+     "Curious Obsession"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     1,
+     "d0ee5bdc-2b69-4b73-9a20-ffcc18783b29",
+     "Mana Confluence"
+    ],
+    [
+     2,
+     "6b3cc59a-7ea5-4eb5-9bf9-5a9c07f80e2b",
+     "Mutavault"
+    ],
+    [
+     2,
+     "458d2b12-f578-4392-98d3-c3bc83f316c4",
+     "Port Town"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     1,
+     "f0b4331b-ddd3-4f11-ba16-67c651c8954c",
+     "Solemnity"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "f42d4556-5be2-4861-9f88-1b630b43eff2",
+     "Isolate"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "2a2ea189-b663-4f4a-bb23-ff7a4af25f71",
+     "Settle the Wreckage"
+    ],
+    [
+     2,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     1,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20200527192157/https://magic.wizards.com/en/events/coverage/players-tour-nagoya-2020-top-decklists-3",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  }
+ ],
+ "unresolved": [],
+ "fuzzy": {}
+}

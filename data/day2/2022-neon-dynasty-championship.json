@@ -1,0 +1,9115 @@
+{
+ "event_id": "2022-neon-dynasty-championship",
+ "coverage": {
+  "source": "Wizards coverage (archived)",
+  "event_page": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+  "articles": [
+   "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "https://web.archive.org/web/20220818060154/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-4",
+   "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1"
+  ],
+  "standings": "https://magic.gg/news/neon-dynasty-championship-final-standings",
+  "published": 120,
+  "cut_round": 8,
+  "cut_known": true,
+  "day2_players": 115,
+  "rule": "players paired in round 8, the first round after the Day 2 cut, among the lists the pages hold",
+  "covers": "every registered list",
+  "partial": true
+ },
+ "decks": [
+  {
+   "player": "Zach Dunn",
+   "place": 2,
+   "points": null,
+   "archetype": "Mardu Midrange",
+   "format": "Alchemy",
+   "main": [
+    [
+     1,
+     "7a8edf45-206e-4d0e-bd69-06f1ca70d17c",
+     "Lolth, Spider Queen"
+    ],
+    [
+     1,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     2,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     2,
+     "907ae517-22d5-4ac7-bc3a-3f4d5eaeeb57",
+     "Valki, God of Lies // Tibalt, Cosmic Impostor"
+    ],
+    [
+     3,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     2,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     1,
+     "8bed92cc-b3f8-4201-bcbc-44535ff1bd96",
+     "Tainted Adversary"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "ea935885-acbc-450d-a3ad-f80c09e12ce7",
+     "Power Word Kill"
+    ],
+    [
+     3,
+     "5b8f0cdf-572d-4025-b930-79291f7c35be",
+     "Vanishing Verse"
+    ],
+    [
+     1,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     3,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ],
+    [
+     4,
+     "a9b8d020-4d72-4934-8942-df29ef19fc1d",
+     "Needleverge Pathway // Pillarverge Pathway"
+    ],
+    [
+     3,
+     "c854ecb0-cc60-4c48-a9aa-7f2348a7a8c6",
+     "Shattered Sanctum"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     3,
+     "5ad0b405-cca4-475e-985c-4d7e3599d87e",
+     "Sundown Pass"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     3,
+     "e580a229-e800-4746-9d37-c32fcef8de28",
+     "Blightstep Pathway // Searstep Pathway"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     1,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     1,
+     "1e4146d2-cfa0-4f5e-9761-3c83519b90c3",
+     "Cave of the Frost Dragon"
+    ],
+    [
+     4,
+     "1c633e02-95ef-445e-b4e0-fbfbc5ed9cc9",
+     "Brightclimb Pathway // Grimclimb Pathway"
+    ],
+    [
+     4,
+     "d4b9f9c2-f78e-4f1f-b189-81c84a9013a9",
+     "Citystalker Connoisseur"
+    ],
+    [
+     3,
+     "6aac0ae4-d9a7-4c40-a39e-229186c84d74",
+     "Triumphant Adventurer"
+    ],
+    [
+     2,
+     "c70598e1-30c6-4f92-a265-34a7a73bc2b8",
+     "Forsaken Crossroads"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "7a8edf45-206e-4d0e-bd69-06f1ca70d17c",
+     "Lolth, Spider Queen"
+    ],
+    [
+     1,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     1,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     2,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "ea935885-acbc-450d-a3ad-f80c09e12ce7",
+     "Power Word Kill"
+    ],
+    [
+     1,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     1,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ],
+    [
+     2,
+     "efcaadbe-24e3-4dfc-b08c-a910f003d427",
+     "Liesa, Forgotten Archangel"
+    ],
+    [
+     1,
+     "60186579-285b-4034-a782-431f79df5b07",
+     "Go Blank"
+    ],
+    [
+     1,
+     "d9763c75-75f7-4766-8cca-84c899796e3c",
+     "Parasitic Grasp"
+    ],
+    [
+     1,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     1,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Zach Dunn",
+   "place": 2,
+   "points": null,
+   "archetype": "Rakdos Arcanist",
+   "format": "Historic",
+   "main": [
+    [
+     2,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     1,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     4,
+     "02238355-9c84-4ae0-b850-269f460144a8",
+     "Seasoned Pyromancer"
+    ],
+    [
+     3,
+     "2cb1c213-b3f2-4433-8f89-6a3b4c3d2795",
+     "Kroxa, Titan of Death's Hunger"
+    ],
+    [
+     2,
+     "382267da-c63c-432e-8a11-f803cf0e3a3a",
+     "Magmatic Channeler"
+    ],
+    [
+     4,
+     "4c05b382-58ab-4a2d-a81c-408ea273b6b6",
+     "Dreadhorde Arcanist"
+    ],
+    [
+     2,
+     "60186579-285b-4034-a782-431f79df5b07",
+     "Go Blank"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "37783ce6-af58-4ef6-8ab4-587079970307",
+     "Hagra Mauling // Hagra Broodpit"
+    ],
+    [
+     1,
+     "bceecc64-96f1-4e7b-8904-0aef90377764",
+     "Bedevil"
+    ],
+    [
+     1,
+     "45f1e957-09f0-4d46-8e32-238f26060a87",
+     "Kolaghan's Command"
+    ],
+    [
+     1,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     2,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     3,
+     "b23cba46-6ed2-442d-bc39-7c4933f6b083",
+     "Unholy Heat"
+    ],
+    [
+     1,
+     "6a521eed-0965-4fce-8a11-190dc2863da8",
+     "Flame-Blessed Bolt"
+    ],
+    [
+     1,
+     "9c44e556-4c7a-48bf-a108-c584f69c2cfa",
+     "Cling to Dust"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     2,
+     "f451b8f0-1ff5-4e8d-9f30-9352d83ed687",
+     "Den of the Bugbear"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     2,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     1,
+     "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
+     "Sokenzan, Crucible of Defiance"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "e580a229-e800-4746-9d37-c32fcef8de28",
+     "Blightstep Pathway // Searstep Pathway"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     1,
+     "bceecc64-96f1-4e7b-8904-0aef90377764",
+     "Bedevil"
+    ],
+    [
+     1,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     2,
+     "f34be4b8-126d-4b5c-8ebb-23b5e5370012",
+     "Rekindling Phoenix"
+    ],
+    [
+     3,
+     "0ccb9af3-6902-4130-a59c-4c882dc3a2fd",
+     "Legion Warboss"
+    ],
+    [
+     4,
+     "5b8be856-c08d-4356-925d-fce843565189",
+     "Hidetsugu Consumes All // Vessel of the All-Consuming"
+    ],
+    [
+     1,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     2,
+     "5825997b-10d7-4a36-972c-a80ddd90b8ed",
+     "Feed the Swarm"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jean-Emmanuel Depraz",
+   "place": 5,
+   "points": null,
+   "archetype": "Jeskai Hinata",
+   "format": "Alchemy",
+   "main": [
+    [
+     4,
+     "aee473c7-c659-421c-96b5-05f57ca2ed97",
+     "Hinata, Dawn-Crowned"
+    ],
+    [
+     4,
+     "c7aecca5-2f67-4245-ab2d-e723d8b23a67",
+     "Expressive Iteration"
+    ],
+    [
+     3,
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
+    ],
+    [
+     4,
+     "985f9dd7-e693-48ff-9dd6-a1a3cbaa236b",
+     "Magma Opus"
+    ],
+    [
+     2,
+     "498c10c9-253d-4b15-b48c-1509381b17e8",
+     "Unexpected Windfall"
+    ],
+    [
+     1,
+     "e6fd55f2-7e26-469c-a44a-ea2eb90e19a9",
+     "Memory Deluge"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     4,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "d54e4e37-042b-44a5-918d-757308545d4d",
+     "Sejiri Shelter // Sejiri Glacier"
+    ],
+    [
+     3,
+     "941a4b14-ea2a-4bd0-8cc2-d609f80df32c",
+     "Jwari Disruption // Jwari Ruins"
+    ],
+    [
+     2,
+     "1f938353-9081-4dc1-b8e7-d18ece038bd4",
+     "Valorous Stance"
+    ],
+    [
+     3,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "6a521eed-0965-4fce-8a11-190dc2863da8",
+     "Flame-Blessed Bolt"
+    ],
+    [
+     3,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     2,
+     "c0ad2b5f-066b-424b-bddf-d3014731e599",
+     "The Celestus"
+    ],
+    [
+     3,
+     "461b3f2f-fcee-4160-abfa-061f8b6a784f",
+     "Hengegate Pathway // Mistgate Pathway"
+    ],
+    [
+     2,
+     "f0ec8681-da50-466b-8cdd-1dc710deccd9",
+     "Deserted Beach"
+    ],
+    [
+     2,
+     "4722105b-0085-4bb8-bca1-9de0d3eb5600",
+     "Stormcarved Coast"
+    ],
+    [
+     2,
+     "a9b8d020-4d72-4934-8942-df29ef19fc1d",
+     "Needleverge Pathway // Pillarverge Pathway"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "716b3ea2-45b7-4a8f-af72-de7f4e510eff",
+     "Goldspan Dragon"
+    ],
+    [
+     4,
+     "c70598e1-30c6-4f92-a265-34a7a73bc2b8",
+     "Forsaken Crossroads"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e6fd55f2-7e26-469c-a44a-ea2eb90e19a9",
+     "Memory Deluge"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "6a521eed-0965-4fce-8a11-190dc2863da8",
+     "Flame-Blessed Bolt"
+    ],
+    [
+     2,
+     "7493d78c-26c4-402e-bec5-6449773d0344",
+     "Smoldering Egg // Ashmouth Dragon"
+    ],
+    [
+     3,
+     "51233ade-70cd-4539-9f41-5ffab761da54",
+     "Malevolent Hermit // Benevolent Geist"
+    ],
+    [
+     2,
+     "4c095e91-b6ab-417f-94f3-684e64259f97",
+     "Brittle Blast"
+    ],
+    [
+     3,
+     "d808262d-43ca-46f8-ab8b-b584773f9c58",
+     "Test of Talents"
+    ],
+    [
+     2,
+     "f7e55117-69fb-412e-b16e-d92e0f95f629",
+     "Cathartic Pyre"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jean-Emmanuel Depraz",
+   "place": 5,
+   "points": null,
+   "archetype": "Azorius Affinity",
+   "format": "Historic",
+   "main": [
+    [
+     3,
+     "060209fa-4b7d-4e08-bf8b-8759bba5641b",
+     "Karn, Scion of Urza"
+    ],
+    [
+     4,
+     "9deded8b-cec4-4ede-a50b-131404d456d4",
+     "Thought Monitor"
+    ],
+    [
+     4,
+     "f3988b96-9e00-445c-b3e1-6b2df9b13dac",
+     "Ingenious Smith"
+    ],
+    [
+     4,
+     "5def9f38-0a0b-4e8d-9f9d-29dcb46520b4",
+     "Esper Sentinel"
+    ],
+    [
+     2,
+     "a3a98bc9-caa0-49b7-951c-fe4e4f54e4ba",
+     "Ornithopter"
+    ],
+    [
+     4,
+     "c4920e95-a6fc-4373-a0d6-244f51851364",
+     "Metallic Rebuke"
+    ],
+    [
+     4,
+     "04c7f4fe-2098-4311-866d-6733c08d5178",
+     "Nettlecyst"
+    ],
+    [
+     3,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     4,
+     "7346c266-19d8-4432-acf5-f00aff074ad5",
+     "Moonsnare Prototype"
+    ],
+    [
+     4,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     1,
+     "8b27326f-e7b8-4a4d-b589-df459246d19a",
+     "Shadowspear"
+    ],
+    [
+     1,
+     "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
+     "Tormod's Crypt"
+    ],
+    [
+     1,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     4,
+     "461b3f2f-fcee-4160-abfa-061f8b6a784f",
+     "Hengegate Pathway // Mistgate Pathway"
+    ],
+    [
+     4,
+     "3c43efd6-b1a8-452c-ae20-9a936c3340ab",
+     "Treasure Vault"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "55a519b4-61cb-448a-875b-4d6dbe00580f",
+     "Spire of Industry"
+    ],
+    [
+     2,
+     "f0ec8681-da50-466b-8cdd-1dc710deccd9",
+     "Deserted Beach"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "8b27326f-e7b8-4a4d-b589-df459246d19a",
+     "Shadowspear"
+    ],
+    [
+     2,
+     "52241b9c-7a69-4176-9234-8bdab09d8e64",
+     "Sai, Master Thopterist"
+    ],
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     3,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     1,
+     "50b14338-9318-4327-a1dd-c0ef38903cc4",
+     "Skysovereign, Consul Flagship"
+    ],
+    [
+     3,
+     "d9167046-7908-4d16-8cc1-3eb02d1ba547",
+     "Glass Casket"
+    ],
+    [
+     2,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     2,
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jim Davis",
+   "place": 7,
+   "points": null,
+   "archetype": "Grixis Midrange",
+   "format": "Alchemy",
+   "main": [
+    [
+     1,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     4,
+     "ba48e067-f4d9-45b2-ade1-71cf8cda418c",
+     "Kaito Shizuki"
+    ],
+    [
+     2,
+     "0bbd6cad-9b6f-45a6-9f2e-d7b4853586ae",
+     "Graveyard Trespasser // Graveyard Glutton"
+    ],
+    [
+     4,
+     "419a8ab2-cff6-4811-a559-8791c9bb3d8e",
+     "Bloodtithe Harvester"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "ea935885-acbc-450d-a3ad-f80c09e12ce7",
+     "Power Word Kill"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "6a521eed-0965-4fce-8a11-190dc2863da8",
+     "Flame-Blessed Bolt"
+    ],
+    [
+     2,
+     "1779af8e-38fc-4043-b5fa-ee16a7ea840c",
+     "Voltage Surge"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     2,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     1,
+     "f451b8f0-1ff5-4e8d-9f30-9352d83ed687",
+     "Den of the Bugbear"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     4,
+     "144119bc-7fd1-45c5-9e29-f742e7c255ac",
+     "Clearwater Pathway // Murkwater Pathway"
+    ],
+    [
+     4,
+     "e580a229-e800-4746-9d37-c32fcef8de28",
+     "Blightstep Pathway // Searstep Pathway"
+    ],
+    [
+     4,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     2,
+     "5f42b67f-87fd-4f98-a0e8-0c8313f4bbc8",
+     "Shipwreck Marsh"
+    ],
+    [
+     3,
+     "4722105b-0085-4bb8-bca1-9de0d3eb5600",
+     "Stormcarved Coast"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "d4b9f9c2-f78e-4f1f-b189-81c84a9013a9",
+     "Citystalker Connoisseur"
+    ],
+    [
+     2,
+     "9696bb23-06f5-47d6-bc67-bff5f483379b",
+     "Town-Razer Tyrant"
+    ],
+    [
+     3,
+     "651a726b-2a2b-4a4e-bf80-72b3c6264687",
+     "Rahilda, Wanted Cutthroat // Rahilda, Feral Outlaw"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "8dd473c7-afd9-40f1-bb8e-0a00f4687318",
+     "Mind Flayer"
+    ],
+    [
+     2,
+     "379ed4ec-8f2e-448b-9ed2-a3181e2f877e",
+     "Nighthawk Scavenger"
+    ],
+    [
+     1,
+     "1e46c709-5278-44f3-9f0e-f71bd9558339",
+     "Soul Transfer"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     3,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jim Davis",
+   "place": 7,
+   "points": null,
+   "archetype": "Azorius Auras",
+   "format": "Historic",
+   "main": [
+    [
+     3,
+     "a9530416-d5fb-4ddd-ae6f-0eefb9f276c5",
+     "Stormchaser Drake"
+    ],
+    [
+     4,
+     "2bfc7467-1316-43d3-9ca6-ff36cc2de607",
+     "Kor Spiritdancer"
+    ],
+    [
+     4,
+     "7e00b0cd-d212-4604-ba07-da21f4fe00b0",
+     "Sram, Senior Edificer"
+    ],
+    [
+     3,
+     "49dc3434-2501-4788-84f2-93e55730f67c",
+     "Selfless Savior"
+    ],
+    [
+     4,
+     "5def9f38-0a0b-4e8d-9f9d-29dcb46520b4",
+     "Esper Sentinel"
+    ],
+    [
+     2,
+     "d553ae4d-b2a9-47eb-8c2e-ffab8cc31b26",
+     "Karametra's Blessing"
+    ],
+    [
+     3,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "09071f5f-c9cb-43a9-b41d-faf6caf3beff",
+     "Staggering Insight"
+    ],
+    [
+     4,
+     "0a7d6489-b239-4ce8-aea3-7b5d0e436f70",
+     "Sentinel's Eyes"
+    ],
+    [
+     4,
+     "b9176173-c4a1-45ae-8f34-bd6b31c141fe",
+     "Cartouche of Solidarity"
+    ],
+    [
+     2,
+     "22a23706-a5fe-46f3-b845-6f58d558c723",
+     "Curious Obsession"
+    ],
+    [
+     3,
+     "40eee955-bec6-455a-addf-68cdb84c76b9",
+     "Arcane Flight"
+    ],
+    [
+     4,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     7,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "461b3f2f-fcee-4160-abfa-061f8b6a784f",
+     "Hengegate Pathway // Mistgate Pathway"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3bc757c1-3adb-4321-8832-8e1cc9e687f7",
+     "Lurrus of the Dream-Den"
+    ],
+    [
+     2,
+     "ecd6587c-3548-4bc1-89e4-9f7fbbc2d2ad",
+     "Cerulean Drake"
+    ],
+    [
+     3,
+     "3d21f710-6bbc-41ae-a8e5-02debe3e02bd",
+     "Hushbringer"
+    ],
+    [
+     2,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     3,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     2,
+     "ac5d5133-6f5c-43b7-82da-24802246e5a4",
+     "Heliod's Punishment"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Drew Baker",
+   "place": 11,
+   "points": null,
+   "archetype": "Rakdos Sacrifice",
+   "format": "Alchemy",
+   "main": [
+    [
+     4,
+     "419a8ab2-cff6-4811-a559-8791c9bb3d8e",
+     "Bloodtithe Harvester"
+    ],
+    [
+     2,
+     "e5e6229a-3422-4afd-9a87-86daa2d31d3a",
+     "Shambling Ghast"
+    ],
+    [
+     4,
+     "cef82674-1f61-407b-801b-a76a3803e598",
+     "Voldaren Epicure"
+    ],
+    [
+     1,
+     "562d71b9-1646-474e-9293-55da6947a758",
+     "Agadeem's Awakening // Agadeem, the Undercrypt"
+    ],
+    [
+     1,
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
+    ],
+    [
+     1,
+     "4236851b-5366-43a1-bde4-f525b4fbcbce",
+     "Bloodchief's Thirst"
+    ],
+    [
+     4,
+     "457af74a-02b3-4659-846d-63e482667f34",
+     "Deadly Dispute"
+    ],
+    [
+     4,
+     "1779af8e-38fc-4043-b5fa-ee16a7ea840c",
+     "Voltage Surge"
+    ],
+    [
+     4,
+     "c018f072-8f6d-4835-a717-ed4ecba70d97",
+     "Oni-Cult Anvil"
+    ],
+    [
+     4,
+     "11db299a-0918-46a3-b39b-16acc3f4e281",
+     "Experimental Synthesizer"
+    ],
+    [
+     3,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     3,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     1,
+     "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
+     "Sokenzan, Crucible of Defiance"
+    ],
+    [
+     4,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     1,
+     "f451b8f0-1ff5-4e8d-9f30-9352d83ed687",
+     "Den of the Bugbear"
+    ],
+    [
+     4,
+     "e580a229-e800-4746-9d37-c32fcef8de28",
+     "Blightstep Pathway // Searstep Pathway"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "d2c6502d-fefd-4c9f-9d7b-6dfcc43316e1",
+     "Sanguine Brushstroke"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     2,
+     "4236851b-5366-43a1-bde4-f525b4fbcbce",
+     "Bloodchief's Thirst"
+    ],
+    [
+     1,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     2,
+     "0bbd6cad-9b6f-45a6-9f2e-d7b4853586ae",
+     "Graveyard Trespasser // Graveyard Glutton"
+    ],
+    [
+     1,
+     "60186579-285b-4034-a782-431f79df5b07",
+     "Go Blank"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "647e5639-6339-48af-af96-e48729e1cad3",
+     "Ray of Enfeeblement"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Drew Baker",
+   "place": 11,
+   "points": null,
+   "archetype": "Rakdos Sacrifice",
+   "format": "Historic",
+   "main": [
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     4,
+     "8fb48d65-406b-4231-83ea-9cf3bb8dff76",
+     "Ravenous Squirrel"
+    ],
+    [
+     3,
+     "cef82674-1f61-407b-801b-a76a3803e598",
+     "Voldaren Epicure"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "457af74a-02b3-4659-846d-63e482667f34",
+     "Deadly Dispute"
+    ],
+    [
+     4,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "c018f072-8f6d-4835-a717-ed4ecba70d97",
+     "Oni-Cult Anvil"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "11db299a-0918-46a3-b39b-16acc3f4e281",
+     "Experimental Synthesizer"
+    ],
+    [
+     2,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "66fa2326-1b5d-41fb-b919-83bf9f383577",
+     "Blooming Marsh"
+    ],
+    [
+     4,
+     "e580a229-e800-4746-9d37-c32fcef8de28",
+     "Blightstep Pathway // Searstep Pathway"
+    ],
+    [
+     1,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     1,
+     "f451b8f0-1ff5-4e8d-9f30-9352d83ed687",
+     "Den of the Bugbear"
+    ],
+    [
+     4,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     3,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "cef82674-1f61-407b-801b-a76a3803e598",
+     "Voldaren Epicure"
+    ],
+    [
+     3,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "3bc757c1-3adb-4321-8832-8e1cc9e687f7",
+     "Lurrus of the Dream-Den"
+    ],
+    [
+     2,
+     "60186579-285b-4034-a782-431f79df5b07",
+     "Go Blank"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "1779af8e-38fc-4043-b5fa-ee16a7ea840c",
+     "Voltage Surge"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Michael Bernat",
+   "place": 17,
+   "points": null,
+   "archetype": "Gruul Werewolves",
+   "format": "Alchemy",
+   "main": [
+    [
+     3,
+     "b347be2d-9aa1-42a9-b652-8fb032832f09",
+     "Halana and Alena, Partners"
+    ],
+    [
+     4,
+     "ea5fd21a-c23a-49ee-aab8-0a9618d65c11",
+     "Reckless Stormseeker // Storm-Charged Slasher"
+    ],
+    [
+     3,
+     "45d49831-548a-4a0e-9a18-9f7397913895",
+     "Tovolar, Dire Overlord // Tovolar, the Midnight Scourge"
+    ],
+    [
+     4,
+     "086a911f-9ed4-4260-ae46-58c9333b95f5",
+     "Werewolf Pack Leader"
+    ],
+    [
+     2,
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
+    ],
+    [
+     3,
+     "bb4d9770-f230-4413-a7a4-bb1f1303661a",
+     "Thundering Rebuke"
+    ],
+    [
+     1,
+     "1e6a24be-8281-41c1-a5ba-b68f0ef1d7b8",
+     "Snakeskin Veil"
+    ],
+    [
+     2,
+     "6a521eed-0965-4fce-8a11-190dc2863da8",
+     "Flame-Blessed Bolt"
+    ],
+    [
+     3,
+     "d1586808-efc2-469a-8384-ba4acf231e69",
+     "Ranger Class"
+    ],
+    [
+     1,
+     "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
+     "Sokenzan, Crucible of Defiance"
+    ],
+    [
+     2,
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "126e9140-2c05-4c00-8b01-5653456c736a",
+     "Lair of the Hydra"
+    ],
+    [
+     4,
+     "727ca426-f4cc-4218-8ae5-8c427af2e816",
+     "Cragcrown Pathway // Timbercrown Pathway"
+    ],
+    [
+     4,
+     "185c70c1-8403-4ae5-b45d-3679d4ee092a",
+     "Rockfall Vale"
+    ],
+    [
+     4,
+     "9696bb23-06f5-47d6-bc67-bff5f483379b",
+     "Town-Razer Tyrant"
+    ],
+    [
+     3,
+     "651a726b-2a2b-4a4e-bf80-72b3c6264687",
+     "Rahilda, Wanted Cutthroat // Rahilda, Feral Outlaw"
+    ],
+    [
+     4,
+     "70c9cfcf-6f23-41de-af63-dbe212018035",
+     "Tenacious Pup"
+    ],
+    [
+     3,
+     "c70598e1-30c6-4f92-a265-34a7a73bc2b8",
+     "Forsaken Crossroads"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "bb4d9770-f230-4413-a7a4-bb1f1303661a",
+     "Thundering Rebuke"
+    ],
+    [
+     2,
+     "1e6a24be-8281-41c1-a5ba-b68f0ef1d7b8",
+     "Snakeskin Veil"
+    ],
+    [
+     2,
+     "6a521eed-0965-4fce-8a11-190dc2863da8",
+     "Flame-Blessed Bolt"
+    ],
+    [
+     1,
+     "63a509ea-cedc-40e9-b4e8-0ff4fc356485",
+     "Wrenn and Seven"
+    ],
+    [
+     1,
+     "f227ce07-7e96-4a36-ab7c-9be6e777d649",
+     "Arlinn, the Pack's Hope // Arlinn, the Moon's Fury"
+    ],
+    [
+     2,
+     "215dfa88-b130-44df-9cfc-f1f0e4a36f4d",
+     "Volatile Arsonist // Dire-Strain Anarchist"
+    ],
+    [
+     2,
+     "9545f126-062f-4410-a362-e16255a128d6",
+     "Outland Liberator // Frenzied Trapbreaker"
+    ],
+    [
+     2,
+     "debbbdd8-c8e2-4384-bcac-dbdfb18b54fa",
+     "Tajuru Blightblade"
+    ],
+    [
+     1,
+     "75effdde-0427-4e5a-bd6d-c3118f301520",
+     "Tangletrap"
+    ],
+    [
+     1,
+     "7237d607-2613-4786-96d6-55792c2e02b9",
+     "Dragon's Fire"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Michael Bernat",
+   "place": 17,
+   "points": null,
+   "archetype": "Izzet Phoenix",
+   "format": "Historic",
+   "main": [
+    [
+     2,
+     "ea43fd04-e9fa-42fb-ba20-22dcc21c6c43",
+     "Stormwing Entity"
+    ],
+    [
+     1,
+     "22113051-c971-4108-953b-95356d21323a",
+     "Ox of Agonas"
+    ],
+    [
+     4,
+     "a80ea391-54d1-4b61-95a3-f8deb4cbe842",
+     "Arclight Phoenix"
+    ],
+    [
+     2,
+     "c8b4eba6-88ce-42d7-a235-5a4765a4a981",
+     "Crackling Drake"
+    ],
+    [
+     1,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     2,
+     "a9d8ab76-70a4-475e-b87e-4737c090553a",
+     "Sprite Dragon"
+    ],
+    [
+     4,
+     "0c016ccc-a341-4b76-87ba-69c639d2746d",
+     "Dragon's Rage Channeler"
+    ],
+    [
+     4,
+     "c7aecca5-2f67-4245-ab2d-e723d8b23a67",
+     "Expressive Iteration"
+    ],
+    [
+     1,
+     "d6fafb50-9531-4fbf-bb1e-ebb4dd39281c",
+     "Finale of Promise"
+    ],
+    [
+     2,
+     "468cfc88-a493-44dc-9d0a-63d9cc89c114",
+     "Pillar of Flame"
+    ],
+    [
+     4,
+     "3d6fa57a-aa53-4b5c-b8af-a7612c823117",
+     "Faithless Looting"
+    ],
+    [
+     1,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     4,
+     "b23cba46-6ed2-442d-bc39-7c4933f6b083",
+     "Unholy Heat"
+    ],
+    [
+     4,
+     "4c9bcba6-87b5-4fb3-97ee-6fe5b739337d",
+     "Consider"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     4,
+     "4722105b-0085-4bb8-bca1-9de0d3eb5600",
+     "Stormcarved Coast"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     1,
+     "f451b8f0-1ff5-4e8d-9f30-9352d83ed687",
+     "Den of the Bugbear"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     2,
+     "872bebff-720d-459b-8f86-fb9129a8d1fb",
+     "Svyelun of Sea and Sky"
+    ],
+    [
+     1,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
+     "Tormod's Crypt"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Kai Budde",
+   "place": 23,
+   "points": null,
+   "archetype": "Orzhov Venture",
+   "format": "Alchemy",
+   "main": [
+    [
+     2,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     2,
+     "907ae517-22d5-4ac7-bc3a-3f4d5eaeeb57",
+     "Valki, God of Lies // Tibalt, Cosmic Impostor"
+    ],
+    [
+     2,
+     "efcaadbe-24e3-4dfc-b08c-a910f003d427",
+     "Liesa, Forgotten Archangel"
+    ],
+    [
+     4,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     4,
+     "0e3f9345-d986-4d60-a343-45598ab59aff",
+     "Nadaar, Selfless Paladin"
+    ],
+    [
+     1,
+     "b72fde5e-862a-45e8-9880-f2c16975a9ac",
+     "Intrepid Adversary"
+    ],
+    [
+     1,
+     "6ec2a242-9068-4ee2-8ac8-8341cc570f56",
+     "Emeria's Call // Emeria, Shattered Skyclave"
+    ],
+    [
+     1,
+     "4236851b-5366-43a1-bde4-f525b4fbcbce",
+     "Bloodchief's Thirst"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     3,
+     "37783ce6-af58-4ef6-8ab4-587079970307",
+     "Hagra Mauling // Hagra Broodpit"
+    ],
+    [
+     1,
+     "94f0a572-e91c-4b56-a5d1-6cbbeabd210d",
+     "Infernal Grasp"
+    ],
+    [
+     2,
+     "5b8f0cdf-572d-4025-b930-79291f7c35be",
+     "Vanishing Verse"
+    ],
+    [
+     1,
+     "a9b8d020-4d72-4934-8942-df29ef19fc1d",
+     "Needleverge Pathway // Pillarverge Pathway"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     4,
+     "1c633e02-95ef-445e-b4e0-fbfbc5ed9cc9",
+     "Brightclimb Pathway // Grimclimb Pathway"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "c854ecb0-cc60-4c48-a9aa-7f2348a7a8c6",
+     "Shattered Sanctum"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     4,
+     "d4b9f9c2-f78e-4f1f-b189-81c84a9013a9",
+     "Citystalker Connoisseur"
+    ],
+    [
+     4,
+     "6aac0ae4-d9a7-4c40-a39e-229186c84d74",
+     "Triumphant Adventurer"
+    ],
+    [
+     4,
+     "d60c8cfe-435c-419e-a44b-b47d49d1afef",
+     "Precipitous Drop"
+    ],
+    [
+     4,
+     "c70598e1-30c6-4f92-a265-34a7a73bc2b8",
+     "Forsaken Crossroads"
+    ],
+    [
+     1,
+     "f086a63c-0c62-4674-bd27-82e7aed12b1a",
+     "Dungeon Descent"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "4236851b-5366-43a1-bde4-f525b4fbcbce",
+     "Bloodchief's Thirst"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "7a8edf45-206e-4d0e-bd69-06f1ca70d17c",
+     "Lolth, Spider Queen"
+    ],
+    [
+     4,
+     "0bbd6cad-9b6f-45a6-9f2e-d7b4853586ae",
+     "Graveyard Trespasser // Graveyard Glutton"
+    ],
+    [
+     1,
+     "0146f430-da82-48d3-a576-c2b05101797f",
+     "Dawnbringer Cleric"
+    ],
+    [
+     2,
+     "60186579-285b-4034-a782-431f79df5b07",
+     "Go Blank"
+    ],
+    [
+     2,
+     "b43e25d8-1c8b-4316-84f3-c4ec6f77092e",
+     "Thraben Exorcism"
+    ],
+    [
+     1,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     2,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Kai Budde",
+   "place": 23,
+   "points": null,
+   "archetype": "Izzet Phoenix",
+   "format": "Historic",
+   "main": [
+    [
+     2,
+     "ea43fd04-e9fa-42fb-ba20-22dcc21c6c43",
+     "Stormwing Entity"
+    ],
+    [
+     1,
+     "22113051-c971-4108-953b-95356d21323a",
+     "Ox of Agonas"
+    ],
+    [
+     4,
+     "a80ea391-54d1-4b61-95a3-f8deb4cbe842",
+     "Arclight Phoenix"
+    ],
+    [
+     2,
+     "c8b4eba6-88ce-42d7-a235-5a4765a4a981",
+     "Crackling Drake"
+    ],
+    [
+     2,
+     "a9d8ab76-70a4-475e-b87e-4737c090553a",
+     "Sprite Dragon"
+    ],
+    [
+     4,
+     "0c016ccc-a341-4b76-87ba-69c639d2746d",
+     "Dragon's Rage Channeler"
+    ],
+    [
+     1,
+     "d6fafb50-9531-4fbf-bb1e-ebb4dd39281c",
+     "Finale of Promise"
+    ],
+    [
+     4,
+     "c7aecca5-2f67-4245-ab2d-e723d8b23a67",
+     "Expressive Iteration"
+    ],
+    [
+     4,
+     "3d6fa57a-aa53-4b5c-b8af-a7612c823117",
+     "Faithless Looting"
+    ],
+    [
+     2,
+     "468cfc88-a493-44dc-9d0a-63d9cc89c114",
+     "Pillar of Flame"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     4,
+     "b23cba46-6ed2-442d-bc39-7c4933f6b083",
+     "Unholy Heat"
+    ],
+    [
+     4,
+     "4c9bcba6-87b5-4fb3-97ee-6fe5b739337d",
+     "Consider"
+    ],
+    [
+     1,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     4,
+     "4722105b-0085-4bb8-bca1-9de0d3eb5600",
+     "Stormcarved Coast"
+    ],
+    [
+     1,
+     "144119bc-7fd1-45c5-9e29-f742e7c255ac",
+     "Clearwater Pathway // Murkwater Pathway"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     2,
+     "e580a229-e800-4746-9d37-c32fcef8de28",
+     "Blightstep Pathway // Searstep Pathway"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     2,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     1,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "5b8be856-c08d-4356-925d-fce843565189",
+     "Hidetsugu Consumes All // Vessel of the All-Consuming"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "6a521eed-0965-4fce-8a11-190dc2863da8",
+     "Flame-Blessed Bolt"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Paulo Vitor Damo da Rosa",
+   "place": 28,
+   "points": null,
+   "archetype": "Mono-White Aggro",
+   "format": "Alchemy",
+   "main": [
+    [
+     2,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     4,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     1,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ],
+    [
+     2,
+     "8c4d7cbc-9cfc-4f0a-8844-e458ab806056",
+     "Elite Spellbinder"
+    ],
+    [
+     4,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     4,
+     "9b7f1d05-707c-4ed3-9f0e-8ced1232c2ee",
+     "Thalia, Guardian of Thraben"
+    ],
+    [
+     1,
+     "bc79eb3c-33e2-4820-a59c-92a6271fd725",
+     "Fleeting Spirit"
+    ],
+    [
+     4,
+     "317169b8-9014-48e6-862b-ca21b706846e",
+     "Hopeful Initiate"
+    ],
+    [
+     2,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     1,
+     "1e4146d2-cfa0-4f5e-9761-3c83519b90c3",
+     "Cave of the Frost Dragon"
+    ],
+    [
+     3,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     17,
+     "ac8cc74d-e43b-4118-bba0-dfa8b9c04d45",
+     "Snow-Covered Plains"
+    ],
+    [
+     4,
+     "203fcca2-943c-4ea1-a5e0-88b42c24ae6d",
+     "Inquisitor Captain"
+    ],
+    [
+     3,
+     "cb9994b9-924b-4e10-9075-9cfbec88f2bf",
+     "Luminarch Aspirant"
+    ],
+    [
+     4,
+     "a5550795-8cd3-4f29-a9df-02c48b124dbc",
+     "Sigardian Evangel"
+    ],
+    [
+     4,
+     "f74107d5-fb4a-464b-9251-42b84d91775d",
+     "Faceless Haven"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     1,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ],
+    [
+     2,
+     "8c4d7cbc-9cfc-4f0a-8844-e458ab806056",
+     "Elite Spellbinder"
+    ],
+    [
+     3,
+     "bc79eb3c-33e2-4820-a59c-92a6271fd725",
+     "Fleeting Spirit"
+    ],
+    [
+     2,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     1,
+     "697ac261-263b-4879-bf45-6d10d23312ae",
+     "Ao, the Dawn Sky"
+    ],
+    [
+     1,
+     "8e04a5e0-e22c-430b-a39a-c9f38e16ea86",
+     "Guardian of Faith"
+    ],
+    [
+     2,
+     "38515f89-348b-4cf3-b7bd-1f6fe4ce2fba",
+     "Adeline, Resplendent Cathar"
+    ],
+    [
+     2,
+     "1f938353-9081-4dc1-b8e7-d18ece038bd4",
+     "Valorous Stance"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Paulo Vitor Damo da Rosa",
+   "place": 28,
+   "points": null,
+   "archetype": "Golgari Food",
+   "format": "Historic",
+   "main": [
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     4,
+     "8fb48d65-406b-4231-83ea-9cf3bb8dff76",
+     "Ravenous Squirrel"
+    ],
+    [
+     1,
+     "6e760cfe-45b9-4a3f-b2e2-4ca6ec2bd13a",
+     "Bone Shards"
+    ],
+    [
+     2,
+     "544acde0-850d-4c4f-8389-e22930d87345",
+     "Mortality Spear"
+    ],
+    [
+     4,
+     "457af74a-02b3-4659-846d-63e482667f34",
+     "Deadly Dispute"
+    ],
+    [
+     2,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     4,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ],
+    [
+     2,
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
+    ],
+    [
+     2,
+     "1861e642-21d5-4232-89f3-b5557f2946c1",
+     "Phyrexian Tower"
+    ],
+    [
+     1,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     2,
+     "b2d5ba45-8674-4428-89db-c2bbbf0bf5c5",
+     "Khalni Garden"
+    ],
+    [
+     2,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     4,
+     "868e6e68-4367-4073-a864-235d5961ae56",
+     "Darkbore Pathway // Slitherbore Pathway"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "66fa2326-1b5d-41fb-b919-83bf9f383577",
+     "Blooming Marsh"
+    ],
+    [
+     2,
+     "263d9b81-22ac-443a-a43a-3363652d554d",
+     "Cursebound Witch"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3bc757c1-3adb-4321-8832-8e1cc9e687f7",
+     "Lurrus of the Dream-Den"
+    ],
+    [
+     2,
+     "8bd41805-5903-4f3f-927e-2391f0ab9478",
+     "Graf Reaver"
+    ],
+    [
+     2,
+     "9545f126-062f-4410-a362-e16255a128d6",
+     "Outland Liberator // Frenzied Trapbreaker"
+    ],
+    [
+     2,
+     "15e5136e-ed15-49a8-b027-e09436673fb4",
+     "Culling Ritual"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
+     "Tormod's Crypt"
+    ],
+    [
+     1,
+     "be2a4bc4-8af6-48c5-9421-32d26272e71a",
+     "Arguel's Blood Fast // Temple of Aclazotz"
+    ],
+    [
+     1,
+     "647ca69e-cc01-4b2b-b376-bee2a98331e8",
+     "Phyrexian Reclamation"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Thiago Saporito",
+   "place": 29,
+   "points": null,
+   "archetype": "Boros Aggro",
+   "format": "Alchemy",
+   "main": [
+    [
+     2,
+     "35ae7b25-6d0f-49f8-a40d-dd2cf88e6f44",
+     "Reidane, God of the Worthy // Valkmira, Protector's Shield"
+    ],
+    [
+     2,
+     "8c4d7cbc-9cfc-4f0a-8844-e458ab806056",
+     "Elite Spellbinder"
+    ],
+    [
+     3,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ],
+    [
+     3,
+     "38515f89-348b-4cf3-b7bd-1f6fe4ce2fba",
+     "Adeline, Resplendent Cathar"
+    ],
+    [
+     4,
+     "9b7f1d05-707c-4ed3-9f0e-8ced1232c2ee",
+     "Thalia, Guardian of Thraben"
+    ],
+    [
+     3,
+     "b72fde5e-862a-45e8-9880-f2c16975a9ac",
+     "Intrepid Adversary"
+    ],
+    [
+     4,
+     "317169b8-9014-48e6-862b-ca21b706846e",
+     "Hopeful Initiate"
+    ],
+    [
+     3,
+     "c739e180-2f14-41ed-8e7e-50b7df985f35",
+     "Rabbit Battery"
+    ],
+    [
+     2,
+     "35bba442-1aec-4d33-b502-4c580d61644b",
+     "Fateful Absence"
+    ],
+    [
+     4,
+     "535916f8-b51a-4414-8ab0-fdccdefd9433",
+     "Kumano Faces Kakkazan // Etching of Kumano"
+    ],
+    [
+     3,
+     "6107f9aa-3373-4166-b4b8-a26fd6d69c72",
+     "Showdown of the Skalds"
+    ],
+    [
+     4,
+     "651dea9c-2375-4e44-8e65-ba8e40f0c0ef",
+     "Furycalm Snarl"
+    ],
+    [
+     4,
+     "a9b8d020-4d72-4934-8942-df29ef19fc1d",
+     "Needleverge Pathway // Pillarverge Pathway"
+    ],
+    [
+     1,
+     "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
+     "Sokenzan, Crucible of Defiance"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     8,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "f451b8f0-1ff5-4e8d-9f30-9352d83ed687",
+     "Den of the Bugbear"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     3,
+     "651a726b-2a2b-4a4e-bf80-72b3c6264687",
+     "Rahilda, Wanted Cutthroat // Rahilda, Feral Outlaw"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "8c4d7cbc-9cfc-4f0a-8844-e458ab806056",
+     "Elite Spellbinder"
+    ],
+    [
+     1,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ],
+    [
+     1,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     4,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     2,
+     "8e04a5e0-e22c-430b-a39a-c9f38e16ea86",
+     "Guardian of Faith"
+    ],
+    [
+     2,
+     "1f938353-9081-4dc1-b8e7-d18ece038bd4",
+     "Valorous Stance"
+    ],
+    [
+     3,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220818060154/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-4",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Reid Duke",
+   "place": 31,
+   "points": null,
+   "archetype": "Orzhov Venture",
+   "format": "Alchemy",
+   "main": [
+    [
+     2,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     1,
+     "907ae517-22d5-4ac7-bc3a-3f4d5eaeeb57",
+     "Valki, God of Lies // Tibalt, Cosmic Impostor"
+    ],
+    [
+     2,
+     "efcaadbe-24e3-4dfc-b08c-a910f003d427",
+     "Liesa, Forgotten Archangel"
+    ],
+    [
+     4,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     4,
+     "0e3f9345-d986-4d60-a343-45598ab59aff",
+     "Nadaar, Selfless Paladin"
+    ],
+    [
+     1,
+     "cf18a1ca-1fb5-4c90-b20a-6ae2fb54a9bb",
+     "Humiliate"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "37783ce6-af58-4ef6-8ab4-587079970307",
+     "Hagra Mauling // Hagra Broodpit"
+    ],
+    [
+     1,
+     "ea935885-acbc-450d-a3ad-f80c09e12ce7",
+     "Power Word Kill"
+    ],
+    [
+     2,
+     "5b8f0cdf-572d-4025-b930-79291f7c35be",
+     "Vanishing Verse"
+    ],
+    [
+     2,
+     "ed06e421-480c-40c8-8c3e-1e466e5327b2",
+     "March of Otherworldly Light"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     4,
+     "c854ecb0-cc60-4c48-a9aa-7f2348a7a8c6",
+     "Shattered Sanctum"
+    ],
+    [
+     4,
+     "1c633e02-95ef-445e-b4e0-fbfbc5ed9cc9",
+     "Brightclimb Pathway // Grimclimb Pathway"
+    ],
+    [
+     4,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "d4b9f9c2-f78e-4f1f-b189-81c84a9013a9",
+     "Citystalker Connoisseur"
+    ],
+    [
+     4,
+     "6aac0ae4-d9a7-4c40-a39e-229186c84d74",
+     "Triumphant Adventurer"
+    ],
+    [
+     4,
+     "d60c8cfe-435c-419e-a44b-b47d49d1afef",
+     "Precipitous Drop"
+    ],
+    [
+     4,
+     "c70598e1-30c6-4f92-a265-34a7a73bc2b8",
+     "Forsaken Crossroads"
+    ],
+    [
+     1,
+     "f086a63c-0c62-4674-bd27-82e7aed12b1a",
+     "Dungeon Descent"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     4,
+     "0bbd6cad-9b6f-45a6-9f2e-d7b4853586ae",
+     "Graveyard Trespasser // Graveyard Glutton"
+    ],
+    [
+     2,
+     "0146f430-da82-48d3-a576-c2b05101797f",
+     "Dawnbringer Cleric"
+    ],
+    [
+     2,
+     "60186579-285b-4034-a782-431f79df5b07",
+     "Go Blank"
+    ],
+    [
+     2,
+     "4236851b-5366-43a1-bde4-f525b4fbcbce",
+     "Bloodchief's Thirst"
+    ],
+    [
+     1,
+     "b43e25d8-1c8b-4316-84f3-c4ec6f77092e",
+     "Thraben Exorcism"
+    ],
+    [
+     2,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Reid Duke",
+   "place": 31,
+   "points": null,
+   "archetype": "Izzet Phoenix",
+   "format": "Historic",
+   "main": [
+    [
+     2,
+     "ea43fd04-e9fa-42fb-ba20-22dcc21c6c43",
+     "Stormwing Entity"
+    ],
+    [
+     1,
+     "22113051-c971-4108-953b-95356d21323a",
+     "Ox of Agonas"
+    ],
+    [
+     4,
+     "a80ea391-54d1-4b61-95a3-f8deb4cbe842",
+     "Arclight Phoenix"
+    ],
+    [
+     2,
+     "c8b4eba6-88ce-42d7-a235-5a4765a4a981",
+     "Crackling Drake"
+    ],
+    [
+     2,
+     "a9d8ab76-70a4-475e-b87e-4737c090553a",
+     "Sprite Dragon"
+    ],
+    [
+     4,
+     "0c016ccc-a341-4b76-87ba-69c639d2746d",
+     "Dragon's Rage Channeler"
+    ],
+    [
+     1,
+     "d6fafb50-9531-4fbf-bb1e-ebb4dd39281c",
+     "Finale of Promise"
+    ],
+    [
+     4,
+     "c7aecca5-2f67-4245-ab2d-e723d8b23a67",
+     "Expressive Iteration"
+    ],
+    [
+     4,
+     "3d6fa57a-aa53-4b5c-b8af-a7612c823117",
+     "Faithless Looting"
+    ],
+    [
+     2,
+     "468cfc88-a493-44dc-9d0a-63d9cc89c114",
+     "Pillar of Flame"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "4c9bcba6-87b5-4fb3-97ee-6fe5b739337d",
+     "Consider"
+    ],
+    [
+     4,
+     "b23cba46-6ed2-442d-bc39-7c4933f6b083",
+     "Unholy Heat"
+    ],
+    [
+     4,
+     "4722105b-0085-4bb8-bca1-9de0d3eb5600",
+     "Stormcarved Coast"
+    ],
+    [
+     2,
+     "144119bc-7fd1-45c5-9e29-f742e7c255ac",
+     "Clearwater Pathway // Murkwater Pathway"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     2,
+     "e580a229-e800-4746-9d37-c32fcef8de28",
+     "Blightstep Pathway // Searstep Pathway"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     2,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     1,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "5b8be856-c08d-4356-925d-fce843565189",
+     "Hidetsugu Consumes All // Vessel of the All-Consuming"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "6a521eed-0965-4fce-8a11-190dc2863da8",
+     "Flame-Blessed Bolt"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Russell Salerno",
+   "place": 38,
+   "points": null,
+   "archetype": "Mono-White Aggro",
+   "format": "Alchemy",
+   "main": [
+    [
+     2,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     2,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ],
+    [
+     4,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     1,
+     "35ae7b25-6d0f-49f8-a40d-dd2cf88e6f44",
+     "Reidane, God of the Worthy // Valkmira, Protector's Shield"
+    ],
+    [
+     4,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     2,
+     "b72fde5e-862a-45e8-9880-f2c16975a9ac",
+     "Intrepid Adversary"
+    ],
+    [
+     3,
+     "9b7f1d05-707c-4ed3-9f0e-8ced1232c2ee",
+     "Thalia, Guardian of Thraben"
+    ],
+    [
+     1,
+     "a6eb06dc-a62d-4fdb-b336-e304d8d68c92",
+     "Usher of the Fallen"
+    ],
+    [
+     4,
+     "317169b8-9014-48e6-862b-ca21b706846e",
+     "Hopeful Initiate"
+    ],
+    [
+     1,
+     "1e4146d2-cfa0-4f5e-9761-3c83519b90c3",
+     "Cave of the Frost Dragon"
+    ],
+    [
+     19,
+     "ac8cc74d-e43b-4118-bba0-dfa8b9c04d45",
+     "Snow-Covered Plains"
+    ],
+    [
+     2,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     4,
+     "203fcca2-943c-4ea1-a5e0-88b42c24ae6d",
+     "Inquisitor Captain"
+    ],
+    [
+     1,
+     "89c85ad7-896d-44e6-a274-749a0be33ea7",
+     "Captain Eberhart"
+    ],
+    [
+     2,
+     "a5550795-8cd3-4f29-a9df-02c48b124dbc",
+     "Sigardian Evangel"
+    ],
+    [
+     4,
+     "cb9994b9-924b-4e10-9075-9cfbec88f2bf",
+     "Luminarch Aspirant"
+    ],
+    [
+     4,
+     "f74107d5-fb4a-464b-9251-42b84d91775d",
+     "Faceless Haven"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     2,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ],
+    [
+     2,
+     "35ae7b25-6d0f-49f8-a40d-dd2cf88e6f44",
+     "Reidane, God of the Worthy // Valkmira, Protector's Shield"
+    ],
+    [
+     3,
+     "8c4d7cbc-9cfc-4f0a-8844-e458ab806056",
+     "Elite Spellbinder"
+    ],
+    [
+     3,
+     "8e04a5e0-e22c-430b-a39a-c9f38e16ea86",
+     "Guardian of Faith"
+    ],
+    [
+     1,
+     "1f938353-9081-4dc1-b8e7-d18ece038bd4",
+     "Valorous Stance"
+    ],
+    [
+     3,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220818060154/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-4",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Márcio Carvalho",
+   "place": 41,
+   "points": null,
+   "archetype": "Mono-White Aggro",
+   "format": "Alchemy",
+   "main": [
+    [
+     4,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ],
+    [
+     1,
+     "8c4d7cbc-9cfc-4f0a-8844-e458ab806056",
+     "Elite Spellbinder"
+    ],
+    [
+     3,
+     "38515f89-348b-4cf3-b7bd-1f6fe4ce2fba",
+     "Adeline, Resplendent Cathar"
+    ],
+    [
+     3,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     2,
+     "b72fde5e-862a-45e8-9880-f2c16975a9ac",
+     "Intrepid Adversary"
+    ],
+    [
+     3,
+     "410f5067-3380-4afb-9881-4b3bf0268493",
+     "Sungold Sentinel"
+    ],
+    [
+     4,
+     "9b7f1d05-707c-4ed3-9f0e-8ced1232c2ee",
+     "Thalia, Guardian of Thraben"
+    ],
+    [
+     4,
+     "317169b8-9014-48e6-862b-ca21b706846e",
+     "Hopeful Initiate"
+    ],
+    [
+     4,
+     "87266dec-ac03-4f21-b235-67c14c3024db",
+     "Stonebinder's Familiar"
+    ],
+    [
+     2,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     19,
+     "ac8cc74d-e43b-4118-bba0-dfa8b9c04d45",
+     "Snow-Covered Plains"
+    ],
+    [
+     4,
+     "203fcca2-943c-4ea1-a5e0-88b42c24ae6d",
+     "Inquisitor Captain"
+    ],
+    [
+     2,
+     "a5550795-8cd3-4f29-a9df-02c48b124dbc",
+     "Sigardian Evangel"
+    ],
+    [
+     4,
+     "f74107d5-fb4a-464b-9251-42b84d91775d",
+     "Faceless Haven"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "8c4d7cbc-9cfc-4f0a-8844-e458ab806056",
+     "Elite Spellbinder"
+    ],
+    [
+     1,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     2,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     2,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     2,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     1,
+     "35ae7b25-6d0f-49f8-a40d-dd2cf88e6f44",
+     "Reidane, God of the Worthy // Valkmira, Protector's Shield"
+    ],
+    [
+     2,
+     "1f938353-9081-4dc1-b8e7-d18ece038bd4",
+     "Valorous Stance"
+    ],
+    [
+     2,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Márcio Carvalho",
+   "place": 41,
+   "points": null,
+   "archetype": "Azorius Control",
+   "format": "Historic",
+   "main": [
+    [
+     4,
+     "f2f165b6-ef0a-42ad-9352-ba68be8248b0",
+     "Teferi, Hero of Dominaria"
+    ],
+    [
+     2,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     3,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     1,
+     "56fd8895-3be2-4591-86fa-87567d9cdc14",
+     "Commit // Memory"
+    ],
+    [
+     1,
+     "4eb813fd-2d5a-4b02-8193-662681ef4e7d",
+     "Farewell"
+    ],
+    [
+     1,
+     "d057289d-5e28-43d5-8ff3-4a1bc723477d",
+     "Day of Judgment"
+    ],
+    [
+     1,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     2,
+     "e6fd55f2-7e26-469c-a44a-ea2eb90e19a9",
+     "Memory Deluge"
+    ],
+    [
+     4,
+     "85cbb035-25df-43bb-ae06-ab098f448b02",
+     "Archmage's Charm"
+    ],
+    [
+     2,
+     "941a4b14-ea2a-4bd0-8cc2-d609f80df32c",
+     "Jwari Disruption // Jwari Ruins"
+    ],
+    [
+     2,
+     "35bba442-1aec-4d33-b502-4c580d61644b",
+     "Fateful Absence"
+    ],
+    [
+     2,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     4,
+     "ed06e421-480c-40c8-8c3e-1e466e5327b2",
+     "March of Otherworldly Light"
+    ],
+    [
+     2,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     2,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     1,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     4,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     2,
+     "087c8c0e-a91c-4e3c-8387-9312db01f343",
+     "Hall of Storm Giants"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     1,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "f0ec8681-da50-466b-8cdd-1dc710deccd9",
+     "Deserted Beach"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     4,
+     "406eabe2-df62-49e2-bb39-c0227509d875",
+     "Irrigated Farmland"
+    ],
+    [
+     4,
+     "461b3f2f-fcee-4160-abfa-061f8b6a784f",
+     "Hengegate Pathway // Mistgate Pathway"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     1,
+     "4eb813fd-2d5a-4b02-8193-662681ef4e7d",
+     "Farewell"
+    ],
+    [
+     2,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     2,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     2,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     1,
+     "c45e96cb-2539-4e00-9fff-782a182c2f4b",
+     "Nezahal, Primal Tide"
+    ],
+    [
+     1,
+     "0e11792b-7fe5-4208-aa0b-e5d09b2b65fe",
+     "Baneslayer Angel"
+    ],
+    [
+     1,
+     "592c91fc-6430-4c76-9460-65f047350f67",
+     "Lyra Dawnbringer"
+    ],
+    [
+     2,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Louis-Samuel Deltour",
+   "place": 42,
+   "points": null,
+   "archetype": "Mardu Midrange",
+   "format": "Alchemy",
+   "main": [
+    [
+     1,
+     "7a8edf45-206e-4d0e-bd69-06f1ca70d17c",
+     "Lolth, Spider Queen"
+    ],
+    [
+     2,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     2,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     2,
+     "907ae517-22d5-4ac7-bc3a-3f4d5eaeeb57",
+     "Valki, God of Lies // Tibalt, Cosmic Impostor"
+    ],
+    [
+     2,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     4,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     3,
+     "8bed92cc-b3f8-4201-bcbc-44535ff1bd96",
+     "Tainted Adversary"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "ea935885-acbc-450d-a3ad-f80c09e12ce7",
+     "Power Word Kill"
+    ],
+    [
+     3,
+     "5b8f0cdf-572d-4025-b930-79291f7c35be",
+     "Vanishing Verse"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     2,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ],
+    [
+     1,
+     "1e4146d2-cfa0-4f5e-9761-3c83519b90c3",
+     "Cave of the Frost Dragon"
+    ],
+    [
+     2,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "c854ecb0-cc60-4c48-a9aa-7f2348a7a8c6",
+     "Shattered Sanctum"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     4,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     4,
+     "5ad0b405-cca4-475e-985c-4d7e3599d87e",
+     "Sundown Pass"
+    ],
+    [
+     2,
+     "a9b8d020-4d72-4934-8942-df29ef19fc1d",
+     "Needleverge Pathway // Pillarverge Pathway"
+    ],
+    [
+     4,
+     "1c633e02-95ef-445e-b4e0-fbfbc5ed9cc9",
+     "Brightclimb Pathway // Grimclimb Pathway"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "d4b9f9c2-f78e-4f1f-b189-81c84a9013a9",
+     "Citystalker Connoisseur"
+    ],
+    [
+     2,
+     "6aac0ae4-d9a7-4c40-a39e-229186c84d74",
+     "Triumphant Adventurer"
+    ],
+    [
+     3,
+     "c70598e1-30c6-4f92-a265-34a7a73bc2b8",
+     "Forsaken Crossroads"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     2,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ],
+    [
+     1,
+     "efcaadbe-24e3-4dfc-b08c-a910f003d427",
+     "Liesa, Forgotten Archangel"
+    ],
+    [
+     1,
+     "60186579-285b-4034-a782-431f79df5b07",
+     "Go Blank"
+    ],
+    [
+     1,
+     "4236851b-5366-43a1-bde4-f525b4fbcbce",
+     "Bloodchief's Thirst"
+    ],
+    [
+     2,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     1,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     2,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Louis-Samuel Deltour",
+   "place": 42,
+   "points": null,
+   "archetype": "Jeskai Control",
+   "format": "Historic",
+   "main": [
+    [
+     4,
+     "f2f165b6-ef0a-42ad-9352-ba68be8248b0",
+     "Teferi, Hero of Dominaria"
+    ],
+    [
+     3,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     2,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     1,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     1,
+     "d057289d-5e28-43d5-8ff3-4a1bc723477d",
+     "Day of Judgment"
+    ],
+    [
+     4,
+     "c7aecca5-2f67-4245-ab2d-e723d8b23a67",
+     "Expressive Iteration"
+    ],
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     4,
+     "85cbb035-25df-43bb-ae06-ab098f448b02",
+     "Archmage's Charm"
+    ],
+    [
+     4,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     2,
+     "941a4b14-ea2a-4bd0-8cc2-d609f80df32c",
+     "Jwari Disruption // Jwari Ruins"
+    ],
+    [
+     4,
+     "ed06e421-480c-40c8-8c3e-1e466e5327b2",
+     "March of Otherworldly Light"
+    ],
+    [
+     2,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     2,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     3,
+     "f0ec8681-da50-466b-8cdd-1dc710deccd9",
+     "Deserted Beach"
+    ],
+    [
+     1,
+     "f8f4fc60-725d-46d8-8e8f-e68e00d20589",
+     "Castle Ardenvale"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     3,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     1,
+     "087c8c0e-a91c-4e3c-8387-9312db01f343",
+     "Hall of Storm Giants"
+    ],
+    [
+     2,
+     "6a6c5e17-6465-4a1f-9d63-8a3ce2edc522",
+     "Sulfur Falls"
+    ],
+    [
+     2,
+     "4722105b-0085-4bb8-bca1-9de0d3eb5600",
+     "Stormcarved Coast"
+    ],
+    [
+     4,
+     "c7fa1dda-9312-4ec8-82cd-a1ba7bc33497",
+     "Raugrin Triome"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     1,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     2,
+     "661b2159-4040-4a44-b182-46085416ebd9",
+     "Dream Trawler"
+    ],
+    [
+     1,
+     "35428c77-9731-4d4d-8f75-e939a491cf86",
+     "Kaheera, the Orphanguard"
+    ],
+    [
+     4,
+     "51233ade-70cd-4539-9f41-5ffab761da54",
+     "Malevolent Hermit // Benevolent Geist"
+    ],
+    [
+     2,
+     "3a747893-a514-4689-8486-ecccf654fecb",
+     "Fry"
+    ],
+    [
+     2,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Luis Salvatto",
+   "place": 44,
+   "points": null,
+   "archetype": "Mono-White Aggro",
+   "format": "Alchemy",
+   "main": [
+    [
+     2,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     3,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     4,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     2,
+     "8c4d7cbc-9cfc-4f0a-8844-e458ab806056",
+     "Elite Spellbinder"
+    ],
+    [
+     2,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ],
+    [
+     4,
+     "9b7f1d05-707c-4ed3-9f0e-8ced1232c2ee",
+     "Thalia, Guardian of Thraben"
+    ],
+    [
+     2,
+     "b72fde5e-862a-45e8-9880-f2c16975a9ac",
+     "Intrepid Adversary"
+    ],
+    [
+     2,
+     "bc79eb3c-33e2-4820-a59c-92a6271fd725",
+     "Fleeting Spirit"
+    ],
+    [
+     3,
+     "317169b8-9014-48e6-862b-ca21b706846e",
+     "Hopeful Initiate"
+    ],
+    [
+     2,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     2,
+     "1e4146d2-cfa0-4f5e-9761-3c83519b90c3",
+     "Cave of the Frost Dragon"
+    ],
+    [
+     3,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     17,
+     "ac8cc74d-e43b-4118-bba0-dfa8b9c04d45",
+     "Snow-Covered Plains"
+    ],
+    [
+     4,
+     "203fcca2-943c-4ea1-a5e0-88b42c24ae6d",
+     "Inquisitor Captain"
+    ],
+    [
+     4,
+     "a5550795-8cd3-4f29-a9df-02c48b124dbc",
+     "Sigardian Evangel"
+    ],
+    [
+     4,
+     "f74107d5-fb4a-464b-9251-42b84d91775d",
+     "Faceless Haven"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     1,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     2,
+     "8c4d7cbc-9cfc-4f0a-8844-e458ab806056",
+     "Elite Spellbinder"
+    ],
+    [
+     2,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ],
+    [
+     1,
+     "bc79eb3c-33e2-4820-a59c-92a6271fd725",
+     "Fleeting Spirit"
+    ],
+    [
+     2,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     2,
+     "38515f89-348b-4cf3-b7bd-1f6fe4ce2fba",
+     "Adeline, Resplendent Cathar"
+    ],
+    [
+     2,
+     "8e04a5e0-e22c-430b-a39a-c9f38e16ea86",
+     "Guardian of Faith"
+    ],
+    [
+     2,
+     "1f938353-9081-4dc1-b8e7-d18ece038bd4",
+     "Valorous Stance"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220818060154/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-4",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Keisuke Sato",
+   "place": 46,
+   "points": null,
+   "archetype": "Mono-White Aggro",
+   "format": "Alchemy",
+   "main": [
+    [
+     1,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     1,
+     "843c9962-dee1-449d-8106-6383df32bcf6",
+     "Legion Angel"
+    ],
+    [
+     4,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     2,
+     "38515f89-348b-4cf3-b7bd-1f6fe4ce2fba",
+     "Adeline, Resplendent Cathar"
+    ],
+    [
+     4,
+     "8c4d7cbc-9cfc-4f0a-8844-e458ab806056",
+     "Elite Spellbinder"
+    ],
+    [
+     1,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ],
+    [
+     3,
+     "9b7f1d05-707c-4ed3-9f0e-8ced1232c2ee",
+     "Thalia, Guardian of Thraben"
+    ],
+    [
+     4,
+     "317169b8-9014-48e6-862b-ca21b706846e",
+     "Hopeful Initiate"
+    ],
+    [
+     3,
+     "a6eb06dc-a62d-4fdb-b336-e304d8d68c92",
+     "Usher of the Fallen"
+    ],
+    [
+     1,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     1,
+     "1e4146d2-cfa0-4f5e-9761-3c83519b90c3",
+     "Cave of the Frost Dragon"
+    ],
+    [
+     19,
+     "ac8cc74d-e43b-4118-bba0-dfa8b9c04d45",
+     "Snow-Covered Plains"
+    ],
+    [
+     2,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     4,
+     "203fcca2-943c-4ea1-a5e0-88b42c24ae6d",
+     "Inquisitor Captain"
+    ],
+    [
+     3,
+     "cb9994b9-924b-4e10-9075-9cfbec88f2bf",
+     "Luminarch Aspirant"
+    ],
+    [
+     4,
+     "a5550795-8cd3-4f29-a9df-02c48b124dbc",
+     "Sigardian Evangel"
+    ],
+    [
+     3,
+     "f74107d5-fb4a-464b-9251-42b84d91775d",
+     "Faceless Haven"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     3,
+     "843c9962-dee1-449d-8106-6383df32bcf6",
+     "Legion Angel"
+    ],
+    [
+     3,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ],
+    [
+     2,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     1,
+     "35ae7b25-6d0f-49f8-a40d-dd2cf88e6f44",
+     "Reidane, God of the Worthy // Valkmira, Protector's Shield"
+    ],
+    [
+     1,
+     "8e04a5e0-e22c-430b-a39a-c9f38e16ea86",
+     "Guardian of Faith"
+    ],
+    [
+     1,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     2,
+     "1f938353-9081-4dc1-b8e7-d18ece038bd4",
+     "Valorous Stance"
+    ],
+    [
+     1,
+     "ed06e421-480c-40c8-8c3e-1e466e5327b2",
+     "March of Otherworldly Light"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220818060154/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-4",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Chris Botelho",
+   "place": 48,
+   "points": null,
+   "archetype": "Jeskai Hinata",
+   "format": "Alchemy",
+   "main": [
+    [
+     1,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     4,
+     "aee473c7-c659-421c-96b5-05f57ca2ed97",
+     "Hinata, Dawn-Crowned"
+    ],
+    [
+     4,
+     "985f9dd7-e693-48ff-9dd6-a1a3cbaa236b",
+     "Magma Opus"
+    ],
+    [
+     2,
+     "d7d2f701-77df-4169-bf98-0d51d6886e9b",
+     "Behold the Multiverse"
+    ],
+    [
+     4,
+     "498c10c9-253d-4b15-b48c-1509381b17e8",
+     "Unexpected Windfall"
+    ],
+    [
+     1,
+     "b0182ca0-f353-4012-9121-6f4ac9f7a046",
+     "Silundi Vision // Silundi Isle"
+    ],
+    [
+     3,
+     "c51ed6e3-813b-49c4-b1de-7f92a77f8f6e",
+     "Galvanic Iteration"
+    ],
+    [
+     1,
+     "f7e55117-69fb-412e-b16e-d92e0f95f629",
+     "Cathartic Pyre"
+    ],
+    [
+     3,
+     "941a4b14-ea2a-4bd0-8cc2-d609f80df32c",
+     "Jwari Disruption // Jwari Ruins"
+    ],
+    [
+     4,
+     "35bba442-1aec-4d33-b502-4c580d61644b",
+     "Fateful Absence"
+    ],
+    [
+     3,
+     "318f7f70-e374-40ef-8afb-3389c10461d8",
+     "Syncopate"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "a9b8d020-4d72-4934-8942-df29ef19fc1d",
+     "Needleverge Pathway // Pillarverge Pathway"
+    ],
+    [
+     3,
+     "4722105b-0085-4bb8-bca1-9de0d3eb5600",
+     "Stormcarved Coast"
+    ],
+    [
+     2,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     2,
+     "f0ec8681-da50-466b-8cdd-1dc710deccd9",
+     "Deserted Beach"
+    ],
+    [
+     3,
+     "461b3f2f-fcee-4160-abfa-061f8b6a784f",
+     "Hengegate Pathway // Mistgate Pathway"
+    ],
+    [
+     3,
+     "5ad0b405-cca4-475e-985c-4d7e3599d87e",
+     "Sundown Pass"
+    ],
+    [
+     1,
+     "087c8c0e-a91c-4e3c-8387-9312db01f343",
+     "Hall of Storm Giants"
+    ],
+    [
+     2,
+     "071fc287-c492-469c-8146-0570565231f2",
+     "Unexpected Conversion"
+    ],
+    [
+     4,
+     "7b1c1a0c-f443-4eb5-a430-9eea886361ca",
+     "Divide by Zero"
+    ],
+    [
+     3,
+     "c70598e1-30c6-4f92-a265-34a7a73bc2b8",
+     "Forsaken Crossroads"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "d7d2f701-77df-4169-bf98-0d51d6886e9b",
+     "Behold the Multiverse"
+    ],
+    [
+     2,
+     "da412474-1da8-409b-bd7b-87cbfc239fb0",
+     "Suspicious Stowaway // Seafaring Werewolf"
+    ],
+    [
+     1,
+     "a1ea2cba-f184-4a27-9971-3a56b0a0e390",
+     "Mascot Exhibition"
+    ],
+    [
+     1,
+     "6ac3abba-cf55-4d97-a253-bce45972b050",
+     "Teachings of the Archaics"
+    ],
+    [
+     2,
+     "4d84c88d-684b-4fe9-96fb-d5398516b667",
+     "Divine Purge"
+    ],
+    [
+     1,
+     "2f889671-a1d6-4034-881b-58c93897d707",
+     "Environmental Sciences"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "d808262d-43ca-46f8-ab8b-b584773f9c58",
+     "Test of Talents"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Chris Botelho",
+   "place": 48,
+   "points": null,
+   "archetype": "Orzhov Auras",
+   "format": "Historic",
+   "main": [
+    [
+     4,
+     "1718a442-b878-4690-b608-a013de3d79fc",
+     "Light-Paws, Emperor's Voice"
+    ],
+    [
+     4,
+     "2bfc7467-1316-43d3-9ca6-ff36cc2de607",
+     "Kor Spiritdancer"
+    ],
+    [
+     4,
+     "7e00b0cd-d212-4604-ba07-da21f4fe00b0",
+     "Sram, Senior Edificer"
+    ],
+    [
+     3,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "7a43bd27-fdd8-41f0-9bc4-92568f3408f1",
+     "Mox Amber"
+    ],
+    [
+     1,
+     "a03a9ddb-595a-4dff-b7cb-7ad60655f1ee",
+     "Skyblade's Boon"
+    ],
+    [
+     1,
+     "03ea5632-7d90-4390-8df7-686f63f6b1a3",
+     "Rune of Sustenance"
+    ],
+    [
+     3,
+     "a4d751e0-41c1-4e90-853d-512f385acd81",
+     "All That Glitters"
+    ],
+    [
+     2,
+     "ac5d5133-6f5c-43b7-82da-24802246e5a4",
+     "Heliod's Punishment"
+    ],
+    [
+     1,
+     "4fa23be3-a192-45ab-bdf6-646d4be305e1",
+     "Cartouche of Zeal"
+    ],
+    [
+     1,
+     "b9176173-c4a1-45ae-8f34-bd6b31c141fe",
+     "Cartouche of Solidarity"
+    ],
+    [
+     4,
+     "b15c6203-6311-44eb-916d-a4c271960c74",
+     "Kaya's Ghostform"
+    ],
+    [
+     1,
+     "84534792-7834-4a3c-9940-c1eccbe6e9cf",
+     "Valor of the Worthy"
+    ],
+    [
+     1,
+     "0b0c98ba-3505-40aa-b0f2-e03c9790f51e",
+     "Glaring Aegis"
+    ],
+    [
+     4,
+     "0a7d6489-b239-4ce8-aea3-7b5d0e436f70",
+     "Sentinel's Eyes"
+    ],
+    [
+     4,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     4,
+     "2d899466-b1eb-4901-b626-1f2fb09b786d",
+     "Concealed Courtyard"
+    ],
+    [
+     4,
+     "1c633e02-95ef-445e-b4e0-fbfbc5ed9cc9",
+     "Brightclimb Pathway // Grimclimb Pathway"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     1,
+     "c854ecb0-cc60-4c48-a9aa-7f2348a7a8c6",
+     "Shattered Sanctum"
+    ],
+    [
+     1,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     3,
+     "3f17c60e-923a-4392-9da8-87d9ded009b7",
+     "Inspiring Vantage"
+    ],
+    [
+     1,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     1,
+     "ac5d5133-6f5c-43b7-82da-24802246e5a4",
+     "Heliod's Punishment"
+    ],
+    [
+     1,
+     "3bc757c1-3adb-4321-8832-8e1cc9e687f7",
+     "Lurrus of the Dream-Den"
+    ],
+    [
+     3,
+     "ac946047-4933-4b55-a4eb-85abde1839bb",
+     "Tocatli Honor Guard"
+    ],
+    [
+     4,
+     "5def9f38-0a0b-4e8d-9f9d-29dcb46520b4",
+     "Esper Sentinel"
+    ],
+    [
+     1,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     2,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Austin Bursavich",
+   "place": 52,
+   "points": null,
+   "archetype": "Mono-White Aggro",
+   "format": "Alchemy",
+   "main": [
+    [
+     2,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     2,
+     "8c4d7cbc-9cfc-4f0a-8844-e458ab806056",
+     "Elite Spellbinder"
+    ],
+    [
+     3,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     4,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     2,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ],
+    [
+     4,
+     "9b7f1d05-707c-4ed3-9f0e-8ced1232c2ee",
+     "Thalia, Guardian of Thraben"
+    ],
+    [
+     2,
+     "bc79eb3c-33e2-4820-a59c-92a6271fd725",
+     "Fleeting Spirit"
+    ],
+    [
+     4,
+     "317169b8-9014-48e6-862b-ca21b706846e",
+     "Hopeful Initiate"
+    ],
+    [
+     2,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     1,
+     "1e4146d2-cfa0-4f5e-9761-3c83519b90c3",
+     "Cave of the Frost Dragon"
+    ],
+    [
+     3,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     17,
+     "ac8cc74d-e43b-4118-bba0-dfa8b9c04d45",
+     "Snow-Covered Plains"
+    ],
+    [
+     4,
+     "203fcca2-943c-4ea1-a5e0-88b42c24ae6d",
+     "Inquisitor Captain"
+    ],
+    [
+     4,
+     "a5550795-8cd3-4f29-a9df-02c48b124dbc",
+     "Sigardian Evangel"
+    ],
+    [
+     2,
+     "cb9994b9-924b-4e10-9075-9cfbec88f2bf",
+     "Luminarch Aspirant"
+    ],
+    [
+     4,
+     "f74107d5-fb4a-464b-9251-42b84d91775d",
+     "Faceless Haven"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "8c4d7cbc-9cfc-4f0a-8844-e458ab806056",
+     "Elite Spellbinder"
+    ],
+    [
+     1,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     2,
+     "bc79eb3c-33e2-4820-a59c-92a6271fd725",
+     "Fleeting Spirit"
+    ],
+    [
+     2,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     1,
+     "697ac261-263b-4879-bf45-6d10d23312ae",
+     "Ao, the Dawn Sky"
+    ],
+    [
+     1,
+     "8e04a5e0-e22c-430b-a39a-c9f38e16ea86",
+     "Guardian of Faith"
+    ],
+    [
+     3,
+     "38515f89-348b-4cf3-b7bd-1f6fe4ce2fba",
+     "Adeline, Resplendent Cathar"
+    ],
+    [
+     1,
+     "b72fde5e-862a-45e8-9880-f2c16975a9ac",
+     "Intrepid Adversary"
+    ],
+    [
+     2,
+     "1f938353-9081-4dc1-b8e7-d18ece038bd4",
+     "Valorous Stance"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Austin Bursavich",
+   "place": 52,
+   "points": null,
+   "archetype": "Golgari Food",
+   "format": "Historic",
+   "main": [
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     4,
+     "8fb48d65-406b-4231-83ea-9cf3bb8dff76",
+     "Ravenous Squirrel"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     1,
+     "6e760cfe-45b9-4a3f-b2e2-4ca6ec2bd13a",
+     "Bone Shards"
+    ],
+    [
+     2,
+     "544acde0-850d-4c4f-8389-e22930d87345",
+     "Mortality Spear"
+    ],
+    [
+     4,
+     "457af74a-02b3-4659-846d-63e482667f34",
+     "Deadly Dispute"
+    ],
+    [
+     2,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     4,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "868e6e68-4367-4073-a864-235d5961ae56",
+     "Darkbore Pathway // Slitherbore Pathway"
+    ],
+    [
+     2,
+     "1861e642-21d5-4232-89f3-b5557f2946c1",
+     "Phyrexian Tower"
+    ],
+    [
+     2,
+     "b2d5ba45-8674-4428-89db-c2bbbf0bf5c5",
+     "Khalni Garden"
+    ],
+    [
+     2,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     2,
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     4,
+     "66fa2326-1b5d-41fb-b919-83bf9f383577",
+     "Blooming Marsh"
+    ],
+    [
+     1,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     2,
+     "263d9b81-22ac-443a-a43a-3363652d554d",
+     "Cursebound Witch"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3bc757c1-3adb-4321-8832-8e1cc9e687f7",
+     "Lurrus of the Dream-Den"
+    ],
+    [
+     2,
+     "8bd41805-5903-4f3f-927e-2391f0ab9478",
+     "Graf Reaver"
+    ],
+    [
+     2,
+     "9545f126-062f-4410-a362-e16255a128d6",
+     "Outland Liberator // Frenzied Trapbreaker"
+    ],
+    [
+     2,
+     "15e5136e-ed15-49a8-b027-e09436673fb4",
+     "Culling Ritual"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
+     "Tormod's Crypt"
+    ],
+    [
+     1,
+     "be2a4bc4-8af6-48c5-9421-32d26272e71a",
+     "Arguel's Blood Fast // Temple of Aclazotz"
+    ],
+    [
+     1,
+     "647ca69e-cc01-4b2b-b376-bee2a98331e8",
+     "Phyrexian Reclamation"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Eddie Figueroa",
+   "place": 64,
+   "points": null,
+   "archetype": "Naya Runes",
+   "format": "Alchemy",
+   "main": [
+    [
+     4,
+     "2705a288-3b9d-4452-a320-28b86331aa09",
+     "Runeforge Champion"
+    ],
+    [
+     4,
+     "c4d1a78f-0cca-4042-862c-8f322ee25d50",
+     "Jukai Naturalist"
+    ],
+    [
+     3,
+     "7baffe00-78a4-4675-9c74-29eb3882bd01",
+     "Kami of Transience"
+    ],
+    [
+     4,
+     "0629747e-8dd8-4150-95ee-9d860264ccb0",
+     "Generous Visitor"
+    ],
+    [
+     4,
+     "68f8ed23-024e-414f-bbb2-ab73fbe21b69",
+     "Commune with Spirits"
+    ],
+    [
+     4,
+     "6107f9aa-3373-4166-b4b8-a26fd6d69c72",
+     "Showdown of the Skalds"
+    ],
+    [
+     2,
+     "52f0dcbd-ccf3-4525-8e55-2d38b4991834",
+     "Touch the Spirit Realm"
+    ],
+    [
+     4,
+     "03ea5632-7d90-4390-8df7-686f63f6b1a3",
+     "Rune of Sustenance"
+    ],
+    [
+     4,
+     "7826ce52-2fcc-422e-817e-6040de70f5f1",
+     "Rune of Might"
+    ],
+    [
+     4,
+     "94d57b98-0f96-43c6-bf04-441339c89063",
+     "Rune of Speed"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     4,
+     "7c304547-a4b1-46c9-baed-16d2bfbe16eb",
+     "Branchloft Pathway // Boulderloft Pathway"
+    ],
+    [
+     4,
+     "727ca426-f4cc-4218-8ae5-8c427af2e816",
+     "Cragcrown Pathway // Timbercrown Pathway"
+    ],
+    [
+     4,
+     "a9b8d020-4d72-4934-8942-df29ef19fc1d",
+     "Needleverge Pathway // Pillarverge Pathway"
+    ],
+    [
+     1,
+     "185c70c1-8403-4ae5-b45d-3679d4ee092a",
+     "Rockfall Vale"
+    ],
+    [
+     1,
+     "5ad0b405-cca4-475e-985c-4d7e3599d87e",
+     "Sundown Pass"
+    ],
+    [
+     1,
+     "126e9140-2c05-4c00-8b01-5653456c736a",
+     "Lair of the Hydra"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "c70598e1-30c6-4f92-a265-34a7a73bc2b8",
+     "Forsaken Crossroads"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "f227ce07-7e96-4a36-ab7c-9be6e777d649",
+     "Arlinn, the Pack's Hope // Arlinn, the Moon's Fury"
+    ],
+    [
+     2,
+     "8c4d7cbc-9cfc-4f0a-8844-e458ab806056",
+     "Elite Spellbinder"
+    ],
+    [
+     2,
+     "0146f430-da82-48d3-a576-c2b05101797f",
+     "Dawnbringer Cleric"
+    ],
+    [
+     1,
+     "1f938353-9081-4dc1-b8e7-d18ece038bd4",
+     "Valorous Stance"
+    ],
+    [
+     2,
+     "bb2b324c-970a-4920-884e-c92ba49669f0",
+     "Tamiyo's Safekeeping"
+    ],
+    [
+     2,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     2,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ],
+    [
+     3,
+     "d1cd7a93-4b83-4755-90bc-17cb64bfb131",
+     "Circle of Confinement"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Eddie Figueroa",
+   "place": 64,
+   "points": null,
+   "archetype": "Gruul Aggro",
+   "format": "Historic",
+   "main": [
+    [
+     3,
+     "b685757b-521e-4353-a233-97052359723d",
+     "Questing Beast"
+    ],
+    [
+     4,
+     "827b3ed0-09b3-4d89-8b81-dd89cc002782",
+     "Gruul Spellbreaker"
+    ],
+    [
+     4,
+     "5b3ef91a-5804-43cc-a947-f25f33b7b88c",
+     "Ahn-Crop Crasher"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     1,
+     "2ac1c95c-2a9d-40bc-9cad-9cadfa3f19f7",
+     "Kazandu Mammoth // Kazandu Valley"
+    ],
+    [
+     4,
+     "327d9679-0049-4401-8dab-e0fb362306bd",
+     "Burning-Tree Emissary"
+    ],
+    [
+     2,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     4,
+     "ab7609dd-f4c0-4636-8177-7a926c01e470",
+     "Voltaic Brawler"
+    ],
+    [
+     4,
+     "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+     "Llanowar Elves"
+    ],
+    [
+     4,
+     "2348f3d4-02cc-4611-a7e0-b77604d5f2e8",
+     "Pelt Collector"
+    ],
+    [
+     1,
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
+    ],
+    [
+     1,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     3,
+     "4d6120d6-fcce-40bc-9fc6-e1f5beb6c728",
+     "Embercleave"
+    ],
+    [
+     2,
+     "eab70fff-6a9f-4f9f-89a2-b6910c199e46",
+     "Hashep Oasis"
+    ],
+    [
+     2,
+     "d0d35864-1edc-4af1-9b89-3d7e94908011",
+     "Ramunap Ruins"
+    ],
+    [
+     4,
+     "727ca426-f4cc-4218-8ae5-8c427af2e816",
+     "Cragcrown Pathway // Timbercrown Pathway"
+    ],
+    [
+     2,
+     "f451b8f0-1ff5-4e8d-9f30-9352d83ed687",
+     "Den of the Bugbear"
+    ],
+    [
+     2,
+     "126e9140-2c05-4c00-8b01-5653456c736a",
+     "Lair of the Hydra"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "1ff25f67-36a7-4cfa-a2b1-2135b5b6fb67",
+     "Scavenging Ooze"
+    ],
+    [
+     3,
+     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81",
+     "Collected Company"
+    ],
+    [
+     1,
+     "4d6120d6-fcce-40bc-9fc6-e1f5beb6c728",
+     "Embercleave"
+    ],
+    [
+     2,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     2,
+     "032ec6e2-6cc3-4a97-9cc7-3233f5e11904",
+     "Reclamation Sage"
+    ],
+    [
+     1,
+     "e8473969-195f-41ee-a84d-463cc8c0ef02",
+     "Klothys, God of Destiny"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     3,
+     "6a521eed-0965-4fce-8a11-190dc2863da8",
+     "Flame-Blessed Bolt"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Matheus Akio Yanagiura",
+   "place": 66,
+   "points": null,
+   "archetype": "Naya Runes",
+   "format": "Alchemy",
+   "main": [
+    [
+     4,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     4,
+     "2705a288-3b9d-4452-a320-28b86331aa09",
+     "Runeforge Champion"
+    ],
+    [
+     4,
+     "c4d1a78f-0cca-4042-862c-8f322ee25d50",
+     "Jukai Naturalist"
+    ],
+    [
+     3,
+     "7baffe00-78a4-4675-9c74-29eb3882bd01",
+     "Kami of Transience"
+    ],
+    [
+     4,
+     "0629747e-8dd8-4150-95ee-9d860264ccb0",
+     "Generous Visitor"
+    ],
+    [
+     4,
+     "6107f9aa-3373-4166-b4b8-a26fd6d69c72",
+     "Showdown of the Skalds"
+    ],
+    [
+     4,
+     "7826ce52-2fcc-422e-817e-6040de70f5f1",
+     "Rune of Might"
+    ],
+    [
+     3,
+     "d1cd7a93-4b83-4755-90bc-17cb64bfb131",
+     "Circle of Confinement"
+    ],
+    [
+     4,
+     "94d57b98-0f96-43c6-bf04-441339c89063",
+     "Rune of Speed"
+    ],
+    [
+     3,
+     "03ea5632-7d90-4390-8df7-686f63f6b1a3",
+     "Rune of Sustenance"
+    ],
+    [
+     1,
+     "126e9140-2c05-4c00-8b01-5653456c736a",
+     "Lair of the Hydra"
+    ],
+    [
+     3,
+     "5ad0b405-cca4-475e-985c-4d7e3599d87e",
+     "Sundown Pass"
+    ],
+    [
+     1,
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
+    ],
+    [
+     4,
+     "a9b8d020-4d72-4934-8942-df29ef19fc1d",
+     "Needleverge Pathway // Pillarverge Pathway"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     4,
+     "727ca426-f4cc-4218-8ae5-8c427af2e816",
+     "Cragcrown Pathway // Timbercrown Pathway"
+    ],
+    [
+     4,
+     "7c304547-a4b1-46c9-baed-16d2bfbe16eb",
+     "Branchloft Pathway // Boulderloft Pathway"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "c70598e1-30c6-4f92-a265-34a7a73bc2b8",
+     "Forsaken Crossroads"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "d1cd7a93-4b83-4755-90bc-17cb64bfb131",
+     "Circle of Confinement"
+    ],
+    [
+     4,
+     "8c4d7cbc-9cfc-4f0a-8844-e458ab806056",
+     "Elite Spellbinder"
+    ],
+    [
+     1,
+     "35ae7b25-6d0f-49f8-a40d-dd2cf88e6f44",
+     "Reidane, God of the Worthy // Valkmira, Protector's Shield"
+    ],
+    [
+     1,
+     "0146f430-da82-48d3-a576-c2b05101797f",
+     "Dawnbringer Cleric"
+    ],
+    [
+     2,
+     "bb2b324c-970a-4920-884e-c92ba49669f0",
+     "Tamiyo's Safekeeping"
+    ],
+    [
+     2,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     4,
+     "36e267c5-ea98-4e26-b2b4-3faa05493eb4",
+     "Curse of Silence"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Matheus Akio Yanagiura",
+   "place": 66,
+   "points": null,
+   "archetype": "Izzet Phoenix",
+   "format": "Historic",
+   "main": [
+    [
+     1,
+     "22113051-c971-4108-953b-95356d21323a",
+     "Ox of Agonas"
+    ],
+    [
+     2,
+     "ea43fd04-e9fa-42fb-ba20-22dcc21c6c43",
+     "Stormwing Entity"
+    ],
+    [
+     3,
+     "c8b4eba6-88ce-42d7-a235-5a4765a4a981",
+     "Crackling Drake"
+    ],
+    [
+     4,
+     "a80ea391-54d1-4b61-95a3-f8deb4cbe842",
+     "Arclight Phoenix"
+    ],
+    [
+     1,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "0c016ccc-a341-4b76-87ba-69c639d2746d",
+     "Dragon's Rage Channeler"
+    ],
+    [
+     4,
+     "c7aecca5-2f67-4245-ab2d-e723d8b23a67",
+     "Expressive Iteration"
+    ],
+    [
+     4,
+     "3d6fa57a-aa53-4b5c-b8af-a7612c823117",
+     "Faithless Looting"
+    ],
+    [
+     2,
+     "468cfc88-a493-44dc-9d0a-63d9cc89c114",
+     "Pillar of Flame"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     4,
+     "4c9bcba6-87b5-4fb3-97ee-6fe5b739337d",
+     "Consider"
+    ],
+    [
+     1,
+     "6a521eed-0965-4fce-8a11-190dc2863da8",
+     "Flame-Blessed Bolt"
+    ],
+    [
+     4,
+     "b23cba46-6ed2-442d-bc39-7c4933f6b083",
+     "Unholy Heat"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     1,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "f451b8f0-1ff5-4e8d-9f30-9352d83ed687",
+     "Den of the Bugbear"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     4,
+     "4722105b-0085-4bb8-bca1-9de0d3eb5600",
+     "Stormcarved Coast"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "c8b4eba6-88ce-42d7-a235-5a4765a4a981",
+     "Crackling Drake"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     1,
+     "872bebff-720d-459b-8f86-fb9129a8d1fb",
+     "Svyelun of Sea and Sky"
+    ],
+    [
+     2,
+     "ea5fd21a-c23a-49ee-aab8-0a9618d65c11",
+     "Reckless Stormseeker // Storm-Charged Slasher"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Alexander Rosdahl",
+   "place": 67,
+   "points": null,
+   "archetype": "Mono-White Aggro",
+   "format": "Alchemy",
+   "main": [
+    [
+     2,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     3,
+     "38515f89-348b-4cf3-b7bd-1f6fe4ce2fba",
+     "Adeline, Resplendent Cathar"
+    ],
+    [
+     4,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     2,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ],
+    [
+     3,
+     "9b7f1d05-707c-4ed3-9f0e-8ced1232c2ee",
+     "Thalia, Guardian of Thraben"
+    ],
+    [
+     4,
+     "b72fde5e-862a-45e8-9880-f2c16975a9ac",
+     "Intrepid Adversary"
+    ],
+    [
+     4,
+     "317169b8-9014-48e6-862b-ca21b706846e",
+     "Hopeful Initiate"
+    ],
+    [
+     4,
+     "a6eb06dc-a62d-4fdb-b336-e304d8d68c92",
+     "Usher of the Fallen"
+    ],
+    [
+     2,
+     "088a1f56-198c-41a1-b244-ec1c7a771041",
+     "Maul of the Skyclaves"
+    ],
+    [
+     2,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     18,
+     "ac8cc74d-e43b-4118-bba0-dfa8b9c04d45",
+     "Snow-Covered Plains"
+    ],
+    [
+     4,
+     "203fcca2-943c-4ea1-a5e0-88b42c24ae6d",
+     "Inquisitor Captain"
+    ],
+    [
+     4,
+     "a5550795-8cd3-4f29-a9df-02c48b124dbc",
+     "Sigardian Evangel"
+    ],
+    [
+     4,
+     "f74107d5-fb4a-464b-9251-42b84d91775d",
+     "Faceless Haven"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     2,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ],
+    [
+     3,
+     "8e04a5e0-e22c-430b-a39a-c9f38e16ea86",
+     "Guardian of Faith"
+    ],
+    [
+     3,
+     "35ae7b25-6d0f-49f8-a40d-dd2cf88e6f44",
+     "Reidane, God of the Worthy // Valkmira, Protector's Shield"
+    ],
+    [
+     2,
+     "1f938353-9081-4dc1-b8e7-d18ece038bd4",
+     "Valorous Stance"
+    ],
+    [
+     3,
+     "b43e25d8-1c8b-4316-84f3-c4ec6f77092e",
+     "Thraben Exorcism"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220818060154/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-4",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Edwin Colleran",
+   "place": 68,
+   "points": null,
+   "archetype": "Mono-Red Aggro",
+   "format": "Alchemy",
+   "main": [
+    [
+     2,
+     "4686f776-2055-470c-bd99-7c4bb32902c0",
+     "Chandra, Dressed to Kill"
+    ],
+    [
+     2,
+     "535f405d-94df-4f45-aedc-b331103720b7",
+     "Atsushi, the Blazing Sky"
+    ],
+    [
+     4,
+     "ea5fd21a-c23a-49ee-aab8-0a9618d65c11",
+     "Reckless Stormseeker // Storm-Charged Slasher"
+    ],
+    [
+     4,
+     "3b943c3e-1f18-4997-b6d0-28ef75aed88e",
+     "Bloodthirsty Adversary"
+    ],
+    [
+     4,
+     "2e31af8f-5e94-4888-857d-911253eac2cd",
+     "Igneous Inspiration"
+    ],
+    [
+     4,
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     3,
+     "5ffc1e77-152b-4a82-8ea8-2c79cc31d5ef",
+     "Play with Fire"
+    ],
+    [
+     2,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     3,
+     "535916f8-b51a-4414-8ab0-fdccdefd9433",
+     "Kumano Faces Kakkazan // Etching of Kumano"
+    ],
+    [
+     4,
+     "f451b8f0-1ff5-4e8d-9f30-9352d83ed687",
+     "Den of the Bugbear"
+    ],
+    [
+     2,
+     "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
+     "Sokenzan, Crucible of Defiance"
+    ],
+    [
+     12,
+     "ca9f660b-e07d-4f42-a46e-abd0ca72510c",
+     "Snow-Covered Mountain"
+    ],
+    [
+     4,
+     "9696bb23-06f5-47d6-bc67-bff5f483379b",
+     "Town-Razer Tyrant"
+    ],
+    [
+     4,
+     "651a726b-2a2b-4a4e-bf80-72b3c6264687",
+     "Rahilda, Wanted Cutthroat // Rahilda, Feral Outlaw"
+    ],
+    [
+     3,
+     "794e1dcb-aa64-4824-8d7b-0c65fc3afa13",
+     "Electrostatic Blast"
+    ],
+    [
+     1,
+     "f74107d5-fb4a-464b-9251-42b84d91775d",
+     "Faceless Haven"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "1665ca9f-176d-40f1-a4e9-42da4f1236e9",
+     "Circuit Mender"
+    ],
+    [
+     1,
+     "a1ea2cba-f184-4a27-9971-3a56b0a0e390",
+     "Mascot Exhibition"
+    ],
+    [
+     1,
+     "f9e668f9-21af-4fd8-9a37-6505ab2234e3",
+     "Elemental Summoning"
+    ],
+    [
+     3,
+     "e99b0bf8-054a-4fa6-ad67-58ccb7cba004",
+     "Conductive Current"
+    ],
+    [
+     1,
+     "d8e255ec-7d66-43f6-b5f0-712f5957687f",
+     "Start from Scratch"
+    ],
+    [
+     4,
+     "bb4d9770-f230-4413-a7a4-bb1f1303661a",
+     "Thundering Rebuke"
+    ],
+    [
+     1,
+     "2f889671-a1d6-4034-881b-58c93897d707",
+     "Environmental Sciences"
+    ],
+    [
+     1,
+     "6a521eed-0965-4fce-8a11-190dc2863da8",
+     "Flame-Blessed Bolt"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Edwin Colleran",
+   "place": 68,
+   "points": null,
+   "archetype": "Mardu Reanimator",
+   "format": "Historic",
+   "main": [
+    [
+     4,
+     "7a56c6e1-0509-4783-9b29-cf3163977166",
+     "Serra's Emissary"
+    ],
+    [
+     1,
+     "9218b56d-aaec-482f-99e9-d95d227bfe25",
+     "Sheoldred, Whispering One"
+    ],
+    [
+     2,
+     "958d71ff-c9f7-46f0-96ca-79e7f4d65a16",
+     "Elesh Norn, Grand Cenobite"
+    ],
+    [
+     1,
+     "6ba0656f-e0d2-4735-9c66-3a00afa9fc23",
+     "Koma, Cosmos Serpent"
+    ],
+    [
+     4,
+     "02238355-9c84-4ae0-b850-269f460144a8",
+     "Seasoned Pyromancer"
+    ],
+    [
+     4,
+     "ec6ccd8f-cc75-4a50-8639-f4ec31a280aa",
+     "Priest of Fell Rites"
+    ],
+    [
+     4,
+     "d48e1545-7997-45ed-83a1-aee45b3d3d20",
+     "Unburial Rites"
+    ],
+    [
+     2,
+     "c5f5a234-c751-4976-a3e1-fbd52b3255c9",
+     "Thrilling Discovery"
+    ],
+    [
+     3,
+     "6e760cfe-45b9-4a3f-b2e2-4ca6ec2bd13a",
+     "Bone Shards"
+    ],
+    [
+     4,
+     "3d6fa57a-aa53-4b5c-b8af-a7612c823117",
+     "Faithless Looting"
+    ],
+    [
+     3,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "f7e55117-69fb-412e-b16e-d92e0f95f629",
+     "Cathartic Pyre"
+    ],
+    [
+     3,
+     "63398c02-6fb1-481d-9d9f-81063532fbc0",
+     "Dragonskull Summit"
+    ],
+    [
+     4,
+     "3f17c60e-923a-4392-9da8-87d9ded009b7",
+     "Inspiring Vantage"
+    ],
+    [
+     3,
+     "2d899466-b1eb-4901-b626-1f2fb09b786d",
+     "Concealed Courtyard"
+    ],
+    [
+     3,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     4,
+     "00625242-9348-4ef4-b975-f2ac82fee21d",
+     "Savai Triome"
+    ],
+    [
+     3,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     2,
+     "4d84c88d-684b-4fe9-96fb-d5398516b667",
+     "Divine Purge"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "4d84c88d-684b-4fe9-96fb-d5398516b667",
+     "Divine Purge"
+    ],
+    [
+     1,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "93723b12-db34-4047-885e-8606415b1553",
+     "Ashiok, Dream Render"
+    ],
+    [
+     1,
+     "eb23aed0-c450-4e57-96f2-2866dceca004",
+     "Jin-Gitaxias, Core Augur"
+    ],
+    [
+     2,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ],
+    [
+     2,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     2,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     1,
+     "f21d0319-0509-4ac1-b6e3-10955a26fd7a",
+     "Fracture"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ivan Floch",
+   "place": 70,
+   "points": null,
+   "archetype": "Azorius Control",
+   "format": "Alchemy",
+   "main": [
+    [
+     4,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     4,
+     "6ec2a242-9068-4ee2-8ac8-8341cc570f56",
+     "Emeria's Call // Emeria, Shattered Skyclave"
+    ],
+    [
+     3,
+     "38ece0fa-2c94-4eae-b6ab-74b783862f3e",
+     "Doomskar"
+    ],
+    [
+     2,
+     "e6fd55f2-7e26-469c-a44a-ea2eb90e19a9",
+     "Memory Deluge"
+    ],
+    [
+     3,
+     "d7d2f701-77df-4169-bf98-0d51d6886e9b",
+     "Behold the Multiverse"
+    ],
+    [
+     1,
+     "90edaf33-d0ab-47e0-8f6a-6fba38286e6e",
+     "Saw It Coming"
+    ],
+    [
+     3,
+     "941a4b14-ea2a-4bd0-8cc2-d609f80df32c",
+     "Jwari Disruption // Jwari Ruins"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "35bba442-1aec-4d33-b502-4c580d61644b",
+     "Fateful Absence"
+    ],
+    [
+     2,
+     "ed06e421-480c-40c8-8c3e-1e466e5327b2",
+     "March of Otherworldly Light"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     2,
+     "087c8c0e-a91c-4e3c-8387-9312db01f343",
+     "Hall of Storm Giants"
+    ],
+    [
+     2,
+     "5d641bf6-0f93-4189-8dc1-ec7ea446dade",
+     "Tranquil Cove"
+    ],
+    [
+     2,
+     "f825c98f-a327-440b-8c0d-ebe02e23bfb7",
+     "Field of Ruin"
+    ],
+    [
+     3,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "f0ec8681-da50-466b-8cdd-1dc710deccd9",
+     "Deserted Beach"
+    ],
+    [
+     4,
+     "461b3f2f-fcee-4160-abfa-061f8b6a784f",
+     "Hengegate Pathway // Mistgate Pathway"
+    ],
+    [
+     2,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     1,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "4d84c88d-684b-4fe9-96fb-d5398516b667",
+     "Divine Purge"
+    ],
+    [
+     2,
+     "071fc287-c492-469c-8146-0570565231f2",
+     "Unexpected Conversion"
+    ],
+    [
+     3,
+     "4025bdca-9985-4b3b-a440-993d474310e3",
+     "Discover the Formula"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "38ece0fa-2c94-4eae-b6ab-74b783862f3e",
+     "Doomskar"
+    ],
+    [
+     1,
+     "4025bdca-9985-4b3b-a440-993d474310e3",
+     "Discover the Formula"
+    ],
+    [
+     2,
+     "ed06e421-480c-40c8-8c3e-1e466e5327b2",
+     "March of Otherworldly Light"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ],
+    [
+     4,
+     "51233ade-70cd-4539-9f41-5ffab761da54",
+     "Malevolent Hermit // Benevolent Geist"
+    ],
+    [
+     1,
+     "07bfb7d2-f171-4ce1-876a-f9fb5c7cd11a",
+     "Devastating Mastery"
+    ],
+    [
+     4,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ivan Floch",
+   "place": 70,
+   "points": null,
+   "archetype": "Azorius Lotus Field",
+   "format": "Historic",
+   "main": [
+    [
+     4,
+     "f2f165b6-ef0a-42ad-9352-ba68be8248b0",
+     "Teferi, Hero of Dominaria"
+    ],
+    [
+     3,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     3,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     4,
+     "b967870d-9773-4ad5-bf06-c3be5465dab9",
+     "Strict Proctor"
+    ],
+    [
+     3,
+     "e6fd55f2-7e26-469c-a44a-ea2eb90e19a9",
+     "Memory Deluge"
+    ],
+    [
+     4,
+     "85cbb035-25df-43bb-ae06-ab098f448b02",
+     "Archmage's Charm"
+    ],
+    [
+     2,
+     "8ebb6fe0-3ed1-4cc9-bcb1-5317de199efc",
+     "Tale's End"
+    ],
+    [
+     2,
+     "35bba442-1aec-4d33-b502-4c580d61644b",
+     "Fateful Absence"
+    ],
+    [
+     3,
+     "ed06e421-480c-40c8-8c3e-1e466e5327b2",
+     "March of Otherworldly Light"
+    ],
+    [
+     2,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     2,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     4,
+     "f0ec8681-da50-466b-8cdd-1dc710deccd9",
+     "Deserted Beach"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "087c8c0e-a91c-4e3c-8387-9312db01f343",
+     "Hall of Storm Giants"
+    ],
+    [
+     4,
+     "406eabe2-df62-49e2-bb39-c0227509d875",
+     "Irrigated Farmland"
+    ],
+    [
+     4,
+     "134d5b82-7940-4b33-a922-7f9d1f403e50",
+     "Lotus Field"
+    ],
+    [
+     3,
+     "461b3f2f-fcee-4160-abfa-061f8b6a784f",
+     "Hengegate Pathway // Mistgate Pathway"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     1,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     4,
+     "4d84c88d-684b-4fe9-96fb-d5398516b667",
+     "Divine Purge"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ed06e421-480c-40c8-8c3e-1e466e5327b2",
+     "March of Otherworldly Light"
+    ],
+    [
+     1,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     3,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     4,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ],
+    [
+     2,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ],
+    [
+     1,
+     "03c35670-84ac-4825-b395-cefb76ceb89a",
+     "Baffling End"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Kenneth Dam",
+   "place": 72,
+   "points": null,
+   "archetype": "Gruul Werewolves",
+   "format": "Alchemy",
+   "main": [
+    [
+     1,
+     "215dfa88-b130-44df-9cfc-f1f0e4a36f4d",
+     "Volatile Arsonist // Dire-Strain Anarchist"
+    ],
+    [
+     3,
+     "b347be2d-9aa1-42a9-b652-8fb032832f09",
+     "Halana and Alena, Partners"
+    ],
+    [
+     4,
+     "ea5fd21a-c23a-49ee-aab8-0a9618d65c11",
+     "Reckless Stormseeker // Storm-Charged Slasher"
+    ],
+    [
+     3,
+     "45d49831-548a-4a0e-9a18-9f7397913895",
+     "Tovolar, Dire Overlord // Tovolar, the Midnight Scourge"
+    ],
+    [
+     2,
+     "9545f126-062f-4410-a362-e16255a128d6",
+     "Outland Liberator // Frenzied Trapbreaker"
+    ],
+    [
+     4,
+     "086a911f-9ed4-4260-ae46-58c9333b95f5",
+     "Werewolf Pack Leader"
+    ],
+    [
+     3,
+     "7e81853c-d0c0-40bc-80fc-13a5964878b2",
+     "Ascendant Packleader"
+    ],
+    [
+     2,
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
+    ],
+    [
+     2,
+     "bb4d9770-f230-4413-a7a4-bb1f1303661a",
+     "Thundering Rebuke"
+    ],
+    [
+     2,
+     "d1586808-efc2-469a-8384-ba4acf231e69",
+     "Ranger Class"
+    ],
+    [
+     3,
+     "126e9140-2c05-4c00-8b01-5653456c736a",
+     "Lair of the Hydra"
+    ],
+    [
+     4,
+     "e580a229-e800-4746-9d37-c32fcef8de28",
+     "Blightstep Pathway // Searstep Pathway"
+    ],
+    [
+     1,
+     "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
+     "Sokenzan, Crucible of Defiance"
+    ],
+    [
+     4,
+     "868e6e68-4367-4073-a864-235d5961ae56",
+     "Darkbore Pathway // Slitherbore Pathway"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
+    ],
+    [
+     4,
+     "185c70c1-8403-4ae5-b45d-3679d4ee092a",
+     "Rockfall Vale"
+    ],
+    [
+     4,
+     "727ca426-f4cc-4218-8ae5-8c427af2e816",
+     "Cragcrown Pathway // Timbercrown Pathway"
+    ],
+    [
+     4,
+     "9696bb23-06f5-47d6-bc67-bff5f483379b",
+     "Town-Razer Tyrant"
+    ],
+    [
+     3,
+     "651a726b-2a2b-4a4e-bf80-72b3c6264687",
+     "Rahilda, Wanted Cutthroat // Rahilda, Feral Outlaw"
+    ],
+    [
+     4,
+     "70c9cfcf-6f23-41de-af63-dbe212018035",
+     "Tenacious Pup"
+    ],
+    [
+     1,
+     "c70598e1-30c6-4f92-a265-34a7a73bc2b8",
+     "Forsaken Crossroads"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "9545f126-062f-4410-a362-e16255a128d6",
+     "Outland Liberator // Frenzied Trapbreaker"
+    ],
+    [
+     1,
+     "63a509ea-cedc-40e9-b4e8-0ff4fc356485",
+     "Wrenn and Seven"
+    ],
+    [
+     1,
+     "f227ce07-7e96-4a36-ab7c-9be6e777d649",
+     "Arlinn, the Pack's Hope // Arlinn, the Moon's Fury"
+    ],
+    [
+     1,
+     "730be0d6-2612-44d6-9d36-e1fc6510c6bd",
+     "Avabruck Caretaker // Hollowhenge Huntmaster"
+    ],
+    [
+     1,
+     "3d713c11-36a7-4b19-8c42-a9b61ef5902c",
+     "Thundering Raiju"
+    ],
+    [
+     4,
+     "15e5136e-ed15-49a8-b027-e09436673fb4",
+     "Culling Ritual"
+    ],
+    [
+     2,
+     "4c095e91-b6ab-417f-94f3-684e64259f97",
+     "Brittle Blast"
+    ],
+    [
+     1,
+     "51a0d1c2-ff29-4ac9-84a2-ad4f566fee8d",
+     "Burning Hands"
+    ],
+    [
+     2,
+     "1e6a24be-8281-41c1-a5ba-b68f0ef1d7b8",
+     "Snakeskin Veil"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Kenneth Dam",
+   "place": 72,
+   "points": null,
+   "archetype": "Rakdos Arcanist",
+   "format": "Historic",
+   "main": [
+    [
+     2,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     1,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     4,
+     "02238355-9c84-4ae0-b850-269f460144a8",
+     "Seasoned Pyromancer"
+    ],
+    [
+     4,
+     "2cb1c213-b3f2-4433-8f89-6a3b4c3d2795",
+     "Kroxa, Titan of Death's Hunger"
+    ],
+    [
+     4,
+     "4c05b382-58ab-4a2d-a81c-408ea273b6b6",
+     "Dreadhorde Arcanist"
+    ],
+    [
+     1,
+     "60186579-285b-4034-a782-431f79df5b07",
+     "Go Blank"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     4,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     2,
+     "45f1e957-09f0-4d46-8e32-238f26060a87",
+     "Kolaghan's Command"
+    ],
+    [
+     1,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     1,
+     "6a521eed-0965-4fce-8a11-190dc2863da8",
+     "Flame-Blessed Bolt"
+    ],
+    [
+     3,
+     "b23cba46-6ed2-442d-bc39-7c4933f6b083",
+     "Unholy Heat"
+    ],
+    [
+     3,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     4,
+     "e580a229-e800-4746-9d37-c32fcef8de28",
+     "Blightstep Pathway // Searstep Pathway"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "f451b8f0-1ff5-4e8d-9f30-9352d83ed687",
+     "Den of the Bugbear"
+    ],
+    [
+     2,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     2,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     1,
+     "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
+     "Sokenzan, Crucible of Defiance"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     1,
+     "651a726b-2a2b-4a4e-bf80-72b3c6264687",
+     "Rahilda, Wanted Cutthroat // Rahilda, Feral Outlaw"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     2,
+     "60186579-285b-4034-a782-431f79df5b07",
+     "Go Blank"
+    ],
+    [
+     1,
+     "45f1e957-09f0-4d46-8e32-238f26060a87",
+     "Kolaghan's Command"
+    ],
+    [
+     3,
+     "5b8be856-c08d-4356-925d-fce843565189",
+     "Hidetsugu Consumes All // Vessel of the All-Consuming"
+    ],
+    [
+     1,
+     "0ccb9af3-6902-4130-a59c-4c882dc3a2fd",
+     "Legion Warboss"
+    ],
+    [
+     2,
+     "7b0d9139-b3ad-4065-9b55-aeeda8950bee",
+     "Witch's Vengeance"
+    ],
+    [
+     2,
+     "5825997b-10d7-4a36-972c-a80ddd90b8ed",
+     "Feed the Swarm"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "4c095e91-b6ab-417f-94f3-684e64259f97",
+     "Brittle Blast"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Socrates Rozakeas",
+   "place": 74,
+   "points": null,
+   "archetype": "Grixis Midrange",
+   "format": "Alchemy",
+   "main": [
+    [
+     2,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     4,
+     "ba48e067-f4d9-45b2-ade1-71cf8cda418c",
+     "Kaito Shizuki"
+    ],
+    [
+     1,
+     "d5efba91-8400-41a3-91c6-cb5e81f07976",
+     "Iymrith, Desert Doom"
+    ],
+    [
+     4,
+     "419a8ab2-cff6-4811-a559-8791c9bb3d8e",
+     "Bloodtithe Harvester"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     3,
+     "ea935885-acbc-450d-a3ad-f80c09e12ce7",
+     "Power Word Kill"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "6e638332-fba1-4e91-9237-fdff23826640",
+     "March of Wretched Sorrow"
+    ],
+    [
+     2,
+     "6a521eed-0965-4fce-8a11-190dc2863da8",
+     "Flame-Blessed Bolt"
+    ],
+    [
+     1,
+     "1779af8e-38fc-4043-b5fa-ee16a7ea840c",
+     "Voltage Surge"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     1,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "144119bc-7fd1-45c5-9e29-f742e7c255ac",
+     "Clearwater Pathway // Murkwater Pathway"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     4,
+     "e580a229-e800-4746-9d37-c32fcef8de28",
+     "Blightstep Pathway // Searstep Pathway"
+    ],
+    [
+     4,
+     "5f42b67f-87fd-4f98-a0e8-0c8313f4bbc8",
+     "Shipwreck Marsh"
+    ],
+    [
+     3,
+     "4722105b-0085-4bb8-bca1-9de0d3eb5600",
+     "Stormcarved Coast"
+    ],
+    [
+     2,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     3,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     4,
+     "d4b9f9c2-f78e-4f1f-b189-81c84a9013a9",
+     "Citystalker Connoisseur"
+    ],
+    [
+     2,
+     "651a726b-2a2b-4a4e-bf80-72b3c6264687",
+     "Rahilda, Wanted Cutthroat // Rahilda, Feral Outlaw"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     1,
+     "6e638332-fba1-4e91-9237-fdff23826640",
+     "March of Wretched Sorrow"
+    ],
+    [
+     2,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ],
+    [
+     2,
+     "8dd473c7-afd9-40f1-bb8e-0a00f4687318",
+     "Mind Flayer"
+    ],
+    [
+     2,
+     "51233ade-70cd-4539-9f41-5ffab761da54",
+     "Malevolent Hermit // Benevolent Geist"
+    ],
+    [
+     1,
+     "60186579-285b-4034-a782-431f79df5b07",
+     "Go Blank"
+    ],
+    [
+     3,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     3,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220818060154/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-4",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Óscar Franco",
+   "place": 76,
+   "points": null,
+   "archetype": "Izzet Calamity",
+   "format": "Alchemy",
+   "main": [
+    [
+     4,
+     "e0c21b32-f672-4496-91ed-7b7f351eb539",
+     "Body of Research"
+    ],
+    [
+     2,
+     "0ec54683-a65c-461d-862e-585b6499d6a5",
+     "Burn Down the House"
+    ],
+    [
+     4,
+     "c7aecca5-2f67-4245-ab2d-e723d8b23a67",
+     "Expressive Iteration"
+    ],
+    [
+     4,
+     "5b3f041e-ad4a-47ea-bdc4-1be2353f2e18",
+     "Invoke Calamity"
+    ],
+    [
+     4,
+     "498c10c9-253d-4b15-b48c-1509381b17e8",
+     "Unexpected Windfall"
+    ],
+    [
+     4,
+     "f8410804-632b-4f18-9a73-6dccc7e4582d",
+     "Kazuul's Fury // Kazuul's Cliffs"
+    ],
+    [
+     4,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "941a4b14-ea2a-4bd0-8cc2-d609f80df32c",
+     "Jwari Disruption // Jwari Ruins"
+    ],
+    [
+     2,
+     "c51ed6e3-813b-49c4-b1de-7f92a77f8f6e",
+     "Galvanic Iteration"
+    ],
+    [
+     2,
+     "64883ef2-c536-42e2-b52f-cfd1984fcdfd",
+     "Fading Hope"
+    ],
+    [
+     2,
+     "c0ad2b5f-066b-424b-bddf-d3014731e599",
+     "The Celestus"
+    ],
+    [
+     4,
+     "4722105b-0085-4bb8-bca1-9de0d3eb5600",
+     "Stormcarved Coast"
+    ],
+    [
+     1,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     1,
+     "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
+     "Sokenzan, Crucible of Defiance"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     4,
+     "59d22de5-e310-44d7-89cf-ef3529e40cef",
+     "Barkchannel Pathway // Tidechannel Pathway"
+    ],
+    [
+     4,
+     "727ca426-f4cc-4218-8ae5-8c427af2e816",
+     "Cragcrown Pathway // Timbercrown Pathway"
+    ],
+    [
+     4,
+     "7b1c1a0c-f443-4eb5-a430-9eea886361ca",
+     "Divide by Zero"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "2088e791-9ce5-4e97-a4ce-f51adaa3f42b",
+     "Cyclone Summoner"
+    ],
+    [
+     2,
+     "535f405d-94df-4f45-aedc-b331103720b7",
+     "Atsushi, the Blazing Sky"
+    ],
+    [
+     3,
+     "7493d78c-26c4-402e-bec5-6449773d0344",
+     "Smoldering Egg // Ashmouth Dragon"
+    ],
+    [
+     1,
+     "a1ea2cba-f184-4a27-9971-3a56b0a0e390",
+     "Mascot Exhibition"
+    ],
+    [
+     1,
+     "4aa119f7-d411-4188-956e-547f7d14e789",
+     "Crush the Weak"
+    ],
+    [
+     1,
+     "6ac3abba-cf55-4d97-a253-bce45972b050",
+     "Teachings of the Archaics"
+    ],
+    [
+     1,
+     "2f889671-a1d6-4034-881b-58c93897d707",
+     "Environmental Sciences"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     3,
+     "6a521eed-0965-4fce-8a11-190dc2863da8",
+     "Flame-Blessed Bolt"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Óscar Franco",
+   "place": 76,
+   "points": null,
+   "archetype": "Azorius Auras",
+   "format": "Historic",
+   "main": [
+    [
+     3,
+     "a9530416-d5fb-4ddd-ae6f-0eefb9f276c5",
+     "Stormchaser Drake"
+    ],
+    [
+     3,
+     "7e00b0cd-d212-4604-ba07-da21f4fe00b0",
+     "Sram, Senior Edificer"
+    ],
+    [
+     4,
+     "2bfc7467-1316-43d3-9ca6-ff36cc2de607",
+     "Kor Spiritdancer"
+    ],
+    [
+     4,
+     "49dc3434-2501-4788-84f2-93e55730f67c",
+     "Selfless Savior"
+    ],
+    [
+     4,
+     "5def9f38-0a0b-4e8d-9f9d-29dcb46520b4",
+     "Esper Sentinel"
+    ],
+    [
+     2,
+     "d553ae4d-b2a9-47eb-8c2e-ffab8cc31b26",
+     "Karametra's Blessing"
+    ],
+    [
+     4,
+     "09071f5f-c9cb-43a9-b41d-faf6caf3beff",
+     "Staggering Insight"
+    ],
+    [
+     4,
+     "40eee955-bec6-455a-addf-68cdb84c76b9",
+     "Arcane Flight"
+    ],
+    [
+     4,
+     "0a7d6489-b239-4ce8-aea3-7b5d0e436f70",
+     "Sentinel's Eyes"
+    ],
+    [
+     2,
+     "22a23706-a5fe-46f3-b845-6f58d558c723",
+     "Curious Obsession"
+    ],
+    [
+     4,
+     "b9176173-c4a1-45ae-8f34-bd6b31c141fe",
+     "Cartouche of Solidarity"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     4,
+     "461b3f2f-fcee-4160-abfa-061f8b6a784f",
+     "Hengegate Pathway // Mistgate Pathway"
+    ],
+    [
+     4,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     6,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3bc757c1-3adb-4321-8832-8e1cc9e687f7",
+     "Lurrus of the Dream-Den"
+    ],
+    [
+     3,
+     "3d21f710-6bbc-41ae-a8e5-02debe3e02bd",
+     "Hushbringer"
+    ],
+    [
+     3,
+     "ecd6587c-3548-4bc1-89e4-9f7fbbc2d2ad",
+     "Cerulean Drake"
+    ],
+    [
+     2,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     2,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     2,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     2,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Michael DeBenedetto-Plummer",
+   "place": 82,
+   "points": null,
+   "archetype": "Mono-White Aggro",
+   "format": "Alchemy",
+   "main": [
+    [
+     2,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     2,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ],
+    [
+     4,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     1,
+     "35ae7b25-6d0f-49f8-a40d-dd2cf88e6f44",
+     "Reidane, God of the Worthy // Valkmira, Protector's Shield"
+    ],
+    [
+     4,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     2,
+     "b72fde5e-862a-45e8-9880-f2c16975a9ac",
+     "Intrepid Adversary"
+    ],
+    [
+     3,
+     "9b7f1d05-707c-4ed3-9f0e-8ced1232c2ee",
+     "Thalia, Guardian of Thraben"
+    ],
+    [
+     1,
+     "a6eb06dc-a62d-4fdb-b336-e304d8d68c92",
+     "Usher of the Fallen"
+    ],
+    [
+     4,
+     "317169b8-9014-48e6-862b-ca21b706846e",
+     "Hopeful Initiate"
+    ],
+    [
+     1,
+     "1e4146d2-cfa0-4f5e-9761-3c83519b90c3",
+     "Cave of the Frost Dragon"
+    ],
+    [
+     19,
+     "ac8cc74d-e43b-4118-bba0-dfa8b9c04d45",
+     "Snow-Covered Plains"
+    ],
+    [
+     2,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     4,
+     "203fcca2-943c-4ea1-a5e0-88b42c24ae6d",
+     "Inquisitor Captain"
+    ],
+    [
+     1,
+     "89c85ad7-896d-44e6-a274-749a0be33ea7",
+     "Captain Eberhart"
+    ],
+    [
+     2,
+     "a5550795-8cd3-4f29-a9df-02c48b124dbc",
+     "Sigardian Evangel"
+    ],
+    [
+     4,
+     "cb9994b9-924b-4e10-9075-9cfbec88f2bf",
+     "Luminarch Aspirant"
+    ],
+    [
+     4,
+     "f74107d5-fb4a-464b-9251-42b84d91775d",
+     "Faceless Haven"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     2,
+     "1ed2d8e0-462b-468e-8fd3-1f3c6d99fb8a",
+     "Brutal Cathar // Moonrage Brute"
+    ],
+    [
+     2,
+     "35ae7b25-6d0f-49f8-a40d-dd2cf88e6f44",
+     "Reidane, God of the Worthy // Valkmira, Protector's Shield"
+    ],
+    [
+     3,
+     "8c4d7cbc-9cfc-4f0a-8844-e458ab806056",
+     "Elite Spellbinder"
+    ],
+    [
+     3,
+     "8e04a5e0-e22c-430b-a39a-c9f38e16ea86",
+     "Guardian of Faith"
+    ],
+    [
+     1,
+     "1f938353-9081-4dc1-b8e7-d18ece038bd4",
+     "Valorous Stance"
+    ],
+    [
+     3,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Michael DeBenedetto-Plummer",
+   "place": 82,
+   "points": null,
+   "archetype": "Izzet Phoenix",
+   "format": "Historic",
+   "main": [
+    [
+     2,
+     "ea43fd04-e9fa-42fb-ba20-22dcc21c6c43",
+     "Stormwing Entity"
+    ],
+    [
+     1,
+     "22113051-c971-4108-953b-95356d21323a",
+     "Ox of Agonas"
+    ],
+    [
+     2,
+     "c8b4eba6-88ce-42d7-a235-5a4765a4a981",
+     "Crackling Drake"
+    ],
+    [
+     4,
+     "a80ea391-54d1-4b61-95a3-f8deb4cbe842",
+     "Arclight Phoenix"
+    ],
+    [
+     2,
+     "a9d8ab76-70a4-475e-b87e-4737c090553a",
+     "Sprite Dragon"
+    ],
+    [
+     4,
+     "0c016ccc-a341-4b76-87ba-69c639d2746d",
+     "Dragon's Rage Channeler"
+    ],
+    [
+     1,
+     "d6fafb50-9531-4fbf-bb1e-ebb4dd39281c",
+     "Finale of Promise"
+    ],
+    [
+     4,
+     "c7aecca5-2f67-4245-ab2d-e723d8b23a67",
+     "Expressive Iteration"
+    ],
+    [
+     2,
+     "468cfc88-a493-44dc-9d0a-63d9cc89c114",
+     "Pillar of Flame"
+    ],
+    [
+     4,
+     "3d6fa57a-aa53-4b5c-b8af-a7612c823117",
+     "Faithless Looting"
+    ],
+    [
+     4,
+     "4c9bcba6-87b5-4fb3-97ee-6fe5b739337d",
+     "Consider"
+    ],
+    [
+     3,
+     "b23cba46-6ed2-442d-bc39-7c4933f6b083",
+     "Unholy Heat"
+    ],
+    [
+     1,
+     "6a521eed-0965-4fce-8a11-190dc2863da8",
+     "Flame-Blessed Bolt"
+    ],
+    [
+     1,
+     "d64b0848-0193-4025-ba62-63ecd8fb9f50",
+     "Spell Pierce"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     1,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     1,
+     "f451b8f0-1ff5-4e8d-9f30-9352d83ed687",
+     "Den of the Bugbear"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     1,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     4,
+     "4722105b-0085-4bb8-bca1-9de0d3eb5600",
+     "Stormcarved Coast"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "c8b4eba6-88ce-42d7-a235-5a4765a4a981",
+     "Crackling Drake"
+    ],
+    [
+     1,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     1,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     2,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "3a747893-a514-4689-8486-ecccf654fecb",
+     "Fry"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     2,
+     "a188fe7e-68de-4c7c-806c-bfe8fc7b44bf",
+     "Pithing Needle"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Toru Saito",
+   "place": 88,
+   "points": null,
+   "archetype": "Naya Runes",
+   "format": "Alchemy",
+   "main": [
+    [
+     4,
+     "2705a288-3b9d-4452-a320-28b86331aa09",
+     "Runeforge Champion"
+    ],
+    [
+     3,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     4,
+     "c4d1a78f-0cca-4042-862c-8f322ee25d50",
+     "Jukai Naturalist"
+    ],
+    [
+     4,
+     "7baffe00-78a4-4675-9c74-29eb3882bd01",
+     "Kami of Transience"
+    ],
+    [
+     4,
+     "0629747e-8dd8-4150-95ee-9d860264ccb0",
+     "Generous Visitor"
+    ],
+    [
+     3,
+     "68f8ed23-024e-414f-bbb2-ab73fbe21b69",
+     "Commune with Spirits"
+    ],
+    [
+     4,
+     "6107f9aa-3373-4166-b4b8-a26fd6d69c72",
+     "Showdown of the Skalds"
+    ],
+    [
+     3,
+     "03ea5632-7d90-4390-8df7-686f63f6b1a3",
+     "Rune of Sustenance"
+    ],
+    [
+     4,
+     "94d57b98-0f96-43c6-bf04-441339c89063",
+     "Rune of Speed"
+    ],
+    [
+     4,
+     "7826ce52-2fcc-422e-817e-6040de70f5f1",
+     "Rune of Might"
+    ],
+    [
+     4,
+     "7c304547-a4b1-46c9-baed-16d2bfbe16eb",
+     "Branchloft Pathway // Boulderloft Pathway"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     1,
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
+    ],
+    [
+     1,
+     "5ad0b405-cca4-475e-985c-4d7e3599d87e",
+     "Sundown Pass"
+    ],
+    [
+     1,
+     "709d2f10-1585-48c3-9058-ddd5f62f0452",
+     "Overgrown Farmland"
+    ],
+    [
+     1,
+     "126e9140-2c05-4c00-8b01-5653456c736a",
+     "Lair of the Hydra"
+    ],
+    [
+     4,
+     "a9b8d020-4d72-4934-8942-df29ef19fc1d",
+     "Needleverge Pathway // Pillarverge Pathway"
+    ],
+    [
+     4,
+     "727ca426-f4cc-4218-8ae5-8c427af2e816",
+     "Cragcrown Pathway // Timbercrown Pathway"
+    ],
+    [
+     1,
+     "1e4146d2-cfa0-4f5e-9761-3c83519b90c3",
+     "Cave of the Frost Dragon"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "c70598e1-30c6-4f92-a265-34a7a73bc2b8",
+     "Forsaken Crossroads"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     2,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     2,
+     "774dce79-67e0-4820-8013-c7a7347993ce",
+     "Cathar Commando"
+    ],
+    [
+     2,
+     "1f938353-9081-4dc1-b8e7-d18ece038bd4",
+     "Valorous Stance"
+    ],
+    [
+     2,
+     "bb2b324c-970a-4920-884e-c92ba49669f0",
+     "Tamiyo's Safekeeping"
+    ],
+    [
+     4,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     2,
+     "d1586808-efc2-469a-8384-ba4acf231e69",
+     "Ranger Class"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220818060154/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-4",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Cheng-Yu Chang",
+   "place": 91,
+   "points": null,
+   "archetype": "Mardu Sacrifice",
+   "format": "Alchemy",
+   "main": [
+    [
+     4,
+     "419a8ab2-cff6-4811-a559-8791c9bb3d8e",
+     "Bloodtithe Harvester"
+    ],
+    [
+     3,
+     "cef82674-1f61-407b-801b-a76a3803e598",
+     "Voldaren Epicure"
+    ],
+    [
+     2,
+     "99957aa7-b654-41b5-9b96-7bce47545d25",
+     "Rite of Oblivion"
+    ],
+    [
+     1,
+     "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+     "Shatterskull Smashing // Shatterskull, the Hammer Pass"
+    ],
+    [
+     2,
+     "94f0a572-e91c-4b56-a5d1-6cbbeabd210d",
+     "Infernal Grasp"
+    ],
+    [
+     4,
+     "457af74a-02b3-4659-846d-63e482667f34",
+     "Deadly Dispute"
+    ],
+    [
+     1,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     4,
+     "6107f9aa-3373-4166-b4b8-a26fd6d69c72",
+     "Showdown of the Skalds"
+    ],
+    [
+     2,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ],
+    [
+     2,
+     "5ad0b405-cca4-475e-985c-4d7e3599d87e",
+     "Sundown Pass"
+    ],
+    [
+     4,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     1,
+     "c854ecb0-cc60-4c48-a9aa-7f2348a7a8c6",
+     "Shattered Sanctum"
+    ],
+    [
+     2,
+     "1c633e02-95ef-445e-b4e0-fbfbc5ed9cc9",
+     "Brightclimb Pathway // Grimclimb Pathway"
+    ],
+    [
+     4,
+     "e580a229-e800-4746-9d37-c32fcef8de28",
+     "Blightstep Pathway // Searstep Pathway"
+    ],
+    [
+     4,
+     "a9b8d020-4d72-4934-8942-df29ef19fc1d",
+     "Needleverge Pathway // Pillarverge Pathway"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     3,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     3,
+     "d4b9f9c2-f78e-4f1f-b189-81c84a9013a9",
+     "Citystalker Connoisseur"
+    ],
+    [
+     3,
+     "9696bb23-06f5-47d6-bc67-bff5f483379b",
+     "Town-Razer Tyrant"
+    ],
+    [
+     4,
+     "d2c6502d-fefd-4c9f-9d7b-6dfcc43316e1",
+     "Sanguine Brushstroke"
+    ],
+    [
+     2,
+     "c70598e1-30c6-4f92-a265-34a7a73bc2b8",
+     "Forsaken Crossroads"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "99957aa7-b654-41b5-9b96-7bce47545d25",
+     "Rite of Oblivion"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     2,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     3,
+     "0bbd6cad-9b6f-45a6-9f2e-d7b4853586ae",
+     "Graveyard Trespasser // Graveyard Glutton"
+    ],
+    [
+     3,
+     "60186579-285b-4034-a782-431f79df5b07",
+     "Go Blank"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "4236851b-5366-43a1-bde4-f525b4fbcbce",
+     "Bloodchief's Thirst"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Cheng-Yu Chang",
+   "place": 91,
+   "points": null,
+   "archetype": "Azorius Lotus Field",
+   "format": "Historic",
+   "main": [
+    [
+     3,
+     "f2f165b6-ef0a-42ad-9352-ba68be8248b0",
+     "Teferi, Hero of Dominaria"
+    ],
+    [
+     2,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     4,
+     "b967870d-9773-4ad5-bf06-c3be5465dab9",
+     "Strict Proctor"
+    ],
+    [
+     3,
+     "4eb813fd-2d5a-4b02-8193-662681ef4e7d",
+     "Farewell"
+    ],
+    [
+     1,
+     "5cfd73ab-8509-4e4b-9704-68d8dad3b301",
+     "Discontinuity"
+    ],
+    [
+     2,
+     "e6fd55f2-7e26-469c-a44a-ea2eb90e19a9",
+     "Memory Deluge"
+    ],
+    [
+     4,
+     "85cbb035-25df-43bb-ae06-ab098f448b02",
+     "Archmage's Charm"
+    ],
+    [
+     2,
+     "35bba442-1aec-4d33-b502-4c580d61644b",
+     "Fateful Absence"
+    ],
+    [
+     2,
+     "941a4b14-ea2a-4bd0-8cc2-d609f80df32c",
+     "Jwari Disruption // Jwari Ruins"
+    ],
+    [
+     3,
+     "ed06e421-480c-40c8-8c3e-1e466e5327b2",
+     "March of Otherworldly Light"
+    ],
+    [
+     2,
+     "9d9b52b2-2edc-4f7f-a8d9-e024b1398847",
+     "The Restoration of Eiganjo // Architect of Restoration"
+    ],
+    [
+     4,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     1,
+     "f8f4fc60-725d-46d8-8e8f-e68e00d20589",
+     "Castle Ardenvale"
+    ],
+    [
+     1,
+     "e9b6a394-691c-425a-9307-76d8edc7375e",
+     "Otawara, Soaring City"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     1,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     2,
+     "087c8c0e-a91c-4e3c-8387-9312db01f343",
+     "Hall of Storm Giants"
+    ],
+    [
+     2,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "406eabe2-df62-49e2-bb39-c0227509d875",
+     "Irrigated Farmland"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     3,
+     "134d5b82-7940-4b33-a922-7f9d1f403e50",
+     "Lotus Field"
+    ],
+    [
+     3,
+     "4d84c88d-684b-4fe9-96fb-d5398516b667",
+     "Divine Purge"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     2,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     2,
+     "34515b16-c9a4-4f98-8c77-416a7a523407",
+     "Wrath of God"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     3,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     3,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Matthieu Avignon",
+   "place": 97,
+   "points": null,
+   "archetype": "Mardu Midrange",
+   "format": "Alchemy",
+   "main": [
+    [
+     1,
+     "7a8edf45-206e-4d0e-bd69-06f1ca70d17c",
+     "Lolth, Spider Queen"
+    ],
+    [
+     2,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     2,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     2,
+     "907ae517-22d5-4ac7-bc3a-3f4d5eaeeb57",
+     "Valki, God of Lies // Tibalt, Cosmic Impostor"
+    ],
+    [
+     2,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     4,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     2,
+     "8bed92cc-b3f8-4201-bcbc-44535ff1bd96",
+     "Tainted Adversary"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "37783ce6-af58-4ef6-8ab4-587079970307",
+     "Hagra Mauling // Hagra Broodpit"
+    ],
+    [
+     3,
+     "5b8f0cdf-572d-4025-b930-79291f7c35be",
+     "Vanishing Verse"
+    ],
+    [
+     1,
+     "ea935885-acbc-450d-a3ad-f80c09e12ce7",
+     "Power Word Kill"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     2,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ],
+    [
+     4,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     2,
+     "a9b8d020-4d72-4934-8942-df29ef19fc1d",
+     "Needleverge Pathway // Pillarverge Pathway"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     2,
+     "c854ecb0-cc60-4c48-a9aa-7f2348a7a8c6",
+     "Shattered Sanctum"
+    ],
+    [
+     4,
+     "1c633e02-95ef-445e-b4e0-fbfbc5ed9cc9",
+     "Brightclimb Pathway // Grimclimb Pathway"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     2,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     1,
+     "1e4146d2-cfa0-4f5e-9761-3c83519b90c3",
+     "Cave of the Frost Dragon"
+    ],
+    [
+     4,
+     "5ad0b405-cca4-475e-985c-4d7e3599d87e",
+     "Sundown Pass"
+    ],
+    [
+     4,
+     "d4b9f9c2-f78e-4f1f-b189-81c84a9013a9",
+     "Citystalker Connoisseur"
+    ],
+    [
+     3,
+     "6aac0ae4-d9a7-4c40-a39e-229186c84d74",
+     "Triumphant Adventurer"
+    ],
+    [
+     3,
+     "c70598e1-30c6-4f92-a265-34a7a73bc2b8",
+     "Forsaken Crossroads"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "7a8edf45-206e-4d0e-bd69-06f1ca70d17c",
+     "Lolth, Spider Queen"
+    ],
+    [
+     2,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "ea935885-acbc-450d-a3ad-f80c09e12ce7",
+     "Power Word Kill"
+    ],
+    [
+     2,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ],
+    [
+     1,
+     "efcaadbe-24e3-4dfc-b08c-a910f003d427",
+     "Liesa, Forgotten Archangel"
+    ],
+    [
+     1,
+     "60186579-285b-4034-a782-431f79df5b07",
+     "Go Blank"
+    ],
+    [
+     1,
+     "4236851b-5366-43a1-bde4-f525b4fbcbce",
+     "Bloodchief's Thirst"
+    ],
+    [
+     2,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     1,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     1,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Matthieu Avignon",
+   "place": 97,
+   "points": null,
+   "archetype": "Azorius Auras",
+   "format": "Historic",
+   "main": [
+    [
+     4,
+     "2bfc7467-1316-43d3-9ca6-ff36cc2de607",
+     "Kor Spiritdancer"
+    ],
+    [
+     2,
+     "7e00b0cd-d212-4604-ba07-da21f4fe00b0",
+     "Sram, Senior Edificer"
+    ],
+    [
+     4,
+     "1718a442-b878-4690-b608-a013de3d79fc",
+     "Light-Paws, Emperor's Voice"
+    ],
+    [
+     1,
+     "49dc3434-2501-4788-84f2-93e55730f67c",
+     "Selfless Savior"
+    ],
+    [
+     2,
+     "d371031e-78be-4964-b521-b1eaa22a5480",
+     "Alseid of Life's Bounty"
+    ],
+    [
+     4,
+     "5def9f38-0a0b-4e8d-9f9d-29dcb46520b4",
+     "Esper Sentinel"
+    ],
+    [
+     4,
+     "d553ae4d-b2a9-47eb-8c2e-ffab8cc31b26",
+     "Karametra's Blessing"
+    ],
+    [
+     1,
+     "09071f5f-c9cb-43a9-b41d-faf6caf3beff",
+     "Staggering Insight"
+    ],
+    [
+     1,
+     "0a90d1fb-7a76-4b62-b001-4a539a8e5df1",
+     "Aether Tunnel"
+    ],
+    [
+     1,
+     "4374b6b1-e691-4823-802d-8de8530aa461",
+     "Conviction"
+    ],
+    [
+     1,
+     "03ea5632-7d90-4390-8df7-686f63f6b1a3",
+     "Rune of Sustenance"
+    ],
+    [
+     2,
+     "a4d751e0-41c1-4e90-853d-512f385acd81",
+     "All That Glitters"
+    ],
+    [
+     4,
+     "0a7d6489-b239-4ce8-aea3-7b5d0e436f70",
+     "Sentinel's Eyes"
+    ],
+    [
+     2,
+     "40eee955-bec6-455a-addf-68cdb84c76b9",
+     "Arcane Flight"
+    ],
+    [
+     3,
+     "edc91e1a-a305-4c14-9d85-077a410528fa",
+     "Solid Footing"
+    ],
+    [
+     1,
+     "22a23706-a5fe-46f3-b845-6f58d558c723",
+     "Curious Obsession"
+    ],
+    [
+     2,
+     "0b0c98ba-3505-40aa-b0f2-e03c9790f51e",
+     "Glaring Aegis"
+    ],
+    [
+     4,
+     "461b3f2f-fcee-4160-abfa-061f8b6a784f",
+     "Hengegate Pathway // Mistgate Pathway"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     3,
+     "027dd013-baa7-4111-b3c9-f4d1414e9c45",
+     "Glacial Fortress"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     9,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3bc757c1-3adb-4321-8832-8e1cc9e687f7",
+     "Lurrus of the Dream-Den"
+    ],
+    [
+     2,
+     "3d21f710-6bbc-41ae-a8e5-02debe3e02bd",
+     "Hushbringer"
+    ],
+    [
+     2,
+     "bc79eb3c-33e2-4820-a59c-92a6271fd725",
+     "Fleeting Spirit"
+    ],
+    [
+     1,
+     "920c1dd4-c3f6-4020-a6f0-2e8acad2c212",
+     "Hour of Revelation"
+    ],
+    [
+     1,
+     "aff34f28-f707-4458-8af3-1bd5b13a6b10",
+     "Cleansing Nova"
+    ],
+    [
+     1,
+     "49554441-bb48-4829-b8d6-55e687a6c2e2",
+     "Declaration in Stone"
+    ],
+    [
+     2,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     1,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     1,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     1,
+     "fdd423d5-f19b-4bb2-98ca-75cc3c058d32",
+     "Mystic Subdual"
+    ],
+    [
+     2,
+     "ac5d5133-6f5c-43b7-82da-24802246e5a4",
+     "Heliod's Punishment"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Nico Bohny",
+   "place": 102,
+   "points": null,
+   "archetype": "Mardu Midrange",
+   "format": "Alchemy",
+   "main": [
+    [
+     1,
+     "7a8edf45-206e-4d0e-bd69-06f1ca70d17c",
+     "Lolth, Spider Queen"
+    ],
+    [
+     2,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     2,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     2,
+     "907ae517-22d5-4ac7-bc3a-3f4d5eaeeb57",
+     "Valki, God of Lies // Tibalt, Cosmic Impostor"
+    ],
+    [
+     2,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     4,
+     "d90af00a-d322-4265-9954-7b1e80702e18",
+     "Skyclave Apparition"
+    ],
+    [
+     3,
+     "8bed92cc-b3f8-4201-bcbc-44535ff1bd96",
+     "Tainted Adversary"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "ea935885-acbc-450d-a3ad-f80c09e12ce7",
+     "Power Word Kill"
+    ],
+    [
+     2,
+     "5b8f0cdf-572d-4025-b930-79291f7c35be",
+     "Vanishing Verse"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     2,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ],
+    [
+     4,
+     "5ad0b405-cca4-475e-985c-4d7e3599d87e",
+     "Sundown Pass"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     2,
+     "a9b8d020-4d72-4934-8942-df29ef19fc1d",
+     "Needleverge Pathway // Pillarverge Pathway"
+    ],
+    [
+     4,
+     "1c633e02-95ef-445e-b4e0-fbfbc5ed9cc9",
+     "Brightclimb Pathway // Grimclimb Pathway"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ],
+    [
+     4,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     2,
+     "c854ecb0-cc60-4c48-a9aa-7f2348a7a8c6",
+     "Shattered Sanctum"
+    ],
+    [
+     1,
+     "1e4146d2-cfa0-4f5e-9761-3c83519b90c3",
+     "Cave of the Frost Dragon"
+    ],
+    [
+     4,
+     "d4b9f9c2-f78e-4f1f-b189-81c84a9013a9",
+     "Citystalker Connoisseur"
+    ],
+    [
+     3,
+     "6aac0ae4-d9a7-4c40-a39e-229186c84d74",
+     "Triumphant Adventurer"
+    ],
+    [
+     3,
+     "c70598e1-30c6-4f92-a265-34a7a73bc2b8",
+     "Forsaken Crossroads"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "7a8edf45-206e-4d0e-bd69-06f1ca70d17c",
+     "Lolth, Spider Queen"
+    ],
+    [
+     2,
+     "ceef2d5a-77ea-4e56-9806-fd1a2d5be400",
+     "Archon of Emeria"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "5b8f0cdf-572d-4025-b930-79291f7c35be",
+     "Vanishing Verse"
+    ],
+    [
+     2,
+     "259ac30c-cc05-4c04-9b23-71283f84b808",
+     "Wedding Announcement // Wedding Festivity"
+    ],
+    [
+     1,
+     "efcaadbe-24e3-4dfc-b08c-a910f003d427",
+     "Liesa, Forgotten Archangel"
+    ],
+    [
+     1,
+     "4236851b-5366-43a1-bde4-f525b4fbcbce",
+     "Bloodchief's Thirst"
+    ],
+    [
+     2,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     1,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ],
+    [
+     2,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Nico Bohny",
+   "place": 102,
+   "points": null,
+   "archetype": "Rakdos Arcanist",
+   "format": "Historic",
+   "main": [
+    [
+     1,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     2,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     4,
+     "02238355-9c84-4ae0-b850-269f460144a8",
+     "Seasoned Pyromancer"
+    ],
+    [
+     3,
+     "2cb1c213-b3f2-4433-8f89-6a3b4c3d2795",
+     "Kroxa, Titan of Death's Hunger"
+    ],
+    [
+     2,
+     "382267da-c63c-432e-8a11-f803cf0e3a3a",
+     "Magmatic Channeler"
+    ],
+    [
+     4,
+     "4c05b382-58ab-4a2d-a81c-408ea273b6b6",
+     "Dreadhorde Arcanist"
+    ],
+    [
+     2,
+     "60186579-285b-4034-a782-431f79df5b07",
+     "Go Blank"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "edd8d1e8-be43-4c38-bb3a-83081fbaf0b5",
+     "Thoughtseize"
+    ],
+    [
+     2,
+     "395611fa-aec2-4c9e-92c3-70cf95cc00f4",
+     "Inquisition of Kozilek"
+    ],
+    [
+     1,
+     "37783ce6-af58-4ef6-8ab4-587079970307",
+     "Hagra Mauling // Hagra Broodpit"
+    ],
+    [
+     1,
+     "bceecc64-96f1-4e7b-8904-0aef90377764",
+     "Bedevil"
+    ],
+    [
+     1,
+     "45f1e957-09f0-4d46-8e32-238f26060a87",
+     "Kolaghan's Command"
+    ],
+    [
+     2,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     1,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     1,
+     "9c44e556-4c7a-48bf-a108-c584f69c2cfa",
+     "Cling to Dust"
+    ],
+    [
+     3,
+     "b23cba46-6ed2-442d-bc39-7c4933f6b083",
+     "Unholy Heat"
+    ],
+    [
+     1,
+     "6a521eed-0965-4fce-8a11-190dc2863da8",
+     "Flame-Blessed Bolt"
+    ],
+    [
+     2,
+     "1b5e6560-ff2e-4475-96cb-63f64c8a86db",
+     "Soul-Guide Lantern"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     4,
+     "e580a229-e800-4746-9d37-c32fcef8de28",
+     "Blightstep Pathway // Searstep Pathway"
+    ],
+    [
+     2,
+     "f451b8f0-1ff5-4e8d-9f30-9352d83ed687",
+     "Den of the Bugbear"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
+     "Sokenzan, Crucible of Defiance"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     1,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     1,
+     "ac2dd694-d2f1-4025-8400-12332bdc882a",
+     "Takenuma, Abandoned Mire"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "12cc800c-c7be-4811-8207-fd01a99cc892",
+     "Chandra, Torch of Defiance"
+    ],
+    [
+     1,
+     "60186579-285b-4034-a782-431f79df5b07",
+     "Go Blank"
+    ],
+    [
+     1,
+     "bceecc64-96f1-4e7b-8904-0aef90377764",
+     "Bedevil"
+    ],
+    [
+     1,
+     "16437a83-be52-44cd-a768-a767c9347eb2",
+     "Fatal Push"
+    ],
+    [
+     1,
+     "f34be4b8-126d-4b5c-8ebb-23b5e5370012",
+     "Rekindling Phoenix"
+    ],
+    [
+     3,
+     "0ccb9af3-6902-4130-a59c-4c882dc3a2fd",
+     "Legion Warboss"
+    ],
+    [
+     4,
+     "5b8be856-c08d-4356-925d-fce843565189",
+     "Hidetsugu Consumes All // Vessel of the All-Consuming"
+    ],
+    [
+     2,
+     "5825997b-10d7-4a36-972c-a80ddd90b8ed",
+     "Feed the Swarm"
+    ],
+    [
+     1,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Tim Schaufert",
+   "place": 105,
+   "points": null,
+   "archetype": "Grixis Midrange",
+   "format": "Alchemy",
+   "main": [
+    [
+     1,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     4,
+     "ba48e067-f4d9-45b2-ade1-71cf8cda418c",
+     "Kaito Shizuki"
+    ],
+    [
+     1,
+     "d5efba91-8400-41a3-91c6-cb5e81f07976",
+     "Iymrith, Desert Doom"
+    ],
+    [
+     4,
+     "419a8ab2-cff6-4811-a559-8791c9bb3d8e",
+     "Bloodtithe Harvester"
+    ],
+    [
+     1,
+     "8bed92cc-b3f8-4201-bcbc-44535ff1bd96",
+     "Tainted Adversary"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "ea935885-acbc-450d-a3ad-f80c09e12ce7",
+     "Power Word Kill"
+    ],
+    [
+     2,
+     "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+     "Abrade"
+    ],
+    [
+     1,
+     "6e638332-fba1-4e91-9237-fdff23826640",
+     "March of Wretched Sorrow"
+    ],
+    [
+     2,
+     "6a521eed-0965-4fce-8a11-190dc2863da8",
+     "Flame-Blessed Bolt"
+    ],
+    [
+     2,
+     "1779af8e-38fc-4043-b5fa-ee16a7ea840c",
+     "Voltage Surge"
+    ],
+    [
+     4,
+     "c0957e5e-c71b-439c-931c-9f55d2f76ace",
+     "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+    ],
+    [
+     1,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ],
+    [
+     3,
+     "e2a37967-4212-4553-9f77-bcb613405807",
+     "Haunted Ridge"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     2,
+     "d17163d4-dd43-4de6-b7cf-576448160b7f",
+     "Hive of the Eye Tyrant"
+    ],
+    [
+     1,
+     "f451b8f0-1ff5-4e8d-9f30-9352d83ed687",
+     "Den of the Bugbear"
+    ],
+    [
+     3,
+     "5f42b67f-87fd-4f98-a0e8-0c8313f4bbc8",
+     "Shipwreck Marsh"
+    ],
+    [
+     4,
+     "e580a229-e800-4746-9d37-c32fcef8de28",
+     "Blightstep Pathway // Searstep Pathway"
+    ],
+    [
+     3,
+     "4722105b-0085-4bb8-bca1-9de0d3eb5600",
+     "Stormcarved Coast"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "144119bc-7fd1-45c5-9e29-f742e7c255ac",
+     "Clearwater Pathway // Murkwater Pathway"
+    ],
+    [
+     4,
+     "d4b9f9c2-f78e-4f1f-b189-81c84a9013a9",
+     "Citystalker Connoisseur"
+    ],
+    [
+     2,
+     "651a726b-2a2b-4a4e-bf80-72b3c6264687",
+     "Rahilda, Wanted Cutthroat // Rahilda, Feral Outlaw"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "fbffaf9f-40e7-4113-a037-533b733cebce",
+     "Sorin the Mirthless"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "127de52b-df75-4342-95a0-20d84c5bf916",
+     "The Meathook Massacre"
+    ],
+    [
+     2,
+     "8dd473c7-afd9-40f1-bb8e-0a00f4687318",
+     "Mind Flayer"
+    ],
+    [
+     1,
+     "0bbd6cad-9b6f-45a6-9f2e-d7b4853586ae",
+     "Graveyard Trespasser // Graveyard Glutton"
+    ],
+    [
+     2,
+     "51233ade-70cd-4539-9f41-5ffab761da54",
+     "Malevolent Hermit // Benevolent Geist"
+    ],
+    [
+     1,
+     "60186579-285b-4034-a782-431f79df5b07",
+     "Go Blank"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "d08e9784-75f7-4164-ac48-d06160f8c56b",
+     "Annul"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220818060154/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-4",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Raoul Freicham",
+   "place": 112,
+   "points": null,
+   "archetype": "Naya Runes",
+   "format": "Alchemy",
+   "main": [
+    [
+     4,
+     "2705a288-3b9d-4452-a320-28b86331aa09",
+     "Runeforge Champion"
+    ],
+    [
+     4,
+     "c4d1a78f-0cca-4042-862c-8f322ee25d50",
+     "Jukai Naturalist"
+    ],
+    [
+     3,
+     "7baffe00-78a4-4675-9c74-29eb3882bd01",
+     "Kami of Transience"
+    ],
+    [
+     4,
+     "0629747e-8dd8-4150-95ee-9d860264ccb0",
+     "Generous Visitor"
+    ],
+    [
+     4,
+     "68f8ed23-024e-414f-bbb2-ab73fbe21b69",
+     "Commune with Spirits"
+    ],
+    [
+     2,
+     "e310ab58-180e-4840-bc8d-9f9b06f1b478",
+     "Hallowed Haunting"
+    ],
+    [
+     4,
+     "6107f9aa-3373-4166-b4b8-a26fd6d69c72",
+     "Showdown of the Skalds"
+    ],
+    [
+     1,
+     "f1ac4e0e-5633-46e4-9a21-d3924e481d13",
+     "Borrowed Time"
+    ],
+    [
+     4,
+     "03ea5632-7d90-4390-8df7-686f63f6b1a3",
+     "Rune of Sustenance"
+    ],
+    [
+     3,
+     "94d57b98-0f96-43c6-bf04-441339c89063",
+     "Rune of Speed"
+    ],
+    [
+     4,
+     "7826ce52-2fcc-422e-817e-6040de70f5f1",
+     "Rune of Might"
+    ],
+    [
+     1,
+     "bf1341dd-41a3-49f6-87ec-63170dde4324",
+     "Boseiju, Who Endures"
+    ],
+    [
+     1,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     1,
+     "a9b8d020-4d72-4934-8942-df29ef19fc1d",
+     "Needleverge Pathway // Pillarverge Pathway"
+    ],
+    [
+     2,
+     "5ad0b405-cca4-475e-985c-4d7e3599d87e",
+     "Sundown Pass"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "7c304547-a4b1-46c9-baed-16d2bfbe16eb",
+     "Branchloft Pathway // Boulderloft Pathway"
+    ],
+    [
+     4,
+     "727ca426-f4cc-4218-8ae5-8c427af2e816",
+     "Cragcrown Pathway // Timbercrown Pathway"
+    ],
+    [
+     4,
+     "709d2f10-1585-48c3-9058-ddd5f62f0452",
+     "Overgrown Farmland"
+    ],
+    [
+     4,
+     "c70598e1-30c6-4f92-a265-34a7a73bc2b8",
+     "Forsaken Crossroads"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "e310ab58-180e-4840-bc8d-9f9b06f1b478",
+     "Hallowed Haunting"
+    ],
+    [
+     1,
+     "6dc23410-4d8f-4c8a-92b4-a8b3fae1af4e",
+     "Yasharn, Implacable Earth"
+    ],
+    [
+     2,
+     "493b2820-c250-48bd-9f3c-e1b5639ee101",
+     "Katilda, Dawnhart Martyr // Katilda's Rising Dawn"
+    ],
+    [
+     2,
+     "8c4d7cbc-9cfc-4f0a-8844-e458ab806056",
+     "Elite Spellbinder"
+    ],
+    [
+     1,
+     "cbdbf18f-0180-4ade-a79e-1e644dd42d6f",
+     "Rip Apart"
+    ],
+    [
+     2,
+     "1f938353-9081-4dc1-b8e7-d18ece038bd4",
+     "Valorous Stance"
+    ],
+    [
+     2,
+     "bb2b324c-970a-4920-884e-c92ba49669f0",
+     "Tamiyo's Safekeeping"
+    ],
+    [
+     3,
+     "d1cd7a93-4b83-4755-90bc-17cb64bfb131",
+     "Circle of Confinement"
+    ],
+    [
+     1,
+     "ac9d52b2-78a5-4b17-8aaf-1c1cb936a508",
+     "Paladin Class"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220313045121/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Raoul Freicham",
+   "place": 112,
+   "points": null,
+   "archetype": "Jeskai Creativity",
+   "format": "Historic",
+   "main": [
+    [
+     1,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     3,
+     "7a56c6e1-0509-4783-9b29-cf3163977166",
+     "Serra's Emissary"
+    ],
+    [
+     2,
+     "40362fe0-a1a9-4d76-8c35-eac474b91af5",
+     "Mizzix's Mastery"
+    ],
+    [
+     4,
+     "e2161ae2-e5d2-4a56-85d4-d2214c5b3e2e",
+     "Indomitable Creativity"
+    ],
+    [
+     2,
+     "3a7fe095-8278-4b1d-bec4-19b35bdcdd1b",
+     "Anger of the Gods"
+    ],
+    [
+     3,
+     "c7aecca5-2f67-4245-ab2d-e723d8b23a67",
+     "Expressive Iteration"
+    ],
+    [
+     4,
+     "0728b195-2dfe-4d73-91ae-e658a97b0b9a",
+     "Hard Evidence"
+    ],
+    [
+     4,
+     "985f9dd7-e693-48ff-9dd6-a1a3cbaa236b",
+     "Magma Opus"
+    ],
+    [
+     3,
+     "498c10c9-253d-4b15-b48c-1509381b17e8",
+     "Unexpected Windfall"
+    ],
+    [
+     4,
+     "fa3e28b1-131c-4223-81e0-18dfbab22c26",
+     "Prismari Command"
+    ],
+    [
+     1,
+     "b5e51171-2e36-4b09-b43d-e5d437a19305",
+     "Fire Prophecy"
+    ],
+    [
+     1,
+     "bc63e7ca-e62a-4026-803d-eecdbbedf3c6",
+     "Justice Strike"
+    ],
+    [
+     2,
+     "81036c9f-fe0a-45a7-bcd5-0d344f31055a",
+     "Spikefield Hazard // Spikefield Cave"
+    ],
+    [
+     1,
+     "8c0520fa-276b-4d21-b4a9-dce1fce59f6b",
+     "Shark Typhoon"
+    ],
+    [
+     1,
+     "f74c4d96-bc4a-4d32-9519-a753d192144e",
+     "Search for Azcanta // Azcanta, the Sunken Ruin"
+    ],
+    [
+     2,
+     "4924b3a4-a218-4783-8a4d-82361fdecc78",
+     "Riverglide Pathway // Lavaglide Pathway"
+    ],
+    [
+     4,
+     "c7fa1dda-9312-4ec8-82cd-a1ba7bc33497",
+     "Raugrin Triome"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "eb0d8093-5f93-4b25-9384-08f9731bfb28",
+     "Spirebluff Canal"
+    ],
+    [
+     4,
+     "f0ec8681-da50-466b-8cdd-1dc710deccd9",
+     "Deserted Beach"
+    ],
+    [
+     4,
+     "a9b8d020-4d72-4934-8942-df29ef19fc1d",
+     "Needleverge Pathway // Pillarverge Pathway"
+    ],
+    [
+     2,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     1,
+     "bc63e7ca-e62a-4026-803d-eecdbbedf3c6",
+     "Justice Strike"
+    ],
+    [
+     1,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     1,
+     "c45e96cb-2539-4e00-9fff-782a182c2f4b",
+     "Nezahal, Primal Tide"
+    ],
+    [
+     1,
+     "33666a98-812f-4892-9f8d-33e0cbecc340",
+     "Niv-Mizzet, Parun"
+    ],
+    [
+     1,
+     "65779f3b-7fc5-4847-99d7-78f697d34c3d",
+     "Sunset Revelry"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "800c258a-cfc4-4a54-a667-065ea8dea69e",
+     "Lightning Helix"
+    ],
+    [
+     1,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     1,
+     "6a521eed-0965-4fce-8a11-190dc2863da8",
+     "Flame-Blessed Bolt"
+    ],
+    [
+     1,
+     "ed06e421-480c-40c8-8c3e-1e466e5327b2",
+     "March of Otherworldly Light"
+    ],
+    [
+     3,
+     "087f9ad7-e74f-40e2-8102-1ed2925d0418",
+     "Rest in Peace"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220407210147/https://magic.wizards.com/en/content/neon-dynasty-championship-historic-decklists-1",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Chay Schiller",
+   "place": 114,
+   "points": null,
+   "archetype": "Azorius Control",
+   "format": "Alchemy",
+   "main": [
+    [
+     2,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     1,
+     "98c389ed-b960-42e2-9c76-a062f77c9a78",
+     "Teferi, Who Slows the Sunset"
+    ],
+    [
+     1,
+     "d5efba91-8400-41a3-91c6-cb5e81f07976",
+     "Iymrith, Desert Doom"
+    ],
+    [
+     4,
+     "15fc4e74-300e-4c2d-8ed7-004553b2f7c2",
+     "Ondu Inversion // Ondu Skyruins"
+    ],
+    [
+     4,
+     "4a8d41fe-e04d-484b-a7d1-19be311e6ca7",
+     "Sea Gate Restoration // Sea Gate, Reborn"
+    ],
+    [
+     2,
+     "4eb813fd-2d5a-4b02-8193-662681ef4e7d",
+     "Farewell"
+    ],
+    [
+     2,
+     "38ece0fa-2c94-4eae-b6ab-74b783862f3e",
+     "Doomskar"
+    ],
+    [
+     2,
+     "fc7f00ad-7cc1-4be4-9924-16531e4fb829",
+     "Witness the Future"
+    ],
+    [
+     4,
+     "65779f3b-7fc5-4847-99d7-78f697d34c3d",
+     "Sunset Revelry"
+    ],
+    [
+     1,
+     "90edaf33-d0ab-47e0-8f6a-6fba38286e6e",
+     "Saw It Coming"
+    ],
+    [
+     3,
+     "35bba442-1aec-4d33-b502-4c580d61644b",
+     "Fateful Absence"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     3,
+     "9d9b52b2-2edc-4f7f-a8d9-e024b1398847",
+     "The Restoration of Eiganjo // Architect of Restoration"
+    ],
+    [
+     2,
+     "087c8c0e-a91c-4e3c-8387-9312db01f343",
+     "Hall of Storm Giants"
+    ],
+    [
+     4,
+     "f825c98f-a327-440b-8c0d-ebe02e23bfb7",
+     "Field of Ruin"
+    ],
+    [
+     2,
+     "461b3f2f-fcee-4160-abfa-061f8b6a784f",
+     "Hengegate Pathway // Mistgate Pathway"
+    ],
+    [
+     4,
+     "f0ec8681-da50-466b-8cdd-1dc710deccd9",
+     "Deserted Beach"
+    ],
+    [
+     5,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+     "Eiganjo, Seat of the Empire"
+    ],
+    [
+     4,
+     "4025bdca-9985-4b3b-a440-993d474310e3",
+     "Discover the Formula"
+    ],
+    [
+     2,
+     "16cdfb7f-43af-4561-bfff-1c8477c73990",
+     "Key to the Archive"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "0c7f18d5-36cb-4bc6-a358-443b97666215",
+     "The Wandering Emperor"
+    ],
+    [
+     1,
+     "4eb813fd-2d5a-4b02-8193-662681ef4e7d",
+     "Farewell"
+    ],
+    [
+     1,
+     "38ece0fa-2c94-4eae-b6ab-74b783862f3e",
+     "Doomskar"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "b6be94dc-7162-4887-b959-3bda709724eb",
+     "Reckoner Bankbuster // Reckoner Bankbuster"
+    ],
+    [
+     1,
+     null,
+     "A-Alrund, God of the Cosmos"
+    ],
+    [
+     2,
+     "830e3e37-a80c-4b0e-b9af-393ad4ca01d7",
+     "Faithbound Judge // Sinner's Judgment"
+    ],
+    [
+     4,
+     "51233ade-70cd-4539-9f41-5ffab761da54",
+     "Malevolent Hermit // Benevolent Geist"
+    ],
+    [
+     2,
+     "5e57a8cd-f4f0-40b2-84a0-e002751c0d40",
+     "Portable Hole"
+    ]
+   ],
+   "source_url": "https://web.archive.org/web/20220818060154/https://magic.wizards.com/en/content/neon-dynasty-championship-alchemy-decklists-4",
+   "source": "Wizards coverage (archived)",
+   "fidelity": "partial"
+  }
+ ],
+ "unresolved": [
+  "A-Alrund, God of the Cosmos"
+ ],
+ "fuzzy": {
+  "A-Triumphant Adventurer": "Triumphant Adventurer",
+  "A-Divide by Zero": "Divide by Zero",
+  "A-Precipitous Drop": "Precipitous Drop",
+  "A-Dungeon Descent": "Dungeon Descent",
+  "A-Luminarch Aspirant": "Luminarch Aspirant",
+  "A-Faceless Haven": "Faceless Haven",
+  "A-Goldspan Dragon": "Goldspan Dragon",
+  "A-Teferi, Time Raveler": "Teferi, Time Raveler"
+ }
+}

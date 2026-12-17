@@ -1,0 +1,9754 @@
+{
+ "event_id": "2019-mythic-championship-vii",
+ "coverage": {
+  "source": "MTGTop8",
+  "event_page": "https://magic.gg/events/mythic-championship-vii",
+  "articles": [
+   "https://mtgtop8.com/event?e=23942"
+  ],
+  "standings": null,
+  "published": 67,
+  "cut_round": null,
+  "cut_known": false,
+  "day2_players": null,
+  "partial": true,
+  "rule": "Day 2 players whose lists survive: the official pages were taken down, so these are the ones MTGTop8 transcribed"
+ },
+ "decks": [
+  {
+   "player": "Alexander Hayne",
+   "place": null,
+   "points": null,
+   "archetype": "Esper Control",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "bd16434d-55ea-4c5a-a9ef-752971a4af16",
+     "Despark"
+    ],
+    [
+     1,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
+    ],
+    [
+     1,
+     "faa01ed1-ccfa-4e58-951f-cd81f9068027",
+     "Mortify"
+    ],
+    [
+     1,
+     "36c78a5f-0148-4596-a346-f8e35037b694",
+     "Time Wipe"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     2,
+     "2bd111bb-ce02-414c-b5b7-e0e037d8d96b",
+     "Bolas's Citadel"
+    ],
+    [
+     3,
+     "0f264e5b-264e-4e97-9a8d-8ae1d6a286ce",
+     "Drown in the Loch"
+    ],
+    [
+     3,
+     "8b3febb9-0597-46af-b005-982f1a31c83e",
+     "Oath of Kaya"
+    ],
+    [
+     4,
+     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a",
+     "Thought Erasure"
+    ],
+    [
+     4,
+     "ab26fbe2-e808-48b9-8d0d-3fbb6c3d554f",
+     "Narset, Parter of Veils"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     1,
+     "5a66802a-76f9-4a31-a776-24110dcfca64",
+     "Hero of Precinct One"
+    ],
+    [
+     2,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     3,
+     "92dfeeb2-1117-422b-87ea-08a589f1134b",
+     "Elite Guardmage"
+    ],
+    [
+     1,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "73864fcc-1bde-4bc0-831e-2b93e546e417",
+     "Godless Shrine"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "e6e6fce8-0f6a-4b84-865e-d4e4a4182f9f",
+     "Temple of Silence"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ],
+    [
+     2,
+     "68b51d58-7566-4a26-8c31-8da32799bea7",
+     "Thief of Sanity"
+    ],
+    [
+     2,
+     "b2187f45-80ae-4ac4-9f83-5eb7a00978e2",
+     "Sorcerous Spyglass"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     3,
+     "bd16434d-55ea-4c5a-a9ef-752971a4af16",
+     "Despark"
+    ],
+    [
+     1,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     1,
+     "8b3febb9-0597-46af-b005-982f1a31c83e",
+     "Oath of Kaya"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366768",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Alexander Steyer",
+   "place": null,
+   "points": null,
+   "archetype": "Fires of Invention",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "85e2b073-e953-46f9-a1d4-0dfe030b3751",
+     "Shimmer of Possibility"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     4,
+     "c9bbebbd-9f2d-499c-adb1-8d3170c3fd0d",
+     "Deafening Clarion"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     4,
+     "27e27681-9221-4e64-8c78-e153a86bc6e0",
+     "Fires of Invention"
+    ],
+    [
+     3,
+     "c0abbed2-d213-47ef-8d6c-4a21efb9a55f",
+     "Fae of Wishes // Granted"
+    ],
+    [
+     3,
+     "08e2fead-53e9-445b-8fd1-c108bb09d81c",
+     "Cavalier of Gales"
+    ],
+    [
+     3,
+     "d1108bd1-87b2-4795-9690-54ff4504e04f",
+     "Sphinx of Foresight"
+    ],
+    [
+     3,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     3,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     3,
+     "98b19afc-7696-46b9-96f0-7f7c60003e1c",
+     "Cavalier of Flame"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     3,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "36c78a5f-0148-4596-a346-f8e35037b694",
+     "Time Wipe"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "581eedc4-efe4-4ae4-baf2-88071e7e6f6d",
+     "Nicol Bolas, Dragon-God"
+    ],
+    [
+     1,
+     "67ee7c8b-afcc-4f09-a184-3db01f2ab175",
+     "Enter the God-Eternals"
+    ],
+    [
+     1,
+     "5e958212-6a5b-4288-8d31-f1572619d7dc",
+     "Liliana, Dreadhorde General"
+    ],
+    [
+     1,
+     "4d6120d6-fcce-40bc-9fc6-e1f5beb6c728",
+     "Embercleave"
+    ],
+    [
+     2,
+     "b2187f45-80ae-4ac4-9f83-5eb7a00978e2",
+     "Sorcerous Spyglass"
+    ],
+    [
+     1,
+     "18bdc181-9592-4147-81fb-7f83ce137f70",
+     "Ugin, the Ineffable"
+    ],
+    [
+     1,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     1,
+     "424f3d53-47e7-4212-8267-53279ea8900a",
+     "Solar Blaze"
+    ],
+    [
+     1,
+     "7b2a600b-d6c8-45ff-a7fc-06105d27111f",
+     "Chandra, Awakened Inferno"
+    ],
+    [
+     1,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     1,
+     "a98c2d81-4add-4292-bbdd-e1b69ff936d4",
+     "Planar Cleansing"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366769",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Allison Maino",
+   "place": null,
+   "points": null,
+   "archetype": "Golgari Aggro",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "5e958212-6a5b-4288-8d31-f1572619d7dc",
+     "Liliana, Dreadhorde General"
+    ],
+    [
+     1,
+     "e0cef79c-ad47-4cbc-9d73-a913e487ccb7",
+     "Garruk, Cursed Huntsman"
+    ],
+    [
+     3,
+     "3e83dec6-e1a0-4137-aaab-308dfd3122e1",
+     "Vivien, Arkbow Ranger"
+    ],
+    [
+     1,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     2,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     3,
+     "2db17cfc-0947-407f-bd53-d64a48eec314",
+     "Order of Midnight // Alter Fate"
+    ],
+    [
+     4,
+     "10c0f814-e302-49ff-aded-1b8d8424fd60",
+     "Foulmire Knight // Profane Insight"
+    ],
+    [
+     4,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     4,
+     "b685757b-521e-4353-a233-97052359723d",
+     "Questing Beast"
+    ],
+    [
+     4,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     4,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     4,
+     "e3d7cea4-0d4c-4320-966d-17ef69b5e433",
+     "Edgewall Innkeeper"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     3,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     5,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ed5d6aba-0b8d-48b3-a84c-618f45fb67b1",
+     "Epic Downfall"
+    ],
+    [
+     3,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     1,
+     "27c2b8ce-17b9-4f6c-8444-3bdc636dd413",
+     "Cavalier of Night"
+    ],
+    [
+     1,
+     "ac10d218-f9a6-4058-9cda-a15ca1b0b7b5",
+     "Assassin's Trophy"
+    ],
+    [
+     2,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     1,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366770",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ally Warfield",
+   "place": null,
+   "points": null,
+   "archetype": "Golgari Aggro",
+   "format": "Standard",
+   "main": [
+    [
+     3,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     4,
+     "370d67f6-8d43-46ca-ae6c-00799bb0bd0c",
+     "Lucky Clover"
+    ],
+    [
+     2,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     2,
+     "22c75ad5-237c-4dbd-bbc4-3058a3db408f",
+     "Beanstalk Giant // Fertile Footsteps"
+    ],
+    [
+     4,
+     "11ad6e75-9bbd-40ea-b04a-e6a61db3bcda",
+     "Smitten Swordmaster // Curry Favor"
+    ],
+    [
+     4,
+     "2db17cfc-0947-407f-bd53-d64a48eec314",
+     "Order of Midnight // Alter Fate"
+    ],
+    [
+     4,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     4,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     4,
+     "10c0f814-e302-49ff-aded-1b8d8424fd60",
+     "Foulmire Knight // Profane Insight"
+    ],
+    [
+     4,
+     "e3d7cea4-0d4c-4320-966d-17ef69b5e433",
+     "Edgewall Innkeeper"
+    ],
+    [
+     1,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     2,
+     "ac10d218-f9a6-4058-9cda-a15ca1b0b7b5",
+     "Assassin's Trophy"
+    ],
+    [
+     2,
+     "ed5d6aba-0b8d-48b3-a84c-618f45fb67b1",
+     "Epic Downfall"
+    ],
+    [
+     1,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
+    ],
+    [
+     2,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     1,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     2,
+     "d40e5a76-6c9a-47eb-b412-d3056cf36b3f",
+     "Reaper of Night // Harvest Fear"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366771",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Andrea Gereon",
+   "place": null,
+   "points": null,
+   "archetype": "Golgari Sacrifice",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     3,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     2,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     3,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     3,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     3,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     4,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     1,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     3,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     4,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     2,
+     "f96f1a94-6226-4e1f-a7fb-a43a276b3c3a",
+     "Deathless Knight"
+    ],
+    [
+     1,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     1,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366772",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Andrea Mengucci",
+   "place": null,
+   "points": null,
+   "archetype": "Simic Ramp",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "69872a9a-fe54-4e58-940c-89395af71acd",
+     "Finale of Devastation"
+    ],
+    [
+     2,
+     "76b709ae-5765-4b7a-99c9-89eade7c8cb8",
+     "Quasiduplicate"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     1,
+     "69b52907-8aff-4f2a-a391-7d1ab2669b5c",
+     "End-Raze Forerunners"
+    ],
+    [
+     1,
+     "4cd82c7a-86df-4d29-b578-c009208c0d4b",
+     "Agent of Treachery"
+    ],
+    [
+     2,
+     "d18a0815-59d3-4667-b52b-9acda741215e",
+     "Arboreal Grazer"
+    ],
+    [
+     4,
+     "96b909ab-55f1-4cde-a675-2504de3da772",
+     "Cavalier of Thorns"
+    ],
+    [
+     4,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     4,
+     "2ae71e86-4400-4a30-9077-4d57a43e7395",
+     "Risen Reef"
+    ],
+    [
+     4,
+     "55eb9310-f24b-410b-850b-a7d0d5117946",
+     "Leafkin Druid"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     2,
+     "de75e5dd-8a52-406c-b55c-96d686885500",
+     "Castle Garenbrig"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     4,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     2,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     3,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366773",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Andrew Cuneo",
+   "place": null,
+   "points": null,
+   "archetype": "Izzet Flash",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     3,
+     "fa1b722a-109e-4a43-bd7b-818292728cb3",
+     "Quench"
+    ],
+    [
+     3,
+     "5e715875-28e0-44b4-af25-f6bb8ddec823",
+     "Ral's Outburst"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "01da67a5-e3dc-44f4-8a93-513bfa4d8fbc",
+     "Ionize"
+    ],
+    [
+     4,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "916cb70f-3b06-48ed-972d-75f805aa0892",
+     "Brineborn Cutthroat"
+    ],
+    [
+     4,
+     "c7530ecd-e22f-41e7-a76b-de32809901c8",
+     "Gadwick, the Wizened"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     1,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "ed8e9a2e-5fb8-4f39-b954-dbcbc96d909f",
+     "Neheb, Dreadhorde Champion"
+    ],
+    [
+     3,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     2,
+     "bfbe28a2-b656-4575-8b7e-9dbc22f8d4bc",
+     "Skarrgan Hellkite"
+    ],
+    [
+     3,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366774",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Andrew Smith",
+   "place": null,
+   "points": null,
+   "archetype": "Jund Sacrifice",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     2,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     1,
+     "27c2b8ce-17b9-4f6c-8444-3bdc636dd413",
+     "Cavalier of Night"
+    ],
+    [
+     2,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ],
+    [
+     3,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     3,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     4,
+     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+     "Mayhem Devil"
+    ],
+    [
+     4,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     3,
+     "b685757b-521e-4353-a233-97052359723d",
+     "Questing Beast"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     3,
+     "92d95e12-fa51-4360-88e4-9078ccc5d8d3",
+     "Cindervines"
+    ],
+    [
+     2,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366775",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Antonino De Rosa",
+   "place": null,
+   "points": null,
+   "archetype": "Izzet Flash",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "973fd4d4-9255-4825-85b7-503606c4e932",
+     "Sinister Sabotage"
+    ],
+    [
+     3,
+     "fa1b722a-109e-4a43-bd7b-818292728cb3",
+     "Quench"
+    ],
+    [
+     3,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     3,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     4,
+     "01da67a5-e3dc-44f4-8a93-513bfa4d8fbc",
+     "Ionize"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     1,
+     "41d11144-32fc-4e45-a8db-3edb9dc0ce80",
+     "God-Eternal Kefnet"
+    ],
+    [
+     1,
+     "33666a98-812f-4892-9f8d-33e0cbecc340",
+     "Niv-Mizzet, Parun"
+    ],
+    [
+     3,
+     "c7530ecd-e22f-41e7-a76b-de32809901c8",
+     "Gadwick, the Wizened"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "916cb70f-3b06-48ed-972d-75f805aa0892",
+     "Brineborn Cutthroat"
+    ],
+    [
+     1,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     5,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "b2187f45-80ae-4ac4-9f83-5eb7a00978e2",
+     "Sorcerous Spyglass"
+    ],
+    [
+     4,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     1,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     1,
+     "41d11144-32fc-4e45-a8db-3edb9dc0ce80",
+     "God-Eternal Kefnet"
+    ],
+    [
+     1,
+     "33666a98-812f-4892-9f8d-33e0cbecc340",
+     "Niv-Mizzet, Parun"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366776",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Autumn Burchett",
+   "place": null,
+   "points": null,
+   "archetype": "Golgari Adventure",
+   "format": "Standard",
+   "main": [
+    [
+     3,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     4,
+     "370d67f6-8d43-46ca-ae6c-00799bb0bd0c",
+     "Lucky Clover"
+    ],
+    [
+     2,
+     "22c75ad5-237c-4dbd-bbc4-3058a3db408f",
+     "Beanstalk Giant // Fertile Footsteps"
+    ],
+    [
+     2,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     4,
+     "11ad6e75-9bbd-40ea-b04a-e6a61db3bcda",
+     "Smitten Swordmaster // Curry Favor"
+    ],
+    [
+     4,
+     "2db17cfc-0947-407f-bd53-d64a48eec314",
+     "Order of Midnight // Alter Fate"
+    ],
+    [
+     4,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     4,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     4,
+     "10c0f814-e302-49ff-aded-1b8d8424fd60",
+     "Foulmire Knight // Profane Insight"
+    ],
+    [
+     4,
+     "e3d7cea4-0d4c-4320-966d-17ef69b5e433",
+     "Edgewall Innkeeper"
+    ],
+    [
+     1,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "ac10d218-f9a6-4058-9cda-a15ca1b0b7b5",
+     "Assassin's Trophy"
+    ],
+    [
+     2,
+     "ed5d6aba-0b8d-48b3-a84c-618f45fb67b1",
+     "Epic Downfall"
+    ],
+    [
+     1,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
+    ],
+    [
+     2,
+     "d40e5a76-6c9a-47eb-b412-d3056cf36b3f",
+     "Reaper of Night // Harvest Fear"
+    ],
+    [
+     2,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     1,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     2,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366777",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Beatriz Grancha",
+   "place": null,
+   "points": null,
+   "archetype": "Jeskai Fires",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "fa1b722a-109e-4a43-bd7b-818292728cb3",
+     "Quench"
+    ],
+    [
+     2,
+     "85e2b073-e953-46f9-a1d4-0dfe030b3751",
+     "Shimmer of Possibility"
+    ],
+    [
+     3,
+     "bc63e7ca-e62a-4026-803d-eecdbbedf3c6",
+     "Justice Strike"
+    ],
+    [
+     3,
+     "c9bbebbd-9f2d-499c-adb1-8d3170c3fd0d",
+     "Deafening Clarion"
+    ],
+    [
+     4,
+     "27e27681-9221-4e64-8c78-e153a86bc6e0",
+     "Fires of Invention"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     2,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     3,
+     "08e2fead-53e9-445b-8fd1-c108bb09d81c",
+     "Cavalier of Gales"
+    ],
+    [
+     3,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "d1108bd1-87b2-4795-9690-54ff4504e04f",
+     "Sphinx of Foresight"
+    ],
+    [
+     4,
+     "98b19afc-7696-46b9-96f0-7f7c60003e1c",
+     "Cavalier of Flame"
+    ],
+    [
+     1,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "6f0d94d9-64bb-4175-83bc-301e8f79f54f",
+     "Temple of Triumph"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     3,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "c916b81f-700e-4a1a-8c8e-c4685ceaecd2",
+     "Tithe Taker"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     1,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ],
+    [
+     2,
+     "0ccb9af3-6902-4130-a59c-4c882dc3a2fd",
+     "Legion Warboss"
+    ],
+    [
+     1,
+     "a1d17244-9c92-4094-9843-d7ee31c85ea4",
+     "Realm-Cloaked Giant // Cast Off"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "bc63e7ca-e62a-4026-803d-eecdbbedf3c6",
+     "Justice Strike"
+    ],
+    [
+     1,
+     "c9bbebbd-9f2d-499c-adb1-8d3170c3fd0d",
+     "Deafening Clarion"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366778",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ben Stark",
+   "place": null,
+   "points": null,
+   "archetype": "UW Control",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "755bd5d8-67f1-4f24-a4e8-d98edf2f2e03",
+     "Finale of Revelation"
+    ],
+    [
+     2,
+     "36c78a5f-0148-4596-a346-f8e35037b694",
+     "Time Wipe"
+    ],
+    [
+     2,
+     "a2cb30d7-c0a9-4f79-bc19-fc88c4986725",
+     "Chemister's Insight"
+    ],
+    [
+     3,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     3,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     3,
+     "a98c2d81-4add-4292-bbdd-e1b69ff936d4",
+     "Planar Cleansing"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "132ca99a-a3c7-4ed6-b4d0-0edcd7140ca2",
+     "Absorb"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     3,
+     "c7530ecd-e22f-41e7-a76b-de32809901c8",
+     "Gadwick, the Wizened"
+    ],
+    [
+     4,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     2,
+     "f8f4fc60-725d-46d8-8e8f-e68e00d20589",
+     "Castle Ardenvale"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     3,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "5d641bf6-0f93-4189-8dc1-ec7ea446dade",
+     "Tranquil Cove"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "d9167046-7908-4d16-8cc1-3eb02d1ba547",
+     "Glass Casket"
+    ],
+    [
+     3,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "91e71279-c9d2-4873-916a-59da03a65741",
+     "Giant Killer // Chop Down"
+    ],
+    [
+     1,
+     "36c78a5f-0148-4596-a346-f8e35037b694",
+     "Time Wipe"
+    ],
+    [
+     1,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     1,
+     "a98c2d81-4add-4292-bbdd-e1b69ff936d4",
+     "Planar Cleansing"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366779",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Brad Nelson",
+   "place": null,
+   "points": null,
+   "archetype": "Simic Flash",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     3,
+     "fa1b722a-109e-4a43-bd7b-818292728cb3",
+     "Quench"
+    ],
+    [
+     3,
+     "973fd4d4-9255-4825-85b7-503606c4e932",
+     "Sinister Sabotage"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     2,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     2,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     3,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     4,
+     "724bc69c-cd09-4ff8-91e7-70500b9474e1",
+     "Frilled Mystic"
+    ],
+    [
+     4,
+     "4d67357c-5939-45c8-a656-aaf76728a5a6",
+     "Nightpack Ambusher"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "a492a323-df8a-40fd-bff0-50091baa7700",
+     "Kenrith's Transformation"
+    ],
+    [
+     2,
+     "b2187f45-80ae-4ac4-9f83-5eb7a00978e2",
+     "Sorcerous Spyglass"
+    ],
+    [
+     2,
+     "a2cb30d7-c0a9-4f79-bc19-fc88c4986725",
+     "Chemister's Insight"
+    ],
+    [
+     4,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     1,
+     "618cd1bc-4422-441b-906f-1a209277be93",
+     "Crushing Canopy"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366780",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Brian Braun-Duin",
+   "place": null,
+   "points": null,
+   "archetype": "Jund Sacrifice",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "9ae669dd-7e60-4649-b96e-35da28be641a",
+     "Korvold, Fae-Cursed King"
+    ],
+    [
+     4,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     4,
+     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+     "Mayhem Devil"
+    ],
+    [
+     4,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     4,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     3,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "b685757b-521e-4353-a233-97052359723d",
+     "Questing Beast"
+    ],
+    [
+     2,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     4,
+     "ed5d6aba-0b8d-48b3-a84c-618f45fb67b1",
+     "Epic Downfall"
+    ],
+    [
+     2,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     2,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     2,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366781",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Carlos Rom�o",
+   "place": null,
+   "points": null,
+   "archetype": "Jund Sacrifice",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     3,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     2,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ],
+    [
+     2,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     2,
+     "9ae669dd-7e60-4649-b96e-35da28be641a",
+     "Korvold, Fae-Cursed King"
+    ],
+    [
+     2,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     3,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     4,
+     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+     "Mayhem Devil"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "ed5d6aba-0b8d-48b3-a84c-618f45fb67b1",
+     "Epic Downfall"
+    ],
+    [
+     2,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     2,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     3,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     1,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366782",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Chris Kvartek",
+   "place": null,
+   "points": null,
+   "archetype": "Golgari Aggro",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     3,
+     "78427103-9543-41fb-b6d4-72963fe87275",
+     "The Great Henge"
+    ],
+    [
+     4,
+     "3e83dec6-e1a0-4137-aaab-308dfd3122e1",
+     "Vivien, Arkbow Ranger"
+    ],
+    [
+     2,
+     "2db17cfc-0947-407f-bd53-d64a48eec314",
+     "Order of Midnight // Alter Fate"
+    ],
+    [
+     3,
+     "b685757b-521e-4353-a233-97052359723d",
+     "Questing Beast"
+    ],
+    [
+     4,
+     "acdbaa99-18c9-4aa1-8797-69837ca7d8f5",
+     "Rotting Regisaur"
+    ],
+    [
+     4,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     4,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     4,
+     "10c0f814-e302-49ff-aded-1b8d8424fd60",
+     "Foulmire Knight // Profane Insight"
+    ],
+    [
+     4,
+     "e3d7cea4-0d4c-4320-966d-17ef69b5e433",
+     "Edgewall Innkeeper"
+    ],
+    [
+     4,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "332b6ed7-90de-46c0-85ad-1ad708b2c1e1",
+     "Kraul Harpooner"
+    ],
+    [
+     2,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     3,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     2,
+     "ed5d6aba-0b8d-48b3-a84c-618f45fb67b1",
+     "Epic Downfall"
+    ],
+    [
+     2,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     2,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366783",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Chris Pikula",
+   "place": null,
+   "points": null,
+   "archetype": "Jeskai Fires",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "36c78a5f-0148-4596-a346-f8e35037b694",
+     "Time Wipe"
+    ],
+    [
+     1,
+     "77acdc13-e1b5-4a6c-9be1-b987e8256f10",
+     "Drawn from Dreams"
+    ],
+    [
+     3,
+     "85e2b073-e953-46f9-a1d4-0dfe030b3751",
+     "Shimmer of Possibility"
+    ],
+    [
+     4,
+     "27e27681-9221-4e64-8c78-e153a86bc6e0",
+     "Fires of Invention"
+    ],
+    [
+     4,
+     "c9bbebbd-9f2d-499c-adb1-8d3170c3fd0d",
+     "Deafening Clarion"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     2,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     3,
+     "08e2fead-53e9-445b-8fd1-c108bb09d81c",
+     "Cavalier of Gales"
+    ],
+    [
+     3,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "98b19afc-7696-46b9-96f0-7f7c60003e1c",
+     "Cavalier of Flame"
+    ],
+    [
+     4,
+     "d1108bd1-87b2-4795-9690-54ff4504e04f",
+     "Sphinx of Foresight"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     3,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     3,
+     "6f0d94d9-64bb-4175-83bc-301e8f79f54f",
+     "Temple of Triumph"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     3,
+     "0ccb9af3-6902-4130-a59c-4c882dc3a2fd",
+     "Legion Warboss"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ],
+    [
+     2,
+     "424f3d53-47e7-4212-8267-53279ea8900a",
+     "Solar Blaze"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366784",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Christian Hauck",
+   "place": null,
+   "points": null,
+   "archetype": "Jeskai Fires",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "36c78a5f-0148-4596-a346-f8e35037b694",
+     "Time Wipe"
+    ],
+    [
+     1,
+     "808a8491-2966-4388-8590-a46ba147f65a",
+     "Prison Realm"
+    ],
+    [
+     2,
+     "85e2b073-e953-46f9-a1d4-0dfe030b3751",
+     "Shimmer of Possibility"
+    ],
+    [
+     4,
+     "27e27681-9221-4e64-8c78-e153a86bc6e0",
+     "Fires of Invention"
+    ],
+    [
+     4,
+     "c9bbebbd-9f2d-499c-adb1-8d3170c3fd0d",
+     "Deafening Clarion"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     2,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     3,
+     "08e2fead-53e9-445b-8fd1-c108bb09d81c",
+     "Cavalier of Gales"
+    ],
+    [
+     4,
+     "d1108bd1-87b2-4795-9690-54ff4504e04f",
+     "Sphinx of Foresight"
+    ],
+    [
+     4,
+     "98b19afc-7696-46b9-96f0-7f7c60003e1c",
+     "Cavalier of Flame"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     3,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     3,
+     "6f0d94d9-64bb-4175-83bc-301e8f79f54f",
+     "Temple of Triumph"
+    ],
+    [
+     3,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "bc63e7ca-e62a-4026-803d-eecdbbedf3c6",
+     "Justice Strike"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ],
+    [
+     4,
+     "0ccb9af3-6902-4130-a59c-4c882dc3a2fd",
+     "Legion Warboss"
+    ],
+    [
+     1,
+     "424f3d53-47e7-4212-8267-53279ea8900a",
+     "Solar Blaze"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366785",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Daniel Vega",
+   "place": null,
+   "points": null,
+   "archetype": "Sultai Ramp",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "75d56a0a-2f64-4e80-b83e-85942d3e6dd7",
+     "Tamiyo, Collector of Tales"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "30afacd9-4680-4aac-8c22-584f9418822d",
+     "Circuitous Route"
+    ],
+    [
+     4,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     1,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     2,
+     "c7530ecd-e22f-41e7-a76b-de32809901c8",
+     "Gadwick, the Wizened"
+    ],
+    [
+     2,
+     "34428f42-03ac-4795-8286-6cbea796df2b",
+     "Incubation Druid"
+    ],
+    [
+     3,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     4,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     2,
+     "52d14717-0cbc-4d7e-b546-54ea91580338",
+     "Dimir Guildgate"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3113afec-d4ae-46b5-9952-89e2e2c9ae7b",
+     "Finale of Eternity"
+    ],
+    [
+     3,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     2,
+     "ed5d6aba-0b8d-48b3-a84c-618f45fb67b1",
+     "Epic Downfall"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     4,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     1,
+     "af23d348-adc9-451e-af08-bf9b1986c591",
+     "Planewide Celebration"
+    ],
+    [
+     1,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366786",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Dmitriy Butakov",
+   "place": null,
+   "points": null,
+   "archetype": "Rakdos Sacrifice",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "9bb82829-05e8-4cdd-91e4-b837a620bfc8",
+     "Claim the Firstborn"
+    ],
+    [
+     4,
+     "850a8369-94ab-43b6-8cfe-286e3623b19d",
+     "Angrath's Rampage"
+    ],
+    [
+     1,
+     "85643f9b-49ea-434b-9f27-c1431064345e",
+     "Lazotep Reaver"
+    ],
+    [
+     3,
+     "b8619990-9dc2-4fcc-bc7e-457b77cd2a8e",
+     "Rankle, Master of Pranks"
+    ],
+    [
+     4,
+     "2ad8ff62-d090-4835-9274-3b755ba0f8e6",
+     "Priest of Forgotten Gods"
+    ],
+    [
+     4,
+     "76ae3779-c821-4cd3-8d0f-8c42d1206ce4",
+     "Gutterbones"
+    ],
+    [
+     4,
+     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+     "Mayhem Devil"
+    ],
+    [
+     4,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     6,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "52e439d0-a263-4d53-9ae3-fa1f8aa8293e",
+     "Embereth Shieldbreaker // Battle Display"
+    ],
+    [
+     2,
+     "b391a4ce-52ce-4a8c-bbe5-6053951ee1d4",
+     "Theater of Horrors"
+    ],
+    [
+     2,
+     "0dbd6e47-a8b4-4268-ba44-8924cd4963a6",
+     "Drill Bit"
+    ],
+    [
+     2,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     3,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366787",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Elizabeth Rice",
+   "place": null,
+   "points": null,
+   "archetype": "Jund Fires",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "18bdc181-9592-4147-81fb-7f83ce137f70",
+     "Ugin, the Ineffable"
+    ],
+    [
+     2,
+     "ac10d218-f9a6-4058-9cda-a15ca1b0b7b5",
+     "Assassin's Trophy"
+    ],
+    [
+     3,
+     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae",
+     "Cry of the Carnarium"
+    ],
+    [
+     3,
+     "e9c9e730-3b73-48e3-845b-1b7f2d16050c",
+     "Bond of Flourishing"
+    ],
+    [
+     3,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     4,
+     "27e27681-9221-4e64-8c78-e153a86bc6e0",
+     "Fires of Invention"
+    ],
+    [
+     2,
+     "22c75ad5-237c-4dbd-bbc4-3058a3db408f",
+     "Beanstalk Giant // Fertile Footsteps"
+    ],
+    [
+     2,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     2,
+     "d2d84ba5-0d20-4ce3-8f1f-93cd9ef94f5f",
+     "Biogenic Ooze"
+    ],
+    [
+     3,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "b685757b-521e-4353-a233-97052359723d",
+     "Questing Beast"
+    ],
+    [
+     4,
+     "98b19afc-7696-46b9-96f0-7f7c60003e1c",
+     "Cavalier of Flame"
+    ],
+    [
+     2,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     3,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     4,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "7b2a600b-d6c8-45ff-a7fc-06105d27111f",
+     "Chandra, Awakened Inferno"
+    ],
+    [
+     1,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     2,
+     "ed5d6aba-0b8d-48b3-a84c-618f45fb67b1",
+     "Epic Downfall"
+    ],
+    [
+     3,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     3,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     2,
+     "29e9cf1c-a6bd-4bee-9000-ac1b4e19d6b0",
+     "Ritual of Soot"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366788",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Eric Froehlich",
+   "place": null,
+   "points": null,
+   "archetype": "UW Control",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "755bd5d8-67f1-4f24-a4e8-d98edf2f2e03",
+     "Finale of Revelation"
+    ],
+    [
+     2,
+     "36c78a5f-0148-4596-a346-f8e35037b694",
+     "Time Wipe"
+    ],
+    [
+     2,
+     "a2cb30d7-c0a9-4f79-bc19-fc88c4986725",
+     "Chemister's Insight"
+    ],
+    [
+     3,
+     "a98c2d81-4add-4292-bbdd-e1b69ff936d4",
+     "Planar Cleansing"
+    ],
+    [
+     3,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     3,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     4,
+     "132ca99a-a3c7-4ed6-b4d0-0edcd7140ca2",
+     "Absorb"
+    ],
+    [
+     3,
+     "c7530ecd-e22f-41e7-a76b-de32809901c8",
+     "Gadwick, the Wizened"
+    ],
+    [
+     4,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "f8f4fc60-725d-46d8-8e8f-e68e00d20589",
+     "Castle Ardenvale"
+    ],
+    [
+     3,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "5d641bf6-0f93-4189-8dc1-ec7ea446dade",
+     "Tranquil Cove"
+    ],
+    [
+     4,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     8,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "d9167046-7908-4d16-8cc1-3eb02d1ba547",
+     "Glass Casket"
+    ],
+    [
+     3,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "91e71279-c9d2-4873-916a-59da03a65741",
+     "Giant Killer // Chop Down"
+    ],
+    [
+     1,
+     "36c78a5f-0148-4596-a346-f8e35037b694",
+     "Time Wipe"
+    ],
+    [
+     1,
+     "a98c2d81-4add-4292-bbdd-e1b69ff936d4",
+     "Planar Cleansing"
+    ],
+    [
+     1,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366789",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Esther Trujillo",
+   "place": null,
+   "points": null,
+   "archetype": "Gruul Aggro",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "a481f910-59a8-48b0-a8e4-c24675e1a67d",
+     "Domri's Ambush"
+    ],
+    [
+     3,
+     "4d6120d6-fcce-40bc-9fc6-e1f5beb6c728",
+     "Embercleave"
+    ],
+    [
+     4,
+     "827b3ed0-09b3-4d89-8b81-dd89cc002782",
+     "Gruul Spellbreaker"
+    ],
+    [
+     4,
+     "24db950b-e4fe-42d0-977b-4957eb8229d9",
+     "Rimrock Knight // Boulder Rush"
+    ],
+    [
+     4,
+     "2348f3d4-02cc-4611-a7e0-b77604d5f2e8",
+     "Pelt Collector"
+    ],
+    [
+     4,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     4,
+     "e3d7cea4-0d4c-4320-966d-17ef69b5e433",
+     "Edgewall Innkeeper"
+    ],
+    [
+     4,
+     "b685757b-521e-4353-a233-97052359723d",
+     "Questing Beast"
+    ],
+    [
+     4,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     8,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     1,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     2,
+     "92d95e12-fa51-4360-88e4-9078ccc5d8d3",
+     "Cindervines"
+    ],
+    [
+     1,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     2,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     3,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     3,
+     "52e439d0-a263-4d53-9ae3-fa1f8aa8293e",
+     "Embereth Shieldbreaker // Battle Display"
+    ],
+    [
+     1,
+     "78427103-9543-41fb-b6d4-72963fe87275",
+     "The Great Henge"
+    ],
+    [
+     1,
+     "a481f910-59a8-48b0-a8e4-c24675e1a67d",
+     "Domri's Ambush"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366790",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Frederico Bastos",
+   "place": null,
+   "points": null,
+   "archetype": "Jund Sacrifice",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     3,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     2,
+     "1eb4c001-1115-4b99-bbbf-703eb551a381",
+     "District Guide"
+    ],
+    [
+     2,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     2,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     2,
+     "9ae669dd-7e60-4649-b96e-35da28be641a",
+     "Korvold, Fae-Cursed King"
+    ],
+    [
+     3,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     4,
+     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+     "Mayhem Devil"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "ed5d6aba-0b8d-48b3-a84c-618f45fb67b1",
+     "Epic Downfall"
+    ],
+    [
+     3,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     2,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     3,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     1,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366791",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Gabriel Nassif",
+   "place": null,
+   "points": null,
+   "archetype": "Izzet Flash",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     3,
+     "5e715875-28e0-44b4-af25-f6bb8ddec823",
+     "Ral's Outburst"
+    ],
+    [
+     3,
+     "fa1b722a-109e-4a43-bd7b-818292728cb3",
+     "Quench"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "01da67a5-e3dc-44f4-8a93-513bfa4d8fbc",
+     "Ionize"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "916cb70f-3b06-48ed-972d-75f805aa0892",
+     "Brineborn Cutthroat"
+    ],
+    [
+     4,
+     "c7530ecd-e22f-41e7-a76b-de32809901c8",
+     "Gadwick, the Wizened"
+    ],
+    [
+     4,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     1,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "bfbe28a2-b656-4575-8b7e-9dbc22f8d4bc",
+     "Skarrgan Hellkite"
+    ],
+    [
+     1,
+     "4d6120d6-fcce-40bc-9fc6-e1f5beb6c728",
+     "Embercleave"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     3,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     1,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366792",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Grzegorz Kowalski",
+   "place": null,
+   "points": null,
+   "archetype": "Jund Sacrifice",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "e0cef79c-ad47-4cbc-9d73-a913e487ccb7",
+     "Garruk, Cursed Huntsman"
+    ],
+    [
+     2,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     1,
+     "9ae669dd-7e60-4649-b96e-35da28be641a",
+     "Korvold, Fae-Cursed King"
+    ],
+    [
+     2,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     2,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     2,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     3,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     3,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ],
+    [
+     3,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     4,
+     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+     "Mayhem Devil"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ac10d218-f9a6-4058-9cda-a15ca1b0b7b5",
+     "Assassin's Trophy"
+    ],
+    [
+     3,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     2,
+     "f96f1a94-6226-4e1f-a7fb-a43a276b3c3a",
+     "Deathless Knight"
+    ],
+    [
+     2,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     2,
+     "92d95e12-fa51-4360-88e4-9078ccc5d8d3",
+     "Cindervines"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366793",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Isaak Krut",
+   "place": null,
+   "points": null,
+   "archetype": "Golgari Aggro",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "3e83dec6-e1a0-4137-aaab-308dfd3122e1",
+     "Vivien, Arkbow Ranger"
+    ],
+    [
+     4,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     1,
+     "b8619990-9dc2-4fcc-bc7e-457b77cd2a8e",
+     "Rankle, Master of Pranks"
+    ],
+    [
+     2,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     3,
+     "2db17cfc-0947-407f-bd53-d64a48eec314",
+     "Order of Midnight // Alter Fate"
+    ],
+    [
+     4,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     4,
+     "b685757b-521e-4353-a233-97052359723d",
+     "Questing Beast"
+    ],
+    [
+     4,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     4,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     4,
+     "10c0f814-e302-49ff-aded-1b8d8424fd60",
+     "Foulmire Knight // Profane Insight"
+    ],
+    [
+     4,
+     "e3d7cea4-0d4c-4320-966d-17ef69b5e433",
+     "Edgewall Innkeeper"
+    ],
+    [
+     1,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "5e958212-6a5b-4288-8d31-f1572619d7dc",
+     "Liliana, Dreadhorde General"
+    ],
+    [
+     2,
+     "27c2b8ce-17b9-4f6c-8444-3bdc636dd413",
+     "Cavalier of Night"
+    ],
+    [
+     3,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     1,
+     "78427103-9543-41fb-b6d4-72963fe87275",
+     "The Great Henge"
+    ],
+    [
+     2,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     2,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366794",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Janne Mikkonen",
+   "place": null,
+   "points": null,
+   "archetype": "Rakdos Aggro",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "626e8acc-20da-496c-9a79-bfbf7529c01d",
+     "Chandra, Acolyte of Flame"
+    ],
+    [
+     4,
+     "850a8369-94ab-43b6-8cfe-286e3623b19d",
+     "Angrath's Rampage"
+    ],
+    [
+     4,
+     "9bb82829-05e8-4cdd-91e4-b837a620bfc8",
+     "Claim the Firstborn"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     3,
+     "27c2b8ce-17b9-4f6c-8444-3bdc636dd413",
+     "Cavalier of Night"
+    ],
+    [
+     3,
+     "76ae3779-c821-4cd3-8d0f-8c42d1206ce4",
+     "Gutterbones"
+    ],
+    [
+     4,
+     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+     "Mayhem Devil"
+    ],
+    [
+     4,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     4,
+     "2ad8ff62-d090-4835-9274-3b755ba0f8e6",
+     "Priest of Forgotten Gods"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     3,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "1b78aa71-b554-45dc-a737-52cd74c3e7f1",
+     "Redcap Melee"
+    ],
+    [
+     3,
+     "d254514b-0688-4f05-9473-3090a2ce7ced",
+     "Dreadhorde Butcher"
+    ],
+    [
+     2,
+     "52e439d0-a263-4d53-9ae3-fa1f8aa8293e",
+     "Embereth Shieldbreaker // Battle Display"
+    ],
+    [
+     4,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366795",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Javier Dominguez",
+   "place": null,
+   "points": null,
+   "archetype": "Simic Flash",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     3,
+     "fa1b722a-109e-4a43-bd7b-818292728cb3",
+     "Quench"
+    ],
+    [
+     3,
+     "973fd4d4-9255-4825-85b7-503606c4e932",
+     "Sinister Sabotage"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     2,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     2,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     3,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     4,
+     "724bc69c-cd09-4ff8-91e7-70500b9474e1",
+     "Frilled Mystic"
+    ],
+    [
+     4,
+     "4d67357c-5939-45c8-a656-aaf76728a5a6",
+     "Nightpack Ambusher"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "618cd1bc-4422-441b-906f-1a209277be93",
+     "Crushing Canopy"
+    ],
+    [
+     2,
+     "a2cb30d7-c0a9-4f79-bc19-fc88c4986725",
+     "Chemister's Insight"
+    ],
+    [
+     2,
+     "b2187f45-80ae-4ac4-9f83-5eb7a00978e2",
+     "Sorcerous Spyglass"
+    ],
+    [
+     2,
+     "a492a323-df8a-40fd-bff0-50091baa7700",
+     "Kenrith's Transformation"
+    ],
+    [
+     4,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366796",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jean-Emmanuel Depraz",
+   "place": null,
+   "points": null,
+   "archetype": "Temur Adventure",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     3,
+     "45a8c126-5396-4736-a37e-460a50706a98",
+     "Escape to the Wilds"
+    ],
+    [
+     4,
+     "370d67f6-8d43-46ca-ae6c-00799bb0bd0c",
+     "Lucky Clover"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "22c75ad5-237c-4dbd-bbc4-3058a3db408f",
+     "Beanstalk Giant // Fertile Footsteps"
+    ],
+    [
+     4,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     4,
+     "c0abbed2-d213-47ef-8d6c-4a21efb9a55f",
+     "Fae of Wishes // Granted"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     3,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     3,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "32249228-e300-4865-b977-5e1f285d02f2",
+     "Frogify"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "7b2a600b-d6c8-45ff-a7fc-06105d27111f",
+     "Chandra, Awakened Inferno"
+    ],
+    [
+     1,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     1,
+     "af23d348-adc9-451e-af08-bf9b1986c591",
+     "Planewide Celebration"
+    ],
+    [
+     2,
+     "f666c38d-e601-4aa9-b140-4b6607bb12dd",
+     "Once and Future"
+    ],
+    [
+     1,
+     "3a747893-a514-4689-8486-ecccf654fecb",
+     "Fry"
+    ],
+    [
+     1,
+     "24227761-b50e-4b9e-93a2-e82d053b3e3d",
+     "Fling"
+    ],
+    [
+     1,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     1,
+     "45a8c126-5396-4736-a37e-460a50706a98",
+     "Escape to the Wilds"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366797",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jessica Estephan",
+   "place": null,
+   "points": null,
+   "archetype": "Izzet Flash",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     3,
+     "5e715875-28e0-44b4-af25-f6bb8ddec823",
+     "Ral's Outburst"
+    ],
+    [
+     3,
+     "fa1b722a-109e-4a43-bd7b-818292728cb3",
+     "Quench"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "01da67a5-e3dc-44f4-8a93-513bfa4d8fbc",
+     "Ionize"
+    ],
+    [
+     1,
+     "a8fdbcdf-479d-4582-9ad5-9fbd4c740c29",
+     "Spectral Sailor"
+    ],
+    [
+     3,
+     "c7530ecd-e22f-41e7-a76b-de32809901c8",
+     "Gadwick, the Wizened"
+    ],
+    [
+     4,
+     "916cb70f-3b06-48ed-972d-75f805aa0892",
+     "Brineborn Cutthroat"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     10,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "4ecde8d1-e4ec-4bd9-8a80-49885b032557",
+     "The Royal Scions"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     3,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     1,
+     "7b2a600b-d6c8-45ff-a7fc-06105d27111f",
+     "Chandra, Awakened Inferno"
+    ],
+    [
+     3,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     2,
+     "b2187f45-80ae-4ac4-9f83-5eb7a00978e2",
+     "Sorcerous Spyglass"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366798",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "John Girardot",
+   "place": null,
+   "points": null,
+   "archetype": "Temur Reclamation",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     2,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     3,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "af6f771f-5154-4fb3-8ed4-768d71eea568",
+     "Expansion // Explosion"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "a2cb30d7-c0a9-4f79-bc19-fc88c4986725",
+     "Chemister's Insight"
+    ],
+    [
+     4,
+     "6f856f99-4cb4-479d-958d-964220965ed6",
+     "Wilderness Reclamation"
+    ],
+    [
+     2,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     2,
+     "33666a98-812f-4892-9f8d-33e0cbecc340",
+     "Niv-Mizzet, Parun"
+    ],
+    [
+     3,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     3,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     2,
+     "4d67357c-5939-45c8-a656-aaf76728a5a6",
+     "Nightpack Ambusher"
+    ],
+    [
+     2,
+     "3a747893-a514-4689-8486-ecccf654fecb",
+     "Fry"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     2,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     1,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366800",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "John Rolf",
+   "place": null,
+   "points": null,
+   "archetype": "Rakdos Fires",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "6f52008f-3365-4cf9-9cae-8e761d657902",
+     "Covetous Urge"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "27e27681-9221-4e64-8c78-e153a86bc6e0",
+     "Fires of Invention"
+    ],
+    [
+     4,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     4,
+     "98b19afc-7696-46b9-96f0-7f7c60003e1c",
+     "Cavalier of Flame"
+    ],
+    [
+     4,
+     "183891b0-b5ec-47f4-8d09-b9d3cfc4e7f1",
+     "God-Eternal Bontu"
+    ],
+    [
+     4,
+     "0d3bebc6-662a-4cd4-ad1e-aeed0c5e04f6",
+     "Stormfist Crusader"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     4,
+     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+     "Mayhem Devil"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     3,
+     "64e29bfc-9313-4e8c-808c-bc27f6b018a6",
+     "Bloodfell Caves"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "1b78aa71-b554-45dc-a737-52cd74c3e7f1",
+     "Redcap Melee"
+    ],
+    [
+     2,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     4,
+     "29e9cf1c-a6bd-4bee-9000-ac1b4e19d6b0",
+     "Ritual of Soot"
+    ],
+    [
+     1,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     2,
+     "bceecc64-96f1-4e7b-8904-0aef90377764",
+     "Bedevil"
+    ],
+    [
+     2,
+     "6f52008f-3365-4cf9-9cae-8e761d657902",
+     "Covetous Urge"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366799",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Jordan Cairns",
+   "place": null,
+   "points": null,
+   "archetype": "Golgari Aggro",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     2,
+     "ed5d6aba-0b8d-48b3-a84c-618f45fb67b1",
+     "Epic Downfall"
+    ],
+    [
+     2,
+     "78427103-9543-41fb-b6d4-72963fe87275",
+     "The Great Henge"
+    ],
+    [
+     4,
+     "3e83dec6-e1a0-4137-aaab-308dfd3122e1",
+     "Vivien, Arkbow Ranger"
+    ],
+    [
+     1,
+     "b8619990-9dc2-4fcc-bc7e-457b77cd2a8e",
+     "Rankle, Master of Pranks"
+    ],
+    [
+     2,
+     "b685757b-521e-4353-a233-97052359723d",
+     "Questing Beast"
+    ],
+    [
+     3,
+     "acdbaa99-18c9-4aa1-8797-69837ca7d8f5",
+     "Rotting Regisaur"
+    ],
+    [
+     4,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     4,
+     "10c0f814-e302-49ff-aded-1b8d8424fd60",
+     "Foulmire Knight // Profane Insight"
+    ],
+    [
+     4,
+     "e3d7cea4-0d4c-4320-966d-17ef69b5e433",
+     "Edgewall Innkeeper"
+    ],
+    [
+     4,
+     "2db17cfc-0947-407f-bd53-d64a48eec314",
+     "Order of Midnight // Alter Fate"
+    ],
+    [
+     4,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     1,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     5,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "212af747-2ac1-4d33-9456-8b3cc8988f5d",
+     "Find // Finality"
+    ],
+    [
+     1,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     1,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     2,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     1,
+     "0dbd6e47-a8b4-4268-ba44-8924cd4963a6",
+     "Drill Bit"
+    ],
+    [
+     2,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     1,
+     "ed5d6aba-0b8d-48b3-a84c-618f45fb67b1",
+     "Epic Downfall"
+    ],
+    [
+     1,
+     "b685757b-521e-4353-a233-97052359723d",
+     "Questing Beast"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366801",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Kat Light",
+   "place": null,
+   "points": null,
+   "archetype": "Golgari Sacrifice",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     2,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     2,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ],
+    [
+     3,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     3,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     3,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     4,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "f666c38d-e601-4aa9-b140-4b6607bb12dd",
+     "Once and Future"
+    ],
+    [
+     3,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     3,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     2,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     2,
+     "29e9cf1c-a6bd-4bee-9000-ac1b4e19d6b0",
+     "Ritual of Soot"
+    ],
+    [
+     3,
+     "0dbd6e47-a8b4-4268-ba44-8924cd4963a6",
+     "Drill Bit"
+    ],
+    [
+     1,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366802",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ken Yukuhiro",
+   "place": null,
+   "points": null,
+   "archetype": "5c Fires",
+   "format": "Standard",
+   "main": [
+    [
+     3,
+     "45a8c126-5396-4736-a37e-460a50706a98",
+     "Escape to the Wilds"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     4,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     4,
+     "27e27681-9221-4e64-8c78-e153a86bc6e0",
+     "Fires of Invention"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     1,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     2,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     4,
+     "10764b35-5c6c-4161-8579-1124d5963a0e",
+     "Niv-Mizzet Reborn"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     4,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     2,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     3,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     3,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     3,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "0e4150db-ac43-48b4-9791-0d874906acf5",
+     "Deputy of Detention"
+    ],
+    [
+     2,
+     "3cef501b-5ce1-4699-89a5-3949f7e65bf1",
+     "Tolsimir, Friend to Wolves"
+    ],
+    [
+     4,
+     "bd16434d-55ea-4c5a-a9ef-752971a4af16",
+     "Despark"
+    ],
+    [
+     4,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     1,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366803",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Kenji Egashira",
+   "place": null,
+   "points": null,
+   "archetype": "Temur Reclamation",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     3,
+     "a2cb30d7-c0a9-4f79-bc19-fc88c4986725",
+     "Chemister's Insight"
+    ],
+    [
+     3,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     4,
+     "af6f771f-5154-4fb3-8ed4-768d71eea568",
+     "Expansion // Explosion"
+    ],
+    [
+     4,
+     "6f856f99-4cb4-479d-958d-964220965ed6",
+     "Wilderness Reclamation"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "d18a0815-59d3-4667-b52b-9acda741215e",
+     "Arboreal Grazer"
+    ],
+    [
+     1,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     4,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d",
+     "Shock"
+    ],
+    [
+     2,
+     "d2d84ba5-0d20-4ce3-8f1f-93cd9ef94f5f",
+     "Biogenic Ooze"
+    ],
+    [
+     4,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     1,
+     "33666a98-812f-4892-9f8d-33e0cbecc340",
+     "Niv-Mizzet, Parun"
+    ],
+    [
+     3,
+     "3a747893-a514-4689-8486-ecccf654fecb",
+     "Fry"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366804",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Kohei Yoshino",
+   "place": null,
+   "points": null,
+   "archetype": "UW Control",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "68e87559-7cae-4dcf-b7cd-a61f19bcd840",
+     "Mass Manipulation"
+    ],
+    [
+     2,
+     "36c78a5f-0148-4596-a346-f8e35037b694",
+     "Time Wipe"
+    ],
+    [
+     2,
+     "fa1b722a-109e-4a43-bd7b-818292728cb3",
+     "Quench"
+    ],
+    [
+     4,
+     "132ca99a-a3c7-4ed6-b4d0-0edcd7140ca2",
+     "Absorb"
+    ],
+    [
+     4,
+     "1b388371-f9ef-45b4-82a3-ca20a8cd7807",
+     "Dovin's Veto"
+    ],
+    [
+     4,
+     "a2cb30d7-c0a9-4f79-bc19-fc88c4986725",
+     "Chemister's Insight"
+    ],
+    [
+     4,
+     "a98c2d81-4add-4292-bbdd-e1b69ff936d4",
+     "Planar Cleansing"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     2,
+     "4cd82c7a-86df-4d29-b578-c009208c0d4b",
+     "Agent of Treachery"
+    ],
+    [
+     2,
+     "c7530ecd-e22f-41e7-a76b-de32809901c8",
+     "Gadwick, the Wizened"
+    ],
+    [
+     4,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     2,
+     "f8f4fc60-725d-46d8-8e8f-e68e00d20589",
+     "Castle Ardenvale"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "5d641bf6-0f93-4189-8dc1-ec7ea446dade",
+     "Tranquil Cove"
+    ],
+    [
+     5,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "68273453-1059-4eab-8c27-5d96f998f3b1",
+     "Finale of Glory"
+    ],
+    [
+     3,
+     "0b49dbdc-4f1d-4895-b263-a48c7b7e6b44",
+     "Apostle of Purifying Light"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     3,
+     "91e71279-c9d2-4873-916a-59da03a65741",
+     "Giant Killer // Chop Down"
+    ],
+    [
+     2,
+     "0e4150db-ac43-48b4-9791-0d874906acf5",
+     "Deputy of Detention"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "68e87559-7cae-4dcf-b7cd-a61f19bcd840",
+     "Mass Manipulation"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366805",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Lee Shi Tian",
+   "place": null,
+   "points": null,
+   "archetype": "Jund Sacrifice",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     4,
+     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+     "Mayhem Devil"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     3,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     3,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     2,
+     "9ae669dd-7e60-4649-b96e-35da28be641a",
+     "Korvold, Fae-Cursed King"
+    ],
+    [
+     2,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     2,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     2,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     3,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "92d95e12-fa51-4360-88e4-9078ccc5d8d3",
+     "Cindervines"
+    ],
+    [
+     3,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     2,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     2,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     3,
+     "ed5d6aba-0b8d-48b3-a84c-618f45fb67b1",
+     "Epic Downfall"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366806",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Lucas Esper Berthoud",
+   "place": null,
+   "points": null,
+   "archetype": "Simic Ramp",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     1,
+     "69b52907-8aff-4f2a-a391-7d1ab2669b5c",
+     "End-Raze Forerunners"
+    ],
+    [
+     1,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     1,
+     "4cd82c7a-86df-4d29-b578-c009208c0d4b",
+     "Agent of Treachery"
+    ],
+    [
+     2,
+     "d18a0815-59d3-4667-b52b-9acda741215e",
+     "Arboreal Grazer"
+    ],
+    [
+     4,
+     "2ae71e86-4400-4a30-9077-4d57a43e7395",
+     "Risen Reef"
+    ],
+    [
+     4,
+     "96b909ab-55f1-4cde-a675-2504de3da772",
+     "Cavalier of Thorns"
+    ],
+    [
+     4,
+     "55eb9310-f24b-410b-850b-a7d0d5117946",
+     "Leafkin Druid"
+    ],
+    [
+     4,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     2,
+     "de75e5dd-8a52-406c-b55c-96d686885500",
+     "Castle Garenbrig"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "76b709ae-5765-4b7a-99c9-89eade7c8cb8",
+     "Quasiduplicate"
+    ],
+    [
+     2,
+     "69872a9a-fe54-4e58-940c-89395af71acd",
+     "Finale of Devastation"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     4,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     2,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     3,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     2,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366807",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Luis Salvatto",
+   "place": null,
+   "points": null,
+   "archetype": "Sultai Ramp",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "75d56a0a-2f64-4e80-b83e-85942d3e6dd7",
+     "Tamiyo, Collector of Tales"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "30afacd9-4680-4aac-8c22-584f9418822d",
+     "Circuitous Route"
+    ],
+    [
+     4,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     1,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     2,
+     "c7530ecd-e22f-41e7-a76b-de32809901c8",
+     "Gadwick, the Wizened"
+    ],
+    [
+     2,
+     "34428f42-03ac-4795-8286-6cbea796df2b",
+     "Incubation Druid"
+    ],
+    [
+     3,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     4,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     2,
+     "52d14717-0cbc-4d7e-b546-54ea91580338",
+     "Dimir Guildgate"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "fc9ec820-4245-4a96-b009-5308a818ca58",
+     "Watery Grave"
+    ],
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "3113afec-d4ae-46b5-9952-89e2e2c9ae7b",
+     "Finale of Eternity"
+    ],
+    [
+     3,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     1,
+     "af23d348-adc9-451e-af08-bf9b1986c591",
+     "Planewide Celebration"
+    ],
+    [
+     1,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     2,
+     "ed5d6aba-0b8d-48b3-a84c-618f45fb67b1",
+     "Epic Downfall"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     4,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     1,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366808",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Marcelino Freeman",
+   "place": null,
+   "points": null,
+   "archetype": "Jeskai Fires",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "36c78a5f-0148-4596-a346-f8e35037b694",
+     "Time Wipe"
+    ],
+    [
+     1,
+     "bc63e7ca-e62a-4026-803d-eecdbbedf3c6",
+     "Justice Strike"
+    ],
+    [
+     4,
+     "27e27681-9221-4e64-8c78-e153a86bc6e0",
+     "Fires of Invention"
+    ],
+    [
+     4,
+     "c9bbebbd-9f2d-499c-adb1-8d3170c3fd0d",
+     "Deafening Clarion"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     2,
+     "08e2fead-53e9-445b-8fd1-c108bb09d81c",
+     "Cavalier of Gales"
+    ],
+    [
+     2,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     3,
+     "d1108bd1-87b2-4795-9690-54ff4504e04f",
+     "Sphinx of Foresight"
+    ],
+    [
+     4,
+     "98b19afc-7696-46b9-96f0-7f7c60003e1c",
+     "Cavalier of Flame"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "c0abbed2-d213-47ef-8d6c-4a21efb9a55f",
+     "Fae of Wishes // Granted"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     3,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     3,
+     "6f0d94d9-64bb-4175-83bc-301e8f79f54f",
+     "Temple of Triumph"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     1,
+     "7b2a600b-d6c8-45ff-a7fc-06105d27111f",
+     "Chandra, Awakened Inferno"
+    ],
+    [
+     1,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     4,
+     "0ccb9af3-6902-4130-a59c-4c882dc3a2fd",
+     "Legion Warboss"
+    ],
+    [
+     1,
+     "581eedc4-efe4-4ae4-baf2-88071e7e6f6d",
+     "Nicol Bolas, Dragon-God"
+    ],
+    [
+     1,
+     "18bdc181-9592-4147-81fb-7f83ce137f70",
+     "Ugin, the Ineffable"
+    ],
+    [
+     1,
+     "5e958212-6a5b-4288-8d31-f1572619d7dc",
+     "Liliana, Dreadhorde General"
+    ],
+    [
+     1,
+     "424f3d53-47e7-4212-8267-53279ea8900a",
+     "Solar Blaze"
+    ],
+    [
+     2,
+     "b2187f45-80ae-4ac4-9f83-5eb7a00978e2",
+     "Sorcerous Spyglass"
+    ],
+    [
+     1,
+     "67ee7c8b-afcc-4f09-a184-3db01f2ab175",
+     "Enter the God-Eternals"
+    ],
+    [
+     1,
+     "e6f95e3a-61a6-40a9-8070-ffd2767764ad",
+     "Ethereal Absolution"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366809",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Martin Jůza",
+   "place": null,
+   "points": null,
+   "archetype": "Golgari Sacrifice",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "2bd111bb-ce02-414c-b5b7-e0e037d8d96b",
+     "Bolas's Citadel"
+    ],
+    [
+     1,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     2,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     1,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     3,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ],
+    [
+     3,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     4,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     4,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ac10d218-f9a6-4058-9cda-a15ca1b0b7b5",
+     "Assassin's Trophy"
+    ],
+    [
+     1,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     4,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "2bd111bb-ce02-414c-b5b7-e0e037d8d96b",
+     "Bolas's Citadel"
+    ],
+    [
+     1,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     1,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     2,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     1,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366811",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Matthew Nass",
+   "place": null,
+   "points": null,
+   "archetype": "Jeskai Fires",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     1,
+     "bc63e7ca-e62a-4026-803d-eecdbbedf3c6",
+     "Justice Strike"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     3,
+     "85e2b073-e953-46f9-a1d4-0dfe030b3751",
+     "Shimmer of Possibility"
+    ],
+    [
+     4,
+     "27e27681-9221-4e64-8c78-e153a86bc6e0",
+     "Fires of Invention"
+    ],
+    [
+     4,
+     "c9bbebbd-9f2d-499c-adb1-8d3170c3fd0d",
+     "Deafening Clarion"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     2,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     2,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     3,
+     "08e2fead-53e9-445b-8fd1-c108bb09d81c",
+     "Cavalier of Gales"
+    ],
+    [
+     4,
+     "d1108bd1-87b2-4795-9690-54ff4504e04f",
+     "Sphinx of Foresight"
+    ],
+    [
+     4,
+     "98b19afc-7696-46b9-96f0-7f7c60003e1c",
+     "Cavalier of Flame"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     3,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     3,
+     "6f0d94d9-64bb-4175-83bc-301e8f79f54f",
+     "Temple of Triumph"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "bc63e7ca-e62a-4026-803d-eecdbbedf3c6",
+     "Justice Strike"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     2,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     1,
+     "77acdc13-e1b5-4a6c-9be1-b987e8256f10",
+     "Drawn from Dreams"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366812",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Miguel Guerrero Leon",
+   "place": null,
+   "points": null,
+   "archetype": "Temur Reclamation",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     3,
+     "af6f771f-5154-4fb3-8ed4-768d71eea568",
+     "Expansion // Explosion"
+    ],
+    [
+     4,
+     "a2cb30d7-c0a9-4f79-bc19-fc88c4986725",
+     "Chemister's Insight"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "6f856f99-4cb4-479d-958d-964220965ed6",
+     "Wilderness Reclamation"
+    ],
+    [
+     4,
+     "45a8c126-5396-4736-a37e-460a50706a98",
+     "Escape to the Wilds"
+    ],
+    [
+     2,
+     "724bc69c-cd09-4ff8-91e7-70500b9474e1",
+     "Frilled Mystic"
+    ],
+    [
+     2,
+     "33666a98-812f-4892-9f8d-33e0cbecc340",
+     "Niv-Mizzet, Parun"
+    ],
+    [
+     3,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     3,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     2,
+     "3a747893-a514-4689-8486-ecccf654fecb",
+     "Fry"
+    ],
+    [
+     2,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     3,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     1,
+     "33666a98-812f-4892-9f8d-33e0cbecc340",
+     "Niv-Mizzet, Parun"
+    ],
+    [
+     1,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366813",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Miguel da Cruz Sim�es",
+   "place": null,
+   "points": null,
+   "archetype": "Jund Sacrifice",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     3,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     1,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     2,
+     "1eb4c001-1115-4b99-bbbf-703eb551a381",
+     "District Guide"
+    ],
+    [
+     2,
+     "9ae669dd-7e60-4649-b96e-35da28be641a",
+     "Korvold, Fae-Cursed King"
+    ],
+    [
+     3,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ],
+    [
+     3,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     4,
+     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+     "Mayhem Devil"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     1,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "ed5d6aba-0b8d-48b3-a84c-618f45fb67b1",
+     "Epic Downfall"
+    ],
+    [
+     2,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     3,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     2,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     3,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366814",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Mike Sigrist",
+   "place": null,
+   "points": null,
+   "archetype": "Jeskai Fires",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "bc63e7ca-e62a-4026-803d-eecdbbedf3c6",
+     "Justice Strike"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     3,
+     "85e2b073-e953-46f9-a1d4-0dfe030b3751",
+     "Shimmer of Possibility"
+    ],
+    [
+     4,
+     "27e27681-9221-4e64-8c78-e153a86bc6e0",
+     "Fires of Invention"
+    ],
+    [
+     4,
+     "c9bbebbd-9f2d-499c-adb1-8d3170c3fd0d",
+     "Deafening Clarion"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     2,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     2,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     3,
+     "08e2fead-53e9-445b-8fd1-c108bb09d81c",
+     "Cavalier of Gales"
+    ],
+    [
+     4,
+     "d1108bd1-87b2-4795-9690-54ff4504e04f",
+     "Sphinx of Foresight"
+    ],
+    [
+     4,
+     "98b19afc-7696-46b9-96f0-7f7c60003e1c",
+     "Cavalier of Flame"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     3,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     3,
+     "6f0d94d9-64bb-4175-83bc-301e8f79f54f",
+     "Temple of Triumph"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "77acdc13-e1b5-4a6c-9be1-b987e8256f10",
+     "Drawn from Dreams"
+    ],
+    [
+     2,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "bc63e7ca-e62a-4026-803d-eecdbbedf3c6",
+     "Justice Strike"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     2,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366815",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Mimi Arthur",
+   "place": null,
+   "points": null,
+   "archetype": "Golgari Adventures",
+   "format": "Standard",
+   "main": [
+    [
+     3,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     4,
+     "370d67f6-8d43-46ca-ae6c-00799bb0bd0c",
+     "Lucky Clover"
+    ],
+    [
+     2,
+     "22c75ad5-237c-4dbd-bbc4-3058a3db408f",
+     "Beanstalk Giant // Fertile Footsteps"
+    ],
+    [
+     2,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     4,
+     "10c0f814-e302-49ff-aded-1b8d8424fd60",
+     "Foulmire Knight // Profane Insight"
+    ],
+    [
+     4,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     4,
+     "11ad6e75-9bbd-40ea-b04a-e6a61db3bcda",
+     "Smitten Swordmaster // Curry Favor"
+    ],
+    [
+     4,
+     "e3d7cea4-0d4c-4320-966d-17ef69b5e433",
+     "Edgewall Innkeeper"
+    ],
+    [
+     4,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     4,
+     "2db17cfc-0947-407f-bd53-d64a48eec314",
+     "Order of Midnight // Alter Fate"
+    ],
+    [
+     1,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     9,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "ac10d218-f9a6-4058-9cda-a15ca1b0b7b5",
+     "Assassin's Trophy"
+    ],
+    [
+     1,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
+    ],
+    [
+     2,
+     "d40e5a76-6c9a-47eb-b412-d3056cf36b3f",
+     "Reaper of Night // Harvest Fear"
+    ],
+    [
+     1,
+     "ed5d6aba-0b8d-48b3-a84c-618f45fb67b1",
+     "Epic Downfall"
+    ],
+    [
+     2,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     2,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     1,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     1,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366816",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "M�rcio Carvalho",
+   "place": null,
+   "points": null,
+   "archetype": "Jund Sacrifice",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     3,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     2,
+     "9ae669dd-7e60-4649-b96e-35da28be641a",
+     "Korvold, Fae-Cursed King"
+    ],
+    [
+     2,
+     "1eb4c001-1115-4b99-bbbf-703eb551a381",
+     "District Guide"
+    ],
+    [
+     2,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     2,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     3,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ],
+    [
+     4,
+     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+     "Mayhem Devil"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     1,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     2,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     2,
+     "ed5d6aba-0b8d-48b3-a84c-618f45fb67b1",
+     "Epic Downfall"
+    ],
+    [
+     3,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     1,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366810",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Paulo Vitor Damo da Rosa",
+   "place": null,
+   "points": null,
+   "archetype": "Jeskai Fires",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "bc63e7ca-e62a-4026-803d-eecdbbedf3c6",
+     "Justice Strike"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     3,
+     "85e2b073-e953-46f9-a1d4-0dfe030b3751",
+     "Shimmer of Possibility"
+    ],
+    [
+     4,
+     "27e27681-9221-4e64-8c78-e153a86bc6e0",
+     "Fires of Invention"
+    ],
+    [
+     4,
+     "c9bbebbd-9f2d-499c-adb1-8d3170c3fd0d",
+     "Deafening Clarion"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     2,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     2,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     3,
+     "08e2fead-53e9-445b-8fd1-c108bb09d81c",
+     "Cavalier of Gales"
+    ],
+    [
+     4,
+     "d1108bd1-87b2-4795-9690-54ff4504e04f",
+     "Sphinx of Foresight"
+    ],
+    [
+     4,
+     "98b19afc-7696-46b9-96f0-7f7c60003e1c",
+     "Cavalier of Flame"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     3,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     3,
+     "6f0d94d9-64bb-4175-83bc-301e8f79f54f",
+     "Temple of Triumph"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "77acdc13-e1b5-4a6c-9be1-b987e8256f10",
+     "Drawn from Dreams"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ],
+    [
+     2,
+     "bc63e7ca-e62a-4026-803d-eecdbbedf3c6",
+     "Justice Strike"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     2,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366817",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Pierre Violleau",
+   "place": null,
+   "points": null,
+   "archetype": "Jeskai Fires",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "36c78a5f-0148-4596-a346-f8e35037b694",
+     "Time Wipe"
+    ],
+    [
+     4,
+     "27e27681-9221-4e64-8c78-e153a86bc6e0",
+     "Fires of Invention"
+    ],
+    [
+     4,
+     "85e2b073-e953-46f9-a1d4-0dfe030b3751",
+     "Shimmer of Possibility"
+    ],
+    [
+     4,
+     "c9bbebbd-9f2d-499c-adb1-8d3170c3fd0d",
+     "Deafening Clarion"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     2,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     3,
+     "08e2fead-53e9-445b-8fd1-c108bb09d81c",
+     "Cavalier of Gales"
+    ],
+    [
+     3,
+     "d1108bd1-87b2-4795-9690-54ff4504e04f",
+     "Sphinx of Foresight"
+    ],
+    [
+     3,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "98b19afc-7696-46b9-96f0-7f7c60003e1c",
+     "Cavalier of Flame"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     3,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     3,
+     "6f0d94d9-64bb-4175-83bc-301e8f79f54f",
+     "Temple of Triumph"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ecbc234d-e1d3-4bcc-81d4-fffc2c7ea16a",
+     "Crush Contraband"
+    ],
+    [
+     2,
+     "c7530ecd-e22f-41e7-a76b-de32809901c8",
+     "Gadwick, the Wizened"
+    ],
+    [
+     2,
+     "7b2a600b-d6c8-45ff-a7fc-06105d27111f",
+     "Chandra, Awakened Inferno"
+    ],
+    [
+     2,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366818",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Pierson Laughlin",
+   "place": null,
+   "points": null,
+   "archetype": "Golgari Sacrifice",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     1,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     2,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     3,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     3,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     4,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     1,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "acdbaa99-18c9-4aa1-8797-69837ca7d8f5",
+     "Rotting Regisaur"
+    ],
+    [
+     3,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     2,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     2,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366819",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Piotr Głogowski",
+   "place": null,
+   "points": null,
+   "archetype": "Jund Sacrifice",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     2,
+     "9ae669dd-7e60-4649-b96e-35da28be641a",
+     "Korvold, Fae-Cursed King"
+    ],
+    [
+     2,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     2,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     2,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     3,
+     "22c75ad5-237c-4dbd-bbc4-3058a3db408f",
+     "Beanstalk Giant // Fertile Footsteps"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     4,
+     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+     "Mayhem Devil"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     5,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "9ae669dd-7e60-4649-b96e-35da28be641a",
+     "Korvold, Fae-Cursed King"
+    ],
+    [
+     1,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     1,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     1,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     2,
+     "f96f1a94-6226-4e1f-a7fb-a43a276b3c3a",
+     "Deathless Knight"
+    ],
+    [
+     3,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366820",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Raymond Nevison",
+   "place": null,
+   "points": null,
+   "archetype": "Simic Flash",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     3,
+     "fa1b722a-109e-4a43-bd7b-818292728cb3",
+     "Quench"
+    ],
+    [
+     3,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     4,
+     "973fd4d4-9255-4825-85b7-503606c4e932",
+     "Sinister Sabotage"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     3,
+     "916cb70f-3b06-48ed-972d-75f805aa0892",
+     "Brineborn Cutthroat"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     4,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     4,
+     "4d67357c-5939-45c8-a656-aaf76728a5a6",
+     "Nightpack Ambusher"
+    ],
+    [
+     4,
+     "724bc69c-cd09-4ff8-91e7-70500b9474e1",
+     "Frilled Mystic"
+    ],
+    [
+     1,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     6,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     6,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "753cb2b2-24ce-484f-a2d0-be6fd2c67ebd",
+     "Grafdigger's Cage"
+    ],
+    [
+     2,
+     "b2187f45-80ae-4ac4-9f83-5eb7a00978e2",
+     "Sorcerous Spyglass"
+    ],
+    [
+     1,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     2,
+     "b685757b-521e-4353-a233-97052359723d",
+     "Questing Beast"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "11e02134-7b1a-46a4-a89e-7539dd1efada",
+     "Disdainful Stroke"
+    ],
+    [
+     3,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366821",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Rei Sato",
+   "place": null,
+   "points": null,
+   "archetype": "Jeskai Fires",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "424f3d53-47e7-4212-8267-53279ea8900a",
+     "Solar Blaze"
+    ],
+    [
+     1,
+     "808a8491-2966-4388-8590-a46ba147f65a",
+     "Prison Realm"
+    ],
+    [
+     2,
+     "85e2b073-e953-46f9-a1d4-0dfe030b3751",
+     "Shimmer of Possibility"
+    ],
+    [
+     3,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     4,
+     "27e27681-9221-4e64-8c78-e153a86bc6e0",
+     "Fires of Invention"
+    ],
+    [
+     4,
+     "c9bbebbd-9f2d-499c-adb1-8d3170c3fd0d",
+     "Deafening Clarion"
+    ],
+    [
+     2,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "d1108bd1-87b2-4795-9690-54ff4504e04f",
+     "Sphinx of Foresight"
+    ],
+    [
+     4,
+     "08e2fead-53e9-445b-8fd1-c108bb09d81c",
+     "Cavalier of Gales"
+    ],
+    [
+     4,
+     "98b19afc-7696-46b9-96f0-7f7c60003e1c",
+     "Cavalier of Flame"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "6f0d94d9-64bb-4175-83bc-301e8f79f54f",
+     "Temple of Triumph"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     3,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "424f3d53-47e7-4212-8267-53279ea8900a",
+     "Solar Blaze"
+    ],
+    [
+     1,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     3,
+     "c916b81f-700e-4a1a-8c8e-c4685ceaecd2",
+     "Tithe Taker"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     2,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366822",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Reid Duke",
+   "place": null,
+   "points": null,
+   "archetype": "Golgari Adventure",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "5e958212-6a5b-4288-8d31-f1572619d7dc",
+     "Liliana, Dreadhorde General"
+    ],
+    [
+     1,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "212af747-2ac1-4d33-9456-8b3cc8988f5d",
+     "Find // Finality"
+    ],
+    [
+     3,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     3,
+     "370d67f6-8d43-46ca-ae6c-00799bb0bd0c",
+     "Lucky Clover"
+    ],
+    [
+     4,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     1,
+     "2db17cfc-0947-407f-bd53-d64a48eec314",
+     "Order of Midnight // Alter Fate"
+    ],
+    [
+     2,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     3,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     4,
+     "22c75ad5-237c-4dbd-bbc4-3058a3db408f",
+     "Beanstalk Giant // Fertile Footsteps"
+    ],
+    [
+     4,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     4,
+     "10c0f814-e302-49ff-aded-1b8d8424fd60",
+     "Foulmire Knight // Profane Insight"
+    ],
+    [
+     4,
+     "e3d7cea4-0d4c-4320-966d-17ef69b5e433",
+     "Edgewall Innkeeper"
+    ],
+    [
+     1,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     3,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     3,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     8,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "77eafe49-b9c5-461d-89c5-cec217dd2974",
+     "Disfigure"
+    ],
+    [
+     2,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     1,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     4,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     2,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     2,
+     "ed5d6aba-0b8d-48b3-a84c-618f45fb67b1",
+     "Epic Downfall"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366823",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Ronald M�ller",
+   "place": null,
+   "points": null,
+   "archetype": "Jeskai Fires",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "36c78a5f-0148-4596-a346-f8e35037b694",
+     "Time Wipe"
+    ],
+    [
+     1,
+     "808a8491-2966-4388-8590-a46ba147f65a",
+     "Prison Realm"
+    ],
+    [
+     2,
+     "85e2b073-e953-46f9-a1d4-0dfe030b3751",
+     "Shimmer of Possibility"
+    ],
+    [
+     4,
+     "27e27681-9221-4e64-8c78-e153a86bc6e0",
+     "Fires of Invention"
+    ],
+    [
+     4,
+     "c9bbebbd-9f2d-499c-adb1-8d3170c3fd0d",
+     "Deafening Clarion"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     2,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     3,
+     "08e2fead-53e9-445b-8fd1-c108bb09d81c",
+     "Cavalier of Gales"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "d1108bd1-87b2-4795-9690-54ff4504e04f",
+     "Sphinx of Foresight"
+    ],
+    [
+     4,
+     "98b19afc-7696-46b9-96f0-7f7c60003e1c",
+     "Cavalier of Flame"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     3,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     3,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     3,
+     "6f0d94d9-64bb-4175-83bc-301e8f79f54f",
+     "Temple of Triumph"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "0ccb9af3-6902-4130-a59c-4c882dc3a2fd",
+     "Legion Warboss"
+    ],
+    [
+     1,
+     "bc63e7ca-e62a-4026-803d-eecdbbedf3c6",
+     "Justice Strike"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "424f3d53-47e7-4212-8267-53279ea8900a",
+     "Solar Blaze"
+    ],
+    [
+     2,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     1,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366824",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Seth Manfield",
+   "place": null,
+   "points": null,
+   "archetype": "Simic Flash",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     3,
+     "973fd4d4-9255-4825-85b7-503606c4e932",
+     "Sinister Sabotage"
+    ],
+    [
+     3,
+     "fa1b722a-109e-4a43-bd7b-818292728cb3",
+     "Quench"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     2,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     2,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     3,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     4,
+     "724bc69c-cd09-4ff8-91e7-70500b9474e1",
+     "Frilled Mystic"
+    ],
+    [
+     4,
+     "4d67357c-5939-45c8-a656-aaf76728a5a6",
+     "Nightpack Ambusher"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     7,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "a492a323-df8a-40fd-bff0-50091baa7700",
+     "Kenrith's Transformation"
+    ],
+    [
+     2,
+     "a2cb30d7-c0a9-4f79-bc19-fc88c4986725",
+     "Chemister's Insight"
+    ],
+    [
+     1,
+     "618cd1bc-4422-441b-906f-1a209277be93",
+     "Crushing Canopy"
+    ],
+    [
+     2,
+     "b2187f45-80ae-4ac4-9f83-5eb7a00978e2",
+     "Sorcerous Spyglass"
+    ],
+    [
+     4,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366825",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Shahar Shenhar",
+   "place": null,
+   "points": null,
+   "archetype": "Izzet Flash",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     2,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     3,
+     "5e715875-28e0-44b4-af25-f6bb8ddec823",
+     "Ral's Outburst"
+    ],
+    [
+     3,
+     "fa1b722a-109e-4a43-bd7b-818292728cb3",
+     "Quench"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "01da67a5-e3dc-44f4-8a93-513bfa4d8fbc",
+     "Ionize"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "916cb70f-3b06-48ed-972d-75f805aa0892",
+     "Brineborn Cutthroat"
+    ],
+    [
+     4,
+     "c7530ecd-e22f-41e7-a76b-de32809901c8",
+     "Gadwick, the Wizened"
+    ],
+    [
+     4,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     1,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "4d6120d6-fcce-40bc-9fc6-e1f5beb6c728",
+     "Embercleave"
+    ],
+    [
+     2,
+     "bfbe28a2-b656-4575-8b7e-9dbc22f8d4bc",
+     "Skarrgan Hellkite"
+    ],
+    [
+     2,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     3,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     1,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366826",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Shota Yasooka",
+   "place": null,
+   "points": null,
+   "archetype": "5c Fires",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "36c78a5f-0148-4596-a346-f8e35037b694",
+     "Time Wipe"
+    ],
+    [
+     4,
+     "34bcc217-dd91-45a0-90d7-a94d02f1f317",
+     "Growth Spiral"
+    ],
+    [
+     4,
+     "27e27681-9221-4e64-8c78-e153a86bc6e0",
+     "Fires of Invention"
+    ],
+    [
+     4,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     2,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     2,
+     "4cd82c7a-86df-4d29-b578-c009208c0d4b",
+     "Agent of Treachery"
+    ],
+    [
+     3,
+     "22c75ad5-237c-4dbd-bbc4-3058a3db408f",
+     "Beanstalk Giant // Fertile Footsteps"
+    ],
+    [
+     3,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     8,
+     "efe9c3e0-7315-408e-9903-9d25a681039b",
+     "Golos, Tireless Pilgrim"
+    ],
+    [
+     1,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     1,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     1,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     1,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     1,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     1,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     1,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     1,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     1,
+     "e6e6fce8-0f6a-4b84-865e-d4e4a4182f9f",
+     "Temple of Silence"
+    ],
+    [
+     1,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     1,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     1,
+     "6f0d94d9-64bb-4175-83bc-301e8f79f54f",
+     "Temple of Triumph"
+    ],
+    [
+     2,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     2,
+     "16052b52-ade1-406f-a06b-ce7ea607fb63",
+     "Stomping Ground"
+    ],
+    [
+     2,
+     "f413a83d-a40d-434c-b20a-4c707c0527fa",
+     "Temple Garden"
+    ],
+    [
+     3,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     3,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     2,
+     "3cef501b-5ce1-4699-89a5-3949f7e65bf1",
+     "Tolsimir, Friend to Wolves"
+    ],
+    [
+     2,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     2,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     3,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366827",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Simone Rocutto",
+   "place": null,
+   "points": null,
+   "archetype": "Simic Ramp",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "68e87559-7cae-4dcf-b7cd-a61f19bcd840",
+     "Mass Manipulation"
+    ],
+    [
+     1,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     2,
+     "76b709ae-5765-4b7a-99c9-89eade7c8cb8",
+     "Quasiduplicate"
+    ],
+    [
+     2,
+     "363edb16-009f-4cc2-99e3-2b15db84e7af",
+     "Incubation // Incongruity"
+    ],
+    [
+     3,
+     "5aa3abf1-d56b-4f42-8c84-7e5a2c15ee0f",
+     "Nissa, Who Shakes the World"
+    ],
+    [
+     2,
+     "4cd82c7a-86df-4d29-b578-c009208c0d4b",
+     "Agent of Treachery"
+    ],
+    [
+     3,
+     "ff8f5a4b-112a-425e-b489-7ee26d1d9fb3",
+     "Voracious Hydra"
+    ],
+    [
+     3,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     3,
+     "55eb9310-f24b-410b-850b-a7d0d5117946",
+     "Leafkin Druid"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     4,
+     "6bd872b2-5c40-4e11-9a7f-0136a51b0642",
+     "Hydroid Krasis"
+    ],
+    [
+     4,
+     "2ae71e86-4400-4a30-9077-4d57a43e7395",
+     "Risen Reef"
+    ],
+    [
+     4,
+     "96b909ab-55f1-4cde-a675-2504de3da772",
+     "Cavalier of Thorns"
+    ],
+    [
+     1,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     2,
+     "de75e5dd-8a52-406c-b55c-96d686885500",
+     "Castle Garenbrig"
+    ],
+    [
+     4,
+     "20283c4a-f1f0-42f0-bc08-6da87474426b",
+     "Breeding Pool"
+    ],
+    [
+     4,
+     "7e26f0b7-20e6-46d5-8130-d98c14d6aa29",
+     "Temple of Mystery"
+    ],
+    [
+     4,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "b2187f45-80ae-4ac4-9f83-5eb7a00978e2",
+     "Sorcerous Spyglass"
+    ],
+    [
+     2,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     2,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     2,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     1,
+     "68e87559-7cae-4dcf-b7cd-a61f19bcd840",
+     "Mass Manipulation"
+    ],
+    [
+     2,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366828",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Stanislav Cifka",
+   "place": null,
+   "points": null,
+   "archetype": "Golgari Sacrifice",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     1,
+     "2bd111bb-ce02-414c-b5b7-e0e037d8d96b",
+     "Bolas's Citadel"
+    ],
+    [
+     2,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     1,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     3,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ],
+    [
+     3,
+     "e119869d-1f66-402b-8251-d351965cf0d3",
+     "Paradise Druid"
+    ],
+    [
+     4,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     4,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     4,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     7,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "ac10d218-f9a6-4058-9cda-a15ca1b0b7b5",
+     "Assassin's Trophy"
+    ],
+    [
+     1,
+     "ed5d6aba-0b8d-48b3-a84c-618f45fb67b1",
+     "Epic Downfall"
+    ],
+    [
+     2,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     1,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     4,
+     "6cac6f76-f3c6-4b00-a468-166b07853401",
+     "Shifting Ceratops"
+    ],
+    [
+     1,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     1,
+     "2bd111bb-ce02-414c-b5b7-e0e037d8d96b",
+     "Bolas's Citadel"
+    ],
+    [
+     1,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     1,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     1,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366829",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Stephen Croke",
+   "place": null,
+   "points": null,
+   "archetype": "Golgari Sacrifice",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     2,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     3,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     3,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     3,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     3,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     4,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     6,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     10,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     4,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     1,
+     "7df8a8aa-1856-4fe6-a543-5de65da4f49f",
+     "Legion's End"
+    ],
+    [
+     2,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     2,
+     "f96f1a94-6226-4e1f-a7fb-a43a276b3c3a",
+     "Deathless Knight"
+    ],
+    [
+     1,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     1,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366830",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Teruya Kakumae",
+   "place": null,
+   "points": null,
+   "archetype": "Rakdos Sacrifice",
+   "format": "Standard",
+   "main": [
+    [
+     4,
+     "9bb82829-05e8-4cdd-91e4-b837a620bfc8",
+     "Claim the Firstborn"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     4,
+     "76ae3779-c821-4cd3-8d0f-8c42d1206ce4",
+     "Gutterbones"
+    ],
+    [
+     4,
+     "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+     "Mayhem Devil"
+    ],
+    [
+     4,
+     "0d3bebc6-662a-4cd4-ad1e-aeed0c5e04f6",
+     "Stormfist Crusader"
+    ],
+    [
+     4,
+     "b8619990-9dc2-4fcc-bc7e-457b77cd2a8e",
+     "Rankle, Master of Pranks"
+    ],
+    [
+     4,
+     "bad5b8d4-9089-4ebd-8eaa-07552737c527",
+     "Rix Maadi Reveler"
+    ],
+    [
+     4,
+     "2ad8ff62-d090-4835-9274-3b755ba0f8e6",
+     "Priest of Forgotten Gods"
+    ],
+    [
+     1,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     4,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "43985bbc-a0f6-4812-984e-392bc8562633",
+     "Blood Crypt"
+    ],
+    [
+     7,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     8,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ]
+   ],
+   "side": [
+    [
+     4,
+     "acdbaa99-18c9-4aa1-8797-69837ca7d8f5",
+     "Rotting Regisaur"
+    ],
+    [
+     2,
+     "0dbd6e47-a8b4-4268-ba44-8924cd4963a6",
+     "Drill Bit"
+    ],
+    [
+     2,
+     "52e439d0-a263-4d53-9ae3-fa1f8aa8293e",
+     "Embereth Shieldbreaker // Battle Display"
+    ],
+    [
+     4,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     3,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366831",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Th�o Moutier",
+   "place": null,
+   "points": null,
+   "archetype": "Golgari Sacrifice",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "131096a3-2d53-4ec2-96d3-fcb58e698a13",
+     "Vraska, Golgari Queen"
+    ],
+    [
+     3,
+     "5c6c8fe7-3520-423b-a224-1c0af516871a",
+     "Casualties of War"
+    ],
+    [
+     4,
+     "8fa0fe02-2452-4386-8e0c-165757b0f0a3",
+     "Witch's Oven"
+    ],
+    [
+     4,
+     "185d6356-8f8d-4b32-8259-b4eb0a95866c",
+     "Trail of Crumbs"
+    ],
+    [
+     2,
+     "e8c7566d-7cc0-48af-a986-83223ec7e06c",
+     "Midnight Reaper"
+    ],
+    [
+     2,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     3,
+     "a7dc2e62-1c50-4ed7-b71f-2d782a447a5e",
+     "Cauldron Familiar"
+    ],
+    [
+     3,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ],
+    [
+     3,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ],
+    [
+     4,
+     "f2f09757-1931-47c0-a5f0-39280445489d",
+     "Gilded Goose"
+    ],
+    [
+     4,
+     "1080c5b5-6651-4c6a-93e6-099fbe389e26",
+     "Murderous Rider // Swift End"
+    ],
+    [
+     2,
+     "be811e70-aaaa-41f3-bf9e-5d3f9f719b49",
+     "Castle Locthwain"
+    ],
+    [
+     4,
+     "dc55421f-dee8-4263-9df0-2365df5f14bb",
+     "Temple of Malady"
+    ],
+    [
+     4,
+     "975ec9a3-6f20-4177-8211-82526e092538",
+     "Overgrown Tomb"
+    ],
+    [
+     7,
+     "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+     "Swamp"
+    ],
+    [
+     9,
+     "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+     "Forest"
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "f96f1a94-6226-4e1f-a7fb-a43a276b3c3a",
+     "Deathless Knight"
+    ],
+    [
+     2,
+     "7e84aff5-2cb6-4214-befd-3d2de31229e5",
+     "Lovestruck Beast // Heart's Desire"
+    ],
+    [
+     2,
+     "777b8ec4-a783-4297-96b7-4f200d0eb734",
+     "Return to Nature"
+    ],
+    [
+     2,
+     "b17f4960-9603-4a81-8dc8-e09e8b822357",
+     "Noxious Grasp"
+    ],
+    [
+     4,
+     "33d405ea-7a9a-4970-b70f-9c05d90dd6f0",
+     "Duress"
+    ],
+    [
+     1,
+     "63e6cb7d-cc27-4200-85fc-ff6472318c1a",
+     "Massacre Girl"
+    ],
+    [
+     1,
+     "19cede61-1982-47d1-9e0e-49ac6de00798",
+     "Wicked Wolf"
+    ],
+    [
+     1,
+     "60bc63dc-ac9f-4a2f-aef5-c90d0aa31553",
+     "Thrashing Brontodon"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366832",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "Tian Fa Mun",
+   "place": null,
+   "points": null,
+   "archetype": "Jeskai Fires",
+   "format": "Standard",
+   "main": [
+    [
+     1,
+     "36c78a5f-0148-4596-a346-f8e35037b694",
+     "Time Wipe"
+    ],
+    [
+     3,
+     "85e2b073-e953-46f9-a1d4-0dfe030b3751",
+     "Shimmer of Possibility"
+    ],
+    [
+     4,
+     "27e27681-9221-4e64-8c78-e153a86bc6e0",
+     "Fires of Invention"
+    ],
+    [
+     4,
+     "c9bbebbd-9f2d-499c-adb1-8d3170c3fd0d",
+     "Deafening Clarion"
+    ],
+    [
+     4,
+     "ae7604bb-4818-45a3-960c-cf3d83f15964",
+     "Teferi, Time Raveler"
+    ],
+    [
+     2,
+     "d209b948-9afb-4fd1-a961-72c87282878c",
+     "Kenrith, the Returned King"
+    ],
+    [
+     3,
+     "08e2fead-53e9-445b-8fd1-c108bb09d81c",
+     "Cavalier of Gales"
+    ],
+    [
+     4,
+     "d1108bd1-87b2-4795-9690-54ff4504e04f",
+     "Sphinx of Foresight"
+    ],
+    [
+     4,
+     "98b19afc-7696-46b9-96f0-7f7c60003e1c",
+     "Cavalier of Flame"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     1,
+     "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+     "Plains"
+    ],
+    [
+     2,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ],
+    [
+     2,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     2,
+     "45181cb8-2090-4471-ba90-e5a8f04d525f",
+     "Sacred Foundry"
+    ],
+    [
+     3,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     3,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     3,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     3,
+     "6f0d94d9-64bb-4175-83bc-301e8f79f54f",
+     "Temple of Triumph"
+    ],
+    [
+     4,
+     "f1750962-a87c-49f6-b731-02ae971ac6ea",
+     "Hallowed Fountain"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "bc63e7ca-e62a-4026-803d-eecdbbedf3c6",
+     "Justice Strike"
+    ],
+    [
+     4,
+     "0ccb9af3-6902-4130-a59c-4c882dc3a2fd",
+     "Legion Warboss"
+    ],
+    [
+     3,
+     "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+     "Disenchant"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     3,
+     "92f8c8b1-1fd5-4e80-b8a9-51671937aaf2",
+     "Devout Decree"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366833",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  },
+  {
+   "player": "William Jensen",
+   "place": null,
+   "points": null,
+   "archetype": "Izzet Flash",
+   "format": "Standard",
+   "main": [
+    [
+     2,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     2,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ],
+    [
+     3,
+     "fa1b722a-109e-4a43-bd7b-818292728cb3",
+     "Quench"
+    ],
+    [
+     3,
+     "5e715875-28e0-44b4-af25-f6bb8ddec823",
+     "Ral's Outburst"
+    ],
+    [
+     4,
+     "01da67a5-e3dc-44f4-8a93-513bfa4d8fbc",
+     "Ionize"
+    ],
+    [
+     4,
+     "713332c1-5bd8-400f-bfff-c1ca0697a043",
+     "Opt"
+    ],
+    [
+     4,
+     "c7530ecd-e22f-41e7-a76b-de32809901c8",
+     "Gadwick, the Wizened"
+    ],
+    [
+     4,
+     "d6d72f5f-8f5d-4180-b514-f22ff5482902",
+     "Bonecrusher Giant // Stomp"
+    ],
+    [
+     4,
+     "916cb70f-3b06-48ed-972d-75f805aa0892",
+     "Brineborn Cutthroat"
+    ],
+    [
+     4,
+     "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+     "Brazen Borrower // Petty Theft"
+    ],
+    [
+     1,
+     "393a254f-be31-431a-9341-a51286f8cbce",
+     "Blast Zone"
+    ],
+    [
+     2,
+     "cdf41cf4-4e77-453d-be5b-0abbbd358934",
+     "Castle Vantress"
+    ],
+    [
+     2,
+     "0c85b8f7-0bd0-4680-9ec5-d4b110460a54",
+     "Fabled Passage"
+    ],
+    [
+     4,
+     "17039058-822d-409f-938c-b727a366ba63",
+     "Steam Vents"
+    ],
+    [
+     4,
+     "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+     "Mountain"
+    ],
+    [
+     4,
+     "79f94050-d850-41ca-b1db-5ae0cf743f0a",
+     "Temple of Epiphany"
+    ],
+    [
+     9,
+     "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+     "Island"
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "4d6120d6-fcce-40bc-9fc6-e1f5beb6c728",
+     "Embercleave"
+    ],
+    [
+     1,
+     "ecf1e378-d6bc-4ee0-800e-eb8a955d781f",
+     "Aether Gust"
+    ],
+    [
+     3,
+     "0b34f471-40da-4c7a-81df-245fc3d14092",
+     "Flame Sweep"
+    ],
+    [
+     2,
+     "bfbe28a2-b656-4575-8b7e-9dbc22f8d4bc",
+     "Skarrgan Hellkite"
+    ],
+    [
+     2,
+     "fa71db44-5181-4c51-8b24-7fbedf36e3ca",
+     "Lava Coil"
+    ],
+    [
+     4,
+     "48390b8d-db41-48a5-9bac-316660ab7252",
+     "Mystical Dispute"
+    ],
+    [
+     1,
+     "d14f313c-fea6-49c4-8197-5b74ee584a6b",
+     "Scorching Dragonfire"
+    ],
+    [
+     1,
+     "3407fe41-fdd3-4119-8f70-4bc4590a379f",
+     "Negate"
+    ]
+   ],
+   "source_url": "https://mtgtop8.com/event?e=23942&d=366834",
+   "source": "MTGTop8",
+   "fidelity": "complete"
+  }
+ ],
+ "unresolved": [],
+ "fuzzy": {}
+}

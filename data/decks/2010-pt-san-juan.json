@@ -155,9 +155,9 @@
    "n_main": 40,
    "n_side": 0,
    "fidelity": "complete",
-   "player_id": "paulo-vitor-damo-da-rosa",
    "family": null,
-   "family_source": "limited"
+   "family_source": "limited",
+   "player_id": "paulo-vitor-damo-da-rosa"
   },
   {
    "player": "Paulo Vitor Damo da Rosa",
@@ -450,9 +450,9 @@
    "n_main": 40,
    "n_side": 0,
    "fidelity": "complete",
-   "player_id": "guillaume-matignon",
    "family": null,
-   "family_source": "limited"
+   "family_source": "limited",
+   "player_id": "guillaume-matignon"
   },
   {
    "player": "Guillaume Matignon",
@@ -739,9 +739,9 @@
    "n_main": 40,
    "n_side": 0,
    "fidelity": "complete",
-   "player_id": "andrea-giarola",
    "family": null,
-   "family_source": "limited"
+   "family_source": "limited",
+   "player_id": "andrea-giarola"
   },
   {
    "player": "Andrea Giarola",
@@ -994,9 +994,9 @@
    "n_main": 40,
    "n_side": 0,
    "fidelity": "complete",
-   "player_id": "noah-swartz",
    "family": null,
-   "family_source": "limited"
+   "family_source": "limited",
+   "player_id": "noah-swartz"
   },
   {
    "player": "Noah Swartz",
@@ -1259,9 +1259,9 @@
    "n_main": 40,
    "n_side": 0,
    "fidelity": "complete",
-   "player_id": "josh-utter-leyton",
    "family": null,
-   "family_source": "limited"
+   "family_source": "limited",
+   "player_id": "josh-utter-leyton"
   },
   {
    "player": "Josh Utter-Leyton",
@@ -1559,9 +1559,9 @@
    "n_main": 40,
    "n_side": 0,
    "fidelity": "complete",
-   "player_id": "brad-nelson",
    "family": null,
-   "family_source": "limited"
+   "family_source": "limited",
+   "player_id": "brad-nelson"
   },
   {
    "player": "Brad Nelson",
@@ -1834,9 +1834,9 @@
    "n_main": 40,
    "n_side": 0,
    "fidelity": "complete",
-   "player_id": "koutarou-ootsuka",
    "family": null,
-   "family_source": "limited"
+   "family_source": "limited",
+   "player_id": "koutarou-ootsuka"
   },
   {
    "player": "Koutarou Ootsuka",
@@ -2114,9 +2114,9 @@
    "n_main": 40,
    "n_side": 0,
    "fidelity": "complete",
-   "player_id": "jeremy-neeman",
    "family": null,
-   "family_source": "limited"
+   "family_source": "limited",
+   "player_id": "jeremy-neeman"
   },
   {
    "player": "Jeremy Neeman",
@@ -2265,13 +2265,13 @@
    "n_side": 15,
    "fidelity": "complete",
    "player_id": "jeremy-neeman",
-   "family": "aggro",
+   "family": "midrange",
    "family_source": "inferred",
    "family_conf": 0.55,
    "family_like": [
-    "Grixis Aggro",
-    "White Weenie",
-    "Black Green Aggro"
+    "Golgari Constrictor",
+    "Sultai Delirium",
+    "Abzan"
    ]
   }
  ],

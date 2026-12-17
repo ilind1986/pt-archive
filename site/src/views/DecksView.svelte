@@ -12,12 +12,13 @@
   const types = $derived((q.get('type') || '').split(',').filter(Boolean));
   const fams = $derived((q.get('family') || '').split(',').filter(Boolean));
   const card = $derived(q.get('card') || '');
-  const place = $derived(q.get('place') || '');
+  // Finals by default (a light first load); "Any" is stored as place=all so it survives a reload
+  const place = $derived(q.has('place') ? (q.get('place') === 'all' ? '' : q.get('place')) : '2');
   const stage = $derived(q.get('stage') || '');
 
-  function set(k, v) {
+  function set(k, v, more = {}) {
     const p = new URLSearchParams(route.query);
-    v === '' || v == null ? p.delete(k) : p.set(k, v);
+    for (const [key, val] of Object.entries({ [k]: v, ...more })) val === '' || val == null ? p.delete(key) : p.set(key, val);
     go('decks' + (p.toString() ? '?' + p : ''));
   }
   const toggle = (k, list, v) => set(k, (list.includes(v) ? list.filter((x) => x !== v) : [...list, v]).join(','));
@@ -42,6 +43,11 @@
 
 <div class="layout">
   <aside class="panel filters">
+    <fieldset><legend>Finish</legend>
+      {#each [['', 'Any'], ...(isDay2() ? [['8', 'Top 8']] : []), ['4', 'Top 4'], ['2', 'Finals'], ['win', 'Winners']] as [v, l] (v)}
+        <button class="chip" class:on={place === v} onclick={() => set('place', v === '' ? 'all' : v === '2' ? '' : v)}>{l}</button>
+      {/each}
+    </fieldset>
     <label>Years
       <span class="range">
         <select value={from} onchange={(e) => set('from', e.target.value)}>{#each years as y (y)}<option>{y}</option>{/each}</select>
@@ -61,12 +67,7 @@
     </fieldset>
     <fieldset><legend>Played in</legend>
       {#each [['', 'Any round'], ['top8', 'Top 8'], ['swiss', 'Swiss'], ...(isDay2() ? [['day2', 'Day 2 only']] : [])] as [v, l] (v)}
-        <button class="chip" class:on={stage === v} onclick={() => set('stage', v)} title={v === 'swiss' ? 'Other formats Top 8 players played during the Swiss rounds of mixed-format events' : v === 'day2' ? 'Decks of Day 2 players who missed the Top 8' : undefined}>{l}</button>
-      {/each}
-    </fieldset>
-    <fieldset><legend>Finish</legend>
-      {#each [['', 'Any'], ...(isDay2() ? [['8', 'Top 8']] : []), ['4', 'Top 4'], ['2', 'Finals'], ['win', 'Winners']] as [v, l] (v)}
-        <button class="chip" class:on={place === v} onclick={() => set('place', v)}>{l}</button>
+        <button class="chip" class:on={stage === v} onclick={() => set('stage', v, v === 'day2' && place ? { place: 'all' } : {})} title={v === 'swiss' ? 'Other formats Top 8 players played during the Swiss rounds of mixed-format events' : v === 'day2' ? 'Decks of Day 2 players who missed the Top 8' : undefined}>{l}</button>
       {/each}
     </fieldset>
     <label>Contains card
@@ -76,7 +77,7 @@
     {#if matches.length}
       <ul class="sugg">{#each matches as [oid, c] (oid)}<li><button onclick={() => { cardText = c.n; set('card', oid); }}>{c.n}</button></li>{/each}</ul>
     {/if}
-    {#if [...q.keys()].length}<button class="reset" onclick={() => { cardText = ''; go('decks'); }}>Clear filters</button>{/if}
+    {#if [...q.keys()].some((k) => k !== 'place') || place !== '2'}<button class="reset" onclick={() => { cardText = ''; go('decks'); }}>Reset filters</button>{/if}
   </aside>
   <div>{#if rows.length}<DeckRows {ix} {rows} />{:else}<p class="muted">No decks match these filters.</p>{/if}</div>
 </div>
@@ -90,6 +91,8 @@
   label { display: grid; gap: 6px; }
   .range { display: flex; gap: 8px; align-items: center; color: var(--ink); }
   select, input { height: 40px; border-radius: 8px; border: 1px solid var(--line); background: var(--raise); padding: 0 10px; font-size: 16px; color: var(--ink); }
+  select { padding-right: 34px; appearance: none; cursor: pointer;
+    background: var(--raise) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23888' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 12px center; }
   .sugg { list-style: none; padding: 0; margin: -10px 0 0; border: 1px solid var(--line); border-radius: 8px; background: var(--raise); }
   .sugg button { width: 100%; text-align: left; background: none; border: 0; padding: 8px 10px; min-height: 40px; }
   .sugg button:hover { background: var(--panel); }

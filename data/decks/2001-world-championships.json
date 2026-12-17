@@ -270,8 +270,14 @@
    "n_side": 15,
    "fidelity": "complete",
    "player_id": "tom-van-de-logt",
-   "family": null,
-   "family_source": null
+   "family": "midrange",
+   "family_source": "inferred",
+   "family_conf": 0.57,
+   "family_like": [
+    "Jund",
+    "Blinkie-Haups",
+    "Abzan Megamorph"
+   ]
   },
   {
    "player": "Tom van de Logt",

@@ -76,6 +76,8 @@ EVENTS = {
 # decklist pages an event page doesn't link (Worlds before 2023 listed every deck on pages named this way)
 EXTRA = {
     "2019-world-championship": ["decklists/magic-world-championship-xxvi-standard-decklists"],
+    # every Players Tour Finals list, on a page of its own (pointed out by the site's owner)
+    "2020-players-tour-finals-series-2": ["events/players-tour-finals-decklists"],
     "2021-world-championship": ["decklists/magic-world-championship-xxvii-standard-decklists"],
     "2022-world-championship": ["decklists/magic-world-championship-xxviii-standard-decklists",
                                 "decklists/magic-world-championship-xxviii-explorer-decklists"],
@@ -123,6 +125,12 @@ def cdn(did):
     return None if body == "\0missing" else json.loads(body)
 
 
+def person(cell):
+    """A player's name from a table cell: 2020 online events list Arena accounts, "Handle#1234 First_Last#56789"."""
+    m = re.findall(r"([^\s#_]+(?:_[^\s#_]+)+)#\d+", cell)
+    return clean_name(m[-1].replace("_", " ")) if m else clean_name(cell)
+
+
 def table(page):
     rows = [re.findall(r"<t[hd][^>]*>(.*?)</t[hd]>", r, re.S) for r in re.findall(r"<tr[^>]*>(.*?)</tr>", page or "", re.S)]
     return [[re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", c)).strip() for c in r] for r in rows if r]
@@ -131,7 +139,7 @@ def table(page):
 def round_players(slug, n, event_page=""):
     """Names paired in round n (both columns; 'Bye' dropped), or None if there is no such page. The event page's
     own link is used when it has one: some pairings pages carry a longer name than the event's slug."""
-    linked = re.search(rf"news(?:\\u002F|/)([a-z0-9-]*-round-{n}-pairings)\b", event_page)
+    linked = re.search(rf"news(?:\\u002F|/)([a-z0-9-]*-round-{n}-pairings(?:-[a-z0-9-]+)?)(?=[\"\\\\'<\s])", event_page)
     page = get(f"{SITE}news/{linked.group(1) if linked else slug + f'-round-{n}-pairings'}")
     if not page:
         return None
@@ -144,7 +152,7 @@ def round_players(slug, n, event_page=""):
     for r in rows[1:]:
         for c in r:
             if re.search(r"[A-Za-z]", c) and not re.fullmatch(r"(?i)vs\.?|-|(awarded )?bye|table \d+|\d+-\d+(-\d+)?", c.strip()):
-                names.add(clean_name(c))
+                names.add(person(c))
     return names
 
 
@@ -180,7 +188,7 @@ def final_standings(page_slug_links):
         out = []
         for r in rows[1:]:
             if len(r) > max(rank, need) and r[rank].isdigit():
-                out.append({"place": int(r[rank]), "player": clean_name(who(r)),
+                out.append({"place": int(r[rank]), "player": person(who(r)),
                             "points": int(r[pts]) if pts is not None and pts < len(r) and r[pts].isdigit() else None})
         if out:
             return url, out

@@ -29,9 +29,16 @@
   $effect(() => { if (day2Deck !== null) ensureDay2(); });
   const day2On = $derived(isDay2() && !!d2);
   let d2Sort = $state('place');
+  // which face of the Bracket / Day 2 panel shows: Day 2 while the Day 2 view is on, unless the reader flips it
+  let faceChoice = $state(null);
+  const face = $derived(!day2On ? 'bracket' : !ev?.bracket.length ? 'day2' : faceChoice ?? 'day2');
+  // the panel turns over like a card when flipped
+  const turn = (node) => (matchMedia('(prefers-reduced-motion: reduce)').matches ? { duration: 0 } : {
+    duration: 280, css: (t) => `transform: perspective(900px) rotateY(${(1 - t) * -80}deg); opacity: ${Math.min(1, t * 1.6)}`,
+  });
   const d2Rows = $derived(d2 ? [...d2.decks].sort(d2Sort === 'deck'
     ? (a, b) => (a.archetype ?? '~').localeCompare(b.archetype ?? '~') || (a.place ?? 9999) - (b.place ?? 9999)
-    : (a, b) => (a.place ?? 9999) - (b.place ?? 9999) || a.player.localeCompare(b.player)) : []);
+    : (a, b) => (a.place ?? 9999) - (b.place ?? 9999) || (b.points ?? -1) - (a.points ?? -1) || a.player.localeCompare(b.player)) : []);
 
   // playoff decks first, then what the player ran in the Swiss rounds
   const decksByPlace = $derived(ev ? Object.groupBy([...ev.decks].sort((a, b) => (a.stage === 'swiss') - (b.stage === 'swiss')), (d) => d.placing) : {});
@@ -170,6 +177,64 @@
         {/if}
       </div>
 
+      {#if ev.bracket.length || day2On}
+        {@const info = ix.eventById[id].day2}
+        <!-- one panel, two faces: the Top 8 bracket and the Day 2 field (people look at one or the other) -->
+        <section class="panel" aria-label={face === 'day2' ? 'Day 2' : 'Bracket'}>
+          <div class="ph">
+            {#if ev.bracket.length && day2On}
+              <div class="seg faces" role="tablist" aria-label="Show">
+                {#each [['bracket', 'Bracket'], ['day2', 'Day 2']] as [k, l] (k)}
+                  <button role="tab" aria-selected={face === k} class:on={face === k} onclick={() => (faceChoice = k)}>{l}</button>
+                {/each}
+              </div>
+            {:else}<h2>{face === 'day2' ? 'Day 2' : 'Bracket'}</h2>{/if}
+            {#if face === 'day2'}
+          <div class="seg" role="tablist" aria-label="Order">
+            {#each [['place', 'By finish'], ['deck', 'By deck']] as [k, l] (k)}
+              <button role="tab" aria-selected={d2Sort === k} class:on={d2Sort === k} onclick={() => (d2Sort = k)}>{l}</button>
+            {/each}
+          </div>
+            {/if}
+          </div>
+          {#key face}
+            <div class="face" in:turn>
+              {#if face === 'bracket'}
+                <div class="mt"><Bracket matches={ev.bracket} {deckOf} /></div>
+              {:else}
+        {#if d2.families?.length}<div class="fam"><FamilyBar families={d2.families} /></div>{/if}
+        <p class="small muted">
+          {#if info.players}{info.players} players made Day 2.
+          {:else if d2.coverage.whole_field}The coverage published every player's list without marking who made Day 2, so the whole field is here.
+          {:else if info.cut_known === false && d2.coverage.rule && !/^no /.test(d2.coverage.rule)}The coverage published lists for {d2.coverage.rule.replace(/^all /, 'all the ')}: the closest record of Day 2 that survives.
+          {:else if info.cut_known === false}The round pairings weren't published, so every published list is included.
+          {:else}No Day 2 cut: every player's list counts.{/if}
+          {#if d2.coverage.partial}Some of the coverage pages are lost, so lists are missing.{/if}
+          {d2.field} of their {d2.field === 1 ? 'list is' : 'lists are'} archived: the Top {ev.cut || 8} above and {d2.decks.length} more below{#if info.published && info.players && info.published > info.players}, out of {info.published} published for the whole field{/if}.
+          <a href={d2.coverage.event_page} target="_blank" rel="noopener">Source: {d2.coverage.source} ↗</a>
+        </p>
+        <div class="scroll d2list" tabindex="0" aria-label="Day 2 decks">
+          <table>
+            <thead><tr><th>Place</th><th>Player</th><th>Deck</th><th class="hide-sm">Points</th></tr></thead>
+            <tbody>
+              {#each d2Rows as d (d.i)}
+                <tr class="link" onclick={() => go(`event/${id}/day2/${d.i}`)}>
+                  <td>{d.place ? ordinal(d.place) : '—'}</td>
+                  <td>{#if d.player_id}<a href={href('player/' + d.player_id)} onclick={(e) => e.stopPropagation()}>{d.player}</a>{:else}{d.player}{/if}</td>
+                  <td><a class="name" href={href(`event/${id}/day2/${d.i}`)} onclick={(e) => e.stopPropagation()}><i class="dot fam-{d.family}"></i> {deckName(d)}</a>
+                    {#if multiFmt || new Set(d2.decks.map((x) => x.format)).size > 1}<span class="small muted">{d.format}</span>{/if}</td>
+                  <td class="hide-sm">{d.points ?? ''}</td>
+                </tr>
+              {/each}
+            </tbody>
+          </table>
+        </div>
+              {/if}
+            </div>
+          {/key}
+        </section>
+      {/if}
+      {#if scope.day2 && hasDay2 && !d2 && !ev.upcoming}<p class="muted">Loading Day 2 decks…</p>{/if}
     </div>
 
     <aside class="col">
@@ -223,46 +288,6 @@
       {/if}
     </aside>
   </section>
-  {#if ev.bracket.length}
-    <section class="panel bracket"><h2>Bracket</h2><div class="mt"><Bracket matches={ev.bracket} {deckOf} /></div></section>
-  {/if}
-  {#if day2On}
-    {@const info = ix.eventById[id].day2}
-    <section class="panel bracket" aria-labelledby="d2h">
-      <div class="ph">
-        <h2 id="d2h">Day 2</h2>
-        <div class="seg" role="tablist" aria-label="Order">
-          {#each [['place', 'By finish'], ['deck', 'By deck']] as [k, l] (k)}
-            <button role="tab" aria-selected={d2Sort === k} class:on={d2Sort === k} onclick={() => (d2Sort = k)}>{l}</button>
-          {/each}
-        </div>
-      </div>
-      {#if d2.families?.length}<div class="fam"><FamilyBar families={d2.families} /></div>{/if}
-      <p class="small muted">
-        {#if info.players}{info.players} players made Day 2{:else if info.cut_known === false}The round pairings weren't published, so every published list is included{:else}No Day 2 cut: every player's list counts{/if}.
-        {d2.field} of their {d2.field === 1 ? 'list is' : 'lists are'} archived: the Top {ev.cut || 8} above and {d2.decks.length} more below{#if info.published && info.players && info.published > info.players}, out of {info.published} published for the whole field{/if}.
-        <a href={d2.coverage.event_page} target="_blank" rel="noopener">Source: {d2.coverage.source} ↗</a>
-      </p>
-      <div class="scroll">
-        <table>
-          <thead><tr><th>Place</th><th>Player</th><th>Deck</th><th class="hide-sm">Points</th></tr></thead>
-          <tbody>
-            {#each d2Rows as d (d.i)}
-              <tr class="link" onclick={() => go(`event/${id}/day2/${d.i}`)}>
-                <td>{d.place ? ordinal(d.place) : '—'}</td>
-                <td>{#if d.player_id}<a href={href('player/' + d.player_id)} onclick={(e) => e.stopPropagation()}>{d.player}</a>{:else}{d.player}{/if}</td>
-                <td><a class="name" href={href(`event/${id}/day2/${d.i}`)} onclick={(e) => e.stopPropagation()}><i class="dot fam-{d.family}"></i> {deckName(d)}</a>
-                  {#if multiFmt || new Set(d2.decks.map((x) => x.format)).size > 1}<span class="small muted">{d.format}</span>{/if}</td>
-                <td class="hide-sm">{d.points ?? ''}</td>
-              </tr>
-            {/each}
-          </tbody>
-        </table>
-      </div>
-    </section>
-  {:else if scope.day2 && hasDay2 && !ev.upcoming && page !== 'pool'}
-    <p class="muted mt">Loading Day 2 decks…</p>
-  {/if}
 
   {/if}
 
@@ -287,7 +312,11 @@
   .layout { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px; align-items: start; }
   @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } }
   .col { display: grid; gap: 16px; }
-  .bracket { margin-top: 16px; }
+  .face { transform-origin: 50% 50%; }
+  /* the Day 2 field can run to 200+ rows: it scrolls inside the panel so the page's two columns stay level */
+  .d2list { max-height: min(760px, 78vh); overflow: auto; overscroll-behavior: contain; margin: 0 -4px; padding: 0 4px; }
+  .d2list thead th { position: sticky; top: 0; background: var(--raise); z-index: 1; box-shadow: inset 0 -1px var(--line); }
+  .faces button { font-weight: 600; }
   .fam { margin: 12px 0 8px; }
   .decks { line-height: 1.9; }
   tr.beyond td { padding-top: 18px; border-bottom: 1px solid var(--line); }
