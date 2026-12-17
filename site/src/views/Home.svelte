@@ -4,6 +4,9 @@
   import CardName from '../components/CardName.svelte';
   let { ix } = $props();
   const covered = ix.events.filter((e) => e.n_decks > 0);
+  // events already played: a scheduled event (no Top 8 yet) isn't counted as missing data
+  const today = new Date().toISOString().slice(0, 10);
+  const played = ix.events.filter((e) => e.date <= today);
   const eras = Object.entries(Object.groupBy(ix.events, (e) => e.year)).sort((a, b) => a[0] - b[0]);
   const topPlayers = [...ix.players].sort((a, b) => b.top8s.length - a.top8s.length).slice(0, 8);
   function randomDeck() {
@@ -18,7 +21,7 @@
     .filter((c) => c.n && !ix.cards[c.oid].t.startsWith('Basic'))
     .sort((a, b) => b.n - a.n).slice(0, 8));
   const figures = [
-    [covered.length, 'events with decklists', `of ${ix.events.length} since 1996`],
+    [covered.length, 'events with decklists', `of ${played.length} played since 1996`],
     [ix.decks.length, 'decklists', 'played by Top 8 finishers, each linked to its source'],
     [ix.players.length, 'Top 8 players', ''],
     [Object.keys(ix.cards).length, 'different cards played', ''],
