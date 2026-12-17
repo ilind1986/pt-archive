@@ -52,7 +52,7 @@ SELECT decade, name, decks FROM (
   WHERE d.stage != 'day2' AND c.section = 'main'
     AND c.name NOT IN ('Island', 'Swamp', 'Mountain', 'Forest', 'Plains')
   GROUP BY decade, c.name)
-WHERE n <= 2"</code></pre>
+WHERE n &lt;= 2"</code></pre>
       </details>
     </section>
 
