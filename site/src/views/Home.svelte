@@ -17,9 +17,12 @@
   const SPIKE_WEAVER = '7776b2dd-5795-458d-81da-54fed22d5ee2';
   const weaver = ix.cards[SPIKE_WEAVER];
   let mode = $state('constructed');
+  let noLands = $state(false);
+  // a land by its front face: modal double-faced spells with a land back (Sea Gate Restoration) stay in
+  const isLand = (oid) => /\bLand\b/.test((ix.cards[oid].t ?? '').split('//')[0]);
   const topCards = $derived(Object.entries(scopedCardDecks(ix))
     .map(([oid, ds]) => ({ oid, n: ds.filter((x) => !x.side && x.d.lim === (mode === 'limited')).length }))
-    .filter((c) => c.n && !ix.cards[c.oid].t.startsWith('Basic'))
+    .filter((c) => c.n && !ix.cards[c.oid].t.startsWith('Basic') && !(noLands && isLand(c.oid)))
     .sort((a, b) => b.n - a.n).slice(0, 8));
   // one person however their name is spelled across events: the player page id when there is one, else the name
   // folded to plain lowercase letters ("Gaëtan Bossy" = "Gaetan Bossy"; team rows "A; B; C" count each member)
@@ -85,6 +88,8 @@
         <li><span class="nm"><CardName {ix} oid={c.oid} name={ix.cards[c.oid].n} /></span><span>{c.n} decks</span></li>
       {/each}
     </ol>
+    <div class="foot"><button class="tiny" aria-pressed={noLands} onclick={() => (noLands = !noLands)}
+      title={noLands ? 'Show lands again' : 'Leave out lands'}>Non-lands{#if noLands} ✓{/if}</button></div>
   </div>
 </section>
 
@@ -134,6 +139,11 @@
   .rank li a, .rank .nm { flex: 1; text-decoration: none; }
   .ph { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
   .rank li span { color: var(--muted); }
+  .foot { display: flex; justify-content: flex-end; margin-top: 8px; }
+  .tiny { all: unset; cursor: pointer; font-size: 13px; color: var(--muted); padding: 2px 4px; border-radius: 4px; }
+  .tiny:hover { color: var(--ink); }
+  .tiny[aria-pressed='true'] { color: var(--accent); font-weight: 600; }
+  .tiny:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   .eras { margin-top: 40px; }
   .era { display: grid; grid-template-columns: 64px 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
   .y { font-weight: 600; text-decoration: none; }
