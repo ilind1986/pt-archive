@@ -24,7 +24,14 @@ D = lambda *p: os.path.join(ROOT, *p)
 
 
 def fmt_key(f):
-    return re.sub(r"[^a-z]", "", (f or "").lower())
+    """'Standard decks', 'Standard' and 'standard' are one format; so are every way of writing a block format."""
+    k = re.sub(r"[^a-z]", "", (f or "").lower())
+    k = re.sub(r"(decks?|constructed)$", "", k)
+    return "block" if "block" in k else k
+
+
+def main_key(d):
+    return sorted((oid, q) for q, oid, _ in d["main"] if oid)
 
 
 def undouble(rows, cards):
@@ -81,7 +88,8 @@ def main():
         out = []
         for d in rec["decks"]:
             d = dict(d)
-            d["top8"] = any(same_player(x["player"], d["player"]) and fmt_key(x["format"]) == fmt_key(d["format"]) for x in t8)
+            d["top8"] = any(same_player(x["player"], d["player"])
+                            and (fmt_key(x["format"]) in (fmt_key(d["format"]), "") or main_key(x) == main_key(d)) for x in t8)
             pid = slug(canon.get(d["player"], d["player"]))
             d["player_id"] = pid if pid in pids else None
             d.update(archetype.classify(d, cards, eid, near, fam_over.get(f"{eid}|{d['player']}")))
