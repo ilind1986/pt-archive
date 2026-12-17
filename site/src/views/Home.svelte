@@ -89,7 +89,7 @@
       {/each}
     </ol>
     <div class="foot"><button class="tiny" aria-pressed={noLands} onclick={() => (noLands = !noLands)}
-      title={noLands ? 'Show lands again' : 'Leave out lands'}>Non-lands{#if noLands} ✓{/if}</button></div>
+      title={noLands ? 'Show lands again' : 'Leave out lands'}>Non-lands</button></div>
   </div>
 </section>
 
