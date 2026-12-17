@@ -38,6 +38,8 @@ def main():
         for st in rec["standings"]:
             if st["player"].lower() == "unknown":
                 continue
+            if is_team and ";" not in st["player"]:
+                continue  # a team listed by its name alone ("Chicken Ranch"): no players to credit
             team = re.search(r"\(([^()]*)\)\s*$", st["player"])
             for name in re.split(r";\s*", st["player"]):
                 name = re.sub(r"\s*\(.*?\)", "", name).strip()

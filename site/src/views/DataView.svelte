@@ -28,7 +28,7 @@
     <dl class="figures">
       <div><dt>{api.counts.events}</dt><dd>events</dd></div>
       <div><dt>{api.counts.decks.toLocaleString()}</dt><dd>decklists<span class="small muted">{api.counts.top8_and_playoff_decks.toLocaleString()} Top 8, {api.counts.day2_decks.toLocaleString()} Day 2</span></dd></div>
-      <div><dt>{api.counts.players.toLocaleString()}</dt><dd>players</dd></div>
+      <div><dt>{api.counts.players.toLocaleString()}</dt><dd>players{#if api.counts.players_with_decks != null && api.counts.players_with_decks < api.counts.players}<span class="small muted">{(api.counts.players - api.counts.players_with_decks).toLocaleString()} of them Top 8 finishers whose decks weren't archived</span>{/if}</dd></div>
     </dl>
 
     <section class="panel">

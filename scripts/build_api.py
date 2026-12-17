@@ -226,7 +226,8 @@ def main():
         "about": "Pro Tour, World Championship and other professional Magic: The Gathering events since 1996: "
                  "events, standings, Top 8 brackets, and every published decklist we could recover, with each deck's source.",
         "counts": {"events": len(events), "decks": len(decks), "top8_and_playoff_decks": sum(d["stage"] != "day2" for d in decks),
-                   "day2_decks": sum(d["stage"] == "day2" for d in decks), "players": len(plist), "cards": len(card_rows)},
+                   "day2_decks": sum(d["stage"] == "day2" for d in decks), "players": len(plist),
+                   "players_with_decks": sum(1 for p in plist if p["decks"]), "cards": len(card_rows)},
         "endpoints": {
             "events": "events.json",
             "event": "events/{event_id}.json",
