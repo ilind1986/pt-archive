@@ -1805,8 +1805,8 @@
    "main": [
     [
      2,
-     null,
-     "Liliana, Defiant Necromancer"
+     "b96a8ad2-3d86-459b-a34f-19c9dc07c3c4",
+     "Liliana, Heretical Healer // Liliana, Defiant Necromancer"
     ],
     [
      4,
@@ -1913,7 +1913,7 @@
    ],
    "source_url": "https://web.archive.org/web/20160427053447/http://magic.wizards.com:80/en/events/coverage/ptsoi/18-20-point-standard-decklists-2016-04-24",
    "source": "Wizards coverage (archived)",
-   "fidelity": "partial"
+   "fidelity": "complete"
   },
   {
    "player": "Craig Wescoe",
@@ -15731,8 +15731,6 @@
    "fidelity": "complete"
   }
  ],
- "unresolved": [
-  "Liliana, Defiant Necromancer"
- ],
+ "unresolved": [],
  "fuzzy": {}
 }

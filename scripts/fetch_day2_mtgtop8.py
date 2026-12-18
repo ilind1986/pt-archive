@@ -98,7 +98,8 @@ def main():
         n2 = len(day2) if day2 is not None else None
         cov = (rec or {}).get("coverage") or {}
         cov.update({
-            "source": "MTGTop8" if not rec else cov.get("source", "") + " + MTGTop8",
+            "source": "MTGTop8" if not rec else (cov.get("source", "") if "MTGTop8" in cov.get("source", "")
+                                                 else cov.get("source", "") + " + MTGTop8"),
             "event_page": cov.get("event_page") or (F.SITE + "events/" + slug if slug else None),
             "articles": list(dict.fromkeys((cov.get("articles") or []) + [f"{M.BASE}event?e={rows[0]['e']}"] if rows else cov.get("articles") or [])),
             "standings": st_url or cov.get("standings"), "published": len(have), "cut_round": cut_round or cov.get("cut_round"),

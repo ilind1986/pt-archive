@@ -22,12 +22,14 @@ class Resolver:
     def __init__(self):
         self.cards = json.load(open(os.path.join(ROOT, "build", "cards.json")))
         self.by = {}
-        for oid, c in self.cards.items():
-            if c["type"].startswith(("Card", "Token")) or "Conspiracy" in c["type"]:
-                continue
+        real = [(oid, c) for oid, c in self.cards.items()
+                if not (c["type"].startswith(("Card", "Token")) or "Conspiracy" in c["type"])]
+        for oid, c in real:
             self.by.setdefault(norm(c["name"]), oid)
-            if " // " in c["name"]:
-                self.by.setdefault(norm(c["name"].split(" // ")[0]), oid)
+        for oid, c in real:  # then either face of a split, flip or double-faced card ("Liliana, Defiant Necromancer"),
+            if " // " in c["name"]:  # never over a card whose own name it is ("Boltwave")
+                for face in c["name"].split(" // "):
+                    self.by.setdefault(norm(face), oid)
         ap = os.path.join(ROOT, "data", "aliases.json")
         self.aliases = {norm(k): v for k, v in (json.load(open(ap)).items() if os.path.exists(ap) else []) if not k.startswith("_")}
         self.fuzzy = {}  # raw name -> resolved name
@@ -35,12 +37,16 @@ class Resolver:
 
     def _pool(self, before):
         if before not in self._pool_cache:
-            self._pool_cache[before] = {norm(c["name"]): oid for oid, c in self.cards.items()
-                                        if c["printings"] and (c["printings"][0][1] or "9") < before}
+            legal = [(oid, c) for oid, c in self.cards.items() if c["printings"] and (c["printings"][0][1] or "9") < before]
+            pool = {norm(f): oid for oid, c in legal if " // " in c["name"] for f in c["name"].split(" // ")}
+            pool.update({norm(c["name"]): oid for oid, c in legal})  # full names win over faces
+            self._pool_cache[before] = pool
         return self._pool_cache[before]
 
     def __call__(self, name, before=None):
         n = norm(name)
+        if n.startswith("a ") and re.match(r"^A-\S", name.strip()) and n not in self.by:
+            n = n[2:]  # an Alchemy rebalance ("A-Alrund, God of the Cosmos"): the archive keeps the original card
         if n in self.aliases:
             target = self.aliases[n]
             return None if target is None else self.by.get(norm(target))
