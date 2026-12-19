@@ -1,5 +1,6 @@
 <script>
   import { KOFI, LINKTREE } from '../lib/site.js';
+  import { tip } from '../lib/kofi.js';
 </script>
 
 <div class="about">
@@ -13,7 +14,7 @@
     </p>
 
     <div class="cards">
-      <a class="card kofi" href={KOFI} target="_blank" rel="noopener">
+      <a class="card kofi" href={KOFI} target="_blank" rel="noopener" onclick={tip}>
         <b>Support the project</b>
         <span>If this archive is useful to you, you can tip me on Ko-fi. Thank you!</span>
         <span class="go">Buy me a coffee →</span>

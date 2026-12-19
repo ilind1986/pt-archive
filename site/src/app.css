@@ -64,3 +64,11 @@ tr.link { cursor: pointer; } tr.link:hover td { background: var(--raise); }
 .seg button { border: 0; background: none; padding: 5px 12px; border-radius: 99px; font-size: 13px; color: var(--muted); min-height: 32px; }
 .seg button.on { background: var(--raise); color: var(--ink); box-shadow: 0 1px 2px rgb(0 0 0 / .12); font-weight: 600; }
 .seg button:not(.on):hover { color: var(--ink); }
+
+/* Ko-fi's tip panel (lib/kofi.js): its floating button stays hidden, as our own links open the panel; on wide
+   screens the panel opens at the top right, under the header's "Buy me a coffee" */
+.floatingchat-container-wrap, .floatingchat-container-wrap-mobi { visibility: hidden !important; pointer-events: none !important; }
+@media (min-width: 769px) {
+  .floating-chat-kofi-popup-iframe { left: auto !important; right: 16px !important; top: 72px !important; bottom: auto !important;
+    max-height: calc(100vh - 88px); }
+}

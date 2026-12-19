@@ -1,6 +1,7 @@
 <script>
   import { href } from '../lib/router.svelte.js';
   import { SITE_NAME, KOFI } from '../lib/site.js';
+  import { tip } from '../lib/kofi.js';
 </script>
 <footer>
   <div class="wrap grid">
@@ -17,7 +18,7 @@
         <a href={href('data')}>Data &amp; API</a>
         <a href={href('audit')}>Audit</a>
         <a href={href('references')}>References &amp; tributes</a>
-        <a href={KOFI} target="_blank" rel="noopener">Support me on Ko-fi</a>
+        <a href={KOFI} target="_blank" rel="noopener" onclick={tip}>Support me on Ko-fi</a>
       </nav>
       <p>
         Decklists and standings from <a href="https://mtg.wiki" rel="noopener">MTG Wiki</a>,
